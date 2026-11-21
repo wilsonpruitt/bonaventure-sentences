@@ -6993,6 +6993,26 @@ KNOWN_TOTALS_VOL7 = {
              # L 1-7 / R 8-14. Gutter 1325. p.581: para 52's last two lines head 581L above the t3
              # *De Christi morte et tumulatione dicuntur duo.*, no anchor in them; all of p.581's
              # notes are bon-luc-c23-v44-56's (n.1 at para 53 *tumulationem*).
+    581: 13, # bon-luc-c23-v44-56 (paras 53-56 head; t3 *De Christi morte et tumulatione dicuntur
+             # duo.* 581L top; n.1 *tumulationem*). n.3 *Vers. 14* = John 19:14 (anchor para 54
+             # *Ioannis decimo nono*), not v. 44. Blocks L 1-9 / R 10-13; anchors L 1-7 / R 8-13.
+             # No runover. Gutter 1152 (rows 0.20-0.70, below the t3).
+    582: 10, # bon-luc-c23-v44-56 (paras 56 tail-59 head). n.7 (Beda III. in Marc. ... sequitur
+             # Hieron.) runs over the gutter L->R. Blocks L 1-7 / R (7) 8-10; anchors L 1-5 /
+             # R 6-10. Gutter 1300.
+    583: 14, # bon-luc-c23-v44-56 (paras 59 tail-62). Blocks L 1-10 / R 11-14; anchors L 1-7 /
+             # R 8-14. No runover. Gutter 1153.
+    584: 17, # bon-luc-c23-v44-56 (paras 63-65 head). Blocks L 1-10 / R 11-17; anchors L 1-7 /
+             # R 8-17. No runover. Gutter 1290.
+    585: 13, # bon-luc-c23-v44-56 (paras 65 tail-69 head). Blocks L 1-5 / R 6-13 = anchors.
+             # No runover. Gutter 1160.
+    586: 13, # bon-luc-c23-v44-56 (paras 69 tail-72 head). Blocks L 1-5 / R 6-13; anchors L 1-7
+             # / R 8-13 (nn.6-7 print R, anchor L). No runover. Gutter 1276.
+    587: 12, # bon-luc-c23-v44-56 owns nn.1-4 (para 72's tail across the top band of both
+             # columns: n.1 *iudicii*, n.2 *septimo* 587L; n.3 *misericordiae*, n.4 *ultimo*
+             # 587R), above the full-measure CAPITULUM XXIV.; nn.5-12 are bon-luc-c24-v1-12's
+             # (PENDING; the total counted at 0.25x only). Blocks L 1-9 / R (9) 10-12. Gutter 1168
+             # (rows 0.30-0.65, below CAPITULUM XXIV.).
 }
 
 KNOWN_TOTALS_BY_VOL = {
