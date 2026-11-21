@@ -23730,7 +23730,7 @@ bon-serm-s3	5	apparatus:p554-4	p554-4	crossref	logical	IV. Sent. d. 8. p. I. a. 
 bon-serm-s3	5	apparatus:p554-6	p554-6	crossref	logical	IV. Sent. d. 8. p. I. dub. 3.	bon-sent-IV-d8-p1-dubia		chunk			dub-3
 bon-serm-s3	5	apparatus:p554-6	p554-6	crossref	work	Breviloq. p. VI. c. 9.	bon-brev-p6-c9		chunk			
 bon-serm-s3	5	apparatus:p555-3	p555-3	scripture	apparatus-explicit	Gen. 49, 20	Gen 49:20	A	verse			
-bon-serm-s3	5	apparatus:p555-3	p555-3	crossref	lucam	Comment. in Lucam, c. 22, 19.	lucam:22:19		forward			
+bon-serm-s3	5	apparatus:p555-3	p555-3	crossref	lucam	Comment. in Lucam, c. 22, 19.	bon-luc-c22-v14-23		chunk			
 bon-serm-s3	5	apparatus:p555-3	p555-3	crossref	logical	II. Sent. d. 22. dub. 2	bon-sent-II-d22-dubia		chunk			dub-2
 bon-serm-s3	5	apparatus:p555-3	p555-3	crossref	work	Breviloq. p. III. c. 5.	bon-brev-p3-c5		chunk			
 bon-serm-s3	5	apparatus:p555-4	p555-4	scripture	apparatus-explicit	Psalm. 37, 9	Ps 37:9	A	verse			
@@ -29574,7 +29574,7 @@ bon-ioan-c13-v21-30	6	apparatus:p431-8	p431-8	scripture	apparatus-explicit	Ioan.
 bon-ioan-c13-v21-30	6	apparatus:p431-9	p431-9	crossref	relative-bare	loc. cit.			unresolvable			
 bon-ioan-c13-v21-30	6	apparatus:p431-10	p431-10	crossref	page	supra pag. 430, nota 5	bon-ioan-c13-v21-30		chunk			fn-p430-5
 bon-ioan-c13-v21-30	6	apparatus:p431-10	p431-10	scripture	apparatus-explicit	Luc. 22, 21	Luc 22:21	A	verse			
-bon-ioan-c13-v21-30	6	apparatus:p432-3	p432-3	crossref	lucam	Comment. in Luc. 22, 23	lucam:22:23		forward			
+bon-ioan-c13-v21-30	6	apparatus:p432-3	p432-3	crossref	lucam	Comment. in Luc. 22, 23	bon-luc-c22-v14-23		chunk			
 bon-ioan-c13-v21-30	6	apparatus:p432-3	p432-3	scripture	apparatus-explicit	Ioan. 13	Ioan 13	C	chapter			
 bon-ioan-c13-v21-30	6	apparatus:p432-8	p432-8	scripture	apparatus-explicit	II. Cor. 12, 7	2Cor 12:7	A	verse			
 bon-ioan-c13-v21-30	6	apparatus:p432-8	p432-8	scripture	apparatus-explicit	I. Cor. 11, 29	1Cor 11:29	A	verse			
@@ -43605,6 +43605,149 @@ bon-luc-c22-v1-13	7	apparatus:p544-6	p544-6	scripture	apparatus-explicit	II. Cor
 bon-luc-c22-v1-13	7	apparatus:p544-7	p544-7	scripture	apparatus-explicit	Ioan. 4, 13	Ioan 4:13	A	verse			
 bon-luc-c22-v1-13	7	apparatus:p544-9	p544-9	crossref	page	supra pag. 388	bon-luc-c15-v8-10		chunk			
 bon-luc-c22-v1-13	7	apparatus:p544-12	p544-12	scripture	apparatus-explicit	Matth. 22, 3	Matth 22:3	A	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Ecclesiastici trigesimo secundo	Eccli 32	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p545-2	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:35	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Ioannis decimo tertio	Ioan 13	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p545-5	scripture	body-ordinal	Ecclesiastici vigesimo quarto	Eccli 24:26	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p545-7	scripture	body-ordinal	Exodi duodecimo	Exod 12:14	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p545-8	scripture	body-ordinal	ad Corinthios decimo tertio	1Cor 13:10	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	ad Hebraeos decimo	Hebr 10	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p545-9	scripture	body-ordinal	Matthaei tertio	Matth 3:15	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Matthaei quinto	Matth 5	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p545-11	scripture	body-ordinal	Levitici vigesimo sexto	Lev 26:10	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	ad Romanos decimo quarto	Rom 14	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p545-13	scripture	body-ordinal	Matthaei decimo tertio	Matth 13:52	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Danielis nono	Dan 9	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p546-2	scripture	body-ordinal	Ioannis primo	Ioan 1:17	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Ioannis sexto	Ioan 6	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p546-8	scripture	body-ordinal	Sapientiae decimo sexto	Sap 16:20	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Genesis quadragesimo nono	Gen 49	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Genesis decimo quarto	Gen 14	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p546-12	scripture	body-ordinal	Ioannis sexto	Ioan 6:56	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Ioannis primo	Ioan 1	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p546-13	scripture	body-ordinal	Ioannis primo	Ioan 1:16	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Matthaei decimo	Matth 10	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p547-2	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:15	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-3	scripture	body-ordinal	ad Corinthios undecimo	1Cor 11:26	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Ecclesiastici quadragesimo nono	Eccli 49	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p547-4	scripture	body-ordinal	Threnorum tertio	Thren 3:19	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Exodi decimo tertio	Exod 13	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p547-6	scripture	body-ordinal	Isaiae vigesimo sexto	Isai 26:8	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Canticorum octavo	Cant 8	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p547-7	scripture	body-ordinal	ad Timotheum tertio	1Tim 3:16	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-8	scripture	body-ordinal	Ioannis sexto	Ioan 6:58	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-9	scripture	body-ordinal	Petri secundo	1Petr 2:5	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-10	scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26:28	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Marci decimo quarto	Marc 14	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	ad Corinthios undecimo	1Cor 11	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p547-13	scripture	body-ordinal	Matthaei vigesimo	Matth 20:22	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-14	scripture	body-ordinal	Ioannis decimo nono	Ioan 19:34	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-15	scripture	body-ordinal	ad Corinthios decimo	1Cor 10:16	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p547-16	scripture	body-ordinal	ad Hebraeos nono	Hebr 9:18	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Exodi vigesimo quarto	Exod 24	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p548-1	scripture	body-ordinal	ad Hebraeos decimo	Hebr 10:4	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p548-2	scripture	body-ordinal	ad Hebraeos nono	Hebr 9:11	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p548-3	scripture	body-ordinal	ad Hebraeos nono	Hebr 9:23	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Apocalypsis quinto	Apoc 5	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Apocalypsis primo	Apoc 1	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p548-4	scripture	body-ordinal	ad Colossenses primo	Col 1:20	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p548-5	scripture	body-ordinal	Iob trigesimo nono	Iob 39:30	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Canticorum quinto	Cant 5	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p548-6	scripture	body-ordinal	Machabaeorum sexto	1Mach 6:34	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Apocalypsis duodecimo	Apoc 12	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	ad Hebraeos duodecimo	Hebr 12	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p548-9	scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26:23	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p548-10	scripture	body-ordinal	Matthaei quinto	Matth 5:44	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p548-12	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:10	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p549-1	scripture	body-ordinal	Isaiae quinquagesimo tertio	Isai 53:6	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	anaphor->body-ordinal	ibid	Isai 53:6	B	verse	yes	Isaiae quinquagesimo tertio	
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Actuum tertio	Act 3	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p549-2	scripture	body-ordinal	Isaiae quinquagesimo tertio	Isai 53:7	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Threnorum ultimo	Thren 5	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Zachariae decimo tertio	Zach 13	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p549-4	scripture	body-ordinal	ad Ephesios secundo	Eph 2:4	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	ad Romanos quinto	Rom 5	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p549-5	scripture	body-ordinal	ad Philippenses secundo	Phil 2:8	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p549-6	scripture	body-ordinal	Sapientiae secundo	Sap 2:19	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p549-7	scripture	body-ordinal	Actuum octavo	Act 8:20	B	verse			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	ad Timotheum sexto	1Tim 6	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Ecclesiastici decimo	Eccli 10	C	chapter			
+bon-luc-c22-v14-23	7	latin_body		scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26	C	chapter			
+bon-luc-c22-v14-23	7	latin_body	p549-10	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:22	B	verse			
+bon-luc-c22-v14-23	7	latin_body	p549-11	scripture	body-ordinal	Ecclesiastici decimo nono	Eccli 19:10	B	verse			
+bon-luc-c22-v14-23	7	apparatus:p544-16	p544-16	crossref	page	supra pag. 540, nota 6	bon-luc-c22-v1-13		chunk			fn-p540-6
+bon-luc-c22-v14-23	7	apparatus:p545-1	p545-1	scripture	apparatus-explicit	Eccli. 32, 1	Eccli 32:1	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p545-2	p545-2	scripture	apparatus-explicit	Ioan. 13, 34	Ioan 13:34	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p545-3	p545-3	crossref	logical	IV. Sent. d. 9. a. 1. q. 2.	bon-sent-IV-d9-a1-q2		chunk			
+bon-luc-c22-v14-23	7	apparatus:p545-5	p545-5	scripture	apparatus-explicit	Ps. 145, 7	Ps 145:7	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p545-8	p545-8	scripture	apparatus-explicit	Hebr. 10, 1	Hebr 10:1	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p545-12	p545-12	scripture	apparatus-explicit	Rom. 14, 17	Rom 14:17	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p545-13	p545-13	scripture	apparatus-explicit	Luc. 23, 42	Luc 23:42	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p545-14	p545-14	scripture	apparatus-explicit	Dan. 9, 24	Dan 9:24	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-1	p546-1	scripture	apparatus-explicit	Luc. 23, 45	Luc 23:45	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-1	p546-1	scripture	apparatus-explicit	II. Cor. 3, 15	2Cor 3:15	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-1	p546-1	scripture	anaphor->apparatus-explicit	ibid. v. 14	2Cor 3:14	A	verse	yes	II. Cor. 3, 15	
+bon-luc-c22-v14-23	7	apparatus:p546-2	p546-2	scripture	apparatus-explicit	Luc. 23, 43	Luc 23:43	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-5	p546-5	crossref	logical	IV. Sent. lit. Magistri, d. VIII.	IV:d8		distinctio			
+bon-luc-c22-v14-23	7	apparatus:p546-6	p546-6	crossref	logical	IV. Sent. d. 8. p. I. a. 2. q. 3.	bon-sent-IV-d8-p1-a2-q3		chunk			
+bon-luc-c22-v14-23	7	apparatus:p546-7	p546-7	scripture	apparatus-explicit	Psalm. 103, 15	Ps 103:15	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-7	p546-7	scripture	apparatus-explicit	Ps. 77, 25	Ps 77:25	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-7	p546-7	scripture	apparatus-explicit	Ioan. 6, 51	Ioan 6:51	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-7	p546-7	crossref	logical	IV. Sent. d. 11. p. II. a. 1. q. 1.	bon-sent-IV-d11-p2-a1-q1		chunk			
+bon-luc-c22-v14-23	7	apparatus:p546-7	p546-7	crossref	work	Breviloq. p. VI. c. 9.	bon-brev-p6-c9		chunk			
+bon-luc-c22-v14-23	7	apparatus:p546-8	p546-8	scripture	apparatus-explicit	Gen. 49, 20	Gen 49:20	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-8	p546-8	crossref	logical	IV. Sent. d. 8. p. I. a. 1. q. 2.	bon-sent-IV-d8-p1-a1-q2		chunk			
+bon-luc-c22-v14-23	7	apparatus:p546-8	p546-8	crossref	page	pag. 553	bon-serm-s2+bon-serm-s3		page-multi			
+bon-luc-c22-v14-23	7	apparatus:p546-9	p546-9	scripture	apparatus-explicit	Psalm. 109, 4	Ps 109:4	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-9	p546-9	scripture	apparatus-explicit	Hebr. 7	Hebr 7	C	chapter			
+bon-luc-c22-v14-23	7	apparatus:p546-10	p546-10	crossref	logical	IV. Sent. d. 8. p. II. a. 1. q. 1.	bon-sent-IV-d8-p2-a1-q1		chunk			
+bon-luc-c22-v14-23	7	apparatus:p546-10	p546-10	crossref	chain-continuation	d. 11. p. I. q. 6.	bon-sent-IV-d11-p1-a1-q6		chunk			
+bon-luc-c22-v14-23	7	apparatus:p546-11	p546-11	scripture	apparatus-explicit	IV. Reg. 1, 10	4Reg 1:10	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p546-11	p546-11	scripture	anaphor->apparatus-explicit	ibid.	4Reg 1:10	A	verse	yes	IV. Reg. 1, 10	
+bon-luc-c22-v14-23	7	apparatus:p546-14	p546-14	scripture	apparatus-explicit	Psalm. 21, 17	Ps 21:17	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-1	p547-1	scripture	apparatus-explicit	Matth. 10, 8	Matth 10:8	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-3	p547-3	scripture	apparatus-explicit	Eccli. 49, 1	Eccli 49:1	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-5	p547-5	scripture	apparatus-explicit	Psalm. 110, 4	Ps 110:4	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-5	p547-5	scripture	apparatus-explicit	Ps. 134, 13	Ps 134:13	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-5	p547-5	scripture	apparatus-explicit	Exod. 13, 16	Exod 13:16	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-6	p547-6	scripture	apparatus-explicit	Cant. 8, 6	Cant 8:6	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-7	p547-7	crossref	logical	IV. Sent. d. 1. p. I. q. 2.	bon-sent-IV-d1-p1-a1-q2		chunk			
+bon-luc-c22-v14-23	7	apparatus:p547-7	p547-7	crossref	chain-continuation	d. 8. p. II. a. 1. q. 1.	bon-sent-IV-d8-p2-a1-q1		chunk			
+bon-luc-c22-v14-23	7	apparatus:p547-9	p547-9	crossref	logical	IV. Sent. d. 10. p. I. q. 1.	bon-sent-IV-d10-p1-a1-q1		chunk			
+bon-luc-c22-v14-23	7	apparatus:p547-10	p547-10	scripture	apparatus-explicit	Marc. 14, 24	Marc 14:24	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-10	p547-10	scripture	apparatus-explicit	I. Cor. 11, 25	1Cor 11:25	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-12	p547-12	crossref	logical	IV. Sent. d. 8. p. II. a. 1. q. 2.	bon-sent-IV-d8-p2-a1-q2		chunk			
+bon-luc-c22-v14-23	7	apparatus:p547-13	p547-13	crossref	logical	IV. Sent. d. 8. p. II. a. 1. q. 2.	bon-sent-IV-d8-p2-a1-q2		chunk			
+bon-luc-c22-v14-23	7	apparatus:p547-14	p547-14	crossref	logical	IV. Sent. d. 11. p. II. a. 1. q. 3.	bon-sent-IV-d11-p2-a1-q3		chunk			
+bon-luc-c22-v14-23	7	apparatus:p547-15	p547-15	crossref	logical	IV. Sent. d. 11. p. II. dub. 5.	bon-sent-IV-d11-p2-dubia		chunk			dub-5
+bon-luc-c22-v14-23	7	apparatus:p547-16	p547-16	scripture	apparatus-explicit	Exod. 24, 8	Exod 24:8	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p547-16	p547-16	scripture	apparatus-explicit	Hebr. 9, 20	Hebr 9:20	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-3	p548-3	scripture	apparatus-explicit	Apoc. 5, 9	Apoc 5:9	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-5	p548-5	crossref	page	supra pag. 357, nota 7	bon-luc-c13-v31-35		chunk			fn-p357-7
+bon-luc-c22-v14-23	7	apparatus:p548-5	p548-5	scripture	apparatus-explicit	Cant. 5, 1	Cant 5:1	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-6	p548-6	scripture	apparatus-explicit	Apoc. 12, 11	Apoc 12:11	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-6	p548-6	scripture	apparatus-explicit	Hebr. 12, 4	Hebr 12:4	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-10	p548-10	crossref	page	tom. IV. pag. 211, nota 9	bon-sent-IV-d9-a2-q3+bon-sent-IV-d9-a2-q4		page-multi			
+bon-luc-c22-v14-23	7	apparatus:p548-10	p548-10	crossref	page	pag. 267, nota 2	bon-sent-IV-d11-p2-dubia+bon-sent-IV-d12-p1-littera		page-multi			
+bon-luc-c22-v14-23	7	apparatus:p548-13	p548-13	scripture	apparatus-explicit	Psalm. 40, 10	Ps 40:10	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-15	p548-15	scripture	apparatus-explicit	Prov. 26, 11	Prov 26:11	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-15	p548-15	scripture	apparatus-explicit	II. Petr. 2, 22	2Petr 2:22	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-15	p548-15	scripture	apparatus-explicit	Hebr. 10, 26	Hebr 10:26	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p548-15	p548-15	scripture	apparatus-explicit	Ps. 108, 5	Ps 108:5	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-1	p549-1	scripture	apparatus-explicit	Act. 3, 18	Act 3:18	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-2	p549-2	scripture	apparatus-explicit	Thren. 4, 20	Thren 4:20	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-2	p549-2	scripture	apparatus-explicit	Dan. 9, 26	Dan 9:26	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-2	p549-2	scripture	apparatus-explicit	Zach. 13, 6	Zach 13:6	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-3	p549-3	crossref	logical	III. Sent. d. 20. dub. 3.	bon-sent-III-d20-dubia		chunk			dub-3
+bon-luc-c22-v14-23	7	apparatus:p549-4	p549-4	scripture	apparatus-explicit	Rom. 5, 8	Rom 5:8	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-7	p549-7	scripture	apparatus-explicit	I. Tim. 6, 9	1Tim 6:9	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-7	p549-7	scripture	apparatus-explicit	Eccli. 10, 10	Eccli 10:10	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-8	p549-8	scripture	apparatus-explicit	Psalm. 108, 7	Ps 108:7	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-8	p549-8	scripture	apparatus-explicit	Matth. 26, 24	Matth 26:24	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-9	p549-9	scripture	apparatus-explicit	Matth. 26, 22	Matth 26:22	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-10	p549-10	scripture	apparatus-explicit	Ioan. 13, 24	Ioan 13:24	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-11	p549-11	scripture	apparatus-explicit	Ioan. 13, 26	Ioan 13:26	A	verse			
+bon-luc-c22-v14-23	7	apparatus:p549-11	p549-11	crossref	ioan-paragraph	Comment. in Ioan. c. 13. n. 29	bon-ioan-c13-v21-30		chunk			n-29
 bon-luc-c3-v1-9	7	latin_body		scripture	body-ordinal	Ioannis primo	Ioan 1	C	chapter			
 bon-luc-c3-v1-9	7	latin_body	p70-2	scripture	body-ordinal	Danielis secundo	Dan 2:42	B	verse			
 bon-luc-c3-v1-9	7	latin_body		scripture	anaphor->body-ordinal	ibid	Dan 2:42	B	verse	yes	Danielis secundo	

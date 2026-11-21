@@ -6878,7 +6878,23 @@ KNOWN_TOTALS_VOL7 = {
              # nn.15-17 bon-luc-c22-v14-23's (para 19 *Et cum facta esset hora* at 544R ~0.48, no
              # heading: n.15 *altaris*, n.16 *ibi* (*Et accepto pane*), n.17 *figurativi*).
              # Anchors L 1-8 / R 9-17; blocks L 1-8 head / R 8 tail-17 (n.8 runs over the gutter).
-             # Gutter 1279 (rows 0.10-0.40, band 1248-1310, 63 px).
+             # Gutter 1279 (rows 0.10-0.40, band 1248-1310, 63 px). nn.15-17 PENDING cleared by
+             # bon-luc-c22-v14-23 (all three in 544R, printed in the R block); lower region (para 19)
+             # gutter 1281 (rows 0.45-0.75, band 1251-1311, 61 px).
+    545: 14, # bon-luc-c22-v14-23 (paras 20-24). Anchors L 1-7 / R 8-14; blocks L 1-8 head / R 8
+             # tail-14 (n.8, I Cor. 13:10 + Heb. 10, anchors R, prints L, runs over the gutter).
+             # Gutter 1170 (rows 0.10-0.70, band 1139-1201, 63 px).
+    546: 14, # bon-luc-c22-v14-23 (paras 24 tail-26). Anchors L 1-7 / R 8-14 = blocks. Gutter 1270
+             # (rows 0.10-0.40, band 1241-1300, 60 px; the 0.10-0.70 window's island flagged WIDE).
+    547: 16, # bon-luc-c22-v14-23 (paras 26 tail-29). Anchors L 1-8 / R 9-16; blocks L 1-5 /
+             # R 6-16 (nn.6-8 anchor L, print R; no runover). Gutter 1174 (rows 0.10-0.70, 63 px).
+    548: 15, # bon-luc-c22-v14-23 (paras 29 tail-30). Anchors L 1-7 / R 8-15; blocks L 1-10 head /
+             # R 10 tail-15 (nn.8-9 anchor R, print L; n.10, Augustine Ep. 43, anchors R, prints L,
+             # runs over the gutter). Gutter 1298 (rows 0.40-0.70, band 1269-1327, 59 px).
+    549: 12, # bon-luc-c22-v14-23 owns nn.1-11 (paras 31-33; para 33 closes 549R ~0.52); n.12
+             # bon-luc-c22-v24-38's (the 549R t3 *Tertio, de provida eruditione discipulorum
+             # dicuntur duo.* at ~0.53, para 34 below it: n.12 *tertio*, PENDING). Anchors
+             # L 1-7 / R 8-12 = blocks. Gutter 1169 (rows 0.10-0.70, band 1138-1200, 63 px).
 }
 
 KNOWN_TOTALS_BY_VOL = {
