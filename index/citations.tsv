@@ -44140,6 +44140,85 @@ bon-luc-c23-v1-12	7	apparatus:p569-4	p569-4	scripture	apparatus-explicit	Ioan. 1
 bon-luc-c23-v1-12	7	apparatus:p569-5	p569-5	scripture	apparatus-explicit	Matth. 27, 28	Matth 27:28	A	verse			
 bon-luc-c23-v1-12	7	apparatus:p569-8	p569-8	scripture	apparatus-explicit	Iudic. 15, 4	Iudic 15:4	A	verse			
 bon-luc-c23-v1-12	7	apparatus:p569-8	p569-8	scripture	apparatus-explicit	Ps. 2, 2	Ps 2:2	A	verse			
+bon-luc-c23-v13-31	7	latin_body	p570-1	scripture	body-ordinal	Actuum vigesimo quinto	Act 25:16	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p570-2	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:30	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p570-8	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:39	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p570-10	scripture	body-ordinal	Marci decimo quinto	Marc 15:11	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p570-11	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:40	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Actuum tertio	Act 3	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p571-2	scripture	body-ordinal	Matthaei vigesimo septimo	Matth 27:19	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Proverbiorum decimo tertio	Prov 13	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p571-4	scripture	body-ordinal	Isaiae quinto	Isai 5:7	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Isaiae decimo septimo	Isai 17	C	chapter			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Sapientiae secundo	Sap 2	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p571-7	scripture	body-ordinal	Deuteronomii vigesimo primo	Deut 21:23	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	ad Galatas tertio	Gal 3	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p571-8	scripture	body-ordinal	Ieremiae duodecimo	Ierem 12:8	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p571-10	scripture	body-ordinal	Ioannis decimo nono	Ioan 19:1	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p571-13	scripture	body-ordinal	Ioannis decimo nono	Ioan 19:4	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p571-14	scripture	body-ordinal	Ioannis decimo nono	Ioan 19:11	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p571-15	scripture	body-ordinal	Matthaei vigesimo septimo	Matth 27:24	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Exodi vigesimo tertio	Exod 23	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p572-3	scripture	body-ordinal	ad Galatas primo	Gal 1:10	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p572-4	scripture	body-ordinal	Ioannis decimo nono	Ioan 19:12	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p572-5	scripture	body-ordinal	Proverbiorum vigesimo nono	Prov 29:25	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p572-8	scripture	body-ordinal	Ioannis decimo nono	Ioan 19:16	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p572-12	scripture	body-ordinal	Petri secundo	1Petr 2:21	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	ad Hebraeos ultimo	Hebr 13	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p572-13	scripture	body-ordinal	Marci decimo quinto	Marc 15:21	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-2	scripture	body-ordinal	Ioannis vigesimo	Ioan 20:11	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-3	scripture	body-ordinal	Tobiae decimo	Tob 10:4	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Regum primo	1Reg 1	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p573-5	scripture	body-ordinal	Isaiae trigesimo secundo	Isai 32:11	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-7	scripture	body-ordinal	Paralipomenon trigesimo quinto	2Par 35:24	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-11	scripture	body-ordinal	Iob trigesimo	Iob 30:25	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Regum primo	2Reg 1	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p573-12	scripture	body-ordinal	Zachariae duodecimo	Zach 12:10	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-13	scripture	body-ordinal	ad Thessalonicenses quarto	1Thess 4:13	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-14	scripture	body-ordinal	Ioannis decimo sexto	Ioan 16:20	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p573-16	scripture	body-ordinal	Threnorum primo	Thren 1:16	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-1	scripture	body-ordinal	Ieremiae nono	Ierem 9:1	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-3	scripture	body-ordinal	Threnorum secundo	Thren 2:18	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Threnorum secundo	Thren 2	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p574-7	scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24:30	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-8	scripture	body-ordinal	Apocalypsis sexto	Apoc 6:15	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-9	scripture	body-ordinal	Isaiae secundo	Isai 2:21	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-11	scripture	body-ordinal	Proverbiorum tertio	Prov 3:18	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Genesis secundo	Gen 2	C	chapter			
+bon-luc-c23-v13-31	7	latin_body	p574-12	scripture	body-ordinal	Apocalypsis vigesimo secundo	Apoc 22:2	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-14	scripture	body-ordinal	Ecclesiastici sexto	Eccli 6:2	B	verse			
+bon-luc-c23-v13-31	7	latin_body	p574-16	scripture	body-ordinal	Proverbiorum undecimo	Prov 11:31	B	verse			
+bon-luc-c23-v13-31	7	latin_body		scripture	body-ordinal	Petri quarto	1Petr 4	C	chapter			
+bon-luc-c23-v13-31	7	apparatus:p570-5	p570-5	scripture	apparatus-explicit	Psalm. 16, 3	Ps 16:3	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p570-6	p570-6	crossref	relative-bare	ibid.			unresolvable			
+bon-luc-c23-v13-31	7	apparatus:p570-8	p570-8	crossref	ioan-paragraph	Comment. in Ioan. c. 18. n. 72.	bon-ioan-c18-v38-40		chunk			n-72
+bon-luc-c23-v13-31	7	apparatus:p570-10	p570-10	scripture	apparatus-explicit	Matth. 27, 20	Matth 27:20	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p570-11	p570-11	scripture	apparatus-explicit	Act. 3, 14	Act 3:14	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p570-12	p570-12	scripture	apparatus-explicit	Ioan. 19, 1	Ioan 19:1	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p571-2	p571-2	scripture	apparatus-explicit	Prov. 13, 4	Prov 13:4	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p571-6	p571-6	scripture	apparatus-explicit	Psalm. 21, 17	Ps 21:17	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p571-6	p571-6	scripture	apparatus-explicit	Sap. 2, 20	Sap 2:20	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p571-7	p571-7	scripture	apparatus-explicit	Gal. 3, 13	Gal 3:13	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p571-8	p571-8	scripture	apparatus-explicit	Ps. 21, 17	Ps 21:17	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p571-14	p571-14	crossref	ioan-paragraph	Comment. in Ioan. c. 19. n. 12.	bon-ioan-c19-v1-16		chunk			n-12
+bon-luc-c23-v13-31	7	apparatus:p571-15	p571-15	crossref	page	supra pag. 570, nota 2	bon-luc-c23-v13-31		chunk			fn-p570-2
+bon-luc-c23-v13-31	7	apparatus:p572-1	p572-1	scripture	apparatus-explicit	Exod. 23, 2	Exod 23:2	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p572-9	p572-9	crossref	ioan-paragraph	Comment. in Ioan. c. 19. n. 40	bon-ioan-c19-v16-27		chunk			n-40
+bon-luc-c23-v13-31	7	apparatus:p572-10	p572-10	scripture	apparatus-explicit	Eph. 2, 19	Eph 2:19	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p572-10	p572-10	scripture	apparatus-explicit	Rom. 8, 17	Rom 8:17	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p572-12	p572-12	scripture	apparatus-explicit	Hebr. 13, 12	Hebr 13:12	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p572-15	p572-15	scripture	apparatus-explicit	Luc. 9, 23	Luc 9:23	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p573-3	p573-3	scripture	apparatus-explicit	I. Reg. 1, 10	1Reg 1:10	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p573-7	p573-7	scripture	apparatus-explicit	Thren. 4, 20	Thren 4:20	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p573-9	p573-9	scripture	apparatus-explicit	Thren. 5, 15-17	Thren 5:15-17	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p573-11	p573-11	scripture	apparatus-explicit	II. Reg. 1, 26	2Reg 1:26	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p574-2	p574-2	scripture	apparatus-explicit	Psalm. 136, 1	Ps 136:1	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p574-4	p574-4	scripture	apparatus-explicit	Thren. 2, 11	Thren 2:11	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p574-8	p574-8	scripture	apparatus-explicit	Osee 10, 8	Osee 10:8	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p574-11	p574-11	scripture	apparatus-explicit	Gen. 2, 9	Gen 2:9	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p574-13	p574-13	crossref	work	Hexaëm. collat. 18.	bon-hex-c18		chunk			
+bon-luc-c23-v13-31	7	apparatus:p574-15	p574-15	scripture	apparatus-explicit	Apoc. 22, 2	Apoc 22:2	A	verse			
+bon-luc-c23-v13-31	7	apparatus:p574-16	p574-16	scripture	apparatus-explicit	I. Petr. 4, 17	1Petr 4:17	A	verse			
 bon-luc-c3-v1-9	7	latin_body		scripture	body-ordinal	Ioannis primo	Ioan 1	C	chapter			
 bon-luc-c3-v1-9	7	latin_body	p70-2	scripture	body-ordinal	Danielis secundo	Dan 2:42	B	verse			
 bon-luc-c3-v1-9	7	latin_body		scripture	anaphor->body-ordinal	ibid	Dan 2:42	B	verse	yes	Danielis secundo	

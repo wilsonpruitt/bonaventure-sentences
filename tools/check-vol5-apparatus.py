@@ -6960,9 +6960,24 @@ KNOWN_TOTALS_VOL7 = {
              # Blocks L 1-7 / R 8-16. Gutter 1275.
     569: 13, # bon-luc-c23-v1-12 owns nn.1-9 (paras 12 tail-15; para 15 closes 569R ~0.27 above
              # the t3 *De Christi condemnatione dicuntur duo.*); nn.10-13 are bon-luc-c23-v13-31's
-             # (para 16: n.10 *quarto*, n.11 *ibi* Vers. 26, n.12 *distortam* Vat. voluntatis
-             # propriae, n.13 *plebis*; PENDING). Blocks L 1-6 / R 7-13. Gutter 1154 (rows
-             # 0.08-0.26, above the t3).
+             # (para 16: n.10 *quarto*, n.11 *ibi* Vers. 26; n.12 at *iudice* in the divisio under
+             # the t4, NOT *distortam* as the hand-off had it; n.13 *plebis*; re-derived on the plate
+             # at bon-luc-c23-v13-31, PENDING cleared). Blocks L 1-6 / R 7-13. Gutter 1154 (rows
+             # 0.08-0.26, above the t3); 1149 below it (rows 0.30-0.62, band 1119-1180).
+    570: 12, # bon-luc-c23-v13-31 (paras 17 tail-23). n.6 (interlinearis ... crucifigit mysterio)
+             # runs over the gutter L->R. Blocks L 1-6 / R 6-12; anchors L 1-6 / R 7-12.
+             # Gutter 1293 (rows 0.10-0.40).
+    571: 15, # bon-luc-c23-v13-31 (paras 24-27 head). No runover. Blocks L 1-7 / R 8-15; anchors
+             # L 1-8 / R 9-15 (n.8 prints R, anchors L). Gutter 1159.
+    572: 15, # bon-luc-c23-v13-31 (paras 27 tail-30; t4 *Deductio Christi ad crucifigendum* 572L
+             # ~0.59 above para 30). n.9 (ordinaria ... Comment. in Ioan. c. 19. n. 40) runs over
+             # the gutter L->R. Blocks L 1-9 / R 9-15; anchors L 1-6 / R 7-15. Gutter 1277.
+    573: 16, # bon-luc-c23-v13-31 (paras 30 tail-33 head). No runover. Blocks L 1-7 / R 8-16;
+             # anchors L 1-9 / R 10-16 (nn.8-9 print R, anchor L). Gutter 1149.
+    574: 16, # bon-luc-c23-v13-31 (paras 33 tail-36). No runover. Blocks L 1-10 / R 11-16;
+             # anchors L 1-7 / R 8-16 (nn.8-10 print L, anchor R). Gutter 1295. p.575: para 36's
+             # last two lines head 575L above the t3 *De crucifixione Christi dicuntur duo.*, no
+             # anchor in them; all of p.575's notes are bon-luc-c23-v32-43's.
 }
 
 KNOWN_TOTALS_BY_VOL = {
