@@ -6916,9 +6916,22 @@ KNOWN_TOTALS_VOL7 = {
     555: 12, # bon-luc-c22-v24-38 owns nn.1-8 (paras 49-50; para 50 closes 555R ~0.20); nn.9-12
              # bon-luc-c22-v39-46's (the 555R t3 *Quarto, de devota supplicatione Christi ad
              # Deum.* at ~0.22, para 51 below it: n.9 *Deum*, n.10 *Matthaei sexto*, n.11
-             # *Matthaei decimo quarto*, n.12 *Hieronymus*; PENDING). L block opens with p.554
+             # *Matthaei decimo quarto*, n.12 *Hieronymus*; all anchor R, print R; n.12 re-read at
+             # 2x: *… Vat. et non reconciliamur (!)*). L block opens with p.554
              # n.16's tail; anchors L 1-7 / R 8-12; blocks L 1-6 head / R 6 tail-12 (n.6 runs over
              # the gutter; n.7 anchors L, prints R). Gutter 1172 (rows 0.10-0.70, band 1143-1201).
+    556: 15, # bon-luc-c22-v39-46 (paras 51 tail-54). Anchors L 1-8 / R 9-15; blocks L 1-9 / R 10-15
+             # (n.9, Judith 9 + Eph. 3, anchors R, prints L). n.15 (III Sent. d.17 a.2 q.3, the
+             # *advocatus* passage) breaks at the foot of the R block and completes at the HEAD of
+             # p.557's LEFT block (page runover). Gutter 1299 (rows 0.10-0.70, band 1270-1329).
+    557: 10, # bon-luc-c22-v39-46 (paras 54 tail-56). L block opens with p.556 n.15's tail; anchors
+             # L 1-5 / R 6-10; blocks L 1-3 head / R 3 tail-10 (n.3, Bede in the Gloss, runs over
+             # the gutter; nn.4-5 anchor L, print R; n.6 on n.5's last line). Gutter 1156.
+    558: 13, # bon-luc-c22-v39-46 owns nn.1-10 (paras 56 tail-58; para 58 closes 558R ~0.38); nn.11-13
+             # bon-luc-c22-v47-71's (the italic t2 *Secundo, de passione quoad sex concomitantia.*
+             # at ~0.40, para 59 below it: n.11 *secundo*, n.12 *ibi* (Et viri), n.13 *capitulo
+             # vigesimo tertio*; PENDING). Anchors L 1-6 / R 7-13; blocks L 1-6 head / R 6 tail-13
+             # (n.6 runs over the gutter). Gutter 1308 (rows 0.05-0.38, above the t2).
 }
 
 KNOWN_TOTALS_BY_VOL = {
