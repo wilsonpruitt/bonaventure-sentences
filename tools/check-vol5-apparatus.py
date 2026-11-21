@@ -7046,8 +7046,19 @@ KNOWN_TOTALS_VOL7 = {
              # the gutter L->R. Gutter 1172.
     598: 16, # bon-luc-c24-v13-32 owns nn.1-2 (para 41's tail, 598L top: n.1 *ardens*, n.2
              # *decimo octavo*), above the italic t2 Tertio, de certitudine apparitionis; nn.3-16 are
-             # bon-luc-c24-v33-43's (PENDING; n.3 *parte* para 42). Blocks L 1-8 / R 9-16 (read at
-             # 0.25x; the next row re-derives). Gutter 1298 (rows 0.05-0.40).
+             # bon-luc-c24-v33-43's (n.3 *parte* para 42; re-derived at 0.85-1.0x, every digit and
+             # the total). Blocks L 1-8 / R 9-16 = anchors (n.5 set at the right of n.4's last line).
+             # Gutter 1298 (rows 0.05-0.40) / 1302 (rows 0.30-0.70).
+    599: 14, # bon-luc-c24-v33-43 (paras 46 tail-50). Blocks L 1-9 head / R (9) 10-14; anchors L 1-8
+             # / R 9-14 (n.9 prints L, anchors R). n.9 (August., III. de Consensu c. 25. n. 74) runs
+             # over the gutter L->R. n.4 set at the right of n.3's last line. Gutter 1173.
+    600: 16, # bon-luc-c24-v33-43 (paras 50 tail-55). Blocks L 1-10 head / R (10) 11-16; anchors
+             # L 1-8 / R 9-16 (nn.9-10 print L, anchor R). n.10 (August., Epist. 102 ad Deogratias)
+             # runs over the gutter L->R. n.5 set at the right of n.4's last line. Gutter 1277.
+    601: 12, # SHARED: bon-luc-c24-v33-43 owns n.1 (para 55's tail, 601L top: *Sapientiae decimo
+             # sexto*); para 56 (Vers. 44.) opens 601L ~0.14, nn.2-12 are bon-luc-c24-v44-53's
+             # (PENDING; n.2 *firmamentum* para 56). Blocks L 1-7 / R 8-12 (read at 0.6-0.9x for
+             # nn.2-12; the next row re-derives). Gutter 1166 (rows 0.30-0.70).
 }
 
 KNOWN_TOTALS_BY_VOL = {
