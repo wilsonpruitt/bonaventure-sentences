@@ -7011,8 +7011,22 @@ KNOWN_TOTALS_VOL7 = {
     587: 12, # bon-luc-c23-v44-56 owns nn.1-4 (para 72's tail across the top band of both
              # columns: n.1 *iudicii*, n.2 *septimo* 587L; n.3 *misericordiae*, n.4 *ultimo*
              # 587R), above the full-measure CAPITULUM XXIV.; nn.5-12 are bon-luc-c24-v1-12's
-             # (PENDING; the total counted at 0.25x only). Blocks L 1-9 / R (9) 10-12. Gutter 1168
-             # (rows 0.30-0.65, below CAPITULUM XXIV.).
+             # (PENDING cleared by bon-luc-c24-v1-12, the total re-derived on the plate: 12).
+             # Blocks L 1-9 / R (9) 10-12; ours anchor L 5-7 / R 8-12 (nn.8-9 print L, anchor R:
+             # para 2 *paraverant*, *tertio*). n.9 (Vers. 6. et 8. Theophylact. ...) runs over the
+             # gutter L->R. Gutter 1168 (rows 0.30-0.70, below CAPITULUM XXIV.).
+    588: 17, # bon-luc-c24-v1-12 (paras 3 tail-6). Blocks L 1-11 / R (11) 12-17; anchors L 1-8 /
+             # R 9-17 (nn.9-11 print L, anchor R). n.11 (Exod. ... Beda, VI. in Luc.) runs over
+             # the gutter L->R. Gutter 1298.
+    589: 13, # bon-luc-c24-v1-12 (paras 6 tail-10). Blocks L 1-6 / R 7-13 = anchors. No runover.
+             # Gutter 1183.
+    590: 14, # bon-luc-c24-v1-12 (paras 10 tail-14 head). Blocks L 1-8 / R (8) 9-14; anchors L 1-7
+             # / R 8-14 (n.8 prints L, anchors R). n.8 (Beda, VI. in Luc. 24, 10) runs over the
+             # gutter L->R. Gutter 1286.
+    591: 11, # bon-luc-c24-v1-12 owns nn.1-7 (paras 14 tail-16; n.7 *Psalmus* 591R above the italic
+             # t2 Secundo, de apparitione resurgentis); nn.8-11 are bon-luc-c24-v13-32's (PENDING;
+             # n.8 *resurgentis* para 17). Blocks L 1-4 / R 5-11; anchors L 1-6 / R 7-11 (nn.5-6
+             # print R, anchor L). Gutter 1164.
 }
 
 KNOWN_TOTALS_BY_VOL = {

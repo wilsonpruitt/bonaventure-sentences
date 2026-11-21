@@ -1279,6 +1279,15 @@ const WORKS = {
       // multitudo eorum etc.` (no (Vers.) tag). Running head of p. 565: C. XXIII. (already the
       // incoming capitulum, above Cap. XXII's close).
       23: "Capitulum XXIII",
+      // Verified in place by bon-luc-c24-v1-12 (2026-11-21): p. 587, below para 72 of Cap. XXIII
+      // (across the top band of both columns), the full-measure small-cap `CAPITULUM XXIV.`,
+      // unanchored, no subtitle. Below it in 587L the large roman t1 `Pars IV. De resurrectionis
+      // tropaeo agitur quadrupliciter.` (centred, the fourth Pars heading), para 1 `Una autem
+      // Sabbati valde diluculo etc.` (no (Vers.) tag; the Pars divisio), the italic t2 `Primo, de
+      // revelatione resurrectionis tripliciter.`, the un-numbered subdivisio, and the t3 `Occasio
+      // revelationis describitur quoad duo.`, the title_la (ruling 22). Running head of p. 587:
+      // C. XXIV. (already the incoming capitulum, above Cap. XXIII's close).
+      24: "Capitulum XXIV",
     },
   },
 };
