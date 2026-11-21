@@ -6895,6 +6895,30 @@ KNOWN_TOTALS_VOL7 = {
              # bon-luc-c22-v24-38's (the 549R t3 *Tertio, de provida eruditione discipulorum
              # dicuntur duo.* at ~0.53, para 34 below it: n.12 *tertio*, PENDING). Anchors
              # L 1-7 / R 8-12 = blocks. Gutter 1169 (rows 0.10-0.70, band 1138-1200, 63 px).
+             # n.12 PENDING cleared by bon-luc-c22-v24-38 (anchor 549R *tertio* in para 34's
+             # dividing sentence, printed last in the R block).
+    550: 11, # bon-luc-c22-v24-38 (paras 34 tail-37). Anchors L 1-5 / R 6-11; blocks L 1-6 / R 7-11
+             # (n.6, Judith 1 + the interlinear Gloss, anchors R, prints L; no runover).
+             # Gutter 1301 (rows 0.10-0.70, band 1274-1329, 56 px, island 1294-1307).
+    551: 11, # bon-luc-c22-v24-38 (paras 37 tail-40). Anchors L 1-5 / R 6-11; blocks L 1-6 head /
+             # R 6 tail-11 (n.6, Prov. 17 / Eccli. [chapter wanting] + the Gloss, anchors R, prints
+             # L, runs over the gutter). Gutter 1164 (rows 0.10-0.70, band 1134-1195, 62 px).
+    552: 16, # bon-luc-c22-v24-38 (paras 40 tail-43). Anchors L 1-9 / R 10-16; blocks L 1-10 head /
+             # R 10 tail-16 (n.10, the Gloss on Luke 22:31, anchors R, prints L, runs over the
+             # gutter; n.3 set on n.2's last line). Gutter 1286 (rows 0.10-0.70, band 1256-1317).
+    553: 15, # bon-luc-c22-v24-38 (paras 43 tail-47). Anchors L 1-7 / R 8-15; blocks L 1-7 head /
+             # R 7 tail-15 (n.7, Augustine Serm. 137 / 79 app., runs over the gutter).
+             # Gutter 1155 (rows 0.10-0.70, band 1128-1183, 56 px, island 1150-1161).
+    554: 16, # bon-luc-c22-v24-38 (paras 47 tail-48). Anchors L 1-9 / R 10-16; blocks L 1-8 / R 9-16
+             # (n.9, the Gloss on Luke 22:35, anchors L, prints R). n.16 (Ambrose X n.54) breaks
+             # at the foot of the R block and completes at the HEAD of p.555's LEFT block (page
+             # runover). Gutter 1310 (rows 0.10-0.70, band 1283-1338, 56 px, island 1305-1316).
+    555: 12, # bon-luc-c22-v24-38 owns nn.1-8 (paras 49-50; para 50 closes 555R ~0.20); nn.9-12
+             # bon-luc-c22-v39-46's (the 555R t3 *Quarto, de devota supplicatione Christi ad
+             # Deum.* at ~0.22, para 51 below it: n.9 *Deum*, n.10 *Matthaei sexto*, n.11
+             # *Matthaei decimo quarto*, n.12 *Hieronymus*; PENDING). L block opens with p.554
+             # n.16's tail; anchors L 1-7 / R 8-12; blocks L 1-6 head / R 6 tail-12 (n.6 runs over
+             # the gutter; n.7 anchors L, prints R). Gutter 1172 (rows 0.10-0.70, band 1143-1201).
 }
 
 KNOWN_TOTALS_BY_VOL = {

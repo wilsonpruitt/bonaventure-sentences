@@ -43748,6 +43748,123 @@ bon-luc-c22-v14-23	7	apparatus:p549-9	p549-9	scripture	apparatus-explicit	Matth.
 bon-luc-c22-v14-23	7	apparatus:p549-10	p549-10	scripture	apparatus-explicit	Ioan. 13, 24	Ioan 13:24	A	verse			
 bon-luc-c22-v14-23	7	apparatus:p549-11	p549-11	scripture	apparatus-explicit	Ioan. 13, 26	Ioan 13:26	A	verse			
 bon-luc-c22-v14-23	7	apparatus:p549-11	p549-11	crossref	ioan-paragraph	Comment. in Ioan. c. 13. n. 29	bon-ioan-c13-v21-30		chunk			n-29
+bon-luc-c22-v24-38	7	latin_body	p550-2	scripture	body-ordinal	Iacobi quarto	Iac 4:1	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p550-3	scripture	body-ordinal	ad Corinthios tertio	1Cor 3:3	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p550-4	scripture	body-ordinal	ad Corinthios undecimo	1Cor 11:16	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Proverbiorum vigesimo	Prov 20	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p550-5	scripture	body-ordinal	ad Corinthios undecimo	1Cor 11:17	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Ioannis decimo quarto	Ioan 14	C	chapter			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Genesis quadragesimo quinto	Gen 45	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p550-6	scripture	body-ordinal	Iudith primo	Iudith 1:1	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p550-8	scripture	body-ordinal	Ecclesiastici tertio	Eccli 3:20	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Ecclesiastici decimo	Eccli 10	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p550-9	scripture	body-ordinal	Matthaei vigesimo	Matth 20:26	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	anaphor->body-ordinal	ibid	Matth 20:26	B	verse	yes	Matthaei vigesimo	
+bon-luc-c22-v24-38	7	latin_body	p550-10	scripture	body-ordinal	Ecclesiastici trigesimo secundo	Eccli 32:1	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Petri quinto	1Petr 5	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p551-1	scripture	body-ordinal	ad Thessalonicenses secundo	1Thess 2:7	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	ad Corinthios ultimo	2Cor 13	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p551-3	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:4	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p551-5	scripture	body-ordinal	ad Philippenses secundo	Phil 2:5	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p551-6	scripture	body-ordinal	Apocalypsis septimo	Apoc 7:14	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Proverbiorum decimo septimo	Prov 17	C	chapter			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Ecclesiastici sexto	Eccli 6	C	chapter			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	ad Timotheum secundo	2Tim 2	C	chapter			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Apocalypsis primo	Apoc 1	C	chapter			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	ad Philippenses secundo	Phil 2	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p551-9	scripture	body-ordinal	Ioannis duodecimo	Ioan 12:26	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Matthaei decimo nono	Matth 19	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p551-11	scripture	body-ordinal	ad Corinthios sexto	1Cor 6:2	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Iob trigesimo sexto	Iob 36	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p552-1	scripture	body-ordinal	Apocalypsis tertio	Apoc 3:21	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Ioannis duodecimo	Ioan 12	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p552-7	scripture	body-ordinal	Matthaei decimo sexto	Matth 16:17	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p552-8	scripture	body-ordinal	Zachariae tertio	Zach 3:1	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p552-9	scripture	body-ordinal	Iob primo	Iob 1:6	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p552-11	scripture	body-ordinal	Ecclesiastici vigesimo septimo	Eccli 27:5	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Amos ultimo	Amos 9	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p552-13	scripture	body-ordinal	Ioannis decimo septimo	Ioan 17:20	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p552-14	scripture	body-ordinal	ad Romanos decimo quinto	Rom 15:1	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Proverbiorum decimo octavo	Prov 18	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p552-15	scripture	body-ordinal	ad Corinthios decimo quinto	1Cor 15:57	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Petri ultimo	1Petr 5	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p552-16	scripture	body-ordinal	ad Romanos primo	Rom 1:11	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Iob quarto	Iob 4	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p553-3	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:36	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p553-4	scripture	body-ordinal	Marci decimo quarto	Marc 14:29	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Proverbiorum vigesimo octavo	Prov 28	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p553-11	scripture	body-ordinal	Marci decimo quarto	Marc 14:30	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p554-1	scripture	body-ordinal	Ecclesiastici undecimo	Eccli 11:27	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Iob secundo	Iob 2	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p554-2	scripture	body-ordinal	Ecclesiastae octavo	Eccle 8:7	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p554-4	scripture	body-ordinal	Matthaei sexto	Matth 6:25	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p554-5	scripture	body-ordinal	ad Corinthios quarto	2Cor 4:8	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p554-7	scripture	body-ordinal	ad Corinthios primo	1Cor 1:5	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	ad Corinthios sexto	2Cor 6	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p554-12	scripture	body-ordinal	Ecclesiastici decimo septimo	Eccli 17:18	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p554-13	scripture	body-ordinal	Regum decimo septimo	1Reg 17:40	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Canticorum tertio	Cant 3	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p554-15	scripture	body-ordinal	Ieremiae quadragesimo octavo	Ierem 48:10	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	ad Hebraeos quarto	Hebr 4	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p555-1	scripture	body-ordinal	Isaiae quinquagesimo tertio	Isai 53:12	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p555-2	scripture	body-ordinal	Petri quarto	1Petr 4:1	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	ad Ephesios sexto	Eph 6	C	chapter			
+bon-luc-c22-v24-38	7	latin_body	p555-5	scripture	body-ordinal	Canticorum quarto	Cant 4:4	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p555-6	scripture	body-ordinal	Isaiae sexto	Isai 6:6	B	verse			
+bon-luc-c22-v24-38	7	latin_body	p555-7	scripture	body-ordinal	Apocalypsis decimo nono	Apoc 19:15	B	verse			
+bon-luc-c22-v24-38	7	latin_body		scripture	body-ordinal	Isaiae secundo	Isai 2	C	chapter			
+bon-luc-c22-v24-38	7	apparatus:p550-2	p550-2	scripture	apparatus-explicit	Luc. 13, 24	Luc 13:24	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p550-2	p550-2	crossref	page	supra pag. 243, nota 12	bon-luc-c9-v46-56		chunk			fn-p243-12
+bon-luc-c22-v24-38	7	apparatus:p550-3	p550-3	crossref	page	supra pag. 85, nota 4	bon-luc-c3-v23-38		chunk			fn-p85-4
+bon-luc-c22-v24-38	7	apparatus:p550-4	p550-4	scripture	apparatus-explicit	Prov. 20, 3	Prov 20:3	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p550-5	p550-5	scripture	apparatus-explicit	Ioan. 14, 27	Ioan 14:27	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p550-5	p550-5	scripture	apparatus-explicit	Gen. 45, 24	Gen 45:24	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p550-7	p550-7	scripture	apparatus-explicit	Psalm. 48, 12	Ps 48:12	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p550-9	p550-9	scripture	apparatus-explicit	Luc. 14, 10	Luc 14:10	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p550-10	p550-10	scripture	apparatus-explicit	I. Petr. 5, 3	1Petr 5:3	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-1	p551-1	scripture	apparatus-explicit	II. Cor. 13, 2	2Cor 13:2	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-6	p551-6	scripture	apparatus-explicit	Prov. 17, 17	Prov 17:17	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-6	p551-6	scripture	apparatus-explicit	Phil. 2, 9	Phil 2:9	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-7	p551-7	scripture	apparatus-explicit	II. Tim. 2, 11	2Tim 2:11	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-7	p551-7	scripture	apparatus-explicit	Apoc. 1, 9	Apoc 1:9	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-8	p551-8	scripture	apparatus-explicit	Phil. 2, 8	Phil 2:8	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-9	p551-9	crossref	page	supra pag. 371, nota 10	bon-luc-c14-v16-24		chunk			fn-p371-10
+bon-luc-c22-v24-38	7	apparatus:p551-10	p551-10	scripture	apparatus-explicit	Matth. 19, 28	Matth 19:28	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p551-11	p551-11	scripture	apparatus-explicit	Iob 36, 17	Iob 36:17	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p552-1	p552-1	scripture	apparatus-explicit	Ioan. 12, 26	Ioan 12:26	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p552-2	p552-2	crossref	page	supra pag. 550, nota 1	bon-luc-c22-v24-38		chunk			fn-p550-1
+bon-luc-c22-v24-38	7	apparatus:p552-4	p552-4	crossref	page	supra pag. 95	bon-luc-c4-v1-13+bon-luc-c4-v14-22		page-multi			
+bon-luc-c22-v24-38	7	apparatus:p552-11	p552-11	scripture	apparatus-explicit	Amos 9, 9	Amos 9:9	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p552-14	p552-14	scripture	apparatus-explicit	Prov. 18, 19	Prov 18:19	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p552-15	p552-15	scripture	apparatus-explicit	I. Petr. 5, 10	1Petr 5:10	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p552-16	p552-16	scripture	apparatus-explicit	Iob 4, 4	Iob 4:4	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p553-2	p553-2	scripture	apparatus-explicit	Marc. 14, 29	Marc 14:29	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p553-2	p553-2	scripture	apparatus-explicit	Sap. 9, 15	Sap 9:15	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p553-6	p553-6	crossref	relative-bare	ibid.			unresolvable			
+bon-luc-c22-v24-38	7	apparatus:p553-7	p553-7	crossref	ioan-paragraph	Comment. in Ioan. c. 18. n. 46.	bon-ioan-c18-v24-27		chunk			n-46
+bon-luc-c22-v24-38	7	apparatus:p553-8	p553-8	scripture	apparatus-explicit	Ioan. 2, 25	Ioan 2:25	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p553-9	p553-9	scripture	apparatus-explicit	Psalm. 102, 13	Ps 102:13	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p553-9	p553-9	scripture	apparatus-explicit	Prov. 28, 26	Prov 28:26	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p553-10	p553-10	crossref	logical	II. Sent. d. 4. a. 2. q. 2.	bon-sent-II-d4-a2-q2		chunk			
+bon-luc-c22-v24-38	7	apparatus:p553-10	p553-10	crossref	logical	I. Sent. d. 40. dub. 6.	bon-sent-I-d40-dubia		chunk			dub-6
+bon-luc-c22-v24-38	7	apparatus:p553-13	p553-13	crossref	ioan-paragraph	Comment. in Ioan. c. 18. n. 50.	bon-ioan-c18-v24-27		chunk			n-50
+bon-luc-c22-v24-38	7	apparatus:p553-15	p553-15	crossref	page	tom. III. pag. 728	bon-sent-III-d33-dubia		chunk			
+bon-luc-c22-v24-38	7	apparatus:p554-1	p554-1	scripture	apparatus-explicit	Iob 2, 10	Iob 2:10	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p554-3	p554-3	crossref	page	tom. V. pag. 131, nota 5	bon-qpe-q2-a1		chunk			fn-p131-5
+bon-luc-c22-v24-38	7	apparatus:p554-6	p554-6	scripture	apparatus-explicit	Psalm. 33, 10	Ps 33:10	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p554-7	p554-7	scripture	apparatus-explicit	II. Cor. 6, 10	2Cor 6:10	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p554-9	p554-9	crossref	page	tom. V. pag. 131, nota 5	bon-qpe-q2-a1		chunk			fn-p131-5
+bon-luc-c22-v24-38	7	apparatus:p554-12	p554-12	crossref	page	supra pag. 140, nota 6	bon-luc-c6-v1-11		chunk			fn-p140-6
+bon-luc-c22-v24-38	7	apparatus:p554-14	p554-14	scripture	apparatus-explicit	Ps. 44, 4	Ps 44:4	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p554-14	p554-14	scripture	apparatus-explicit	Cant. 3, 8	Cant 3:8	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p554-15	p554-15	scripture	apparatus-explicit	Hebr. 4, 12	Hebr 4:12	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p554-15	p554-15	scripture	apparatus-explicit	Ioel 3, 10	Ioel 3:10	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p555-2	p555-2	scripture	apparatus-explicit	Eph. 6, 13	Eph 6:13	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p555-3	p555-3	scripture	apparatus-explicit	Luc. 18, 31	Luc 18:31	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p555-4	p555-4	scripture	apparatus-explicit	Matth. 26, 47	Matth 26:47	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p555-7	p555-7	crossref	relative-bare	ibid. 1, 16			unresolvable			
+bon-luc-c22-v24-38	7	apparatus:p555-7	p555-7	scripture	apparatus-explicit	Isai. 2, 4	Isai 2:4	A	verse			
+bon-luc-c22-v24-38	7	apparatus:p555-8	p555-8	crossref	page	tom. VI. pag. 481	bon-ioan-c18-v13-23+bon-ioan-c18-v4-12		page-multi			
 bon-luc-c3-v1-9	7	latin_body		scripture	body-ordinal	Ioannis primo	Ioan 1	C	chapter			
 bon-luc-c3-v1-9	7	latin_body	p70-2	scripture	body-ordinal	Danielis secundo	Dan 2:42	B	verse			
 bon-luc-c3-v1-9	7	latin_body		scripture	anaphor->body-ordinal	ibid	Dan 2:42	B	verse	yes	Danielis secundo	
