@@ -6949,8 +6949,20 @@ KNOWN_TOTALS_VOL7 = {
              # *quinquagesimo tertio*, n.12 *secundi Regum sexto* in its text); nn.13-14 are
              # bon-luc-c23-v1-12's (CAPITULUM XXIII full measure ~0.585; t3 *De accusatione Christi
              # dicuntur duo.* 565L; para 1: n.13 *ter-|tio* 565R *Cfr. supra c. 22. n. 59.*, n.14
-             # *Galilaeae* 565R *Vide supra c. 17, 11 ...*; PENDING). Blocks L 1-9 / R 10-14.
-             # Gutter 1183 (rows 0.10-0.50).
+             # *Galilaeae* 565R *Vide supra c. 17, 11 ...*; re-derived on the plate at
+             # bon-luc-c23-v1-12, PENDING cleared). Blocks L 1-9 / R 10-14.
+             # Gutter 1183 (rows 0.10-0.50); 1186 below CAPITULUM XXIII (rows 0.62-0.80).
+    566: 14, # bon-luc-c23-v1-12 (paras 1 tail-5 head). n.7 (Card. Hugo ... Luc. 20, 25) runs over
+             # the gutter L->R. Blocks L 1-7 / R 7-14. Gutter 1283.
+    567: 16, # bon-luc-c23-v1-12 (paras 5 tail-9; para 8 the divisio coram Herode, no heading).
+             # No runover. Blocks L 1-9 / R 10-16. Gutter 1175.
+    568: 16, # bon-luc-c23-v1-12 (paras 9 tail-12). No runover (n.2 set on n.1's last line).
+             # Blocks L 1-7 / R 8-16. Gutter 1275.
+    569: 13, # bon-luc-c23-v1-12 owns nn.1-9 (paras 12 tail-15; para 15 closes 569R ~0.27 above
+             # the t3 *De Christi condemnatione dicuntur duo.*); nn.10-13 are bon-luc-c23-v13-31's
+             # (para 16: n.10 *quarto*, n.11 *ibi* Vers. 26, n.12 *distortam* Vat. voluntatis
+             # propriae, n.13 *plebis*; PENDING). Blocks L 1-6 / R 7-13. Gutter 1154 (rows
+             # 0.08-0.26, above the t3).
 }
 
 KNOWN_TOTALS_BY_VOL = {

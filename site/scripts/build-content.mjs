@@ -1270,6 +1270,15 @@ const WORKS = {
       // dicuntur quatuor.` (the title_la, ruling 22), un-numbered text, para 2. Running head
       // of p. 540: C. XXII.
       22: "Capitulum XXII",
+      // `CAPITULUM XXIII.` read in place on p. 565 at bon-luc-c23-v1-12: full-measure
+      // letter-spaced small capitals, WITH its period, at ~0.585 of the leaf, below Cap.
+      // XXII's last para 84 (...perdidit prolem et hereditatem.), which closes 565R ~0.57;
+      // no subtitle, unanchored (p. 565's nn. 13-14 anchor in para 1's body, *ter-|tio* and
+      // *Gali-|laeae*, 565R). Below it in 565L ONE t3 (centred, unanchored): `De accusatione
+      // Christi dicuntur duo.`, the title_la (ruling 22), over para 1 `Et surgens omnis
+      // multitudo eorum etc.` (no (Vers.) tag). Running head of p. 565: C. XXIII. (already the
+      // incoming capitulum, above Cap. XXII's close).
+      23: "Capitulum XXIII",
     },
   },
 };
