@@ -6857,10 +6857,28 @@ KNOWN_TOTALS_VOL7 = {
              # head / R 10 tail-15 (n.10 Theophylact runs over the gutter, *Opor-* | *tet*;
              # nn.9-10 anchor R, print L). Gutter 1150 (rows 0.30-0.60: band 1119-1181, 63 px).
     540: 10, # THE p.540 GATE (Pars II closes). n.1 bon-luc-c21-v28-38's (para 60 tail,
-             # *accelerare*, 540L top band, para 60 ends ~0.13). nn.2-10 PENDING for Cap. XXII
-             # (Pars III; anchors read at overview: n.2 *hostia*, n.3 *capitulo*, n.4 *ibi*,
-             # n.5 *improbitatem*, n.6 *est*, n.7 *sexto*, n.8 *duodecimo*, n.9 *septimo*,
-             # n.10 *octavo*; n.6 runs over the gutter). Top-band gutter 1275 (rows 0.075-0.135).
+             # *accelerare*, 540L top band, para 60 ends ~0.13). nn.2-10 bon-luc-c22-v1-13's
+             # (PENDING cleared; anchors re-derived on crops: L 2 *hostia*, 3 *capitulo*, 4 *ibi*,
+             # 5 *improbitatem* / R 6 *est* (*transitus est*), 7 *sexto*, 8 *duodecimo*,
+             # 9 *septimo*, 10 *octavo*). Blocks L 1-6 head / R 6 tail-10 (n.6 Bede anchors R,
+             # prints L, runs over the gutter). Gutter below CAPITULUM XXII. 1283 (rows 0.25-0.75:
+             # band 1256-1310, 55 px, inked-rule island 1277-1288); top band 1275.
+    541: 14, # bon-luc-c22-v1-13 (paras 3 tail-6). Anchors L 1-8 / R 9-14 = blocks. n.14 (Gen.
+             # 37:28, Sixtine corrections / Bede / Ambrose) runs over the PAGE: it breaks at the
+             # foot of the right block (*invenimus emptum*) and completes at the head of p.542's
+             # LEFT block (*Ioseph, quia non omnibus ...*). Gutter 1173 (rows 0.10-0.70, 60 px).
+    542: 14, # bon-luc-c22-v1-13 (paras 6 tail-10; the 542L t3 above para 8). p.542's left block
+             # OPENS with p.541 n.14's tail; then nn.1-6. Anchors L 1-6 / R 7-14 = blocks. No
+             # gutter runover. Gutter 1299 (rows 0.10-0.70, band 1269-1330, 62 px).
+    543: 14, # bon-luc-c22-v1-13 (paras 10 tail-15). Anchors L 1-8 / R 9-14; blocks L 1-9 head /
+             # R 9 tail-14 (n.9 anchors R, prints L, runs over the gutter: *Inferius pro Requirit
+             # autem secretum ...*). Gutter 1160 upper (rows 0.10-0.40) / 1149 lower (0.40-0.70):
+             # a 11 px walk, read with overlapping column crops.
+    544: 17, # bon-luc-c22-v1-13 owns nn.1-14 (paras 15 tail-18; para 18 closes 544R ~0.47);
+             # nn.15-17 bon-luc-c22-v14-23's (para 19 *Et cum facta esset hora* at 544R ~0.48, no
+             # heading: n.15 *altaris*, n.16 *ibi* (*Et accepto pane*), n.17 *figurativi*).
+             # Anchors L 1-8 / R 9-17; blocks L 1-8 head / R 8 tail-17 (n.8 runs over the gutter).
+             # Gutter 1279 (rows 0.10-0.40, band 1248-1310, 63 px).
 }
 
 KNOWN_TOTALS_BY_VOL = {

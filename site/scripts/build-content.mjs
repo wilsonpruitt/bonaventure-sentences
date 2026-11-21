@@ -1260,6 +1260,16 @@ const WORKS = {
       // eligentiam meliorum per exemplum viduae.`, the title_la (ruling 22), over para 1
       // `Respiciens autem vidit etc.` Running head of p. 520: C. XXI.
       21: "Capitulum XXI",
+      // `CAPITULUM XXII.` read in place on p. 540 at bon-luc-c22-v1-13: full-measure
+      // letter-spaced small capitals, WITH its period, at ~0.155 of the leaf, below Cap. XXI's
+      // last para 60 (...hauriet salutem a Domino ».), which runs across the top band of both
+      // columns; no subtitle, unanchored (p. 540's nn. 2-10 anchor in para 1's body and after).
+      // Below it in 540L the stack: the t1 `Pars III. De passionis medicamento agitur
+      // dupliciter.` (large roman, centred), para 1, the italic t2 `Primo, de passione quoad
+      // quatuor antecedentia.`, un-numbered text, the t3 `Primo, de machinatione proditoris
+      // dicuntur quatuor.` (the title_la, ruling 22), un-numbered text, para 2. Running head
+      // of p. 540: C. XXII.
+      22: "Capitulum XXII",
     },
   },
 };
