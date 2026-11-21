@@ -1058,3 +1058,288 @@ touches no title. No other Luke entry falls in pp. 472–540 (the list jumps fro
 - **Footer registers** were not counted (the builders count them; ruling 15). The shared-leaf anchor splits above are
   anchors read on crops, not register counts.
 - **Gutters** were taken from a minimum-ink screen for cropping only; no gutter here is a measurement for a builder.
+
+# Stage 7 notes (Cap. XXII – Cap. XXIV, pp. 540–604; 2026-11-21, Opus)
+
+13 rows appended to `lucam-chunk-manifest.tsv` (XXII 5 · XXIII 4 · XXIV 4), drawn after the p. 540 gate and before any
+chunk of the last interval (ruling 2), on Wilson's go of 2026-11-21. Labels as in stages 1–6: **MEASURED** (read on a
+300 dpi plate crop this session) or **PREDICTION** (text layer only). No chunk was built; no existing row was touched.
+**This is the last manifest stage of the *Lucam*: the rows run to the work close at p. 604 (ruling 14's last gate).**
+
+## Plates read (MEASURED)
+
+Plates pp. 542–607 extracted at 300 dpi (`raw/vision/vol7/p-542 … p-607.png`, 2476 × 3921; pp. 540–541 were on disk
+from stage 6). Three screens found the headings, and every hit was read on a crop:
+
+- a **vertical-gap screen** (stage 6's script, re-run over pp. 540–605): each column's inner 76 % profiled for blank
+  bands ≥ 38 px, then re-run at ≥ 26 px with the band under the running head admitted (a heading at a column head
+  would show as a second gap there; none did). Body gaps stood at 540, 542L, 549R, 555R, 558R, 559L, 561L, 563L,
+  565, 569R ×2, 572L, 575L, 581L, 587, 589L, 590L, 591R ×2, 593L, 596L, 598L, 602L: **every one a heading or a
+  capitulum.** The rest were not headings: 547R (a paragraph gap above ¶ 28), 560R (above ¶ 66), 562R (the hymn
+  couplet *Gallus iacentes arguit, / Et somnolentos increpat;*), 584R (the couplet *Ara crucis, tumulique calix…*),
+  598R (above ¶ 45), and 557R / 573L / 578L / 596R (the footer zone, where the screen did not resolve the rule pair).
+- a **divisio sweep**: every paragraph that opens on a lemma + *Post… / Postquam…* and every member a divisio names
+  with *ibi:*, read on the plate wherever one is a boundary or a candidate joint;
+- the **text layer** (`pdftotext -bbox-layout`, pdf pp. 566–633) for paragraph positions only. It found **no**
+  heading usefully: the small-type filter returns noise, and ⚠ **the height trap recurs on p. 600** (every body line
+  there reports h ≈ 10, against 11 elsewhere; the plate shows ordinary body type, c. 24 ¶¶ 52–55). It misreads
+  `CAPITULUM XXII.` as `Capitulu»! XXII.` and several paragraph numbers (below).
+
+Full-width crops: pp. **540**, **565**, **587**, **604**, **605**, **607**. Boundary and heading crops: **540L**,
+**540R**, **542L**, **544R**, **547R**, **549R** ×2, **555R**, **558R**, **559L**, **560R**, **561L**, **561R**, **562R**,
+**563L**, **566L**, **569R**, **572L**, **575L**, **579L**, **581L**, **583L**, **584L**, **584R**, **586R**, **589L**,
+**590L**, **591R**, **593L**, **594R**, **596L**, **598L**, **598R**, **600R**, **601L**, **602L**, **604** (lower leaf).
+Every row's opening, ending and `title_la` was read on one of these.
+
+## Headings found in pp. 540–604 (MEASURED; wording from the plate)
+
+Typography: t1 large roman, centred · t2 italic · t3 roman semi-bold, a little larger than body (549R and 555R ink
+heavier than 542L, same face and size) · t4 small bold.
+
+| Page | Tier (typography) | Wording | Row |
+|---|---|---|---|
+| 540 | capitulum | CAPITULUM XXII. | c22-v1-13 |
+| 540L | t1 | Pars III. De passionis medicamento agitur dupliciter. | c22-v1-13 |
+| 540L | t2 (italic) | Primo, de passione quoad quatuor antecedentia. | c22-v1-13 |
+| 540L | t3 | Primo, de machinatione proditoris dicuntur quatuor. | c22-v1-13 |
+| 542L | t3 | Secundo, de dispensativa institutione Sacramenti altaris dicuntur duo. | c22-v1-13 (interior) |
+| 549R | t3 | Tertio, de provida eruditione discipulorum dicuntur duo. | c22-v24-38 |
+| 555R | t3 | Quarto, de devota supplicatione Christi ad Deum. | c22-v39-46 |
+| 558R | t2 (italic) | Secundo, de passione quoad sex concomitantia. | c22-v47-71 |
+| 559L | t4 | De modo comprehensionis quatuor. | c22-v47-71 |
+| 561L | t4 | Secundo, de negatione Petri tanguntur quatuor. | c22-v47-71 (interior) |
+| 563L | t3 | De illusione Christi dicuntur duo. | c22-v47-71 (interior) |
+| 565 | capitulum | CAPITULUM XXIII. | c23-v1-12 |
+| 565L | t3 | De accusatione Christi dicuntur duo. | c23-v1-12 |
+| 569R | t3 | De Christi condemnatione dicuntur duo. | c23-v13-31 |
+| 569R | t4 | Condemnatio Christi ad crucem describitur quoad quatuor. | c23-v13-31 |
+| 572L | t4 | Deductio Christi ad crucifigendum describitur quoad quatuor. | c23-v13-31 (interior) |
+| 575L | t3 | De crucifixione Christi dicuntur duo. | c23-v32-43 |
+| 581L | t3 | De Christi morte et tumulatione dicuntur duo. | c23-v44-56 |
+| 587 | capitulum | CAPITULUM XXIV. | c24-v1-12 |
+| 587L | t1 | Pars IV. De resurrectionis tropaeo agitur quadrupliciter. | c24-v1-12 |
+| 587L | t2 (italic) | Primo, de revelatione resurrectionis tripliciter. | c24-v1-12 |
+| 587L | t3 | Occasio revelationis describitur quoad duo. | c24-v1-12 |
+| 589L | t3 | Certitudo revelationis colligitur ex duobus. | c24-v1-12 (interior) |
+| 590L | t3 | Manifestatio resurrectionis describitur dupliciter. | c24-v1-12 (interior) |
+| 591R | t2 (italic) | Secundo, de apparitione resurgentis agitur tripliciter. | c24-v13-32 |
+| 591R | t3 | Associatio in itinere describitur quoad tria. | c24-v13-32 |
+| 593L | t3 | Associatio in collocutione describitur quoad quatuor. | c24-v13-32 (interior) |
+| 596L | t3 | Associatio in comestione describitur per tria. | c24-v13-32 (interior) |
+| 598L | t2 (italic) | Tertio, de certitudine apparitionis. | c24-v33-43 |
+| 602L | t2 (italic) | Quarto, de divulgatione iam cognitae veritatis. | c24-v44-53 (interior) |
+
+Every heading in a row's span is in that row's `headings` cell, interior ones and stacked pairs included (ruling 100's
+lesson). **The heading density changes at p. 540:** Pars III and Pars IV are ruled by headings every ~1–6 pp (27
+headings under three capitula in ~64 pp, against 16 under three in stage 6's ~68), so **no heading gap in this stage exceeds ~8 pp** and ruling 1b's
+divisio cut is needed only once (decision 1) and as a size cut once (decision 3).
+
+⚠ **Typography and logical rank part company again.** (1) The 558R t2 *Secundo, de passione quoad sex concomitantia*
+governs across `CAPITULUM XXIII.`: ¶ 59 names all six concomitantia, and four of them (accusatio, condemnatio,
+crucifixio, mors et tumulatio) are Cap. XXIII's four t3s; ruling 1a keeps the capitulum a hard boundary, as at 518L.
+(2) Inside the comprehensio member the two parts are t4s (559L, 561L) while the illusio member, their t3-rank sibling's
+partner, is a t3 (563L): the comprehensio itself has no heading of its own (¶ 59's text carries it). (3) In Cap.
+XXIV the third-rank members are t3s throughout (no t4 stands in pp. 587–604), where Cap. XXIII sets its third rank as
+t4 (569R, 572L). The manifest records the typography.
+
+Marginalia that look like headings and are not: 566L *Accusatio coram Pilato describitur per quatuor.*;
+598L *Primo, de apparitionum pluralitate tanguntur duo.*; 601L *Apparitionis infallibilitas dupliciter confirmatur.*
+(marginalia, in the margin, small type; the Marginalia convention applies).
+
+## Last paragraph per capitulum (MEASURED)
+
+**XXII = 84** (565L, Vers. 71., *Quarto quantum ad malignitatem in sententiando*, running into 565R to *…perdidit
+prolem et hereditatem.* at ~0.57; the setup table's 84 is right). **XXIII = 72** (586R, un-versed, *Moraliter per
+istas tres mulieres secundum Gregorium*, v. 56 continued; it runs across the top band of both columns of p. 587 to
+*…sed tertiae mulieris sunt optima.*; the setup table's **~71–72** resolves to 72; ¶ 71 is Vers. 56). **XXIV = 66**
+(604L, Vers. 53., ending 604R ~0.39; the setup table's 66 is right). Each capitulum's first and last pages are as the
+setup table predicts (540–565, 565–587, 587–604). **None overran.**
+
+## The work close (MEASURED)
+
+Ruling 14's last gate, **work close p. 604**. On the plate: ¶ 66 (Vers. 53., marginale *Ipsorum actus spirituales*)
+runs from 604L to 604R and ends at **~0.39 of the leaf** with the doxology *…Ad quem nos perducat Iesus Christus,
+Filius Dei, per intercessionem dulcissimae Matris suae et beatissimi Lucae Evangelistae; qui cum Patre et Spiritu
+sancto vivit et regnat Deus in saecula saeculorum. Amen.* Marginalia on the leaf: *Finis Evangelii in ascensione.*
+(604L), *Item, in templo.* and *Item, in Dei laude.* (604R). **There is no `EXPLICIT` colophon** and no closing
+display line: the body stops, the footer rule follows, the register (**seven notes**: nn. 1–3 left, 4–7 right; n. 2
+records *Codd. omittunt Amen*) ends at ~0.55, a short plain rule stands at ~0.71, and the rest of the leaf is blank
+(last ink row ~0.98 is the scan edge). Running head *COMMENT. IN EVANGELIUM LUCAE C. XXIV.*
+
+**What stands between Luke's end and the Appendix:**
+
+- **p. 605 = the Appendix half-title**, centred, four lines: `APPENDIX` / `DUORUM OPUSCULORUM SALTEM DUBIORUM` /
+  `QUAE SUNT` / `EXPOSITIO THRENORUM ET ORATIONIS DOMINICAE`. Nothing else on the leaf.
+- **p. 606 = blank** (0.0004 % dark pixels over the inner 80 % of the leaf, MEASURED).
+- **p. 607 = the *Expositio Threnorum* opens**: display line `EXPOSITIO THRENORUM IEREMIAE PROPHETAE.`, then
+  `PROOEMIUM.`, then ¶ 1 *Tempus plangendi et tempus saltandi*¹ (two columns, marginale *Operis causa triplex.*).
+
+So **Luke ends on p. 604, and pp. 605–606 are the Appendix's own front (half-title + blank verso); no Luke matter
+stands after p. 604.** The setup table's row 2 (half-title p. 605, blank p. 606, body from p. 607) is confirmed.
+The last row, `bon-luc-c24-v44-53`, ends at the work close and owns p. 604 nn. 1–7.
+
+## The p. 540 opening (MEASURED; as the stage-6 notes and the resume describe)
+
+¶ 60 closes c. 21 at ~0.13 of p. 540; `CAPITULUM XXII.` full measure at ~0.155; on 540L the t1 *Pars III. De
+passionis medicamento agitur dupliciter.*, ¶ 1 *Appropinquabat autem dies festus azymorum etc.* (divisio:
+antecedentia / concomitantia, ibi *Adhuc eo loquente, ecce turba*, infra eodem capitulo³), the italic t2 *Primo, de
+passione quoad quatuor antecedentia.*, un-numbered text (*Antecedentia autem ad passionem fuerunt quatuor…*: perversa
+machinatio proditoris, de qua primo / dispensativa institutio Sacramenti altaris, ibi⁴ *Venit autem dies azymorum* /
+provida eruditio discipulorum, ibi *Facta est autem et contentio inter eos* / devota supplicatio precis ad Deum, ibi
+*Et egressus, ibat secundum consuetudinem in montem Olivarum*), the t3 *Primo, de machinatione proditoris dicuntur
+quatuor.*, un-numbered text (*Describitur autem machinatio proditoris secundum quadruplicem comparationem…*), ¶ 2
+*(Vers. 1.)* at the foot of 540L; ¶ 3 *(Vers. 2.)* on 540R. Exactly as stage 6 recorded it. `c22-v1-13` opens at the
+capitulum and its `title_la` is the t3 (ruling 22; stage 6's prediction holds). **p. 540 nn. 2–10 are this row's,
+every anchor re-derived on a crop:** *hostia*² (540L ¶ 1) · *capitulo*³ · *ibi*⁴ · *improbitatem*⁵ (540L) · *transitus
+est*⁶ (540R) · *sexto*⁷ · *duodecimo*⁸ · *septimo*⁹ · *octavo*¹⁰ (540R, ¶ 3). The register was not counted.
+Marginalia *Temporis opportunitas.* (540L) and *Iudaicae machinationis fraus.* (540R) are this row's.
+
+## Shared capitulum leaves (anchors read; registers not counted)
+
+- **p. 540:** n. 1 `c21-v28-38`'s (stage 6); nn. 2–10 `c22-v1-13`'s (above).
+- **p. 565:** the upper leaf is c. 22 ¶¶ 83–84, carrying anchors through *tertio*¹¹ and *sexto*¹² (565R); n. 13
+  (*hic ter-|tio*¹³, 565R) and n. 14 (*Galilaeae*¹⁴) are c. 23 ¶ 1's. `c22-v47-71` owns p. 565 nn. 1–12 (PREDICTION
+  from the anchors seen: nn. 6, 11, 12 read; the lower numbers not each located), `c23-v1-12` from n. 13.
+- **p. 587:** the top band (c. 23 ¶ 72) carries nn. 1–4 (*iudicii*¹, *septimo*² 587L; *misericordiae*³, *ultimo*⁴
+  587R); n. 5 (*quarto*⁵, c. 24 ¶ 1) on are c. 24's (*ibi*⁶, *ibi*⁷, *paraverant*⁸ read). `c23-v44-56` owns p. 587
+  nn. 1–4, `c24-v1-12` from n. 5.
+- **p. 604:** all seven notes are `c24-v44-53`'s (the work's last page; no later unit on the leaf).
+
+## Corrections to the setup table and the record (MEASURED)
+
+- **Cap. XXIII last ¶ = 72** (the table's ~71–72). Cap. XXII's 84 and Cap. XXIV's 66 are right; all three page spans
+  are right.
+- **The work close is fixed positively:** p. 604 ¶ 66 → no colophon → p. 605 Appendix half-title → p. 606 blank →
+  p. 607 *Expositio Threnorum*. The setup table's "p. 604 is a short last page" is confirmed (body ~0.39 of the leaf).
+- **`Pars IV.` is a t1 heading on 587L, BELOW `CAPITULUM XXIV.`** (the p. 88 / p. 540 shape), so Pars IV belongs to
+  c. 24's first row. The Tabula puts Pars IV at c. 24 with no verse; on the plate it stands above ¶ 1.
+- **No capitulum in this stage is bare** (ruling 40 does not arise): each `CAPITULUM` heading has headings under it.
+- The Tabula's references for this stretch all check out on the body: *institutio Sacramenti altaris (c. 22, 7)* =
+  ¶ 8 (Vers. 7 under the lemma); *eruditio discipulorum (c. 22, 24)* = ¶ 34; *devota supplicatio (c. 22, 39)* = ¶ 51;
+  *sex concomitantia (c. 22, 47)* = ¶ 59; *apparitio duorum discipulorum (c. 24, 13)* = ¶ 17; *certitudo (c. 24,
+  33)* = ¶ 42; *divulgatio (c. 24, 48)* = ¶ 60.
+- **No existing row was found wrong.** `c21-v28-38`'s end (¶ 60 / `CAPITULUM XXII.` at ~0.13 / ~0.155) is as recorded.
+- p. 538 n. 10's *infra c. 22. n. 2. et 10* (carried from the p. 540 gate): c. 22 ¶ 2 (Vers. 1., the *tempus
+  opportunum*) and ¶ 10 (*Et ideo de azymo confecit*, 542R) both exist and fall in `c22-v1-13`. Whether the note's
+  matter is what those paragraphs say is the builder's check, not done here.
+
+## `low` rows (5, three decisions), with the alternatives
+
+Joint positions are page-equivalents (column fractions from text-layer paragraph positions and plate-read heading
+positions against the plate-measured column foot of each leaf; PREDICTION within ±0.1 pp). p. 604 counts ~0.56 (its
+body is ~0.39 of a leaf whose ordinary measure ends ~0.64). One method note: **this stage cuts only at headings and at
+lemma + *Post…* divisio paragraphs**, as every earlier stage did. The member paragraphs of an un-numbered subdivisio
+(*Secundo quantum ad…*) were looked at as joints and are listed as alternatives where they would serve, but no row
+opens on one: the manifest has no such row yet, and the title convention (lemma + dividing words) does not fit them.
+
+1. **Cap. XXII: `bon-luc-c22-v1-13`, `-v14-23` (¶¶ 1–18 / 19–33).**
+   - **The problem:** the machinatio section (`CAPITULUM XXII.` 540.12 → 542L t3 542.28, ~2.2) is under the 2.7 test,
+     and the institutio section (542.28 → 549R t3 549.90, ~7.6) is over 6; together ~9.8, over cap 8. The 542L t3 to
+     the 549R t3 is ~7.6 pp, just under ruling 1b's "~8 pp", so a divisio cut inside it is at the edge of the rule.
+     Joints: ¶ 8 542.28 (the t3) · ¶ 19 544.84 · ¶ 25 ~545.9.
+   - **Chosen:** ¶ 1–18 | ¶ 19–33 (4.7 + 5.1): machinatio joined across the 542L t3 to the praeparatio member (¶ 8–18,
+     ~2.6), cut at ¶ 19 (*Et cum facta esset hora etc. Post descriptam praeparationem…*), ¶ 8's own second member (the
+     `c20-v1-9` shape).
+   - **Alternatives:** (a) ¶ 1–7 | ¶ 8–33 (2.2 + 7.6): the two headings exactly, the first under the 2.7 test, the
+     second over 6 within cap 8; (b) ¶ 1–7 | ¶ 8–18 | ¶ 19–33 (2.2 / 2.6 / 5.1): headings and members exactly, two
+     pieces under the test.
+2. **Cap. XXII: `bon-luc-c22-v47-71` (¶¶ 59–84), one row.**
+   - **The problem:** from the 558R t2 to `CAPITULUM XXIII.` stand three sections: modus comprehensionis (t2 + 559L t4,
+     558.79 → 561.26, ~2.5), negatio Petri (561L t4 → 563.25, ~2.0), illusio (563L t3 → 565.87, ~2.6). None reaches
+     2.7 alone, and the capitulum stops the illusio joining its own siblings in c. 23 (the `c20-v41-47` situation).
+   - **Chosen:** kept whole, ~7.1 (over 6, under cap 8; ruling 1c), because each heading cut leaves a piece under the
+     test (¶ 67: 2.5 + 4.6; ¶ 75: 4.5 + 2.6) and no lemma + *Post…* paragraph stands between the headings except ¶ 67
+     itself.
+   - **Alternatives:** (a) ¶ 59–74 | ¶ 75–84 (4.5 + 2.6): the 563L t3, Bonaventure's two concomitantia exactly, the
+     second under the test by less than the estimate's error; (b) ¶ 59–68 | ¶ 69–84 (3.0 + 4.1), cut at ¶ 69 *(Vers.
+     56. 57.) Secundo quantum ad fragilitatem Petri in negando* (the negatio's second member; no split verse), a
+     member-paragraph cut (above); (c) ¶ 72 instead (3.7 + 3.4) splits Vers. 60 (¶ 71 is Vers. 59. 60., ¶ 72 Vers.
+     60. 61.): no.
+3. **Cap. XXIV: `bon-luc-c24-v33-43`, `-v44-53` (¶¶ 42–55 / 56–66).**
+   - **The problem:** the certitudo section (598L t2 598.13 → 602L t2 602.25, ~4.1) and the divulgatio section (602.25
+     → 604.56, ~2.3, the work's last) stand between two t2s and the work's end. The divulgatio cannot stand alone;
+     joined, ¶ 42–66 is ~6.4, over 6. Joints: ¶ 49 599.57 · ¶ 56 601.06 · ¶ 60 602.25.
+   - **Chosen:** ¶ 42–55 | ¶ 56–66 (2.9 + 3.5): cut at ¶ 56 (*Et dixit ad eos: Haec sunt verba etc. Post descriptam
+     apparitionum pluralitatem…*), ¶ 42's own third member, the second piece joined across the 602L t2 to the divulgatio
+     (the size rule as at `c21-v25-27` / `-v28-38`, and the across-a-heading join of `c20-v41-47`).
+   - **Alternatives:** (a) ¶ 42–59 | ¶ 60–66 (4.1 + 2.3): the two t2s exactly (the Tabula's certitudo / divulgatio),
+     the second under the test; (b) ¶ 42–66 kept whole (~6.4).
+
+Each row's builder applies ruling 39's procedure (reads its boundary plates; promotes its own row's `confidence` or
+STOPS and reports). In decision 1 the two rows move together; decision 2 is one row, fixed by two headings (558R t2,
+`CAPITULUM XXIII.`), which alternatives (a) and (b) would split in two; in decision 3 the two rows move together.
+
+## Rule applications that needed a choice (not `low`)
+
+- **Kept together, sibling sections (ruling 1c):**
+  - `c23-v13-31`: the 569R t4 and 572L t4 sections (condemnatio ad crucem ¶ 16–29, 569.68 → 572.39, ~2.7; deductio
+    ¶ 30–36, → 575.04, ~2.7), together ~5.4. **Alternative:** a cut at ¶ 30 (*Et cum ducerent eum etc. Post…*, the
+    572L t4), ~2.7 + ~2.7, both at the edge of the test.
+  - `c24-v1-12`: three t3 sections (occasio ~1.9, certitudo ~1.2, manifestatio ~1.3), together ~4.4. No alternative:
+    none can stand alone.
+- **Over 6, kept whole because no heading or lemma + *Post…* joint leaves two pieces ≥ 2.7** (the stage-6 ¶ 25–42
+  application):
+  - `c23-v32-43` (~6.0, at the line): ¶ 46 (*Erat autem et superscriptio etc. Postquam…*, the circumadiacentia,
+    579.04) would leave 4.0 + 2.0. Member-paragraph alternative: ¶ 44 *(Vers. 36.) Sexto quantum ad crudelitatem*,
+    ~3.2 + ~2.8 (the sixth of six conditiones; not taken).
+  - `c23-v44-56` (~6.2): ¶ 60 (*Et ecce, vir nomine Ioseph etc. Postquam…*, the sepultura, 583.20) would leave 2.2 +
+    4.0. Member-paragraph alternative: ¶ 64 *(Vers. 53.) Secundo quantum ad honorificentiam sepulturae* (584.47),
+    ~3.4 + ~2.8 (not taken).
+  - `c24-v13-32` (~6.5): the 593L t3 (¶ 22, 593.23) leaves 1.6 + 4.9 and the 596L t3 (¶ 35, 596.42) 4.8 + 1.7.
+    Member-paragraph alternative: ¶ 32 *(Vers. 25.) Quarto quantum ad declarationem*, ~3.6 + ~2.9; ¶ 28 (*Tertio
+    quantum ad explicationem causae*, 3.0 + 3.5) would split Vers. 21 (¶ 27 is Vers. 21., ¶ 28's lemma *Et nunc super
+    haec omnia tertia dies est* is 21b): no.
+- **Under 6 and whole:** `c22-v24-38` (~5.8, one t3 section; ¶ 34 divides by *arrogantia in prosperis /
+  inconstantia in adversis*, no heading inside); `c22-v39-46` (~3.1); `c23-v1-12` (~3.8; ¶ 1's second member, *coram
+  Herode*, ibi *Pilatus autem audiens Galilaeam*, v. 6, is no heading and ~1.5 pp from the end).
+
+If Wilson wants the over-6 rows cut, the member-paragraph alternatives above are the joints; that would be a new
+`opens_on` kind and a title rule for it (the dividing words lead and the lemma follows: *Secundo quantum ad … subdit:
+Quem cum vidisset…*), which is his call, not the drafter's.
+
+## Titles (ruling 22 / 33 / 40)
+
+- **Lowest heading of the opening stack, whole:** `c22-v1-13` (the 540L t3, below the capitulum, the t1, ¶ 1, the t2
+  and un-numbered text; stage 6's prediction holds), `c22-v24-38` (549R t3), `c22-v39-46` (555R t3), `c22-v47-71`
+  (the 559L t4, below the 558R t2 and ¶ 59), `c23-v1-12` (565L t3), `c23-v13-31` (the 569R t4, below the 569R t3 and
+  ¶ 16), `c23-v32-43` (575L t3), `c23-v44-56` (581L t3), `c24-v1-12` (the 587L t3 *Occasio…*, below the capitulum,
+  the t1, ¶ 1, the t2 and un-numbered text), `c24-v13-32` (the 591R t3, below the 591R t2 and ¶ 17), `c24-v33-43`
+  (the 598L t2, the only heading of its stack; the first t2 title in the manifest) — eleven. ⚠ A `Pars` t1 is never
+  the title where a lower heading stands (the p. 88 precedent: `c4-v1-13`'s title is the 89L t4).
+- **Sentence titles** (lemma + dividing words through the end of the sentence naming the member; verse tags and
+  footnote anchors dropped): `c22-v14-23` (¶ 19, anchor 15 dropped), `c24-v44-53` (¶ 56, anchor 2 dropped) — two.
+- No Corrigenda entry touches a title (ruling 4); none falls in this stage.
+- The italic of t2 headings is typography, kept in the chunk (ruling 4), not in the TSV cell (plain text, as for
+  every earlier row).
+
+## Corrigenda
+
+**None.** The Corrigenda's Luke entries jump from p. 533 to p. 624 (the Threni); no entry falls in pp. 540–604.
+Every `corrigenda` cell in this stage is empty. (p. 624 col. 2 n. 9 belongs to the Appendix, ruling 7.)
+
+## Split verses
+
+**None.** Every row ends on a verse's last paragraph and the next opens on the next verse's lemma. Two candidate
+joints were refused for splitting a verse: c. 22 ¶ 72 (Vers. 60) and c. 24 ¶ 28 (Vers. 21).
+
+## Size distribution (13 rows)
+
+- **Printed pages touched:** min 4 / mean 5.9 / max 8.
+- **Estimated text extent** (PREDICTION, method as stages 4–6): min 2.93 (`c24-v33-43`) / mean 4.96 / max 7.08
+  (`c22-v47-71`); the 13 rows sum to ~64.4 pp (540.12 → 604.56). The mean is well above stage 6's 3.76: dense
+  headings close to each other leave few licensed cuts, and five rows stand over 6 (7.1, 6.0, 6.2, 6.5 and the
+  decision-3 pair's ~6.4 before its cut). Against the brief's "roughly 16–20 rows": the difference is the
+  member-paragraph question above, not a missed heading.
+
+## Not verified
+
+- **Paragraph numbers inside rows** come from the text layer, anchored by plate-read numbers at both ends of every row.
+  The text layer misreads several (c. 22 ¶ 25 as `2o`, ¶ 50 as `80`, ¶ 51 as `bl.`; c. 23 ¶ 25 as `23`, ¶ 54 as `o4`,
+  ¶ 55 as `o3`; c. 24 ¶ 50 as `bO`, ¶ 54 as `42. 43.)` (its verse tag), ¶ 58 as `S8`, ¶ 59 as `39`, ¶ 65 as `6o`); every
+  boundary number was read on the plate.
+- **Verse ends** are taken from the `(Vers. N.)` tags and the next row's lemma. The *ibi* lemmas that are not boundaries
+  and were not cropped (c. 22 ¶ 25 *Et accepto pane*, the v. 21 *Verumtamen ecce*; c. 23 ¶ 1's v. 6, ¶ 46's members;
+  c. 24 ¶ 49) were matched to their ¶ numbers on the text layer only.
+- **Footer registers** were not counted (the builders count them; ruling 15). The shared-leaf splits above are anchors
+  read on crops; p. 565's nn. 1–10 were not each located.
+- **Gutters** were taken from a minimum-ink screen for cropping only; no gutter here is a measurement for a builder.

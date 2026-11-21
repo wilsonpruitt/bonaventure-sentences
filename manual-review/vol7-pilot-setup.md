@@ -1249,3 +1249,58 @@ frontmatter field and no manifest row changed.** Ruling 32's table gains three s
 **Manifest stage 7 is NOT drawn.** Stage 6 ends at `bon-luc-c21-v28-38`; p. 540 nn. 2–10 are PENDING for Cap. XXII. The
 next step is drawing stage 7 (Cap. XXII ¶ 1 on p. 540 → the work close at p. 604, ruling 2), which needs Wilson's go;
 then the build to the work close, then the Appendix (ruling 7).
+
+### MANIFEST STAGE 7 — DRAWN 2026-11-21 (Cap. XXII – Cap. XXIV, pp. 540–604; 13 rows appended to `lucam-chunk-manifest.tsv`; notes in `lucam-chunk-manifest-notes.md` § Stage 7)
+
+Rows per capitulum: **XXII 5 · XXIII 4 · XXIV 4**. Drawn on Opus on Wilson's go (2026-11-21). Every boundary and every
+heading candidate was read on a 300 dpi crop (plates pp. 542–607 extracted this session; 540–541 on disk). The
+candidates came from a vertical-gap screen over pp. 540–605, a divisio sweep and the text layer (positions only). **This
+is the last manifest stage of the *Lucam*:** the interval is these 13 chunks, `bon-luc-c22-v1-13` through
+`bon-luc-c24-v44-53`, and it closes at the **work close, p. 604** (ruling 14's last gate). No chunk built; no existing
+row touched.
+
+**Corrections made by stage 7 (all MEASURED):**
+
+- **Cap. XXIII's last ¶ is 72, not ~71–72** (586R, un-versed, running across the top band of p. 587). Cap. XXII's is 84
+  (565L–R, Vers. 71) and Cap. XXIV's 66 (604, Vers. 53), as the table has them. Each capitulum's pages are as predicted
+  (540–565, 565–587, 587–604); **none overran.**
+- **`Pars IV. De resurrectionis tropaeo agitur quadrupliciter.` is a t1 on 587L below `CAPITULUM XXIV.`** (the p. 88 /
+  p. 540 shape) and is `c24-v1-12`'s. `Pars III.` on 540L is `c22-v1-13`'s, as stage 6 recorded. Both are in their
+  rows' `headings` cells (ruling 4).
+- **The work close, fixed positively:** ¶ 66 ends p. 604 at ~0.39 of the leaf on the doxology *…qui cum Patre et
+  Spiritu sancto vivit et regnat Deus in saecula saeculorum. Amen.*; **no `EXPLICIT` colophon**; register nn. 1–7, a
+  short plain rule, the rest blank. **p. 605 = the Appendix half-title** (`APPENDIX / DUORUM OPUSCULORUM SALTEM DUBIORUM /
+  QUAE SUNT / EXPOSITIO THRENORUM ET ORATIONIS DOMINICAE`); **p. 606 blank** (0.0004 %); **p. 607 opens `EXPOSITIO
+  THRENORUM IEREMIAE PROPHETAE.` / `PROOEMIUM.` / ¶ 1.** Nothing of Luke stands after p. 604.
+- Headings: 27 under the three capitula (two t1, six t2, fifteen t3, four t4; table in the notes), every one in its row's `headings` cell. The 558R t2 *Secundo, de passione quoad
+  sex concomitantia.* governs across `CAPITULUM XXIII.` (its last four members are Cap. XXIII's four t3s); ruling 1a
+  keeps the capitulum a hard boundary. No capitulum is bare (ruling 40 does not arise).
+- The Tabula's seven references for Pars III–IV all check out on the body (c. 22, 7 / 24 / 39 / 47; c. 24, 13 / 33 / 48).
+- p. 540 nn. 2–10 re-derived on crops (*hostia*² … *octavo*¹⁰), all `c22-v1-13`'s. Shared leaves: p. 565 nn. 13 on
+  are `c23-v1-12`'s; p. 587 nn. 1–4 are `c23-v44-56`'s, n. 5 on `c24-v1-12`'s; p. 604 nn. 1–7 the last row's.
+
+**Corrigenda:** **none** falls in pp. 540–604 (the list goes from p. 533 to the Threni's p. 624). Every `corrigenda`
+cell in the stage is empty; no title is touched.
+
+**`low` rows (5, three decisions).** The alternatives for each are in the notes.
+
+- `c22-v1-13` / `c22-v14-23`: machinatio (~2.2) is under the 2.7 test and ¶ 1–33 (~9.8) over cap 8. Cut at ¶ 19,
+  ¶ 1–18 | ¶ 19–33 (4.7 + 5.1), machinatio joined across the 542L t3 (the `c20-v1-9` shape). Alternatives: ¶ 1–7 |
+  ¶ 8–33 (2.2 + 7.6, the headings exactly); or ¶ 1–7 | ¶ 8–18 | ¶ 19–33 (2.2 / 2.6 / 5.1).
+- `c22-v47-71`: modus comprehensionis / negatio Petri / illusio (~2.5 / ~2.0 / ~2.6) between the 558R t2 and
+  `CAPITULUM XXIII.`; kept whole at ~7.1 (under cap 8). Alternatives: cut at the 563L t3 ¶ 75 (4.5 + 2.6, the two
+  concomitantia exactly); or at ¶ 69, a member paragraph (3.0 + 4.1).
+- `c24-v33-43` / `c24-v44-53`: ¶ 42–55 | ¶ 56–66 (2.9 + 3.5), the second joined across the 602L t2 to the divulgatio
+  (~2.3, the work's last section). Alternatives: ¶ 42–59 | ¶ 60–66 (4.1 + 2.3, the two t2s); or ¶ 42–66 whole (~6.4).
+
+Rule applications with an alternative but not `low`: the 569R / 572L t4 siblings kept together in `c23-v13-31` (alt.
+cut at ¶ 30, 2.7 + 2.7); `c23-v32-43` (~6.0), `c23-v44-56` (~6.2) and `c24-v13-32` (~6.5) kept whole because no heading
+or lemma + *Post…* joint leaves two pieces ≥ 2.7. **This stage cut only at headings and lemma + *Post…* divisio
+paragraphs, as every earlier stage did;** cutting the over-6 rows would need joints at member paragraphs (*Secundo
+quantum ad…*), a new `opens_on` kind with no title rule yet. Named in the notes as alternatives; **Wilson's call, not
+the drafter's.**
+
+Titles: eleven headings (ruling 22, lowest of the opening stack; `c24-v33-43` the manifest's first t2 title), two
+sentence titles (¶ 19, ¶ 56). Sizes: 13 rows, ~64.4 pp, mean ~5.0, min 2.9, max 7.1. No split verse.
+
+**The work-close gate (ruling 14: p. 604)** closes this interval; after it, the Appendix (ruling 7).
