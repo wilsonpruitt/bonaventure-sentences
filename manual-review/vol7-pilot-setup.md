@@ -54,20 +54,20 @@ opening page (plate p. 43: c. 1 ¶ 144 stands above `CAPITULUM II.`). First page
 
 | Cap. | Pages | Last ¶ (text layer) | | Cap. | Pages | Last ¶ |
 |---|---|---|---|---|---|---|
-| I | 11–43 | 144 (v. 80) | | XIII | 336–358 | ~73–74 |
+| I | 11–43 | 144 (v. 80) | | XIII | 336–358 | ~~~73–74~~ **76** (measured, p. 604 gate) |
 | II | 43–69 | **111** (corrected at manifest stage 1: ¶ 111 is an un-versed epilogue, 69R) | | XIV | 358–381 | **69** (corrected at manifest stage 4: ¶ 68 is Vers. 35, ¶ 69 closes on 381R; amended in this table at the p. 381 gate, ruling 89) |
-| III | 69–88 | 63 (plate, 87R) | | XV | 381–402 | ~50+ |
+| III | 69–88 | 63 (plate, 87R) | | XV | 381–402 | ~~~50+~~ **52** (measured, p. 604 gate) |
 | IV | 88–112 | 98 (v. 44 at ¶ 97) | | XVI | 402–425 | 61 |
 | V | 112–134 | 85 (v. 39) | | XVII | 425–448 | 62 |
-| VI | 134–165 | 109 | | XVIII | 448–472 | 66 |
+| VI | 134–165 | ~~109~~ **111** (measured, p. 604 gate) | | XVIII | 448–472 | 66 |
 | VII | 165–188 | 84 | | XIX | 472–501 | 75 |
-| VIII | 188–216 | 98 | | XX | 501–520 | ~53 |
-| IX | 216–252 | ~110–111 | | XXI | 520–540 | ~54+ |
-| X | 252–277 | ~79 | | XXII | 540–565 | 84 |
-| XI | 277–309 | 102 | | XXIII | 565–587 | ~71–72 |
-| XII | 309–336 | ~87–88 | | XXIV | 587–604 | 66 |
+| VIII | 188–216 | ~~98~~ **99** (measured, p. 604 gate) | | XX | 501–520 | ~~~53~~ **56** (measured, p. 604 gate) |
+| IX | 216–252 | ~~~110–111~~ **111** (measured, p. 604 gate) | | XXI | 520–540 | ~~~54+~~ **60** (measured, p. 604 gate) |
+| X | 252–277 | ~~~79~~ **80** (measured, p. 604 gate) | | XXII | 540–565 | 84 |
+| XI | 277–309 | 102 | | XXIII | 565–587 | ~~~71–72~~ **72** (measured, p. 604 gate) |
+| XII | 309–336 | ~~~87–88~~ **88** (measured, p. 604 gate) | | XXIV | 587–604 | 66 |
 
-Chapters run **18–37 pp, mean ~25.** **≈ 1,950 numbered paragraphs (PREDICTION; "~" rows are text-layer estimates,
+Chapters run **18–37 pp, mean ~25.** **≈ 1,950 numbered paragraphs (PREDICTION; **measured at the p. 604 gate: 1,975**; "~" rows are text-layer estimates,
 the rest read off chapter-final pages), ≈ 3.3 per page.** 1,162 `(Vers. N.)` tags. The Luke band is ≈ 497K words
 of text layer, apparatus included.
 
@@ -495,7 +495,7 @@ evidence, censuses and alternatives are in the sheet, by § number, and are not 
   unchanged). 15 sites ratified as built (all "proclamation"; zero "proclaim" in the 22 chunks).
 - **31. `tr-pietas` goes at the first site of ANY chunk where the *pietas* is God's, work-wide** (sheet § 5; ruling
   12's cc. 15–16 sentence is read work-wide). `c1-v46-56` ¶ 93 and `c2-v25-35` ¶ 69 ratified. Human *pietas* takes
-  "piety" with no note. **The p. 381 gate still reviews the rule itself** with the cc. 15–16 sites in view.
+  "piety" with no note. **Clause added by ruling 141 (p. 604 gate): "the first site" is the first site in the body OR in an editors' quotation in the apparatus (ruling 50's reach), as at `c24-v44-53` p. 602 n. 4.** **The p. 381 gate still reviews the rule itself** with the cc. 15–16 sites in view.
 - **32. The new house renderings are RATIFIED as a batch** (sheet § 6). Builders apply this table; the Douay's own
   wording stands inside a quotation wherever ruling 20 does not adjust it:
 
@@ -521,7 +521,7 @@ evidence, censuses and alternatives are in the sheet, by § number, and are not 
   | *ortus* · *partus* · *nativitas* | "birth" · "bringing forth" (or "offspring" where it is the child) · "nativity"; scope: *ortus* "birth" also of faith (`c17-v5-10`) and of man under the figure of a tree (`c21-v28-38` ¶ 50); the sun's *ortus* and *ortum habere* "rising / take its rise" (**added by ruling 115**, p. 540 gate) |
   | *cultus* | "worship"; scope: *cultus* (of God) "worship"; *cultus vestium / corporis* "adornment" (`c2-v1-7`); of the soil "tillage"; *cultor* "worshipper" or the Douay's word at a verse ("husbandman" Luke 20:10, "dresser" Luke 13:7), and *cultura* "worship" / "cultivation", by sense (**added by ruling 112**, p. 540 gate) |
   | *exsultare* | "exult" (Douay "rejoice" adjusted) |
-  | *divulgare* · *profiteri* · *egenus* · *dominatrix* · *comprehendere* · *eventus* | "spread abroad" · "profess" · "needy" · "mistress" · "lay hold of" · "proceeds" |
+  | *divulgare* · *profiteri* · *egenus* · *dominatrix* · *comprehendere* · *eventus* | "spread abroad" · "profess" · "needy" · "mistress" · "lay hold of" · "proceeds"; scope: *comprehendere* of the mind "comprehend"; the arrest of Christ in Cap. XXII–XXIII "apprehend / apprehension", the Douay's word at Luke 22:54 (the two Cap. XX "seized" stand) (**added by ruling 138**, p. 604 gate) |
   | *baptismus fluminis, flaminis, sanguinis* | Vol IV house rendering |
   | *femina est vir occasionatus* | "woman is a misbegotten man" (reported formula; not softened) |
   | *status* · *situs* (¶ 61's seven differences) | "stopping-place" · "position" |
@@ -533,6 +533,9 @@ evidence, censuses and alternatives are in the sheet, by § number, and are not 
   | *redarguere* | "convict" (beside *arguere* "reprove") (**added by ruling 56**) |
   | *otium* | "leisure" (kept off *vacatio*) (**added by ruling 57**) |
   | *excessus* | mental / contemplative sense (*mentis, contemplationis, admirationis excessus*, *in excessum*) "transport", the Itinerarium register; measure exceeded "excess" (Vol VI practice; Luke 9:31 at `c9-v28-31` ¶ 54, where Bonaventure reads the word so, `tr-excessus` at the chunk's first site); a death named *excessus vitae* "departure from life" (**added by ruling 67**, p. 288 gate); the adjective *excessivus* follows the noun's sense: mental / contemplative (mystical theology, *excessiva contemplatio*) "transporting" (`c13-v18-21` ¶ 46; Vol V *Sermones*); measure "excessive", including a desire Bonaventure glosses by *nimietas* (`c9-v32-36` ¶ 61) (**added by ruling 81**, p. 381 gate) |
+| *eucharistia* · *conficere* · *transsubstantiare* · *Sacramentum altaris* · *Sacramentum / sacramentum* · *Missa* · *calix* · *testamentum* · *consecrare*, *sacrare* | "eucharist" (lower case, as printed) · "confect" of the Sacrament, of anything else "make up" · "transubstantiate" · "the Sacrament of the altar" · capitalised as printed · "Mass" · "chalice" (the Douay's "cup" where the Douay has it) · "testament" · "consecrate"; *sacratus* as a plain adjective "sacred" (**added by rulings 131, 136**, p. 604 gate) |
+| *firmamentum* · *firmitas* · *fundamentum* | "firmament" (the sky; and a thing that makes firm, the Douay's sense at Ps. 17:3); the Douay's word at a verse (Wis. 4:3 "foundation", I Tim. 3:15 "ground") · "firmness" · "foundation" (**added by ruling 134**, p. 604 gate) |
+| *probabilis* · *probabilitas* | "probable" of an opinion or a reading; "provable" / "provability" where the thing is what can be proved (*probari*) (Cap. XXIV ¶¶ 42, 49, 56) (**added by ruling 135**, p. 604 gate) |
 
   Applied: `c1-v18-25` ¶ 38 *erudimur* "we are taught" → **"we are schooled"** (1 line).
 - **33. `title_la`: every title RATIFIED as built** (sheet § 7). **The sentence title (lemma + dividing words,
@@ -644,7 +647,7 @@ The evidence, censuses and alternatives are in the sheet, by § and item number,
 - **47. *potentia* / *virtus* / *potestas* all "power"; *auctoritas* "authority" — CONFIRMED** (item 28). **Tie-breaks:
   where two stand together in a verse, the Douay's own pair at that verse decides (Luke 4:36 *in potestate et virtute*
   "with authority and power", and the gloss that follows it); *potentia* in the faculty sense, beside *virtus*, is
-  "potency"** (`c7-v1-16` ¶ 27). *virtus* the moral virtue stays "virtue".
+  "potency"** (`c7-v1-16` ¶ 27). *virtus* the moral virtue stays "virtue". **Two sentences added by rulings 139 and 142 (p. 604 gate): *virtuosus* follows its noun, "powerful" where the *virtus* is power, "virtuous" where it is the moral virtue; *potentia* as a member divided under *virtus* "might" (`c22-v47-71` ¶ 64).**
 - **48. *solitudo* "solitude" / "wilderness" — the split RATIFIED as ruling 28's** (item 29): "solitude" where the
   prose names *solitudo* against *desertum* (`c4-v1-13` ¶¶ 1, 3), the Douay's "wilderness" where nothing leans.
   Recorded: **Osee 2:14** is a second split ("solitude" `c4-v1-13` / "wilderness" `c3-v1-9` ¶ 7), with Ps. 54:8.
@@ -998,7 +1001,7 @@ clarifying sentence (ruling 93); ruling 18 the passive form (ruling 101); ruling
   n. 6 **En.** "paid the punishment" (stiff, as the rule is). **F3: `c16-v19-22` p. 417 n. 12 Chrysostom's
   *magnitudo poenarum* "the greatness of the pains" KEPT, a recorded sense exception to the *poena* row**: Lazarus's
   bodily sores, no penal sense; the precedent is `c13-v22-30` ¶¶ 59–60 *poena sensus / poena damni* "the pain of sense
-  / the pain of loss". *poena* → "pain(s)" stands in those three regions only.
+  / the pain of loss". *poena* → "pain(s)" stands in those ~~three~~ **four** regions only (**amended by ruling 140**, p. 604 gate: the fourth is `c23-v13-31` ¶ 30, the cross carried *cum murmure, poena et violentia*, toil with no penal sense; *punitio* "punishment" shares the word with *poena*, and "punishing" is the reserve if a text ever sets them in one sentence).
 - **96. F4, F6, F7, F9 APPLIED** (one word each). F4 (= passes N-3; ruling 86): `c18-v18-27` ¶ 44 Bernard's *Non sic,
   impie* "Not so, **impious one**" (1 line). F6 (ruling 88's house word *simulatio* "dissembling"): `c15-v1-7` ¶ 1, ¶ 5
   "*the dissembling of the equity of justice*", ¶ 5 "by dissembling equity" (2 interval lines) + **8 pre-interval
@@ -1304,3 +1307,142 @@ Titles: eleven headings (ruling 22, lowest of the opening stack; `c24-v33-43` th
 sentence titles (¶ 19, ¶ 56). Sizes: 13 rows, ~64.4 pp, mean ~5.0, min 2.9, max 7.1. No split verse.
 
 **The work-close gate (ruling 14: p. 604)** closes this interval; after it, the Appendix (ruling 7).
+
+# *LUCAM* WORK-CLOSE GATE (p. 604) — RULINGS 131–159 (Wilson, 2026-11-21; "Approve all")
+
+Binding summary. Every ⭐ recommendation of `manual-review/vol7-lucam-p604-gate-evidence-sheet.md` was taken as
+written, including the seven the sheet marked as needing Wilson's own judgment (items 131–135, 145, 159). The passes
+draft (`manual-review/vol7-lucam-p604-gate-passes-draft.md`) is folded into the sheet (N-1..N-7 = items 131, 148, 149,
+150, 151, 146, 147; W-1..W-5 = items 132, 133, 146, the unlicensed splits, 154). Evidence, censuses and alternatives are
+in those documents by item number and are not repeated. Gate record: `manual-review/vol7-lucam-p604-gate.md`; the item
+132 dry-run list: `manual-review/vol7-lucam-p604-gate-item132-dryrun.md`. **307 lines changed in 67 chunks** (the
+sheet's 292 in 62, plus what the dry run and the re-counts found of the same classes, below): **222** citation-form
+lines (item 132), **50** translator's-note definitions (item 133), **18** hyphen joins (item 146; 16 Latin, 2 English,
+as ruled), **17** single English lines (items 131, 134, 137, 138, 148–151). One manifest cell (item 143). No Latin word
+changed; no `**La.**` half, no frontmatter field and no chunk boundary touched. Ruling 32's table gains three rows and a
+scope clause; rulings 31, 47 and 95 gain clauses in place; the setup table's last-¶ column carries the measured figures
+(item 153). Notes records in 72 chunks. **`CLAUDE.md` NOT changed:** item 159 (1) proposed a closing line for "`CLAUDE.md`'s Vol VII block", but `CLAUDE.md` has no Vol VII (or Vol VI) work block to carry it (its only *Ioannem* / *Lucam* mentions are the formula row and the *excessus* scope note); no block was invented. Recorded for Wilson.
+
+- **131. The Eucharistic vocabulary RATIFIED as the work's (and the corpus's majority) practice; `c22-v1-13` ¶ 10
+  conformed** (passes N-1). New row in ruling 32's table: *eucharistia* "eucharist" (lower case, as Quaracchi prints
+  it) · *conficere* of the Sacrament "confect", of anything else "make up" · *transsubstantiare* "transubstantiate" ·
+  *Sacramentum altaris* "the Sacrament of the altar" · *Sacramentum / sacramentum* capitalised as printed · *Missa*
+  "Mass" · *calix* "chalice" (the Douay's "cup" where the Douay has it) · *testamentum* "testament". **1 line**
+  (`c22-v1-13` l. 132: *confecit* ×2 "he consecrated" → "he confected"; *sacravit* stays "consecrated"). The capital of
+  "Eucharist" in Vols IV–VI is a corpus question, not this gate's.
+- **132. The Scripture-citation form CONFORMED by one scripted run, dry run read first** (passes W-1; `CLAUDE.md`'s
+  formula row, Vol VI rulings 98 / 106; ruling 11). Forms B ("John six") and C ("Romans the sixth", "Matthew, the
+  twelfth") → form A ("John, the sixth chapter") in the English bodies of the 15 chunks named; "First Corinthians" →
+  "the first to the Corinthians", "First / Second Peter", "First John", "First / Third / Fourth Kings", "Second
+  Paralipomenon" → "the first of Peter" etc. **734 sites on 222 lines in 15 chunks** (sheet ≈ 663 on 215). The dry run
+  excluded the sheet census's two false positives (`c11-v1-4` *Matthew puts seven, Luke five*; *as well as Matthew
+  one petition*) and one more (`c9-v28-31` *the first in Peter, the second in James, the third in John*), and found
+  nine lines of the same two forms the census missed (*above / below* + a bare number, cross-references within Luke,
+  given "the … chapter" with the printed separator kept; the comma-cardinal "the first to the Thessalonians, five"; one half of a page-split citation).
+  Three citations split across a page marker and one "James at the last" (*Iacobi ultimo*) were mapped by hand. No
+  numbered Psalm stands in the 15 chunks. **0 form-B/C sites remain in them.** Not run (not in the sheet's total): the
+  ≤ 9 "First / Second X" book names standing in rule-form lines of `c16-v1-8` and `c24-v1-12`.
+- **133. Translator's notes: ruling numbers, chunk ids and "this chunk" STRUCK from the reader-facing definitions; each
+  note's reason kept** (passes W-2). The standard `tr-pietas` parenthesis "(ruling 12: the six mercy nouns stay six
+  words)" (and its "; ruling 86", "; rulings 31, 86" variants) → "(the commentary's six words for mercy stay six words in
+  English)"; "(ruling 50; the `c4-v38-44` precedent, p. 110 n. 8)" → "(as at p. 110 n. 8, on Luke 4:38–44)"; "this
+  chunk" → "this pericope"; the rest reworded one by one (list in the gate record). **50 definition lines in 44
+  chunks**: the sheet's 42, plus eight of the same class the re-count found (`c1-v39-45` "Ruling 18 lets …";
+  `c12-v1-7`, `c6-v32-38`, `c14-v1-6` chunk ids; `c1-v5-17` (`tr-annuntiare`), `c9-v28-31`, `c9-v32-36`, `c10-v38-42`
+  "this chunk" / "the chunk's"). Definition lines only; no anchor moved; `tr-` notes stay 104. **Standing rule: a
+  `tr-` definition never cites a ruling, a gate or a chunk id; it says its reason in words, and refers to another
+  place by capitulum and ¶ or by page and note.**
+- **134. *fidei firmamentum* "the firmament of faith" RATIFIED; `c16-v22-31` p. 424 n. 6 conformed.** New row in ruling
+  32's table: "*firmamentum* 'firmament' (the sky; and a thing that makes firm, the Douay's sense at Ps. 17:3); the
+  Douay's word at a verse (Wis. 4:3 'foundation', I Tim. 3:15 'ground'); *firmitas* 'firmness'; *fundamentum*
+  'foundation'." **1 line** (`c16-v22-31` l. 406 "the firm support of faith" → "the firmament of faith").
+- **135. *probabilitas / probabilis* split by sense RATIFIED.** New row in ruling 32's table: "*probabilis* 'probable'
+  of an opinion or a reading; 'provable' / *probabilitas* 'provability' where the thing is what can be proved
+  (*probari*) (Cap. XXIV ¶¶ 42, 49, 56)." 0 lines.
+- **136. *consecrare*, *sacrare* "consecrate" RATIFIED**; *sacratus* as a plain adjective "sacred"; written into item
+  131's row. 0 lines.
+- **137. *divulgatio / divulgare* "spread abroad" at the two off-row sites.** `c24-v1-12` l. 102 "the *spreading abroad
+  of the certitude of the truth*"; `c2-v1-7` ¶ 1 "*manifested and spread abroad by the shepherds*" (the sheet's l. 101
+  is l. 107 in the file; the text matched the sheet's "before" exactly). **2 lines.**
+- **138. *comprehensio* of the arrest: scope clause added to ruling 32's *comprehendere* row** ("of the mind
+  'comprehend'; the arrest of Christ in Cap. XXII–XXIII 'apprehend / apprehension', the Douay's word at Luke 22:54");
+  `c22-v1-13` l. 108 "he was laid hold of" → "he was apprehended". The two Cap. XX "seized" stand. **1 line.**
+- **139. *virtuosus* "powerful" / "virtuous" split by sense RATIFIED; one sentence added to ruling 47** ("*virtuosus*
+  follows its noun"). 0 lines.
+- **140. *poena* "pain" at `c23-v13-31` ¶ 30 RATIFIED as ruling 95's fourth region** (ruling 95 amended in place:
+  "four regions"); *punitio* "punishment" stands, "punishing" the reserve. 0 lines.
+- **141. `tr-pietas` in an editors' quotation (`c24-v44-53` p. 602 n. 4) RATIFIED; no note at `c22-v39-46` ¶ 51**
+  (the pray-er's *pietas*). Clause added to ruling 31 in place ("in the body or in an editors' quotation in the
+  apparatus, ruling 50's reach"). 0 lines.
+- **142. The other single questions RATIFIED as built**, each as tabled in the sheet (*contentio* "strife" on the
+  lemma; *Una Sabbati*; "Joannes and Mambres"; *lignum*; *sindon / byssus*; *per potestatem … per virtutem* recorded as
+  ruling 47's cost; *dies Iovis / veneris*; *pontifex*; the eclipse's `tr-lumen`; Luke 22:56 *ad lumen* "light"; Ps.
+  118:18; Lam. 3:20; Wis. 2:19; *sollicitare ad cautelam*). **Clause added to ruling 47 in place: *potentia* as a
+  member divided under *virtus* "might" (`c22-v47-71` ¶ 64).** 0 lines.
+- **143. Manifest: `c22-v47-71`'s `headings` cell corrected** to `t2@558R (italic);t3@559L;t4@559L;t4@561L;t3@563L`
+  (rulings 34 / 100: the gate's edit). Span, title and END unaffected.
+- **144. Ruling 39's five stage-7 promotions and the three `low` decisions RATIFIED as built**; no alternative taken.
+  No `low` row remains in the manifest.
+- **145. THE METHOD QUESTION: the four rows over 6 pp KEPT WHOLE** (`c22-v47-71`, `c23-v32-43`, `c23-v44-56`,
+  `c24-v13-32`, all under ruling 1's cap of 8). **No member-paragraph joint is ruled for Luke**; the question, with
+  these four rows as its evidence, goes to the Appendix scouting sheet (ruling 7), where the genre's own joints are
+  read first. 0 lines.
+- **146. The eighteen hyphen-broken hard lines JOINED** (passes N-6, W-3): 16 Latin, 2 English, in 13 chunks, each pair
+  of lines now one line, the break hyphen dropped (kept at "the twenty-sixth chapter", `c12-v49-59`; at `c5-v12-16` the
+  stray second asterisk of the split italic went with the join). No word changed. **Re-count: 0 body lines end in a
+  letter + hyphen with no page marker next.**
+- **147. Stray hard line breaks inside paragraphs RECORDED, ruling 121's shape** (`c24-v1-12` Latin ¶ 5; `c24-v44-53`
+  Latin ×3 and the blank line after `## English`). Not joined. 0 lines.
+- **148. *incredulitas* "incredulity" → "unbelief" in `c24-v1-12`** (ruling 55): ¶ 9 l. 136, ¶ 14 l. 154, p. 591 n. 1
+  **En.** l. 374. **3 lines.**
+- **149. *benignitas* "benignity" → "kindness" in `c23-v32-43`** (rulings 12, 32, 45): ¶ 37 l. 88, ¶ 41 l. 98 ("the
+  kindness of the Crucified"). `c12-v1-7` ¶ 2 "kindliness" recorded, no edit. **2 lines.**
+- **150. *infidelitas* → "faithlessness" at the six lines** (ruling 71's row; ruling 103's carried docket closed):
+  `c22-v24-38` p. 553 n. 7 **En.**; `c7-v24-35` ¶ 57 ×2; `c8-v34-39` p. 207 n. 11 **En.**; `c7-v17-23` ¶ 37; `c1-v18-25`
+  p. 18 n. 6 **En.** **6 lines in 5 chunks.**
+- **151. *informatio* "informing" → "formation" in `c22-v39-46` ¶ 51** (ruling 12). *informativus* "informing" /
+  "forming" recorded, no edit (ruling 12 names the noun and verb only). **1 line.**
+- **152. The one live `[?]` (`c5-v12-16` p. 122 n. 11, *A C G E [?]*) STAYS OPEN** (rulings 59, 73, 90, 102, 124). The
+  *Commentary on Luke* closes with one open reading, a single siglum in an apparatus note, visible to the reader as
+  `[?]`. A check of p. 122's footer in a second digitisation of Tom. VII (F or H) remains open to Wilson at any time; it
+  needs no gate.
+- **153. Records and docket corrections RECORDED; the setup table AMENDED in place** (last-¶ column: the measured
+  figures, superseded cells struck and kept visible; **1,975 numbered paragraphs**, predicted ≈ 1,950). The resume's
+  consolidated list is superseded by items 131, 137, 138, 146–151; three leaf-edge seams on old ground (pp. 152/153,
+  224/225, 361/362); `tr-` notes at the close **104** (lumen 29 · pietas 28 · corrigenda 15 + 1 · vacare 12 ·
+  evangelizare 8 · praeceptor 7 · excessus 2 · annuntiare 2; 92 in a body, 12 in an **En.** half); **Corrigenda 16 of 16
+  Luke entries applied** (the 17th, p. 624, is the Appendix's). `transcription_status` strings keep each build's wording
+  (ruling 103's practice).
+- **154. The heading-series ordinal RECORDED; no conform.** For the Appendix and later volumes the scouting sheet fixes
+  the form once ("Secondly, on …" is the majority where the adverb is used).
+- **155. Batch A RATIFIED** (all 13 stage-7 rows built as drawn; last ¶ XXII 84 · XXIII 72 · XXIV 66; the work close
+  fixed positively at ¶ 66, 604R ~0.39, no `EXPLICIT`; titles; +38 runovers, 33 gutter / 5 page, census 323 = 280 + 43;
+  `lucam.divisions` 0–24 complete).
+- **156. Batches C, D and the interval's notes RATIFIED (rulings 43, 71, 117's shape); E–G as transcribed (rulings 36,
+  57); H BANKED** — less the three house words items 148, 149, 151 conform and the two items 137, 138 conform.
+- **157. The interval's tool items FOLDED into the ONE job J-1..J-12 (rulings 76, 92, 104, 129), with T-h added;
+  QUEUED, NOT RUN.** J-3 gains the wrong edge p. 603 n. 5 *Comment. in Eccle. 3, 7.* (Jerome's, filed to
+  `bon-eccl-c3-v2-8`) and batch E's slips; J-1 the three *ibid.* edges; J-4 two accusative *notam*; J-6 the pp. 602–603
+  continuation loci; J-9 +10 unresolvable anaphors; T5 in-work *supra / infra n.* **T-h (new, `tools/validate-chunk.py`):
+  fail a body line ending in letter + hyphen when the next line is not a page marker; warn on a `tr-` definition
+  containing "ruling" or a backticked chunk id.** Report → fix → report; run on Wilson's word; not a precondition of the
+  close. Worth running before a deploy only for the one wrong edge.
+- **158. Plates pp. 540–604 DELETABLE after the close; pp. 605–607 and the four pilot / Corrigenda leaves KEPT.** **The
+  deletion is OWED and needs Wilson's own OK** (a hard stop): `rm raw/vision/vol7/p-{540..604}.png` (65 files, ~245
+  MB; regenerable with `python3.11 tools/extract-pages.py --volume vol7 --pages N --dpi 300`); alternative (b), every
+  closed interval, adds pp. 88–471 (384 files, 1,517 MB; names to be checked against `ls` first). Nothing deleted.
+- **159. THE WORK IS CLOSED ON THE RECORD.** The *Commentarius in Evangelium S. Lucae* is built entire, pp. 3–604:
+  **132 chunks** (2 of division 0 + 130 pericopes over 24 capitula), **1,975 numbered paragraphs**, **7,413 apparatus
+  entries**, **104 translator's notes**, **16 of 16 Corrigenda**, **323 runovers (280 gutter / 43 page)**, **28 `[so
+  printed]`**, **one live `[?]`** (ruling 152); eight gates, rulings 1–159; no `low` manifest row; `lucam.divisions`
+  0–24 and `KNOWN_TOTALS_VOL7` complete. **The deploy is asked separately**, after items 132–133 (done here) and
+  `index/authorities.tsv` regenerated for Cap. XXII–XXIV (ruling 38 D1: `python3 tools/build-authorities.py` →
+  `tools/build-index-json.py` → `site/scripts/build-content.mjs`), a local build and a look (Wilson drives the browser),
+  then push and deploy, **each Wilson's own OK**. **The Appendix (ruling 7) is a pilot, not a continuation:** the
+  *Expositio Threnorum* (~pp. 607–651) opens with its own scouting sheet (chunk unit and joints, item 145's question;
+  title rule; authorship framing, *saltem dubia*; which Luke rulings carry; ruling numbering), then the *Expositio
+  Orationis Dominicae* (~pp. 652–655) with a shorter one. No Appendix chunk before its sheet is ruled.
+
+**THE *LUCAM* IS CLOSED (2026-11-21).** Owed, each on Wilson's own word: `authorities.tsv` regeneration (Cap. XXII–XXIV)
+→ index → content; plates pp. 540–604 (and the older closed intervals) deletion; `git push origin master`; the deploy.
+Next work: the *Expositio Threnorum* scouting sheet (ruling 7; Fable-shaped).

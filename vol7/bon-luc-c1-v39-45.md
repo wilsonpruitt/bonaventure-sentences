@@ -262,7 +262,7 @@ the virgin Mary is *to be loved, to be venerated,* and *to be approached* with a
 
      **En.** V. 13.
 
-[^tr-evangelizare]: **En.** Translator's note: *qui evangelizas Sion … qui evangelizas Ierusalem* (Isai. 40:9, quoted in ¶ 77) is rendered with the Douay's own wording at this verse, "thou that bringest good tidings to Sion … to Jerusalem", not "preach the gospel". Ruling 18 lets the Douay's "bring good tidings" stand where the Douay itself has it, with this note at the chunk's first site; elsewhere *evangelizare* is "preach the gospel", never bare "preach", which this translation keeps for *praedicare*.
+[^tr-evangelizare]: **En.** Translator's note: *qui evangelizas Sion … qui evangelizas Ierusalem* (Isai. 40:9, quoted in ¶ 77) is rendered with the Douay's own wording at this verse, "thou that bringest good tidings to Sion … to Jerusalem", not "preach the gospel". The Douay's "bring good tidings" stands where the Douay itself has it, with this note at its first site in the pericope; elsewhere *evangelizare* is "preach the gospel", never bare "preach", which this translation keeps for *praedicare*.
 
 ---
 
@@ -315,3 +315,5 @@ the virgin Mary is *to be loved, to be venerated,* and *to be approached* with a
 **HAND-OFF to `bon-luc-c1-v46-56`.** It opens 30R at ~0.35 on the small-bold t4 *Secundo subditur canticum laetitiae.* (unanchored), then *86. Et ait Maria etc.* **It inherits p. 30 nn. 8–10** (all 30R below the t4; text above, read at 0.95× for the hand-off only — re-read every one on the plate). 30R marginale *Notantur tria.* (¶ 86) and those below it are its. Gutter p. 30: 1293.
 
 **⭐ p. 472 GATE — RULED (Wilson, 2026-11-17, "Approve all"; ruling 97 in `manual-review/vol7-pilot-setup.md`, evidence in `manual-review/vol7-lucam-p472-gate-evidence-sheet.md` D-3 / F8; gate record `manual-review/vol7-lucam-p472-gate.md`).** One English line changed (pre-interval). ¶ 71 the locative formula *certificatio veritatis in intellectu … exhibitio caritatis in affectu et effectu* "in the ~~understanding~~ **intellect** … in **the** affection and effect" (F8; ruling 32's row, its scope clause written by ruling 97). The register line above ("*intellectus* … → 'in the understanding'") is superseded and left as written.
+
+**⭐ p. 604 WORK-CLOSE GATE — RULED (Wilson, 2026-11-21, "Approve all"; ruling 133 in `manual-review/vol7-pilot-setup.md`, evidence in `manual-review/vol7-lucam-p604-gate-evidence-sheet.md` item 133; gate record `manual-review/vol7-lucam-p604-gate.md`).** **Translator's note reworded (ruling 133; one of the eight definitions of the class the re-count found beyond the sheet's 42):** the `tr-evangelizare` definition no longer cites a ruling number, a chunk id or "this chunk" to the reader; its reason is kept in plain words. Definition line only.
