@@ -7057,8 +7057,20 @@ KNOWN_TOTALS_VOL7 = {
              # runs over the gutter L->R. n.5 set at the right of n.4's last line. Gutter 1277.
     601: 12, # SHARED: bon-luc-c24-v33-43 owns n.1 (para 55's tail, 601L top: *Sapientiae decimo
              # sexto*); para 56 (Vers. 44.) opens 601L ~0.14, nn.2-12 are bon-luc-c24-v44-53's
-             # (PENDING; n.2 *firmamentum* para 56). Blocks L 1-7 / R 8-12 (read at 0.6-0.9x for
-             # nn.2-12; the next row re-derives). Gutter 1166 (rows 0.30-0.70).
+             # (PENDING cleared: re-derived at 0.8-0.85x, every digit and the total 12 confirmed;
+             # n.2 *firmamentum* para 56). Blocks L 1-7 / R 8-12; anchors L 1-6 / R 7-12 (n.7
+             # prints L, anchors R, para 57 *Glossa*). Gutter 1166 (rows 0.20-0.70).
+    602: 16, # bon-luc-c24-v44-53 (paras 59 tail-62 head; the italic t2 *Quarto, de divulgatione
+             # iam cognitae veritatis.* at 602L ~0.38). Blocks L 1-7 / R 8-16; anchors L 1-8 / R
+             # 9-16 (n.8 prints R, anchors L, para 60 *Actuum vigesimo tertio*). n.9 set at the right
+             # of n.8's last line. Gutter 1285 (rows 0.10-0.35) / 1296 (rows 0.42-0.75).
+    603: 14, # bon-luc-c24-v44-53 (paras 62 tail-65 head). Blocks L 1-10 head / R (10) 11-14;
+             # anchors L 1-7 / R 8-14 (nn.8-10 print L, anchor R). n.10 (III Reg. 18, 44 ... Gregor.
+             # homil. 29) runs over the gutter L->R. Gutter 1166 (rows 0.20-0.70).
+    604: 7,  # bon-luc-c24-v44-53 (paras 65 tail-66; THE WORK CLOSE: para 66 ends 604R ~0.39 on
+             # *... in saecula saeculorum. Amen.*, no colophon; p.605 = the Appendix half-title).
+             # Blocks L 1-3 / R 4-7; anchors L 1-4 / R 5-7 (n.4 prints R, anchors L, para 66
+             # *Psalmi*). Gutter 1304 (rows 0.05-0.38) / 1306 (register).
 }
 
 KNOWN_TOTALS_BY_VOL = {
