@@ -7024,9 +7024,30 @@ KNOWN_TOTALS_VOL7 = {
              # / R 8-14 (n.8 prints L, anchors R). n.8 (Beda, VI. in Luc. 24, 10) runs over the
              # gutter L->R. Gutter 1286.
     591: 11, # bon-luc-c24-v1-12 owns nn.1-7 (paras 14 tail-16; n.7 *Psalmus* 591R above the italic
-             # t2 Secundo, de apparitione resurgentis); nn.8-11 are bon-luc-c24-v13-32's (PENDING;
-             # n.8 *resurgentis* para 17). Blocks L 1-4 / R 5-11; anchors L 1-6 / R 7-11 (nn.5-6
+             # t2 Secundo, de apparitione resurgentis); nn.8-11 are bon-luc-c24-v13-32's (PENDING
+             # cleared by bon-luc-c24-v13-32, the total re-derived on the plate: 11; n.8 *resurgentis*
+             # para 17, n.11 *Beda* para 18). Blocks L 1-4 / R 5-11; anchors L 1-6 / R 7-11 (nn.5-6
              # print R, anchor L). Gutter 1164.
+    592: 13, # bon-luc-c24-v13-32 (paras 18 tail-21 head). Blocks L 1-5 / R 6-13; anchors L 1-7 /
+             # R 8-13 (nn.6-7 print R, anchor L). No runover. Gutter 1291.
+    593: 13, # bon-luc-c24-v13-32 (paras 21 tail-23). Blocks L 1-8 / R (8) 9-13; anchors L 1-6 /
+             # R 7-13 (nn.7-8 print L, anchor R). n.8 (Gregor., Praefat. Moral. ... Theophylact.)
+             # runs over the gutter L->R. Gutter 1157.
+    594: 11, # bon-luc-c24-v13-32 (paras 24-31 head). Blocks L 1-9 / R (9) 10-11; anchors L 1-6 /
+             # R 7-11 (nn.7-9 print L, anchor R). n.9 (Hieron. ... Radulph. Ardens ...) runs over
+             # the gutter L->R. Gutter 1284.
+    595: 12, # bon-luc-c24-v13-32 (paras 31 tail-34 head). Blocks L 1-7 / R 8-12; anchors L 1-5 /
+             # R 6-12 (nn.6-7 print L, anchor R). n.12 (Gen. 9, 21 ... Isidor.) runs over the page
+             # into the head of 596's left block. Gutter 1178.
+    596: 14, # bon-luc-c24-v13-32 (paras 34 tail-37 head). Blocks L (595 n.12) 1-6 / R 7-14 =
+             # anchors. No runover of its own. Gutter 1291 upper / 1310 lower (skew; 1300 used).
+    597: 13, # bon-luc-c24-v13-32 (paras 37 tail-41 head). Blocks L 1-7 / R (7) 8-13; anchors L 1-6
+             # / R 7-13 (n.7 prints L, anchors R). n.7 (Prov. 9 ... August., Serm. 239) runs over
+             # the gutter L->R. Gutter 1172.
+    598: 16, # bon-luc-c24-v13-32 owns nn.1-2 (para 41's tail, 598L top: n.1 *ardens*, n.2
+             # *decimo octavo*), above the italic t2 Tertio, de certitudine apparitionis; nn.3-16 are
+             # bon-luc-c24-v33-43's (PENDING; n.3 *parte* para 42). Blocks L 1-8 / R 9-16 (read at
+             # 0.25x; the next row re-derives). Gutter 1298 (rows 0.05-0.40).
 }
 
 KNOWN_TOTALS_BY_VOL = {
