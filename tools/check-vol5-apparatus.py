@@ -6930,8 +6930,27 @@ KNOWN_TOTALS_VOL7 = {
     558: 13, # bon-luc-c22-v39-46 owns nn.1-10 (paras 56 tail-58; para 58 closes 558R ~0.38); nn.11-13
              # bon-luc-c22-v47-71's (the italic t2 *Secundo, de passione quoad sex concomitantia.*
              # at ~0.40, para 59 below it: n.11 *secundo*, n.12 *ibi* (Et viri), n.13 *capitulo
-             # vigesimo tertio*; PENDING). Anchors L 1-6 / R 7-13; blocks L 1-6 head / R 6 tail-13
-             # (n.6 runs over the gutter). Gutter 1308 (rows 0.05-0.38, above the t2).
+             # vigesimo tertio*; now OURS, re-derived on the plate). Anchors L 1-6 / R 7-13; blocks
+             # L 1-6 head / R 6 tail-13 (n.6 runs over the gutter). Gutter 1308 (rows 0.05-0.38,
+             # above the t2); 1305 below it (rows 0.42-0.80, band 1275-1335).
+    559: 12, # bon-luc-c22-v47-71 (para 59 tail-63; the 559L t3 *De comprehensione Christi dicuntur
+             # duo.* and t4 *De modo comprehensionis quatuor.*). n.5 (Gloss/Ambrose) runs over the
+             # gutter L->R. Gutter 1158.
+    560: 13, # bon-luc-c22-v47-71 (paras 63 tail-66). n.5 (Theophylact) runs over the gutter.
+             # Gutter 1300.
+    561: 12, # bon-luc-c22-v47-71 (paras 66 tail-70; the 561L t4 *Secundo, de negatione Petri
+             # tanguntur quatuor.* above para 67). n.6 runs over the gutter. Gutter 1166.
+    562: 15, # bon-luc-c22-v47-71 (paras 70 tail-74). n.8 (Augustine, de Consensu) runs over the
+             # gutter. Gutter 1286.
+    563: 17, # bon-luc-c22-v47-71 (paras 74 tail-77; the 563L t3 *De illusione Christi dicuntur duo.*
+             # above para 75). n.12 (ps.-Jerome on Mark) runs over the gutter. Gutter 1164.
+    564: 15, # bon-luc-c22-v47-71 (paras 77 tail-83). No runover. Gutter 1305.
+    565: 14, # bon-luc-c22-v47-71 owns nn.1-12 (paras 83 tail-84; para 84 closes 565R ~0.57, n.11
+             # *quinquagesimo tertio*, n.12 *secundi Regum sexto* in its text); nn.13-14 are
+             # bon-luc-c23-v1-12's (CAPITULUM XXIII full measure ~0.585; t3 *De accusatione Christi
+             # dicuntur duo.* 565L; para 1: n.13 *ter-|tio* 565R *Cfr. supra c. 22. n. 59.*, n.14
+             # *Galilaeae* 565R *Vide supra c. 17, 11 ...*; PENDING). Blocks L 1-9 / R 10-14.
+             # Gutter 1183 (rows 0.10-0.50).
 }
 
 KNOWN_TOTALS_BY_VOL = {

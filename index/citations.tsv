@@ -30242,7 +30242,7 @@ bon-ioan-c18-v24-27	6	apparatus:p485-3	p485-3	scripture	apparatus-explicit	Eccli
 bon-ioan-c18-v24-27	6	apparatus:p485-5	p485-5	scripture	apparatus-explicit	Ioan. 13, 37	Ioan 13:37	A	verse			
 bon-ioan-c18-v24-27	6	apparatus:p485-5	p485-5	scripture	apparatus-explicit	Matth. 26, 34	Matth 26:34	A	verse			
 bon-ioan-c18-v24-27	6	apparatus:p485-6	p485-6	crossref	relative-bare	ibid.			unresolvable			
-bon-ioan-c18-v24-27	6	apparatus:p485-9	p485-9	crossref	lucam	Comment in Luc. 22, 60	lucam:22:60		forward			
+bon-ioan-c18-v24-27	6	apparatus:p485-9	p485-9	crossref	lucam	Comment in Luc. 22, 60	bon-luc-c22-v47-71		chunk			
 bon-ioan-c18-v24-27	6	apparatus:p485-9	p485-9	scripture	apparatus-explicit	Ioan. 18	Ioan 18	C	chapter			
 bon-ioan-c18-v24-27	6	apparatus:p486-2	p486-2	crossref	relative-bare	ibid. v. 67-72			unresolvable			
 bon-ioan-c18-v24-27	6	apparatus:p486-2	p486-2	scripture	apparatus-explicit	Matth. 26, 34	Matth 26:34	A	verse			
@@ -43918,6 +43918,155 @@ bon-luc-c22-v39-46	7	apparatus:p558-6	p558-6	scripture	apparatus-explicit	Luc. 2
 bon-luc-c22-v39-46	7	apparatus:p558-7	p558-7	scripture	apparatus-explicit	I. Ioan. 2, 16	1Ioan 2:16	A	verse			
 bon-luc-c22-v39-46	7	apparatus:p558-8	p558-8	crossref	logical	II. Sent. d. 16. a. 2. q. 3.	bon-sent-II-d16-a2-q3		chunk			
 bon-luc-c22-v39-46	7	apparatus:p558-9	p558-9	scripture	apparatus-explicit	Psalm. 118, 66	Ps 118:66	A	verse			
+bon-luc-c22-v47-71	7	latin_body	p559-2	scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26:45	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p559-3	scripture	body-ordinal	Actuum primo	Act 1:16	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Ioannis decimo octavo	Ioan 18	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p559-4	scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26:48	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p559-8	scripture	body-ordinal	Regum vigesimo	2Reg 20:9	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Proverbiorum vigesimo septimo	Prov 27	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p559-9	scripture	body-ordinal	Matthaei quinto	Matth 5:39	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p559-10	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:10	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Numerorum vigesimo quinto	Num 25	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p559-12	scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26:52	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p560-5	scripture	body-ordinal	Matthaei quinto	Matth 5:44	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p560-6	scripture	body-ordinal	Deuteronomii trigesimo secundo	Deut 32:39	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p560-7	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:4	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p560-9	scripture	body-ordinal	Isaiae decimo	Isai 10:21	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p560-11	scripture	body-ordinal	Esdrae nono	1Esdr 9:2	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Danielis decimo tertio	Dan 13	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p561-2	scripture	body-ordinal	Ioannis tertio	Ioan 3:20	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Iob vigesimo quarto	Iob 24	C	chapter			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	ad Ephesios sexto	Eph 6	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p561-3	scripture	body-ordinal	ad Ephesios quinto	Eph 5:11	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Ioannis secundo	1Ioan 2	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p561-6	scripture	body-ordinal	Marci decimo quarto	Marc 14:50	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Proverbiorum decimo nono	Prov 19	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p561-9	scripture	body-ordinal	Michaeae sexto	Mich 6:10	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p561-10	scripture	body-ordinal	Iob decimo quinto	Iob 15:34	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p561-12	scripture	body-ordinal	Ecclesiastici vigesimo quinto	Eccli 25:33	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p562-2	scripture	body-ordinal	ad Corinthios decimo quinto	1Cor 15:33	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p562-7	scripture	body-ordinal	ad Romanos octavo	Rom 8:28	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p562-10	scripture	body-ordinal	Iob trigesimo octavo	Iob 38:36	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p562-12	scripture	body-ordinal	ad Timotheum quarto	2Tim 4:2	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Sapientiae quarto	Sap 4	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p563-1	scripture	body-ordinal	Regum vigesimo	4Reg 20:3	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p563-3	scripture	body-ordinal	ad Timotheum primo	1Tim 1:13	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p563-9	scripture	body-ordinal	Iob decimo sexto	Iob 16:11	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Michaeae quinto	Mich 5	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p563-10	scripture	body-ordinal	Isaiae quinquagesimo	Isai 50:6	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Threnorum tertio	Thren 3	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p563-14	scripture	body-ordinal	Deuteronomii decimo octavo	Deut 18:15	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Sapientiae secundo	Sap 2	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p563-15	scripture	body-ordinal	Isaiae primo	Isai 1:4	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	ad Hebraeos duodecimo	Hebr 12	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p564-2	scripture	body-ordinal	Iob trigesimo	Iob 30:10	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Iob quadragesimo primo	Iob 41	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p564-7	scripture	body-ordinal	Proverbiorum vigesimo sexto	Prov 26:26	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Ieremiae decimo octavo	Ierem 18	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p564-8	scripture	body-ordinal	Marci decimo quarto	Marc 14:55	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p564-10	scripture	body-ordinal	Ioannis decimo	Ioan 10:24	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p564-11	scripture	body-ordinal	Ioannis decimo	Ioan 10:25	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p564-15	scripture	body-ordinal	ad Philippenses secundo	Phil 2:8	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	ad Hebraeos primo	Hebr 1	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p565-1	scripture	body-ordinal	Ioannis quinto	Ioan 5:18	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-3	scripture	body-ordinal	Ioannis decimo	Ioan 10:33	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-4	scripture	body-ordinal	Matthaei septimo	Matth 7:6	B	verse			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Proverbiorum nono	Prov 9	C	chapter			
+bon-luc-c22-v47-71	7	latin_body		scripture	body-ordinal	Ioannis quarto	Ioan 4	C	chapter			
+bon-luc-c22-v47-71	7	latin_body	p565-7	scripture	body-ordinal	Ecclesiastici undecimo	Eccli 11:31	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-8	scripture	body-ordinal	Marci decimo quarto	Marc 14:63	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-9	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:22	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-10	scripture	body-ordinal	Ieremiae vigesimo	Ierem 20:7	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-11	scripture	body-ordinal	Isaiae quinquagesimo tertio	Isai 53:2	B	verse			
+bon-luc-c22-v47-71	7	latin_body	p565-12	scripture	body-ordinal	Regum sexto	2Reg 6:16	B	verse			
+bon-luc-c22-v47-71	7	apparatus:p559-3	p559-3	scripture	apparatus-explicit	Ioan. 18, 2	Ioan 18:2	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p559-5	p559-5	crossref	relative-bare	ibid.			unresolvable			
+bon-luc-c22-v47-71	7	apparatus:p559-6	p559-6	scripture	apparatus-explicit	Psalm. 119, 7	Ps 119:7	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p559-6	p559-6	scripture	apparatus-explicit	Matth. 26, 50	Matth 26:50	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p559-8	p559-8	scripture	apparatus-explicit	Prov. 27, 6	Prov 27:6	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p559-9	p559-9	crossref	page	supra pag. 77, nota 9	bon-luc-c3-v10-14		chunk			fn-p77-9
+bon-luc-c22-v47-71	7	apparatus:p559-11	p559-11	scripture	apparatus-explicit	Num. 25, 11-13	Num 25:11-13	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p559-12	p559-12	crossref	page	tom. VI. pag. 480	bon-ioan-c18-v4-12		chunk			
+bon-luc-c22-v47-71	7	apparatus:p560-2	p560-2	scripture	apparatus-explicit	I. Petr. 2, 9	1Petr 2:9	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p560-4	p560-4	crossref	page	tom. VI. pag. 480, nota 8	bon-ioan-c18-v4-12		chunk			fn-p480-8
+bon-luc-c22-v47-71	7	apparatus:p560-10	p560-10	scripture	apparatus-explicit	Rom. 7, 6	Rom 7:6	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p560-11	p560-11	scripture	apparatus-explicit	Dan. 13, 5	Dan 13:5	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p560-11	p560-11	scripture	apparatus-explicit	Matth. 26, 47	Matth 26:47	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p560-11	p560-11	scripture	apparatus-explicit	Marc. 14, 43	Marc 14:43	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p560-11	p560-11	scripture	apparatus-explicit	Ioan. 18, 3	Ioan 18:3	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-1	p561-1	scripture	apparatus-explicit	Ioan. 8, 12	Ioan 8:12	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-2	p561-2	scripture	apparatus-explicit	Iob 24, 15	Iob 24:15	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-2	p561-2	scripture	apparatus-explicit	Eph. 6, 12	Eph 6:12	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-3	p561-3	scripture	apparatus-explicit	I. Ioan. 2, 11	1Ioan 2:11	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-5	p561-5	scripture	apparatus-explicit	Matth. 26, 58	Matth 26:58	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-5	p561-5	crossref	ioan-paragraph	Comment. in Ioan. c. 18. n. 38	bon-ioan-c18-v13-23		chunk			n-38
+bon-luc-c22-v47-71	7	apparatus:p561-5	p561-5	scripture	apparatus-explicit	Matth. 26, 57	Matth 26:57	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-5	p561-5	scripture	apparatus-explicit	Ioan. 18, 13	Ioan 18:13	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-6	p561-6	scripture	apparatus-explicit	Matth. 26, 56	Matth 26:56	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-6	p561-6	scripture	apparatus-explicit	Prov. 19, 7	Prov 19:7	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-6	p561-6	scripture	apparatus-explicit	Ps. 87, 9	Ps 87:9	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-8	p561-8	crossref	page	tom. VI. pag. 483, nota 1	bon-ioan-c18-v13-23		chunk			fn-p483-1
+bon-luc-c22-v47-71	7	apparatus:p561-10	p561-10	scripture	apparatus-explicit	Luc. 12, 49	Luc 12:49	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-10	p561-10	scripture	apparatus-explicit	Matth. 24, 12	Matth 24:12	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-11	p561-11	scripture	apparatus-explicit	Matth. 26, 72	Matth 26:72	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-12	p561-12	scripture	apparatus-explicit	Gen. 3, 6	Gen 3:6	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-12	p561-12	scripture	apparatus-explicit	Eccli. 42, 13	Eccli 42:13	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p561-12	p561-12	scripture	apparatus-explicit	Ioan. 18, 16	Ioan 18:16	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-1	p562-1	scripture	apparatus-explicit	Matth. 16, 16	Matth 16:16	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-3	p562-3	scripture	apparatus-explicit	Luc. 22, 34	Luc 22:34	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-3	p562-3	scripture	apparatus-explicit	Matth. 26, 34	Matth 26:34	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-5	p562-5	scripture	apparatus-explicit	Ioan. 18, 13	Ioan 18:13	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-5	p562-5	crossref	page	tom. VI. pag. 485, nota 9	bon-ioan-c18-v24-27		chunk			fn-p485-9
+bon-luc-c22-v47-71	7	apparatus:p562-5	p562-5	scripture	apparatus-explicit	Ioan. 18	Ioan 18	C	chapter			
+bon-luc-c22-v47-71	7	apparatus:p562-6	p562-6	crossref	page	supra pag. 435	bon-luc-c17-v11-19		chunk			
+bon-luc-c22-v47-71	7	apparatus:p562-6	p562-6	scripture	apparatus-explicit	Ps. 91	Ps 91	C	chapter			
+bon-luc-c22-v47-71	7	apparatus:p562-6	p562-6	crossref	page	tom. III. pag. 676, nota 4	bon-sent-III-d31-a1-q1+bon-sent-III-d31-a1-q2		page-multi			
+bon-luc-c22-v47-71	7	apparatus:p562-8	p562-8	crossref	page	supra pag. 558, nota 7	bon-luc-c22-v39-46		chunk			fn-p558-7
+bon-luc-c22-v47-71	7	apparatus:p562-9	p562-9	scripture	apparatus-explicit	Ioan. 21, 15-17	Ioan 21:15-17	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-9	p562-9	crossref	ioan-paragraph	Comment. in Ioan. c. 21. n. 38	bon-ioan-c21-v15-17		chunk			n-38
+bon-luc-c22-v47-71	7	apparatus:p562-12	p562-12	scripture	apparatus-explicit	Ps. 101, 20	Ps 101:20	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-13	p562-13	scripture	apparatus-explicit	Matth. 26, 75	Matth 26:75	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-13	p562-13	scripture	apparatus-explicit	Marc. 14, 72	Marc 14:72	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-13	p562-13	crossref	page	tom. VI. pag. 264, nota 12	bon-ioan-c1-v35-42		chunk			fn-p264-12
+bon-luc-c22-v47-71	7	apparatus:p562-13	p562-13	scripture	apparatus-explicit	Sap. 4, 15	Sap 4:15	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-13	p562-13	scripture	apparatus-explicit	Ps. 103, 32	Ps 103:32	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p562-15	p562-15	crossref	relative-bare	ibid.			unresolvable			
+bon-luc-c22-v47-71	7	apparatus:p563-2	p563-2	scripture	apparatus-explicit	Psalm. 6, 7	Ps 6:7	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-4	p563-4	crossref	page	supra pag. 558, nota 12	bon-luc-c22-v47-71		chunk			fn-p558-12
+bon-luc-c22-v47-71	7	apparatus:p563-7	p563-7	scripture	apparatus-explicit	I. Cor. 1, 24	1Cor 1:24	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-7	p563-7	crossref	page	supra pag. 96, nota 4	bon-luc-c4-v14-22		chunk			fn-p96-4
+bon-luc-c22-v47-71	7	apparatus:p563-10	p563-10	scripture	apparatus-explicit	Thren. 3, 30	Thren 3:30	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-11	p563-11	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-11	p563-11	scripture	apparatus-explicit	Esther 15, 17	Esth 15:17	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-14	p563-14	crossref	page	supra pag. 172, nota 3	bon-luc-c7-v1-16		chunk			fn-p172-3
+bon-luc-c22-v47-71	7	apparatus:p563-14	p563-14	crossref	page	pag. 226, nota 4	bon-luc-c9-v18-27		chunk			fn-p226-4
+bon-luc-c22-v47-71	7	apparatus:p563-14	p563-14	scripture	apparatus-explicit	Sap. 2, 19	Sap 2:19	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-16	p563-16	scripture	apparatus-explicit	Psalm. 68, 10	Ps 68:10	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p563-16	p563-16	scripture	apparatus-explicit	Hebr. 12, 3	Hebr 12:3	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-4	p564-4	scripture	apparatus-explicit	Psalm. 2, 2	Ps 2:2	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-4	p564-4	scripture	apparatus-explicit	Iob 41, 6	Iob 41:6	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-6	p564-6	scripture	apparatus-explicit	Psalm. 21, 17	Ps 21:17	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-7	p564-7	scripture	apparatus-explicit	Ier. 18, 23	Ierem 18:23	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-13	p564-13	scripture	apparatus-explicit	Matth. 22, 43	Matth 22:43	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-13	p564-13	scripture	apparatus-explicit	Luc. 20, 44	Luc 20:44	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-14	p564-14	scripture	apparatus-explicit	Matth. 22, 42	Matth 22:42	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-15	p564-15	scripture	apparatus-explicit	Ps. 109, 1	Ps 109:1	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-15	p564-15	scripture	apparatus-explicit	Hebr. 1, 3	Hebr 1:3	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p564-15	p564-15	scripture	apparatus-explicit	Phil. 2, 9	Phil 2:9	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-3	p565-3	scripture	apparatus-explicit	Ps. 81, 6	Ps 81:6	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-3	p565-3	crossref	ioan-paragraph	Comment. in Ioan. c. 10. n. 44.	bon-ioan-c10-v22-42		chunk			n-44
+bon-luc-c22-v47-71	7	apparatus:p565-4	p565-4	crossref	page	supra pag. 191, nota 2	bon-luc-c8-v1-10		chunk			fn-p191-2
+bon-luc-c22-v47-71	7	apparatus:p565-4	p565-4	scripture	apparatus-explicit	Prov. 9, 7	Prov 9:7	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-5	p565-5	scripture	apparatus-explicit	Ioan. 9, 36	Ioan 9:36	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-5	p565-5	scripture	apparatus-explicit	Ioan. 4, 25	Ioan 4:25	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-6	p565-6	scripture	apparatus-explicit	Luc. 20, 20	Luc 20:20	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-9	p565-9	scripture	apparatus-explicit	Matth. 26, 57	Matth 26:57	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-9	p565-9	scripture	apparatus-explicit	Marc. 14, 53	Marc 14:53	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-9	p565-9	crossref	ioan-paragraph	Comment. in Ioan. c. 18. n. 36.	bon-ioan-c18-v13-23		chunk			n-36
+bon-luc-c22-v47-71	7	apparatus:p565-10	p565-10	scripture	apparatus-explicit	Luc. 9, 22	Luc 9:22	A	verse			
+bon-luc-c22-v47-71	7	apparatus:p565-12	p565-12	scripture	anaphor->body-ordinal	ibid. v. 23	2Reg 6:23	B	verse	yes	body: Regum sexto	
 bon-luc-c3-v1-9	7	latin_body		scripture	body-ordinal	Ioannis primo	Ioan 1	C	chapter			
 bon-luc-c3-v1-9	7	latin_body	p70-2	scripture	body-ordinal	Danielis secundo	Dan 2:42	B	verse			
 bon-luc-c3-v1-9	7	latin_body		scripture	anaphor->body-ordinal	ibid	Dan 2:42	B	verse	yes	Danielis secundo	
