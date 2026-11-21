@@ -6978,6 +6978,21 @@ KNOWN_TOTALS_VOL7 = {
              # anchors L 1-7 / R 8-16 (nn.8-10 print L, anchor R). Gutter 1295. p.575: para 36's
              # last two lines head 575L above the t3 *De crucifixione Christi dicuntur duo.*, no
              # anchor in them; all of p.575's notes are bon-luc-c23-v32-43's.
+    575: 11, # bon-luc-c23-v32-43 (paras 37-39 head; t3 *De crucifixione Christi dicuntur duo.*
+             # 575L top; n.1 *quinto loco*). n.11 (Comestor ... Ambros. X. in Luc. n. 114 ... non
+             # constat) runs over the PAGE 575R -> head of 576L. Right block opens n.10. Gutter 1151.
+    576: 15, # bon-luc-c23-v32-43 (paras 39 tail-41 head). n.3 (Beda ... vexilla martyrii) runs over
+             # the gutter L->R. Gutter 1310.
+    577: 15, # bon-luc-c23-v32-43 (paras 41 tail-43 head). n.10 (ordinaria ... in Ioan. c. 19. n. 35.
+             # seq. et 43.) runs over the gutter L->R. Gutter 1135.
+    578: 15, # bon-luc-c23-v32-43 (paras 43 tail-45 head). n.7 (ori eius ... myrrhatum vinum) runs
+             # over the gutter L->R. Right block opens on n.7's tail, then n.8. Gutter 1326.
+    579: 14, # bon-luc-c23-v32-43 (paras 45 tail-49 head). n.8 (ordinaria ... supra pag. 253, nota 1)
+             # runs over the gutter L->R. Blocks L 1-8 / R (8) 9-14. Gutter 1141.
+    580: 14, # bon-luc-c23-v32-43 (paras 49 tail-52). No runover. Blocks L 1-8 / R 9-14; anchors
+             # L 1-7 / R 8-14. Gutter 1325. p.581: para 52's last two lines head 581L above the t3
+             # *De Christi morte et tumulatione dicuntur duo.*, no anchor in them; all of p.581's
+             # notes are bon-luc-c23-v44-56's (n.1 at para 53 *tumulationem*).
 }
 
 KNOWN_TOTALS_BY_VOL = {
