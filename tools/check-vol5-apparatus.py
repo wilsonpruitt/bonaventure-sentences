@@ -7178,6 +7178,16 @@ KNOWN_TOTALS_VOL7 = {
              # *peccatorum*); nn.2-9 are bon-thren-c3-v43-66's (para 45 *Samech*, *Operuisti in
              # furore*, opens 644L ~0.16; n.2 at *compassionem*). Blocks L 1-4 / R 5-9 (as seen
              # at 0.25x; c3-v43-66 to verify its own). Gutter 1245 (rows 0.03-0.15, band 1228-1259).
+             # bon-thren-c3-v43-66 VERIFIED: n.2 anchors *ibi* after *compassionem* (para 45);
+             # blocks L 1-4 / R 5-9 CONFIRMED; anchors L 1-5 / R 6-9 (n.5 *Isaias* para 47 prints
+             # R, anchors L). Gutter for its region 1252 (rows 0.16-0.75, band 1223-1281).
+    645: 10, # bon-thren-c3-v43-66 (paras 51 tail-57). Blocks L 1-4 / R 5-10; anchors L 1-4 /
+             # R 5-10. Gutter 1166 (window median; the profile's band is 20 px, centre rule faint).
+    646: 10, # bon-thren-c3-v43-66 (paras 57 tail-65). Blocks L 1-5 / R 6-10; anchors L 1-5 /
+             # R 6-10. Gutter 1241 (band 1219-1263).
+    647: 9,  # SHARED: bon-thren-c3-v43-66 owns nn.1-3 (paras 66-68, above `Capitulum IV.` at
+             # ~0.30); nn.4-9 are bon-thren-c4-v1-22's (n.4 *Rabanus* in Cap. IV para 1). Blocks
+             # L 1-6 / R 7-9 (as seen at 0.25x). Gutter 1165 for the upper region (rows 0.04-0.28).
 }
 
 KNOWN_TOTALS_BY_VOL = {
