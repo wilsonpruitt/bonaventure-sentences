@@ -259,7 +259,7 @@ Every boundary below was read on its plate.
 
 Sum 44.8 pp. `title_la` per Luke's ruling 4: no rubric exists, so **the lemma plus the author's own dividing
 words** (chunk 3: *Peccatum peccavit Ierusalem: secunda pars principalis, ubi subdit praedictae desolationis
-rationem*); the Prooemium and the capitulum-opening chunks take the lemma of ¶ 1.
+rationem*); ~~the Prooemium and the capitulum-opening chunks take the lemma of ¶ 1.~~ **[AMENDED by ruling 192, Appendix register check, 2026-11-21 ("Approve all"): the Prooemium takes the lemma of ¶ 1; **a capitulum-opening chunk takes the incipit of the capitulum's first verse** (its ¶ 1 is the divisio and has no lemma; chunks 5, 7 and 10, each read on its plate). The struck text is kept visible.]**
 — ⚠ Chunk 3 is 2.7 pp, at the bottom of the range, and chunks 2 and 4 are a little over 6. *Alt: four chunks in
 Cap. I (v. 1–7 · 8–11 · 12–19 · 20–22 = 6.1 / 2.7 / 4.3 / 2.0).* Cost: an eleventh agent for a 2-page chunk; the
 gain is that all five parts of Cap. I open or share a chunk cleanly. *Alt: three in Cap. II (v. 1–10 · 11–17 ·
@@ -273,7 +273,7 @@ gain is that all five parts of Cap. I open or share a chunk cleanly. *Alt: three
   English: "Here begins the Exposition of Lamentations." / "Chapter N." / "Here it ends." (the corpus's built
   renderings of *Incipit* / *Explicit* govern; the builder greps one before writing).
 - **The Hebrew letter at a verse head: bold, in the line, where it stands, both languages**: `2. (Vers. 1.).
-  **Aleph.** Dicit ergo: *Quomodo.*` / `2. (Verse 1.). **Aleph.** He says therefore: *How.*` Small capitals →
+  **Aleph.** Dicit ergo: *Quomodo.*` / ~~`2. (Verse 1.). **Aleph.** He says therefore: *How.*`~~ `2. (Vers. 1.). **Aleph.** He says therefore: *How.*` **[AMENDED by ruling 187, Appendix register check, 2026-11-21 ("Approve all"): the example is corrected to Luke's `(Vers. N.)`, which this ruling's own tag clause carries. The struck text is kept visible.]** Small capitals →
   bold is the corpus's standing rendering of an in-line small-cap label (`**Contra:**`, `**Respondeo:**`). A
   letter the prose discusses stays italic as printed.
 - **Latin spelling as printed** (*Ghimel, Vau, Iod, Phe, Res, Thau*). **English = the Douay's own letter names**
@@ -316,10 +316,10 @@ after chunk 2 (proposal 170).** Counts are text-layer stems over pp. 607–651, 
 - ⭐ **The vocabulary of grief stays as many words as the Latin has.** *lamentatio*, *lamentari* (≈ 62) →
   "lamentation", "to lament" · *planctus*, *plangere* (≈ 44) → **"mourning", "to mourn"** (the Douay at the
   theme verse, Eccle. 3, 4, "a time to mourn", which the Prooemium turns over word by word) · *luctus*, *lugere*
-  (≈ 23) → **"grief", "to grieve"** · *fletus*, *flere* (≈ 15) → "weeping", "to weep" · *gemitus*, *gemere*
+  (≈ 23) → **"grief", "to grieve"** · *fletus*, *flere* (≈ 15) → "weeping", "to weep" **[AMENDED by ruling 183, Appendix register check, 2026-11-21 ("Approve all"): the row reads *fletus*, *flere* **and** *ploratus*, *plorare* → "weeping", "to weep"; *deplorare* "deplore"; a builder who meets the two set against each other stops and reports. The struck text is kept visible.]** · *gemitus*, *gemere*
   (≈ 31) → "groaning", "to groan" · *ululatus* → "howling" · *querimonia* → "complaint" · *dolor* → "sorrow" ·
   *tristitia* → "sadness" · *desolatio* (≈ 59) → "desolation" · *tribulatio* (≈ 37) → "tribulation".
-  **Inside a quotation the Douay's wording at that verse stands** (the six-mercy-nouns rule, ruling 12), and it
+  ~~**Inside a quotation the Douay's wording at that verse stands**~~ **[AMENDED by ruling 177, Appendix register check, 2026-11-21 ("Approve all"): "**Inside a quotation the Douay's wording at that verse stands, unless the exposition takes up the word (ruling 20).**" Jer. 4:8 *plangite* (glossed word by word in ¶ 2) is therefore "mourn"; Jer. 6:26 is not glossed and keeps the Douay, with `tr-planctus` there. **And the *otium* / *quies* / *vacatio* rows of this work are Luke's ruling 32's as amended through ruling 57** (ruling 179): *quies*, *requies*, *quiescere* "rest", *quietus* "quiet", *otium* "leisure", *vacatio*, *vacare* "free(dom)" with `tr-vacare`. The struck text is kept visible.]** (the six-mercy-nouns rule, ruling 12), and it
   will sometimes cross these: at Ier. 6, 26, which the Prooemium quotes on p. 607 (*luctum unigeniti fac tibi,
   planctum amarum*), the Douay reads "mourning … lamentation", so there the quotation keeps the Douay and the
   body prose glossing it keeps the register, with `tr-planctus` at that first site.

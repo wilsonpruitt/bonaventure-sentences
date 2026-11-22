@@ -1458,10 +1458,10 @@ shape, rulings 1–16): `manual-review/appendix-threni-pilot-scouting.md` § pro
   "Appendix · at the least doubtful (*saltem dubium*)" (chosen over "of doubtful authenticity") · **163** no modern
   attribution scholarship added · **164** chunk unit: Luke's ruling 1, cut only at a capitulum's principal parts; the
   p. 604 gate's item 145 member-paragraph joint is NOT needed and NOT ruled · **165** TEN Threni chunks as tabled (the
-  table is the manifest; every boundary plate-read before its build) · **166** headings, Hebrew letters (bold in-line, Douay
-  names, glosses never corrected against the Hebrew) and tags as printed · **167** register carried unchanged · **168** new
+  table is the manifest; every boundary plate-read before its build; **its `title_la` clause AMENDED by ruling 192**) · **166** headings, Hebrew letters (bold in-line, Douay
+  names, glosses never corrected against the Hebrew) and tags as printed (**example tag AMENDED to `(Vers. 1.)` by ruling 187**) · **167** register carried unchanged · **168** new
   working register as proposed, incl. *planctus* "mourning" / *luctus* "grief" with `tr-planctus` at the first site;
-  reviewed with sites in view at the check · **169** the volume's 17th Corrigenda entry applied at build under ruling 8,
+  reviewed with sites in view at the check (**reviewed: quotation sentence, *fletus* row and *otium* / *quies* / *vacatio* rows AMENDED by rulings 177, 183, 179; in place in the scouting sheet, struck text kept**) · **169** the volume's 17th Corrigenda entry applied at build under ruling 8,
   appended to p. 624 n. 9 · **170** ONE register check (after Threni chunk 2), ONE gate and ONE deploy for the whole
   Appendix, at p. 655 · **171** one Opus agent per chunk, incremental-append; the burn is NOT approved by this ruling.
 - **172** `oratio-dominica`, book 21, ONE chunk `bon-orat` · **173** the same status line, Innocent III named in the
@@ -1470,3 +1470,103 @@ shape, rulings 1–16): `manual-review/appendix-threni-pilot-scouting.md` § pro
 
 ⛔ **The build needs its own "which model, and go?"** (estimate ≈ 3.7M tokens for 11 chunks on Opus, ≈ 4.5M with the check
 and the gate). The front is `bon-thren-` chunk 1 per ruling 165's table.
+
+# APPENDIX REGISTER CHECK — RULINGS 177–195 (Wilson, 2026-11-21; "Approve all")
+
+Binding summary. **The sheet's ⭐ recommendations ARE the ruling text**: `manual-review/appendix-threni-register-check.md`
+items **177–195** (sheet committed at `ba66b5f`). Applied in one commit: 22 lines changed and two `tr-` definitions
+added in the two built chunks (Prooemium 4 lines + `tr-saltus`; `bon-thren-c1-v1-7` 14 English lines, 1 definition
+line, 3 Latin whitespace joins + `tr-vacare`), both chunks' `## Notes` brought into line (false claims struck, kept
+visible), and three ruling sentences amended in place in `appendix-threni-pilot-scouting.md` (struck text kept
+visible): **165**'s `title_la` clause (ruling 192), **166**'s example tag (ruling 187), **168**'s quotation sentence,
+*fletus* row and the *otium* / *quies* / *vacatio* rows (rulings 177, 183, 179).
+
+- **177** *planctus* "mourning" / *luctus* "grief" / *lamentatio* "lamentation" RATIFIED for the work; ruling 168's
+  quotation sentence AMENDED: "Inside a quotation the Douay's wording at that verse stands, unless the exposition takes
+  up the word (ruling 20)." Jer. 4:8 *plangite* → "mourn"; `tr-planctus` moved to Jer. 6:26 and its last sentence
+  reworded · **178** the lemma rule (sheet item 178, quoted in the table below as procedure rule 1); *Sacerdotes eius
+  gementes* → "Her priests groan" (¶¶ 13, 17, 18); "grieve" at Lam. 1:4 and "comfort" at Lam. 1:2 stand · **179** the
+  carried register decides *quies* / *otium* / *vacatio* (Luke's ruling 32 with ruling 57's row); no new ruling;
+  `tr-vacare` at each chunk's first *vaca-* site · **180** *saltus* "dance" / "leap" split kept; `tr-saltus` at the
+  Prooemium's first "leap" · **181** status line, landing block, Attribution sentence and index label RATIFIED as
+  built; "Cite this" REWORDED (sheet item 181); the JSON-LD `author` and the reading-layer `author` must stop naming
+  Bonaventure for the two Appendix works — **all three code changes QUEUED for ONE commit at the p. 655 gate, before the
+  one deploy, with `~/open-corpus/PLAN.md` read first (a deploy blocker, not a build blocker)** · **182** the Douay
+  restored at six verses in chunk 2 (II Kings 8:2, 8:6; Ps. 73:6; Jer. 14:2 twice; Ezech. 21:31; Ezech. 34:8); four
+  Quaracchi-wording loci disclosed (Jer. 3:1, Luke 8:45, Deut. 28:36, 28:25)
+- **183** *plorare* / *flere* both "weep" RATIFIED (ruling 168's row gains *ploratus*, *plorare*; *deplorare*
+  "deplore"); report where they are set against each other · **184** *hostis* / *adversarius* "adversary", *inimicus*
+  "enemy" RATIFIED; c1 ¶ 24 *de hostibus* conformed · **185** the rhetorical terms and their notes RATIFIED as built;
+  *querimonia* absent, still open for the builders; c1 ¶ 8 *tum condignationem* kept as printed, **its identification
+  with Cicero's place of *conquestio* (*De inventione* I c. 55, the thirteenth) for the p. 655 gate to check against
+  the text** · **186** the *lug-* adjectives, *moeror*, the two house-word batches and `tr-pietas` RATIFIED as built ·
+  **187** letters, glosses and `(Vers. N.)` RATIFIED; ruling 166's example corrected to `(Vers. 1.)`; c1 ¶ 23 "This and
+  this life" (no added verb); `tr-alphabetum`'s parenthesis on *Iod* struck (the gate restores it if the letter census
+  bears it out) · **188** two citation forms conformed (ruling 132: "in Luke, the second chapter"; "in the fourth of
+  Kings, the last chapter") · **189** the four alphabetic-Psalm incipits (prooem ¶ 13) Englished on the Douay; the
+  other Latin stands
+- **190** three Latin whitespace joins repaired in chunk 2 (`eius gementes`, plate-confirmed p. 613L; `experti sunt` on
+  one line; one space after `in Ieremia:`) · **191** parity clean, nothing to change · **192** structure RATIFIED;
+  ruling 165's `title_la` clause read as "a capitulum-opening chunk takes the incipit of the capitulum's first verse"
+  (amended in place); p. 608 n. 7 *A C* as printed, **one plate at the p. 655 gate (Prolegomena p. XIV, § 5)**; p. 614
+  n. 9 `[so printed]` ratified · **193** the builders' records corrected in both `## Notes` · **194** the attribution
+  flag for `index/*.tsv` = **a sidecar `index/works.tsv`** written by `tools/build-index-json.py`, plus one line in
+  `export/README.md`, **at the p. 655 gate** with the volume-close chores · **195** the register table below is the
+  builders' sheet for the remaining nine (eight Threni + `bon-orat`): **every remaining brief points at it.**
+
+**OWED AT THE p. 655 GATE (deploy blockers; none is a build blocker):** (1) `site/src/components/chunk-view.tsx`
+"Cite this" for a `dubium` work → "*{title}* (at the least doubtful, *saltem dubium*), {unit}, in S. Bonaventurae
+*Opera Omnia* (Quaracchi, 1895), tom. VII, Appendix, pp. …"; (2) `chunk-view.tsx` JSON-LD: no `author` for a `dubium`
+work, plus the `disambiguatingDescription`; (3) `site/scripts/lib/reading-layer.mjs` and `build-export.mjs`:
+`author: null`, `attribution`, `attribution_note` for a `dubium` work, after `~/open-corpus/PLAN.md` is read —
+(1)–(3) in ONE commit before the one deploy; (4) `index/works.tsv` (ruling 194); (5) Cicero's place for c1 ¶ 8 and
+the *A C* plate (rulings 185, 192); (6) the exported `## Notes` (`apparatus.translators_notes`) carry ruling numbers
+and chunk ids corpus-wide (sheet item 193 no. 5, older than the Appendix). Also left open, each with its owner:
+*querimonia*; *moestitia* beside *tristitia*, *moeror* beside *dolor*; *ploratus* against *fletus* (the builders report);
+the fifteen letter names not yet read (each builder); Wilson's own look at the status line on a rendered page.
+
+## Item 195 — the register sheet for the remaining builders (verbatim from the sheet)
+
+Settled words for the *Expositio Threnorum* (and, where they occur, the *Oratio Dominica*), as they stand **if items
+177–189 are approved**. Everything in Luke's rulings 11, 12 and 32 still binds (ruling 167); only the rows this work
+adds or tests are here.
+
+| Latin | English | rule, and where settled |
+|---|---|---|
+| *planctus*, *plangere* | "mourning", "to mourn" | every site in the author's prose; `tr-planctus` stands in the Prooemium (177) |
+| *luctus*, *lugere* | "grief", "to grieve" | prose and lemma; the Douay's "mourn" in a quoted verse nothing leans on (177) |
+| *lugubris*, *lugubritas* · *luctuositas*, *luctuose* | "doleful", "dolefulness" · "grievousness", "grievingly" | (186) |
+| *lamentatio*, *lamentari*, *lamentum* · *lamentativus* | "lamentation", "to lament" · "lamentative" | (168) |
+| *fletus*, *flere* **and** *ploratus*, *plorare* · *deplorare* | "weeping", "to weep" · "deplore" | one English word for the two; report if the text sets them against each other (183) |
+| *gemitus*, *gemere* | "groaning", "to groan" | prose **and lemma** (Lam. 1:4 "Her priests groan") (178) |
+| *ululatus*, *ululare* · *eiulare* | "howling", "to howl" · "to wail" | (168; Prooemium) |
+| *dolor* · *tristitia* · *moestitia* · *moeror* | "sorrow" · "sadness" · "sadness" · "dejection" | report where *moestitia* / *tristitia* or *moeror* / *dolor* meet (186) |
+| *desolatio* · *tribulatio* · *afflictio* · *amaritudo* | "desolation" · "tribulation" · "affliction" · "bitterness" | (168) |
+| *consolatio* · *consolari* · *solatium* | "consolation" · the Douay's "comfort" at the lemma, "console" otherwise · "solace" | (178, the control) |
+| *saltus*, *saltare* · *salire*, *saltus* as a leap | "dance", "to dance" · "to leap", "leap" | Prooemium only so far; `tr-saltus` (180) |
+| *hostis* **and** *adversarius* · *inimicus* | "adversary" · "enemy" | the Douay's pair at Lam. 1:5, followed in the lemma (184) |
+| *quies*, *requies*, *quiescere* · *quietus* · *inquietatio* | "rest" · "quiet" · "disquiet" | Luke's ruling 32 (179) |
+| *otium* | "leisure" | Luke's ruling 57 (179) |
+| *vacatio*, *vacare* | "freedom", "to be free (for / from)", by construction; never "rest", never "leisure" | `tr-vacare` at each chunk's first site (179) |
+| *conquestio*, *questio* · *conqueri* · *indignatio* · *locus* | "complaint" · "to complain" · "indignation" · "place" | `tr-conquestio` stands in the Prooemium; report *querimonia* (185) |
+| *membrum* · *colon*, *cola*, *comma* · *articulus* · *dissolutio*, *dissolutum* · *color* | "member" · kept · "article" · "dissolution", "the dissolute" · "colour" | `tr-dissolutio` stands in the Prooemium (185) |
+| *alphabetum* · *interpretatur*, *interpretatio* · *connexio* | "alphabet" (also of a chapter) · "is interpreted", "interpretation" · "connexion" | (168) |
+| the letter at a verse head · in the prose | **bold**, in the line, the Douay's name · *italic* | no point added where the print has none; glosses as the author gives them, bare, never corrected; `tr-alphabetum` stands at Cap. I ¶ 2 (187) |
+| `(Vers. N.).` | `(Vers. N.).` in the English | Luke's rendering (187) |
+| *synagoga* · *Ecclesia* | "the synagogue" (capital as printed) · "the Church" | (168) |
+| *Glossa* · *Glossulae* · *interlinearis*, *ordinaria* · *Prothemata* · *Postilla* | "the Gloss" · "the Little Glosses" · "interlinear", "ordinary" · kept · "Postil" | (168; 186) |
+| *captivatio* · *depopulatio* · *deiectio* · *vilipensio* · *rememoratio* · *exaggerare* | "captivation" · "depopulation" · "casting down" · "setting at naught" · "remembrance" · "heighten" | (186) |
+| *pietas* (God's) | "piety" + `tr-pietas` at the chunk's first site | Luke's ruling 12 |
+| *Allegorice* · *Moraliter* · *Spiritualiter* · *mystice* · *ad litteram* | "Allegorically" · "Morally" · "Spiritually" · "mystically" · "according to the letter" | ruling 167 |
+| the author | "the author" in our Notes, never "Bonaventure" | ruling 168; the fixed **Attribution.** sentence copied verbatim |
+
+**Four rules of procedure for the builders, each earned in these two chunks:**
+1. **The lemma** keeps the Douay unless the exposition takes up its word, or the Douay's word belongs to another
+   Latin word in this table (item 178). Say which, in the Notes.
+2. **A quoted verse** keeps the Douay unless the author glosses its word (ruling 20). Before a verse goes into the
+   Notes as "Douay unchanged", it is compared with the Douay, word for word (item 182).
+3. **A carried row is read in ruling 32's table as it now stands**, not from memory of Vol V (item 179).
+4. **Citations:** "Book, the Nth chapter"; "the last chapter"; a Psalm or hymn named by incipit is Englished unless
+   the Latin words themselves are the point (items 188, 189).
+
+The front: `bon-thren-c1-v8-11` (pp. 616–619, ruling 165 row 3), its brief pointing at the table above.
