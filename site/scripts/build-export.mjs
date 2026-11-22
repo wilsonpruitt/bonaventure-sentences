@@ -50,7 +50,7 @@ fs.mkdirSync(txtDir, { recursive: true });
 for (const r of records) {
   const header = [
     r.title,
-    `by ${r.author}`,
+    r.author ? `by ${r.author}` : r.author_note,
     `Source text: ${r.license_source}. English translation/apparatus/encoding: ${r.license_translation}, Wroot Press.`,
     r.url,
     "-".repeat(40),
@@ -71,8 +71,8 @@ const totalWords = records.reduce(
 );
 const readme = `# Bonaventure — bulk export
 
-Generated ${today}. ${records.length} chunks (Opera Omnia, Books I-IV of the
-Commentary on the Sentences plus Volume V), ~${totalWords.toLocaleString()} words of English.
+Generated ${today}. ${records.length} chunks (Quaracchi *Opera Omnia*, Vols. I–VII as far as
+translated), ~${totalWords.toLocaleString()} words of English.
 
 ## Files
 
@@ -81,6 +81,17 @@ Commentary on the Sentences plus Volume V), ~${totalWords.toLocaleString()} word
   apparatus notes, source-edition citation, license fields.
 - \`${txtTarName}\` — plain-text mirror of each chunk as \`<id>.txt\`
   (English only, headered), one file per chunk inside the archive.
+
+\`apparatus.working_notes\` is the project's own working record for the chunk
+(provenance, page map, the edition's marginalia, readings kept as printed). It
+is not part of the translation; its references to "ruling N" and to chunk ids
+point into the project's internal decision log. The translator's notes a reader
+sees are the \`tr-\` entries in \`apparatus.notes\`.
+
+\`index/works.tsv\` in the repository lists every work with its attribution; the
+two works of the Appendix to Tome VII (\`bon-thren-…\`, \`bon-orat\`) are printed
+by the editors as at the least doubtful (*saltem dubium*) and carry
+\`author: null\` with an \`author_note\` in this export.
 
 ## License
 

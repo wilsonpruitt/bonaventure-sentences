@@ -191,9 +191,12 @@ const VOL6_WORKS = [
 ];
 
 // Vol VII, same contract. Luke's body is pp. 3–604 (lucam-pilot-scouting.md);
-// the Appendix's two small works (ruling 7) join this list when they come up.
+// the Appendix's two small works (ruling 7) follow it, labelled as the editors
+// print them (p. 655 gate, ruling 198: `complete: true` set at that gate).
 const VOL7_WORKS = [
-  { slug: "lucam", title: "Commentarius in Evangelium S. Lucae", first: 3, last: 604, complete: false },
+  { slug: "lucam", title: "Commentarius in Evangelium S. Lucae", first: 3, last: 604, complete: true },
+  { slug: "threnos", title: "Expositio Threnorum Ieremiae Prophetae", first: 607, last: 651, complete: true, attribution: "dubium" },
+  { slug: "oratio-dominica", title: "Expositio Orationis Dominicae", first: 652, last: 655, complete: true, attribution: "dubium" },
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS };
@@ -455,6 +458,7 @@ const volumes = VOLUMES.map((v) => {
               done: count(workPages.get(w.slug)),
               total: w.last - w.first + 1,
               complete: w.complete,
+              ...(w.attribution ? { attribution: w.attribution } : {}),
               approxEnd: false,
             })),
           }

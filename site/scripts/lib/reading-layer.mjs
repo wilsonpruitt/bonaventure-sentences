@@ -11,6 +11,10 @@
 
 const SITE_URL = "https://bonaventure.wrootpress.com";
 const AUTHOR = "St. Bonaventure";
+// The two works of the Tome VII Appendix (p. 655 gate, ruling 197; Open
+// Corpus PLAN Appendix E: "author_note if disputed"): no author is named.
+const DUBIUM_NOTE =
+  "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem dubium).";
 const LICENSE_SOURCE = "Public Domain Mark 1.0";
 const LICENSE_TRANSLATION = "CC BY-NC 4.0";
 const LICENSE_APPARATUS = "CC BY-NC 4.0";
@@ -61,7 +65,8 @@ export function buildRecord({ book, dist, q }) {
     collection: book.title,
     title: q.title,
     title_alt: [q.titleLa, q.titleEn].filter(Boolean),
-    author: AUTHOR,
+    author: book.attribution === "dubium" ? null : AUTHOR,
+    ...(book.attribution === "dubium" ? { author_note: DUBIUM_NOTE, attribution: "dubium" } : {}),
     languages: ["en", "la"],
     source_edition: {
       title: SOURCE_EDITION_TITLE,
@@ -76,7 +81,7 @@ export function buildRecord({ book, dist, q }) {
       notes: (q.apparatus || []).map((a) => ({ id: a.id, la: a.la, en: a.en })),
       latin_scholion: q.latinScholion || null,
       english_scholion: q.englishScholion || null,
-      translators_notes: q.notes || null,
+      working_notes: q.notes || null,
     },
     provenance: {
       method:
@@ -93,7 +98,7 @@ export function buildRecord({ book, dist, q }) {
 export function plainTextSibling(record) {
   const lines = [
     record.title,
-    `by ${record.author}`,
+    record.author ? `by ${record.author}` : record.author_note,
     `Source text: ${record.license_source}. English translation/apparatus/encoding: ${record.license_translation}, Wroot Press.`,
     record.url,
     "-".repeat(40),
@@ -103,4 +108,4 @@ export function plainTextSibling(record) {
   return lines.join("\n");
 }
 
-export { SITE_URL, AUTHOR, LICENSE_SOURCE, LICENSE_TRANSLATION, LICENSE_APPARATUS };
+export { SITE_URL, AUTHOR, DUBIUM_NOTE, LICENSE_SOURCE, LICENSE_TRANSLATION, LICENSE_APPARATUS };

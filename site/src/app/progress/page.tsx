@@ -22,6 +22,7 @@ type Volume = (typeof progress.volumes)[number] & {
     total: number;
     complete: boolean;
     approxEnd?: boolean;
+    attribution?: string;
   }[];
   pendingPages?: number;
   nonTextLeaves?: number;
@@ -318,7 +319,13 @@ export default function ProgressPage() {
                       className={`prog-work${w.complete ? "" : " prog-work--pending"}`}
                     >
                       <span className="prog-work-title">
-                        <em>{w.title}</em>{" "}
+                        <em>{w.title}</em>
+                        {w.attribution === "dubium" ? (
+                          <>
+                            {" "}
+                            · Appendix, at the least doubtful (<em>saltem dubium</em>)
+                          </>
+                        ) : null}{" "}
                         <span className="prog-work-count">{w.extent}</span>
                       </span>
                       <span className={w.complete ? "prog-work-done" : "prog-work-count"}>

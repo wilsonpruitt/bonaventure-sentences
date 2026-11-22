@@ -447,6 +447,33 @@ def build_authorities(urls):
           f" · by-chunk {os.path.getsize(cpath)/1e3:.0f} KB ({len(chunks)} chunks)")
 
 
+WORKS_TSV = os.path.join(ROOT, "index", "works.tsv")
+
+
+def write_works_tsv():
+    """index/works.tsv: one row per work, with its attribution (Vol VII rulings
+    162 (5), 194, 202). Blank for the genuine works, `dubium` for the two works of
+    the Tome VII Appendix. A TSV user joins `chunk_id` to `id_prefix` by prefix."""
+    with open(CONTENT, encoding="utf-8") as fh:
+        books = json.load(fh)
+    rows = []
+    for b in books:
+        first = next((q["id"] for d in b["distinctions"] for q in d["questions"]), None)
+        if first is None:
+            continue
+        segs = first.split("-")
+        prefix = "-".join(segs[:3] if first.startswith("bon-sent-") else segs[:2])
+        rows.append([prefix, b["path"].lstrip("/"), str(b["id"]),
+                     str(b.get("tome") or b["id"]), b.get("titleLa") or b["title"],
+                     b.get("attribution") or ""])
+    with open(WORKS_TSV, "w", encoding="utf-8", newline="") as fh:
+        fh.write("id_prefix\tslug\tbook\ttome\ttitle\tattribution\n")
+        for r in rows:
+            fh.write("\t".join(r) + "\n")
+    n_dub = sum(1 for r in rows if r[5] == "dubium")
+    print(f"works sidecar   : {len(rows)} works, {n_dub} dubium -> {os.path.relpath(WORKS_TSV, ROOT)}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ledger", default=LEDGER)
@@ -459,6 +486,7 @@ def main():
         rows = list(csv.DictReader(fh, delimiter="\t"))
 
     urls = chunk_urls()
+    write_works_tsv()
     scripture_rows = [r for r in rows if r["class"] == "scripture"]
     snippets = build_snippets(bc, scripture_rows)
     books = build_scripture(rows, cfg, urls, snippets)

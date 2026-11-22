@@ -1,0 +1,22 @@
+id_prefix	slug	book	tome	title	attribution
+bon-sent-I	sentences/1	1	1	Commentarius in I librum Sententiarum	
+bon-sent-II	sentences/2	2	2	Commentarius in II librum Sententiarum	
+bon-sent-III	sentences/3	3	3	Commentarius in III librum Sententiarum	
+bon-sent-IV	sentences/4	4	4	Commentarius in IV librum Sententiarum	
+bon-brev	breviloquium	5	5	Breviloquium	
+bon-itin	itinerarium	6	5	Itinerarium mentis in Deum	
+bon-red	de-reductione	7	5	De reductione artium ad theologiam	
+bon-qsc	scientia-christi	8	5	Quaestiones disputatae de scientia Christi	
+bon-qmt	mysterio-trinitatis	9	5	Quaestiones disputatae de mysterio Trinitatis	
+bon-qpe	perfectione-evangelica	10	5	Quaestiones disputatae de perfectione evangelica	
+bon-hex	hexaemeron	11	5	Collationes in Hexaëmeron	
+bon-don	septem-donis	12	5	Collationes de septem donis Spiritus Sancti	
+bon-praec	decem-praeceptis	13	5	Collationes de decem praeceptis	
+bon-serm	sermones-selecti	14	5	Sermones selecti de rebus theologicis	
+bon-eccl	ecclesiasten	15	6	Commentarius in Ecclesiasten	
+bon-sap	sapientiam	16	6	Commentarius in librum Sapientiae	
+bon-ioan	ioannem	17	6	Commentarius in Evangelium S. Ioannis	
+bon-cioan	collationes-ioannem	18	6	Collationes in Evangelium S. Ioannis	
+bon-luc	lucam	19	7	Commentarius in Evangelium S. Lucae	
+bon-thren	threnos	20	7	Expositio Threnorum Ieremiae Prophetae	dubium
+bon-orat	oratio-dominica	21	7	Expositio Orationis Dominicae	dubium

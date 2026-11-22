@@ -356,6 +356,46 @@
       "permanent": true
     },
     {
+      "source": "/browse/20/d/:d/q/bon-thren-:unit",
+      "destination": "/threnos/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/20/d/:d",
+      "destination": "/threnos#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/20",
+      "destination": "/threnos",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d/q/bon-orat",
+      "destination": "/oratio-dominica/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d/q/bon-orat.json",
+      "destination": "/oratio-dominica/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d/q/bon-orat.plain.txt",
+      "destination": "/oratio-dominica/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d",
+      "destination": "/oratio-dominica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21",
+      "destination": "/oratio-dominica",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

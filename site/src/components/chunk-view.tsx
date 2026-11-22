@@ -47,6 +47,8 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
 
   // Cite this: author, work, Quaracchi tome + pages, unit; the translation.
   const tomeN = book.tome ?? book.id;
+  // A work that is one chunk is its own unit: the citation names no unit.
+  const oneChunk = book.distinctions.flatMap((d) => d.questions).length === 1;
   const vol = (progress.volumes as { n: number; tome: string; year: number }[]).find((v) => v.n === tomeN);
   const jsonLd = {
     "@context": "https://schema.org",
@@ -54,7 +56,12 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
     "@id": canonicalUrl,
     url: canonicalUrl,
     name: question.title,
-    author: { "@type": "Person", name: "St. Bonaventure" },
+    ...(book.attribution === "dubium"
+      ? {
+          disambiguatingDescription:
+            "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem dubium).",
+        }
+      : { author: { "@type": "Person", name: "St. Bonaventure" } }),
     translator: { "@type": "Organization", name: "Wroot Press" },
     publisher: {
       "@type": "Organization",
@@ -137,8 +144,8 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
         <p>
           {book.attribution === "dubium" ? (
             <>
-              <em>{book.titleLa}</em> (printed among the works of St. Bonaventure, Appendix,{" "}
-              <em>saltem dubium</em>), {question.title.replace(/\.$/, "")}, in{" "}
+              <em>{book.titleLa}</em> (at the least doubtful, <em>saltem dubium</em>)
+              {oneChunk ? "" : `, ${question.title.replace(/\.$/, "")}`}, in S. Bonaventurae{" "}
             </>
           ) : (
             <>
@@ -146,6 +153,7 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
             </>
           )}
           <em>Opera Omnia</em> (Quaracchi{vol ? `, ${vol.year}` : ""}), tom. {vol?.tome ?? tomeN}
+          {book.appendix ? ", Appendix" : ""}
           {question.pages ? `, ${pageSpan(question.pages)}` : ""}.
         </p>
         <p>
