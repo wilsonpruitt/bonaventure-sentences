@@ -7154,6 +7154,18 @@ KNOWN_TOTALS_VOL7 = {
              # 636R ~0.78, Capitulum III. at the head of p. 637). Blocks L 1-3 / R 4-5; anchors
              # L 1 / R 2-5 (nn.2-3 *Isaias*, *Apostolus* para 43 print L, anchor R). Gutter 1298
              # (band 1276-1320).
+    637: 10, # bon-thren-c3-v1-18 (Capitulum III. at the head of the leaf, unanchored; paras 1-4).
+             # Blocks L 1-4 / R 5-10; anchors L 1-3 / R 4-10 (n.4 *substantiarum* para 2 prints L,
+             # anchors R). Gutter 1173 (rows 0.12-0.75 below the heading; band 1143-1203).
+    638: 11, # bon-thren-c3-v1-18 (paras 4 tail-8). Blocks L 1-7 / R 8-11; anchors L 1-5 / R 6-11
+             # (nn.6-7 *Psalmus*, *Baruch* print L, anchor R). Gutter 1296 (band 1274-1318).
+    639: 9,  # bon-thren-c3-v1-18 (paras 8 tail-14). Blocks L 1-6 / R 7-9 (n.6, Augustine on
+             # Tychonius, runs over the gutter L -> R); anchors L 1-4 / R 5-9 (nn.5-6 print L,
+             # anchor R). Gutter 1167 (band 1144-1191).
+    640: 11, # bon-thren-c3-v1-18 (paras 15-20; para 21 opens 640R ~0.71, its three lines
+             # unanchored, so p. 640 forwards nothing to bon-thren-c3-v19-42). Blocks L 1-8 /
+             # R 9-11 (n.8 *tanio* runs over the gutter L -> R); anchors L 1-5 / R 6-11
+             # (nn.6-8 print L, anchor R). Gutter 1298 (band 1277-1319).
 }
 
 KNOWN_TOTALS_BY_VOL = {

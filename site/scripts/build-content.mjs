@@ -1339,6 +1339,12 @@ const WORKS = {
       // bon-thren-c2-v1-10: UNANCHORED (p. 625's n. 5, the `Monitum ad
       // lectores.`, anchors at *obtexit* in Cap. II para 1). No subtitle.
       2: "Capitulum II",
+      // `Capitulum III.` (centred small capitals, full measure, at the HEAD
+      // of p. 637, ~0.04 of the leaf, under the running head) read in place
+      // at bon-thren-c3-v1-18: UNANCHORED (p. 637's n. 1 anchors at *ibi*
+      // in Cap. III para 1; no note on codex A's *Alphabetum tertium*, as
+      // the Monitum predicts). No subtitle.
+      3: "Capitulum III",
     },
   },
 };
