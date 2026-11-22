@@ -278,7 +278,7 @@ gain is that all five parts of Cap. I open or share a chunk cleanly. *Alt: three
   letter the prose discusses stays italic as printed.
 - **Latin spelling as printed** (*Ghimel, Vau, Iod, Phe, Res, Thau*). **English = the Douay's own letter names**
   at Lamentations (Aleph, Beth, Ghimel, Daleth, He, Vau, Zain, Heth, Teth, **Jod**, Caph, Lamed, Mem, Nun,
-  Samech, Ain, Phe, Sade, Coph, Res, Sin, Thau): only *Iod* → "Jod" differs. Never modern transliteration
+  Samech, Ain, Phe, Sade, Coph, Res, Sin, Thau): ~~only *Iod* → "Jod" differs.~~ three differ from the print: *Theth* (as the edition prints it at every site) → "Teth", *Iod* → "Jod", and *Tau* (printed once, `bon-thren-c1-v12-22` ¶ 58, against *Thau* elsewhere) → "Thau". **[AMENDED by ruling 214, Appendix p. 655 gate, 2026-11-22 ("Approve all"): the letter census on the plates does not bear out "only *Iod*". The struck text is kept visible.]** Never modern transliteration
   (Gimel, Waw, Yod, Pe, Tsade, Qoph, Resh, Tav), never Hebrew type the edition does not print.
 - **The letters' *interpretationes* are translated from the Latin as the author gives them** (*Aleph … quae
   interpretatur* doctrina → "which is interpreted *doctrine*") and **never corrected against Hebrew.** They are
@@ -352,7 +352,7 @@ latent et ruminant*): *"Vat.* qui *et deinde, omittens* id est *ante* orant, vor
 appended to that note, marked as ruling 8 marks an addendum** ("Added by the editors, Corrigenda, t. VII
 p. 858: …"), in both languages. It is an addendum to a note, so no body reading changes and no extra
 translator's note is needed. p. 640 n. 8 already points to it (*cfr. supra pag. 624, nota 9*), which the builder
-of chunk 8 should expect. With it all 17 Vol VII entries are disposed.
+~~of chunk 8 should expect.~~ of `bon-thren-c3-v1-18` (chunk 7), where p. 640 n. 8 falls, should expect. **[AMENDED by ruling 225, Appendix p. 655 gate, 2026-11-22 ("Approve all"): p. 640 n. 8 is in `bon-thren-c3-v1-18`, not chunk 8. The struck text is kept visible.]** With it all 17 Vol VII entries are disposed.
 ⭐ As proposed.
 
 **170. Gates and the deploy boundary: ONE check and ONE gate for the whole Appendix, and ONE deploy.**

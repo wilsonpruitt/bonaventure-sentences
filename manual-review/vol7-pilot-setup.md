@@ -1570,3 +1570,60 @@ adds or tests are here.
    the Latin words themselves are the point (items 188, 189).
 
 The front: `bon-thren-c1-v8-11` (pp. 616–619, ruling 165 row 3), its brief pointing at the table above.
+
+# APPENDIX p. 655 GATE — RULINGS 196–229 (Wilson, 2026-11-22; "Approve all")
+
+Binding summary. **The sheet's ⭐ recommendations ARE the ruling text**: `manual-review/vol7-appendix-p655-gate-evidence-sheet.md`
+items **196–229** (sheet and passes draft committed at `4e0009a`). The gate record is `manual-review/vol7-appendix-p655-gate.md`
+(CLOSED). Applied: **22 English lines in 7 chunks + 2 new `tr-` definitions** (`tr-condignatio`, `tr-contritio`), Latin
+untouched everywhere; all eleven chunks' `## Notes` brought into line (each gate item tagged with its ruling, superseded
+claims struck and kept visible); three ruling sentences amended in place, struck text kept visible: **166**'s letter
+list (`appendix-threni-pilot-scouting.md`, ruling 214), **169**'s sheet sentence on p. 640 n. 8 (same file, ruling 225),
+**175**'s parenthesis on "hallowed be thy name" (`appendix-oratio-dominica-pilot-scouting.md`, ruling 207). The code
+items (196, 197, 198, 201, 202) went in as ONE separate site/tools commit.
+
+- **196** "Cite this" for a `dubium` work = ruling 181's wording, and no unit where the work is one chunk: "*{titleLa}*
+  (at the least doubtful, *saltem dubium*)[, {unit}], in S. Bonaventurae *Opera Omnia* (Quaracchi, 1895), tom. VII,
+  Appendix, pp. …" · **197** the JSON-LD of a `dubium` work carries **no `author`** and the `disambiguatingDescription`
+  "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem
+  dubium)."; the reading layer and export carry **`author: null` + `author_note`** (that sentence; the Open Corpus PLAN
+  Appendix E's own field, not `attribution_note`) **+ `attribution: "dubium"`**, and the note stands in place of the
+  "by …" line of every `.plain.txt` / export `.txt` · **198** `/progress`: `VOL7_WORKS` = `lucam` (complete), `threnos`
+  607–651 and `oratio-dominica` 652–655 (complete, `attribution: "dubium"`), the two rows labelled "· Appendix, at the
+  least doubtful (*saltem dubium*)"; Tome VII Complete, 651 / 655; the "everything Bonaventure wrote" sentence stays (the
+  optional clause is Wilson's when he looks at the page) · **199** *contritio*: "crushing" at the lemma (Lam. 2:11,
+  2:13, 3:47, 3:48, 4:10) and its glosses; "contrition" where the author means penance; `tr-contritio` at
+  `c2-v11-22` ¶ 28 · **200** c1 ¶ 8: Cicero confirmed (*De inventione* I, 109); Latin and English as printed;
+  `tr-condignatio` gives Cicero's sentence · **201** the exported `## Notes` block is renamed **`working_notes`** (not
+  translator's notes), with one README sentence; no chunk touched · **202** `index/works.tsv` (21 rows, two `dubium`),
+  written by `tools/build-index-json.py` from `content.json`; one README sentence in `build-export.mjs`'s template
+- **203** the Appendix's reader-facing strings RATIFIED as built (the Authorities tooltip recorded, unchanged) ·
+  **204** `index/authorities.tsv` already current; the chain re-run after the apply, `citations.tsv` and
+  `authorities.tsv` unchanged · **205** *exinanitio* "emptying" (Christ's) / "wasting" (of a body) · **206** `bon-orat`
+  ¶ 5 *planctus* → "the laments"; ruling 175's *luctus* "mourning" stands · **207** "Sanctified be thy name" RATIFIED
+  (rule 1); ruling 175's parenthesis amended · **208** *dissipare, dissipatio* "to lay waste, laying waste"; `c4` ¶ 13
+  conformed; the Douay's word inside a quoted verse · **209** *querimonia* "complaint", shared with *conquestio* (report
+  if they meet) · **210** *deprecatio* "deprecation", *concessio* "concession" · **211** *furor* "fury"; *subversio*
+  "overthrow" (Luke's ruling 107) at the twelve sites (`c4` eleven, `c2-v11-22` ¶ 34); "overturn" of the heart and of
+  justice; the Douay at Lam. 3:9, 3:11 · **212** every other row RATIFIED; the 183 / 186 reports closed (no site sets
+  the pairs against each other in the author's prose) · **213** lemma departures and quotation boundaries RATIFIED as
+  disclosed (no verse-by-verse Douay re-comparison of the nine later chunks; on Wilson's word if wanted) · **214**
+  letters and tags RATIFIED; `tr-alphabetum`'s parenthesis stays struck; ruling 166's list amended (*Theth* → Teth,
+  *Iod* → Jod, *Tau* once → Thau) · **215** verse rule: one line of verse its own paragraph; two or more a `>` block with
+  hard breaks
+- **216** `c3-v1-18` ¶ 10 → "in John, the sixth chapter" · **217** the stray » : Latin as printed at both sites; the
+  English drops it at both (`c4` ¶ 10 conformed) · **218** `[so printed]` on the three apparatus slips (p. 645 n. 5,
+  p. 654 nn. 8, 15); the word-level readings stay unmarked · **219** p. 633 n. 9 *n. 32* stands, unmarked; the Notes say
+  the plate does not decide · **220** p. 608 n. 7: "A C [so printed: the work is edited from two codices, A and B]" ·
+  **221** the editors' three Cicero pointers sound · **222** marginalia re-reads not done, not needed · **223–225**
+  ratification batches (less 206, 208, 211) · **226** records (one live `[?]`, Luke p. 122 n. 11) · **227** the Appendix
+  sites folded into the ONE tool job J-1..J-12 + T-h: **QUEUED, NOT RUN** · **228** plates pp. 605–657 (53 files,
+  ~201 MB) deletable: **deletion OWED, Wilson's OK** · **229** Tome VII's text closed on the record (143 chunks, pp.
+  3–655, 7,913 entries); push and the ONE deploy each Wilson's own OK; then Vol VIII opens with a setup-and-scouting
+  sheet, on Wilson's word.
+
+**Register rows added to the item-195 table by this gate:** *contritio, conterere* "crushing, to crush" (the city's,
+Christ's) · "contrition" (penance) · the Douay's "break" where nothing leans on the word (199) · *exinanitio*
+"emptying" / "wasting" (205) · *dissipare, dissipatio* "to lay waste, laying waste" (208) · *querimonia* "complaint"
+(209) · *deprecatio* "deprecation", *concessio* "concession" (210) · *furor* "fury"; *subvertere, subversio* "to
+overthrow, overthrow", "overturn" of heart and justice (211) · *planctus* in `bon-orat` "laments" (206).

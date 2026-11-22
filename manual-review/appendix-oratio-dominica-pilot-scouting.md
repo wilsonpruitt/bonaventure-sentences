@@ -124,8 +124,8 @@ end positively from the short rule on p. 655 and the blank p. 656, not from whit
   word), and ¶ 9 then discusses Matthew's *supersubstantialem*. So ***quotidianum* → "daily"** and
   ***supersubstantialem* → "supersubstantial"**, each where it is printed. The corpus has built both already
   (`bon-luc-c11-v1-4`, `bon-brev-p5-c10`); **the builder reads those two chunks first and takes their wording
-  for every phrase of the prayer** ("hallowed be thy name", "forgive us our debts", "lead us not into
-  temptation", "deliver us from evil"), so the Lord's Prayer reads the same in all three places.
+  for every phrase of the prayer** (~~"hallowed be thy name",~~ (where the exposition takes up *sanctificetur*: "Sanctified", as Luke 11:2) "forgive us our debts", "lead us not into
+  temptation", "deliver us from evil"), so the Lord's Prayer reads the same in all three places. **[AMENDED by ruling 207, Appendix p. 655 gate, 2026-11-22 ("Approve all"): read under this rule's own first sentence (the Latin Quaracchi prints, procedure rule 1). The struck text is kept visible.]**
 - *petitio* → "petition" · *exordium* → "exordium" · *tractatus* → "treatment" (the prayer's middle part, not
   a treatise) · *conclusio* → "conclusion".
 - **The septenaries of ¶ 5 take the corpus's built names**: the seven gifts as the *De septem donis* fixed them
