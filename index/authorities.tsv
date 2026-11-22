@@ -20297,6 +20297,19 @@ bon-luc-prooem	7	p6-5	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 4
 bon-luc-prooem	7	p6-6	jerome	in-ezechielem		cited	1	1, 7	1.1.7	title	Hieron. I. Comment. in Ezech. 1, 7
 bon-luc-prooem	7	p6-6	augustine	in-ioannis-evangelium		cited		tr. 36. n. 5	36.5	title	August. in Ioan. Evang. tr. 36. n. 5
 bon-luc-prooem	7	p6-6	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 2. n. 15. et 18	1.2.15.18	title	Gregor. I. Homil. in Ezech. homil. 2. n. 15. et 18
+bon-orat	7	p652-3	augustine	de-sermone-domini		cited	2	c. 4. n. 15.	2.4.15	title	August. II. de Sermone Domini in monte c. 4. n. 15.
+bon-orat	7	p652-8	augustine	de-sermone-domini		cited	2	c. 5. n. 17.	2.5.17	title	August. II. de Sermone Domini in monte c. 5. n. 17.
+bon-orat	7	p652-11	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-orat	7	p653-2	hugh-of-st-victor	allegoriae	true	cited	2		2	title	Hug. a S. Vict. II. Allegor.
+bon-orat	7	p653-3	hugh-of-st-victor	allegoriae	true	cited		c. 9	9	anaphor	Hug. a S. Vict., loc. cit. c. 9: Regnum ergo Dei est, quo interius per gratiam praesidens, fluctuantes mentes hominum regit etc.
+bon-orat	7	p653-4	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-orat	7	p654-4	jerome	in-matthaeum		cited	1	6, 11-13	1.6.11.13	body-join+note-title	Hieronymus … Libr. I. Comment. in Matth. 6, 11-13: Quando ergo petimus, ut peculiarem vel praecipuum [supersubstantialem] n
+bon-orat	7	p654-5	augustine	de-sermone-domini		cited	2	c. 7. n. 25	2.7.25	body-join+note-title	Augustinus … Libr. II. de Sermone Domini in monte, c. 7. n. 25: Panis quotidianus aut pro iis omnibus dictus est, quae huiu
+bon-orat	7	p654-10	augustine	de-sermone-domini		cited	2	c. 8. n. 28.	2.8.28	title	August. II. de Sermone Domini in monte c. 8. n. 28.
+bon-orat	7	p654-11	horace	epistolae		cited	1	epist. 2. v. 57.	1.2.57	title	Horat. I. Epist. epist. 2. v. 57.
+bon-orat	7	p655-3	jerome	epistolae		cited		28. (alias 138.) n. 4. et 6.	28.138.4.6	body-join+note-title	Hieronymus … Epist. 28. (alias 138.) n. 4. et 6. Vide etiam ipsius Comment. in Matth. 6, 13. Cfr. Innocent., loc. cit. c. 3
+bon-orat	7	p655-3	jerome	in-matthaeum		cited		6, 13.	6.13	body-join+continued	… Comment. in Matth. 6, 13.
+bon-orat	7	p655-5	glossa	ordinaria		cited				title	Glossa ordinaria
 bon-thren-c1-v1-7	7	p611-1	glossa	interlinearis		cited				title	Glossa interlineari
 bon-thren-c1-v1-7	7	p611-3	hugh-of-st-victor	de-arrha-animae		cited				body-join+note-title	Hugo … De Arrha animae, Patrolog. Migne tom. 176. col. 954. Quoad Paradoxa, verba haec habentur apud Bernard., Epist.
 bon-thren-c1-v1-7	7	p611-3	bernard	epistolae		cited				title	Bernard. Epist.

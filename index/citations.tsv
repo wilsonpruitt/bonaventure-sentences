@@ -49537,6 +49537,99 @@ bon-luc-prooem	7	apparatus:p6-1	p6-1	scripture	apparatus-explicit	Isai. 53, 4	Is
 bon-luc-prooem	7	apparatus:p6-2	p6-2	scripture	apparatus-explicit	Ps. 67, 19	Ps 67:19	A	verse			
 bon-luc-prooem	7	apparatus:p6-2	p6-2	scripture	apparatus-explicit	Eph. 4, 8	Eph 4:8	A	verse			
 bon-luc-prooem	7	apparatus:p6-3	p6-3	crossref	page	tom. I. pag. 6, nota 5	bon-sent-I-proem-q1		chunk			fn-p6-5
+bon-orat	7	latin_body	p652-4	scripture	body-ordinal	Deuteronomii trigesimo secundo	Deut 32:6	B	verse			
+bon-orat	7	latin_body	p652-5	scripture	body-ordinal	Matthaei quinto	Matth 5:48	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	Lucae undecimo	Luc 11	C	chapter			
+bon-orat	7	latin_body	p652-6	scripture	body-ordinal	Ioannis quinto	Ioan 5:18	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	Matthaei undecimo	Matth 11	C	chapter			
+bon-orat	7	latin_body	p652-9	scripture	body-ordinal	ad Philippenses tertio	Phil 3:20	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	ad Philippenses secundo	Phil 2	C	chapter			
+bon-orat	7	latin_body		scripture	body-ordinal	Matthaei quinto	Matth 5	C	chapter			
+bon-orat	7	latin_body	p653-7	scripture	body-ordinal	Deuteronomii vigesimo octavo	Deut 28:58	B	verse			
+bon-orat	7	latin_body	p653-10	scripture	body-ordinal	Matthaei decimo tertio	Matth 13:41	B	verse			
+bon-orat	7	latin_body	p653-11	scripture	body-ordinal	Lucae decimo sexto	Luc 16:16	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	Matthaei decimo tertio	Matth 13	C	chapter			
+bon-orat	7	latin_body		scripture	body-ordinal	ad Thessalonicenses quarto	1Thess 4	C	chapter			
+bon-orat	7	latin_body		scripture	body-ordinal	Ioannis sexto	Ioan 6	C	chapter			
+bon-orat	7	latin_body	p654-3	scripture	body-ordinal	Genesis tertio	Gen 3:19	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	ad Corinthios undecimo	1Cor 11	C	chapter			
+bon-orat	7	latin_body	p654-6	scripture	body-ordinal	Lucae undecimo	Luc 11:5	B	verse			
+bon-orat	7	latin_body	p654-9	scripture	body-ordinal	Matthaei decimo octavo	Matth 18:32	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	Lucae decimo septimo	Luc 17	C	chapter			
+bon-orat	7	latin_body		scripture	body-ordinal	Proverbiorum vigesimo secundo	Prov 22	C	chapter			
+bon-orat	7	latin_body	p654-12	scripture	body-ordinal	Exodi decimo septimo	Exod 17:7	B	verse			
+bon-orat	7	latin_body	p654-13	scripture	body-ordinal	Iacobi primo	Iac 1:12	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	Tobiae secundo	Tob 2	C	chapter			
+bon-orat	7	latin_body	p654-14	scripture	body-ordinal	Matthaei quarto	Matth 4:3	B	verse			
+bon-orat	7	latin_body		scripture	body-ordinal	ad Corinthios decimo	1Cor 10	C	chapter			
+bon-orat	7	latin_body		scripture	body-ordinal	ad Romanos octavo	Rom 8	C	chapter			
+bon-orat	7	latin_body		scripture	body-ordinal	Osee decimo tertio	Osee 13	C	chapter			
+bon-orat	7	latin_body	p655-4	scripture	body-ordinal	Apocalypsis tertio	Apoc 3:14	B	verse			
+bon-orat	7	apparatus:p652-1	p652-1	scripture	apparatus-explicit	Isai. 1, 20	Isai 1:20	A	verse			
+bon-orat	7	apparatus:p652-1	p652-1	scripture	apparatus-explicit	Matth. 6, 7	Matth 6:7	A	verse			
+bon-orat	7	apparatus:p652-1	p652-1	scripture	apparatus-explicit	I. Tim. 4, 8	1Tim 4:8	A	verse			
+bon-orat	7	apparatus:p652-1	p652-1	scripture	apparatus-explicit	Dan. 12, 4	Dan 12:4	A	verse			
+bon-orat	7	apparatus:p652-2	p652-2	scripture	apparatus-explicit	Matth. 6, 9	Matth 6:9	A	verse			
+bon-orat	7	apparatus:p652-3	p652-3	scripture	apparatus-explicit	Ps. 2, 11	Ps 2:11	A	verse			
+bon-orat	7	apparatus:p652-3	p652-3	scripture	anaphor->apparatus-explicit	loc. cit.	Ps 2:11	A	verse	yes	Ps. 2, 11	
+bon-orat	7	apparatus:p652-4	p652-4	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p652-5	p652-5	scripture	apparatus-explicit	Luc. 11, 13	Luc 11:13	A	verse			
+bon-orat	7	apparatus:p652-6	p652-6	scripture	apparatus-explicit	Matth. 11, 27	Matth 11:27	A	verse			
+bon-orat	7	apparatus:p652-7	p652-7	crossref	logical	I. Sent. d. 31. p. II. a. 1. q. 1.	bon-sent-I-d31-p2-a1-q1		chunk			
+bon-orat	7	apparatus:p652-7	p652-7	crossref	logical	II. Sent. d. 16. a. 2. q. 3.	bon-sent-II-d16-a2-q3		chunk			
+bon-orat	7	apparatus:p652-8	p652-8	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p652-9	p652-9	scripture	apparatus-explicit	Phil. 2, 15	Phil 2:15	A	verse			
+bon-orat	7	apparatus:p652-9	p652-9	scripture	apparatus-explicit	Matth. 5, 16	Matth 5:16	A	verse			
+bon-orat	7	apparatus:p652-10	p652-10	scripture	apparatus-explicit	Psalm. 32, 6	Ps 32:6	A	verse			
+bon-orat	7	apparatus:p652-10	p652-10	scripture	apparatus-explicit	Isai. 66, 1	Isai 66:1	A	verse			
+bon-orat	7	apparatus:p652-10	p652-10	scripture	apparatus-explicit	Ps. 102, 19	Ps 102:19	A	verse			
+bon-orat	7	apparatus:p652-12	p652-12	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-1	p653-1	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-2	p653-2	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-3	p653-3	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-5	p653-5	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-6	p653-6	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-8	p653-8	scripture	apparatus-explicit	Psalm. 8, 2	Ps 8:2	A	verse			
+bon-orat	7	apparatus:p653-8	p653-8	scripture	apparatus-explicit	Ps. 112, 3	Ps 112:3	A	verse			
+bon-orat	7	apparatus:p653-9	p653-9	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-9	p653-9	scripture	apparatus-explicit	Ps. 33, 9	Ps 33:9	A	verse			
+bon-orat	7	apparatus:p653-9	p653-9	scripture	apparatus-explicit	Sap. 12, 1	Sap 12:1	A	verse			
+bon-orat	7	apparatus:p653-9	p653-9	scripture	apparatus-explicit	Ps. 37, 4	Ps 37:4	A	verse			
+bon-orat	7	apparatus:p653-11	p653-11	scripture	apparatus-explicit	Matth. 13, 43	Matth 13:43	A	verse			
+bon-orat	7	apparatus:p653-12	p653-12	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p653-12	p653-12	scripture	apparatus-explicit	II. Cor. 5, 7	2Cor 5:7	A	verse			
+bon-orat	7	apparatus:p653-12	p653-12	scripture	apparatus-explicit	Osee 4, 11	Osee 4:11	A	verse			
+bon-orat	7	apparatus:p653-13	p653-13	scripture	apparatus-explicit	Psalm. 113, 11	Ps 113:11	A	verse			
+bon-orat	7	apparatus:p653-13	p653-13	scripture	apparatus-explicit	I. Thess. 4, 3	1Thess 4:3	A	verse			
+bon-orat	7	apparatus:p653-13	p653-13	scripture	apparatus-explicit	Ioan. 6, 40	Ioan 6:40	A	verse			
+bon-orat	7	apparatus:p654-1	p654-1	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p654-1	p654-1	scripture	apparatus-explicit	Matth. 5, 7	Matth 5:7	A	verse			
+bon-orat	7	apparatus:p654-2	p654-2	scripture	apparatus-explicit	IV. Reg. 4, 6	4Reg 4:6	A	verse			
+bon-orat	7	apparatus:p654-3	p654-3	scripture	apparatus-explicit	I. Cor. 11, 27	1Cor 11:27	A	verse			
+bon-orat	7	apparatus:p654-3	p654-3	scripture	apparatus-explicit	Ioan. 6, 51	Ioan 6:51	A	verse			
+bon-orat	7	apparatus:p654-4	p654-4	scripture	apparatus-explicit	Ioan. 6, 51	Ioan 6:51	A	verse			
+bon-orat	7	apparatus:p654-4	p654-4	crossref	page	supra pag. 281, nota 1	bon-luc-c11-v1-4		chunk			fn-p281-1
+bon-orat	7	apparatus:p654-5	p654-5	scripture	apparatus-explicit	Ioan. 6, 27	Ioan 6:27	A	verse			
+bon-orat	7	apparatus:p654-6	p654-6	crossref	lucam	Comment. in Luc. c. 11. n. 24.	bon-luc-c11-v5-13		chunk			
+bon-orat	7	apparatus:p654-7	p654-7	scripture	apparatus-explicit	Matth. 6, 11	Matth 6:11	A	verse			
+bon-orat	7	apparatus:p654-7	p654-7	scripture	apparatus-explicit	Luc. 11, 3	Luc 11:3	A	verse			
+bon-orat	7	apparatus:p654-7	p654-7	crossref	lucam	Comment. in Luc. c. 11. n. 13.	bon-luc-c11-v1-4		chunk			
+bon-orat	7	apparatus:p654-8	p654-8	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p654-8	p654-8	scripture	apparatus-explicit	Matth. 5, 6	Matth 5:6	A	verse			
+bon-orat	7	apparatus:p654-9	p654-9	scripture	apparatus-explicit	Luc. 17, 10	Luc 17:10	A	verse			
+bon-orat	7	apparatus:p654-9	p654-9	scripture	apparatus-explicit	Prov. 22, 26	Prov 22:26	A	verse			
+bon-orat	7	apparatus:p654-10	p654-10	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p654-11	p654-11	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p654-13	p654-13	scripture	apparatus-explicit	Tob. 2, 12	Tob 2:12	A	verse			
+bon-orat	7	apparatus:p654-14	p654-14	scripture	apparatus-explicit	I. Cor. 10, 13	1Cor 10:13	A	verse			
+bon-orat	7	apparatus:p654-15	p654-15	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p654-15	p654-15	scripture	apparatus-explicit	Matth. 6, 4	Matth 6:4	A	verse			
+bon-orat	7	apparatus:p654-15	p654-15	scripture	apparatus-explicit	I. Tim. 4, 8	1Tim 4:8	A	verse			
+bon-orat	7	apparatus:p655-1	p655-1	scripture	apparatus-explicit	Rom. 8, 21	Rom 8:21	A	verse			
+bon-orat	7	apparatus:p655-1	p655-1	scripture	apparatus-explicit	Osee 13, 14	Osee 13:14	A	verse			
+bon-orat	7	apparatus:p655-2	p655-2	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p655-3	p655-3	crossref	relative-bare	loc. cit.			unresolvable			
+bon-orat	7	apparatus:p655-4	p655-4	scripture	apparatus-explicit	Ioan. 1, 51	Ioan 1:51	A	verse			
 bon-thren-c1-v1-7	7	latin_body		scripture	body-ordinal	Lucae secundo	Luc 2	C	chapter			
 bon-thren-c1-v1-7	7	latin_body		scripture	body-ordinal	Regum ultimo	4Reg 25	C	chapter			
 bon-thren-c1-v1-7	7	apparatus:p610-7	p610-7	scripture	apparatus-explicit	Ier. 23, 15	Ierem 23:15	A	verse			

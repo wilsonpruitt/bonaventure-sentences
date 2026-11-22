@@ -276,6 +276,7 @@ GOTO_EXTRA_ABBREV = {
     "collationes-ioannem": ["Collat. in Ioan.", "Collationes in Ioannem", "Collat. in Ioannem", "Coll. in Ioan."],
     "lucam": ["Comment. in Luc.", "Comment. in Lucam", "in Luc.", "in Lucam"],
     "threnos": ["Expos. in Thren.", "Expositio Threnorum", "in Thren.", "in Threnos"],  # Vol VII Appendix (ruling 160)
+    "oratio-dominica": ["Expos. Orat. Dom.", "Expositio Orationis Dominicae", "Oratio Dominica"],  # Vol VII Appendix (ruling 172)
 }
 ID_TOKEN_RE = re.compile(r"^([a-z]+?)(\d+)(?:-(\d+))?$")
 

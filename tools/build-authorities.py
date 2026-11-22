@@ -57,6 +57,7 @@ CHUNK_BOOK = {
     "collationes-ioannem": "Ioan",
     "lucam": "Luc",
     "threnos": "Thren",  # Vol VII Appendix, ruling 160
+    "oratio-dominica": "Matth",  # Vol VII Appendix, ruling 172 (Matth. 6, 9-13)
 }
 _SB = json.load(open(os.path.join(ROOT, "tools", "scripture-books.json"), encoding="utf-8"))["books"]
 _VERSE_ABBR = sorted(((ab, b["key"]) for b in _SB for ab in b["abbrev"]), key=lambda x: -len(x[0]))

@@ -258,6 +258,7 @@ const WORK_FACTS = {
   "collationes-ioannem": { titleEn: "Collations on the Gospel of John", genre: "Collationes", unit: ["chapter", "chapters"] }, // (descriptive)
   lucam: { titleEn: "Commentary on the Gospel of Luke", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // frozen, Vol VII ruling 12
   threnos: { titleEn: "Exposition of the Lamentations of Jeremias the Prophet", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // Vol VII Appendix, rulings 160-161
+  "oratio-dominica": { titleEn: "Exposition of the Lord’s Prayer", genre: "Scripture commentary", unit: ["text", "texts"] }, // Vol VII Appendix, ruling 172 (one chunk, the De reductione's unit)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1353,6 +1354,40 @@ const WORKS = {
       4: "Capitulum IV",
     },
   },
+  // THE APPENDIX OF TOME VII, work 2 (rulings 172-176 of
+  // manual-review/vol7-pilot-setup.md; evidence and ruling text in
+  // manual-review/appendix-oratio-dominica-pilot-scouting.md). Under the same
+  // half-title as the Threni (p. 605), so the same `attribution: "dubium"` and
+  // `appendix: true` and the same status line (ruling 173); the landing
+  // sentence says what the editors found: Innocent III's exposition of the
+  // Lord's Prayer (De sacro altaris mysterio V, cc. 16-20), enlarged with
+  // Scripture (Prolegomena c. II, p. XIV, Section 6). ONE chunk, `bon-orat`
+  // (division 1, `type: expositio`, `verses: "9-13"`, `paragraphs: "1-13"`),
+  // pp. 652-655, the De reductione's shape (ruling 172).
+  "oratio-dominica": {
+    book: 21,
+    tome: 7,
+    title: "Expositio Orationis Dominicae",
+    initial: "E",
+    divisionLabel: "Expositio",
+    attribution: "dubium",
+    appendix: true,
+    landing: {
+      halfTitleLa: "Appendix duorum opusculorum saltem dubiorum quae sunt Expositio Threnorum et Orationis Dominicae",
+      halfTitleEn: "Appendix of two little works at the least doubtful, which are the Exposition of Lamentations and of the Lord\u2019s Prayer",
+      verdictLa: "Ab hac tamen opinione nobis recedendum erat, postquam deprehendimus, hunc libellum, quoad substantiam acceptum, restituendum esse celeberrimo Papae Innocentio III, qui in libro V. de Sacro altaris Mysterio, c. 16-20. expositionem eiusdem orationis habet ita similem, ut haec nostra iure possit vocari eadem, sed interpositis locis Scripturae aucta et hinc inde parum mutata. Quod autem S. Bonaventura ipse auctor sit horum insertorum et mutationum, minime est probabile; omnino autem est incredibile, quod vir humillimus libellum alienum tanquam suum evulgaverit.",
+      verdictEn: "From this opinion, however, we had to withdraw, after we found that this little book, taken in its substance, must be restored to the most celebrated Pope Innocent III, who in book V of On the Sacred Mystery of the Altar, cc. 16\u201320, has an exposition of the same prayer so alike that this of ours can rightly be called the same, but enlarged with passages of Scripture set in and here and there a little changed. But that St. Bonaventure himself is the author of these insertions and changes is not at all probable; and it is wholly incredible that a most humble man should have put out another\u2019s little book as his own.",
+      verdictSource: "Prolegomena, c. II, p. XIV",
+      note: "The Quaracchi editors print it in an appendix as at the least doubtful: they found it to be, in substance, the exposition of the Lord\u2019s Prayer in Innocent III\u2019s De sacro altaris mysterio (V, 16\u201320), enlarged with Scripture by a hand they did not think Bonaventure\u2019s.",
+    },
+    divisions: {
+      // `EXPOSITIO ORATIONIS DOMINICAE.` (large display, full measure, with
+      // its period, ~0.16 of p. 652; nothing above it, no running head) read
+      // in place at bon-orat: UNANCHORED (p. 652's n. 1 anchors at
+      // *complectitur* in para 1). No subtitle, no other heading in the work.
+      1: "Expositio Orationis Dominicae",
+    },
+  },
 };
 
 function buildWorkChunkTitle(meta) {
@@ -1384,6 +1419,10 @@ function buildWorkChunkTitle(meta) {
   // unit, an expositio, as the other type values name his (capitulum, collatio,
   // quaestio, sermo, tractatus, prooemium); Jerome's prologue is the
   // transmitted text expounded, carried with it.
+  // The Expositio Orationis Dominicae (Vol VII Appendix, ruling 172) is a
+  // one-chunk work whose `type: expositio` is the whole exposition, not
+  // Jerome's prologue; it names itself before the Ecclesiastes branch below.
+  if (meta.workSlug === "oratio-dominica") return "Expositio";
   if (meta.type === "expositio") return "Expositio prologi";
   if (meta.division === 0) {
     return meta.section ? `Prologus, §${meta.section}` : "Prologus";

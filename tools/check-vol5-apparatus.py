@@ -7199,6 +7199,16 @@ KNOWN_TOTALS_VOL7 = {
              # (n.5 *Proverbia* para 13 prints R, anchors L). Gutter ~1244 (band 1222-1266).
     651: 10, # bon-thren-c4-v1-22 (paras 17 tail-22, then `EXPLICIT.`). Blocks L 1-6 / R 7-10,
              # n.6 running over the gutter (L foot -> R head); anchors L 1-5 / R 6-10. Gutter 1158.
+    # APPENDIX, work 2: Expositio Orationis Dominicae (pp. 652-655; rulings 172-176,
+    # manual-review/appendix-oratio-dominica-pilot-scouting.md). ONE chunk, bon-orat.
+    652: 12, # bon-orat (paras 1-4; display EXPOSITIO ORATIONIS DOMINICAE. UNANCHORED, no running head).
+             # Blocks L 1-3 / R 4-12; anchors L 1-5 / R 6-12 (nn.4-5 print R, anchor L). Gutter 1248.
+    653: 13, # bon-orat (para 4 tail-8). Blocks L 1-3 / R 4-13; anchors L 1-7 / R 8-13 (nn.4-7 print R,
+             # anchor L). Gutter 1176.
+    654: 15, # bon-orat (para 8 tail-12). Blocks L 1-5 / R 6-15; anchors L 1-8 / R 9-15 (nn.6-8 print R,
+             # anchor L). Gutter 1222.
+    655: 5,  # bon-orat (para 12 tail-13; no EXPLICIT, a short rule ~0.55, the rest blank; p.656 blank).
+             # Blocks L 1-3 (n.3 over the gutter) / R 4-5; anchors L 1-2 / R 3-5. Gutter ~1140.
 }
 
 KNOWN_TOTALS_BY_VOL = {
