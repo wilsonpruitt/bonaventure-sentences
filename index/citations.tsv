@@ -49652,6 +49652,34 @@ bon-thren-c1-v8-11	7	apparatus:p618-13	p618-13	scripture	apparatus-explicit	Prov
 bon-thren-c1-v8-11	7	apparatus:p618-13	p618-13	scripture	apparatus-explicit	I. Petr. 1, 18	1Petr 1:18	A	verse			
 bon-thren-c1-v8-11	7	apparatus:p618-13	p618-13	scripture	apparatus-explicit	Hebr. 6, 6	Hebr 6:6	A	verse			
 bon-thren-c1-v8-11	7	apparatus:p619-1	p619-1	scripture	apparatus-explicit	Prov. 6, 26	Prov 6:26	A	verse			
+bon-thren-c2-v1-10	7	latin_body		scripture	body-ordinal	Lucae decimo nono	Luc 19	C	chapter			
+bon-thren-c2-v1-10	7	apparatus:p626-1	p626-1	scripture	apparatus-explicit	Luc. 19, 44	Luc 19:44	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-1	p626-1	scripture	apparatus-explicit	Ier. 51, 41	Ierem 51:41	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-2	p626-2	scripture	apparatus-explicit	I. Reg. 11, 2	1Reg 11:2	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-2	p626-2	scripture	apparatus-explicit	Iudic. 21, 6	Iudic 21:6	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-3	p626-3	scripture	apparatus-explicit	Ps. 36, 24	Ps 36:24	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-3	p626-3	scripture	apparatus-explicit	Ier. 39, 8	Ierem 39:8	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-4	p626-4	scripture	apparatus-explicit	Ps. 16, 11	Ps 16:11	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-5	p626-5	crossref	relative-bare	loc. cit.			unresolvable			
+bon-thren-c2-v1-10	7	apparatus:p626-6	p626-6	scripture	apparatus-explicit	Gen. 2, 17	Gen 2:17	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p626-6	p626-6	scripture	apparatus-explicit	Ps. 16, 11	Ps 16:11	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p627-5	p627-5	crossref	logical	IV. Sent. d. 46.	IV:d46		distinctio			
+bon-thren-c2-v1-10	7	apparatus:p627-6	p627-6	scripture	apparatus-explicit	Thren. 2, 2	Thren 2:2	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p627-7	p627-7	scripture	apparatus-explicit	Luc. 10, 18	Luc 10:18	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p627-7	p627-7	scripture	apparatus-explicit	Isai. 9, 16	Isai 9:16	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p627-7	p627-7	scripture	apparatus-explicit	Marc. 5, 13	Marc 5:13	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p628-2	p628-2	crossref	relative-bare	loc. cit.			unresolvable			
+bon-thren-c2-v1-10	7	apparatus:p628-5	p628-5	scripture	apparatus-explicit	Isai. 1, 14	Isai 1:14	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p628-7	p628-7	scripture	apparatus-explicit	Isai. 1, 13	Isai 1:13	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p629-2	p629-2	scripture	apparatus-explicit	Mal. 2, 8	Malach 2:8	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p629-2	p629-2	scripture	anaphor->apparatus-explicit	loc. cit.	Malach 2:8	A	verse	yes	Mal. 2, 8	
+bon-thren-c2-v1-10	7	apparatus:p629-3	p629-3	scripture	apparatus-explicit	Ps. 21, 2	Ps 21:2	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p629-3	p629-3	scripture	apparatus-explicit	Gal. 3, 13	Gal 3:13	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p629-7	p629-7	scripture	apparatus-explicit	Deut. 32, 9	Deut 32:9	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p630-1	p630-1	crossref	relative-bare	loc. cit.			unresolvable			
+bon-thren-c2-v1-10	7	apparatus:p630-5	p630-5	scripture	apparatus-explicit	Ier. 6, 26	Ierem 6:26	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p630-6	p630-6	scripture	apparatus-explicit	Exod. 25, 13	Exod 25:13	A	verse			
+bon-thren-c2-v1-10	7	apparatus:p631-4	p631-4	scripture	apparatus-explicit	Eccli. 32, 4	Eccli 32:4	A	verse			
 bon-thren-prooem	7	latin_body	p607-3	crossref	relative-bare	ibid			unresolvable			
 bon-thren-prooem	7	latin_body	p609-14	scripture	body-ordinal	Ieremiae decimo	Ierem 10:11	B	verse			
 bon-thren-prooem	7	apparatus:p607-1	p607-1	scripture	apparatus-explicit	Eccle. 3, 4	Eccle 3:4	A	verse			

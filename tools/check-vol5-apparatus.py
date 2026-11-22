@@ -7121,9 +7121,24 @@ KNOWN_TOTALS_VOL7 = {
              # anchors L 1-6 / R 7-12. n.2 cites *Psalm. 30, 19* (so printed: 30:10). n.9 carries the
              # Corrigenda addendum (t. VII p. 858, ruling 169). Gutter 1312 (band 1283-1341).
     625: 9,  # SHARED: bon-thren-c1-v12-22 owns nn.1-4 (paras 58 tail-60; para 60 ends 625R ~0.37 above
-             # `Capitulum II.`; anchors L 1-2 / R 3-4, all print L); nn.5-9 are bon-thren-c2-v1-10's
-             # (n.5 the `Monitum ad lectores.`, anchored *obtexit* Cap. II para 1) -- PENDING until it
-             # lands. Gutter 1183 (rows 0.05-0.36; band 1161-1205, island WIDE).
+             # `Capitulum II.` at ~0.39; anchors L 1-2 / R 3-4, all print L); nn.5-9 are bon-thren-c2-v1-10's
+             # (Cap. II paras 1-2; n.5 the `Monitum ad lectores.`, anchored *obtexit*, opens at the foot of
+             # the LEFT block and runs over the gutter into the RIGHT; nn.6-9 R). PENDING cleared.
+             # Gutter 1183 (rows 0.05-0.36) / 1180 (rows 0.40-0.75, below the heading; band 1151-1209).
+    626: 6,  # bon-thren-c2-v1-10 (paras 2 tail-4). Blocks L 1-2 / R 3-6; anchors L 1-3 / R 4-6
+             # (n.3 *Glossam* para 3 prints R, anchors L). Gutter 1278 (rows 0.10-0.70; band 1251-1305).
+    627: 7,  # bon-thren-c2-v1-10 (paras 4 tail-10). Blocks L 1-3 / R 4-7; anchors L 1-3 / R 4-7.
+             # Gutter 1174 (band 1149-1200).
+    628: 8,  # bon-thren-c2-v1-10 (paras 10 tail-14). Blocks L 1-5 / R 6-8; anchors L 1-4 / R 5-8
+             # (n.5 *Levitico* para 12 prints L, anchors R). Gutter 1291 (band 1264-1319).
+    629: 7,  # bon-thren-c2-v1-10 (paras 14 tail-17). Blocks L 1-5 / R 6-7; anchors L 1-4 / R 5-7
+             # (n.5 *Osee* para 15 prints L, anchors R). Gutter 1171 (band 1145-1198).
+    630: 7,  # bon-thren-c2-v1-10 (paras 17 tail-20). Blocks L 1-3 / R 4-7; anchors L 1-4 / R 5-7
+             # (n.4 *infra* para 18 prints R, anchors L). Gutter 1280 (band 1256-1304).
+    631: 10, # SHARED: bon-thren-c2-v1-10 owns nn.1-6 (paras 20 tail-21; para 21 ends 631R ~0.08 above
+             # `22. (Vers. 11.). CAPH.`; all anchored and printed L); nn.7-10 are bon-thren-c2-v11-22's
+             # (n.7 *Iob* para 22 prints L, anchors R; nn.8-10 R) -- PENDING until it lands.
+             # Gutter 1176 (rows 0.05-0.75; band 1154-1198).
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -1334,6 +1334,11 @@ const WORKS = {
       // nn. 5-7 anchor in the body at captivationem, Aleph, Isaias). The
       // in-place heading prints no subtitle, so the line is the bare form.
       1: "Capitulum I",
+      // `Capitulum II.` (centred small capitals, full measure, ~0.39 of the
+      // leaf, below Cap. I para 60) read in place on p. 625 at
+      // bon-thren-c2-v1-10: UNANCHORED (p. 625's n. 5, the `Monitum ad
+      // lectores.`, anchors at *obtexit* in Cap. II para 1). No subtitle.
+      2: "Capitulum II",
     },
   },
 };
