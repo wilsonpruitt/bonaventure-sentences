@@ -7188,6 +7188,17 @@ KNOWN_TOTALS_VOL7 = {
     647: 9,  # SHARED: bon-thren-c3-v43-66 owns nn.1-3 (paras 66-68, above `Capitulum IV.` at
              # ~0.30); nn.4-9 are bon-thren-c4-v1-22's (n.4 *Rabanus* in Cap. IV para 1). Blocks
              # L 1-6 / R 7-9 (as seen at 0.25x). Gutter 1165 for the upper region (rows 0.04-0.28).
+             # bon-thren-c4-v1-22 verified nn.4-9: n.4 *Rabanum* (para 1, L), n.5 *Apocalypsis*
+             # (L), n.6 *Matthaei* (para 1's close, R; prints L), nn.7-9 para 2 (R). Gutter 1159
+             # for the lower region (rows 0.30-0.80, band 1130-1189).
+    648: 10, # bon-thren-c4-v1-22 (paras 3-7). Blocks L 1-4 / R 5-10; anchors L 1-4 / R 5-10.
+             # Gutter ~1244 (band 1227-1259; wide centre-rule island).
+    649: 6,  # bon-thren-c4-v1-22 (paras 7 tail-11). Blocks L 1-2 / R 3-6; anchors the same.
+             # Gutter ~1165 (band 1143-1187).
+    650: 8,  # bon-thren-c4-v1-22 (paras 12-17). Blocks L 1-4 / R 5-8; anchors L 1-5 / R 6-8
+             # (n.5 *Proverbia* para 13 prints R, anchors L). Gutter ~1244 (band 1222-1266).
+    651: 10, # bon-thren-c4-v1-22 (paras 17 tail-22, then `EXPLICIT.`). Blocks L 1-6 / R 7-10,
+             # n.6 running over the gutter (L foot -> R head); anchors L 1-5 / R 6-10. Gutter 1158.
 }
 
 KNOWN_TOTALS_BY_VOL = {

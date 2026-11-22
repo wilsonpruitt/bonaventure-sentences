@@ -1345,6 +1345,12 @@ const WORKS = {
       // in Cap. III para 1; no note on codex A's *Alphabetum tertium*, as
       // the Monitum predicts). No subtitle.
       3: "Capitulum III",
+      // `Capitulum IV.` (centred small capitals, full measure, ~0.29 of
+      // p. 647, under Cap. III para 68's close in 647R) read in place at
+      // bon-thren-c4-v1-22: UNANCHORED (p. 647's n. 4, the first note of
+      // Cap. IV, anchors at *Rabanum* in para 1). No subtitle. The work ends
+      // on p. 651 at `EXPLICIT.` (unanchored) under para 22.
+      4: "Capitulum IV",
     },
   },
 };
