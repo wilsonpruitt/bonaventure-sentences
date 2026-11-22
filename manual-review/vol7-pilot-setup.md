@@ -1446,3 +1446,27 @@ scope clause; rulings 31, 47 and 95 gain clauses in place; the setup table's las
 **THE *LUCAM* IS CLOSED (2026-11-21).** Owed, each on Wilson's own word: `authorities.tsv` regeneration (Cap. XXII–XXIV)
 → index → content; plates pp. 540–604 (and the older closed intervals) deletion; `git push origin master`; the deploy.
 Next work: the *Expositio Threnorum* scouting sheet (ruling 7; Fable-shaped).
+
+# APPENDIX PILOT (*Expositio Threnorum* pp. 607–651; *Expositio Orationis Dominicae* pp. 652–655) — RULINGS 160–176 (Wilson, 2026-11-21; "Approve all")
+
+Binding summary. **The proposal text in the two scouting sheets IS the ruling text; nothing was amended** (the Lucam pilot's
+shape, rulings 1–16): `manual-review/appendix-threni-pilot-scouting.md` § proposals **160–171** and
+`manual-review/appendix-oratio-dominica-pilot-scouting.md` § proposals **172–176** (sheets committed at `7432dbd`).
+
+- **160** slug `threnos`, prefix `bon-thren-`, book 20, tome 7, initial "T" · **161** title "Exposition of the Lamentations
+  of Jeremias the Prophet" · **162** the *saltem dubia* label carried in five places in the editors' own grade, status line
+  "Appendix · at the least doubtful (*saltem dubium*)" (chosen over "of doubtful authenticity") · **163** no modern
+  attribution scholarship added · **164** chunk unit: Luke's ruling 1, cut only at a capitulum's principal parts; the
+  p. 604 gate's item 145 member-paragraph joint is NOT needed and NOT ruled · **165** TEN Threni chunks as tabled (the
+  table is the manifest; every boundary plate-read before its build) · **166** headings, Hebrew letters (bold in-line, Douay
+  names, glosses never corrected against the Hebrew) and tags as printed · **167** register carried unchanged · **168** new
+  working register as proposed, incl. *planctus* "mourning" / *luctus* "grief" with `tr-planctus` at the first site;
+  reviewed with sites in view at the check · **169** the volume's 17th Corrigenda entry applied at build under ruling 8,
+  appended to p. 624 n. 9 · **170** ONE register check (after Threni chunk 2), ONE gate and ONE deploy for the whole
+  Appendix, at p. 655 · **171** one Opus agent per chunk, incremental-append; the burn is NOT approved by this ruling.
+- **172** `oratio-dominica`, book 21, ONE chunk `bon-orat` · **173** the same status line, Innocent III named in the
+  landing sentence as the editors name him · **174** structure as printed · **175** register as proposed · **176** gate,
+  deploy and cost shared with the Threni (ruling 170); built AFTER the Threni.
+
+⛔ **The build needs its own "which model, and go?"** (estimate ≈ 3.7M tokens for 11 chunks on Opus, ≈ 4.5M with the check
+and the gate). The front is `bon-thren-` chunk 1 per ruling 165's table.
