@@ -7096,8 +7096,17 @@ KNOWN_TOTALS_VOL7 = {
     615: 11, # bon-thren-c1-v1-7 (paras 20 tail-24). Blocks L 1-6 / R 7-11 (n.6 runs over the gutter);
              # anchors L 1-6 / R 7-11. Gutter 1158 / 1151 (register).
     616: 11, # SHARED: bon-thren-c1-v1-7 owns nn.1-7 (paras 24 tail-25; para 25 ends 616R ~0.11 above
-             # `26. (Vers. 8.). HETH.`); nn.8-11 are bon-thren-c1-v8-11's -- PENDING until it lands.
-             # Blocks L 1-5 / R 6-11; our anchors all L (nn.6-7 print R, anchor L). Gutter 1300 / 1309.
+             # `26. (Vers. 8.). HETH.`); nn.8-11 are bon-thren-c1-v8-11's (paras 27-28, all anchored
+             # and printed R: *Ieremias*, *praevaricaverunt*, *Glossa*, *Heli*). PENDING cleared.
+             # Blocks L 1-5 / R 6-11; c1-v1-7's anchors all L (nn.6-7 print R, anchor L). Gutter 1300 / 1309.
+    617: 12, # bon-thren-c1-v8-11 (paras 28 tail-33). Blocks L 1-7 / R 8-12; anchors L 1-6 / R 7-12
+             # (n.7 *Nahum* para 31 prints L, anchors R). n.2 cites *Ps. 82, 15* (so printed: 82:17).
+             # Gutter 1183 (rows 0.10-0.70; band 1159-1207).
+    618: 13, # bon-thren-c1-v8-11 (paras 33 tail-37). Blocks L 1-7 / R 8-13; anchors L 1-6 / R 7-13
+             # (n.7 *Deuteronomium* para 35 prints L, anchors R). Gutter 1291 (rows 0.10-0.70).
+    619: 12, # SHARED: bon-thren-c1-v8-11 owns nn.1-2 (para 37 tail, ends 619L ~0.29 above
+             # `38. (Vers. 12.). LAMED.`; anchors and blocks L); nn.3-12 are bon-thren-c1-v12-22's
+             # (para 38 on) -- PENDING until it lands. Blocks L 1-6 / R 7-12. Gutter 1174 (rows 0.10-0.70).
 }
 
 KNOWN_TOTALS_BY_VOL = {
