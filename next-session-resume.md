@@ -2,6 +2,8 @@
 
 > # ⛔⛔⛔ START HERE (2026-11-22, **THE p. 655 GATE IS CLOSED — VOL VII'S TEXT IS COMPLETE**; rulings 196–229, Wilson "Approve all"; gate commit `9c7703e`, code commit `ec74087`)
 >
+> 🚀 **2026-11-22 (Wilson "all three"): PUSHED (`origin/master` = `99f7547`) · DEPLOYED `dpl_soX37oZLkjESV7Sx41xKdubGvPzJ`, READY, aliased bonaventure.wrootpress.com — ALL OF VOL VII IS LIVE** (Luke + Threni + Oratio Dominica), verified by served content: `/threnos/c1-v1-7` and `/oratio-dominica` carry "at the least doubtful" and no Person `author` in JSON-LD; `/lucam/c24-v44-53` keeps `"author":{"@type":"Person","name":"St. Bonaventure"}`; `/progress` 5,638 pp., 79.7 %. **Plates pp. 605–657 DELETED** (53 files, 197 MB). The push / deploy / plate items below are DONE. Still open, Wilson's call: the `/progress` Tome VII stock note wording (half-titles and blanks, not "a neighbouring page's number"; description names only Luke). Next work per the gate file's closing item.
+>
 > ✅ **Tome VII translated entire, pp. 3–655: 143 chunks** (Luke 132 + Threni 10 + Oratio 1), **7,913 apparatus entries**, rulings 1–229. Record: `manual-review/vol7-appendix-p655-gate.md` (CLOSED, § VOL VII TEXT COMPLETE); binding summary `manual-review/vol7-pilot-setup.md` § APPENDIX p. 655 GATE. Applied: 22 English lines in 7 chunks + `tr-condignatio`, `tr-contritio`; the ONE code commit (196 Cite this, 197 JSON-LD / export `author: null` + `author_note` + `attribution`, 198 `/progress` work map with Luke complete, 201 `working_notes`, 202 `index/works.tsv`), verified in `site/out/` and `export/` after a clean `next build` (3,285 pages). Suite unchanged against the baseline.
 >
 > **One open `[?]`:** Luke p. 122 n. 11 (`bon-luc-c5-v12-16`, ruling 152).
