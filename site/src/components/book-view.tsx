@@ -16,6 +16,7 @@ function workStatus(book: Book, vol?: Vol): string {
 }
 import { Illumination, CrossDivider } from "@/components/decorations";
 import { DistinctionContent, divisionHeading } from "@/components/distinction-content";
+import { AttributionStatus } from "@/components/attribution-status";
 
 export function BookView({ book }: { book: Book }) {
   return (
@@ -44,6 +45,7 @@ export function BookView({ book }: { book: Book }) {
           <p className="card-meta" style={{ fontStyle: "italic" }}>
             {book.slug === "sentences" ? book.titleLa : book.titleEn}
           </p>
+          <AttributionStatus book={book} />
         </div>
       </div>
       {(() => {
@@ -79,6 +81,19 @@ export function BookView({ book }: { book: Book }) {
           </dl>
         );
       })()}
+      {book.landing && (
+        <section className="work-landing" aria-label="Attribution">
+          <p>
+            The edition&rsquo;s half-title (p. 605): <em>{book.landing.halfTitleLa}</em>
+            {" "}(&ldquo;{book.landing.halfTitleEn}&rdquo;).
+          </p>
+          <p>
+            The editors&rsquo; verdict ({book.landing.verdictSource}): <em>{book.landing.verdictLa}</em>
+            {" "}(&ldquo;{book.landing.verdictEn}&rdquo;)
+          </p>
+          <p>{book.landing.note}</p>
+        </section>
+      )}
       <CrossDivider />
       <div className="section-title">{book.divisionLabel ?? "Distinctions"}</div>
 

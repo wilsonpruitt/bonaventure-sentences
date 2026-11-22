@@ -59,6 +59,18 @@ export interface Book {
   divisionLabel?: string; // e.g. "Parts" — UI label replacing "Distinctions"
   tomeTitle?: string; // e.g. "Book V: Opuscula Theologica" — container entry
   tomeInitial?: string; // Illumination glyph for that container, e.g. "5"
+  // Tome VII Appendix works only (Vol VII ruling 162): the editors' grade,
+  // carried wherever the work title is printed, and the landing text.
+  attribution?: "dubium";
+  appendix?: boolean;
+  landing?: {
+    halfTitleLa: string;
+    halfTitleEn: string;
+    verdictLa: string;
+    verdictEn: string;
+    verdictSource: string;
+    note: string;
+  };
 }
 
 export function loadAllContent(): Book[] {

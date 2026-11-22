@@ -7071,6 +7071,19 @@ KNOWN_TOTALS_VOL7 = {
              # *... in saecula saeculorum. Amen.*, no colophon; p.605 = the Appendix half-title).
              # Blocks L 1-3 / R 4-7; anchors L 1-4 / R 5-7 (n.4 prints R, anchors L, para 66
              # *Psalmi*). Gutter 1304 (rows 0.05-0.38) / 1306 (register).
+    # APPENDIX, work 1: Expositio Threnorum Ieremiae Prophetae (pp. 607-651; rulings 160-171,
+    # manual-review/appendix-threni-pilot-scouting.md; ruling 165's table is the manifest).
+    607: 9,  # bon-thren-prooem (paras 1-3; displays EXPOSITIO THRENORUM IEREMIAE PROPHETAE. + PROOEMIUM.
+             # UNANCHORED). Blocks L 1-4 / R 5-9; anchors L 1-4 / R 5-9. Gutter 1159 (rows 0.30-0.75) /
+             # 1164 (register).
+    608: 12, # bon-thren-prooem (paras 3 tail-7). Blocks L 1-7 / R 8-12; anchors L 1-6 / R 7-12 (n.7 prints L,
+             # anchors R, para 5 *Isaias*). Gutter 1308.
+    609: 17, # bon-thren-prooem (paras 7 tail-14). Blocks L 1-9 / R 10-17; anchors L 1-8 / R 9-17 (n.9 prints L,
+             # anchors R, para 10 *Glossulis*). Gutter 1168 (body and register).
+    610: 7,  # SHARED: bon-thren-prooem owns nn.1-4 (paras 14 tail-16; para 16 ends ~0.33 above the full-measure
+             # INCIPIT EXPOSITIO THRENORUM. + Capitulum I.); nn.5-7 are bon-thren-c1-v1-7's -- PENDING until it
+             # lands (n.5 prints at the foot of the LEFT block but answers *captivationem* in Cap. I para 1, R).
+             # Blocks L 1-5 / R 6-7. Gutter 1296 (rows 0.10-0.30) / 1303 (register).
 }
 
 KNOWN_TOTALS_BY_VOL = {

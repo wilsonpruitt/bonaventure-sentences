@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AttributionStatus } from "@/components/attribution-status";
 import { loadAllContent, tomeSequence, chunkHref, pageSpan, type ReadingStop } from "@/lib/content";
 import { collectHeadings, headingIds, plainHeading } from "@/lib/headings";
 import progress from "@/data/progress.json";
@@ -102,6 +103,7 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
       >
         {book.title} &middot; {dist.title}
       </p>
+      <AttributionStatus book={book} style={{ marginTop: "-0.25rem", marginBottom: "0.5rem" }} />
 
       <CrossDivider />
 
@@ -133,7 +135,16 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
       <section className="cite-this" data-pagefind-ignore aria-label="How to cite">
         <div className="section-title" style={{ fontSize: "12px" }}>Cite this</div>
         <p>
-          St. Bonaventure, <em>{book.titleLa}</em>, {question.title.replace(/\.$/, "")}, in{" "}
+          {book.attribution === "dubium" ? (
+            <>
+              <em>{book.titleLa}</em> (printed among the works of St. Bonaventure, Appendix,{" "}
+              <em>saltem dubium</em>), {question.title.replace(/\.$/, "")}, in{" "}
+            </>
+          ) : (
+            <>
+              St. Bonaventure, <em>{book.titleLa}</em>, {question.title.replace(/\.$/, "")}, in{" "}
+            </>
+          )}
           <em>Opera Omnia</em> (Quaracchi{vol ? `, ${vol.year}` : ""}), tom. {vol?.tome ?? tomeN}
           {question.pages ? `, ${pageSpan(question.pages)}` : ""}.
         </p>

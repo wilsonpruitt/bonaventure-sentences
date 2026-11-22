@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { type tomeGroups, divisionCountLabel, pageSpan } from "@/lib/content";
 import { Illumination, CrossDivider } from "@/components/decorations";
+import { AttributionStatus } from "@/components/attribution-status";
 
 export function TomeView({ tome }: { tome: ReturnType<typeof tomeGroups>[number] }) {
   return (
@@ -21,14 +22,21 @@ export function TomeView({ tome }: { tome: ReturnType<typeof tomeGroups>[number]
       </div>
       <CrossDivider />
       <div className="section-title">Works</div>
-      {tome.works.map((work) => (
-        <Link key={work.id} href={work.path} className="card-link">
+      {tome.works.map((work, i) => (
+        <div key={work.id}>
+        {/* Vol VII ruling 162: the Appendix works stand under their own
+            heading after the tome's genuine works. */}
+        {work.appendix && !tome.works[i - 1]?.appendix && (
+          <div className="section-title">Appendix</div>
+        )}
+        <Link href={work.path} className="card-link">
           <div className="card">
             <div style={{ display: "flex", alignItems: "flex-start", gap: "1rem" }}>
               <Illumination size={44} letter={work.initial ?? `${work.id}`} />
               <div>
                 <h3 className="card-title">{work.title}</h3>
                 <p className="card-meta" style={{ fontStyle: "italic" }}>{work.titleEn}</p>
+                <AttributionStatus book={work} />
                 <p className="card-meta">
                   {work.distinctions.length > 1 ? divisionCountLabel(work) : "One text"}
                   {work.pages ? ` · Quaracchi ${pageSpan(work.pages)}` : ""}
@@ -37,6 +45,7 @@ export function TomeView({ tome }: { tome: ReturnType<typeof tomeGroups>[number]
             </div>
           </div>
         </Link>
+        </div>
       ))}
     </div>
   );

@@ -257,6 +257,7 @@ const WORK_FACTS = {
   ioannem: { titleEn: "Commentary on the Gospel of John", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // (descriptive)
   "collationes-ioannem": { titleEn: "Collations on the Gospel of John", genre: "Collationes", unit: ["chapter", "chapters"] }, // (descriptive)
   lucam: { titleEn: "Commentary on the Gospel of Luke", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // frozen, Vol VII ruling 12
+  threnos: { titleEn: "Exposition of the Lamentations of Jeremias the Prophet", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // Vol VII Appendix, rulings 160-161
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1290,6 +1291,45 @@ const WORKS = {
       24: "Capitulum XXIV",
     },
   },
+  // THE APPENDIX OF TOME VII, work 1 (Appendix pilot, rulings 160-171 of
+  // manual-review/vol7-pilot-setup.md; evidence and ruling text in
+  // manual-review/appendix-threni-pilot-scouting.md). The editors print it
+  // under the half-title (p. 605) APPENDIX / DUORUM OPUSCULORUM SALTEM DUBIORUM,
+  // so the work is flagged `attribution: "dubium"` and `appendix: true`
+  // (ruling 162): the site prints the status line wherever the work title is
+  // printed and groups the Appendix works under an "Appendix" heading in the
+  // tome, and the landing page quotes the half-title and the editors' verdict
+  // (Prolegomena p. XIII) and says no more (ruling 163). English title
+  // "Exposition of the Lamentations of Jeremias the Prophet" (ruling 161).
+  // Chunks `bon-thren-prooem` (division 0, type prooemium) and
+  // `bon-thren-c{N}-v{a}-{b}` (`verses`, `paragraphs`, `type: pericope`, as
+  // Luke), rendered "Cap. N, Vers. a-b" by the commentary branch of
+  // buildWorkChunkTitle (ruling 160). Ten chunks per ruling 165's table; each
+  // capitulum adds its own line after its heading is read in place.
+  threnos: {
+    book: 20,
+    tome: 7,
+    title: "Expositio Threnorum Ieremiae Prophetae",
+    initial: "T",
+    divisionLabel: "Capitula",
+    attribution: "dubium",
+    appendix: true,
+    landing: {
+      halfTitleLa: "Appendix duorum opusculorum saltem dubiorum quae sunt Expositio Threnorum et Orationis Dominicae",
+      halfTitleEn: "Appendix of two little works at the least doubtful, which are the Exposition of Lamentations and of the Lord\u2019s Prayer",
+      verdictLa: "Cum igitur criteria extrinseca valde faveant Ioanni Pecchamo, nec intrinseca dubium tollant, sed potius augeant, libellum illum saltem ad incerta reiiciendum esse et in appendice ponendum putavimus.",
+      verdictEn: "Since therefore the external criteria strongly favour John Peckham, and the internal ones do not remove the doubt but rather increase it, we have judged that this little book is at the least to be put back among the uncertain works and placed in an appendix.",
+      verdictSource: "Prolegomena, c. II, p. XIII",
+      note: "The Quaracchi editors print it in an appendix as at the least doubtful and think it more probably the work of Bonaventure\u2019s disciple John Peckham, O.F.M. (\u2020 1292).",
+    },
+    divisions: {
+      // `EXPOSITIO THRENORUM IEREMIAE PROPHETAE.` (large display, full
+      // measure, with its period) and `PROOEMIUM.` (smaller display) read in
+      // place on p. 607 at bon-thren-prooem: both UNANCHORED (p. 607's nine
+      // notes all anchor in the body; n. 1 at the lemma *saltandi*).
+      0: "Prooemium",
+    },
+  },
 };
 
 function buildWorkChunkTitle(meta) {
@@ -1371,7 +1411,8 @@ function buildWorkChunkTitle(meta) {
     meta.workSlug === "ecclesiasten" ||
     meta.workSlug === "sapientiam" ||
     meta.workSlug === "ioannem" ||
-    meta.workSlug === "lucam"
+    meta.workSlug === "lucam" ||
+    meta.workSlug === "threnos"
   ) {
     return meta.verses
       ? `Cap. ${meta.division}, Vers. ${meta.verses}`
@@ -1621,6 +1662,11 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
           tome: bookWork.tome,
           initial: bookWork.initial,
           divisionLabel: bookWork.divisionLabel,
+          // Appendix works (Vol VII ruling 162): the attribution flag travels
+          // with the work, and the landing text is the registry's.
+          ...(bookWork.attribution ? { attribution: bookWork.attribution } : {}),
+          ...(bookWork.appendix ? { appendix: true } : {}),
+          ...(bookWork.landing ? { landing: bookWork.landing } : {}),
           ...(TOMES[bookWork.tome]
             ? {
                 tomeTitle: TOMES[bookWork.tome].title,

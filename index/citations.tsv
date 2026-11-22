@@ -49537,3 +49537,28 @@ bon-luc-prooem	7	apparatus:p6-1	p6-1	scripture	apparatus-explicit	Isai. 53, 4	Is
 bon-luc-prooem	7	apparatus:p6-2	p6-2	scripture	apparatus-explicit	Ps. 67, 19	Ps 67:19	A	verse			
 bon-luc-prooem	7	apparatus:p6-2	p6-2	scripture	apparatus-explicit	Eph. 4, 8	Eph 4:8	A	verse			
 bon-luc-prooem	7	apparatus:p6-3	p6-3	crossref	page	tom. I. pag. 6, nota 5	bon-sent-I-proem-q1		chunk			fn-p6-5
+bon-thren-prooem	7	latin_body	p607-3	crossref	relative-bare	ibid			unresolvable			
+bon-thren-prooem	7	latin_body	p609-14	scripture	body-ordinal	Ieremiae decimo	Ierem 10:11	B	verse			
+bon-thren-prooem	7	apparatus:p607-1	p607-1	scripture	apparatus-explicit	Eccle. 3, 4	Eccle 3:4	A	verse			
+bon-thren-prooem	7	apparatus:p607-2	p607-2	crossref	page	infra pag. 609	bon-thren-prooem		chunk			
+bon-thren-prooem	7	apparatus:p607-3	p607-3	scripture	apparatus-explicit	Eccle. 3, 1	Eccle 3:1	A	verse			
+bon-thren-prooem	7	apparatus:p607-7	p607-7	scripture	apparatus-explicit	Ioel 2, 12	Ioel 2:12	A	verse			
+bon-thren-prooem	7	apparatus:p607-7	p607-7	scripture	apparatus-explicit	Ps. 29, 12	Ps 29:12	A	verse			
+bon-thren-prooem	7	apparatus:p607-9	p607-9	crossref	relative-bare	ibid. v. 21			unresolvable			
+bon-thren-prooem	7	apparatus:p607-9	p607-9	scripture	apparatus-explicit	Cant. 2, 8	Cant 2:8	A	verse			
+bon-thren-prooem	7	apparatus:p608-2	p608-2	crossref	relative-bare	ibid.			unresolvable			
+bon-thren-prooem	7	apparatus:p608-4	p608-4	scripture	apparatus-explicit	II. Reg. 1, 17	2Reg 1:17	A	verse			
+bon-thren-prooem	7	apparatus:p608-8	p608-8	scripture	apparatus-explicit	Ezech. 2, 9	Ezech 2:9	A	verse			
+bon-thren-prooem	7	apparatus:p608-8	p608-8	scripture	apparatus-explicit	Isai. 22, 12	Isai 22:12	A	verse			
+bon-thren-prooem	7	apparatus:p608-9	p608-9	scripture	apparatus-explicit	II. Cor. 4, 10	2Cor 4:10	A	verse			
+bon-thren-prooem	7	apparatus:p608-10	p608-10	scripture	apparatus-explicit	Ioan. 4, 14	Ioan 4:14	A	verse			
+bon-thren-prooem	7	apparatus:p608-10	p608-10	scripture	apparatus-explicit	Isai. 35, 5	Isai 35:5	A	verse			
+bon-thren-prooem	7	apparatus:p608-12	p608-12	crossref	relative-bare	ibid. v. 22			unresolvable			
+bon-thren-prooem	7	apparatus:p608-12	p608-12	scripture	apparatus-explicit	IV. Reg. 23, 29	4Reg 23:29	A	verse			
+bon-thren-prooem	7	apparatus:p608-12	p608-12	scripture	apparatus-explicit	Zach. 12, 11	Zach 12:11	A	verse			
+bon-thren-prooem	7	apparatus:p609-6	p609-6	scripture	apparatus-explicit	Thren. 1, 12	Thren 1:12	A	verse			
+bon-thren-prooem	7	apparatus:p609-7	p609-7	scripture	apparatus-explicit	Thren. 1, 9	Thren 1:9	A	verse			
+bon-thren-prooem	7	apparatus:p609-11	p609-11	scripture	apparatus-explicit	Rom. 8, 22	Rom 8:22	A	verse			
+bon-thren-prooem	7	apparatus:p609-17	p609-17	scripture	apparatus-explicit	Ezech. 9, 4	Ezech 9:4	A	verse			
+bon-thren-prooem	7	apparatus:p610-1	p610-1	crossref	page	supra pag. 609, nota 6	bon-thren-prooem		chunk			fn-p609-6
+bon-thren-prooem	7	apparatus:p610-3	p610-3	scripture	apparatus-explicit	Isai. 1, 4	Isai 1:4	A	verse			

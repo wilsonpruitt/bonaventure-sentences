@@ -83,7 +83,11 @@ def chunk_urls():
             for q in d["questions"]:
                 out[q["id"]] = {
                     "url": q["path"],  # readable address, derived in site/scripts/lib/addresses.mjs
-                    "book": b["title"],
+                    # Vol VII ruling 162 (5): the saltem-dubium flag travels with the
+                    # work into every index record, so no index lists the Appendix
+                    # works as Bonaventure's without it.
+                    "book": b["title"] + (" (Appendix, saltem dubium)"
+                                          if b.get("attribution") == "dubium" else ""),
                     "division": d["title"],
                     "title": q.get("titleEn") or q.get("title") or q["id"],
                 }
@@ -271,6 +275,7 @@ GOTO_EXTRA_ABBREV = {
     "ioannem": ["Comment. in Ioan.", "Comment. in Ioannem", "in Ioan.", "in Ioannem"],
     "collationes-ioannem": ["Collat. in Ioan.", "Collationes in Ioannem", "Collat. in Ioannem", "Coll. in Ioan."],
     "lucam": ["Comment. in Luc.", "Comment. in Lucam", "in Luc.", "in Lucam"],
+    "threnos": ["Expos. in Thren.", "Expositio Threnorum", "in Thren.", "in Threnos"],  # Vol VII Appendix (ruling 160)
 }
 ID_TOKEN_RE = re.compile(r"^([a-z]+?)(\d+)(?:-(\d+))?$")
 
