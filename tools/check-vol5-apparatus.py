@@ -7166,6 +7166,18 @@ KNOWN_TOTALS_VOL7 = {
              # unanchored, so p. 640 forwards nothing to bon-thren-c3-v19-42). Blocks L 1-8 /
              # R 9-11 (n.8 *tanio* runs over the gutter L -> R); anchors L 1-5 / R 6-11
              # (nn.6-8 print L, anchor R). Gutter 1298 (band 1277-1319).
+    641: 10, # bon-thren-c3-v19-42 (paras 21-26; nothing inherited from p. 640). Blocks L 1-5 /
+             # R 6-10; anchors L 1-5 / R 6-10. Gutter 1158 (rows 0.05-0.75, band 1137-1180).
+    642: 11, # bon-thren-c3-v19-42 (paras 26 tail-35). LEAF SIZE CHANGES HERE: 2427x3872 from
+             # p. 642 (2476x3921 through p. 641). Blocks L 1-4 / R 5-11; anchors L 1-6 / R 7-11
+             # (nn.5-6 *Matthaeus*, *Isaias* paras 29-30 print R, anchor L). Gutter 1250
+             # (band 1228-1268).
+    643: 9,  # bon-thren-c3-v19-42 (paras 35 tail-44). Blocks L 1-5 / R 6-9; anchors L 1-4 /
+             # R 5-9 (n.5 *Psalmus* para 40 prints L, anchors R). Gutter 1164 (band 1140-1191).
+    644: 9,  # SHARED: bon-thren-c3-v19-42 owns n.1 only (para 44's close across the top of 644L,
+             # *peccatorum*); nn.2-9 are bon-thren-c3-v43-66's (para 45 *Samech*, *Operuisti in
+             # furore*, opens 644L ~0.16; n.2 at *compassionem*). Blocks L 1-4 / R 5-9 (as seen
+             # at 0.25x; c3-v43-66 to verify its own). Gutter 1245 (rows 0.03-0.15, band 1228-1259).
 }
 
 KNOWN_TOTALS_BY_VOL = {
