@@ -1328,6 +1328,12 @@ const WORKS = {
       // place on p. 607 at bon-thren-prooem: both UNANCHORED (p. 607's nine
       // notes all anchor in the body; n. 1 at the lemma *saltandi*).
       0: "Prooemium",
+      // `INCIPIT EXPOSITIO THRENORUM.` (full-measure display, ~0.39 of the
+      // leaf) and `Capitulum I.` (centred small capitals, ~0.44) read in
+      // place on p. 610 at bon-thren-c1-v1-7: both UNANCHORED (p. 610's
+      // nn. 5-7 anchor in the body at captivationem, Aleph, Isaias). The
+      // in-place heading prints no subtitle, so the line is the bare form.
+      1: "Capitulum I",
     },
   },
 };

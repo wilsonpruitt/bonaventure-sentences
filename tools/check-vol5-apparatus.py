@@ -7081,9 +7081,23 @@ KNOWN_TOTALS_VOL7 = {
     609: 17, # bon-thren-prooem (paras 7 tail-14). Blocks L 1-9 / R 10-17; anchors L 1-8 / R 9-17 (n.9 prints L,
              # anchors R, para 10 *Glossulis*). Gutter 1168 (body and register).
     610: 7,  # SHARED: bon-thren-prooem owns nn.1-4 (paras 14 tail-16; para 16 ends ~0.33 above the full-measure
-             # INCIPIT EXPOSITIO THRENORUM. + Capitulum I.); nn.5-7 are bon-thren-c1-v1-7's -- PENDING until it
-             # lands (n.5 prints at the foot of the LEFT block but answers *captivationem* in Cap. I para 1, R).
-             # Blocks L 1-5 / R 6-7. Gutter 1296 (rows 0.10-0.30) / 1303 (register).
+             # INCIPIT EXPOSITIO THRENORUM. + Capitulum I.); nn.5-7 are bon-thren-c1-v1-7's (Cap. I para 1
+             # *captivationem*, para 2 *Aleph*, *Isaias*; n.5 prints at the foot of the LEFT block, anchors R).
+             # Blocks L 1-5 / R 6-7. Gutter 1296 (rows 0.10-0.30) / 1301 (rows 0.50-0.75, below the
+             # INCIPIT stack) / 1303 (register).
+    611: 12, # bon-thren-c1-v1-7 (paras 2 tail-6). Blocks L 1-6 / R 7-12 (n.6 runs over the gutter);
+             # anchors L 1-6 / R 7-12. Gutter 1153 (rows 0.10-0.70) / 1161 (register).
+    612: 10, # bon-thren-c1-v1-7 (paras 7-11). Blocks L 1-6 / R 7-10; anchors L 1-3 / R 4-10 (nn.4-6
+             # print L, anchor R). Gutter 1294 / 1296 (register).
+    613: 13, # bon-thren-c1-v1-7 (paras 11 tail-16). Blocks L 1-6 / R 7-13 (n.6 runs over the gutter);
+             # anchors L 1-5 / R 6-13 (n.6 prints L, anchors R). Gutter 1165 (body and register).
+    614: 14, # bon-thren-c1-v1-7 (paras 16 tail-20). Blocks L 1-7 / R 8-14; anchors L 1-7 / R 8-14.
+             # n.9 cites *supra pag. 614, notam 9* (so printed: the locus is p.613 n.9). Gutter 1297 / 1302.
+    615: 11, # bon-thren-c1-v1-7 (paras 20 tail-24). Blocks L 1-6 / R 7-11 (n.6 runs over the gutter);
+             # anchors L 1-6 / R 7-11. Gutter 1158 / 1151 (register).
+    616: 11, # SHARED: bon-thren-c1-v1-7 owns nn.1-7 (paras 24 tail-25; para 25 ends 616R ~0.11 above
+             # `26. (Vers. 8.). HETH.`); nn.8-11 are bon-thren-c1-v8-11's -- PENDING until it lands.
+             # Blocks L 1-5 / R 6-11; our anchors all L (nn.6-7 print R, anchor L). Gutter 1300 / 1309.
 }
 
 KNOWN_TOTALS_BY_VOL = {
