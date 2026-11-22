@@ -7137,8 +7137,23 @@ KNOWN_TOTALS_VOL7 = {
              # (n.4 *infra* para 18 prints R, anchors L). Gutter 1280 (band 1256-1304).
     631: 10, # SHARED: bon-thren-c2-v1-10 owns nn.1-6 (paras 20 tail-21; para 21 ends 631R ~0.08 above
              # `22. (Vers. 11.). CAPH.`; all anchored and printed L); nn.7-10 are bon-thren-c2-v11-22's
-             # (n.7 *Iob* para 22 prints L, anchors R; nn.8-10 R) -- PENDING until it lands.
-             # Gutter 1176 (rows 0.05-0.75; band 1154-1198).
+             # (n.7 *Iob* para 22 prints L, anchors R; nn.8-10 R). PENDING cleared by
+             # bon-thren-c2-v11-22 (paras 22-23; all four re-derived on the plate, n.7 *Iob* 631R,
+             # n.8 *Psalmus*, n.9 *Matthaeus*, n.10 *Isaias*). Gutter 1176 (rows 0.05-0.75; band 1154-1198).
+    632: 9,  # bon-thren-c2-v11-22 (paras 24-27). Blocks L 1-3 / R 4-9; anchors L 1-6 / R 7-9
+             # (nn.4-6 *Matthaeus*, *adhortantur*, *Ioannes* print R, anchor L). Gutter 1297 (band 1276-1319).
+    633: 9,  # bon-thren-c2-v11-22 (paras 27 tail-31). Blocks L 1-4 / R 5-9; anchors L 1-5 / R 6-9
+             # (n.5 *Isaias* para 29 prints R, anchors L). n.9's 'n. 32' has its second digit
+             # damaged (lower half uninked), read 32 on sense. Gutter 1174 (band 1152-1197).
+    634: 6,  # bon-thren-c2-v11-22 (paras 31 tail-37). Blocks L 1-3 / R 4-6; anchors L 1-2 / R 3-6
+             # (n.3 *imprecantur* para 35 prints L, anchors R). Gutter 1276 (band 1260-1292).
+    635: 11, # bon-thren-c2-v11-22 (paras 37 tail-40). Blocks L 1-5 / R (5 cont.) 6-11; anchors
+             # L 1-5 / R 6-11. n.5 (the Glosses, Paschasius) runs over the gutter L -> R.
+             # Gutter 1168 (band 1146-1191).
+    636: 5,  # bon-thren-c2-v11-22 (paras 40 tail-44 + the un-numbered moraliter close; Cap. II ends
+             # 636R ~0.78, Capitulum III. at the head of p. 637). Blocks L 1-3 / R 4-5; anchors
+             # L 1 / R 2-5 (nn.2-3 *Isaias*, *Apostolus* para 43 print L, anchor R). Gutter 1298
+             # (band 1276-1320).
 }
 
 KNOWN_TOTALS_BY_VOL = {
