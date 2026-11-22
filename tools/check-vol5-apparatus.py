@@ -7106,7 +7106,24 @@ KNOWN_TOTALS_VOL7 = {
              # (n.7 *Deuteronomium* para 35 prints L, anchors R). Gutter 1291 (rows 0.10-0.70).
     619: 12, # SHARED: bon-thren-c1-v8-11 owns nn.1-2 (para 37 tail, ends 619L ~0.29 above
              # `38. (Vers. 12.). LAMED.`; anchors and blocks L); nn.3-12 are bon-thren-c1-v12-22's
-             # (para 38 on) -- PENDING until it lands. Blocks L 1-6 / R 7-12. Gutter 1174 (rows 0.10-0.70).
+             # (paras 38-40; n.3 *multiplicis* para 38). PENDING cleared. Blocks L 1-6 / R 7-12;
+             # anchors L 1-6 / R 7-12. n.7 cites *Cap. 6, 5. 6.* (so printed: Isa. 5:5-6).
+             # Gutter 1174 (rows 0.10-0.70).
+    620: 13, # bon-thren-c1-v12-22 (paras 40 tail-42). Blocks L 1-6 / R 7-13; anchors L 1-7 / R 8-13
+             # (n.7 *quo* para 41 prints R, anchors L). Gutter 1281 (rows 0.10-0.70; band 1254-1309).
+    621: 14, # bon-thren-c1-v12-22 (paras 42 tail-46). Blocks L 1-8 / R 9-14; anchors L 1-5 / R 6-14
+             # (nn.6-8 print L, anchor R). Gutter 1152 (rows 0.10-0.70; band 1123-1181).
+    622: 14, # bon-thren-c1-v12-22 (paras 46 tail-50). Blocks L 1-6 / R 7-14 (n.6 runs over the gutter);
+             # anchors L 1-6 / R 7-14. Gutter 1300 (rows 0.10-0.70; band 1272-1329).
+    623: 12, # bon-thren-c1-v12-22 (paras 50 tail-54). Blocks L 1-8 / R 9-12 (n.8 runs over the gutter);
+             # anchors L 1-6 / R 7-12 (nn.7-8 print L, anchor R). Gutter 1164 (band 1138-1191).
+    624: 12, # bon-thren-c1-v12-22 (paras 54 tail-58). Blocks L 1-6 / R 7-12 (n.6 runs over the gutter);
+             # anchors L 1-6 / R 7-12. n.2 cites *Psalm. 30, 19* (so printed: 30:10). n.9 carries the
+             # Corrigenda addendum (t. VII p. 858, ruling 169). Gutter 1312 (band 1283-1341).
+    625: 9,  # SHARED: bon-thren-c1-v12-22 owns nn.1-4 (paras 58 tail-60; para 60 ends 625R ~0.37 above
+             # `Capitulum II.`; anchors L 1-2 / R 3-4, all print L); nn.5-9 are bon-thren-c2-v1-10's
+             # (n.5 the `Monitum ad lectores.`, anchored *obtexit* Cap. II para 1) -- PENDING until it
+             # lands. Gutter 1183 (rows 0.05-0.36; band 1161-1205, island WIDE).
 }
 
 KNOWN_TOTALS_BY_VOL = {
