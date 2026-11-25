@@ -45,7 +45,7 @@ head of that PDF page). Spans are start-to-next-start. Words are the text layer'
 
 | Opusc. | Work | Pages | pp | ≈ words | Divisions seen (running heads / in-column headings, TEXT LAYER) |
 |---|---|---|---|---|---|
-| I | *De triplici via, alias Incendium amoris* | 3–27 | 25 | 24.4K | Prologus + Cap. I–III (§§ within each); **Additamenta I–III from p. 18** |
+| I | *De triplici via, alias Incendium amoris* | 3–27 | 25 | 24.4K | Prologus + Cap. I–III (§§ within each); **Additamenta I–III from p. 18** ⛔ *corrected at the pilot: FOUR, I–IV (IV on p. 23)* |
 | II | *Soliloquium de quatuor mentalibus exercitiis* | 28–67 | 40 | 39.5K | Prologus + Cap. I–IV (§§ within each) |
 | III | *Lignum vitae* | 68–87 | 20 | 16.9K | Prologus (68–70; `EXPLICIT PROLOGUS, INCIPIT TRACTATUS` p. 70; the capitula list p. 70) · *De mysterio originis / passionis / glorificationis*, Fructus I–XII · `EXPLICIT LIGNUM VITAE` p. 86 · **Additamentum 86–87** · ⭐ the unnumbered tree plate after p. 68 |
 | IV | *De quinque festivitatibus pueri Iesu* | 88–98 | 11 | 10.2K | Prologus + Festivitas I–V · `EXPLICIT` p. 95 · **Additamenta I–II 95–98** |
@@ -106,6 +106,11 @@ footer register is split between two works. ⚠ Inside a work the old rule still
   ¶ 1 is the Prologus, ¶ 2 opens `Capitulum I.`; p. 229: the *Vitis mystica* ends in ¶ 177). The editors' own
   cross-references use it: *Cfr. supra Opusc. III. Lignum vitae, n. 35* (p. 229 n. 4). **The citation unit of this
   volume is `Opusc. N. … n. M`**, not chapter + number as in Vol V's works.
+  ⛔ **CORRECTED AT THE OPUSC. I PILOT (2026-11-25, PLATES pp. 3, 7, 8, 11): NOT TRUE OF OPUSC. I.** There ¶ numbers
+  restart at each capitulum: Prologus ¶ 1 + Cap. I ¶¶ 2–19 (one run), Cap. II ¶ 1 ff. (p. 8), Cap. III ¶ 1 ff.
+  (p. 11, ends ¶ 14 on p. 18). The Prolegomena cite it so (*cap. 3. n. 12*, *cap. 3. n. 7*). The *Vitis mystica*
+  and *Lignum vitae* evidence stands for those works. **The numbering scheme is a per-work fact, read at each
+  work's mini-pilot. It is not a volume rule.**
 - ⭐ **`PROLOGUS¹` on p. 3 CARRIES AN APPARATUS ANCHOR** (PLATE, reduced; re-read at full size at the pilot). Note 1
   is on the work's title and on a second prologue, *Evigilans vero animam meam*, "qui certissime spurius est",
   which the editors print after the work as Additamentum I; it also says ***Inscriptiones capitulorum et
@@ -228,3 +233,20 @@ is owed at the first mini-pilot, from full-size crops, and each builder's brief 
 
 ---
 
+
+## Vol VIII rulings (Wilson, 2026-11-25: "All as recommended")
+
+Numbered from 1 for Vol VIII. Each adopts the recommendation of the same-numbered pilot question above, as written there.
+
+1. **Order:** print order — Classis I (Opusc. I–X), Classis II (XI–XXIV), the Appendix (App. I–VII) last.
+2. **First-work pilot:** Opusc. I *De triplici via* (pp. 3–27, body 3–18, Additamenta 18–27).
+3. **Chunk unit:** the capitulum or its equivalent, `paragraphs:` carrying the Quaracchi ¶ range; a work of ≈ 8 pp or less is ONE chunk (VII, XII, XV, XXII, App. IV–VI). Fixed per work in a manifest at that work's mini-pilot. The four open cases (XIII's quaestiones, the *Legenda maior*'s *Miracula*, the *Legenda minor*'s lectiones, App. III's *gradus*) are decided at their own mini-pilots.
+4. **Additamenta:** decided at the Opusc. I pilot on its three, from the note and the Prolegomena. Working presumption: translated, and labelled with the Vol VII `attribution` / `appendix` machinery. Vol V's *additamentum* ruling is not a precedent.
+5. **Appendix of seven dubia:** in scope, built last, labelled as Vol VII's Appendix is; each status line re-read from Prolegomena C. III, not copied.
+6. **Data model:** one `WORKS` entry per opusculum; book ids **22–45** (Opusc. I–XXIV) and **46–52** (App. I–VII); the two *Classis* headings and the Appendix heading on `/tome/8` and `/progress`. Slugs never built from the roman numeral alone (the Appendix restarts at I).
+7. **Tree plate:** published as an image on the *Lignum vitae* landing page, its text transcribed and translated beside it. A new kind of asset; its mechanics settled at the *Lignum vitae* mini-pilot.
+8. **Verse and liturgy:** the house verse form (a block with hard line breaks), English in plain lines without metre or rhyme; liturgical rubrics (*Antiph.*, *Psalm.*, ℟) kept as printed. Settled in detail at the *Lignum vitae*.
+9. **New genres:** legislation (XVIII), hagiography (XXIII–XXIV), liturgy (IX) each get their own short mini-pilot when reached; nothing decided for them now. The *Legenda maior* stays a fresh literal rendering of Quaracchi's text.
+10. **Register:** the Itinerarium mystical register, the *septem donis* rulings, the *De perfectione evangelica* rulings (Classis II) and Vol VII's Luke rulings for quoted Scripture all carry. *vacatio* / *quies* is to be counted at the Opusc. I pilot. The new terms (*via purgativa / illuminativa / perfectiva*, *stimulus conscientiae*, *radius intelligentiae*, *igniculus sapientiae*, *latria*) are ruled at the pilot where met.
+11. **Gates and deploys:** a short gate at each work close; deploys only at group boundaries Wilson chooses (proposed set: after III, after X, after XI, after XVI, after XXIV, after the Appendix), each on his own OK.
+12. **Build size:** the burn estimate and "which model, and go?" are owed before any build beyond the pilot chunk (hard stop 6).
