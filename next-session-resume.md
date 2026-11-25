@@ -1,6 +1,16 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-11-22, **THE p. 655 GATE IS CLOSED — VOL VII'S TEXT IS COMPLETE**; rulings 196–229, Wilson "Approve all"; gate commit `9c7703e`, code commit `ec74087`)
+> # ⛔⛔⛔ START HERE (2026-11-25, **VOL VIII LOADED AND SCOUTED — nothing built; the twelve pilot questions wait for Wilson**)
+>
+> ✅ **Tome VIII is on disk and tabled: `manual-review/vol8-pilot-setup.md` is the sheet (READ IT FIRST).** Source `doctorisseraphic08bona` (898-pp PDF + text layer in `raw/`, gitignored). **31 works**: Classis I *Opuscula mystica* I–X (pp. 3–229), Classis II *ad Ordinem spectantia* XI–XXIV (pp. 233–579), an Appendix of seven *dubia* (pp. 583–678); ≈ 633K words on the text layer, about one-sixth more than Vol VII. Back matter: Index alphabeticus 679–750, Index generalis 751–757, Corrigenda p. 758 (≈ 36 body entries, table owed at the first mini-pilot).
+>
+> ⛔ **THE PAGE OFFSET IS TWO-VALUED: `pdf = printed + 130` to p. 68, `+ 132` from p. 69** (an unnumbered engraved plate, the *Lignum vitae* tree, stands at PDF 199–200). `tools/extract-pages.py --volume vol8` carries the step (new `offset_steps` field); `colcrop.py` has `vol8` on `auto`. **Leaf size 2130 × 3317 at 300 dpi native: no Vol VII pixel figure carries.** Not yet wired: `build-content.mjs` (`VOL_DIRS`, `WORKS`; next free book id **22**), `build-citations.py`, the census lists, `build-progress.mjs`.
+>
+> ▶ **NEXT, ON WILSON'S ANSWERS: the sheet's § "What the pilot has to decide", items 1–12** (order; first-work pilot = Opusc. I *De triplici via* pp. 3–27; chunk unit; the Additamenta ≈ 65 pp; the Appendix; 31 `WORKS` entries, book ids 22–52; the tree plate as an image; verse and liturgy; three new genres; register; gates and deploys; the burn estimate, hard stop 6 before any build past the pilot chunk). Answers become **Vol VIII rulings from 1**, appended to the sheet. Then the *De triplici via* mini-pilot (its Prolegomena §, p. 3 n. 1 at full size, its Index generalis entries, the Corrigenda rows for pp. 3–27, its register list, its manifest).
+>
+> **Carried:** all of the block below (Vol VII live; one `[?]` at Luke p. 122 n. 11; J-1..J-12 queued; the `/progress` Tome VII note wording). ⛔ Never `git stash`.
+>
+> # (superseded by the block above) ⛔⛔⛔ START HERE (2026-11-22, **THE p. 655 GATE IS CLOSED — VOL VII'S TEXT IS COMPLETE**; rulings 196–229, Wilson "Approve all"; gate commit `9c7703e`, code commit `ec74087`)
 >
 > 🚀 **2026-11-22 (Wilson "all three"): PUSHED (`origin/master` = `99f7547`) · DEPLOYED `dpl_soX37oZLkjESV7Sx41xKdubGvPzJ`, READY, aliased bonaventure.wrootpress.com — ALL OF VOL VII IS LIVE** (Luke + Threni + Oratio Dominica), verified by served content: `/threnos/c1-v1-7` and `/oratio-dominica` carry "at the least doubtful" and no Person `author` in JSON-LD; `/lucam/c24-v44-53` keeps `"author":{"@type":"Person","name":"St. Bonaventure"}`; `/progress` 5,638 pp., 79.7 %. **Plates pp. 605–657 DELETED** (53 files, 197 MB). The push / deploy / plate items below are DONE. Still open, Wilson's call: the `/progress` Tome VII stock note wording (half-titles and blanks, not "a neighbouring page's number"; description names only Luke). Next work per the gate file's closing item.
 >

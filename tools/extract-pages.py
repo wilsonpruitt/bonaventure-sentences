@@ -73,9 +73,17 @@ class VolumeConfig:
     printed_min: int
     printed_max: int
     description: str = ""
+    # Optional step changes in the offset, for a volume with unnumbered leaves
+    # inserted mid-book: ((first_printed_page, offset_from_there_on), ...),
+    # ascending. Pages below the first entry use `pdf_offset`.
+    offset_steps: tuple = ()
 
     def printed_to_pdf(self, printed: int) -> int:
-        return printed + self.pdf_offset
+        offset = self.pdf_offset
+        for first_printed, step_offset in self.offset_steps:
+            if printed >= first_printed:
+                offset = step_offset
+        return printed + offset
 
 
 # The repo root is the parent of the tools/ directory containing this file.
@@ -149,6 +157,15 @@ VOLUMES: dict[str, VolumeConfig] = {
         printed_min=1,
         printed_max=858,         # body ends p. 655; p. 657 volume index; pp. 659–857 Index rerum for Tomes VI + VII; p. 858 Corrigenda et addenda (incl. six for Tome VI)
         description="Opera Omnia, Tomus VII — Commentarius in Evangelium S. Lucae (pp. 3–604) + Appendix: Expositio Threnorum (607–651), Expositio Orationis Dominicae (652–655); two-column",
+    ),
+    "vol8": VolumeConfig(
+        name="vol8",
+        pdf_path=REPO_ROOT / "raw" / "doctorisseraphic08bona.pdf",
+        pdf_offset=130,          # PDF page = printed page + 130 for printed 1–68 (PDF=898pp, two-column, 300 dpi native)
+        offset_steps=((69, 132),),  # ⚠ TWO-VALUED: an unnumbered plate leaf (the Lignum vitae tree, PDF 199, blank verso PDF 200) stands between printed 68 and 69, so printed 69+ = +132. Text-layer folios 2026-11-25; see manual-review/vol8-pilot-setup.md for the plate checks.
+        printed_min=1,
+        printed_max=758,         # body ends p. 678; pp. 679–750 Index alphabeticus; pp. 751–757 Index generalis; p. 758 Corrigenda et addenda
+        description="Opera Omnia, Tomus VIII — Opuscula mystica (I–X, pp. 3–229) + Opuscula ad Ordinem spectantia (XI–XXIV, pp. 233–579) + Appendix of seven dubia (pp. 583–678); two-column",
     ),
 }
 

@@ -1,0 +1,230 @@
+# Vol VIII — load + pilot setup (2026-11-25, Fable; scouting session, nothing built)
+
+Everything below is labelled by how it was got: **PLATE** (read on a 300-dpi plate, at reduced scale unless said),
+**TEXT LAYER** (measured on the PDF's text layer, which repeats the scan's errors), or **PREDICTION**.
+Nothing here is a chunking decision or a ruling: § "What the pilot has to decide" lists the questions with a
+recommendation each, and they are proposals until Wilson answers. **Vol VIII ruling numbering restarts at 1 in this
+file** (Vol VII's ran 1–229 in `vol7-pilot-setup.md`); rulings are appended below the Traps section as they are given.
+Standing warning: *a work map's description of an unopened work is a guess wearing a table cell.*
+
+## Loaded
+
+- Source: Internet Archive `doctorisseraphic08bona` (archive.org metadata: `volume: t.8`; identity confirmed by the
+  title leaf's `OPUSCULA HUIUS TOMI`, the imprint `MDCCCXCVIII`, and the sheet signature `S. Bonav. — Tom. VIII.` at
+  the page feet, TEXT LAYER). `raw/doctorisseraphic08bona.pdf` (88.2 MB, **898 pp**) +
+  `raw/doctorisseraphic08bona_djvu.txt` (6.2 MB, 143,189 lines), both gitignored.
+- ⛔ **THE OFFSET IS TWO-VALUED. `pdf = printed + 130` for printed 1–68; `pdf = printed + 132` from printed 69 on.**
+  An unnumbered plate leaf stands between pp. 68 and 69: **PDF 199 is the engraved *Lignum vitae* tree** (PLATE,
+  read), **PDF 200 its blank verso.** Folios read on the plate at 69, 229, 579, 678 (all agree with +132); the
+  text-layer folios agree at 435 leaves after the plate and at every leaf before it, the disagreements being digit
+  misreads of the usual kind (`13` for 15, `368` for 568, `848` for 348). No second step was found (TEXT LAYER).
+- Pages are **2130 × 3317 px at 300 dpi NATIVE** (Vol VII's were 2476 × 3921 at 300). ⚠ A different leaf size again:
+  no pixel figure carries from Vol VII. Two-column with a printed centre rule, outer-margin marginalia, per-page
+  footnote register: the same Quaracchi furniture.
+- Tooling wired this session: `tools/extract-pages.py --volume vol8` (a new optional `offset_steps` field on
+  `VolumeConfig` carries the step at p. 69; printed 1–758) and `tools/colcrop.py` (`auto` gutter for `vol8`).
+  `vol8/` and `raw/vision/vol8/` created. **NOT yet wired:** `site/scripts/build-content.mjs` `VOL_DIRS` and the
+  registry entries (next free `book:` is **22**), `tools/build-citations.py` `VOLUME_COMPLETE`, the `check-vol5-*` /
+  census `VOLUMES` lists, `site/scripts/build-progress.mjs` (its Tome VIII row says 676 pp. and "1898" already).
+  Do these when the first chunk lands, not before.
+- ⚠ The unnumbered plate leaf cannot be asked for by printed number. Pull it with
+  `pdftoppm -f 199 -l 199 -r 300 -png raw/doctorisseraphic08bona.pdf <out>`.
+- Plates pulled at 300 dpi (regenerable, gitignored): pp. 1, 2, 3, 68, 69, 229–233, 579–583, 678, 679, 758.
+
+## The volume: twenty-four opuscula in two classes, and an appendix of seven
+
+Front matter (PDF 1–130): the title leaf's `OPUSCULA HUIUS TOMI`; **Prolegomena pp. VII?–CXXIII** (three capita:
+C. I the genuine mystical works, C. II the genuine works on the Order, C. III the doubtful and spurious; a § per
+opusculum); **p. CXXIV** `TABULAE CODICUM`. The Prolegomena are editorial and are not chunked, as in Vols V–VII.
+They are ≈ 115 pp and carry each work's attribution verdict: **each mini-pilot reads its own §.**
+
+Start pages are the title leaf's (TEXT LAYER, each confirmed by the display heading `OPUSCULUM N.` standing at the
+head of that PDF page). Spans are start-to-next-start. Words are the text layer's, apparatus included.
+
+### Classis I. Opuscula mystica (half-title p. 1, blank p. 2 [0.0010 % dark]; body 3–229; p. 230 blank [0.0004 %])
+
+| Opusc. | Work | Pages | pp | ≈ words | Divisions seen (running heads / in-column headings, TEXT LAYER) |
+|---|---|---|---|---|---|
+| I | *De triplici via, alias Incendium amoris* | 3–27 | 25 | 24.4K | Prologus + Cap. I–III (§§ within each); **Additamenta I–III from p. 18** |
+| II | *Soliloquium de quatuor mentalibus exercitiis* | 28–67 | 40 | 39.5K | Prologus + Cap. I–IV (§§ within each) |
+| III | *Lignum vitae* | 68–87 | 20 | 16.9K | Prologus (68–70; `EXPLICIT PROLOGUS, INCIPIT TRACTATUS` p. 70; the capitula list p. 70) · *De mysterio originis / passionis / glorificationis*, Fructus I–XII · `EXPLICIT LIGNUM VITAE` p. 86 · **Additamentum 86–87** · ⭐ the unnumbered tree plate after p. 68 |
+| IV | *De quinque festivitatibus pueri Iesu* | 88–98 | 11 | 10.2K | Prologus + Festivitas I–V · `EXPLICIT` p. 95 · **Additamenta I–II 95–98** |
+| V | *Tractatus de praeparatione ad Missam* | 99–106 | 8 | 7.0K | Prologus + Cap. I–II (§§ in Cap. I) |
+| VI | *De perfectione vitae ad Sorores* | 107–127 | 21 | 19.7K | Prologus + Cap. I–VIII |
+| VII | *De regimine animae* | 128–130 | 3 | 2.7K | undivided |
+| VIII | *De sex alis Seraphim* | 131–151 | 21 | 18.3K | Prologus + Cap. I–VII · **Additamentum p. 151** |
+| IX | *Officium de passione Domini* | 152–158 | 7 | 5.2K | a liturgical office: *Ad Matutinum, Laudes, Tertiam, Sextam, Nonam, Vesperas, Completorium* |
+| X | *Vitis mystica seu Tractatus de passione Domini* | 159–229 | 71 | 76.4K | Prologus + Cap. I–XXIV (159–189) · **Additamenta I–VI, pp. 189–229 (≈ 40 pp, more than half the opusculum)** · `Explicit liber, qui dicitur Vitis` p. 229 (PLATE) |
+
+### Classis II. Opuscula ad Ordinem spectantia (half-title p. 231, blank p. 232 [0.0006 %]; body 233–579)
+
+| Opusc. | Work | Pages | pp | ≈ words | Divisions seen |
+|---|---|---|---|---|---|
+| XI | *Apologia pauperum contra calumniatorem* | 233–330 | 98 | 92.2K | Prologus · the capitula list (`EXPLICIUNT CAPITULA. INCIPIT TRACTATUS` p. 234) · Cap. I–XII (four *responsiones*, each in *particulae*) |
+| XII | *Epistola de tribus quaestionibus ad magistrum innominatum* | 331–336 | 6 | 5.6K | one letter |
+| XIII | *Determinationes quaestionum circa Regulam FF. Minorum* | 337–374 | 38 | 33.4K | Prologus · Pars I, Quaest. I–XXVII (337–355) · Pars II (356–374; the index shows Quaest. I–XV at least, count it) |
+| XIV | *Quare Fratres Minores praedicent et confessiones audiant* | 375–385 | 11 | 10.3K | `EXPLICIT` p. 381 · **Additamentum 381–385** |
+| XV | *Epistola de sandaliis Apostolorum* | 386–390 | 5 | 4.8K | one letter |
+| XVI | *Expositio super Regulam Fratrum Minorum* | 391–437 | 47 | 46.8K | Cap. I–XII (the Rule's twelve chapters) |
+| XVII | *Sermo super Regulam Fratrum Minorum* | 438–448 | 11 | 10.5K | one sermon |
+| XVIII | *Constitutiones generales Narbonenses* | 449–467 | 19 | 15.7K | Prologus · Rubrica I–XII · *Definitiones* p. 464 · **Additamentum p. 467** |
+| XIX | *Epistolae officiales* | 468–474 | 7 | 5.6K | Epistola I–VI or VII (the running heads reach VII; headings seen for I, II, III, V, VI: count them) |
+| XX | *Regula novitiorum* | 475–490 | 16 | 14.7K | Prologus? + Cap. I–XVI |
+| XXI | *Epistola continens viginti quinque memorialia* | 491–498 | 8 | 6.2K | Prologus + 25 numbered *memorialia* |
+| XXII | *Epistola de imitatione Christi* | 499–503 | 5 | 4.6K | one letter |
+| XXIII | *Legenda sancti Francisci* (the *Legenda maior*) | 504–564 | 61 | 53.3K | Prologus 504–505 · `INCIPIT VITA BEATI FRANCISCI` · Cap. I–XV to p. 549 · *Miracula post transitum* 549–564 |
+| XXIV | *Legenda minor sancti Francisci* | 565–579 | 15 | 10.9K | `INCIPIT MINOR VITA` · chapters of *lectiones* (not visible in the running heads: read the plate) · `EXPLICIT MINOR VITA` p. 579 |
+
+### Appendix plurium opusculorum quae sunt dubia (p. 580 blank [0.0001 %]; half-title p. 581; blank p. 582 [0.0012 %]; body 583–678)
+
+| Opusc. | Work | Pages | pp | ≈ words | Divisions seen |
+|---|---|---|---|---|---|
+| App. I | *Speculum disciplinae* | 583–622 | 40 | 44.2K | Prologus · Pars I to p. 614 (`EXPLICIT PRIMA HUIUS OPUSCULI PARTICULA`) · Pars II 615–622 |
+| App. II | *Speculum conscientiae* | 623–645 | 23 | 24.1K | Prooemium + Cap. I–III(+) + Epilogus |
+| App. III | *Summa de gradibus virtutum* | 646–654 | 9 | 8.6K | ≈ 26+ short capitula (*Gradus …*, per the Index generalis) |
+| App. IV | *Collatio de contemptu saeculi* | 655–657 | 3 | 2.8K | one piece |
+| App. V | *Compendium de virtute humilitatis* | 658–662 | 5 | 5.5K | — |
+| App. VI | *Epistola ad quendam novitium insolentem* | 663–666 | 4 | 3.6K | one letter |
+| App. VII | *Rhythmica* | 667–678 | 12 | 9.5K | **verse**: *Philomena* (to p. 674), *Hymnus de septem verbis Domini in cruce* (to p. 676), *Corona B. Mariae Virginis* (V., 677–678; `Explicit` p. 678, PLATE) and two more pieces before it (the Corona is numbered V) |
+
+Back matter: **pp. 679–750 Index alphabeticus** (Tome VIII only, as far as the running heads show) ·
+**pp. 751–757 Index generalis** (the detailed contents: every capitulum, §, quaestio and fructus with its page; the
+text layer scrambles its columns badly, so each mini-pilot reads its own work's entries on the plate) ·
+**p. 758 `CORRIGENDA ET ADDENDA`** · PDF 891 the *Imprimatur* (9 May 1898).
+
+**Totals (TEXT LAYER):** the 24 opuscula ≈ **535K words over 575 pp**; the Appendix ≈ **98K words over 96 pp**;
+together ≈ 633K words, against Vol VII's ≈ 543K (Luke 497K + Appendix 46K). **Vol VIII is about one-sixth larger
+than Vol VII, and it is 31 works where Vol VII was three.**
+
+**Every one of the 31 works opens at the head of a fresh page** (the `OPUSCULUM N.` display stands first on its PDF
+page in all 31, TEXT LAYER; p. 3 and p. 583 seen on the plate). So no leaf is shared between two works and no
+footer register is split between two works. ⚠ Inside a work the old rule still holds: capitula fall mid-page.
+
+## Structure signals
+
+- **Numbered paragraphs run continuously through a whole opusculum, across Prologus and capitula** (PLATE p. 3:
+  ¶ 1 is the Prologus, ¶ 2 opens `Capitulum I.`; p. 229: the *Vitis mystica* ends in ¶ 177). The editors' own
+  cross-references use it: *Cfr. supra Opusc. III. Lignum vitae, n. 35* (p. 229 n. 4). **The citation unit of this
+  volume is `Opusc. N. … n. M`**, not chapter + number as in Vol V's works.
+- ⭐ **`PROLOGUS¹` on p. 3 CARRIES AN APPARATUS ANCHOR** (PLATE, reduced; re-read at full size at the pilot). Note 1
+  is on the work's title and on a second prologue, *Evigilans vero animam meam*, "qui certissime spurius est",
+  which the editors print after the work as Additamentum I; it also says ***Inscriptiones capitulorum et
+  paragraphorum in plerisque codd. desunt, in aliis inter se non conveniunt; unde a nobis aliae aptiores textui
+  additae sunt.*** So in Opusc. I **the chapter and § headings are the editors'**, by their own word. Ask the same
+  question of each work before treating its headings as text.
+- **The Additamenta are the editors' way of printing what they judge not to be the author's**: rejected prologues,
+  interpolated chapters, alternative endings. They stand after seven works (I, III, IV, VIII, X, XIV, XVIII), each
+  under an `ADDITAMENTUM` heading, ≈ 65 pp in all, of which the *Vitis mystica*'s six are ≈ 40. What each one is
+  has NOT been read: that is in the notes and in the Prolegomena.
+- **Genres, in the order the corpus has met them:** treatise by capitulum (I–VI, VIII, X, XX; the Apologia's
+  chapters are 5–13 pp each) · the *quaestio*, in a short question-and-answer form with no *videtur / contra*
+  apparatus visible on the text layer (XIII: read one on the plate) · the letter (XII, XV, XIX, XXI, XXII, App. VI)
+  · a rule commentary by the Rule's chapters (XVI) · a sermon (XVII) · **three new to the corpus: legislation
+  (XVIII, rubrics and definitions), hagiography (XXIII, XXIV: narrative chapters, a miracle collection, liturgical
+  *lectiones*), and liturgy and verse (IX the Office; App. VII the *Rhythmica*; the verses inside the *Lignum
+  vitae*).**
+- **The tree plate (PDF 199) carries text**: the three bands *Origo / Passio / Glorificatio*, the twelve fruits with
+  four leaves each (48 labels), the quatrain *O crux, frutex salvificus*, and Apoc. 22 around the root. It is an
+  1898 engraving, public domain like the rest.
+- Marginalia are present as before (p. 3: *Triplex intellectus…*, *Notandum.*, at the outer margins; clipped at
+  the binding edge on this leaf).
+- Running heads: `OPUSCULUM N. <TITLE>. <DIVISION>.` The opusculum numbers restart at I in the Appendix
+  (`OPUSCULUM VII. RHYTHMICA.` is App. VII): **a running head's numeral does not say which series it is in.**
+
+## `CORRIGENDA ET ADDENDA` (p. 758; read on the plate at reduced scale: RECOUNT at full size before use)
+
+One general note (*pro* Cremisani *et* Medelcii *semper legendum est* Cremifani *et* Mellicii), three entries for
+the Prolegomena (pp. LXX, LXXVI, XCVII), and **≈ 36 entries for the body**, at pp. 24, 30, 31, 38, 39, 41 (×2), 50,
+64, 72, 128, 185, 223, 244, 245, 246, 249 (×2), 274, 280 (×2), 300, 338, 413, 416, 432, 446, 483 (×2), 484, 509,
+525, 526, 590, 612, 616. Most correct a note's reference or add a source; several correct the text (64 *fugendo* →
+*fugiendo*; 72 *in cuno incentem* → *in cunis iacentem*; 185 *indicarent* → *iudicarent*; 223 *vitium credulitatis*
+→ *incredulitatis*; 245, 246, 249; 413, 416 guillemets; 484; 509 *aliuls* → *latius*).
+**No entry for an earlier tome was seen** (Vol VII's leaf carried six for Tome VI; this one appears to carry none).
+Vol VII's convention (rulings 8–9: apply at build, record in `## Notes`) is the one to carry. The transcribed table
+is owed at the first mini-pilot, from full-size crops, and each builder's brief gets its own rows.
+
+## Mechanics
+
+- **Plates at 300 dpi**, the scan's native resolution: `python3.11 tools/extract-pages.py --volume vol8 --pages N --dpi 300`.
+- Gutter: NOT yet profiled on this volume. The leaf is narrower than Vol VII's (2130 px), so expect the gutter
+  near x ≈ 1000–1150 and moving by leaf; `auto` split, and `python3.11 tools/gutter-profile.py <page> <lo> <hi> vol8`
+  on the region being transcribed (PREDICTION until run).
+- The raw's footnote numerals, rubric wording and folio digits are untrustworthy as in every volume.
+- **Inbound citations (MEASURED on the built chunks, grep):** *Soliloquium* 114 hits in 42 files · *Lignum vitae*
+  ≈ 176 hits in ≈ 50 files (two spellings) · *Legenda S. Francisci* ≈ 26 in 14 · *Apologia pauperum* 13 in 5 ·
+  *De triplici via* 12 in 8 · *Vitis mystica* 9 in 5 · *De sex alis* 6 in 4 · *De perfectione vitae* 4 in 3. Many of
+  these are the Quaracchi editors' own scholia citing by `c. N` or by the older editions' divisions: the resolver
+  class for Tome VIII needs both `n. M` and `c. N`.
+
+## What the pilot has to decide (a recommendation with each; none is a ruling until Wilson gives it)
+
+1. **Order of work.** *Recommended:* print order, Classis I first, the Appendix last. It opens on a small, central
+   work, and the mystical register settled there serves ten works running.
+2. **The first-work pilot.** *Recommended:* **Opusc. I, *De triplici via*** (pp. 3–18 for the work; its three
+   Additamenta 18–27 are the test case for question 4). It is 16 pp of text, the volume's opening, and it carries
+   every structural question at small scale: the anchored `PROLOGUS`, editors' headings, continuous ¶ numbers,
+   §§ inside capitula, an additamentum.
+3. **The chunk unit.** *Recommended:* the capitulum (or its equivalent: *Festivitas*, *Fructus*-group, *Rubrica*,
+   *Epistola*, *Quaestio*-group) where a work has them, with `paragraphs:` carrying the Quaracchi ¶ range, since
+   the edition cites by ¶; a work of ≈ 8 pp or less as ONE chunk (VII, XII, XV, XXII, App. IV–VI). Fixed once per
+   work in a short manifest at that work's mini-pilot, as Luke's was. ⚠ Open inside this: XIII's 40+ short
+   questions (per quaestio they would be half a page each), the *Legenda maior*'s *Miracula*, the *Legenda
+   minor*'s lectiones, App. III's 26 one-paragraph *gradus*.
+4. **The Additamenta: in scope or not, and under what label.** ≈ 65 pp. *Recommended:* decide at the Opusc. I
+   pilot on its three, with the editors' verdict for each read from the note and the Prolegomena; the working
+   presumption being that they are translated and labelled (the `attribution` / `appendix` machinery built for
+   the Vol VII Appendix already does this), because the reader of the *Vitis mystica* in any older edition has
+   read them as Bonaventure's. The Vol V *additamentum* ruling (p. 155–156, not transcribed) was explicitly not a
+   precedent.
+5. **The Appendix of seven dubia.** 96 pp, ≈ 98K words. *Recommended:* in scope, built last, labelled as Vol VII's
+   Appendix is, each verdict taken from the Prolegomena C. III. ⚠ The editors' word here is *dubia*, not *saltem
+   dubia*: the status line is re-read, not copied.
+6. **The data model for 31 works.** One `WORKS` entry per opusculum is the Vol V / VII precedent and gives book ids
+   **22–45** for Opusc. I–XXIV and **46–52** for the Appendix. *Recommended:* that, plus the two *Classis* headings
+   and the Appendix heading on `/tome/8` and `/progress`. The alternative (one work per classis, opuscula as
+   divisions) loses the per-work citation, landing page and attribution.
+7. **The tree plate.** *Recommended:* publish the engraving as an image on the *Lignum vitae* landing page, with its
+   text transcribed and translated beside it (the 48 leaf labels are the work's own outline). The site has shipped
+   no image from the edition before; this is a new kind of asset.
+8. **Verse and liturgy.** The Office (IX), the *Rhythmica* (App. VII) and the *Lignum vitae*'s verses.
+   *Recommended:* the house form already ruled for verse (Vol VII ruling on the distich: a block with hard line
+   breaks), English in plain lines without metre or rhyme; liturgical rubrics (*Antiph.*, *Psalm.*, ℟) kept as
+   printed. Settle on the *Lignum vitae*, which comes third.
+9. **Three new genres.** Legislation (XVIII), hagiography (XXIII–XXIV), liturgy (IX). *Recommended:* each gets its
+   own short mini-pilot when reached, as each Vol V genre did; nothing is decided for them now. ⚠ The *Legenda
+   maior* has well-known English versions; ours stays a fresh literal rendering of Quaracchi's text, as everywhere.
+10. **Register.** What carries: the Itinerarium's mystical register (*excessus* "transport" in the contemplative
+    sense, *contemplatio*, *speculatio*, the hierarchic acts), the *septem donis* rulings (*pietas* "piety"), the
+    *De perfectione evangelica* rulings for Classis II (*dominium* split by sense, *usus*, *ius* / *lex*,
+    *paupertas*), and Vol VII's Luke rulings where Scripture is quoted. ⚠ ***vacatio* / *quies*, open since Vol V,
+    is likely to be tested at last in the mystical works** (*De triplici via* c. 3 treats *sopor pacis*; count
+    the family at the pilot). New and unruled: *via purgativa / illuminativa / perfectiva*, *stimulus conscientiae*,
+    *radius intelligentiae*, *igniculus sapientiae*, *latria*.
+11. **Gates and deploys.** 31 work closes cannot be 31 deploys (standing rule: ≤ 1–2 deploys a project a day).
+    *Recommended:* a short gate at each work close; deploys at group boundaries of Wilson's choosing (a natural
+    set: after Opusc. III, after X, after XI, after XVI, after XXIV, after the Appendix), each on his own OK.
+12. **The size of the build.** Vol VIII ≈ 1.17 × Vol VII by words. The per-chunk burn figures are in Vol VII's
+    record and were not re-derived here; **the estimate and "which model, and go?" are owed before any build
+    beyond the pilot chunk (hard stop 6).**
+
+## Traps (do not re-derive)
+
+- ⛔ **Two offsets.** +130 to p. 68, +132 from p. 69. A hand-computed PDF page from the wrong side is two leaves off
+  and returns a real, plausible page. Use the tool.
+- ⛔ **2130 × 3317, not Vol VII's 2476 × 3921.** No gutter or crop figure carries.
+- ⛔ **Opusculum numbers restart in the Appendix.** "Opusc. III" is the *Lignum vitae* or the *Summa de gradibus
+  virtutum*. Slugs and ids must not be built from the roman numeral alone.
+- ⛔ **An `ADDITAMENTUM` is not the work.** `EXPLICIT` can stand BEFORE the additamenta (IV p. 95, XIV p. 381) or
+  AFTER them (X: `Explicit liber, qui dicitur Vitis` stands on p. 229 after Additamentum VI, and its note says *Ut
+  additur in A.*). Fix each work's END from its own text and notes, not from where the explicit line falls.
+- ⛔ **The headings may be the editors'** (p. 3 n. 1 says so for Opusc. I). Do not write "Bonaventure divides…"
+  from a rubric.
+- ⚠ The spans in the tables are start-to-next-start from the title leaf. Blank leaves and half-titles inside the
+  run are accounted for (230, 231–232, 580–582); a short last page is not: read each work's last leaf.
+- ⚠ The Index generalis on the text layer is column-scrambled. It was used here only to see what kinds of division
+  a work has. Counts of capitula and quaestiones marked "count it" above are not denominators.
+- Everything in `vol7-pilot-setup.md` § Traps and `vol6-pilot-setup.md` § Traps still binds (300 dpi, worn-digit
+  folio misreads, blank-leaf ink percentages, the incremental-append discipline, never `git stash`).
+
+---
+
