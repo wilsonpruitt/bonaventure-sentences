@@ -282,3 +282,21 @@ Every item of `manual-review/vol8-triplici-via-workclose-gate.md` § THE DOCKET 
 43. Records stand as the gate states them; a Vol I plate check of `bon-sent-I-d34-a1-q1`'s `printed_pages` (skips 589) is queued, outside Vol VIII.
 44. **Plate deletion approved:** `raw/vision/vol8/p-003…p-027.png` and `/tmp/colcrop/vol8-p0*.png`, after ruling 25's plate counts are done; pp. 1, 2, 28, 68, 69, 229–233, 579–583, 678, 679, 758 kept.
 45. Opusc. I closes on the record once 18–44 are applied. No deploy now (ruling 11). The *Soliloquium* needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 46–56 — the *Soliloquium* (Opusc. II) (Wilson, 2026-11-26: "Opus go")
+
+The decisions of `manual-review/soliloquium-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 45 + decision number):
+
+46. **Burn approved:** build the *Soliloquium* (10 chunks + work-close gate, ≈ 4.0M tokens), one Opus agent per chunk, sequential. Nothing past Opusc. II is approved.
+47. Prologus is its own chunk `bon-sol-prol` (division 0).
+48. The ten-chunk manifest with ¶-range ids (`bon-sol-prol` · `c1-n1-9` · `c1-n10-28` · `c1-n29-46` · `c2-n1-12` · `c2-n13-20` · `c3` · `c4-n1-8` · `c4-n9-19` · `c4-n20-27`).
+49. Speaker labels: Latin as printed; English `Soul.` / `Man.` (and `The Soul's Question.` once).
+50. English title "Soliloquy on the Four Mental Exercises", slug `soliloquium`, book id 23.
+51. No `tr-headings` note; boundary notes in `## Notes`.
+52. No attribution label (*Genuinum*); rejected interpolations rendered as apparatus.
+53. *memoria, intelligentia et voluntas* → "memory, intelligence and will" (the rule; `bon-itin-c3` not reopened).
+54. *Pater luminum* → "the Father of lights" at both sites (one line in `## Notes`); other *lumen* sites take the Ps. 35:10 test per site.
+55. The new register rows as tabled, provisional until the work-close gate.
+56. p. 67's closing editors' statement rendered as an editorial note at the work's end; its form fixed on the plate at the last chunk.
+
+⚠ Correction recorded with these rulings: *vacatio/vacare* is the CONTEXTUAL (dikaisune) rule, never "rest" — not the fixed "keep leisure" gloss (commit `48b9cab`).
