@@ -249,7 +249,9 @@ def build_indexes(chunks):
 # blanks) and the unchunked volume index (pp. 635+), none of which is cited today.
 # Vol VII opened 2026-11-14 with bon-luc-prooem (pp. 3-7): nearly every page of it has no
 # owner yet, so a ref into it reads `forward`, never `dangling` (the Vol VI 2026-09-19 shape).
-VOLUME_COMPLETE = {1: True, 2: True, 3: True, 4: True, 5: True, 6: True, 7: False}
+# Vol VIII opened 2026-11-25 with bon-trip-c1; wired at the Opusc. I work-close gate (2026-11-26):
+# nearly every page of it has no owner yet, so a ref into it reads `forward` (the Vol VII shape).
+VOLUME_COMPLETE = {1: True, 2: True, 3: True, 4: True, 5: True, 6: True, 7: False, 8: False}
 
 
 # ------------------------------------------------------------------ ordinal parsing
@@ -2093,7 +2095,7 @@ def dedupe(rows):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--volumes", default="1,2,3,4,5,6,7",
+    ap.add_argument("--volumes", default="1,2,3,4,5,6,7,8",
                     help="volumes to EMIT records for. Resolution always indexes the "
                          "whole corpus — a vol5 cross-ref targets vols I-IV, so a "
                          "subset index would report the rest of the corpus as dangling.")

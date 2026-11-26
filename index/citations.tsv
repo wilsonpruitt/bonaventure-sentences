@@ -50008,3 +50008,218 @@ bon-thren-prooem	7	apparatus:p609-11	p609-11	scripture	apparatus-explicit	Rom. 8
 bon-thren-prooem	7	apparatus:p609-17	p609-17	scripture	apparatus-explicit	Ezech. 9, 4	Ezech 9:4	A	verse			
 bon-thren-prooem	7	apparatus:p610-1	p610-1	crossref	page	supra pag. 609, nota 6	bon-thren-prooem		chunk			fn-p609-6
 bon-thren-prooem	7	apparatus:p610-3	p610-3	scripture	apparatus-explicit	Isai. 1, 4	Isai 1:4	A	verse			
+bon-trip-add1	8	apparatus:p18a-1	p18a-1	crossref	page	supra pag. 3	bon-trip-c1		chunk			
+bon-trip-add2	8	apparatus:p18a-2	p18a-2	crossref	page	supra pag. 11, nota 1	bon-trip-c2		chunk			fn-p11-1
+bon-trip-add2	8	apparatus:p19-2	p19-2	crossref	page	supra pag. 11, nota 7	bon-trip-c2		chunk			fn-p11-7
+bon-trip-add2	8	apparatus:p19-3	p19-3	crossref	page	supra pag. 11, nota 7	bon-trip-c2		chunk			fn-p11-7
+bon-trip-add2	8	apparatus:p19-4	p19-4	scripture	apparatus-explicit	Isai. 55, 9	Isai 55:9	A	verse			
+bon-trip-add2	8	apparatus:p19-5	p19-5	scripture	apparatus-explicit	Luc. 3, 8	Luc 3:8	A	verse			
+bon-trip-add2	8	apparatus:p19-5	p19-5	scripture	apparatus-explicit	Matth. 3, 8	Matth 3:8	A	verse			
+bon-trip-add2	8	apparatus:p19-5	p19-5	scripture	apparatus-explicit	Isai. 38, 15	Isai 38:15	A	verse			
+bon-trip-add2	8	apparatus:p19-6	p19-6	scripture	apparatus-explicit	Matth. 5, 26	Matth 5:26	A	verse			
+bon-trip-add2	8	apparatus:p19-6	p19-6	scripture	anaphor->apparatus-explicit	ibid. 18, 34	Matth 18:34	A	verse	yes	Matth. 5, 26	
+bon-trip-add2	8	apparatus:p19-6	p19-6	scripture	apparatus-explicit	Ps. 18, 13	Ps 18:13	A	verse			
+bon-trip-add2	8	apparatus:p19-7	p19-7	scripture	apparatus-explicit	I. Cor. 2, 9	1Cor 2:9	A	verse			
+bon-trip-add2	8	apparatus:p19-7	p19-7	scripture	apparatus-explicit	Ps. 144, 13	Ps 144:13	A	verse			
+bon-trip-add2	8	apparatus:p19-7	p19-7	scripture	apparatus-explicit	Dan. 12, 3	Dan 12:3	A	verse			
+bon-trip-add2	8	apparatus:p19-8	p19-8	scripture	apparatus-explicit	Luc. 20, 36	Luc 20:36	A	verse			
+bon-trip-add2	8	apparatus:p19-8	p19-8	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-trip-add2	8	apparatus:p19-8	p19-8	scripture	apparatus-explicit	Rom. 8, 18	Rom 8:18	A	verse			
+bon-trip-add2	8	apparatus:p19-9	p19-9	scripture	apparatus-explicit	Matth. 24, 33	Matth 24:33	A	verse			
+bon-trip-add2	8	apparatus:p19-9	p19-9	scripture	apparatus-explicit	Ps. 120, 2	Ps 120:2	A	verse			
+bon-trip-add2	8	apparatus:p19-11	p19-11	scripture	apparatus-explicit	Isai. 38, 14	Isai 38:14	A	verse			
+bon-trip-add2	8	apparatus:p19-12	p19-12	scripture	apparatus-explicit	Psalm. 30, 6	Ps 30:6	A	verse			
+bon-trip-add2	8	apparatus:p19-12	p19-12	scripture	apparatus-explicit	Osee 11, 9	Osee 11:9	A	verse			
+bon-trip-add2	8	apparatus:p19-12	p19-12	scripture	apparatus-explicit	Isai. 28, 2	Isai 28:2	A	verse			
+bon-trip-add2	8	apparatus:p19-12	p19-12	scripture	apparatus-explicit	Luc. 18, 27	Luc 18:27	A	verse			
+bon-trip-add2	8	apparatus:p19-12	p19-12	scripture	apparatus-explicit	Matth. 19, 26	Matth 19:26	A	verse			
+bon-trip-add2	8	apparatus:p19-12	p19-12	scripture	apparatus-explicit	Marc. 10, 27	Marc 10:27	A	verse			
+bon-trip-add3	8	latin_body	p21-5	scripture	body-ordinal	Genesis primo	Gen 1:1	B	verse			
+bon-trip-add3	8	latin_body		scripture	body-ordinal	ad Titum secundo	Tit 2	C	chapter			
+bon-trip-add3	8	apparatus:p19-13	p19-13	crossref	page	supra pag. 11, nota 1	bon-trip-c2		chunk			fn-p11-1
+bon-trip-add3	8	apparatus:p19-13	p19-13	crossref	work	Itiner.	work:itinerarium		work			
+bon-trip-add3	8	apparatus:p20-1	p20-1	scripture	apparatus-explicit	I. Tim. 1, 5	1Tim 1:5	A	verse			
+bon-trip-add3	8	apparatus:p20-2	p20-2	scripture	apparatus-explicit	Rom. 12, 3	Rom 12:3	A	verse			
+bon-trip-add3	8	apparatus:p20-3	p20-3	scripture	apparatus-explicit	Dan. 7, 9	Dan 7:9	A	verse			
+bon-trip-add3	8	apparatus:p20-3	p20-3	scripture	apparatus-explicit	I. Ioan. 1, 5	1Ioan 1:5	A	verse			
+bon-trip-add3	8	apparatus:p20-3	p20-3	scripture	apparatus-explicit	Apoc. 5, 5	Apoc 5:5	A	verse			
+bon-trip-add3	8	apparatus:p21-1	p21-1	crossref	lucam	Comment. in Lucam. c. 19. n. 2.	bon-luc-c19-v1-10		chunk			
+bon-trip-add3	8	apparatus:p21-2	p21-2	crossref	anaphor->lucam	ibid.	bon-luc-c19-v1-10		chunk	yes	Comment. in Lucam. c. 19. n. 2.	
+bon-trip-add3	8	apparatus:p21-4	p21-4	crossref	logical	III. Sent. d. 35. q. 6.	bon-sent-III-d35-a1-q6		chunk			
+bon-trip-add3	8	apparatus:p21-6	p21-6	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-trip-add3	8	apparatus:p21-8	p21-8	scripture	apparatus-explicit	Ioan. 1, 3	Ioan 1:3	A	verse			
+bon-trip-add3	8	apparatus:p21-8	p21-8	scripture	apparatus-explicit	Eccli. 1, 5	Eccli 1:5	A	verse			
+bon-trip-add3	8	apparatus:p21-8	p21-8	scripture	apparatus-explicit	Eph. 5, 19	Eph 5:19	A	verse			
+bon-trip-add3	8	apparatus:p21-9	p21-9	scripture	apparatus-explicit	Matth. 22, 37	Matth 22:37	A	verse			
+bon-trip-add3	8	apparatus:p21-9	p21-9	scripture	apparatus-explicit	Luc. 10, 27	Luc 10:27	A	verse			
+bon-trip-add3	8	apparatus:p21-10	p21-10	crossref	work	Breviloq. p. I. c. 2	bon-brev-p1-c2		chunk			
+bon-trip-add3	8	apparatus:p22-1	p22-1	crossref	logical	III. Sent. d. 23. a. 1. q. 1.	bon-sent-III-d23-a1-q1		chunk			
+bon-trip-add3	8	apparatus:p22-2	p22-2	scripture	apparatus-explicit	Rom. 1, 20	Rom 1:20	A	verse			
+bon-trip-add3	8	apparatus:p22-5	p22-5	scripture	apparatus-explicit	Eccli. 2, 13	Eccli 2:13	A	verse			
+bon-trip-add3	8	apparatus:p22-5	p22-5	scripture	apparatus-explicit	Apoc. 15, 4	Apoc 15:4	A	verse			
+bon-trip-add3	8	apparatus:p22-6	p22-6	scripture	apparatus-explicit	I. Tim. 6, 3	1Tim 6:3	A	verse			
+bon-trip-add3	8	apparatus:p22-6	p22-6	scripture	apparatus-explicit	Act. 10, 38	Act 10:38	A	verse			
+bon-trip-add3	8	apparatus:p22-7	p22-7	scripture	apparatus-explicit	Isai. 63, 1	Isai 63:1	A	verse			
+bon-trip-add3	8	apparatus:p22-9	p22-9	crossref	lucam	Comment. in Lucam, c. 6. n. 35.	bon-luc-c6-v12-19		chunk			
+bon-trip-add3	8	apparatus:p22-10	p22-10	scripture	apparatus-explicit	Eccli. 49, 4	Eccli 49:4	A	verse			
+bon-trip-add3	8	apparatus:p22-10	p22-10	scripture	apparatus-explicit	Tit. 1, 1	Tit 1:1	A	verse			
+bon-trip-add3	8	apparatus:p22-10	p22-10	scripture	apparatus-explicit	II. Mach. 3, 1	2Mach 3:1	A	verse			
+bon-trip-add3	8	apparatus:p22-11	p22-11	scripture	apparatus-explicit	I. Tim. 2, 2	1Tim 2:2	A	verse			
+bon-trip-add3	8	apparatus:p22-12	p22-12	scripture	apparatus-explicit	II. Tim. 2, 16	2Tim 2:16	A	verse			
+bon-trip-add3	8	apparatus:p22-12	p22-12	scripture	anaphor->apparatus-explicit	ibid. 3, 5	2Tim 3:5	A	verse	yes	II. Tim. 2, 16	
+bon-trip-add3	8	apparatus:p22-12	p22-12	scripture	apparatus-explicit	Prov. 29, 2	Prov 29:2	A	verse			
+bon-trip-add3	8	apparatus:p23-1	p23-1	scripture	apparatus-explicit	II. Tim. 3, 12	2Tim 3:12	A	verse			
+bon-trip-add3	8	apparatus:p23-1	p23-1	scripture	apparatus-explicit	Eccli. 44, 10	Eccli 44:10	A	verse			
+bon-trip-add3	8	apparatus:p23-2	p23-2	crossref	relative-bare	ibid. 6, 10			unresolvable			
+bon-trip-add3	8	apparatus:p23-2	p23-2	crossref	relative-bare	ibid. 2, 10			unresolvable			
+bon-trip-add3	8	apparatus:p23-2	p23-2	scripture	apparatus-explicit	Tit. 2, 12	Tit 2:12	A	verse			
+bon-trip-add3	8	apparatus:p23-2	p23-2	scripture	apparatus-explicit	Eccli. 3, 21	Eccli 3:21	A	verse			
+bon-trip-add3	8	apparatus:p23-3	p23-3	scripture	apparatus-explicit	Eccli. 43, 37	Eccli 43:37	A	verse			
+bon-trip-add3	8	apparatus:p23-3	p23-3	scripture	apparatus-explicit	Rom. 1, 22	Rom 1:22	A	verse			
+bon-trip-add3	8	apparatus:p23-3	p23-3	scripture	apparatus-explicit	II. Petr. 1, 6	2Petr 1:6	A	verse			
+bon-trip-add3	8	apparatus:p23-4	p23-4	scripture	apparatus-explicit	Baruch 5, 4	Baruch 5:4	A	verse			
+bon-trip-add3	8	apparatus:p23-4	p23-4	scripture	apparatus-explicit	II. Mach. 12, 45	2Mach 12:45	A	verse			
+bon-trip-add3	8	apparatus:p23-5	p23-5	scripture	apparatus-explicit	I. Tim. 4, 8	1Tim 4:8	A	verse			
+bon-trip-add4	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-trip-add4	8	apparatus:p24-2	p24-2	scripture	apparatus-explicit	Matth. 28, 20	Matth 28:20	A	verse			
+bon-trip-add4	8	apparatus:p24-2	p24-2	crossref	page	supra pag. 41	tom8:p41		forward			
+bon-trip-add4	8	apparatus:p24-3	p24-3	scripture	apparatus-explicit	I. Cor. 10, 13	1Cor 10:13	A	verse			
+bon-trip-add4	8	apparatus:p24-7	p24-7	scripture	apparatus-explicit	Matth. 17, 4	Matth 17:4	A	verse			
+bon-trip-add4	8	apparatus:p25-1	p25-1	crossref	work	Itinerar.	work:itinerarium		work			
+bon-trip-add4	8	apparatus:p25-1	p25-1	crossref	work	Hexaëm. collat. 10.	bon-hex-c10		chunk			
+bon-trip-add4	8	apparatus:p26-2	p26-2	scripture	apparatus-explicit	Hebr. 1, 3	Hebr 1:3	A	verse			
+bon-trip-add4	8	apparatus:p26-2	p26-2	scripture	apparatus-explicit	Isai. 66, 9	Isai 66:9	A	verse			
+bon-trip-add4	8	apparatus:p26-2	p26-2	scripture	apparatus-explicit	Ier. 23, 24	Ierem 23:24	A	verse			
+bon-trip-add4	8	apparatus:p26-5	p26-5	scripture	apparatus-explicit	Psalm. 144, 9	Ps 144:9	A	verse			
+bon-trip-add4	8	apparatus:p26-5	p26-5	scripture	apparatus-explicit	Sap. 12, 1	Sap 12:1	A	verse			
+bon-trip-add4	8	apparatus:p26-5	p26-5	scripture	apparatus-explicit	Ps. 33, 9	Ps 33:9	A	verse			
+bon-trip-add4	8	apparatus:p26-6	p26-6	scripture	apparatus-explicit	Psalm. 16, 15	Ps 16:15	A	verse			
+bon-trip-add4	8	apparatus:p26-7	p26-7	scripture	apparatus-explicit	Luc. 1, 47	Luc 1:47	A	verse			
+bon-trip-add4	8	apparatus:p26-7	p26-7	scripture	apparatus-explicit	Ps. 76, 4	Ps 76:4	A	verse			
+bon-trip-add4	8	apparatus:p26-10	p26-10	scripture	apparatus-explicit	Ioan. 1, 3	Ioan 1:3	A	verse			
+bon-trip-add4	8	apparatus:p26-10	p26-10	crossref	logical	II. Sent. d. 27. dub. 3.	bon-sent-II-d27-dubia		chunk			dub-3
+bon-trip-add4	8	apparatus:p26-10	p26-10	crossref	logical	III. Sent. d. 34. a. 1. q. 3.	bon-sent-III-d34-p1-a1-q3+bon-sent-III-d34-p2-a1-q3		ambiguous			
+bon-trip-add4	8	apparatus:p27-2	p27-2	scripture	apparatus-explicit	Luc. 1, 35	Luc 1:35	A	verse			
+bon-trip-add4	8	apparatus:p27-3	p27-3	scripture	apparatus-explicit	I. Cor. 1, 23-24	1Cor 1:23-24	A	verse			
+bon-trip-add4	8	apparatus:p27-3	p27-3	scripture	anaphor->apparatus-explicit	ibid. v. 18	1Cor 1:18	A	verse	yes	I. Cor. 1, 23-24	
+bon-trip-add4	8	apparatus:p27-3	p27-3	scripture	apparatus-explicit	Ps. 20, 14	Ps 20:14	A	verse			
+bon-trip-add4	8	apparatus:p27-4	p27-4	scripture	apparatus-explicit	Psalm. 59, 14	Ps 59:14	A	verse			
+bon-trip-add4	8	apparatus:p27-4	p27-4	scripture	apparatus-explicit	II. Cor. 12, 9	2Cor 12:9	A	verse			
+bon-trip-add4	8	apparatus:p27-4	p27-4	scripture	apparatus-explicit	Ps. 59, 12	Ps 59:12	A	verse			
+bon-trip-add4	8	apparatus:p27-6	p27-6	scripture	apparatus-explicit	Ps. 32, 6	Ps 32:6	A	verse			
+bon-trip-add4	8	apparatus:p27-7	p27-7	scripture	apparatus-explicit	Psalm. 79, 8	Ps 79:8	A	verse			
+bon-trip-c1	8	latin_body	p3-2	scripture	body-ordinal	Proverbiorum vigesimo secundo	Prov 22:20	B	verse			
+bon-trip-c1	8	apparatus:p3-3	p3-3	crossref	work	Breviloq.	work:breviloquium		work			
+bon-trip-c1	8	apparatus:p3-4	p3-4	crossref	page	tom. II. pag. 127, nota 2	bon-sent-II-d3-p2-a3-q1+bon-sent-II-d3-p2-a3-q2		page-multi			
+bon-trip-c1	8	apparatus:p3-4	p3-4	crossref	page	pag. 267, nota 4	bon-sent-II-d10-a2-q2+bon-sent-II-d10-a3-q1		page-multi			
+bon-trip-c1	8	apparatus:p3-6	p3-6	scripture	apparatus-explicit	Ps. 33, 9	Ps 33:9	A	verse			
+bon-trip-c1	8	apparatus:p4-1	p4-1	crossref	page	tom. V. pag. 313, nota 1	bon-itin-c7		chunk			fn-p313-1
+bon-trip-c1	8	apparatus:p4-1	p4-1	crossref	page	pag. 341, nota 2	bon-hex-c2		chunk			fn-p341-2
+bon-trip-c1	8	apparatus:p4-5	p4-5	scripture	apparatus-explicit	Ps. 1, 3	Ps 1:3	A	verse			
+bon-trip-c1	8	apparatus:p4-5	p4-5	scripture	apparatus-explicit	Matth. 3, 10	Matth 3:10	A	verse			
+bon-trip-c1	8	apparatus:p4-7	p4-7	scripture	apparatus-explicit	Psalm. 83, 8	Ps 83:8	A	verse			
+bon-trip-c1	8	apparatus:p5-2	p5-2	scripture	anaphor->apparatus-explicit	ibid	Ps 83:8	A	verse	yes	Psalm. 83, 8	
+bon-trip-c1	8	apparatus:p5-3	p5-3	scripture	apparatus-explicit	Col. 1, 20	Col 1:20	A	verse			
+bon-trip-c1	8	apparatus:p5-4	p5-4	scripture	apparatus-explicit	Gal. 6, 10	Gal 6:10	A	verse			
+bon-trip-c1	8	apparatus:p5-6	p5-6	scripture	apparatus-explicit	Hebr. 9, 13	Hebr 9:13	A	verse			
+bon-trip-c1	8	apparatus:p5-8	p5-8	crossref	page	tom. I. pag. 713, nota 2	bon-sent-I-d40-a2-q2		chunk			
+bon-trip-c1	8	apparatus:p5-8	p5-8	crossref	page	tom. IV. pag. 356, nota 6	bon-sent-IV-d15-p1-a1-q4+bon-sent-IV-d15-p1-a1-q5		page-multi			
+bon-trip-c1	8	apparatus:p5-10	p5-10	scripture	apparatus-explicit	Mich. 6, 8	Mich 6:8	A	verse			
+bon-trip-c1	8	apparatus:p5-10	p5-10	scripture	apparatus-explicit	Luc. 12, 35	Luc 12:35	A	verse			
+bon-trip-c1	8	apparatus:p6-10	p6-10	scripture	apparatus-explicit	Tit. 1, 2	Tit 1:2	A	verse			
+bon-trip-c1	8	apparatus:p7-3	p7-3	scripture	apparatus-explicit	Cant. 5, 16	Cant 5:16	A	verse			
+bon-trip-c1	8	apparatus:p7-4	p7-4	crossref	logical	I. Sent. d. 22. q. 1	bon-sent-I-d22-a1-q1		chunk			
+bon-trip-c1	8	apparatus:p7-4	p7-4	crossref	work	Itiner.	work:itinerarium		work			
+bon-trip-c1	8	apparatus:p7-4	p7-4	crossref	work	Breviloq. p. V. c. 6.	bon-brev-p5-c6		chunk			
+bon-trip-c1	8	apparatus:p7-6	p7-6	crossref	logical	III. Sent. d. 35. q. 1.	bon-sent-III-d35-a1-q1		chunk			
+bon-trip-c2	8	latin_body	p9-8	scripture	body-ordinal	Threnorum secundo	Thren 2:19	B	verse			
+bon-trip-c2	8	apparatus:p8-1	p8-1	crossref	page	supra pag. 3, nota 6	bon-trip-c1		chunk			fn-p3-6
+bon-trip-c2	8	apparatus:p8-6	p8-6	scripture	apparatus-explicit	Prov. 5, 5	Prov 5:5	A	verse			
+bon-trip-c2	8	apparatus:p8-6	p8-6	scripture	apparatus-explicit	Eccle. 9, 10	Eccle 9:10	A	verse			
+bon-trip-c2	8	apparatus:p8-7	p8-7	scripture	apparatus-explicit	Rom. 8, 26	Rom 8:26	A	verse			
+bon-trip-c2	8	apparatus:p8-7	p8-7	scripture	apparatus-explicit	I. Petr. 2, 21	1Petr 2:21	A	verse			
+bon-trip-c2	8	apparatus:p8-10	p8-10	scripture	apparatus-explicit	Hebr. 9, 24	Hebr 9:24	A	verse			
+bon-trip-c2	8	apparatus:p9-1	p9-1	scripture	apparatus-explicit	Matth. 17, 4	Matth 17:4	A	verse			
+bon-trip-c2	8	apparatus:p9-1	p9-1	scripture	apparatus-explicit	Ps. 41, 5	Ps 41:5	A	verse			
+bon-trip-c2	8	apparatus:p9-8	p9-8	scripture	apparatus-explicit	Cant. 5, 2	Cant 5:2	A	verse			
+bon-trip-c2	8	apparatus:p9-10	p9-10	crossref	page	tom. I. pag. 57, nota 7	bon-sent-I-d2-a1-q4		chunk			
+bon-trip-c2	8	apparatus:p9-10	p9-10	crossref	page	pag. 199, nota 4	bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3		page-multi			
+bon-trip-c2	8	apparatus:p9-11	p9-11	scripture	apparatus-explicit	Gal. 6, 14	Gal 6:14	A	verse			
+bon-trip-c2	8	apparatus:p9-12	p9-12	scripture	apparatus-explicit	II. Cor. 12, 15	2Cor 12:15	A	verse			
+bon-trip-c2	8	apparatus:p10-1	p10-1	crossref	logical	III. Sent. d. 27. a. 2. q. 3.	bon-sent-III-d27-a2-q3		chunk			
+bon-trip-c2	8	apparatus:p10-3	p10-3	scripture	apparatus-explicit	Psalm. 33, 9	Ps 33:9	A	verse			
+bon-trip-c2	8	apparatus:p10-3	p10-3	scripture	apparatus-explicit	Ps. 75, 11	Ps 75:11	A	verse			
+bon-trip-c2	8	apparatus:p10-5	p10-5	scripture	apparatus-explicit	Ps. 41, 2	Ps 41:2	A	verse			
+bon-trip-c2	8	apparatus:p10-7	p10-7	scripture	apparatus-explicit	Prov. 27, 7	Prov 27:7	A	verse			
+bon-trip-c2	8	apparatus:p10-9	p10-9	scripture	apparatus-explicit	II. Cor. 12, 9	2Cor 12:9	A	verse			
+bon-trip-c2	8	apparatus:p10-9	p10-9	scripture	apparatus-explicit	II. Cor. 12	2Cor 12	C	chapter			
+bon-trip-c2	8	apparatus:p10-10	p10-10	scripture	apparatus-explicit	Act. 5, 41	Act 5:41	A	verse			
+bon-trip-c2	8	apparatus:p10-11	p10-11	scripture	apparatus-explicit	I. Ioan. 4, 18	1Ioan 4:18	A	verse			
+bon-trip-c2	8	apparatus:p10-12	p10-12	scripture	apparatus-explicit	Rom. 8, 35-39	Rom 8:35-39	A	verse			
+bon-trip-c2	8	apparatus:p10-14	p10-14	scripture	apparatus-explicit	Psalm. 75, 3	Ps 75:3	A	verse			
+bon-trip-c2	8	apparatus:p10-15	p10-15	scripture	apparatus-explicit	III. Reg. 10, 18	3Reg 10:18	A	verse			
+bon-trip-c2	8	apparatus:p10-15	p10-15	crossref	work	Itiner.	work:itinerarium		work			
+bon-trip-c2	8	apparatus:p10-15	p10-15	scripture	apparatus-explicit	Cant. 3, 10	Cant 3:10	A	verse			
+bon-trip-c2	8	apparatus:p11-5	p11-5	scripture	apparatus-explicit	Ioan. 14, 27	Ioan 14:27	A	verse			
+bon-trip-c2	8	apparatus:p11-6	p11-6	scripture	apparatus-explicit	Rom. 1, 7	Rom 1:7	A	verse			
+bon-trip-c2	8	apparatus:p11-6	p11-6	scripture	apparatus-explicit	I. Cor. 1, 3	1Cor 1:3	A	verse			
+bon-trip-c2	8	apparatus:p11-6	p11-6	scripture	apparatus-explicit	II. Cor. 1, 2	2Cor 1:2	A	verse			
+bon-trip-c2	8	apparatus:p11-6	p11-6	scripture	apparatus-explicit	I. Tim. 1, 2	1Tim 1:2	A	verse			
+bon-trip-c2	8	apparatus:p11-6	p11-6	scripture	apparatus-explicit	II. Tim. 1, 2	2Tim 1:2	A	verse			
+bon-trip-c3	8	latin_body	p13-5	scripture	body-ordinal	Apocalypsis quinto	Apoc 5:5	B	verse			
+bon-trip-c3	8	apparatus:p11-8	p11-8	crossref	work	Hexaëm. collat. 20	bon-hex-c20		chunk			
+bon-trip-c3	8	apparatus:p12-1	p12-1	crossref	logical	IV. Sent. d. 49. p. 1. q. 5.	bon-sent-IV-d49-p1-a1-q5		chunk			
+bon-trip-c3	8	apparatus:p12-1	p12-1	crossref	work	Breviloq. p. VII. c. 7.	bon-brev-p7-c7		chunk			
+bon-trip-c3	8	apparatus:p12-1	p12-1	crossref	work	Hexaëm. collat. 20.	bon-hex-c20		chunk			
+bon-trip-c3	8	apparatus:p12-1	p12-1	crossref	page	tom. II. pag. 240, nota 1	bon-sent-II-d9-divisio		chunk			
+bon-trip-c3	8	apparatus:p12-9	p12-9	scripture	apparatus-explicit	Psalm. 16, 8	Ps 16:8	A	verse			
+bon-trip-c3	8	apparatus:p12-9	p12-9	scripture	apparatus-explicit	Ps. 60, 5	Ps 60:5	A	verse			
+bon-trip-c3	8	apparatus:p12-12	p12-12	scripture	apparatus-explicit	Rom. 13, 14	Rom 13:14	A	verse			
+bon-trip-c3	8	apparatus:p12-12	p12-12	scripture	apparatus-explicit	Gal. 3, 27	Gal 3:27	A	verse			
+bon-trip-c3	8	apparatus:p13-3	p13-3	crossref	page	supra pag. 12, nota 12	bon-trip-c3		chunk			fn-p12-12
+bon-trip-c3	8	apparatus:p13-10	p13-10	scripture	apparatus-explicit	Ioan. 1, 9	Ioan 1:9	A	verse			
+bon-trip-c3	8	apparatus:p13-13	p13-13	scripture	apparatus-explicit	Iob 10, 22	Iob 10:22	A	verse			
+bon-trip-c3	8	apparatus:p14-3	p14-3	scripture	apparatus-explicit	Ioan. 8, 12	Ioan 8:12	A	verse			
+bon-trip-c3	8	apparatus:p14-3	p14-3	scripture	apparatus-explicit	Matth. 16, 24	Matth 16:24	A	verse			
+bon-trip-c3	8	apparatus:p14-4	p14-4	crossref	page	supra pag. 12, nota 3	bon-trip-c3		chunk			fn-p12-3
+bon-trip-c3	8	apparatus:p14-6	p14-6	scripture	apparatus-explicit	Psalm. 62, 2	Ps 62:2	A	verse			
+bon-trip-c3	8	apparatus:p14-6	p14-6	scripture	apparatus-explicit	Cant. 5, 2	Cant 5:2	A	verse			
+bon-trip-c3	8	apparatus:p14-6	p14-6	scripture	apparatus-explicit	Isai. 26, 9	Isai 26:9	A	verse			
+bon-trip-c3	8	apparatus:p14-7	p14-7	scripture	apparatus-explicit	Psalm. 30, 2	Ps 30:2	A	verse			
+bon-trip-c3	8	apparatus:p14-7	p14-7	scripture	apparatus-explicit	Ps. 10, 2	Ps 10:2	A	verse			
+bon-trip-c3	8	apparatus:p14-7	p14-7	scripture	apparatus-explicit	Iob 13, 15	Iob 13:15	A	verse			
+bon-trip-c3	8	apparatus:p14-8	p14-8	scripture	apparatus-explicit	Psalm. 41, 2	Ps 41:2	A	verse			
+bon-trip-c3	8	apparatus:p14-8	p14-8	scripture	apparatus-explicit	Cant. 8, 6	Cant 8:6	A	verse			
+bon-trip-c3	8	apparatus:p14-9	p14-9	scripture	apparatus-explicit	Psalm. 83, 2	Ps 83:2	A	verse			
+bon-trip-c3	8	apparatus:p14-9	p14-9	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
+bon-trip-c3	8	apparatus:p14-9	p14-9	scripture	apparatus-explicit	Iob 7, 15	Iob 7:15	A	verse			
+bon-trip-c3	8	apparatus:p14-10	p14-10	scripture	apparatus-explicit	Cant. 2, 16	Cant 2:16	A	verse			
+bon-trip-c3	8	apparatus:p14-11	p14-11	scripture	apparatus-explicit	Psalm. 93, 19	Ps 93:19	A	verse			
+bon-trip-c3	8	apparatus:p14-11	p14-11	scripture	apparatus-explicit	Ps. 30, 20	Ps 30:20	A	verse			
+bon-trip-c3	8	apparatus:p14-11	p14-11	scripture	apparatus-explicit	Cant. 5, 1	Cant 5:1	A	verse			
+bon-trip-c3	8	apparatus:p14-11	p14-11	scripture	apparatus-explicit	II. Cor. 7, 4	2Cor 7:4	A	verse			
+bon-trip-c3	8	apparatus:p14-12	p14-12	scripture	apparatus-explicit	Psalm. 72, 28	Ps 72:28	A	verse			
+bon-trip-c3	8	apparatus:p14-12	p14-12	scripture	apparatus-explicit	Rom. 8, 35	Rom 8:35	A	verse			
+bon-trip-c3	8	apparatus:p14-12	p14-12	scripture	apparatus-explicit	Cant. 3, 4	Cant 3:4	A	verse			
+bon-trip-c3	8	apparatus:p16-1	p16-1	scripture	apparatus-explicit	II. Cor. 10, 5	2Cor 10:5	A	verse			
+bon-trip-c3	8	apparatus:p16-11	p16-11	crossref	logical	I. Sent. d. 34. q. 3.	bon-sent-I-d34-a1-q3		chunk			
+bon-trip-c3	8	apparatus:p16-11	p16-11	crossref	chain-continuation	d. 36. a. 1. q. 2.	bon-sent-I-d36-a1-q2		chunk			
+bon-trip-c3	8	apparatus:p16-11	p16-11	crossref	work	Breviloq. p. I. c. 6.	bon-brev-p1-c6		chunk			
+bon-trip-c3	8	apparatus:p16-12	p16-12	crossref	work	Itinerar.	work:itinerarium		work			
+bon-trip-c3	8	apparatus:p16-12	p16-12	crossref	work	Breviloq. p. I. c. 2.	bon-brev-p1-c2		chunk			
+bon-trip-c3	8	apparatus:p17-1	p17-1	scripture	apparatus-explicit	I. Tim. 6, 16	1Tim 6:16	A	verse			
+bon-trip-c3	8	apparatus:p17-2	p17-2	crossref	work	Hexaëm. collat. 13.	bon-hex-c13		chunk			
+bon-trip-c3	8	apparatus:p17-3	p17-3	crossref	work	Itinerar.	work:itinerarium		work			
+bon-trip-c3	8	apparatus:p17-4	p17-4	crossref	logical	I. Sent. d. 2. q. 4.	bon-sent-I-d2-a1-q4		chunk			
+bon-trip-c3	8	apparatus:p17-4	p17-4	crossref	chain-continuation	d. 10. a. 2. q. 2.	bon-sent-I-d10-a2-q2		chunk			
+bon-trip-c3	8	apparatus:p17-5	p17-5	crossref	logical	I. Sent. d. 3. p. I. dub. 3.	bon-sent-I-d3-p1-dubia		chunk			dub-3
+bon-trip-c3	8	apparatus:p17-5	p17-5	crossref	chain-continuation	d. 31. p. II. a. 2. q. 3	bon-sent-I-d31-p2-a2-q3		chunk			
+bon-trip-c3	8	apparatus:p17-5	p17-5	crossref	chain-continuation	d. 34. q. 3.	bon-sent-I-d34-a1-q3		chunk			
+bon-trip-c3	8	apparatus:p17-5	p17-5	crossref	work	Breviloq. p. I. c. 6.	bon-brev-p1-c6		chunk			
+bon-trip-c3	8	apparatus:p17-5	p17-5	crossref	work	Hexaëm. collat. 21.	bon-hex-c21		chunk			
+bon-trip-c3	8	apparatus:p17-7	p17-7	crossref	page	tom. V. pag. 301, nota 1	bon-itin-c2		chunk			fn-p301-1
+bon-trip-c3	8	apparatus:p17-7	p17-7	crossref	page	tom. I. pag. 707, nota 5	bon-sent-I-d40-a2-q1		chunk			
+bon-trip-c3	8	apparatus:p17-8	p17-8	crossref	work	Hexaëm. collat. 21.	bon-hex-c21		chunk			
+bon-trip-c3	8	apparatus:p17-9	p17-9	crossref	page	tom. I. pag. 589, nota 2			dangling			
+bon-trip-c3	8	apparatus:p17-10	p17-10	crossref	work	Itinerar.	work:itinerarium		work			
+bon-trip-c3	8	apparatus:p17-10	p17-10	crossref	work	Hexaëm. collat. 2.	bon-hex-c2		chunk			
