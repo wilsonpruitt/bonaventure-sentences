@@ -7280,7 +7280,12 @@ KNOWN_TOTALS_VOL8 = {
     59: 9,  # n.1 sol-c4-n1-8 (para 8), nn.2-9 sol-c4-n9-19 (paras 9-12); n.6 runs over the gutter. Plate-counted at bon-sol-c4-n1-8; re-counted at bon-sol-c4-n9-19 (2026-11-26).
     60: 10, # sol-c4-n9-19; n.5 runs over the gutter. Plate-counted at bon-sol-c4-n9-19 (2026-11-26).
     61: 9,  # sol-c4-n9-19; n.6 runs over the gutter. Plate-counted at bon-sol-c4-n9-19 (2026-11-26).
-    62: 8,  # nn.1-7 sol-c4-n9-19 (paras 17-19), n.8 sol-c4-n20-27 (para 20). Plate-counted at bon-sol-c4-n9-19 (2026-11-26).
+    62: 8,  # nn.1-7 sol-c4-n9-19 (paras 17-19), n.8 sol-c4-n20-27 (para 20). Plate-counted at bon-sol-c4-n9-19 ; re-counted at bon-sol-c4-n20-27 (2026-11-26).
+    63: 9,  # sol-c4-n20-27; n.4 runs over the gutter. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
+    64: 8,  # sol-c4-n20-27; n.6 runs over the gutter, n.8 over the page onto p.65 L. Corrigenda row is to the TEXT (fugendo). Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
+    65: 10, # sol-c4-n20-27; block L opens with p.64 n.8's tail; n.3 runs over the gutter. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
+    66: 10, # sol-c4-n20-27; n.10 runs over the page onto p.67 L. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
+    67: 4,  # sol-c4-n20-27; block L opens with p.66 n.10's tail; + the editors' unanchored closing statement (not counted). Work ends; ornamental rule, no EXPLICIT. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {
