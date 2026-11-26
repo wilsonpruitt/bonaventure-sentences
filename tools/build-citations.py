@@ -251,7 +251,9 @@ def build_indexes(chunks):
 # owner yet, so a ref into it reads `forward`, never `dangling` (the Vol VI 2026-09-19 shape).
 # Vol VIII opened 2026-11-25 with bon-trip-c1; wired at the Opusc. I work-close gate (2026-11-26):
 # nearly every page of it has no owner yet, so a ref into it reads `forward` (the Vol VII shape).
-VOLUME_COMPLETE = {1: True, 2: True, 3: True, 4: True, 5: True, 6: True, 7: False, 8: False}
+# Vol VII is True from 2026-11-26 (closed 2026-11-22, Vol VIII ruling 22), after the Vol VI-style
+# before/after measure (see manual-review/vol8-triplici-via-workclose-gate.md § RULINGS APPLIED).
+VOLUME_COMPLETE = {1: True, 2: True, 3: True, 4: True, 5: True, 6: True, 7: True, 8: False}
 
 
 # ------------------------------------------------------------------ ordinal parsing

@@ -20,6 +20,7 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-itin-c3` | apparatus:p303-6 | `tom. I. pag. 155, nota 10` | no chunk owns printed page 155 of tom. 1 |
 | `bon-itin-c3` | apparatus:p303-7 | `d. 49. p. I. q. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-itin-scholion` | latin_body | `ibid. pag. 1` | no chunk owns printed page 1 of tom. 5 |
+| `bon-luc-c12-v13-34` | apparatus:p320-3 | `pag. 860` | no chunk owns printed page 860 of tom. 7 |
 | `bon-luc-c7-v36-50` | apparatus:p187-13 | `tom. I. pag. 104, nota 11` | no chunk owns printed page 104 of tom. 1 |
 | `bon-luc-c9-v32-36` | apparatus:p237-8 | `Ioan. 44` | chapter 44 exceeds Ioan's 21 — digit-confusion candidate |
 | `bon-praec-c6` | apparatus:p528-9 | `IV. Sent. d. 25. a. 4. q. 3.` | target locus does not exist — digit-confusion candidate |
@@ -749,7 +750,7 @@ Quaracchi's own wrong book, chapter or verse, transcribed as printed (rulings 37
 | `bon-ioan-c20-v26-31` | apparatus:p518-11 | `II. Cor. 15, 53` | printed slip, filed as printed at `2Cor 15:53`; the passage is `1Cor 15:53` (ruling 113/145 — p. 518 n. 11 prints `II. Cor. 15, 53`) |
 | `bon-ioan-c11-v1-6` | apparatus:p397-9 | `Luc. 8, 7` | printed slip, filed as printed at `Luc 8:7`; the passage is `Luc 8:2` (ruling 103/145 — p. 397 n. 9 prints `Luc. 8, 7`) |
 | `bon-ioan-c13-v21-30` | apparatus:p432-9 | `supra pag. 436, nota 7` | printed slip, filed as printed at `bon-ioan-c14-v1-14`; the passage is `bon-ioan-c13-v21-30` (ruling 103/145 — p. 432 n. 9's page cross-reference lands in the wrong chunk (the passage meant is p. 430 n. 7)) |
-| `bon-luc-c1-v67-80` | apparatus:p38-7 | `supra pag. 1, nota 5` | printed slip, kept as printed; was forward `tom7:p1`, now `unresolvable` (T3 — `supra pag. 1, nota 5`: Vol VII's first printed page is p. 3, so there is no p. 1 note to point at; a Quaracchi slip (vol7 p. 88 gate sheet § 11), not a forward reference) |
+| `bon-luc-c1-v67-80` | apparatus:p38-7 | `supra pag. 1, nota 5` | printed slip, kept as printed; was dangling ``, now `unresolvable` (T3 — `supra pag. 1, nota 5`: Vol VII's first printed page is p. 3, so there is no p. 1 note to point at; a Quaracchi slip (vol7 p. 88 gate sheet § 11), not a forward reference) |
 | `bon-luc-c2-v21-24` | apparatus:p54-10 | `d. 8. p. II. dub. 2.` | printed slip, kept as printed; was dangling ``, now `unresolvable` (T8 — `d. 8. p. II. dub. 2.` is a Quaracchi slip (plate-verified at the vol7 gate, sheet § 11); filed as printed, not retargeted) |
 | `bon-luc-c2-v1-7` | apparatus:p44-7 | `tom. VI. pag. 91, nota 3` | printed slip, kept as printed; was chunk `bon-eccl-c11-v1-10`, now `unresolvable` (T4 — `tom. VI. pag. 91, nota 3` was filed to `bon-eccl-c11-v1-10`, whose note does not match the citation (same note: `ibid. v. 45` is itself unresolved); unresolvable rather than a wrong `chunk`) |
 
