@@ -112,3 +112,22 @@ Seven chunks. The work is 16 pp, so the build is about the size of the Itinerari
   with Cap. II (TEXT LAYER), so the p. 498 rule applies there.
 - Leaf 2130 × 3317 at 300 dpi; **gutters not yet profiled.** Profile per region, every leaf.
 - The editors' headings (above). The running head is `OPUSCULUM I. DE TRIPLICI VIA.` on both versos and rectos.
+
+## Pilot chunk built: `bon-trip-c1` (2026-11-26, `edd186f`)
+
+- pp. 3–7, ¶¶ 1–19, 46 apparatus entries (3 = 6 · 4 = 10 · 5 = 12 · 6 = 10 · 7 = 8), zero `[?]`. Nothing passes to `c2`.
+- p. 3 n. 6 runs over onto the next page: its last 14 lines head p. 4's left footer block. There are five gutter
+  runovers.
+- The raw OCR had eleven digits or numerals wrong (Hugh *Didasc.* c. 11, *Luc.* 12, 35, *Matth.* 12, 33, I *Sent.*
+  d. 22, III *Sent.* d. 35, ¶ 5, ¶ 6, ¶ 15, …). Every one was taken from the plate. No Quaracchi misprint was found.
+- Every register proposal held. *intellectus spiritualis* → "spiritual understanding" (the `q3` precedent).
+  Strains noted in the chunk: *affectio* and *affectus* both → "affection"; *exasperare* → "exasperate". Cant.
+  5:16 keeps the *-bilis* series ("wholly desirable") against the Douay.
+- Footnote ids use the corpus form `[^p3-1]`, not `[^p003-1]`.
+- Site: `WORKS["triplici-via"]` (book 22, tome 8), `TOMES[8]`, and vol8 in `VOL_DIRS` (content and progress).
+  **The Classis I / II / Appendix headings are not built yet.**
+- ⚠ **Open for Wilson, volume-wide:** the display heading `OPUSCULUM I.` was Englished as **"Little Work I."**
+  Every one of the 31 works carries such a heading, so the choice binds the whole volume. Alternative: keep
+  **"Opusculum I."** in the English as well, since it is a fixed citation label, like *Collatio* / *Quaestio*
+  headings that already stay in Latin elsewhere.
+- Cost: the subagent used **≈ 341K tokens**, matching Vol VII's ≈ 340K per chunk.
