@@ -1504,6 +1504,13 @@ const WORKS = {
       // prints *debet*, where Cap. I's title has *debeat*. Shared by the two
       // Cap. II chunks (c2-n1-12, c2-n13-20).
       2: "Capitulum II: Quomodo anima per mentale exercitium debet radium contemplationis convertere ad exteriora, ut cognoscat, quam instabilis sit mundana opulentia, quam mutabilis mundana excellentia, et quam miserabilis mundana magnificentia",
+      // `Capitulum III.` (centred small capitals, full measure, ~0.28 of
+      // p. 52 under Cap. II's close) and its three-line italic subtitle read
+      // in place at bon-sol-c3 from a full-width crop, word for word: both
+      // UNANCHORED (p. 52 nn. 3-9 anchor in the body, n. 3 at ¶ 1's
+      // *Domini*). The plate prints *debeat*, as Cap. I's title (Cap. II's
+      // has *debet*). One chunk (bon-sol-c3) holds the whole capitulum.
+      3: "Capitulum III: Quomodo anima per mentale exercitium debeat radium contemplationis convertere ad inferiora, ut intelligat humanae mortis inevitabilem necessitatem, iudicii finalis formidabilem aequitatem, poenae infernalis intolerabilem asperitatem",
     },
   },
 };
