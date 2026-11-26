@@ -7277,7 +7277,10 @@ KNOWN_TOTALS_VOL8 = {
     56: 9,  # nn.1-8 sol-c3 (Cap. III paras 12-14), n.9 sol-c4-n1-8 (Cap. IV para 1). Plate-counted at bon-sol-c3; re-counted at bon-sol-c4-n1-8 (2026-11-26).
     57: 9,  # sol-c4-n1-8; n.5 runs over the gutter. Plate-counted at bon-sol-c4-n1-8 (2026-11-26).
     58: 10, # sol-c4-n1-8; n.7 runs over the gutter. Plate-counted at bon-sol-c4-n1-8 (2026-11-26).
-    59: 9,  # n.1 sol-c4-n1-8 (para 8), nn.2-9 sol-c4-n9-19 (paras 9-12); n.6 runs over the gutter. Plate-counted at bon-sol-c4-n1-8 (2026-11-26).
+    59: 9,  # n.1 sol-c4-n1-8 (para 8), nn.2-9 sol-c4-n9-19 (paras 9-12); n.6 runs over the gutter. Plate-counted at bon-sol-c4-n1-8; re-counted at bon-sol-c4-n9-19 (2026-11-26).
+    60: 10, # sol-c4-n9-19; n.5 runs over the gutter. Plate-counted at bon-sol-c4-n9-19 (2026-11-26).
+    61: 9,  # sol-c4-n9-19; n.6 runs over the gutter. Plate-counted at bon-sol-c4-n9-19 (2026-11-26).
+    62: 8,  # nn.1-7 sol-c4-n9-19 (paras 17-19), n.8 sol-c4-n20-27 (para 20). Plate-counted at bon-sol-c4-n9-19 (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {
