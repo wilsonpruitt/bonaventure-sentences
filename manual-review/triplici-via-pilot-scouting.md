@@ -73,7 +73,7 @@ Vol VIII ruling 2 makes this the first-work pilot. Facts are labelled **PLATE** 
 
 Counts are TEXT LAYER and approximate (body pp. 3–18 / additamenta 18–27):
 
-- ⛔ **CORRECTED 2026-11-26.** The text-layer count of *vacatio* / *vacare* as 0 / 0 was WRONG: Cap. II ¶ 9 has *vacando… ei* (found at `bon-trip-c2`; the regex missed the OCR's form). The question was also never open: ***vacatio* / *vacare* → "leisure" / "to keep leisure" against *quies* / *requies* → "rest" is the CORPUS RULE**, ratified by Wilson on 2026-09-15 (CLAUDE.md, *De perfectione evangelica* gate). `c2` first rendered it "being free for him" and was corrected to "keeping leisure for him".
+- ⛔ **CORRECTED 2026-11-26.** The text-layer count of *vacatio* / *vacare* as 0 / 0 was WRONG: Cap. II ¶ 9 has *vacando… ei* (found at `bon-trip-c2`; the regex missed the OCR's form). The question was also never open: the corpus rule (Wilson, 2026-09-15, CLAUDE.md § PERFECTIONE EVANGELICA) is that ***vacatio* / *vacare* is CONTEXTUAL and footnoted, never "rest"** (it superseded the fixed "leisure / keep leisure" gloss the same day; ⚠ re-corrected 2026-11-26 — this line first cited the superseded gloss). `c2` first rendered it "being free for him" and was changed to "keeping leisure for him"; both are contextual choices the rule allows, and the latter stands beside *sabbatizando*.
 - The work's own technical vocabulary is **new and unruled**. Proposed, to be confirmed at the c1 build:
   - *via purgativa / illuminativa / perfectiva* → "the purgative / illuminative / perfective way"
   - *stimulus conscientiae* → "the goad of conscience" (18 hits, and the work's alternate title in codices is
