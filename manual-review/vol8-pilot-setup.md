@@ -201,7 +201,7 @@ is owed at the first mini-pilot, from full-size crops, and each builder's brief 
 10. **Register.** What carries: the Itinerarium's mystical register (*excessus* "transport" in the contemplative
     sense, *contemplatio*, *speculatio*, the hierarchic acts), the *septem donis* rulings (*pietas* "piety"), the
     *De perfectione evangelica* rulings for Classis II (*dominium* split by sense, *usus*, *ius* / *lex*,
-    *paupertas*), and Vol VII's Luke rulings where Scripture is quoted. ⚠ ***vacatio* / *quies*, open since Vol V,
+    *paupertas*), and Vol VII's Luke rulings where Scripture is quoted. ⚠ [CORRECTED 2026-11-26: NOT open — ratified 2026-09-15 as the corpus rule *vacare* → "to keep leisure" / *quies* → "rest"; the next words are wrong] ***vacatio* / *quies*, open since Vol V,
     is likely to be tested at last in the mystical works** (*De triplici via* c. 3 treats *sopor pacis*; count
     the family at the pilot). New and unruled: *via purgativa / illuminativa / perfectiva*, *stimulus conscientiae*,
     *radius intelligentiae*, *igniculus sapientiae*, *latria*.

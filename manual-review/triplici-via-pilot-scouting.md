@@ -73,9 +73,7 @@ Vol VIII ruling 2 makes this the first-work pilot. Facts are labelled **PLATE** 
 
 Counts are TEXT LAYER and approximate (body pp. 3–18 / additamenta 18–27):
 
-- ⛔ ***vacatio* / *vacare*: 0 / 0. The pair is UNTESTABLE here too.** *quies* 7 / 0, *requies* 5 / 1, *sopor*
-  2 / 0, all in Cap. III's *soporem pacis* ladder. *quies* gets "rest" on the standing rulings; with no
-  *vacatio* there is nothing to rule against. The question carries forward to *Soliloquium*.
+- ⛔ **CORRECTED 2026-11-26.** The text-layer count of *vacatio* / *vacare* as 0 / 0 was WRONG: Cap. II ¶ 9 has *vacando… ei* (found at `bon-trip-c2`; the regex missed the OCR's form). The question was also never open: ***vacatio* / *vacare* → "leisure" / "to keep leisure" against *quies* / *requies* → "rest" is the CORPUS RULE**, ratified by Wilson on 2026-09-15 (CLAUDE.md, *De perfectione evangelica* gate). `c2` first rendered it "being free for him" and was corrected to "keeping leisure for him".
 - The work's own technical vocabulary is **new and unruled**. Proposed, to be confirmed at the c1 build:
   - *via purgativa / illuminativa / perfectiva* → "the purgative / illuminative / perfective way"
   - *stimulus conscientiae* → "the goad of conscience" (18 hits, and the work's alternate title in codices is
