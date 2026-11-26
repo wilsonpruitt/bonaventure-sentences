@@ -30,7 +30,16 @@ export interface Question {
   pages?: [number, number];
   /** Quaracchi paragraph range [first, last] (John commentary, ruling 73). */
   paragraphs?: [number, number];
+  /** Additamentum number, for `type: "additamentum"` chunks (Vol VIII ruling 13). */
+  additamentum?: number;
+  /** Chunk-level editors' verdict on a piece printed after a genuine work
+   *  (Vol VIII ruling 14): "spurium" = judged spurious; "compilatio" = a later
+   *  compilation from passages of Bonaventure's own works. Distinct from the
+   *  work-level `Book.attribution` ("dubium"). */
+  attribution?: ChunkAttribution;
 }
+
+export type ChunkAttribution = "spurium" | "compilatio";
 
 export interface Distinction {
   id: number;

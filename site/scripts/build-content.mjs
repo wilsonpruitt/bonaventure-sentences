@@ -1434,9 +1434,34 @@ const WORKS = {
       // at *Exodi*⁸). Editors' wording, per p. 3 n. 1. The work ends in this
       // capitulum, on p. 18 above `ADDITAMENTUM I.`
       3: "Capitulum III: De contemplatione, qua pervenitur ad veram sapientiam",
+      // Additamenta I-IV = divisions 4-7, after the three capitula (Vol VIII
+      // rulings 13-14). Each chunk is `type: additamentum` with `additamentum:
+      // N` and a chunk-level `attribution` (I-II "spurium", III-IV
+      // "compilatio"), which the chunk page prints as a status line.
+      // `ADDITAMENTUM I.` (centred, full measure, unanchored) and `PROLOGUS¹.`
+      // (centred in the left column) read in place on p. 18 at bon-trip-add1:
+      // the spurious prologue *Evigilans vero animam meam…* (p. 3 n. 1,
+      // *certissime spurius*).
+      4: "Additamentum I: Prologus",
     },
   },
 };
+
+// Chunk-level attribution (Vol VIII ruling 14): an additamentum printed after
+// a genuine work carries the editors' verdict on ITSELF, not on the work, so
+// the label cannot live on the WORKS entry (that is the Vol VII work-level
+// `attribution: "dubium"`). Allowed values, checked at build:
+//   "spurium"    — the editors judge it spurious (De triplici via add. I-II)
+//   "compilatio" — a later compilation from passages of Bonaventure's own
+//                  works (De triplici via add. III-IV)
+const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio"]);
+
+const ROMAN = [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
+function toRoman(n) {
+  let out = "";
+  for (const [v, s] of ROMAN) while (n >= v) { out += s; n -= v; }
+  return out;
+}
 
 function buildWorkChunkTitle(meta) {
   // Type-first: standalone transmitted capitula tables and work-level scholia
@@ -1454,6 +1479,13 @@ function buildWorkChunkTitle(meta) {
   // sermon; it names itself by type, like the capitula/scholion/opusculum
   // cases above, so the Sermo branch below never has to special-case it.
   if (meta.type === "tractatus") return "Tractatus";
+  // An additamentum printed after its work (Vol VIII rulings 13-14) names
+  // itself with Quaracchi's roman numeral ("Additamentum I"), never by its
+  // division number ("Cap. 4").
+  if (meta.type === "additamentum") {
+    if (!meta.additamentum) throw new Error(`build-content: ${meta.id} is type additamentum but has no additamentum: N`);
+    return `Additamentum ${toRoman(meta.additamentum)}`;
+  }
   // The Ecclesiastes Prooemium is a division-0 chunk that is NOT a prologue:
   // the `division === 0` branch below would name it "Prologus", so it names
   // itself by type first, like the cases above. (Jerome's Prologus + its
@@ -1607,6 +1639,17 @@ for (const { file, dir } of latinFiles) {
     quaestio: meta.quaestio ? parseInt(meta.quaestio) : undefined,
     capitulum: meta.capitulum ? parseInt(meta.capitulum) : undefined,
     section: meta.section ? parseInt(meta.section) : undefined,
+    additamentum: meta.additamentum ? parseInt(meta.additamentum) : undefined,
+    attribution: (() => {
+      if (!meta.attribution) return undefined;
+      // The Tome VII Appendix chunks restate their WORK's verdict in their own
+      // frontmatter (`attribution: dubium`); the work-level flag already
+      // carries it, so it is accepted there and not passed down.
+      if (meta.attribution === "dubium" && work?.attribution === "dubium") return undefined;
+      if (!CHUNK_ATTRIBUTIONS.has(meta.attribution))
+        throw new Error(`build-content: ${meta.id} has unknown attribution "${meta.attribution}"`);
+      return meta.attribution;
+    })(),
     // Scripture-commentary pericopes: the verse range as the volume index
     // prints it ("1", "2-7"). DISPLAY ONLY — the ordering key inside a
     // capitulum is `section:`, the pericope's ordinal, so a chunk is never
@@ -1669,6 +1712,9 @@ for (const { file, dir } of latinFiles) {
     quaestio: chunkMeta.quaestio,
     capitulum: chunkMeta.capitulum,
     section: chunkMeta.section,
+    // Chunk-level additamentum number and editors' verdict (Vol VIII ruling 14).
+    ...(chunkMeta.additamentum ? { additamentum: chunkMeta.additamentum } : {}),
+    ...(chunkMeta.attribution ? { attribution: chunkMeta.attribution } : {}),
     // Sort-only, stripped before output.
     isFront: isSentencesFront(chunkMeta),
     firstPage: chunkMeta.firstPage,

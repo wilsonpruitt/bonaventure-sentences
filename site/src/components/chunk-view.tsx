@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AttributionStatus } from "@/components/attribution-status";
+import { AttributionStatus, ChunkAttributionStatus } from "@/components/attribution-status";
 import { loadAllContent, tomeSequence, chunkHref, pageSpan, type ReadingStop } from "@/lib/content";
 import { collectHeadings, headingIds, plainHeading } from "@/lib/headings";
 import progress from "@/data/progress.json";
@@ -111,6 +111,7 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
         {book.title} &middot; {dist.title}
       </p>
       <AttributionStatus book={book} style={{ marginTop: "-0.25rem", marginBottom: "0.5rem" }} />
+      <ChunkAttributionStatus question={question} style={{ marginTop: "-0.25rem", marginBottom: "0.5rem" }} />
 
       <CrossDivider />
 

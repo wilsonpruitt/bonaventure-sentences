@@ -16,7 +16,7 @@ function workStatus(book: Book, vol?: Vol): string {
 }
 import { Illumination, CrossDivider } from "@/components/decorations";
 import { DistinctionContent, divisionHeading } from "@/components/distinction-content";
-import { AttributionStatus } from "@/components/attribution-status";
+import { AttributionStatus, chunkAttributionTag } from "@/components/attribution-status";
 
 export function BookView({ book }: { book: Book }) {
   return (
@@ -100,6 +100,9 @@ export function BookView({ book }: { book: Book }) {
       <div className="distinction-accordion">
         {book.distinctions.map((dist) => {
           const translated = dist.questions.filter((q) => q.hasTranslation).length;
+          // Chunk-level verdict tag (Vol VIII ruling 14): an additamentum is
+          // one chunk per division, so the tag goes beside the division entry.
+          const tags = [...new Set(dist.questions.map(chunkAttributionTag).filter(Boolean))];
           return (
             <details
               key={dist.id}
@@ -112,6 +115,11 @@ export function BookView({ book }: { book: Book }) {
                 </span>
                 <span className="distinction-summary-heading">
                   {divisionHeading(book, dist)}
+                  {tags.length > 0 && (
+                    <span className="card-meta attribution-status" style={{ fontStyle: "italic" }}>
+                      {" "}({tags.join(", ")})
+                    </span>
+                  )}
                 </span>
                 <span className="distinction-summary-meta">
                   {dist.questions.length > 1 &&
