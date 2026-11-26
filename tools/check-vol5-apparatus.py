@@ -7245,6 +7245,9 @@ KNOWN_TOTALS_VOL8 = {
     26: 11, # add4. Plate-counted at the gate (2026-11-26).
     27: 7,  # add4; work ends under an ornamental rule. Plate-counted at the ruling 25 (2026-11-26).
     "18a": 4,  # Notae ad additamenta: n.1 add1 (PROLOGUS heading), nn.2-4 add2. Gate.
+    # Opusc. II, Soliloquium (bon-sol-).
+    28: 7,  # sol-prol; n.4 runs over the gutter. Plate-counted at bon-sol-prol (2026-11-26).
+    29: 9,  # nn.1-7 sol-prol, nn.8-9 sol-c1-n1-9 (Cap. I paras 1-2). Plate-counted at bon-sol-prol (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {

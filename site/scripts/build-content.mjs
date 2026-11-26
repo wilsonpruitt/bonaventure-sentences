@@ -266,6 +266,7 @@ const WORK_FACTS = {
   threnos: { titleEn: "Exposition of the Lamentations of Jeremias the Prophet", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // Vol VII Appendix, rulings 160-161
   "oratio-dominica": { titleEn: "Exposition of the Lord’s Prayer", genre: "Scripture commentary", unit: ["text", "texts"] }, // Vol VII Appendix, ruling 172 (one chunk, the De reductione's unit)
   "triplici-via": { titleEn: "On the Threefold Way", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII ruling 15 (subtitle "The Fire of Love", alias Incendium amoris)
+  soliloquium: { titleEn: "Soliloquy on the Four Mental Exercises", genre: "Mystical dialogue", unit: ["chapter", "chapters"] }, // Vol VIII ruling 50
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1464,6 +1465,32 @@ const WORKS = {
       7: "Additamentum IV",
     },
   },
+  // TOME VIII, Opusculum II (Vol VIII rulings 46-56 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/soliloquium-pilot-scouting.md). Slug, English title and
+  // book id 23 per ruling 50. Flat capitulum work: the Prologus is its OWN
+  // chunk at division 0 (ruling 47; its paragraph run, prol. nn. 1-4, is its
+  // own), Capitula I-IV are divisions 1-4, rendered "Prologus" / "Cap. N" on
+  // the Itinerarium's branch of buildWorkChunkTitle. Manifest (ruling 48):
+  // bon-sol-prol, then nine ¶-range chunks c1-n1-9 ... c4-n20-27. Initial
+  // `F` for the Prologus's first word *Flecto* (p. 28). No note in this work
+  // claims or disowns the headings (ruling 51). Each capitulum adds its own
+  // division line after its heading is read in place, word for word.
+  soliloquium: {
+    book: 23,
+    tome: 8,
+    title: "Soliloquium de quatuor mentalibus exercitiis",
+    initial: "F",
+    divisionLabel: "Capitula",
+    divisions: {
+      // `PROLOGUS.` (centred capitals, full measure, under the ornamental
+      // rule of the `OPUSCULUM II.` / `SOLILOQUIUM` / `DE QUATUOR MENTALIBUS
+      // EXERCITIIS` display stack) read in place at bon-sol-prol on p. 28:
+      // UNANCHORED, as is every line of the stack (p. 28 n. 1 anchors in the
+      // body at ¶ 1's *tertio*¹).
+      0: "Prologus",
+    },
+  },
 };
 
 // Chunk-level attribution (Vol VIII ruling 14): an additamentum printed after
@@ -1527,8 +1554,14 @@ function buildWorkChunkTitle(meta) {
     return meta.section ? `Prologus, §${meta.section}` : "Prologus";
   }
   // Flat works (no partes): division IS the capitulum (Itinerarium).
-  // De triplici via (Vol VIII Opusc. I) has the same flat capitulum shape.
-  if (meta.workSlug === "itinerarium" || meta.workSlug === "triplici-via")
+  // De triplici via (Vol VIII Opusc. I) has the same flat capitulum shape, and
+  // so has the Soliloquium (Opusc. II; its Prologus, division 0, is named by
+  // the branch above).
+  if (
+    meta.workSlug === "itinerarium" ||
+    meta.workSlug === "triplici-via" ||
+    meta.workSlug === "soliloquium"
+  )
     return `Cap. ${meta.division}`;
   // The Collationes in Evangelium S. Ioannis (ruling 122): the chunk is the
   // whole capitulum, its collationes and annotationes being sections inside it,
