@@ -50008,6 +50008,310 @@ bon-thren-prooem	7	apparatus:p609-11	p609-11	scripture	apparatus-explicit	Rom. 8
 bon-thren-prooem	7	apparatus:p609-17	p609-17	scripture	apparatus-explicit	Ezech. 9, 4	Ezech 9:4	A	verse			
 bon-thren-prooem	7	apparatus:p610-1	p610-1	crossref	page	supra pag. 609, nota 6	bon-thren-prooem		chunk			fn-p609-6
 bon-thren-prooem	7	apparatus:p610-3	p610-3	scripture	apparatus-explicit	Isai. 1, 4	Isai 1:4	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p29-8	p29-8	scripture	anaphor->apparatus-explicit	ibid.	1Cor 15:28	A	verse	cross-chunk	bon-sol-prol: I. Cor. 15, 28	
+bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p30-8	p30-8	scripture	apparatus-explicit	Psalm. 147, 12	Ps 147:12	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p30-9	p30-9	crossref	page	tom. I. pag. 159, nota 13	bon-sent-I-d8-p1-a2-q2		chunk			
+bon-sol-c1-n1-9	8	apparatus:p30-9	p30-9	crossref	page	tom. II. pag. 460, nota 3	bon-sent-II-d19-a1-q1		chunk			
+bon-sol-c1-n1-9	8	apparatus:p31-2	p31-2	scripture	apparatus-explicit	Ioan. 14, 23	Ioan 14:23	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p31-2	p31-2	scripture	apparatus-explicit	Luc. 19, 5	Luc 19:5	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p31-3	p31-3	crossref	page	tom. II. pag. 226, nota 5	bon-sent-II-d8-p2-a1-q1+bon-sent-II-d8-p2-a1-q2		page-multi			
+bon-sol-c1-n1-9	8	apparatus:p31-3	p31-3	crossref	page	tom. III. pag. 643, nota 4	bon-sent-III-d29-a1-q2		chunk			fn-p643-4
+bon-sol-c1-n1-9	8	apparatus:p31-5	p31-5	crossref	page	supra pag. 30, nota 1	bon-sol-c1-n1-9		chunk			fn-p30-1
+bon-sol-c1-n1-9	8	apparatus:p31-5	p31-5	scripture	apparatus-explicit	Eccli. 24, 12	Eccli 24:12	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p31-7	p31-7	scripture	apparatus-explicit	Roman. 21	Rom 21	C	chapter-out-of-range			
+bon-sol-c1-n1-9	8	apparatus:p31-8	p31-8	scripture	apparatus-explicit	Prov. 8, 32	Prov 8:32	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p31-9	p31-9	crossref	page	tom. VI. pag. 17, nota 1	bon-eccl-c1-v8-11		chunk			fn-p17-1
+bon-sol-c1-n1-9	8	apparatus:p31-10	p31-10	crossref	page	supra pag. 13	bon-trip-c3		chunk			
+bon-sol-c1-n1-9	8	apparatus:p32-1	p32-1	crossref	page	supra pag. 3, nota 4	bon-trip-c1		chunk			fn-p3-4
+bon-sol-c1-n1-9	8	apparatus:p32-2	p32-2	crossref	page	supra pag. 30, nota 1	bon-sol-c1-n1-9		chunk			fn-p30-1
+bon-sol-c1-n1-9	8	apparatus:p32-3	p32-3	crossref	anaphor->page	loc. cit.	bon-sol-c1-n1-9		chunk	yes	supra pag. 30, nota 1	
+bon-sol-c1-n1-9	8	apparatus:p32-5	p32-5	scripture	apparatus-explicit	Cant. 1, 7	Cant 1:7	A	verse			
+bon-sol-c1-n1-9	8	apparatus:p32-5	p32-5	crossref	logical	I. Sent. d. 3. p. I. q. 2.	bon-sent-I-d3-p1-a1-q2		chunk			
+bon-sol-c1-n1-9	8	apparatus:p32-7	p32-7	crossref	page	tom. II. pag. 750, nota 5	bon-sent-II-d31-a2-q1		chunk			
+bon-sol-c1-n1-9	8	apparatus:p32-9	p32-9	crossref	anaphor->page	ibid.	bon-sent-II-d31-a2-q1		chunk	yes	tom. II. pag. 750, nota 5	
+bon-sol-c1-n10-28	8	apparatus:p33-5	p33-5	crossref	anaphor->page	loc. cit.	bon-sent-II-d31-a2-q1		chunk	cross-chunk	bon-sol-c1-n1-9: ibid.	
+bon-sol-c1-n10-28	8	apparatus:p33-6	p33-6	crossref	anaphor->page	loc. cit.	bon-sent-II-d31-a2-q1		chunk	cross-chunk	bon-sol-c1-n1-9: ibid.	
+bon-sol-c1-n10-28	8	apparatus:p33-8	p33-8	scripture	apparatus-explicit	Psalm. 30, 20	Ps 30:20	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p33-8	p33-8	scripture	anaphor->apparatus-explicit	loc. cit.	Ps 30:20	A	verse	yes	Psalm. 30, 20	
+bon-sol-c1-n10-28	8	apparatus:p34-1	p34-1	scripture	apparatus-explicit	Luc. 15, 16	Luc 15:16	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-4	p34-4	scripture	apparatus-explicit	Cant. 4, 10	Cant 4:10	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-4	p34-4	scripture	anaphor->apparatus-explicit	loc. cit.	Cant 4:10	A	verse	yes	Cant. 4, 10	
+bon-sol-c1-n10-28	8	apparatus:p34-5	p34-5	scripture	apparatus-explicit	Psalm. 118, 103	Ps 118:103	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-5	p34-5	scripture	apparatus-explicit	Ps. 18, 9	Ps 18:9	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-6	p34-6	scripture	apparatus-explicit	Cant. 2, 14	Cant 2:14	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-7	p34-7	scripture	apparatus-explicit	Sap. 2, 6-9	Sap 2:6-9	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-7	p34-7	scripture	apparatus-explicit	Ier. 10, 15	Ierem 10:15	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-7	p34-7	scripture	apparatus-explicit	I. Ioan. 2, 17	1Ioan 2:17	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p34-8	p34-8	scripture	apparatus-explicit	Rom. 6, 21	Rom 6:21	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-3	p35-3	crossref	page	supra pag. 31, nota 7	bon-sol-c1-n1-9		chunk			fn-p31-7
+bon-sol-c1-n10-28	8	apparatus:p35-4	p35-4	scripture	apparatus-explicit	Cant. 2, 6	Cant 2:6	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-5	p35-5	scripture	apparatus-explicit	Cant. 1, 1	Cant 1:1	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-7	p35-7	scripture	apparatus-explicit	Phil. 1, 23	Phil 1:23	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-7	p35-7	scripture	apparatus-explicit	Ioan. 6, 51	Ioan 6:51	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-7	p35-7	scripture	apparatus-explicit	Ps. 35, 9	Ps 35:9	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-7	p35-7	scripture	apparatus-explicit	Sap. 16, 20	Sap 16:20	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-11	p35-11	scripture	apparatus-explicit	I. Mach. 16, 17	1Mach 16:17	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p35-11	p35-11	scripture	apparatus-explicit	Prov. 17, 13	Prov 17:13	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-1	p36-1	crossref	page	supra pag. 30, nota 1	bon-sol-c1-n1-9		chunk			fn-p30-1
+bon-sol-c1-n10-28	8	apparatus:p36-1	p36-1	scripture	apparatus-explicit	Ioan. 13, 18	Ioan 13:18	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-1	p36-1	scripture	apparatus-explicit	Ps. 40, 10	Ps 40:10	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-2	p36-2	scripture	apparatus-explicit	Tob. 3, 11	Tob 3:11	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-2	p36-2	scripture	apparatus-explicit	Matth. 26, 66	Matth 26:66	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-2	p36-2	scripture	apparatus-explicit	Marc. 15, 13	Marc 15:13	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-2	p36-2	scripture	apparatus-explicit	Luc. 23, 23	Luc 23:23	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p36-5	p36-5	scripture	apparatus-explicit	Cant. 2, 2	Cant 2:2	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p37-2	p37-2	scripture	anaphor->apparatus-explicit	loc. cit.	Cant 2:2	A	verse	yes	Cant. 2, 2	
+bon-sol-c1-n10-28	8	apparatus:p37-10	p37-10	scripture	apparatus-explicit	Ps. 9, 3	Ps 9:3	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-2	p38-2	scripture	apparatus-explicit	Exod. 4, 1	Exod 4:1	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-2	p38-2	scripture	apparatus-explicit	Num. 20, 10-13	Num 20:10-13	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-2	p38-2	scripture	apparatus-explicit	Ps. 105, 32	Ps 105:32	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-2	p38-2	scripture	apparatus-explicit	II. Reg. 11, 2	2Reg 11:2	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-2	p38-2	scripture	apparatus-explicit	III. Reg. 11, 4	3Reg 11:4	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-4	p38-4	scripture	apparatus-explicit	Matth. 9, 9	Matth 9:9	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-4	p38-4	scripture	apparatus-explicit	Act. 7, 57	Act 7:57	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-4	p38-4	scripture	apparatus-explicit	Luc. 22, 56	Luc 22:56	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-5	p38-5	scripture	apparatus-explicit	Luc. 23, 47	Luc 23:47	A	verse			
+bon-sol-c1-n10-28	8	apparatus:p38-5	p38-5	scripture	anaphor->apparatus-explicit	ibid. v. 40	Luc 23:40	A	verse	yes	Luc. 23, 47	
+bon-sol-c1-n29-46	8	apparatus:p39-4	p39-4	scripture	apparatus-explicit	Luc. 19, 10	Luc 19:10	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p39-9	p39-9	scripture	apparatus-explicit	Rom. 10, 12	Rom 10:12	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p39-10	p39-10	scripture	apparatus-explicit	Psalm. 45, 9	Ps 45:9	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p39-11	p39-11	scripture	apparatus-explicit	Exod. 25, 40	Exod 25:40	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p39-12	p39-12	scripture	apparatus-explicit	Ps. 44, 3	Ps 44:3	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p39-12	p39-12	scripture	apparatus-explicit	Eccli. 23, 28	Eccli 23:28	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p39-12	p39-12	scripture	apparatus-explicit	Ps. 98, 5	Ps 98:5	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p40-2	p40-2	scripture	apparatus-explicit	Isai. 61, 10	Isai 61:10	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p40-2	p40-2	scripture	apparatus-explicit	Rom. 8, 32	Rom 8:32	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p40-7	p40-7	crossref	logical	III. Sent. d. 16. a. 2. q. 3.	bon-sent-III-d16-a2-q3		chunk			
+bon-sol-c1-n29-46	8	apparatus:p40-8	p40-8	scripture	apparatus-explicit	Mich. 6, 3	Mich 6:3	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p40-9	p40-9	scripture	apparatus-explicit	Ps. 115, 12	Ps 115:12	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p40-10	p40-10	scripture	anaphor->apparatus-explicit	loc. cit.	Ps 115:12	A	verse	yes	Ps. 115, 12	
+bon-sol-c1-n29-46	8	apparatus:p41-1	p41-1	scripture	apparatus-explicit	Cant. 6, 12	Cant 6:12	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p41-3	p41-3	scripture	anaphor->apparatus-explicit	ibid	Cant 6:12	A	verse	yes	Cant. 6, 12	
+bon-sol-c1-n29-46	8	apparatus:p41-4	p41-4	scripture	apparatus-explicit	Cant. 2, 14	Cant 2:14	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p41-5	p41-5	scripture	anaphor->apparatus-explicit	loc. cit.	Cant 2:14	A	verse	yes	Cant. 2, 14	
+bon-sol-c1-n29-46	8	apparatus:p41-7	p41-7	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p41-7	p41-7	scripture	anaphor->apparatus-explicit	loc. cit.	1Petr 1:12	A	verse	yes	I. Petr. 1, 12	
+bon-sol-c1-n29-46	8	apparatus:p41-7	p41-7	scripture	apparatus-explicit	Ps. 115, 12	Ps 115:12	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p41-7	p41-7	scripture	apparatus-explicit	Ps. 88, 2	Ps 88:2	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p42-1	p42-1	scripture	apparatus-explicit	Ier. 31, 3	Ierem 31:3	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p42-2	p42-2	scripture	anaphor->apparatus-explicit	loc. cit.	Ierem 31:3	A	verse	yes	Ier. 31, 3	
+bon-sol-c1-n29-46	8	apparatus:p42-4	p42-4	scripture	apparatus-explicit	Deut. 6, 5	Deut 6:5	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p42-4	p42-4	scripture	apparatus-explicit	Matth. 22, 37	Matth 22:37	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p42-4	p42-4	scripture	apparatus-explicit	Marc. 12, 30	Marc 12:30	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p42-4	p42-4	scripture	apparatus-explicit	Luc. 10, 27	Luc 10:27	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p42-4	p42-4	scripture	anaphor->apparatus-explicit	loc. cit.	Luc 10:27	A	verse	yes	Luc. 10, 27	
+bon-sol-c1-n29-46	8	apparatus:p43-2	p43-2	crossref	page	supra pag. 40, nota 4	bon-sol-c1-n29-46		chunk			fn-p40-4
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	scripture	apparatus-explicit	Ezech. 3, 3	Ezech 3:3	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	scripture	apparatus-explicit	Ps. 44, 2	Ps 44:2	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	scripture	apparatus-explicit	Gal. 5, 14	Gal 5:14	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	crossref	page	pag. 42, nota 2	bon-sol-c1-n29-46		chunk			fn-p42-2
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	crossref	page	supra pag. 42, nota 2	bon-sol-c1-n29-46		chunk			fn-p42-2
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	scripture	apparatus-explicit	Matth. 20, 12	Matth 20:12	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p43-7	p43-7	crossref	page	supra pag. 30, nota 7	bon-sol-c1-n1-9		chunk			fn-p30-7
+bon-sol-c1-n29-46	8	apparatus:p44-2	p44-2	scripture	apparatus-explicit	I. Ioan. 2, 16	1Ioan 2:16	A	verse			
+bon-sol-c1-n29-46	8	apparatus:p44-2	p44-2	crossref	page	supra pag. 43, nota 2	bon-sol-c1-n29-46		chunk			fn-p43-2
+bon-sol-c1-n29-46	8	apparatus:p44-4	p44-4	scripture	apparatus-explicit	I. Cor. 13, 4-6	1Cor 13:4-6	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p44-7	p44-7	crossref	page	tom. II. pag. 884, nota 13	bon-sent-II-d38-a1-q2		chunk			
+bon-sol-c2-n1-12	8	apparatus:p45-4	p45-4	scripture	apparatus-explicit	Sap. 5, 8-10	Sap 5:8-10	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p45-4	p45-4	scripture	apparatus-explicit	Baruch 3, 16	Baruch 3:16	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p45-5	p45-5	scripture	apparatus-explicit	I. Cor. 1, 20	1Cor 1:20	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p45-7	p45-7	scripture	apparatus-explicit	Ioan. 15, 19	Ioan 15:19	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p45-7	p45-7	scripture	apparatus-explicit	I. Ioan. 2, 17	1Ioan 2:17	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p45-8	p45-8	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-1	p46-1	scripture	apparatus-explicit	Rom. 5, 20	Rom 5:20	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-1	p46-1	scripture	apparatus-explicit	Rom. 8, 18	Rom 8:18	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-2	p46-2	scripture	apparatus-explicit	Gal. 1, 4	Gal 1:4	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-7	p46-7	crossref	page	supra pag. 45, nota 8	bon-sol-c2-n1-12		chunk			fn-p45-8
+bon-sol-c2-n1-12	8	apparatus:p46-7	p46-7	scripture	apparatus-explicit	Luc. 12, 49	Luc 12:49	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-7	p46-7	scripture	apparatus-explicit	Iac. 3, 15	Iac 3:15	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-7	p46-7	scripture	apparatus-explicit	Rom. 12, 3	Rom 12:3	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-12	p46-12	crossref	page	supra pag. 45, nota 5	bon-sol-c2-n1-12		chunk			fn-p45-5
+bon-sol-c2-n1-12	8	apparatus:p46-12	p46-12	scripture	apparatus-explicit	Baruch 3, 19	Baruch 3:19	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p46-12	p46-12	scripture	apparatus-explicit	Sap. 5, 8	Sap 5:8	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p47-3	p47-3	scripture	apparatus-explicit	II. Tim. 1, 15	2Tim 1:15	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p47-5	p47-5	scripture	apparatus-explicit	Matth. 8, 22	Matth 8:22	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p47-8	p47-8	scripture	apparatus-explicit	Col. 3, 2	Col 3:2	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-3	p48-3	scripture	apparatus-explicit	Prov. 2, 14	Prov 2:14	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-3	p48-3	crossref	eccle	Comment. in Eccle. 2, 2.	bon-eccl-c2-v1-3		chunk			
+bon-sol-c2-n1-12	8	apparatus:p48-4	p48-4	scripture	apparatus-explicit	Iob 20, 5	Iob 20:5	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-5	p48-5	scripture	apparatus-explicit	Iob 14, 5	Iob 14:5	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-6	p48-6	scripture	apparatus-explicit	Iob 21, 13	Iob 21:13	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-6	p48-6	scripture	apparatus-explicit	Prov. 14, 13	Prov 14:13	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-7	p48-7	scripture	apparatus-explicit	Sap. 17, 10	Sap 17:10	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p48-9	p48-9	crossref	page	supra pag. 44, nota 7	bon-sol-c2-n1-12		chunk			fn-p44-7
+bon-sol-c2-n1-12	8	apparatus:p49-3	p49-3	scripture	apparatus-explicit	Psalm. 83, 7	Ps 83:7	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p49-4	p49-4	authority	authority:Bonav.	I. Sent. d. 15. p. II. dub. 5.			excluded			
+bon-sol-c2-n1-12	8	apparatus:p49-5	p49-5	scripture	apparatus-explicit	Phil. 3, 20	Phil 3:20	A	verse			
+bon-sol-c2-n1-12	8	apparatus:p49-6	p49-6	crossref	page	supra pag. 30, nota 7	bon-sol-c1-n1-9		chunk			fn-p30-7
+bon-sol-c2-n13-20	8	apparatus:p49-8	p49-8	scripture	apparatus-explicit	Ps. 72, 26	Ps 72:26	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p49-8	p49-8	scripture	apparatus-explicit	Ps. 72, 28	Ps 72:28	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p49-8	p49-8	scripture	apparatus-explicit	Rom. 8, 35	Rom 8:35	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p49-10	p49-10	scripture	apparatus-explicit	Ioan. 3, 8	Ioan 3:8	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p50-1	p50-1	scripture	apparatus-explicit	Sap. 7, 9	Sap 7:9	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p50-4	p50-4	scripture	apparatus-explicit	Matth. 7, 14	Matth 7:14	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p50-4	p50-4	scripture	apparatus-explicit	Matth. 5, 5	Matth 5:5	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p50-4	p50-4	crossref	page	supra pag. 42, nota 2	bon-sol-c1-n29-46		chunk			fn-p42-2
+bon-sol-c2-n13-20	8	apparatus:p50-5	p50-5	scripture	apparatus-explicit	Cant. 2, 4	Cant 2:4	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p50-5	p50-5	scripture	anaphor->apparatus-explicit	ibid. 5, 1	Cant 5:1	A	verse	yes	Cant. 2, 4	
+bon-sol-c2-n13-20	8	apparatus:p51-1	p51-1	scripture	apparatus-explicit	Cant. 2, 6	Cant 2:6	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-2	p51-2	scripture	apparatus-explicit	Matth. 15, 27	Matth 15:27	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-3	p51-3	scripture	apparatus-explicit	II. Cor. 1, 7	2Cor 1:7	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-4	p51-4	scripture	apparatus-explicit	Luc. 15, 22	Luc 15:22	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-5	p51-5	scripture	apparatus-explicit	Ps. 30, 20	Ps 30:20	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-7	p51-7	scripture	apparatus-explicit	Cant. 1, 2	Cant 1:2	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-8	p51-8	scripture	apparatus-explicit	Cant. 5, 1	Cant 5:1	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-8	p51-8	crossref	page	supra pag. 50, nota 5	bon-sol-c2-n13-20		chunk			fn-p50-5
+bon-sol-c2-n13-20	8	apparatus:p51-10	p51-10	scripture	apparatus-explicit	II. Cor. 5, 5	2Cor 5:5	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-10	p51-10	scripture	apparatus-explicit	Ps. 1, 3	Ps 1:3	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-10	p51-10	scripture	apparatus-explicit	Ps. 35, 10	Ps 35:10	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-12	p51-12	scripture	apparatus-explicit	Rom. 10, 12	Rom 10:12	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p51-12	p51-12	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-sol-c2-n13-20	8	apparatus:p52-1	p52-1	scripture	apparatus-explicit	Ioan. 10, 11	Ioan 10:11	A	verse			
+bon-sol-c3	8	apparatus:p52-3	p52-3	scripture	apparatus-explicit	Psalm. 83, 2	Ps 83:2	A	verse			
+bon-sol-c3	8	apparatus:p52-3	p52-3	scripture	anaphor->apparatus-explicit	ibid. v. 3	Ps 83:3	A	verse	yes	Psalm. 83, 2	
+bon-sol-c3	8	apparatus:p53-7	p53-7	scripture	apparatus-explicit	Ps. 115, 15	Ps 115:15	A	verse			
+bon-sol-c3	8	apparatus:p53-8	p53-8	scripture	apparatus-explicit	Ps. 33, 22	Ps 33:22	A	verse			
+bon-sol-c3	8	apparatus:p53-8	p53-8	scripture	apparatus-explicit	Ier. 17, 18	Ierem 17:18	A	verse			
+bon-sol-c3	8	apparatus:p53-8	p53-8	scripture	apparatus-explicit	Isai. 66, 24	Isai 66:24	A	verse			
+bon-sol-c3	8	apparatus:p53-10	p53-10	scripture	apparatus-explicit	Rom. 2, 15	Rom 2:15	A	verse			
+bon-sol-c3	8	apparatus:p53-12	p53-12	scripture	apparatus-explicit	I. Petr. 4, 18	1Petr 4:18	A	verse			
+bon-sol-c3	8	apparatus:p53-13	p53-13	scripture	apparatus-explicit	Ps. 118, 62	Ps 118:62	A	verse			
+bon-sol-c3	8	apparatus:p53-13	p53-13	scripture	apparatus-explicit	Luc. 3, 9	Luc 3:9	A	verse			
+bon-sol-c3	8	apparatus:p53-13	p53-13	crossref	page	tom. VII. pag. 404, nota 12	bon-luc-c16-v1-8		chunk			fn-p404-12
+bon-sol-c3	8	apparatus:p53-13	p53-13	scripture	apparatus-explicit	Luc. 21, 18	Luc 21:18	A	verse			
+bon-sol-c3	8	apparatus:p54-2	p54-2	scripture	apparatus-explicit	Matth. 25, 41	Matth 25:41	A	verse			
+bon-sol-c3	8	apparatus:p54-4	p54-4	scripture	apparatus-explicit	Iob 10, 22	Iob 10:22	A	verse			
+bon-sol-c3	8	apparatus:p54-5	p54-5	scripture	apparatus-explicit	Matth. 25, 46	Matth 25:46	A	verse			
+bon-sol-c3	8	apparatus:p54-7	p54-7	crossref	logical	IV. Sent. d. 50. p. I. a. 1. q. 2.	bon-sent-IV-d50-p1-a1-q2		chunk			
+bon-sol-c3	8	apparatus:p55-2	p55-2	crossref	anaphor->logical	ibid.	bon-sent-IV-d50-p1-a1-q2		chunk	yes	IV. Sent. d. 50. p. I. a. 1. q. 2.	
+bon-sol-c3	8	apparatus:p55-2	p55-2	scripture	apparatus-explicit	I. Cor. 2, 9	1Cor 2:9	A	verse			
+bon-sol-c3	8	apparatus:p55-2	p55-2	scripture	apparatus-explicit	Iac. 1, 12	Iac 1:12	A	verse			
+bon-sol-c3	8	apparatus:p55-3	p55-3	scripture	apparatus-explicit	Matth. 25, 6	Matth 25:6	A	verse			
+bon-sol-c3	8	apparatus:p55-4	p55-4	crossref	page	supra pag. 54, nota 7	bon-sol-c3		chunk			fn-p54-7
+bon-sol-c3	8	apparatus:p55-5	p55-5	scripture	apparatus-explicit	Matth. 12, 36	Matth 12:36	A	verse			
+bon-sol-c3	8	apparatus:p55-8	p55-8	scripture	apparatus-explicit	Psalm. 83, 7	Ps 83:7	A	verse			
+bon-sol-c3	8	apparatus:p55-10	p55-10	crossref	page	tom. VII. pag. 114, nota 5	bon-luc-c5-v1-11		chunk			fn-p114-5
+bon-sol-c3	8	apparatus:p55-11	p55-11	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
+bon-sol-c3	8	apparatus:p55-11	p55-11	scripture	apparatus-explicit	Ps. 118, 32	Ps 118:32	A	verse			
+bon-sol-c3	8	apparatus:p56-1	p56-1	scripture	anaphor->apparatus-explicit	ibid.	Ps 118:32	A	verse	yes	Ps. 118, 32	
+bon-sol-c3	8	apparatus:p56-2	p56-2	crossref	page	supra pag. 35, nota 6	bon-sol-c1-n10-28		chunk			fn-p35-6
+bon-sol-c3	8	apparatus:p56-4	p56-4	scripture	apparatus-explicit	Ps. 12, 1	Ps 12:1	A	verse			
+bon-sol-c3	8	apparatus:p56-5	p56-5	scripture	apparatus-explicit	Isai. 49, 4	Isai 49:4	A	verse			
+bon-sol-c3	8	apparatus:p56-8	p56-8	crossref	page	supra pag. 50, nota 2	bon-sol-c2-n13-20		chunk			fn-p50-2
+bon-sol-c3	8	apparatus:p56-8	p56-8	crossref	page	supra pag. 55, nota 7	bon-sol-c3		chunk			fn-p55-7
+bon-sol-c4-n1-8	8	apparatus:p56-9	p56-9	scripture	apparatus-explicit	Matth. 25, 21	Matth 25:21	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p56-9	p56-9	scripture	apparatus-explicit	I. Cor. 2, 9	1Cor 2:9	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p56-9	p56-9	crossref	logical	I. Sent. d. 2. dub. 1.	bon-sent-I-d2-dubia		chunk			dub-1
+bon-sol-c4-n1-8	8	apparatus:p57-8	p57-8	scripture	apparatus-explicit	Psalm. 83, 7	Ps 83:7	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-1	p58-1	crossref	page	supra pag. 49	bon-sol-c2-n1-12+bon-sol-c2-n13-20		page-multi			
+bon-sol-c4-n1-8	8	apparatus:p58-2	p58-2	scripture	apparatus-explicit	Luc. 17, 21	Luc 17:21	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-3	p58-3	scripture	apparatus-explicit	Ps. 39, 4	Ps 39:4	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-4	p58-4	scripture	apparatus-explicit	Psalm. 44, 11	Ps 44:11	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-6	p58-6	scripture	apparatus-explicit	Ioan. 5, 24	Ioan 5:24	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-7	p58-7	scripture	apparatus-explicit	Exod. 15, 1	Exod 15:1	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-7	p58-7	scripture	apparatus-explicit	Gen. 15, 20	Gen 15:20	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-8	p58-8	scripture	apparatus-explicit	Isai. 6, 3	Isai 6:3	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p58-9	p58-9	scripture	apparatus-explicit	Psalm. 88, 1	Ps 88:1	A	verse			
+bon-sol-c4-n1-8	8	apparatus:p59-1	p59-1	scripture	apparatus-explicit	Rom. 8, 18	Rom 8:18	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-1	p63-1	scripture	apparatus-explicit	Ps. 84, 10	Ps 84:10	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-1	p63-1	scripture	apparatus-explicit	Sap. 3, 7	Sap 3:7	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-1	p63-1	scripture	apparatus-explicit	Matth. 13, 43	Matth 13:43	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-1	p63-1	scripture	apparatus-explicit	Apoc. 21, 4	Apoc 21:4	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-3	p63-3	crossref	logical	IV. Sent. d. 49. p. II.	IV:d49		distinctio			
+bon-sol-c4-n20-27	8	apparatus:p63-5	p63-5	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-6	p63-6	scripture	anaphor->apparatus-explicit	ibid.	1Cor 15:28	A	verse	yes	I. Cor. 15, 28	
+bon-sol-c4-n20-27	8	apparatus:p63-6	p63-6	scripture	apparatus-explicit	Apoc. 21, 1	Apoc 21:1	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-6	p63-6	scripture	apparatus-explicit	Luc. 20, 36	Luc 20:36	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-6	p63-6	scripture	apparatus-explicit	Matth. 22, 30	Matth 22:30	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p63-7	p63-7	crossref	page	supra pag. 59	bon-sol-c4-n1-8+bon-sol-c4-n9-19		page-multi			
+bon-sol-c4-n20-27	8	apparatus:p63-8	p63-8	scripture	apparatus-explicit	Rom. 7, 24	Rom 7:24	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-3	p64-3	scripture	apparatus-explicit	I. Cor. 15, 44	1Cor 15:44	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-4	p64-4	scripture	apparatus-explicit	Eccli. 50, 10	Eccli 50:10	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-4	p64-4	scripture	apparatus-explicit	Isai. 61, 10	Isai 61:10	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-5	p64-5	scripture	apparatus-explicit	II. Cor. 4, 17	2Cor 4:17	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-8	p64-8	scripture	apparatus-explicit	Ezech. 37, 27	Ezech 37:27	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-8	p64-8	scripture	apparatus-explicit	Lev. 26, 12	Lev 26:12	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-8	p64-8	scripture	apparatus-explicit	II. Cor. 6, 16	2Cor 6:16	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-8	p64-8	scripture	apparatus-explicit	Ps. 102, 5	Ps 102:5	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p64-8	p64-8	scripture	apparatus-explicit	Ps. 41, 6	Ps 41:6	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-2	p65-2	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-3	p65-3	crossref	page	supra pag. 46	bon-sol-c2-n1-12		chunk			
+bon-sol-c4-n20-27	8	apparatus:p65-4	p65-4	crossref	page	supra pag. 46, nota 11	bon-sol-c2-n1-12		chunk			fn-p46-11
+bon-sol-c4-n20-27	8	apparatus:p65-6	p65-6	scripture	apparatus-explicit	Isai. 60, 5	Isai 60:5	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-7	p65-7	scripture	apparatus-explicit	Isai. 33, 17	Isai 33:17	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-8	p65-8	scripture	apparatus-explicit	Psalm. 83, 11	Ps 83:11	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-9	p65-9	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-9	p65-9	scripture	apparatus-explicit	Matth. 2, 13	Matth 2:13	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-10	p65-10	scripture	apparatus-explicit	I. Cor. 15, 27	1Cor 15:27	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-10	p65-10	scripture	apparatus-explicit	II. Reg. 18, 33	2Reg 18:33	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p65-10	p65-10	scripture	apparatus-explicit	Ioan. 19, 25	Ioan 19:25	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-2	p66-2	scripture	apparatus-explicit	Cant. 3, 4	Cant 3:4	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-2	p66-2	scripture	apparatus-explicit	Matth. 11, 28	Matth 11:28	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-2	p66-2	scripture	apparatus-explicit	Eccli. 24, 26	Eccli 24:26	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-3	p66-3	scripture	apparatus-explicit	Cant. 8, 1	Cant 8:1	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-4	p66-4	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-5	p66-5	scripture	apparatus-explicit	Ps. 16, 15	Ps 16:15	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-6	p66-6	scripture	apparatus-explicit	Ioan. 16, 16	Ioan 16:16	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p66-10	p66-10	scripture	anaphor->apparatus-explicit	ibid.	Ioan 16:16	A	verse	yes	Ioan. 16, 16	
+bon-sol-c4-n20-27	8	apparatus:p67-1	p67-1	scripture	apparatus-explicit	Matth. 13, 43	Matth 13:43	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-1	p67-1	scripture	apparatus-explicit	Luc. 20, 36	Luc 20:36	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-1	p67-1	scripture	apparatus-explicit	Matth. 22, 30	Matth 22:30	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-1	p67-1	crossref	page	supra pag. 63	bon-sol-c4-n20-27		chunk			
+bon-sol-c4-n20-27	8	apparatus:p67-1	p67-1	scripture	apparatus-explicit	Ps. 35, 9	Ps 35:9	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-2	p67-2	scripture	apparatus-explicit	Matth. 22, 37	Matth 22:37	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-2	p67-2	scripture	apparatus-explicit	I. Cor. 2, 9	1Cor 2:9	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-3	p67-3	scripture	apparatus-explicit	Ioan. 16, 24	Ioan 16:24	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-4	p67-4	scripture	apparatus-explicit	Rom. 1, 25	Rom 1:25	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-4	p67-4	scripture	apparatus-explicit	Matth. 25, 21	Matth 25:21	A	verse			
+bon-sol-c4-n20-27	8	apparatus:p67-4	p67-4	crossref	page	pag. 236			dangling			
+bon-sol-c4-n9-19	8	apparatus:p59-4	p59-4	scripture	apparatus-explicit	Apoc. 21, 23	Apoc 21:23	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-4	p59-4	scripture	apparatus-explicit	Malach. 4, 2	Malach 4:2	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-4	p59-4	scripture	apparatus-explicit	Sap. 7, 26	Sap 7:26	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-5	p59-5	scripture	apparatus-explicit	Psalm. 86, 3	Ps 86:3	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-5	p59-5	scripture	apparatus-explicit	Baruch 3, 24	Baruch 3:24	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-5	p59-5	scripture	apparatus-explicit	Gen. 32, 28	Gen 32:28	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-6	p59-6	scripture	apparatus-explicit	Isai. 32, 18	Isai 32:18	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-7	p59-7	scripture	apparatus-explicit	Apoc. 19, 9	Apoc 19:9	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-8	p59-8	scripture	apparatus-explicit	Ps. 35, 9	Ps 35:9	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-9	p59-9	scripture	apparatus-explicit	Hebr. 1, 3	Hebr 1:3	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-9	p59-9	scripture	apparatus-explicit	Sap. 7, 26	Sap 7:26	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-9	p59-9	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p59-9	p59-9	scripture	apparatus-explicit	Luc. 12, 37	Luc 12:37	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-1	p60-1	scripture	apparatus-explicit	Isai. 6, 3	Isai 6:3	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-1	p60-1	scripture	apparatus-explicit	Apoc. 7, 9	Apoc 7:9	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-6	p60-6	scripture	apparatus-explicit	Cant. 2, 10	Cant 2:10	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-6	p60-6	scripture	apparatus-explicit	Apoc. 14, 1	Apoc 14:1	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-6	p60-6	scripture	apparatus-explicit	Cant. 3, 4	Cant 3:4	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-7	p60-7	scripture	apparatus-explicit	Iob 1, 2-4	Iob 1:2-4	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-7	p60-7	scripture	apparatus-explicit	Iudith 12, 17	Iudith 12:17	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p60-10	p60-10	scripture	apparatus-explicit	Luc. 15, 16	Luc 15:16	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-1	p61-1	crossref	page	supra pag. 24, nota 5	bon-trip-add4		chunk			fn-p24-5
+bon-sol-c4-n9-19	8	apparatus:p61-1	p61-1	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-1	p61-1	scripture	apparatus-explicit	Ioan. 14, 2	Ioan 14:2	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-1	p61-1	scripture	apparatus-explicit	Matth. 20, 9	Matth 20:9	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-1	p61-1	scripture	apparatus-explicit	I. Ioan. 4, 8	1Ioan 4:8	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-3	p61-3	crossref	page	tom. III. pag. 175, nota 2	bon-sent-III-d7-a1-q2+bon-sent-III-d7-a1-q3		page-multi			
+bon-sol-c4-n9-19	8	apparatus:p61-4	p61-4	scripture	apparatus-explicit	Iob 1, 2	Iob 1:2	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-6	p61-6	scripture	anaphor->apparatus-explicit	ibid.	Iob 1:2	A	verse	yes	Iob 1, 2	
+bon-sol-c4-n9-19	8	apparatus:p61-7	p61-7	scripture	anaphor->apparatus-explicit	loc. cit.	Iob 1:2	A	verse	yes	Iob 1, 2	
+bon-sol-c4-n9-19	8	apparatus:p61-8	p61-8	scripture	apparatus-explicit	Psalm. 83, 7	Ps 83:7	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p61-9	p61-9	scripture	apparatus-explicit	Ps. 67, 26	Ps 67:26	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p62-1	p62-1	scripture	apparatus-explicit	Matth. 15, 27	Matth 15:27	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p62-2	p62-2	scripture	anaphor->apparatus-explicit	ibid.	Matth 15:27	A	verse	yes	Matth. 15, 27	
+bon-sol-c4-n9-19	8	apparatus:p62-4	p62-4	scripture	apparatus-explicit	III. Reg. 10, 1	3Reg 10:1	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p62-5	p62-5	scripture	apparatus-explicit	Matth. 17, 4	Matth 17:4	A	verse			
+bon-sol-c4-n9-19	8	apparatus:p62-6	p62-6	scripture	apparatus-explicit	Gal. 4, 25	Gal 4:25	A	verse			
+bon-sol-prol	8	latin_body	p28-1	scripture	body-ordinal	ad Ephesios tertio	Eph 3:14	B	verse			
+bon-sol-prol	8	latin_body	p28-4	scripture	body-ordinal	Iacobi primo	Iac 1:17	B	verse			
+bon-sol-prol	8	apparatus:p28-1	p28-1	crossref	page	tom. VII. pag. 430, nota 3	bon-luc-c17-v5-10		chunk			fn-p430-3
+bon-sol-prol	8	apparatus:p28-1	p28-1	scripture	apparatus-explicit	Act. 9, 15	Act 9:15	A	verse			
+bon-sol-prol	8	apparatus:p28-5	p28-5	scripture	apparatus-explicit	Ephes. 3, 14-18	Eph 3:14-18	A	verse			
+bon-sol-prol	8	apparatus:p29-1	p29-1	scripture	apparatus-explicit	IV. Reg. 2, 11	4Reg 2:11	A	verse			
+bon-sol-prol	8	apparatus:p29-2	p29-2	scripture	apparatus-explicit	Cant. 3, 1	Cant 3:1	A	verse			
+bon-sol-prol	8	apparatus:p29-3	p29-3	scripture	apparatus-explicit	Exod. 15, 18	Exod 15:18	A	verse			
+bon-sol-prol	8	apparatus:p29-5	p29-5	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
 bon-trip-add1	8	apparatus:p18a-1	p18a-1	crossref	page	supra pag. 3	bon-trip-c1		chunk			
 bon-trip-add2	8	apparatus:p18a-2	p18a-2	crossref	page	supra pag. 11, nota 1	bon-trip-c2		chunk			fn-p11-1
 bon-trip-add2	8	apparatus:p19-2	p19-2	crossref	page	supra pag. 11, nota 7	bon-trip-c2		chunk			fn-p11-7
@@ -50082,7 +50386,7 @@ bon-trip-add3	8	apparatus:p23-4	p23-4	scripture	apparatus-explicit	II. Mach. 12,
 bon-trip-add3	8	apparatus:p23-5	p23-5	scripture	apparatus-explicit	I. Tim. 4, 8	1Tim 4:8	A	verse			
 bon-trip-add4	8	latin_body		crossref	relative-bare	ibid			unresolvable			
 bon-trip-add4	8	apparatus:p24-2	p24-2	scripture	apparatus-explicit	Matth. 28, 20	Matth 28:20	A	verse			
-bon-trip-add4	8	apparatus:p24-2	p24-2	crossref	page	supra pag. 41	tom8:p41		forward			
+bon-trip-add4	8	apparatus:p24-2	p24-2	crossref	page	supra pag. 41	bon-sol-c1-n29-46		chunk			
 bon-trip-add4	8	apparatus:p24-3	p24-3	scripture	apparatus-explicit	I. Cor. 10, 13	1Cor 10:13	A	verse			
 bon-trip-add4	8	apparatus:p24-7	p24-7	scripture	apparatus-explicit	Matth. 17, 4	Matth 17:4	A	verse			
 bon-trip-add4	8	apparatus:p25-1	p25-1	crossref	work	Itinerar.	work:itinerarium		work			
