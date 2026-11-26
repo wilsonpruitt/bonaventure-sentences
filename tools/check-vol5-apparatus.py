@@ -7274,7 +7274,10 @@ KNOWN_TOTALS_VOL8 = {
     53: 13, # sol-c3; n.5 runs over the gutter, n.13 over the page onto p.54. Plate-counted at bon-sol-c3 (2026-11-26).
     54: 9,  # sol-c3; block L opens with p.53 n.13's tail; n.5 runs over the gutter. Plate-counted at bon-sol-c3 (2026-11-26).
     55: 12, # sol-c3; no runover. Plate-counted at bon-sol-c3 (2026-11-26).
-    56: 9,  # nn.1-8 sol-c3 (Cap. III paras 12-14), n.9 sol-c4-n1-8 (Cap. IV para 1). Plate-counted at bon-sol-c3 (2026-11-26).
+    56: 9,  # nn.1-8 sol-c3 (Cap. III paras 12-14), n.9 sol-c4-n1-8 (Cap. IV para 1). Plate-counted at bon-sol-c3; re-counted at bon-sol-c4-n1-8 (2026-11-26).
+    57: 9,  # sol-c4-n1-8; n.5 runs over the gutter. Plate-counted at bon-sol-c4-n1-8 (2026-11-26).
+    58: 10, # sol-c4-n1-8; n.7 runs over the gutter. Plate-counted at bon-sol-c4-n1-8 (2026-11-26).
+    59: 9,  # n.1 sol-c4-n1-8 (para 8), nn.2-9 sol-c4-n9-19 (paras 9-12); n.6 runs over the gutter. Plate-counted at bon-sol-c4-n1-8 (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {
