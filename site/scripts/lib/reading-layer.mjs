@@ -15,6 +15,17 @@ const AUTHOR = "St. Bonaventure";
 // Corpus PLAN Appendix E: "author_note if disputed"): no author is named.
 const DUBIUM_NOTE =
   "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem dubium).";
+// Chunk-level verdicts (Vol VIII rulings 14, 19): an additamentum printed
+// after a genuine work carries the editors' judgement on itself; the
+// export names no author for it and says why.
+function chunkAuthorNote(book, q) {
+  const work = book.titleLa || book.title;
+  if (q.attribution === "spurium")
+    return `Printed by the Quaracchi editors after ${work} as an additamentum, judged spurious.`;
+  if (q.attribution === "compilatio")
+    return `Printed by the Quaracchi editors after ${work} as an additamentum, compiled by a later hand from Bonaventure's works.`;
+  return null;
+}
 const LICENSE_SOURCE = "Public Domain Mark 1.0";
 const LICENSE_TRANSLATION = "CC BY-NC 4.0";
 const LICENSE_APPARATUS = "CC BY-NC 4.0";
@@ -65,8 +76,11 @@ export function buildRecord({ book, dist, q }) {
     collection: book.title,
     title: q.title,
     title_alt: [q.titleLa, q.titleEn].filter(Boolean),
-    author: book.attribution === "dubium" ? null : AUTHOR,
+    author: book.attribution === "dubium" || chunkAuthorNote(book, q) ? null : AUTHOR,
     ...(book.attribution === "dubium" ? { author_note: DUBIUM_NOTE, attribution: "dubium" } : {}),
+    ...(book.attribution !== "dubium" && chunkAuthorNote(book, q)
+      ? { author_note: chunkAuthorNote(book, q), attribution: q.attribution }
+      : {}),
     languages: ["en", "la"],
     source_edition: {
       title: SOURCE_EDITION_TITLE,

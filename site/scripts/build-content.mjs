@@ -1415,7 +1415,9 @@ const WORKS = {
     tome: 8,
     title: "De triplici via",
     initial: "E",
-    divisionLabel: "Capitula",
+    // Vol VIII ruling 21a: the division list holds the three capitula and
+    // the four additamenta printed after them.
+    divisionLabel: "Capitula and Additamenta",
     divisions: {
       // `Capitulum I.` (centred small capitals, full measure, ~0.45 of p. 3,
       // under the Prologus) and its italic subtitle read in place at
@@ -1657,6 +1659,9 @@ for (const { file, dir } of latinFiles) {
     capitulum: meta.capitulum ? parseInt(meta.capitulum) : undefined,
     section: meta.section ? parseInt(meta.section) : undefined,
     additamentum: meta.additamentum ? parseInt(meta.additamentum) : undefined,
+    // A chunk with no printed subtitle whose title_la / title_en are its
+    // incipit (Vol VIII ruling 21b): the listing shows it as an incipit.
+    titleIsIncipit: meta.title_is_incipit === true || meta.title_is_incipit === "true",
     attribution: (() => {
       if (!meta.attribution) return undefined;
       // The Tome VII Appendix chunks restate their WORK's verdict in their own
@@ -1732,6 +1737,7 @@ for (const { file, dir } of latinFiles) {
     // Chunk-level additamentum number and editors' verdict (Vol VIII ruling 14).
     ...(chunkMeta.additamentum ? { additamentum: chunkMeta.additamentum } : {}),
     ...(chunkMeta.attribution ? { attribution: chunkMeta.attribution } : {}),
+    ...(chunkMeta.titleIsIncipit ? { titleIsIncipit: true } : {}),
     // Sort-only, stripped before output.
     isFront: isSentencesFront(chunkMeta),
     firstPage: chunkMeta.firstPage,

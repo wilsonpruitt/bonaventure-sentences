@@ -91,7 +91,11 @@ sees are the \`tr-\` entries in \`apparatus.notes\`.
 \`index/works.tsv\` in the repository lists every work with its attribution; the
 two works of the Appendix to Tome VII (\`bon-thren-…\`, \`bon-orat\`) are printed
 by the editors as at the least doubtful (*saltem dubium*) and carry
-\`author: null\` with an \`author_note\` in this export.
+\`author: null\` with an \`author_note\` in this export. \`works.tsv\` is per
+work; a verdict on one piece inside a work (an additamentum the editors print
+after it, judged spurious or a later compilation) is on the chunk: its record
+carries \`attribution\` (\`spurium\` / \`compilatio\`), \`author: null\` and an
+\`author_note\`.
 
 ## License
 

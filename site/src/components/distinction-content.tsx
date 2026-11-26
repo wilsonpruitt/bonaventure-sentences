@@ -166,6 +166,9 @@ export function DistinctionContent({
             {section.questions.map((q) => {
               const eyebrow = cardEyebrow(q);
               const title = cardTitle(q);
+              // An incipit standing in for a missing title (Vol VIII ruling
+              // 21b) is shown as one: "*Nota, quod…* (incipit)".
+              const incipit = q.titleIsIncipit && title === q.titleEn;
               return (
                 <li key={q.id}>
                   <Link
@@ -176,7 +179,15 @@ export function DistinctionContent({
                       {eyebrow && (
                         <span className="question-card-eyebrow">{eyebrow}</span>
                       )}
-                      <span className="question-card-title">{title}</span>
+                      <span className="question-card-title">
+                        {incipit ? (
+                          <>
+                            <em>{title.replace(/[.…]+$/, "")}…</em> (incipit)
+                          </>
+                        ) : (
+                          title
+                        )}
+                      </span>
                     </div>
                     {q.hasTranslation && (
                       <span className="translated-dot" aria-label="translated" />

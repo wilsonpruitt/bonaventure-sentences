@@ -9,6 +9,7 @@ attribution: "compilatio"
 paragraphs: "16-33"
 title_la: "Septem sunt gradus proficiendi in amorem Dei"
 title_en: "Seven are the steps of advancing into the love of God"
+title_is_incipit: true
 printed_pages: [23, 24, 25, 26, 27]
 pdf_pages: [153, 154, 155, 156, 157]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 23–27"
@@ -313,3 +314,5 @@ virtue he conserves all things in *being.* For all things would tend to nothing 
 **Opusculum I complete:** `bon-trip-c1`–`c3` + `add1`–`add4`. Next per ruling 17: the work-close gate. Nothing past Opusc. I is approved.
 
 - **2026-11-26 — Vol VIII ruling 41 applied.** Exemplar / formal *ratio* → "account(s)" at 13 sites: ¶ 27 *per suas rationes*, *ista ratio aequalis*, *immutabilis ratio*, *omni ratione rerum*, *Ratio rei*, *per ipsas rationes rerum*, *percipit ipsas rationes*, *omnium rationum viventium*, *sunt rationes*, *illa ratio … Deus*; ¶ 30 *rationem infallibilem*, *ratio omnium rerum*, *rationes aeternas*. Each checked against the Latin. Unchanged: ¶ 17 *ratione diligendi* "the reason for loving", ¶ 18 *haec est ratio* "this is the reason", ¶ 31 *ratione materiae* "by reason of matter", ¶ 33 *rationis rectificativa*, and every faculty *ratio*.
+
+- **2026-11-26 — Vol VIII ruling 21b applied.** Frontmatter `title_is_incipit: true`: the title fields are the incipit (no printed subtitle), and the work listing shows them as "*…* (incipit)".

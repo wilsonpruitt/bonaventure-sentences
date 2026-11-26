@@ -41,3 +41,20 @@ export function ChunkAttributionStatus({ question, style }: { question: Question
 export function chunkAttributionTag(question: Question): string | null {
   return question.attribution ? CHUNK_STATUS[question.attribution].tag : null;
 }
+
+/** JSON-LD `disambiguatingDescription` for a chunk with a chunk-level verdict
+ *  (Vol VIII ruling 19): such a chunk names no `author`. */
+export function chunkAttributionDescription(book: Book, question: Question): string | null {
+  if (question.attribution === "spurium")
+    return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum, judged spurious.`;
+  if (question.attribution === "compilatio")
+    return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum, compiled by a later hand from Bonaventure’s works.`;
+  return null;
+}
+
+/** The parenthesis Cite this gives a chunk with a chunk-level verdict. */
+export function chunkAttributionCite(question: Question): string | null {
+  if (question.attribution === "spurium") return "judged spurious by the editors";
+  if (question.attribution === "compilatio") return "compiled by a later hand from Bonaventure’s works, per the editors";
+  return null;
+}

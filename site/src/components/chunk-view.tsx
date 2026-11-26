@@ -1,5 +1,10 @@
 import Link from "next/link";
-import { AttributionStatus, ChunkAttributionStatus } from "@/components/attribution-status";
+import {
+  AttributionStatus,
+  ChunkAttributionStatus,
+  chunkAttributionCite,
+  chunkAttributionDescription,
+} from "@/components/attribution-status";
 import { loadAllContent, tomeSequence, chunkHref, pageSpan, type ReadingStop } from "@/lib/content";
 import { collectHeadings, headingIds, plainHeading } from "@/lib/headings";
 import progress from "@/data/progress.json";
@@ -50,6 +55,9 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
   // A work that is one chunk is its own unit: the citation names no unit.
   const oneChunk = book.distinctions.flatMap((d) => d.questions).length === 1;
   const vol = (progress.volumes as { n: number; tome: string; year: number }[]).find((v) => v.n === tomeN);
+  // Chunk-level verdict (Vol VIII ruling 19): no author, and say why.
+  const chunkDescription = chunkAttributionDescription(book, question);
+  const chunkCite = chunkAttributionCite(question);
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
@@ -61,7 +69,9 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
           disambiguatingDescription:
             "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem dubium).",
         }
-      : { author: { "@type": "Person", name: "St. Bonaventure" } }),
+      : chunkDescription
+        ? { disambiguatingDescription: chunkDescription }
+        : { author: { "@type": "Person", name: "St. Bonaventure" } }),
     translator: { "@type": "Organization", name: "Wroot Press" },
     publisher: {
       "@type": "Organization",
@@ -147,6 +157,10 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
             <>
               <em>{book.titleLa}</em> (at the least doubtful, <em>saltem dubium</em>)
               {oneChunk ? "" : `, ${question.title.replace(/\.$/, "")}`}, in S. Bonaventurae{" "}
+            </>
+          ) : chunkCite ? (
+            <>
+              <em>{book.titleLa}</em>, {question.title.replace(/\.$/, "")} ({chunkCite}), in S. Bonaventurae{" "}
             </>
           ) : (
             <>

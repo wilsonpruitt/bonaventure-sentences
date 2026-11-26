@@ -37,6 +37,9 @@ export interface Question {
    *  compilation from passages of Bonaventure's own works. Distinct from the
    *  work-level `Book.attribution` ("dubium"). */
   attribution?: ChunkAttribution;
+  /** The chunk has no printed subtitle and its titles are its incipit
+   *  (frontmatter `title_is_incipit: true`, Vol VIII ruling 21b). */
+  titleIsIncipit?: boolean;
 }
 
 export type ChunkAttribution = "spurium" | "compilatio";
