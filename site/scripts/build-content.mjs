@@ -1422,6 +1422,11 @@ const WORKS = {
       // bon-trip-c1: both UNANCHORED (p. 3's n. 1 is anchored on the
       // `PROLOGUS` heading above; nn. 2-6 anchor in the body).
       1: "Capitulum I: De meditatione, qua anima purgatur, illuminatur et perficitur",
+      // `Capitulum II.` (centred small capitals, full measure, head of p. 8
+      // under the running head) and its italic subtitle read in place at
+      // bon-trip-c2, word for word: both UNANCHORED (p. 8's n. 1 anchors in
+      // the body at *legendo et*¹). Editors' wording, per p. 3 n. 1.
+      2: "Capitulum II: De oratione, qua deploratur miseria, imploratur misericordia, exhibetur latria",
     },
   },
 };
