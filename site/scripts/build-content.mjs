@@ -1497,6 +1497,13 @@ const WORKS = {
       // without a space; printed here as two words. Shared by the three
       // Cap. I chunks (c1-n1-9, c1-n10-28, c1-n29-46).
       1: "Capitulum I: Quomodo anima per mentale exercitium debeat radium contemplationis reflectere ad interiora sua, ut videat, qualiter sit formata per naturam, deformata per culpam et reformata per gratiam",
+      // `Capitulum II.` (centred small capitals, full measure, ~0.47 of p. 44
+      // under Cap. I's close) and its three-line italic subtitle read in place
+      // at bon-sol-c2-n1-12, word for word: both UNANCHORED (p. 44 nn. 6-7
+      // anchor in the body at ¶ 1's *diligas* and *Augustinus*). The plate
+      // prints *debet*, where Cap. I's title has *debeat*. Shared by the two
+      // Cap. II chunks (c2-n1-12, c2-n13-20).
+      2: "Capitulum II: Quomodo anima per mentale exercitium debet radium contemplationis convertere ad exteriora, ut cognoscat, quam instabilis sit mundana opulentia, quam mutabilis mundana excellentia, et quam miserabilis mundana magnificentia",
     },
   },
 };
