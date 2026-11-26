@@ -1427,6 +1427,13 @@ const WORKS = {
       // bon-trip-c2, word for word: both UNANCHORED (p. 8's n. 1 anchors in
       // the body at *legendo et*¹). Editors' wording, per p. 3 n. 1.
       2: "Capitulum II: De oratione, qua deploratur miseria, imploratur misericordia, exhibetur latria",
+      // `Capitulum III.` (centred small capitals, full measure, ~0.41 of p. 11
+      // under Cap. II's ¶ 12) and its italic subtitle read in place at
+      // bon-trip-c3, word for word: both UNANCHORED, as are the in-column
+      // `§ 1.` / *Praeambulum.* below them (p. 11's n. 8 anchors in the body
+      // at *Exodi*⁸). Editors' wording, per p. 3 n. 1. The work ends in this
+      // capitulum, on p. 18 above `ADDITAMENTUM I.`
+      3: "Capitulum III: De contemplatione, qua pervenitur ad veram sapientiam",
     },
   },
 };
