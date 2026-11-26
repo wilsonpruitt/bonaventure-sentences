@@ -1,6 +1,8 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-11-26, **OPUSC. I *DE TRIPLICI VIA* CLOSED — rulings 18–45 applied; next = the *Soliloquium* mini-pilot + its own burn ask**)
+> # ⛔⛔⛔ START HERE (2026-11-26, **OPUSC. II *SOLILOQUIUM* COMPLETE + GATED — docket 57–75 awaits Wilson** (`manual-review/vol8-soliloquium-workclose-gate.md`); rulings 46–56 in vol8-pilot-setup; 10 chunks `bon-sol-*` pp. 28–67, 373 apparatus, zero `[?]`, gate `07605f7`; local only. Then: apply the rulings (one agent), then the *Lignum vitae* (Opusc. III, p. 68–) mini-pilot + its own burn ask. Owed before first Vol VIII deploy: ruling 20 (+ soliloquium) and docket 68 (unanchored-note display).)
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-11-26, **OPUSC. I *DE TRIPLICI VIA* CLOSED — rulings 18–45 applied; next = the *Soliloquium* mini-pilot + its own burn ask**)
 >
 > ✅ **Tome VIII is on disk and tabled: `manual-review/vol8-pilot-setup.md` is the sheet (READ IT FIRST).** Source `doctorisseraphic08bona` (898-pp PDF + text layer in `raw/`, gitignored). **31 works**: Classis I *Opuscula mystica* I–X (pp. 3–229), Classis II *ad Ordinem spectantia* XI–XXIV (pp. 233–579), an Appendix of seven *dubia* (pp. 583–678); ≈ 633K words on the text layer, about one-sixth more than Vol VII. Back matter: Index alphabeticus 679–750, Index generalis 751–757, Corrigenda p. 758 (≈ 36 body entries, table owed at the first mini-pilot).
 >
