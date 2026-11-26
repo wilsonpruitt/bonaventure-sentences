@@ -126,7 +126,7 @@ In praedicta tamen exercitatione a quolibet praemissorum inchoari potest nostra 
 
 It is to be known, therefore, that there is a threefold mode of exercising oneself about this threefold way, namely by reading and meditating[^p3-6], by praying, and by contemplating.
 
-### Chapter I. *On meditation, by which the soul is purged, illumined and perfected.*
+### Chapter I.[^tr-headings] *On meditation, by which the soul is purged, illumined and perfected.*
 
 2. Now first it is fitting to look into the form of *meditation.* It is to be known, therefore, that there are three things within us, according to the use of which we are exercised in this threefold way, namely *the goad of conscience, the ray of intelligence* and *the little flame of wisdom.* If therefore thou wilt be *purged,* turn thyself to the goad of conscience; if *illumined,* to the ray of intelligence; if *perfected,* to the little flame of wisdom, according to the counsel of blessed Dionysius
 <!-- page 4 -->
@@ -134,7 +134,7 @@ to Timothy[^p4-1], where he exhorts him, saying: « Turn thyself to the ray » e
 
 #### § 1. On the purgative way and its threefold exercise.
 
-3. On the *goad* of *conscience,* then, a man ought to exercise himself in this mode: namely that first he *exasperate* it[^p4-2], second *whet* it, third *direct* it. For it is to be exasperated by *the recollection of sin,* to be whetted by *circumspection of oneself,* to be rectified by *the consideration of the good.*
+3. On the *goad* of *conscience,* then, a man ought to exercise himself in this mode: namely that first he *exasperate* it[^p4-2][^tr-exasperare], second *whet* it, third *direct* it. For it is to be exasperated by *the recollection of sin,* to be whetted by *circumspection of oneself,* to be rectified by *the consideration of the good.*
 
 4. The *recollection* of *sin* ought to be after this mode: that the mind accuse itself[^p4-3] of manifold *negligence, concupiscence* and *wickedness.* Almost all our sins and evils, whether contracted or done, can be reduced to these three.
 
@@ -206,7 +206,7 @@ Yet in the aforesaid exercise our meditation can begin from any one of the thing
 
 ## Apparatus
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts its footnote numbering on each printed page; the labels here are qualified by the printed page so that the sequences do not collide. **Every note on pp. 3–7 is this chunk's: the Prologus and Capitulum I fill all five leaves, nothing is inherited from an earlier chunk and nothing is forwarded to `bon-trip-c2`, whose Capitulum II opens at the head of p. 8.** p. 3 n. 1 is anchored on the `PROLOGUS` heading. **p. 3 n. 6 runs over the page:** its text breaks at the foot of p. 3's right footer block (*…cum desint in pluribus codd., qui*) and continues, unnumbered, for fourteen lines at the head of p. 4's left footer block (*legunt contemplando. Error ille…*), above p. 4 n. 1; it is counted on p. 3 and rendered joined here.
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts its footnote numbering on each printed page; the labels here are qualified by the printed page so that the sequences do not collide. **Every note on pp. 3–7 is this chunk's: the Prologus and Capitulum I fill all five leaves, nothing is inherited from an earlier chunk and nothing is forwarded to `bon-trip-c2`, whose Capitulum II opens at the head of p. 8.** p. 3 n. 1 is anchored on the `PROLOGUS` heading. **p. 3 n. 6 runs over the page:** its text breaks at the foot of p. 3's right footer block (*…cum desint in pluribus codd., qui*) and continues, unnumbered, for fourteen lines at the head of p. 4's left footer block (*legunt contemplando. Error ille…*), above p. 4 n. 1; it is counted on p. 3 and rendered joined here. `[^tr-…]` are translator's notes, following Quaracchi's entries.
 
 [^p3-1]: **La.** De *titulo* huius opusculi et de prologo illo *Evigilans vero animam meam,* qui certissime spurius est, cum nec in primis editionibus nec in codicibus, exceptis tribus valde recentibus, inveniatur, vide quae diximus in Prolegomenis ad hunc tomum c. I. a. I. Ipsum illegitimum prologum post hoc opusculum exhibemus in additamento I. — Inscriptiones capitulorum et paragraphorum in plerisque codd. desunt, in aliis inter se non conveniunt; unde a nobis aliae aptiores textui additae sunt.
 
@@ -392,6 +392,10 @@ Yet in the aforesaid exercise our meditation can begin from any one of the thing
 
      **En.** Codices I M P have *which.* Next, for *refuses* E M N P U V have *shrinks from,* and for *to be understood* the Vatican edition with some codices *to be walked.*
 
+[^tr-headings]: **En.** Translator's note: The chapter and section titles of this work are the Quaracchi editors' (p. 3 n. 1), not the author's; they are given as printed.
+
+[^tr-exasperare]: **En.** Translator's note: *exasperare* is rendered "exasperate", keeping the Latin root at all five sites in this work; its object is always the goad, and the image is of roughening its point, as the goad is then whetted (*exacuere*) and straightened (*rectificare*), not the modern sense of irritating a person.
+
 ---
 
 ## Notes
@@ -440,3 +444,5 @@ Yet in the aforesaid exercise our meditation can begin from any one of the thing
 **HAND-OFF to `bon-trip-c2`: NOTHING.** p. 7's register is wholly this chunk's; Capitulum II opens at the head of p. 8 with its own register starting at n. 1. c2 inherits no note and no runover. For c2: its ¶ 1 has the *legendo et meditando* reading p. 3 n. 6 discusses (*infra c. 2. n. 1.*), and *latria* (ruled "latria") is in its title.
 
 **FOR WILSON — nothing needs a ruling now.** Two register strains (*affectio / affectus*; *exasperare*) are recorded above for the work-close gate.
+
+- **2026-11-26 — Vol VIII rulings 18 and 32 applied.** Ruling 18: translator's note `tr-headings` added, its marker on the English `### Chapter I.` heading (the editors' titles, p. 3 n. 1). Ruling 32: "exasperate" ratified; translator's note `tr-exasperare` added, its marker at ¶ 3's first English *exasperate* (the goad image in one clause). Two translator's notes, not counted in the forty-six; no Latin, English body word or Quaracchi entry changed.
