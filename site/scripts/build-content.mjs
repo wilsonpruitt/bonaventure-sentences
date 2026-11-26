@@ -1443,6 +1443,11 @@ const WORKS = {
       // the spurious prologue *Evigilans vero animam meam…* (p. 3 n. 1,
       // *certissime spurius*).
       4: "Additamentum I: Prologus",
+      // `ADDITAMENTUM II.` (centred, full measure, ~0.54 of p. 18 under the
+      // prologue) read in place at bon-trip-add2: UNANCHORED and with NO
+      // subtitle; p. 18 *Notae ad additamenta* n. 2 (*Hoc additamentum certo
+      // spurium habetur…*) anchors in the body at ¶ 1's *Nota*².
+      5: "Additamentum II",
     },
   },
 };
