@@ -65,7 +65,7 @@ Vol VIII ruling 2 makes this the first-work pilot. Facts are labelled **PLATE** 
   the work, ≈ 75 for the additamenta**. This is a band, not a gate.
 - **Corrigenda (PLATE p. 758, full size): ONE row in pp. 3–27.** It is **p. 24 n. 2** (Additamentum IV): *Locum
   Bernardi postea invenimus Serm. 22. de Diversis, n. 5. et Serm. 20. in Cant. n. 3: Amicus dulcis, consiliarius
-  prudens, adiutor fortis; cfr. Scala Claustralium (inter opera Bernardi), c. 13.-15. Vide supra pag. 41 in nota
+  prudens, adiutor fortis; cfr. Scala Claustralium (inter opera Bernardi), c. 13. n. 15. [CORRECTED 2026-11-26 at `bon-trip-add4`, read at 5×; first transcribed here as "c. 13.-15."] Vide supra pag. 41 in nota
   lineam 4.* Applied at build, recorded in `## Notes` (Vol VII rulings 8–9). **pp. 3–18, the work proper, have
   none.**
 
