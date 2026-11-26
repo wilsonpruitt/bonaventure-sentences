@@ -7251,7 +7251,12 @@ KNOWN_TOTALS_VOL8 = {
     30: 9,  # sol-c1-n1-9; n.4 runs over the gutter, carries the Corrigenda row (c. 5. n. 14). Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
     31: 13, # sol-c1-n1-9; n.10 carries the Corrigenda row (n. 42. notam 2.). Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
     32: 9,  # sol-c1-n1-9; n.6 runs over the gutter. Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
-    33: 8,  # n.1 sol-c1-n1-9 (Cap. I para 9), nn.2-8 sol-c1-n10-28 (paras 10-13). Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
+    33: 8,  # n.1 sol-c1-n1-9 (Cap. I para 9), nn.2-8 sol-c1-n10-28 (paras 10-13). Plate-counted at bon-sol-c1-n1-9, re-counted at bon-sol-c1-n10-28 (2026-11-26).
+    34: 11, # sol-c1-n10-28; n.7 runs over the gutter. Plate-counted at bon-sol-c1-n10-28 (2026-11-26).
+    35: 13, # sol-c1-n10-28. Plate-counted at bon-sol-c1-n10-28 (2026-11-26).
+    36: 8,  # sol-c1-n10-28; n.4 runs over the gutter. Plate-counted at bon-sol-c1-n10-28 (2026-11-26).
+    37: 10, # sol-c1-n10-28; n.6 runs over the gutter. Plate-counted at bon-sol-c1-n10-28 (2026-11-26).
+    38: 9,  # nn.1-8 sol-c1-n10-28 (paras 25-28), n.9 sol-c1-n29-46 (para 29); n.6 runs over the gutter, carries the Corrigenda row (infra n. 39.). Plate-counted at bon-sol-c1-n10-28 (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {
