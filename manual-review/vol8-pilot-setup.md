@@ -255,3 +255,30 @@ Numbered from 1 for Vol VIII. Each adopts the recommendation of the same-numbere
 15. **English title:** "On the Threefold Way", subtitle "The Fire of Love" (*alias Incendium amoris*).
 16. **`OPUSCULUM N.` display headings stay "Opusculum N." in the English** (Wilson, 2026-11-26: "Keep opusculum"). They are a fixed citation label, like the Latin *Collatio* / *Quaestio* headings. This binds all 31 works, the Appendix's restarted numbering included. `bon-trip-c1` corrected from "Little Work I."
 17. **Burn approved for the rest of Opusc. I** (Wilson, 2026-11-26: "yes"): `bon-trip-c2`, `c3`, `add1`–`add4` + the work-close gate, ≈ 2.4M tokens, one Opus agent per chunk, sequential. Nothing past Opusc. I is approved; the *Soliloquium* needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 18–45 — the Opusc. I work-close docket (Wilson, 2026-11-26: "Approve all")
+
+Every item of `manual-review/vol8-triplici-via-workclose-gate.md` § THE DOCKET is ruled **as that sheet's ⭐ recommendation**; the ruling numbers are the docket numbers. In short:
+
+18. Add a `tr-headings` translator's note in `bon-trip-c1`, marker on the English `### Chapter I.` heading (the titles are the editors', p. 3 n. 1).
+19. Chunk-level attribution reaches JSON-LD, Cite this and the export (spurium / compilatio wording per the gate); `works.tsv` unchanged + one README sentence. **Before the first Vol VIII deploy.**
+20. `VOL8_WORKS` + the Classis I heading on `/tome/8` and `/progress`: **at the first deploy boundary (after Opusc. III), not now.**
+21. (a) division list "Capitula and Additamenta"; (b) incipit titles kept, shown "*…* (incipit)" via frontmatter `title_is_incipit: true`; (c) "Additamentum N." stays Latin in English for every work that has them (ruling 16 extended).
+22. vol8 ledger wiring ratified; `VOLUME_COMPLETE[7]` → `True` at the next ledger run, after the Vol VI-style before/after byte comparison.
+23. *Incendium amoris* / *de Triplici via* `c. N [n. M]` → `bon-trip-cN` resolver row **queued as J-13** in the Vol VII ruling-76 tool job (not run).
+24. `manual-review/vol8-runover-ledger.tsv` created with the gate's seven lines; vol8 added to `check-vol5-census.py`.
+25. `KNOWN_TOTALS_VOL8` in `check-vol5-apparatus.py`, p. 18's second register accepted; the 15 pages the gate did not count are counted on the plate **before the plates are deleted** (ruling 44).
+26. `p<page>a-<n>` ratified as the corpus id form for a page's second register; `polish-style-scan.py` label regex widened to `p\d+a?-\d+`.
+27. The work's own terms (goad of conscience, ray of intelligence, little flame of wisdom, latria, synderesis, slumber of peace, deploring / imploring / showing, dilection) are the Opusc. I rows and **bind later Classis I works**.
+28. The ratified corpus rules recorded as checked; no edit.
+29. *complacentia* → "complacency". 30. Rom. 8:35/39 "charity" (Vol VII ruling 52). 31. *affectio* / *affectus* → "affection" (reopen only where a text contrasts them).
+32. "exasperate" kept; one `tr-exasperare` note in c1 explaining the goad image (roughening / whetting).
+33. Cant. 5:16 "wholly desirable". 34. *dulcor / dulcedo / suavitas* → "sweetness" (reopen where contrasted). 35. *excedentia* → "going-beyond" (new row). 36. John 8:12 "the light of life" (Ps. 35:10 test; Vol VI's three "lumen of life" sites stay as built). 37. *intellectus* → "intellect" scoped to the named faculty in the Itinerarium's ladder of powers.
+38. add3 ¶ 3 *per excessum* (Dionysian naming by eminence) → **"by way of excess"**; *amor excessivus* "transporting love" stands.
+39. *virtus* → "virtue" throughout add4 as built, scoped by `tr-virtus` (against Vol VII ruling 47, by the *pietas* reasoning); c3 ¶ 6 "Lord of hosts" stands.
+40. *delectatio* → "delight". 
+41. Exemplar / formal *ratio* → **"account(s)"** at the ≈ 14 sites the gate lists (add3 ¶¶ 2, 10; add4 ¶¶ 27–30); faculty and causal *ratio* and *ratione materiae* unchanged.
+42. *otium* → "idleness".
+43. Records stand as the gate states them; a Vol I plate check of `bon-sent-I-d34-a1-q1`'s `printed_pages` (skips 589) is queued, outside Vol VIII.
+44. **Plate deletion approved:** `raw/vision/vol8/p-003…p-027.png` and `/tmp/colcrop/vol8-p0*.png`, after ruling 25's plate counts are done; pp. 1, 2, 28, 68, 69, 229–233, 579–583, 678, 679, 758 kept.
+45. Opusc. I closes on the record once 18–44 are applied. No deploy now (ruling 11). The *Soliloquium* needs its own mini-pilot and its own "which model, and go?".
