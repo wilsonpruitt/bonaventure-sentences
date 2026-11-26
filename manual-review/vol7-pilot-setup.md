@@ -944,6 +944,15 @@ Notes records in 19 chunks; no line in any `## Latin` body or `**La.**` half cha
   T-d (p. 360 n. 3); J-9 + T-a (12 sites; anaphora unresolved 391 today); J-11 + T-f (count only). Same discipline as
   ruling 76: report → fix → report; `tools/build-citations.py` only, then `build-citations.py` → `build-index-json.py`;
   no chunk file. Baseline: QA 213, anaphora unresolved 391.
+- **J-13 ADDED to the ONE tool job, QUEUED, NOT RUN (2026-11-26, Vol VIII ruling 23).** A resolver row mapping
+  *Incendium amoris* / *de Triplici via* `c. N [n. M]` → `bon-trip-cN` (the ¶ via the chunk's `paragraphs:` field).
+  Inbound sites today: `bon-sent-I-d2-dubia` (*Incendium amoris, c. N*), `bon-luc-c7-v36-50` and `bon-luc-c16-v1-8`
+  (both *c. 2*); the editors' own Tome VIII form will be *cap. N. n. M*. The ledger has 0 records naming the work.
+  Not a precondition of the Opusc. I close. Same discipline as ruling 76; `tools/build-citations.py` only.
+  **Also queued (Vol VIII ruling 43c), outside Vol VIII:** a Vol I plate check of p. 589 for
+  `vol1/bon-sent-I-d34-a1-q1.md`, whose `printed_pages: [588, 590, 591]` skips 589, so Tome VIII p. 17 n. 9's
+  *cfr. tom. I. pag. 589, nota 2* resolves `dangling`. ⚠ Since VOLUME_COMPLETE[7] → True (ruling 22, `d42cc5a`) the
+  J-2 / T-c site p. 320 n. 3 (Buffon's *pag. 860*) reads `dangling` (QA 215), no longer `forward`.
 
 **The front is `bon-luc-c15-v1-7`** (manifest stage 5, `21637e0`, pp. 381–472): it opens at Cap. XV ¶ 1 on p. 381, and
 p. 381 nn. 12–13 and the t4 *Impietas Iudaeorum…* are its. Under ruling 86 its first divine `tr-pietas` names the
