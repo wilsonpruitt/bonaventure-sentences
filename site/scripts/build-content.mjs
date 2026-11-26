@@ -1448,6 +1448,12 @@ const WORKS = {
       // subtitle; p. 18 *Notae ad additamenta* n. 2 (*Hoc additamentum certo
       // spurium habetur…*) anchors in the body at ¶ 1's *Nota*².
       5: "Additamentum II",
+      // `ADDITAMENTUM III.` (centred, full measure, ~0.57 of p. 19 under
+      // Additamentum II's close; UNANCHORED) and its italic subtitle read in
+      // place at bon-trip-add3, word for word: the subtitle carries p. 19
+      // n. 13 (*…ex variis locis operum S. Bonaventurae sumtum est, modo
+      // contractum, modo adauctum*), which runs over onto p. 20.
+      6: "Additamentum III: De speculatione Dei per vestigia eius in universo",
     },
   },
 };
