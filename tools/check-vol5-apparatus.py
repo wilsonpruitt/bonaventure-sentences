@@ -7267,7 +7267,10 @@ KNOWN_TOTALS_VOL8 = {
     46: 12, # sol-c2-n1-12; n.9 runs over the gutter. Plate-counted at bon-sol-c2-n1-12 (2026-11-26).
     47: 12, # sol-c2-n1-12. Plate-counted at bon-sol-c2-n1-12 (2026-11-26).
     48: 12, # sol-c2-n1-12. Plate-counted at bon-sol-c2-n1-12 (2026-11-26).
-    49: 10, # nn.1-6 sol-c2-n1-12 (paras 11-12), nn.7-10 sol-c2-n13-20 (para 13); n.8 runs over the gutter, n.10 over the page onto p.50. Plate-counted at bon-sol-c2-n1-12 (2026-11-26).
+    49: 10, # nn.1-6 sol-c2-n1-12 (paras 11-12), nn.7-10 sol-c2-n13-20 (para 13); n.8 runs over the gutter, n.10 over the page onto p.50. Plate-counted at bon-sol-c2-n1-12 ; re-counted at bon-sol-c2-n13-20 (2026-11-26).
+    50: 5,  # sol-c2-n13-20; block L opens with p.49 n.10's tail; n.4 runs over the gutter, carries the Corrigenda row (Serm. 32.). Plate-counted at bon-sol-c2-n13-20 (2026-11-26).
+    51: 12, # sol-c2-n13-20. Plate-counted at bon-sol-c2-n13-20 (2026-11-26).
+    52: 9,  # nn.1-2 sol-c2-n13-20 (paras 19-20), nn.3-9 sol-c3 (Cap. III paras 1-3). Plate-counted at bon-sol-c2-n13-20 (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {
