@@ -7211,10 +7211,47 @@ KNOWN_TOTALS_VOL7 = {
              # Blocks L 1-3 (n.3 over the gutter) / R 4-5; anchors L 1-2 / R 3-5. Gutter ~1140.
 }
 
+# Vol VIII (Tome VIII). Opusc. I, De triplici via (pp. 3-27; Vol VIII ruling 25).
+# Ten pages were plate-counted at the work-close gate, the other fifteen
+# (3, 4, 6, 7, 8, 9, 10, 12, 14, 15, 16, 21, 22, 25, 27) on the 300 dpi plates
+# when ruling 25 was applied; all 25 agree with the built files.
+# ⚠ p. 18 carries TWO registers: the work's (nn. 1-2, ids `p18-N`) and,
+# under *Notae ad additamenta*, the additamenta register (nn. 1-4, ids
+# `p18a-N`, Vol VIII ruling 26). The second is keyed "18a".
+KNOWN_TOTALS_VOL8 = {
+    3: 6,  # c1; n.6 runs over gutter and page (tail at head of p.4 L). Plate-counted at the ruling 25 (2026-11-26).
+    4: 10, # c1; block L opens with p.3 n.6's tail. Plate-counted at the ruling 25 (2026-11-26).
+    5: 12, # c1. Plate-counted at the gate (2026-11-26).
+    6: 10, # c1. Plate-counted at the ruling 25 (2026-11-26).
+    7: 8,  # c1. Plate-counted at the ruling 25 (2026-11-26).
+    8: 11, # c2. Plate-counted at the ruling 25 (2026-11-26).
+    9: 12, # c2. Plate-counted at the ruling 25 (2026-11-26).
+    10: 15, # c2. Plate-counted at the ruling 25 (2026-11-26).
+    11: 8,  # nn.1-7 c2, n.8 c3. Plate-counted at the gate (2026-11-26).
+    12: 14, # c3. Plate-counted at the ruling 25 (2026-11-26).
+    13: 13, # c3. Plate-counted at the gate (2026-11-26).
+    14: 12, # c3. Plate-counted at the ruling 25 (2026-11-26).
+    15: 11, # c3. Plate-counted at the ruling 25 (2026-11-26).
+    16: 13, # c3. Plate-counted at the ruling 25 (2026-11-26).
+    17: 12, # c3. Plate-counted at the gate (2026-11-26).
+    18: 2,  # work register nn.1-2, c3. Plate-counted at the gate (2026-11-26).
+    19: 13, # nn.1-12 add2, n.13 add3 (runs over the page onto p.20 L). Plate-counted at the gate (2026-11-26).
+    20: 5,  # add3. Plate-counted at the gate (2026-11-26).
+    21: 10, # add3. Plate-counted at the ruling 25 (2026-11-26).
+    22: 12, # add3. Plate-counted at the ruling 25 (2026-11-26).
+    23: 8,  # nn.1-5 add3, nn.6-8 add4. Plate-counted at the gate (2026-11-26).
+    24: 8,  # add4; n.2 carries the Corrigenda row. Plate-counted at the gate (2026-11-26).
+    25: 1,  # add4. Plate-counted at the ruling 25 (2026-11-26).
+    26: 11, # add4. Plate-counted at the gate (2026-11-26).
+    27: 7,  # add4; work ends under an ornamental rule. Plate-counted at the ruling 25 (2026-11-26).
+    "18a": 4,  # Notae ad additamenta: n.1 add1 (PROLOGUS heading), nn.2-4 add2. Gate.
+}
+
 KNOWN_TOTALS_BY_VOL = {
     "vol5": KNOWN_TOTALS,
     "vol6": KNOWN_TOTALS_VOL6,
     "vol7": KNOWN_TOTALS_VOL7,
+    "vol8": KNOWN_TOTALS_VOL8,
 }
 
 
@@ -7341,13 +7378,16 @@ def main():
               % (name, len(defs), len(la_anchors), len(en_anchors),
                  "ok" if paired and not dupes else "** FAIL **"))
 
-        for pg, num in re.findall(r"^\[\^p(\d+)-(\d+)\]:", app, re.M):
-            owners[int(pg)].setdefault(int(num), []).append(name)
+        # `p<page>a-<n>` = a page's second register (Vol VIII ruling 26),
+        # keyed "<page>a" so it never collides with the first.
+        for pg, reg, num in re.findall(r"^\[\^p(\d+)(a?)-(\d+)\]:", app, re.M):
+            key = int(pg) if not reg else "%s%s" % (pg, reg)
+            owners[key].setdefault(int(num), []).append(name)
 
     print()
     print("Footer ownership by printed page")
     print("-" * 62)
-    for pg in sorted(owners):
+    for pg in sorted(owners, key=lambda k: (int(str(k).rstrip("a")), str(k))):
         nums = owners[pg]
         top = max(nums)
         gaps = [i for i in range(1, top + 1) if i not in nums]
@@ -7359,14 +7399,14 @@ def main():
 
         status = "ok"
         if gaps:
-            problems.append("p.%d: INTERIOR GAP — notes %s owned by no chunk" % (pg, gaps))
+            problems.append("p.%s: INTERIOR GAP — notes %s owned by no chunk" % (pg, gaps))
             status = "** GAP %s **" % gaps
         if doubles:
             for n in doubles:
-                problems.append("p.%d n.%d: DOUBLE-CLAIMED by %s" % (pg, n, nums[n]))
+                problems.append("p.%s n.%d: DOUBLE-CLAIMED by %s" % (pg, n, nums[n]))
             status = "** DOUBLE %s **" % doubles
 
-        line = "  p.%d: 1-%-2d (%d notes)  %s" % (pg, top, len(nums), status)
+        line = "  p.%s: 1-%-2d (%d notes)  %s" % (pg, top, len(nums), status)
         if pending:
             line += "   PENDING n.%s -> not yet written" % (
                 ",".join(str(p) for p in pending))
@@ -7381,7 +7421,7 @@ def main():
 
         if known is not None and top > known:
             problems.append(
-                "p.%d: claims n.%d but the page is recorded as holding only %d"
+                "p.%s: claims n.%d but the page is recorded as holding only %d"
                 % (pg, top, known))
         if known is None:
             unregistered.append(pg)
@@ -7389,7 +7429,7 @@ def main():
     if unregistered:
         print()
         print("?? %d page(s) not in KNOWN_TOTALS: %s" % (
-            len(unregistered), ", ".join("p.%d" % p for p in unregistered)))
+            len(unregistered), ", ".join("p.%s" % p for p in unregistered)))
         print("   Their trailing notes cannot be checked. Read the page's full")
         print("   footer register off the bands and add the total to KNOWN_TOTALS.")
 

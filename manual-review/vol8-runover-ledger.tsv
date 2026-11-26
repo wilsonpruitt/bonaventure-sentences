@@ -1,0 +1,29 @@
+# Vol VIII runover ledger — THE authoritative record of footer-runover tests.
+#
+# One line per chunk, in BUILD order. Every chunk in vol8/ must appear exactly
+# once, including the ones that tested negative — the roster IS the denominator,
+# and `tools/check-vol5-census.py` cross-checks it against the filesystem.
+#
+# Format: <slug>\t<events>   where <events> is `-` for none, else a
+# comma-separated list of `p.<page> n.<note>:<gutter|page>`.
+# ⛔ COMMAS, never semicolons — the checker swallows a semicolon line silently.
+#
+# ⛔ A `-` IS AN ASSERTION, NOT AN ABSENCE. Write it only after reading the head
+# of every incoming register BEFORE its first numeral; a runover's first line is
+# set flush left where a numbered entry is indented. Nothing re-derives a `-`
+# except the next chunk reading the same leaf.
+#
+# ⚠ An inherited runover is logged by the chunk that OWNS the note, once. A
+# runover on a leaf this chunk shares but does not own is the neighbour's line.
+#
+# Created 2026-11-26 (Vol VIII ruling 24) from the seven Opusc. I chunks'
+# Notes. ⚠ A note that runs over the gutter AND the page (p.3 n.6) is two
+# events, as in vol7. `p.18 add n.3` is p. 18's second register (the editors'
+# *Notae ad additamenta*, ids `p18a-N`, ruling 26).
+bon-trip-c1	p.3 n.6:gutter,p.3 n.6:page,p.4 n.1:gutter,p.5 n.6:gutter,p.6 n.6:gutter,p.7 n.3:gutter
+bon-trip-c2	p.8 n.7:gutter
+bon-trip-c3	p.13 n.4:gutter,p.14 n.7:gutter,p.15 n.5:gutter,p.16 n.7:gutter,p.17 n.8:gutter,p.18 n.2:gutter
+bon-trip-add1	-
+bon-trip-add2	p.18 add n.3:gutter,p.19 n.8:gutter
+bon-trip-add3	p.19 n.13:page
+bon-trip-add4	p.23 n.6:gutter,p.25 n.1:gutter,p.26 n.8:gutter

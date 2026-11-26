@@ -39,6 +39,7 @@ VOLUMES = [
     ("vol5", "manual-review/vol5-runover-ledger.tsv", "bon-brev-"),
     ("vol6", "manual-review/vol6-runover-ledger.tsv", "bon-eccl-"),
     ("vol7", "manual-review/vol7-runover-ledger.tsv", "bon-luc-"),
+    ("vol8", "manual-review/vol8-runover-ledger.tsv", "bon-trip-"),
 ]
 
 

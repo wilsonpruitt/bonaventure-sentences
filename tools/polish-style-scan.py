@@ -207,8 +207,10 @@ def main():
             # met in Vol V at bon-qpe-q4-a3 p.198). It IS page-qualified -- it
             # simply has no numeral, because the page prints none -- so it
             # carries the same collision guarantee and is exempt here.
+            # A page's SECOND footer register (p. 18's *Notae ad additamenta*,
+            # Opusc. I) takes `p<page>a-<n>` (Vol VIII ruling 26).
             bare = sorted({d for d in def_set
-                           if not re.fullmatch(r"p\d+-(\d+|nota)", d)
+                           if not re.fullmatch(r"p\d+a?-(\d+|nota)", d)
                            and not d.startswith("tr-")})
             if bare:
                 issues.append((name, "V5LABEL",
@@ -217,7 +219,7 @@ def main():
             # 7b. every label's page must be one the chunk claims.
             pages = set(re.findall(r"\d+", fm.get("printed_pages", "")))
             for d in sorted(def_set):
-                mm = re.fullmatch(r"p(\d+)-(?:\d+|nota)", d)
+                mm = re.fullmatch(r"p(\d+)a?-(?:\d+|nota)", d)
                 if mm and pages and mm.group(1) not in pages:
                     issues.append((name, "V5PAGE",
                                    f"label [^{d}] cites p.{mm.group(1)}, not in "
