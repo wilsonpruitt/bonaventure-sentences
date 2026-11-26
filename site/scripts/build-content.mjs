@@ -1511,6 +1511,15 @@ const WORKS = {
       // *Domini*). The plate prints *debeat*, as Cap. I's title (Cap. II's
       // has *debet*). One chunk (bon-sol-c3) holds the whole capitulum.
       3: "Capitulum III: Quomodo anima per mentale exercitium debeat radium contemplationis convertere ad inferiora, ut intelligat humanae mortis inevitabilem necessitatem, iudicii finalis formidabilem aequitatem, poenae infernalis intolerabilem asperitatem",
+      // `Capitulum IV.` (centred small capitals, full measure, ~0.57 of
+      // p. 56 under Cap. III's close) and its three-line italic subtitle read
+      // in place at bon-sol-c4-n1-8 from a full-width crop, word for word:
+      // both UNANCHORED (p. 56 n. 9 anchors in the body at ¶ 1's *Domini*).
+      // The plate prints *debeat* (as Cap. I and III; Cap. II has *debet*)
+      // and *reflectere*, as Cap. I. Several italic e's in the subtitle print
+      // without their crossbar (*caeli*, *ex*, *vel*); read as e. Shared by
+      // the three Cap. IV chunks (c4-n1-8, c4-n9-19, c4-n20-27).
+      4: "Capitulum IV: Quomodo anima per mentale exercitium debeat radium contemplationis reflectere ad superiora, ut videat duodecim gaudia caeli orta ex contemplatione vel inferiorum, vel exteriorum, vel interiorum, vel superiorum",
     },
   },
 };
