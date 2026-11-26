@@ -16,7 +16,7 @@ const SITE_DIR = path.resolve(__dirname, "..");
 const REPO_ROOT = path.resolve(SITE_DIR, "..");
 
 // Scan all volume dirs; each dir's files declare their own `book:` in frontmatter.
-const VOL_DIRS = ["vol1", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7"]
+const VOL_DIRS = ["vol1", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7", "vol8"]
   .map((v) => path.join(REPO_ROOT, v))
   .filter((p) => fs.existsSync(p));
 const TRANS_DIR = path.join(REPO_ROOT, "translations", "vol1");
@@ -233,6 +233,12 @@ const TOMES = {
   // (Lucam p. 27 gate, ruling 25, Wilson 2026-11-14). Holds Luke now; the
   // Appendix works (Threni, Oratio Dominica) join it after Luke closes.
   7: { title: "Book VII: Commentarius in Evangelium S. Lucae", initial: "7" },
+  // Tome VIII title page: "OPUSCULA VARIA AD THEOLOGIAM MYSTICAM ET RES
+  // ORDINIS" (archive.org doctorisseraphic08bona; build-progress.mjs's
+  // VOLUME_EXTENT[8].identity). Added with bon-trip-c1, the tome's first chunk,
+  // as the minimum the browse/tome pages need; the Classis I / Classis II /
+  // Appendix headings of Vol VIII ruling 6 are NOT designed here.
+  8: { title: "Book VIII: Opuscula varia ad theologiam mysticam et res Ordinis", initial: "8" },
 };
 
 // Factual header for each work's landing page (SITE-PLAN Phase 1; Wilson,
@@ -259,6 +265,7 @@ const WORK_FACTS = {
   lucam: { titleEn: "Commentary on the Gospel of Luke", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // frozen, Vol VII ruling 12
   threnos: { titleEn: "Exposition of the Lamentations of Jeremias the Prophet", genre: "Scripture commentary", unit: ["pericope", "pericopes"] }, // Vol VII Appendix, rulings 160-161
   "oratio-dominica": { titleEn: "Exposition of the Lord’s Prayer", genre: "Scripture commentary", unit: ["text", "texts"] }, // Vol VII Appendix, ruling 172 (one chunk, the De reductione's unit)
+  "triplici-via": { titleEn: "On the Threefold Way", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII ruling 15 (subtitle "The Fire of Love", alias Incendium amoris)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1388,6 +1395,35 @@ const WORKS = {
       1: "Expositio Orationis Dominicae",
     },
   },
+  // TOME VIII, Opusculum I (Vol VIII rulings 2, 6, 13, 15 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/triplici-via-pilot-scouting.md). The volume's first work and
+  // its first-work pilot (ruling 2); one WORKS entry per opusculum, book ids
+  // 22-45 for Opusc. I-XXIV (ruling 6). English title "On the Threefold Way",
+  // subtitle "The Fire of Love" for the printed alias Incendium amoris (ruling
+  // 15). Flat capitulum work, rendered "Cap. N" on the Itinerarium's branch of
+  // buildWorkChunkTitle. Manifest (ruling 13): bon-trip-c1 (pp. 3-7, the
+  // Prologus FOLDED into Cap. I, paras 1-19), c2 (8-11), c3 (11-18), then four
+  // additamenta (18-27), whose spurious / compiled labels (ruling 14) need a
+  // chunk-level field built with the first additamentum chunk, not here.
+  // ⚠ p. 3 n. 1: every capitulum and § title in this work is the EDITORS'
+  // (*a nobis aliae aptiores textui additae sunt*); the division lines below
+  // are their wording. Each later capitulum adds its own line after its
+  // heading is read in place.
+  "triplici-via": {
+    book: 22,
+    tome: 8,
+    title: "De triplici via",
+    initial: "E",
+    divisionLabel: "Capitula",
+    divisions: {
+      // `Capitulum I.` (centred small capitals, full measure, ~0.45 of p. 3,
+      // under the Prologus) and its italic subtitle read in place at
+      // bon-trip-c1: both UNANCHORED (p. 3's n. 1 is anchored on the
+      // `PROLOGUS` heading above; nn. 2-6 anchor in the body).
+      1: "Capitulum I: De meditatione, qua anima purgatur, illuminatur et perficitur",
+    },
+  },
 };
 
 function buildWorkChunkTitle(meta) {
@@ -1428,7 +1464,9 @@ function buildWorkChunkTitle(meta) {
     return meta.section ? `Prologus, §${meta.section}` : "Prologus";
   }
   // Flat works (no partes): division IS the capitulum (Itinerarium).
-  if (meta.workSlug === "itinerarium") return `Cap. ${meta.division}`;
+  // De triplici via (Vol VIII Opusc. I) has the same flat capitulum shape.
+  if (meta.workSlug === "itinerarium" || meta.workSlug === "triplici-via")
+    return `Cap. ${meta.division}`;
   // The Collationes in Evangelium S. Ioannis (ruling 122): the chunk is the
   // whole capitulum, its collationes and annotationes being sections inside it,
   // so the division alone names it ("Cap. 1"). The joint XVIII–XIX unit

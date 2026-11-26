@@ -50,7 +50,7 @@ const SITE_DIR = path.resolve(__dirname, "..");
 const REPO_ROOT = path.resolve(SITE_DIR, "..");
 const OUT_FILE = path.join(SITE_DIR, "src", "data", "progress.json");
 
-const VOL_DIRS = ["vol1", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7"];
+const VOL_DIRS = ["vol1", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7", "vol8"];
 
 // ---------------------------------------------------------------------------
 // Vol V work map. Page ranges are Quaracchi's own, read off the volume index
