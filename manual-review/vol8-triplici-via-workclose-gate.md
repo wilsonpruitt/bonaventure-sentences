@@ -199,3 +199,35 @@ bon-trip-add4	p.23 n.6:gutter, p.25 n.1:gutter, p.26 n.8:gutter
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`.
+
+---
+
+## RULINGS APPLIED (2026-11-26)
+
+Wilson, 2026-11-26: "Approve all" — every docket item ruled as its ⭐ recommendation (binding summary: `manual-review/vol8-pilot-setup.md` § "Vol VIII rulings 18–45", `f75fa26`). Applied as follows.
+
+| item | what was done | commit |
+|---|---|---|
+| 18 | `tr-headings` def in `bon-trip-c1`, marker on the English `### Chapter I.` heading, wording as the docket | `0ce2d74` |
+| 19 | Chunk-level `attribution` (spurium / compilatio): JSON-LD omits `author` and gives a `disambiguatingDescription`; Cite this reads "*De triplici via*, Additamentum I (judged spurious by the editors), in S. Bonaventurae *Opera Omnia* …" (compilatio: "compiled by a later hand from Bonaventure's works, per the editors"); `reading-layer.mjs` emits `author: null` + `author_note` + `attribution`; one sentence in the export README (`build-export.mjs`, the README that documents `works.tsv`) pointing to the chunk field; `works.tsv` unchanged | `3348127` |
+| 20 | Owed before the first Vol VIII deploy (after Opusc. III); not done now, by the ruling | — |
+| 21 | (a) `divisionLabel` "Capitula and Additamenta"; (b) `title_is_incipit: true` on add2 and add4, carried to `content.json` and shown in the work listing (`distinction-content.tsx`, rendered by `book-view.tsx`) as "*…* (incipit)"; (c) ratified, no edit | `3348127` |
+| 22 | `VOLUME_COMPLETE[7]` → `True` after the measure (baseline re-run at `False` first, byte-identical to HEAD): `site/src/data/*`, `goto.json`, `works.tsv`, `authorities.tsv` byte-identical; one ledger row changed — `bon-luc-c12-v13-34` p. 320 n. 3 *pag. 860* (Buffon, the known J-2 / T-c false positive) `forward` → `dangling`, QA 214 → 215 — and one slip annotation's "was" field. The flag's designed effect; kept | `d42cc5a` |
+| 23 | J-13 queued in `vol7-pilot-setup.md` after ruling 92 (QUEUED, NOT RUN) | `33e522d` |
+| 24 | `manual-review/vol8-runover-ledger.tsv` created (7 / 7; 19 runovers, 17 gutter + 2 page; 6 positive / 1 negative); vol8 in `check-vol5-census.py`; rosters agree | `2293862` |
+| 25 | `KNOWN_TOTALS_VOL8` (pp. 3–27 + `"18a"`); the checker keys `p<page>a-<n>` separately. The 15 pages not counted at the gate were counted on the plates: 3 = 6 · 4 = 10 · 6 = 10 · 7 = 8 · 8 = 11 · 9 = 12 · 10 = 15 · 12 = 14 · 14 = 12 · 15 = 11 · 16 = 13 · 21 = 10 · 22 = 12 · 25 = 1 · 27 = 7 — **all agree with the built files.** vol8: 248 entries, all checks pass | `2293862` |
+| 26 | `polish-style-scan.py` label regex → `p\d+a?-\d+` (both the label and the page check); `--volume 8` CLEAN | `2293862` |
+| 27–31, 33–37, 39, 40, 42 | Ratified as built; no edit | — |
+| 32 | "exasperate" kept; `tr-exasperare` def + one marker at c1 ¶ 3's first English *exasperate* | `0ce2d74` |
+| 38 | add3 ¶ 3 *per excessum* → "by way of excess" (one site); "transporting love" stands | `0ce2d74` |
+| 41 | Exemplar / formal *ratio* → "account(s)" at **15** sites, each checked against the Latin: add3 ¶ 2 *una ratione*, ¶ 10 *aeternarum rationum* (2); add4 ¶ 27 ×10, ¶ 30 ×3 (13). Faculty *ratio*, the causal "reason", "the reason for loving" and "by reason of matter" unchanged | `0ce2d74` |
+| 43 | Recorded; the Vol I p. 589 plate check queued beside J-13 | `33e522d` |
+| 44 | Plate deletion approved; done by the coordinator after this pass (not in this pass) | — |
+
+Mechanical, with item 25: the literal `[^tr-…]` token in four vol8 apparatus intros (read by the checker as an unpaired anchor) reworded to "`tr-…` labels". Each touched chunk's `## Notes` carries a dated line citing its ruling.
+
+Checks after: `build-content.mjs` 2,467 / 2,467; `validate-chunk.py vol8/*.md` 7 / 0 failed; `check-vol5-apparatus.py` vol5–vol8 all pass; `check-vol5-census.py` rosters agree; `polish-style-scan.py --volume 8` clean; `tsc --noEmit` clean. Nothing pushed; nothing deployed; no plate deleted; no `git stash`.
+
+### ✅ OPUSC. I *DE TRIPLICI VIA* IS CLOSED (item 45, 2026-11-26).
+
+Next: the *Soliloquium* (Opusc. II, pp. 28–67) mini-pilot and its own "which model, and go?" (ruling 17). Owed before the first Vol VIII deploy: ruling 20.
