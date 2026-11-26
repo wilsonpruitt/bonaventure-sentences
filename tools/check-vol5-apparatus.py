@@ -7248,6 +7248,10 @@ KNOWN_TOTALS_VOL8 = {
     # Opusc. II, Soliloquium (bon-sol-).
     28: 7,  # sol-prol; n.4 runs over the gutter. Plate-counted at bon-sol-prol (2026-11-26).
     29: 9,  # nn.1-7 sol-prol, nn.8-9 sol-c1-n1-9 (Cap. I paras 1-2). Plate-counted at bon-sol-prol (2026-11-26).
+    30: 9,  # sol-c1-n1-9; n.4 runs over the gutter, carries the Corrigenda row (c. 5. n. 14). Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
+    31: 13, # sol-c1-n1-9; n.10 carries the Corrigenda row (n. 42. notam 2.). Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
+    32: 9,  # sol-c1-n1-9; n.6 runs over the gutter. Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
+    33: 8,  # n.1 sol-c1-n1-9 (Cap. I para 9), nn.2-8 sol-c1-n10-28 (paras 10-13). Plate-counted at bon-sol-c1-n1-9 (2026-11-26).
 }
 
 KNOWN_TOTALS_BY_VOL = {

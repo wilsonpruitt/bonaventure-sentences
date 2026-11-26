@@ -1489,6 +1489,14 @@ const WORKS = {
       // UNANCHORED, as is every line of the stack (p. 28 n. 1 anchors in the
       // body at ¶ 1's *tertio*¹).
       0: "Prologus",
+      // `Capitulum I.` (centred small capitals, full measure, ~0.55 of p. 29
+      // under the Prologus's close) and its two-line italic subtitle read in
+      // place at bon-sol-c1-n1-9, word for word: both UNANCHORED, as are the
+      // in-column `§ 1.` / *Praeambulum.* below them (p. 29 nn. 8-9 anchor in
+      // the body at *Ambrosium* and *Papam*). The plate sets *pernaturam*
+      // without a space; printed here as two words. Shared by the three
+      // Cap. I chunks (c1-n1-9, c1-n10-28, c1-n29-46).
+      1: "Capitulum I: Quomodo anima per mentale exercitium debeat radium contemplationis reflectere ad interiora sua, ut videat, qualiter sit formata per naturam, deformata per culpam et reformata per gratiam",
     },
   },
 };
