@@ -1454,6 +1454,12 @@ const WORKS = {
       // n. 13 (*…ex variis locis operum S. Bonaventurae sumtum est, modo
       // contractum, modo adauctum*), which runs over onto p. 20.
       6: "Additamentum III: De speculatione Dei per vestigia eius in universo",
+      // `ADDITAMENTUM IV.` (centred, full measure, ~0.53 of p. 23 under
+      // Additamentum III's close; UNANCHORED, NO subtitle) read in place at
+      // bon-trip-add4; ¶ 16's first word *Septem* carries p. 23 n. 6 (*Quartum
+      // additamentum in codd. S T sequitur in fine capituli III. n. 14…*,
+      // *numeros progressivos pro additamentis III. et IV. retinuimus*).
+      7: "Additamentum IV",
     },
   },
 };
