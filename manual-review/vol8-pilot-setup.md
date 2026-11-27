@@ -300,3 +300,27 @@ The decisions of `manual-review/soliloquium-pilot-scouting.md` § Decisions, eac
 56. p. 67's closing editors' statement rendered as an editorial note at the work's end; its form fixed on the plate at the last chunk.
 
 ⚠ Correction recorded with these rulings: *vacatio/vacare* is the CONTEXTUAL (dikaisune) rule, never "rest" — not the fixed "keep leisure" gloss (commit `48b9cab`).
+
+## Vol VIII rulings 57–75 — the *Soliloquium* work-close docket (Wilson, 2026-11-27: "Approve all")
+
+Each item of `manual-review/vol8-soliloquium-workclose-gate.md` § THE DOCKET, **as its ⭐ recommendation**:
+
+57. *pius / pie / piissimus* → **"pious / piously / most pious"** at all 19 sites (Vol VII ruling 86 governs); "kind" stays free for *benignus*.
+58. Same-sentence *suavitas*/*dulcedo* pairs → "suave / suavity / suavely" ratified, **scoped to the same-sentence pairing** (ruling 34 stands for lone and contrasted sites); p. 35 n. 6's lemma conformed to "so suave".
+59. *iucunditas* → "pleasantness", *iucundus* → "pleasant"; the ≈ 10 outliers conformed, each checked against its sentence; verbs stay by idiom.
+60. *tam pius est* → "so pious" (by 57).
+61. Cant. 1:7 "after the vestiges of the flocks" ratified.
+62. *charismata* → "gifts" ratified.
+63. Ruling 55's provisional rows ratified as the Opusc. II rows, binding *Lignum vitae* and the later Classis I works.
+64. The ratified corpus rules recorded as checked; no edit.
+65. *vacare*: four sites, three notes; *vacabitur* stands in p. 63 n. 5 (apparatus), not ¶ 21; recorded, no edit.
+66. Ruling 54 reaches every *Pater luminum* in the work (4 / 4).
+67. Ruling 51 stands; no `tr-headings` / `tr-chapters` note.
+68. **Unanchored apparatus notes** (`**Unanchored, p. N**` blocks): `parseApparatus` collects them as `{ id: "p<N>-ed", la, en, unanchored: true }` with paragraph breaks kept; `ApparatusBlock` renders them first, labelled "p. N (unnumbered)", no back-link; `reading-layer.mjs` exports `unanchored: true`; `build-citations.py` reads them under the same id. One code commit, before the first Vol VIII deploy; covers `bon-praec-c6` p. 526 and `bon-sol-c4-n20-27` p. 67.
+69. `bon-trip-add4` p. 24 n. 2 **En.** → "in the notes, line 4", plus the clause on p. 40 n. 10 appended to its `tr-corrigenda`.
+70. Quaracchi slips recorded as confirmed; no edit.
+71. J-14 (`Breviar. Roman.` barrier) and J-15 (`ed. Vatican… tom.` barrier) queued in the J-list tool job.
+72. `tr-corrigenda` in `bon-sol-c4-n20-27` → `tr-corrigenda-p64` (marker + def).
+73. Ruling 20's commit takes `soliloquium` (`VOL8_WORKS` 28–67, `complete: true`) beside `triplici-via`; owed before the first Vol VIII deploy.
+74. **Plate deletion approved:** `raw/vision/vol8/p-029…p-067.png` and the 18 `/tmp/colcrop/vol8-*` files; p. 68 and the scouting / reference set kept.
+75. Opusc. II closes on the record once 57–74 are applied. No deploy now (ruling 11). *Lignum vitae* needs its own mini-pilot and its own "which model, and go?".
