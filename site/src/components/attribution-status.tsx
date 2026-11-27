@@ -24,6 +24,12 @@ const CHUNK_STATUS: Record<ChunkAttribution, { line: string; tag: string }> = {
     line: "An additamentum: the Quaracchi editors print this after the work as a later compilation from passages of Bonaventure’s own works.",
     tag: "later compilation",
   },
+  // Vol VIII ruling 83 (Lignum vitae's Additamentum; p. 86 add. n. 1,
+  // *a subsequentibus auctoribus multipliciter mutatus et adauctus*).
+  adauctum: {
+    line: "An additamentum: the Quaracchi editors print this after the work as the genuine verses as reworked and expanded by later hands.",
+    tag: "reworked and expanded by later hands",
+  },
 };
 
 /** The status line on a chunk page, under the title. Renders nothing for a
@@ -49,6 +55,8 @@ export function chunkAttributionDescription(book: Book, question: Question): str
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum, judged spurious.`;
   if (question.attribution === "compilatio")
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum, compiled by a later hand from Bonaventure’s works.`;
+  if (question.attribution === "adauctum")
+    return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
   return null;
 }
 
@@ -56,5 +64,6 @@ export function chunkAttributionDescription(book: Book, question: Question): str
 export function chunkAttributionCite(question: Question): string | null {
   if (question.attribution === "spurium") return "judged spurious by the editors";
   if (question.attribution === "compilatio") return "compiled by a later hand from Bonaventure’s works, per the editors";
+  if (question.attribution === "adauctum") return "the genuine verses as reworked and expanded by later hands, per the editors";
   return null;
 }

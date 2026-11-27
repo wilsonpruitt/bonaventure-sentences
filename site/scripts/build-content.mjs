@@ -1605,6 +1605,13 @@ const WORKS = {
       // (bon-lv-m3, paras 33-49, to EXPLICIT LIGNUM VITAE on p. 86) holds the
       // whole mysterium.
       3: "De mysterio glorificationis",
+      // `ADDITAMENTUM¹.` (centred capitals, full measure, below EXPLICIT
+      // LIGNUM VITAE. on p. 86) read in place at bon-lv-add: ANCHORED
+      // (p. 86 *Notae ad additamentum* n. 1, *Genuinus rhythmus S.
+      // Bonaventurae … a subsequentibus auctoribus multipliciter mutatus et
+      // adauctus est*), with NO numeral and NO subtitle: the work's only
+      // additamentum. Chunk-level attribution "adauctum" (ruling 83).
+      4: "Additamentum",
     },
   },
 };
@@ -1616,7 +1623,16 @@ const WORKS = {
 //   "spurium"    — the editors judge it spurious (De triplici via add. I-II)
 //   "compilatio" — a later compilation from passages of Bonaventure's own
 //                  works (De triplici via add. III-IV)
-const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio"]);
+//   "adauctum"   — the genuine verses as reworked and expanded by later hands
+//                  (Lignum vitae's Additamentum, ruling 83; p. 86 add. n. 1,
+//                  *a subsequentibus auctoribus multipliciter mutatus et
+//                  adauctus*)
+const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum"]);
+
+// Works whose single additamentum is printed with NO numeral
+// (`ADDITAMENTUM¹.`, Lignum vitae p. 86): the chunk carries no
+// `additamentum: N` and names itself "Additamentum".
+const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae"]);
 
 const ROMAN = [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
 function toRoman(n) {
@@ -1645,6 +1661,7 @@ function buildWorkChunkTitle(meta) {
   // itself with Quaracchi's roman numeral ("Additamentum I"), never by its
   // division number ("Cap. 4").
   if (meta.type === "additamentum") {
+    if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";
     if (!meta.additamentum) throw new Error(`build-content: ${meta.id} is type additamentum but has no additamentum: N`);
     return `Additamentum ${toRoman(meta.additamentum)}`;
   }

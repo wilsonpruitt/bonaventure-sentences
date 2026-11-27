@@ -24,6 +24,8 @@ function chunkAuthorNote(book, q) {
     return `Printed by the Quaracchi editors after ${work} as an additamentum, judged spurious.`;
   if (q.attribution === "compilatio")
     return `Printed by the Quaracchi editors after ${work} as an additamentum, compiled by a later hand from Bonaventure's works.`;
+  if (q.attribution === "adauctum")
+    return `Printed by the Quaracchi editors after ${work} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
   return null;
 }
 const LICENSE_SOURCE = "Public Domain Mark 1.0";
