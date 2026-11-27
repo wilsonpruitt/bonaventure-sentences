@@ -7295,6 +7295,11 @@ KNOWN_TOTALS_VOL8 = {
     73: 11, # lv-m1; n.2 on a versicle; n.6 runs over the gutter. Plate-counted at bon-lv-m1 (2026-11-27).
     74: 11, # lv-m1; n.3 on a versicle; no runover. Plate-counted at bon-lv-m1 (2026-11-27).
     75: 13, # nn.1-4 lv-m1 (para 16), nn.5-13 lv-m2 (paras 17-18, below the in-column DE MYSTERIO PASSIONIS.); n.7 runs over the gutter. Plate-counted at bon-lv-m1 (2026-11-27).
+    76: 10, # lv-m2; Fructus V/VI split 5/5 by anchor; no runover. Plate-counted at bon-lv-m2 (2026-11-27).
+    77: 10, # lv-m2; n.5 runs over the gutter. Plate-counted at bon-lv-m2 (2026-11-27).
+    78: 13, # lv-m2; n.9 runs over the gutter. Plate-counted at bon-lv-m2 (2026-11-27).
+    79: 9,  # lv-m2; n.4 anchors left, prints right; no runover. Plate-counted at bon-lv-m2 (2026-11-27).
+    80: 10, # ALL lv-m2 (paras 31-32); DE MYSTERIO GLORIFICATIONIS., Fructus IX, its versicle and 3 lines of para 33 unanchored: forwards 10/0. n.4 runs over the gutter. Plate-counted at bon-lv-m2 (2026-11-27).
 }
 
 KNOWN_TOTALS_BY_VOL = {

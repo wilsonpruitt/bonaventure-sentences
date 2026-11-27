@@ -1593,6 +1593,11 @@ const WORKS = {
       // heading below it). One chunk (bon-lv-m1, ¶¶ 1-16) holds the whole
       // mysterium.
       1: "De mysterio originis",
+      // `DE MYSTERIO PASSIONIS.` (centred capitals, IN-COLUMN in p. 75's
+      // left column below para 16, not full measure) read in place at
+      // bon-lv-m2, word for word: UNANCHORED, as are Fructus V and its
+      // versicle. One chunk (bon-lv-m2, paras 17-32) holds the whole mysterium.
+      2: "De mysterio passionis",
     },
   },
 };
