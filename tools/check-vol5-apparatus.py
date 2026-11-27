@@ -7300,6 +7300,12 @@ KNOWN_TOTALS_VOL8 = {
     78: 13, # lv-m2; n.9 runs over the gutter. Plate-counted at bon-lv-m2 (2026-11-27).
     79: 9,  # lv-m2; n.4 anchors left, prints right; no runover. Plate-counted at bon-lv-m2 (2026-11-27).
     80: 10, # ALL lv-m2 (paras 31-32); DE MYSTERIO GLORIFICATIONIS., Fructus IX, its versicle and 3 lines of para 33 unanchored: forwards 10/0. n.4 runs over the gutter. Plate-counted at bon-lv-m2 (2026-11-27).
+    81: 10, # lv-m3; n.5 runs over the gutter. Plate-counted at bon-lv-m3 (2026-11-27).
+    82: 9,  # lv-m3; n.2 on the para 37 versicle; Fructus IX/X 1/8; n.3 runs over the gutter. Plate-counted at bon-lv-m3 (2026-11-27).
+    83: 10, # lv-m3; n.1 on the para 40 versicle; X/XI 4/6; no runover. Plate-counted at bon-lv-m3 (2026-11-27).
+    84: 12, # lv-m3; n.8 on the para 45 versicle; XI/XII 7/5; n.6 runs over the gutter. Plate-counted at bon-lv-m3 (2026-11-27).
+    85: 13, # lv-m3; n.7 anchors right, prints left; no runover. Plate-counted at bon-lv-m3 (2026-11-27).
+    86: 4,  # MAIN register, all lv-m3 (para 49); n.4 runs over the gutter. The second register (Notae ad additamentum, p86a nn.1-3) is bon-lv-add's, to be entered as "86a": 3. Plate-counted at bon-lv-m3 (2026-11-27).
 }
 
 KNOWN_TOTALS_BY_VOL = {

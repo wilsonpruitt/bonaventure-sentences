@@ -1598,6 +1598,13 @@ const WORKS = {
       // bon-lv-m2, word for word: UNANCHORED, as are Fructus V and its
       // versicle. One chunk (bon-lv-m2, paras 17-32) holds the whole mysterium.
       2: "De mysterio passionis",
+      // `DE MYSTERIO GLORIFICATIONIS.` (centred capitals, IN-COLUMN in p. 80's
+      // right column below para 32, not full measure) read in place at
+      // bon-lv-m3, word for word: UNANCHORED, as are Fructus IX and its
+      // versicle (p. 80's ten notes are all bon-lv-m2's). One chunk
+      // (bon-lv-m3, paras 33-49, to EXPLICIT LIGNUM VITAE on p. 86) holds the
+      // whole mysterium.
+      3: "De mysterio glorificationis",
     },
   },
 };
