@@ -152,7 +152,7 @@ virtue he conserves all things in *being.* For all things would tend to nothing 
 
 [^p24-2]: **La.** Matth. 28, 20. — Locus Bernardi tam imperfecte indicatus, accuratius determinari non potuit. — Locum Bernardi postea invenimus Serm. 22. de Diversis, n. 5. et Serm. 20. in Cant. n. 3: Amicus dulcis, consiliarius prudens, adiutor fortis; cfr. Scala Claustralium (inter opera Bernardi), c. 13. n. 15. Vide supra pag. 41 in nota lineam 4.
 
-     **En.** Matthew 28:20. — The place in Bernard, so imperfectly indicated, could not be determined more accurately. — The place in Bernard we afterwards found in Sermon 22 On Diverse Matters, n. 5, and Sermon 20 on the Canticle, n. 3: A sweet friend, a prudent counsellor, a strong helper; compare the Ladder of Monks (among the works of Bernard), c. 13, n. 15. See above, p. 41, in the note, line 4[^tr-corrigenda].
+     **En.** Matthew 28:20. — The place in Bernard, so imperfectly indicated, could not be determined more accurately. — The place in Bernard we afterwards found in Sermon 22 On Diverse Matters, n. 5, and Sermon 20 on the Canticle, n. 3: A sweet friend, a prudent counsellor, a strong helper; compare the Ladder of Monks (among the works of Bernard), c. 13, n. 15. See above, p. 41, in the notes, line 4[^tr-corrigenda].
 
 [^p24-3]: **La.** Epist. I. Cor. 10, 13.
 
@@ -256,7 +256,7 @@ virtue he conserves all things in *being.* For all things would tend to nothing 
 
 [^tr-virtus]: **En.** Translator's note: *virtus* is rendered "virtue" throughout this additamentum, including inside every Scripture quotation, where the Douay reads "power", "strength" or "hosts" (I Cor. 1:18, 24; Luke 1:35, 24:49; Rom. 1:16; Ps. 20:14, 59:14, 32:6, 79:8, 62:3, 20:2; Wis. 12:17; Heb. 1:3; II Cor. 12:9). The closing paragraphs turn on the one word — three definitions of virtue, the Son as the Father's Virtue, and the verses gathered because each says *virtus* — so it keeps one English root, in the older sense of active power, as "piety" does for *pietas*. *potentia* is "power". The *Itinerarium* passage condensed in nn. 25–26 renders the same *virtus* "power"; there the word carries no such argument.
 
-[^tr-corrigenda]: **En.** Translator's note: Printed: *Locus Bernardi tam imperfecte indicatus, accuratius determinari non potuit.* (the note ends there); the editors add the sentence beginning *Locum Bernardi postea invenimus…*, Corrigenda, t. VIII p. 758 ("24 nota 2"). An addendum to Quaracchi's own apparatus, applied in the Latin of the note and marked here, as this translation does for addenda.
+[^tr-corrigenda]: **En.** Translator's note: Printed: *Locus Bernardi tam imperfecte indicatus, accuratius determinari non potuit.* (the note ends there); the editors add the sentence beginning *Locum Bernardi postea invenimus…*, Corrigenda, t. VIII p. 758 ("24 nota 2"). An addendum to Quaracchi's own apparatus, applied in the Latin of the note and marked here, as this translation does for addenda. The fourth line of p. 41's notes is the end of p. 40 n. 10 (*Soliloquium* Cap. I ¶ 36), which carries the triad.
 
 ---
 
@@ -316,3 +316,5 @@ virtue he conserves all things in *being.* For all things would tend to nothing 
 - **2026-11-26 — Vol VIII ruling 41 applied.** Exemplar / formal *ratio* → "account(s)" at 13 sites: ¶ 27 *per suas rationes*, *ista ratio aequalis*, *immutabilis ratio*, *omni ratione rerum*, *Ratio rei*, *per ipsas rationes rerum*, *percipit ipsas rationes*, *omnium rationum viventium*, *sunt rationes*, *illa ratio … Deus*; ¶ 30 *rationem infallibilem*, *ratio omnium rerum*, *rationes aeternas*. Each checked against the Latin. Unchanged: ¶ 17 *ratione diligendi* "the reason for loving", ¶ 18 *haec est ratio* "this is the reason", ¶ 31 *ratione materiae* "by reason of matter", ¶ 33 *rationis rectificativa*, and every faculty *ratio*.
 
 - **2026-11-26 — Vol VIII ruling 21b applied.** Frontmatter `title_is_incipit: true`: the title fields are the incipit (no printed subtitle), and the work listing shows them as "*…* (incipit)".
+
+Applied Vol VIII ruling 69 (2026-11-27): p. 24 n. 2 **En.** "in the note, line 4" → "in the notes, line 4", 1 site, and one clause appended to `tr-corrigenda` (the fourth line of p. 41's notes is the end of p. 40 n. 10, *Soliloquium* Cap. I ¶ 36).
