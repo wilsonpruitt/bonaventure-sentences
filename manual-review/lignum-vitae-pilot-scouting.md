@@ -361,5 +361,5 @@ work-close gate (ruling 44 / 74 pattern), keeping p. 68 and the reference set.
     fount; *dilectionis excessus* "excess of dilection"; *ecstasis* "ecstasy"; *contuitus* "contuitions")?
     ⭐ **ratify** (provisional until the work-close gate).
 13. **Deploy reminder (no answer needed now):** ruling 11 puts the first Vol VIII deploy after this work's gate;
-    owed before it are ruling 19 (attribution to JSON-LD / Cite / export), ruling 73 with 20 (`VOL8_WORKS`, Classis I
+    owed before it are ruling 73 with 20 (ruling 19's attribution work is already done, `3348127`) (`VOL8_WORKS`, Classis I
     heading, now three works) and Decision 3's image machinery. Each deploy stays Wilson's own OK.
