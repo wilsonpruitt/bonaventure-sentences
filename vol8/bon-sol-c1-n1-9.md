@@ -300,6 +300,6 @@ Neither touches body text or a title. No row for pp. 29, 32, 33.
 
 **Registry.** `WORKS["soliloquium"].divisions` gains `1: "Capitulum I: Quomodo anima per mentale exercitium debeat radium contemplationis reflectere ad interiora sua, ut videat, qualiter sit formata per naturam, deformata per culpam et reformata per gratiam"`, with a comment recording the in-place reading (heading, subtitle, `§ 1.` and *Praeambulum* unanchored; the plate's *pernaturam* spacing fault). Nothing else in the registry changes; the later Cap. I chunks share division 1.
 
-**FOR WILSON — nothing needs a ruling now.** One register choice is recorded for the work-close gate: ¶ 5 *tam pius est* (of God) → "so kind".
+**FOR WILSON — nothing needs a ruling now.** One register choice is recorded for the work-close gate: ¶ 5 *tam pius est* (of God) → "so kind". (Superseded: Vol VIII ruling 57 → "so pious", applied 2026-11-27.)
 
 Applied Vol VIII ruling 57 (2026-11-27): *pius* → "pious", 1 site (¶ 5 *tam pius est* "so pious"); ruling 60 by the same edit.

@@ -1,6 +1,8 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-11-26, **OPUSC. II *SOLILOQUIUM* COMPLETE + GATED — docket 57–75 awaits Wilson** (`manual-review/vol8-soliloquium-workclose-gate.md`); rulings 46–56 in vol8-pilot-setup; 10 chunks `bon-sol-*` pp. 28–67, 373 apparatus, zero `[?]`, gate `07605f7`; local only. Then: apply the rulings (one agent), then the *Lignum vitae* (Opusc. III, p. 68–) mini-pilot + its own burn ask. Owed before first Vol VIII deploy: ruling 20 (+ soliloquium) and docket 68 (unanchored-note display).)
+> # ⛔⛔⛔ START HERE (2026-11-27, **OPUSC. II *SOLILOQUIUM* CLOSED — rulings 57–75 applied (`9c62c66`, `e41027c`); plates 29–67 deleted. NEXT = *Lignum vitae* (Opusc. III, p. 68–) mini-pilot + its own "which model, and go?". Owed before first Vol VIII deploy: ruling 20 + 73 (Classis I heading, `VOL8_WORKS` triplici-via + soliloquium). Ruling 68 DONE.**)
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-11-26, **OPUSC. II *SOLILOQUIUM* COMPLETE + GATED — docket 57–75 awaits Wilson** (`manual-review/vol8-soliloquium-workclose-gate.md`); rulings 46–56 in vol8-pilot-setup; 10 chunks `bon-sol-*` pp. 28–67, 373 apparatus, zero `[?]`, gate `07605f7`; local only. Then: apply the rulings (one agent), then the *Lignum vitae* (Opusc. III, p. 68–) mini-pilot + its own burn ask. Owed before first Vol VIII deploy: ruling 20 (+ soliloquium) and docket 68 (unanchored-note display).)
 >
 > (superseded) # ⛔⛔⛔ START HERE (2026-11-26, **OPUSC. I *DE TRIPLICI VIA* CLOSED — rulings 18–45 applied; next = the *Soliloquium* mini-pilot + its own burn ask**)
 >

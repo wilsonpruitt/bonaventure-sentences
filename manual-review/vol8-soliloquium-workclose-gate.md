@@ -238,3 +238,7 @@ rm raw/vision/vol8/p-0{29..67}.png /tmp/colcrop/vol8-p0{33,46,60}-*.png
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`.
+
+## CLOSED (2026-11-27, Vol VIII ruling 75)
+
+Wilson ruled docket 57–75 "Approve all" (`ba4672b`). Applied: text items 57–59, 69, 72 (`9c62c66`: *pius* 19 sites, *iucund-* 10, the p. 35 n. 6 lemma, add4's pointer, `tr-corrigenda-p64`); code item 68 (`e41027c`: unanchored apparatus notes parsed, rendered first as "p. N (unnumbered)", exported `unanchored: true`, indexed — ledger 50,528 → 50,530, QA 217 unchanged; full site build verified on `bon-praec-c6` and `bon-sol-c4-n20-27`). Plates pp. 29–67 and the colcrops deleted (74). **Owed before the first Vol VIII deploy: ruling 73 (with ruling 20).** J-14/J-15 queued (71). Next: *Lignum vitae* mini-pilot + its own burn ask.
