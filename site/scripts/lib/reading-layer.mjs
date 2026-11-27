@@ -92,7 +92,12 @@ export function buildRecord({ book, dist, q }) {
     source_text: q.latin || null,
     english: q.english || null,
     apparatus: {
-      notes: (q.apparatus || []).map((a) => ({ id: a.id, la: a.la, en: a.en })),
+      // Unanchored editorial notes (Vol VIII ruling 68) carry `unanchored: true`.
+      notes: (q.apparatus || []).map((a) =>
+        a.unanchored
+          ? { id: a.id, la: a.la, en: a.en, unanchored: true }
+          : { id: a.id, la: a.la, en: a.en }
+      ),
       latin_scholion: q.latinScholion || null,
       english_scholion: q.englishScholion || null,
       working_notes: q.notes || null,

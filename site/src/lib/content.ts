@@ -4,6 +4,9 @@ export interface ApparatusEntry {
   id: string;
   la: string;
   en: string;
+  /** An editorial note Quaracchi prints with no numeral and no body anchor
+   * (Vol VIII ruling 68); id is `p<N>-ed`, la/en keep paragraph breaks. */
+  unanchored?: boolean;
 }
 
 export interface Question {

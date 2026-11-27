@@ -51,6 +51,8 @@ SAMPLE_OUT = os.path.join(ROOT, "manual-review", "citation-sample-latest.md")
 LABEL_RE = r"[A-Za-z0-9-]+"
 ANCHOR_RE = re.compile(rf"\[\^({LABEL_RE})\]")
 APPARATUS_DEF_RE = re.compile(rf"^\[\^({LABEL_RE})\]:", re.MULTILINE)
+# Unanchored editorial note block (Vol VIII ruling 68), id `p<N>-ed`.
+UNANCHORED_BLOCK_RE = re.compile(r"^\*\*Unanchored, p\. (\d+)[^*]*\*\*", re.MULTILINE)
 
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7,
          "VIII": 8, "IX": 9, "X": 10, "XI": 11, "XII": 12}
@@ -203,14 +205,19 @@ def split_sections(raw: str):
 
     apparatus = {}
     app_block = block("Apparatus")
-    # Entries run from one `[^label]:` def to the next.
-    defs = list(APPARATUS_DEF_RE.finditer(app_block))
-    for i, m in enumerate(defs):
-        end = defs[i + 1].start() if i + 1 < len(defs) else len(app_block)
-        entry = app_block[m.end(): end]
+    # Entries run from one `[^label]:` def — or one `**Unanchored, p. N…**` block
+    # (Vol VIII ruling 68: an editorial note Quaracchi prints with no numeral and
+    # no body anchor, read under the site's id `p<N>-ed`) — to the next.
+    starts = [(m.start(), m.end(), m.group(1)) for m in APPARATUS_DEF_RE.finditer(app_block)]
+    starts += [(m.start(), m.end(), f"p{m.group(1)}-ed")
+               for m in UNANCHORED_BLOCK_RE.finditer(app_block)]
+    starts.sort()
+    for i, (_s, e, label) in enumerate(starts):
+        end = starts[i + 1][0] if i + 1 < len(starts) else len(app_block)
+        entry = app_block[e: end]
         # Keep only the Latin half. The **En.** line is display-only.
         la = re.search(r"\*\*La\.\*\*(.*?)(?=\*\*En\.\*\*|$)", entry, re.S)
-        apparatus[m.group(1)] = (la.group(1) if la else entry).strip()
+        apparatus[label] = (la.group(1) if la else entry).strip()
     return latin, schol, apparatus
 
 

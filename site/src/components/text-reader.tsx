@@ -277,16 +277,26 @@ function Scholion({
 function ApparatusBlock({ apparatus }: { apparatus: ApparatusEntry[] }) {
   // Translator's notes (`tr-` labels) are ours, not Quaracchi's: they render in
   // their own block, after the edition's apparatus, and are never mixed into it.
-  const editorial = apparatus.filter((e) => !isTranslatorNote(e.id));
-  const translator = apparatus.filter((e) => isTranslatorNote(e.id));
+  // Unanchored editorial notes (Vol VIII ruling 68) render FIRST, labelled
+  // "p. N (unnumbered)", with no anchor target and their paragraphs kept.
+  const unanchored = apparatus.filter((e) => e.unanchored);
+  const editorial = apparatus.filter((e) => !e.unanchored && !isTranslatorNote(e.id));
+  const translator = apparatus.filter((e) => !e.unanchored && isTranslatorNote(e.id));
   return (
     <div className="apparatus-block">
-      {editorial.length > 0 && (
+      {(unanchored.length > 0 || editorial.length > 0) && (
         <>
           <div className="section-title" style={{ fontSize: "12px" }}>
             Apparatus Criticus
           </div>
           <ol className="apparatus-list">
+            {unanchored.map((e) => (
+              <li key={e.id} className="apparatus-entry apparatus-entry-unanchored">
+                <span className="apparatus-num">{unanchoredLabel(e.id)}</span>
+                <div className="apparatus-la">{renderParagraphs(e.la)}</div>
+                {e.en && <div className="apparatus-en">{renderParagraphs(e.en)}</div>}
+              </li>
+            ))}
             {editorial.map((e) => (
               <li key={e.id} id={`fn-${e.id}`} className="apparatus-entry">
                 <span className="apparatus-num">{displayLabel(e.id)}</span>
@@ -314,6 +324,23 @@ function ApparatusBlock({ apparatus }: { apparatus: ApparatusEntry[] }) {
       )}
     </div>
   );
+}
+
+// `p526-ed` → "p. 526 (unnumbered)".
+function unanchoredLabel(id: string): string {
+  const m = id.match(/^p(\d+)-ed$/);
+  return m ? `p. ${m[1]} (unnumbered)` : id;
+}
+
+// An unanchored note's paragraphs are the printed ones: keep each as a block.
+function renderParagraphs(text: string): React.ReactNode {
+  const paras = text.split(/\n\n+/).filter(Boolean);
+  if (paras.length <= 1) return renderInline(text);
+  return paras.map((p, i) => (
+    <p key={i} className="apparatus-para" style={{ margin: i === 0 ? 0 : "0.5em 0 0" }}>
+      {renderInline(p)}
+    </p>
+  ));
 }
 
 // Translator's notes (the dikaisune rule, 2026-09-15): an English-only note in

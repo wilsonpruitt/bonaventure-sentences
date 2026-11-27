@@ -82,9 +82,10 @@ function parseApparatus(body) {
   // real entry without needing to match end-of-string.
   // A `---` rule between the last entry and `## Notes` is not part of that entry
   // (ruling (c), Vol VI Ecclesiastes work-close gate, 2026-10-11).
-  const text = app[1].replace(/\n\s*-{3,}\s*$/, "") + "\n[^__SENTINEL__]:";
-  const entries = [];
-  const re = /\[\^([^\]]+)\]:\s*([\s\S]*?)(?=\n\[\^[^\]]+\]:)/g;
+  const { rest, unanchored } = extractUnanchoredBlocks(app[1]);
+  const text = rest.replace(/\n\s*-{3,}\s*$/, "") + "\n[^__SENTINEL__]:";
+  const entries = [...unanchored];
+  const re =/\[\^([^\]]+)\]:\s*([\s\S]*?)(?=\n\[\^[^\]]+\]:)/g;
   let m;
   while ((m = re.exec(text)) !== null) {
     if (m[1] === "__SENTINEL__") break;
@@ -99,6 +100,47 @@ function parseApparatus(body) {
     });
   }
   return entries;
+}
+
+// Unanchored editorial notes (Vol VIII ruling 68, 2026-11-27). Quaracchi
+// occasionally prints a register note with no numeral and no body anchor; the
+// chunk carries it in `## Apparatus` as a block of the form
+//   **Unanchored, p. N[ — caption]** (description): **La.** <text>
+//   [further Latin paragraphs]
+//        **En.** <text>
+//   [further English paragraphs]
+// before or among the `[^id]:` defs (`bon-praec-c6` p. 526,
+// `bon-sol-c4-n20-27` p. 67). Each becomes
+// `{ id: "p<N>-ed", la, en, unanchored: true }`, with paragraph breaks kept as
+// "\n\n". The block runs to the next def, the next such block, or the end.
+// Returns the apparatus text with the blocks removed, so a block standing
+// among the defs is not swallowed into the def before it.
+function extractUnanchoredBlocks(appText) {
+  const unanchored = [];
+  const blockRe =
+    /(^|\n)\*\*Unanchored, p\. (\d+)[^*]*\*\*([\s\S]*?)(?=\n\[\^[^\]]+\]:|\n\*\*Unanchored, p\. |\n\s*-{3,}\s*$|$)/g;
+  const rest = appText.replace(blockRe, (_all, lead, page, content) => {
+    const laMatch = content.match(/\*\*La\.?\*\*\s*([\s\S]*?)(?=\*\*En\.?\*\*|$)/);
+    const enMatch = content.match(/\*\*En\.?\*\*\s*([\s\S]*)$/);
+    unanchored.push({
+      id: `p${page}-ed`,
+      la: laMatch ? cleanParagraphs(laMatch[1]) : "",
+      en: enMatch ? cleanParagraphs(enMatch[1]) : "",
+      unanchored: true,
+    });
+    return lead;
+  });
+  return { rest, unanchored };
+}
+
+// Like cleanApparatusEntry, but keeps paragraph breaks ("\n\n") — used only
+// for unanchored editorial notes, whose paragraphs are the printed ones.
+function cleanParagraphs(text) {
+  return text
+    .split(/\n\s*\n/)
+    .map((p) => cleanApparatusEntry(p))
+    .filter(Boolean)
+    .join("\n\n");
 }
 
 function cleanApparatusEntry(text) {
