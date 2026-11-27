@@ -324,3 +324,21 @@ Each item of `manual-review/vol8-soliloquium-workclose-gate.md` § THE DOCKET, *
 73. Ruling 20's commit takes `soliloquium` (`VOL8_WORKS` 28–67, `complete: true`) beside `triplici-via`; owed before the first Vol VIII deploy.
 74. **Plate deletion approved:** `raw/vision/vol8/p-029…p-067.png` and the 18 `/tmp/colcrop/vol8-*` files; p. 68 and the scouting / reference set kept.
 75. Opusc. II closes on the record once 57–74 are applied. No deploy now (ruling 11). *Lignum vitae* needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 76–88 — the *Lignum vitae* (Opusc. III) (Wilson, 2026-11-27: "Opus go")
+
+The decisions of `manual-review/lignum-vitae-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 75 + decision number):
+
+76. **Burn approved:** build the *Lignum vitae* (5 chunks + the tree-image commit + work-close gate, ≈ 2.1M tokens), one Opus agent per chunk, sequential. Nothing past Opusc. III is approved.
+77. Five chunks by *mysterium*: `bon-lv-prol` (68–70) · `bon-lv-m1` (71–75, ¶¶ 1–16) · `bon-lv-m2` (75–80, ¶¶ 17–32) · `bon-lv-m3` (80–86, ¶¶ 33–49) · `bon-lv-add` (86–87).
+78. The tree plate rendered as an image at the head of `bon-lv-prol` and on the landing page, its text transcribed in the plate's spelling and translated, with one line on its origin (editors' drawing, Prolegomena § 3 b; the pelican the draughtsman's).
+79. Whole-division ids, `paragraphs:` carrying the ¶ range, divisions 0–4.
+80. English title "The Tree of Life", slug `lignum-vitae`, book id 24.
+81. Versicles as italic display lines (anchors kept); table and strophes as verse blocks; the table's `»` transcribed as printed, "Jesus" in English.
+82. No `tr-headings` note.
+83. The Additamentum in scope, own chunk, attribution label "the genuine verses as reworked and expanded by later hands"; the editors' p. 87 bridge paragraph rendered and marked as theirs.
+84. *lignum* → "tree" at every site, *lignum crucis* "the tree of the cross", one `tr-lignum` note.
+85. ¶ 40 *charismatum dona* → "the gifts of the charisms" (ruling 62 stands elsewhere).
+86. Ps. 35:10 at ¶ 47 fails the exemption test → "in thy lumen we shall see lumen"; *lux omne lumen illuminans* "light illuminating every lumen".
+87. The new register rows as tabled, provisional until the work-close gate.
+88. Reminder recorded: before the first Vol VIII deploy (ruling 11, after this work's gate) — rulings 20 + 73 and ruling 78's image machinery.
