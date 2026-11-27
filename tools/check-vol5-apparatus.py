@@ -7290,6 +7290,11 @@ KNOWN_TOTALS_VOL8 = {
     68: 5,  # lv-prol; n.1 the editors' text-policy note. Plate-counted at bon-lv-prol (2026-11-27).
     69: 7,  # lv-prol; n.7 runs over the gutter. Plate-counted at bon-lv-prol (2026-11-27).
     70: 1,  # lv-prol (capitula table, anchor on finis optatus); runs over the gutter; leaf edge, forwards nothing. Plate-counted at bon-lv-prol (2026-11-27).
+    71: 10, # lv-m1; n.1 on the Fructus I heading, n.8 on a versicle; n.3 runs over the gutter. Plate-counted at bon-lv-m1 (2026-11-27).
+    72: 12, # lv-m1; n.4 on a versicle; n.7 runs over the gutter. Corrigenda row is to the TEXT (in cuno). Plate-counted at bon-lv-m1 (2026-11-27).
+    73: 11, # lv-m1; n.2 on a versicle; n.6 runs over the gutter. Plate-counted at bon-lv-m1 (2026-11-27).
+    74: 11, # lv-m1; n.3 on a versicle; no runover. Plate-counted at bon-lv-m1 (2026-11-27).
+    75: 13, # nn.1-4 lv-m1 (para 16), nn.5-13 lv-m2 (paras 17-18, below the in-column DE MYSTERIO PASSIONIS.); n.7 runs over the gutter. Plate-counted at bon-lv-m1 (2026-11-27).
 }
 
 KNOWN_TOTALS_BY_VOL = {

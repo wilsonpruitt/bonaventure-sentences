@@ -1587,6 +1587,12 @@ const WORKS = {
       // at bon-lv-prol on p. 68: UNANCHORED, as is every line of the stack
       // (p. 68 n. 1 anchors in the body at ¶ 1's *secundo*¹).
       0: "Prologus",
+      // `DE MYSTERIO ORIGINIS.` (centred capitals, IN-COLUMN at the head of
+      // p. 71's left column, not full measure) read in place at bon-lv-m1,
+      // word for word: UNANCHORED (p. 71 n. 1 anchors on the Fructus I
+      // heading below it). One chunk (bon-lv-m1, ¶¶ 1-16) holds the whole
+      // mysterium.
+      1: "De mysterio originis",
     },
   },
 };
