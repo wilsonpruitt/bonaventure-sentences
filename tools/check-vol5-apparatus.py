@@ -7306,6 +7306,7 @@ KNOWN_TOTALS_VOL8 = {
     84: 12, # lv-m3; n.8 on the para 45 versicle; XI/XII 7/5; n.6 runs over the gutter. Plate-counted at bon-lv-m3 (2026-11-27).
     85: 13, # lv-m3; n.7 anchors right, prints left; no runover. Plate-counted at bon-lv-m3 (2026-11-27).
     86: 4,  # MAIN register, all lv-m3 (para 49); n.4 runs over the gutter. The second register (Notae ad additamentum, p86a nn.1-3) is bon-lv-add's, to be entered as "86a": 3. Plate-counted at bon-lv-m3 (2026-11-27).
+    "86a": 3,  # Notae ad additamentum, all lv-add: n.1 on the ADDITAMENTUM heading (runs over the gutter), n.2 *versu*, n.3 *dignificans*. p.87 has NO register (blank below the text). Plate-counted at bon-lv-add (2026-11-27).
 }
 
 KNOWN_TOTALS_BY_VOL = {
