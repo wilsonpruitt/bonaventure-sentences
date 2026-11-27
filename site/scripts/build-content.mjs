@@ -309,6 +309,7 @@ const WORK_FACTS = {
   "oratio-dominica": { titleEn: "Exposition of the Lord’s Prayer", genre: "Scripture commentary", unit: ["text", "texts"] }, // Vol VII Appendix, ruling 172 (one chunk, the De reductione's unit)
   "triplici-via": { titleEn: "On the Threefold Way", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII ruling 15 (subtitle "The Fire of Love", alias Incendium amoris)
   soliloquium: { titleEn: "Soliloquy on the Four Mental Exercises", genre: "Mystical dialogue", unit: ["chapter", "chapters"] }, // Vol VIII ruling 50
+  "lignum-vitae": { titleEn: "The Tree of Life", genre: "Mystical treatise", unit: ["mystery", "mysteries"] }, // Vol VIII rulings 80, 87
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1564,6 +1565,30 @@ const WORKS = {
       4: "Capitulum IV: Quomodo anima per mentale exercitium debeat radium contemplationis reflectere ad superiora, ut videat duodecim gaudia caeli orta ex contemplatione vel inferiorum, vel exteriorum, vel interiorum, vel superiorum",
     },
   },
+  // TOME VIII, Opusculum III (Vol VIII rulings 76-88 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/lignum-vitae-pilot-scouting.md). Slug, English title and
+  // book id 24 per ruling 80. Five chunks by mysterium (ruling 77):
+  // bon-lv-prol (division 0: Prologus ¶¶ 1-6 + the capitula table of the 48
+  // verses + the tree plate's text), bon-lv-m1..m3 (divisions 1-3, the three
+  // mysteria, rendered "Myst. N"), bon-lv-add (division 4, the Additamentum,
+  // named type-first). Initial `C` for the Prologus's first word *Christo*
+  // (p. 68). Each later chunk adds its own division line after its heading is
+  // read in place, word for word.
+  "lignum-vitae": {
+    book: 24,
+    tome: 8,
+    title: "Lignum vitae",
+    initial: "C",
+    divisionLabel: "Mysteria and Additamentum",
+    divisions: {
+      // `PROLOGUS.` (centred capitals, full measure, under the ornamental rule
+      // of the `OPUSCULUM III.` / `LIGNUM VITAE` display stack) read in place
+      // at bon-lv-prol on p. 68: UNANCHORED, as is every line of the stack
+      // (p. 68 n. 1 anchors in the body at ¶ 1's *secundo*¹).
+      0: "Prologus",
+    },
+  },
 };
 
 // Chunk-level attribution (Vol VIII ruling 14): an additamentum printed after
@@ -1655,6 +1680,10 @@ function buildWorkChunkTitle(meta) {
     return `Coll. ${meta.division}`;
   // Flat works whose division is the quaestio (the three quaestiones disputatae).
   if (meta.workSlug === "scientia-christi") return `Quaest. ${meta.division}`;
+  // Lignum vitae (Vol VIII Opusc. III, ruling 77): divisions 1-3 are the three
+  // mysteria; the Prologus (0) is named by the division-0 branch above and the
+  // Additamentum (4) type-first.
+  if (meta.workSlug === "lignum-vitae") return `Myst. ${meta.division}`;
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;

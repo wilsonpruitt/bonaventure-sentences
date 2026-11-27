@@ -7286,6 +7286,10 @@ KNOWN_TOTALS_VOL8 = {
     65: 10, # sol-c4-n20-27; block L opens with p.64 n.8's tail; n.3 runs over the gutter. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
     66: 10, # sol-c4-n20-27; n.10 runs over the page onto p.67 L. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
     67: 4,  # sol-c4-n20-27; block L opens with p.66 n.10's tail; + the editors' unanchored closing statement (not counted). Work ends; ornamental rule, no EXPLICIT. Plate-counted at bon-sol-c4-n20-27 (2026-11-26).
+    # Opusc. III, Lignum vitae (bon-lv-).
+    68: 5,  # lv-prol; n.1 the editors' text-policy note. Plate-counted at bon-lv-prol (2026-11-27).
+    69: 7,  # lv-prol; n.7 runs over the gutter. Plate-counted at bon-lv-prol (2026-11-27).
+    70: 1,  # lv-prol (capitula table, anchor on finis optatus); runs over the gutter; leaf edge, forwards nothing. Plate-counted at bon-lv-prol (2026-11-27).
 }
 
 KNOWN_TOTALS_BY_VOL = {
