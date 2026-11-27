@@ -353,6 +353,105 @@ a { color: inherit; text-decoration: none; }
   font-style: italic;
   color: #4A2E10;
 }
+/* Verse blockquotes (hard-broken `> ` lines): one line per verse, a hanging
+   indent for a verse that wraps on a narrow screen. */
+.reader-verse .verse-line {
+  display: block;
+  padding-left: 1.25em;
+  text-indent: -1.25em;
+}
+
+/* Edition plate (Vol VIII ruling 78): image, origin line, transcription. */
+.plate-figure {
+  margin: 1.25rem 0 1.75rem;
+}
+.plate-image-link {
+  display: block;
+  max-width: 480px;
+  margin: 0 auto;
+}
+.plate-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(139, 105, 20, 0.3);
+}
+.plate-caption {
+  max-width: 40rem;
+  margin: 0.75rem auto 0;
+  font-size: 14px;
+  color: #4A2E10;
+}
+.plate-caption p {
+  margin: 0 0 0.4rem;
+}
+.plate-title {
+  font-family: var(--font-cinzel), serif;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: #8B6914;
+}
+.plate-open {
+  font-size: 13px;
+}
+.plate-text {
+  max-width: 48rem;
+  margin: 0.75rem auto 0;
+  font-size: 14px;
+}
+.plate-text summary {
+  cursor: pointer;
+  font-family: var(--font-cinzel), serif;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: #8B6914;
+  margin-bottom: 0.5rem;
+}
+.plate-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+.plate-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.plate-table th,
+.plate-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.35rem 0.5rem;
+  border-bottom: 1px solid rgba(139, 105, 20, 0.2);
+}
+.plate-table th {
+  font-weight: 600;
+  font-size: 13px;
+}
+.plate-table td[lang="la"] {
+  font-style: italic;
+}
+.plate-leaf {
+  display: block;
+}
+@media (max-width: 620px) {
+  .plate-table,
+  .plate-table thead,
+  .plate-table tbody,
+  .plate-table tr,
+  .plate-table td {
+    display: block;
+  }
+  .plate-table thead {
+    display: none;
+  }
+  .plate-table tr {
+    border-bottom: 1px solid rgba(139, 105, 20, 0.3);
+    padding: 0.35rem 0;
+  }
+  .plate-table td {
+    border-bottom: none;
+    padding: 0.15rem 0;
+  }
+}
 .translated-badge {
   display: inline-block;
   font-family: var(--font-cinzel), serif;

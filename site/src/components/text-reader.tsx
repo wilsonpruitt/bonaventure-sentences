@@ -502,6 +502,23 @@ function renderParas(
 
     if (trimmed.startsWith("> ")) {
       const quoted = trimmed.replace(/^>\s?/gm, "");
+      // VERSE: a blockquote whose lines end in a Markdown hard break (two
+      // trailing spaces) keeps its line breaks — the Lignum vitae table,
+      // strophes and Additamentum, the Threni verses. A blockquote without
+      // hard breaks (`> **Conclusio.** …`, apparatus intros) is unchanged.
+      if (/ {2,}\n/.test(quoted)) {
+        const lines = quoted.split(/ {2,}\n/);
+        nodes.push(
+          <blockquote key={i} className={`reader-blockquote reader-verse ${className}`}>
+            {lines.map((line, li) => (
+              <span key={li} className="verse-line">
+                {renderInline(line.replace(/\n/g, " "), pageMode)}
+              </span>
+            ))}
+          </blockquote>
+        );
+        return;
+      }
       nodes.push(
         <blockquote key={i} className={`reader-blockquote ${className}`}>
           {renderInline(quoted, pageMode)}

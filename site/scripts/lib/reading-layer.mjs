@@ -91,6 +91,21 @@ export function buildRecord({ book, dist, q }) {
       volume: book.tome ?? book.id,
       pagination,
     },
+    // An edition plate hosted by this chunk (Vol VIII ruling 78): the image
+    // reference, its alt text and origin line, and the plate's transcription.
+    ...(book.plate && book.plate.chunk === q.id
+      ? {
+          plate: {
+            image: `${SITE_URL}${book.plate.src}`,
+            width: book.plate.width,
+            height: book.plate.height,
+            alt: book.plate.alt,
+            title: book.plate.title,
+            origin: book.plate.origin,
+            transcription: book.plate.transcription,
+          },
+        }
+      : {}),
     source_text: q.latin || null,
     english: q.english || null,
     apparatus: {

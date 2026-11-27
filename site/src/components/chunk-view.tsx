@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PlateFigure } from "@/components/plate-figure";
 import {
   AttributionStatus,
   ChunkAttributionStatus,
@@ -124,6 +125,8 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
       <ChunkAttributionStatus question={question} style={{ marginTop: "-0.25rem", marginBottom: "0.5rem" }} />
 
       <CrossDivider />
+
+      {book.plate && book.plate.chunk === question.id && <PlateFigure plate={book.plate} />}
 
       {showContents && (
         <details className="chunk-contents" data-pagefind-ignore open={laHeads.length <= 12}>

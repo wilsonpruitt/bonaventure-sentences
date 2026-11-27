@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PlateFigure } from "@/components/plate-figure";
 import { tomePath, unitCount, chunkCount, pageSpan, divisionCountLabel, type Book } from "@/lib/content";
 import progress from "@/data/progress.json";
 
@@ -94,6 +95,7 @@ export function BookView({ book }: { book: Book }) {
           <p>{book.landing.note}</p>
         </section>
       )}
+      {book.plate && <PlateFigure plate={book.plate} searchable={false} />}
       <CrossDivider />
       <div className="section-title">{book.divisionLabel ?? "Distinctions"}</div>
 

@@ -1613,8 +1613,63 @@ const WORKS = {
       // additamentum. Chunk-level attribution "adauctum" (ruling 83).
       4: "Additamentum",
     },
+    // The tree plate (ruling 78): the edition's only illustration so far,
+    // bound between pp. 68 and 69 (PDF 199). Rendered at the head of `chunk`
+    // and on the work's landing page. The image is a crop of
+    // raw/vision/vol8/plate-lignum-vitae.png (300 dpi, gitignored) written to
+    // site/public/images/ at 1600 and 800 px wide. The transcription and
+    // translation are NOT kept here: they are read at build from the two
+    // tables under "THE TREE PLATE" in the chunk's `## Notes`, so the chunk
+    // stays their single source (see parsePlateTranscription).
+    plate: {
+      chunk: "bon-lv-prol",
+      src: "/images/lignum-vitae-plate.webp",
+      width: 1600,
+      height: 2404,
+      srcSmall: "/images/lignum-vitae-plate-800.webp",
+      widthSmall: 800,
+      alt:
+        "Engraved tree of life. The crucified Christ hangs on the trunk, which is lettered LIGNUM VITAE " +
+        "and carries banderoles reading ORIGO at its foot, PASSIO at mid-trunk and GLORIFICATIO above his " +
+        "head; over him a pelican feeds her young on a nest, under a banderole reading SIMILIS FACTUS SUM " +
+        "PELLICANO. Twelve branches, six on each side in three tiers, each end in a round fruit lettered " +
+        "with one of the twelve fruit titles and bear four heart-shaped leaves lettered with that fruit's " +
+        "verses on Jesus. The strophe O crux, frutex salvificus is lettered either side of the trunk above " +
+        "the roots, and the verse from Apocalypse 22 runs in an arc beneath them.",
+      title: "The tree of life: the plate bound between pp. 68 and 69",
+      origin:
+        "The 1898 editors had this sketch drawn and prefixed to the work as a faithful interpretation of the " +
+        "Prologue’s description (Prolegomena c. I § 3 b); the pelican and its banderole are the " +
+        "draughtsman’s addition, named neither in the text nor in the Prologue.",
+    },
   },
 };
+
+// Read the tree plate's transcription from the `## Notes` of its chunk: the
+// two Markdown tables that follow the "**THE TREE PLATE" paragraph (labels and
+// banderoles: place | Latin | English; fruits: fruit | its four leaves |
+// English), stopping at "Plate notes:". Throws if the shape changes, so the
+// figure can never ship half a transcription.
+function parsePlateTranscription(notes, chunkId) {
+  const start = notes.indexOf("**THE TREE PLATE");
+  const end = notes.indexOf("Plate notes:", start);
+  if (start < 0 || end < 0)
+    throw new Error(`build-content: no THE TREE PLATE block in ${chunkId} Notes`);
+  const tables = [];
+  let cur = null;
+  for (const line of notes.slice(start, end).split("\n")) {
+    if (!line.startsWith("|")) { cur = null; continue; }
+    if (/^\|[-|:\s]+\|\s*$/.test(line)) continue; // header separator
+    const cells = line.trim().replace(/^\||\|$/g, "").split(" | ").map((c) => c.trim());
+    if (!cur) { cur = { header: cells, rows: [] }; tables.push(cur); continue; }
+    if (cells.length !== 3)
+      throw new Error(`build-content: plate row in ${chunkId} has ${cells.length} cells: ${line}`);
+    cur.rows.push(cells);
+  }
+  if (tables.length !== 2 || tables[1].rows.length !== 12)
+    throw new Error(`build-content: ${chunkId} plate tables malformed (${tables.map((t) => t.rows.length)})`);
+  return tables.map((t) => ({ header: t.header, rows: t.rows }));
+}
 
 // Chunk-level attribution (Vol VIII ruling 14): an additamentum printed after
 // a genuine work carries the editors' verdict on ITSELF, not on the work, so
@@ -2018,6 +2073,22 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
           ...(bookWork.attribution ? { attribution: bookWork.attribution } : {}),
           ...(bookWork.appendix ? { appendix: true } : {}),
           ...(bookWork.landing ? { landing: bookWork.landing } : {}),
+          // An edition plate (ruling 78): registry fields plus the
+          // transcription tables read from its chunk's Notes.
+          ...(bookWork.plate
+            ? (() => {
+                const host = distinctions
+                  .flatMap((d) => d.questions)
+                  .find((q) => q.id === bookWork.plate.chunk);
+                if (!host) throw new Error(`build-content: plate chunk ${bookWork.plate.chunk} not built`);
+                return {
+                  plate: {
+                    ...bookWork.plate,
+                    transcription: parsePlateTranscription(host.notes || "", host.id),
+                  },
+                };
+              })()
+            : {}),
           ...(TOMES[bookWork.tome]
             ? {
                 tomeTitle: TOMES[bookWork.tome].title,

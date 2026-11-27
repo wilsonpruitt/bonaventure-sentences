@@ -88,6 +88,23 @@ export interface Book {
     verdictSource: string;
     note: string;
   };
+  // An edition plate (Vol VIII ruling 78: the Lignum vitae tree), shown at the
+  // head of `chunk` and on the work's landing page. `transcription` is read at
+  // build from the chunk's Notes tables: [header, rows] with three cells each.
+  plate?: Plate;
+}
+
+export interface Plate {
+  chunk: string;
+  src: string;
+  width: number;
+  height: number;
+  srcSmall: string;
+  widthSmall: number;
+  alt: string;
+  title: string;
+  origin: string;
+  transcription: { header: string[]; rows: string[][] }[];
 }
 
 export function loadAllContent(): Book[] {
