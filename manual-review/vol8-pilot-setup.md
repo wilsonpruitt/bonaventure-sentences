@@ -342,3 +342,25 @@ The decisions of `manual-review/lignum-vitae-pilot-scouting.md` § Decisions, ea
 86. Ps. 35:10 at ¶ 47 fails the exemption test → "in thy lumen we shall see lumen"; *lux omne lumen illuminans* "light illuminating every lumen".
 87. The new register rows as tabled, provisional until the work-close gate.
 88. Reminder recorded: before the first Vol VIII deploy (ruling 11, after this work's gate) — rulings 20 + 73 and ruling 78's image machinery.
+
+## Vol VIII rulings 89–105 — the *Lignum vitae* work-close gate (Wilson, 2026-11-28: "Approve")
+
+The docket of `manual-review/vol8-lignum-vitae-workclose-gate.md` § THE DOCKET, each **as its ⭐ recommendation**:
+
+89. Ruling 87's provisional rows ratified as the Opusc. III rows, binding the later Classis I works (the ruling-63 form).
+90. *arbor* and *lignum* both → "tree"; recorded, no edit (`tr-lignum` carries it).
+91. *stipes* (tree and cross) → "trunk" ratified.
+92. ¶ 35 / ¶ 39 *speciosus / pulcher* → "beautiful" (Douay) ratified; ruling 87's row scoped to *decor* "comeliness" / *pulcritudo* "beauty".
+93. ¶ 16 *dilectionis excessus* → "excess of dilection"; p. 79 n. 3 *excessum* → "departure"; p. 80 n. 7 *excessivi* → "excessive" ratified. No mental *excessus* in the work.
+94. *fons*: Ps. 41:2 (¶ 16) keeps "fountains"; Isai. 12:3 (¶ 30) "the Saviour's founts"; Ps. 35:10 (¶ 47) "the fount of life" — the ruling-86 test, ratified at all three.
+95. ¶ 46 *rationibus* → "accounts" ratified (ruling 41 reaches it).
+96. The new words outside the tables (*formositas*, *virtuositas*, *amoenitas*, *morose*, *claritas*, *miseratio*, *frutex*, *planctus*, *Virginis sponsus*) ratified as Opusc. III rows.
+97. The ratified corpus rules recorded as checked; no edit.
+98. **Transcribe as printed** p. 75 *sacrutus* (`m1`), p. 78 n. 7 *moleficos* (`m2`), p. 82 n. 2 *suom* and p. 83 n. 3 *grotiam* (`m3`), each with a "(so printed)" sentence in its chunk's Notes stating the intended reading (ruling 70's rule). English unchanged.
+99. Italics mismatches recorded; no pass.
+100. `adauctum` export keeps `author: null` with its `author_note`.
+101. J-16 (`Prolegom.` antecedent barrier) and J-17 (`nota` → `notam?`, with before/after byte comparison) queued in the J-list tool job.
+102. The p. 87 editors' bridge paragraph recorded as marked by `tr-editors`; no in-text label.
+103. **One code commit before the first Vol VIII deploy:** `VOL8_WORKS` (`triplici-via` 3–27, `soliloquium` 28–67, `lignum-vitae` 68–87, all `complete: true`), `WORKS_BY_VOL[8]`, the Classis I heading *Opuscula mystica* (ruling 6) on `/tome/8` and `/progress`; full site build verified in `site/out/`. Push and deploy each Wilson's separate OK.
+104. **Plate deletion approved:** `raw/vision/vol8/p-069…p-087.png` and the 18 `/tmp/colcrop/vol8-p0{72,78,84}-*` files; p. 68, p. 88, the reference set and `plate-lignum-vitae.png` kept.
+105. Opusc. III closes on the record once 98 and 103 are applied. No deploy from the close. Opusc. IV (*De quinque festivitatibus pueri Iesu*, from p. 88) needs its own mini-pilot and its own "which model, and go?".
