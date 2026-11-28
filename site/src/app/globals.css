@@ -1046,6 +1046,15 @@ a { color: inherit; text-decoration: none; }
   padding: 0.28rem 0;
   font-size: 14px;
 }
+/* Vol VIII ruling 6: the edition's class heading over a run of works. */
+.prog-classis {
+  font-family: var(--font-cinzel), serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #8B6914;
+  padding: 0.35rem 0 0.15rem;
+}
+.prog-classis em { font-family: var(--font-eb-garamond), serif; letter-spacing: 0; font-size: 13px; }
 .prog-work-title { color: #3D1810; }
 .prog-work--pending .prog-work-title { color: rgba(61,24,16,0.72); }
 .prog-work-count {

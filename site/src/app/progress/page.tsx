@@ -1,4 +1,6 @@
+import { Fragment } from "react";
 import Link from "next/link";
+import { ClassisHeading } from "@/components/tome-view";
 import { Illumination, CrossDivider, FleuronDivider } from "@/components/decorations";
 import progress from "@/data/progress.json";
 
@@ -23,6 +25,7 @@ type Volume = (typeof progress.volumes)[number] & {
     complete: boolean;
     approxEnd?: boolean;
     attribution?: string;
+    classis?: string;
   }[];
   pendingPages?: number;
   nonTextLeaves?: number;
@@ -313,9 +316,13 @@ export default function ProgressPage() {
                   )}
                 </p>)}
                 <div className="prog-works">
-                  {v.works.map((w) => (
+                  {v.works.map((w, i) => (
+                    <Fragment key={w.slug}>
+                    {/* Vol VIII ruling 6: the edition's class over a run of works. */}
+                    {w.classis && w.classis !== v.works![i - 1]?.classis && (
+                      <ClassisHeading classis={w.classis} className="prog-classis" />
+                    )}
                     <div
-                      key={w.slug}
                       className={`prog-work${w.complete ? "" : " prog-work--pending"}`}
                     >
                       <span className="prog-work-title">
@@ -334,6 +341,7 @@ export default function ProgressPage() {
                         {w.complete ? " · Complete" : ""}
                       </span>
                     </div>
+                    </Fragment>
                   ))}
                 </div>
               </>

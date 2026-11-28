@@ -199,7 +199,20 @@ const VOL7_WORKS = [
   { slug: "oratio-dominica", title: "Expositio Orationis Dominicae", first: 652, last: 655, complete: true, attribution: "dubium" },
 ];
 
-const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS };
+// Vol VIII, same contract (rulings 20, 73, 103). Unlike Vols VI and VII the
+// rows do not yet reach the volume's end (p. 678): a row is added as each
+// work closes at its gate. `classis` is the edition's own grouping (Vol VIII
+// ruling 6: Classis I, Classis II, then the Appendix), printed on /progress
+// and /tome/8 as a heading over its works; build-content.mjs's WORKS carries
+// the same string, and the two must agree.
+const CLASSIS_I = "Classis I. Opuscula mystica";
+const VOL8_WORKS = [
+  { slug: "triplici-via", title: "De triplici via", first: 3, last: 27, complete: true, classis: CLASSIS_I },
+  { slug: "soliloquium", title: "Soliloquium de quatuor mentalibus exercitiis", first: 28, last: 67, complete: true, classis: CLASSIS_I },
+  { slug: "lignum-vitae", title: "Lignum vitae", first: 68, last: 87, complete: true, classis: CLASSIS_I },
+];
+
+const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };
 
 const MEASURED_EXTENTS = {
   6: {
@@ -333,6 +346,7 @@ for (const dir of VOL_DIRS) {
       if (vol === 5 && !VOL5_WORKS.some((w) => w.slug === work)) unknownWorkSlugs.add(work);
       if (vol === 6 && !VOL6_WORKS.some((w) => w.slug === work)) unknownWorkSlugs.add(work);
       if (vol === 7 && !VOL7_WORKS.some((w) => w.slug === work)) unknownWorkSlugs.add(work);
+      if (vol === 8 && !VOL8_WORKS.some((w) => w.slug === work)) unknownWorkSlugs.add(work);
       if (!workPages.has(work)) workPages.set(work, new Set());
       for (const p of pages) workPages.get(work).add(p);
     }
@@ -443,8 +457,12 @@ const volumes = VOLUMES.map((v) => {
       extent: `pp. ${m.first}\u2013${m.last}`,
       // Begun as soon as one chunk carries its printed pages. A measured volume
       // is never marked complete from the count alone: that waits for its gate.
+      // Nor from a partial work list: the rows must reach the volume's last
+      // page (Vol VIII lists its works as they close, three of 31 so far).
       state:
-        WORKS_BY_VOL[v.n] && WORKS_BY_VOL[v.n].every((w) => w.complete)
+        WORKS_BY_VOL[v.n] &&
+        WORKS_BY_VOL[v.n].every((w) => w.complete) &&
+        Math.max(...WORKS_BY_VOL[v.n].map((w) => w.last)) >= m.last
           ? "complete"
           : done > 0
             ? "in-progress"
@@ -459,6 +477,7 @@ const volumes = VOLUMES.map((v) => {
               total: w.last - w.first + 1,
               complete: w.complete,
               ...(w.attribution ? { attribution: w.attribution } : {}),
+              ...(w.classis ? { classis: w.classis } : {}),
               approxEnd: false,
             })),
           }

@@ -80,6 +80,9 @@ export interface Book {
   // carried wherever the work title is printed, and the landing text.
   attribution?: "dubium";
   appendix?: boolean;
+  // Vol VIII ruling 6: the edition's class over a run of works, e.g.
+  // "Classis I. Opuscula mystica"; /tome/N heads each run with it.
+  classis?: string;
   landing?: {
     halfTitleLa: string;
     halfTitleEn: string;

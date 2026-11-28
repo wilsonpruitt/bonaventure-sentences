@@ -278,8 +278,11 @@ const TOMES = {
   // Tome VIII title page: "OPUSCULA VARIA AD THEOLOGIAM MYSTICAM ET RES
   // ORDINIS" (archive.org doctorisseraphic08bona; build-progress.mjs's
   // VOLUME_EXTENT[8].identity). Added with bon-trip-c1, the tome's first chunk,
-  // as the minimum the browse/tome pages need; the Classis I / Classis II /
-  // Appendix headings of Vol VIII ruling 6 are NOT designed here.
+  // as the minimum the browse/tome pages need. The Classis I / Classis II /
+  // Appendix headings of Vol VIII ruling 6 are carried per work, as
+  // `classis` on each WORKS entry (rulings 20, 73, 103), and rendered on
+  // /tome/8 as a heading wherever the value changes; build-progress.mjs's
+  // VOL8_WORKS carries the same string for /progress.
   8: { title: "Book VIII: Opuscula varia ad theologiam mysticam et res Ordinis", initial: "8" },
 };
 
@@ -313,6 +316,10 @@ const WORK_FACTS = {
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
+
+// Vol VIII's class headings (ruling 6), as the pilot's work map prints them.
+// Must match build-progress.mjs's CLASSIS_I.
+const VOL8_CLASSIS_I = "Classis I. Opuscula mystica";
 
 const WORKS = {
   breviloquium: {
@@ -1459,6 +1466,7 @@ const WORKS = {
     tome: 8,
     title: "De triplici via",
     initial: "E",
+    classis: VOL8_CLASSIS_I,
     // Vol VIII ruling 21a: the division list holds the three capitula and
     // the four additamenta printed after them.
     divisionLabel: "Capitula and Additamenta",
@@ -1524,6 +1532,7 @@ const WORKS = {
     tome: 8,
     title: "Soliloquium de quatuor mentalibus exercitiis",
     initial: "F",
+    classis: VOL8_CLASSIS_I,
     divisionLabel: "Capitula",
     divisions: {
       // `PROLOGUS.` (centred capitals, full measure, under the ornamental
@@ -1580,6 +1589,7 @@ const WORKS = {
     tome: 8,
     title: "Lignum vitae",
     initial: "C",
+    classis: VOL8_CLASSIS_I,
     divisionLabel: "Mysteria and Additamentum",
     divisions: {
       // `PROLOGUS.` (centred capitals, full measure, under the ornamental rule
@@ -2072,6 +2082,8 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
           // with the work, and the landing text is the registry's.
           ...(bookWork.attribution ? { attribution: bookWork.attribution } : {}),
           ...(bookWork.appendix ? { appendix: true } : {}),
+          // The edition's class heading over a run of works (Vol VIII ruling 6).
+          ...(bookWork.classis ? { classis: bookWork.classis } : {}),
           ...(bookWork.landing ? { landing: bookWork.landing } : {}),
           // An edition plate (ruling 78): registry fields plus the
           // transcription tables read from its chunk's Notes.

@@ -3,6 +3,22 @@ import { type tomeGroups, divisionCountLabel, pageSpan } from "@/lib/content";
 import { Illumination, CrossDivider } from "@/components/decorations";
 import { AttributionStatus } from "@/components/attribution-status";
 
+/** "Classis I. Opuscula mystica" → Classis I. *Opuscula mystica* */
+export function ClassisHeading({ classis, className = "section-title" }: { classis: string; className?: string }) {
+  const m = classis.match(/^(Classis [IVX]+\.)\s*(.+)$/);
+  return (
+    <div className={className}>
+      {m ? (
+        <>
+          {m[1]} <em>{m[2]}</em>
+        </>
+      ) : (
+        classis
+      )}
+    </div>
+  );
+}
+
 export function TomeView({ tome }: { tome: ReturnType<typeof tomeGroups>[number] }) {
   return (
     <div>
@@ -28,6 +44,10 @@ export function TomeView({ tome }: { tome: ReturnType<typeof tomeGroups>[number]
             heading after the tome's genuine works. */}
         {work.appendix && !tome.works[i - 1]?.appendix && (
           <div className="section-title">Appendix</div>
+        )}
+        {/* Vol VIII ruling 6: a class heading over each run of works. */}
+        {work.classis && work.classis !== tome.works[i - 1]?.classis && (
+          <ClassisHeading classis={work.classis} />
         )}
         <Link href={work.path} className="card-link">
           <div className="card">
