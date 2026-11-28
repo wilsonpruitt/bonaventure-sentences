@@ -394,7 +394,7 @@ My God, good Jesus, grant to me, although in every way undeserving and unworthy,
 
      **En.** The Vatican edition has *dulcedinis* (*of sweetness*, for *dulcoris*).
 
-[^p78-7]: **La.** Anselm., loc. cit.; allegatur Ioan. 9, 32. Pro *maledictos illos canes* Z *maledicos* (E F *maleficos*) *illos canes;* pro *vel leviter diceret* Vat. *vel leniter diceret;* post *inimicos suos* F W Z et 1 addunt *ex abundantia pietatis.*
+[^p78-7]: **La.** Anselm., loc. cit.; allegatur Ioan. 9, 32. Pro *maledictos illos canes* Z *maledicos* (E F *moleficos*) *illos canes;* pro *vel leviter diceret* Vat. *vel leniter diceret;* post *inimicos suos* F W Z et 1 addunt *ex abundantia pietatis.*
 
      **En.** Anselm, at the place cited; Ioan. 9:32 is adduced. For *maledictos illos canes* (*those accursed dogs*) Z has *maledicos* (*those slanderous dogs*; E F *maleficos*, *those evil-doing dogs*); for *vel leviter diceret* (*to speak even lightly*) the Vatican edition has *vel leniter diceret* (*to speak even gently*); after *inimicos suos* (*his enemies*) F W Z and 1 add *ex abundantia pietatis* (*out of the abundance of piety*).
 
@@ -532,7 +532,7 @@ My God, good Jesus, grant to me, although in every way undeserving and unworthy,
 - **p. 79's versicle prints *Iesus, sol morte pallidus:*** with an italic **colon** (read at 3×: two clear slanted dots), where every other versicle ends in a full stop and the table (p. 70) and the tree plate read *Iesus, sol morte pallidus* with no colon. Transcribed **as printed**, the colon kept in the Latin; the English versicle takes the full stop of its series. A Quaracchi slip of punctuation, non-blocking.
 - **p. 79 n. 4 prints `Luc. 23, 43-48`** (read at 2.5×), where the passage in view (the darkness, the veil, the centurion) is Luc. 23:44–48; v. 43 is *Hodie mecum eris in paradiso*. Transcribed as printed in both languages, non-blocking.
 - **p. 78 n. 2 prints `Luc 23, 26.`** without the full stop after *Luc*; transcribed as printed in the La., normalised in the En.
-- ⚠ **One type defect read through, the `bon-lv-m1` *sacratus* precedent:** p. 78 n. 7's variant prints ***moleficos*** (read at 4×): the first vowel is a closed round italic *o*-shape, where *maledicos* immediately before it sets the italic *a* with its tail. The word is the variant *maleficos* "evil-doing" (the raw reads `maleficosj`; *moleficos* is no Latin word), so the glyph is the worn or broken italic *a* of this fount, as on p. 75's *sacrutus*. **Transcribed *maleficos*** on that evidence, recorded here, not flagged.
+- ⚠ **One type defect read through, the `bon-lv-m1` *sacratus* precedent:** p. 78 n. 7's variant prints ***moleficos*** (read at 4×): the first vowel is a closed round italic *o*-shape, where *maledicos* immediately before it sets the italic *a* with its tail. The word is the variant *maleficos* "evil-doing" (the raw reads `maleficosj`; *moleficos* is no Latin word), so the glyph may be the worn or broken italic *a* of this fount, as on p. 75's *sacrutus*; but on the plate it looks like a whole letter. **Transcribed as printed, *moleficos* (so printed), per Vol VIII ruling 98 (ruling 70's rule, the *Soliloquium*'s p. 50 n. 5 *tac*).** The edition intends *maleficos*; the English (*those evil-doing dogs*) is unchanged.
 
 **⚖ CORRIGENDA, t. VIII p. 758:** no row for pp. 75–80 (the one row in pp. 68–87 is p. 72's, applied at `bon-lv-m1`). Nothing applied.
 

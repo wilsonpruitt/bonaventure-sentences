@@ -286,7 +286,7 @@ In thee therefore, as the end of all things, believing, hoping and loving *with 
 
      **En.** The allusions are to Exod. 2:5 ff., then Phil. 2:10. — Above, after *inferorum* (*of the underworld*) O P continue: *and, having received the crown of immortality* [U *and, having taken the crown of the flesh's mortality*], *he changed.* Then after *comam* (*the hair*) A C E F N W Z have *mutata veste carnis* (*the garment of the flesh being changed*) for *commutavit vestem carnis* (*he changed the garment of the flesh*); then *de aquis mortis assumtus* (*taken up out of the waters of death*) for *de aquis mortalitatis assumtus* (*taken up out of the waters of mortality*).
 
-[^p82-2]: **La.** Codd. A C F W Z et 1 *Iesus, sponsus ornatus* (qui titulus infra n. 44. habetur), et prosequuntur: *Vestitus siquidem spoliis, quae triumphando de Aegypto eduxerat, ergastulo videlicet infernalium tenebrarum, quadraginta post resurrectionem suam peractis diebus* etc. — De ascensione Domini vide Luc. 24, 50. 51. et Act. 1, 9-11.
+[^p82-2]: **La.** Codd. A C F W Z et 1 *Iesus, sponsus ornatus* (qui titulus infra n. 44. habetur), et prosequuntur: *Vestitus siquidem spoliis, quae triumphando de Aegypto eduxerat, ergastulo videlicet infernalium tenebrarum, quadraginta post resurrectionem suom peractis diebus* etc. — De ascensione Domini vide Luc. 24, 50. 51. et Act. 1, 9-11.
 
      **En.** Codices A C F W Z and 1 have *Jesus, the Bridegroom adorned* (a title found below at n. 44), and continue: *Clothed, then, with the spoils which he had led out in triumph from Egypt, that is, from the prison-house of the infernal darkness, forty days having been completed after his resurrection* etc. — On the Lord's ascension see Luc. 24:50–51 and Act. 1:9–11.
 
@@ -326,7 +326,7 @@ In thee therefore, as the end of all things, believing, hoping and loving *with 
 
      **En.** Eph. 4:11–12. — Above, for *mirabiliter operante* (*wondrously working*) the Vatican edition has *mirabiliter cooperante* (*wondrously co-working*).
 
-[^p83-3]: **La.** Vat. *per ignem* pro *in igne;* I O P R *etiam igne,* L *etiam in igne.* Superius pro *gratiam sanctificantem* D *gratiam et sanctificationem,* Q legit *gratiam tribuit sanctitatis et.*
+[^p83-3]: **La.** Vat. *per ignem* pro *in igne;* I O P R *etiam igne,* L *etiam in igne.* Superius pro *gratiam sanctificantem* D *gratiam et sanctificationem,* Q legit *grotiam tribuit sanctitatis et.*
 
      **En.** The Vatican edition has *per ignem* (*through fire*) for *in igne* (*in the fire*); I O P R *etiam igne* (*by fire also*), L *etiam in igne* (*in the fire also*). Above, for *gratiam sanctificantem* (*sanctifying grace*) D has *gratiam et sanctificationem* (*grace and sanctification*); Q reads *gratiam tribuit sanctitatis et* (*bestows the grace of holiness and*).
 
@@ -514,8 +514,8 @@ In thee therefore, as the end of all things, believing, hoping and loving *with 
 - **p. 82 n. 7 prints `Act. 1, 1-4`** (read at 4×: both *1*s carry the flag of this fount's *1*, against the *4* that closes the range): the descent of the Spirit on the fiftieth day, which ¶ 39 narrates, is **Act. 2:1–4**; Act. 1:1–4 is the prologue and the promise. Transcribed as printed in both languages; non-blocking.
 
 ⚠ **Type defects read through (the `bon-lv-m1` *sacratus* / `bon-lv-m2` *moleficos* precedent), each read at ≥ 4×:**
-- **p. 82 n. 2 prints *suom*** (*quadraginta post resurrectionem suom peractis diebus*, read at 5×): the italic *a* closed into an *o*-shape, where *peractis* beside it sets the tailed italic *a*. *suom* is no Latin word; **transcribed *suam***.
-- **p. 83 n. 3 prints *grotiam*** (*Q legit grotiam tribuit*, read at 4×): the same worn italic *a*, against *sanctitatis* in the same line; the note has *gratiam* twice two lines above. **Transcribed *gratiam***.
+- **p. 82 n. 2 prints *suom*** (*quadraginta post resurrectionem suom peractis diebus*, read at 5×): the italic *a* closed into an *o*-shape, where *peractis* beside it sets the tailed italic *a*. *suom* is no Latin word, but on the plate the glyph looks like a whole letter: **transcribed as printed, *suom* (so printed), per Vol VIII ruling 98 (ruling 70's rule, the *Soliloquium*'s p. 50 n. 5 *tac*).** The edition intends *suam*; the English is unchanged.
+- **p. 83 n. 3 prints *grotiam*** (*Q legit grotiam tribuit*, read at 4×): the same worn italic *a*, against *sanctitatis* in the same line; the note has *gratiam* twice two lines above. On the plate the glyph looks like a whole letter: **transcribed as printed, *grotiam* (so printed), per Vol VIII ruling 98 (ruling 70's rule, the *Soliloquium*'s p. 50 n. 5 *tac*).** The edition intends *gratiam*; the English is unchanged.
 - **p. 83 n. 10 prints *in line Q*** (read at 6×): the *ﬁ* ligature with the head of its *f* uninked, so the word reads *line*; p. 86 n. 4 prints the same ligature whole in *in fine prologi*. *in line* gives no sense in the note; **transcribed *in fine***.
 - ¶ 43 *qui* (*et qui acceperunt*, read at 7×) prints with the joining stroke of the italic *u* faint, so it can look like *qiii*; it is *qui*, not a variant, and is recorded only so that a later reader does not re-raise it.
 
