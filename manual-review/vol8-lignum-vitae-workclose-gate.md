@@ -261,3 +261,7 @@ Otherwise none to any chunk, tool or site file: every tool already knew `bon-lv-
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`.
+
+## CLOSED (2026-11-28)
+
+Wilson approved docket 89–105 as recommended ("Approve"); recorded as Vol VIII rulings 89–105 (`99d3ad3`). Applied: ruling 98, the four tokens transcribed as printed (`0f80d9a`; ledger 50,822 → 50,822, QA 217 → 217); ruling 103, `VOL8_WORKS` + `WORKS_BY_VOL[8]` + the Classis I *Opuscula mystica* heading on `/tome/8` and `/progress` (`bb9bdcb`; volume-complete test now also requires the listed works to reach the volume's last page, so Vol VIII reads in progress; full build passed, checked at 390 px in `site/out/`). Ruling 104: pp. 69–87 plates and 18 colcrops deleted; p. 68, p. 88, reference set and `plate-lignum-vitae.png` kept. **Opusc. III is closed.** Push and the first Vol VIII deploy (ruling 11) await Wilson's separate OKs. Opusc. IV needs its own mini-pilot and burn ask.
