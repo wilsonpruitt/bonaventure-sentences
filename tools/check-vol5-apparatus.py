@@ -7307,6 +7307,15 @@ KNOWN_TOTALS_VOL8 = {
     85: 13, # lv-m3; n.7 anchors right, prints left; no runover. Plate-counted at bon-lv-m3 (2026-11-27).
     86: 4,  # MAIN register, all lv-m3 (para 49); n.4 runs over the gutter. The second register (Notae ad additamentum, p86a nn.1-3) is bon-lv-add's, to be entered as "86a": 3. Plate-counted at bon-lv-m3 (2026-11-27).
     "86a": 3,  # Notae ad additamentum, all lv-add: n.1 on the ADDITAMENTUM heading (runs over the gutter), n.2 *versu*, n.3 *dignificans*. p.87 has NO register (blank below the text). Plate-counted at bon-lv-add (2026-11-27).
+    # Opusc. IV, De quinque festivitatibus (bon-fest-).
+    88: 5,  # fest-c1; Prologus nn.1-3, Fest. I nn.4-5; no runover. Plate-counted at bon-fest-c1 (2026-11-28).
+    89: 9,  # fest-c1; no runover. Plate-counted at bon-fest-c1 (2026-11-28).
+    90: 10, # fest-c1; n.10 the Vatican interpolation (Tu ergo, o anima...); no runover. Plate-counted at bon-fest-c1 (2026-11-28).
+    91: 9,  # fest-c1; n.1 the Vatican interpolation; Fest. I/II 1/8; n.4 runs over the gutter. Plate-counted at bon-fest-c1 (2026-11-28).
+    92: 10, # fest-c1; n.9 the Vatican interpolation; Fest. II/III 1/9; n.7 runs over the gutter. Plate-counted at bon-fest-c1 (2026-11-28).
+    93: 9,  # fest-c1; n.5 the Vatican interpolation; Fest. III/IV 2/7; n.5 runs over the gutter. Plate-counted at bon-fest-c1 (2026-11-28).
+    94: 9,  # fest-c1; n.2 the Vatican interpolation; Fest. IV/V 4/5; no runover. Plate-counted at bon-fest-c1 (2026-11-28).
+    95: 7,  # MAIN register, all fest-c1 (Fest. V paras 3-4, above Explicit.); n.4 runs over the gutter. The second register (Notae ad additamentum, p95a nn.1-3, n.3 running over onto p.96) is bon-fest-add1's, to be entered as "95a": 3. Plate-counted at bon-fest-c1 (2026-11-28).
 }
 
 KNOWN_TOTALS_BY_VOL = {

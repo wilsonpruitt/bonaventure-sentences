@@ -50010,6 +50010,74 @@ bon-thren-prooem	7	apparatus:p609-11	p609-11	scripture	apparatus-explicit	Rom. 8
 bon-thren-prooem	7	apparatus:p609-17	p609-17	scripture	apparatus-explicit	Ezech. 9, 4	Ezech 9:4	A	verse			
 bon-thren-prooem	7	apparatus:p610-1	p610-1	crossref	page	supra pag. 609, nota 6	bon-thren-prooem		chunk			fn-p609-6
 bon-thren-prooem	7	apparatus:p610-3	p610-3	scripture	apparatus-explicit	Isai. 1, 4	Isai 1:4	A	verse			
+bon-fest-c1	8	apparatus:p88-2	p88-2	scripture	apparatus-explicit	Psalm. 83, 7	Ps 83:7	A	verse			
+bon-fest-c1	8	apparatus:p88-5	p88-5	scripture	apparatus-explicit	Psalm. 83, 7	Ps 83:7	A	verse			
+bon-fest-c1	8	apparatus:p89-1	p89-1	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-fest-c1	8	apparatus:p89-1	p89-1	scripture	apparatus-explicit	Luc. 1, 35	Luc 1:35	A	verse			
+bon-fest-c1	8	apparatus:p89-2	p89-2	crossref	lucam	Comment. in Luc. c. 8. n. 22	bon-luc-c8-v11-21		chunk			
+bon-fest-c1	8	apparatus:p89-2	p89-2	scripture	apparatus-explicit	II. Petr. 1, 19	2Petr 1:19	A	verse			
+bon-fest-c1	8	apparatus:p89-2	p89-2	scripture	apparatus-explicit	Isai. 9, 6	Isai 9:6	A	verse			
+bon-fest-c1	8	apparatus:p89-2	p89-2	scripture	apparatus-explicit	Isai. 26, 18	Isai 26:18	A	verse			
+bon-fest-c1	8	apparatus:p89-2	p89-2	scripture	apparatus-explicit	Matth. 12, 50	Matth 12:50	A	verse			
+bon-fest-c1	8	apparatus:p89-4	p89-4	scripture	apparatus-explicit	Luc. 1, 39	Luc 1:39	A	verse			
+bon-fest-c1	8	apparatus:p89-5	p89-5	scripture	apparatus-explicit	Phil. 3, 19	Phil 3:19	A	verse			
+bon-fest-c1	8	apparatus:p90-2	p90-2	crossref	page	supra pag. 46, nota 7	bon-sol-c2-n1-12		chunk			fn-p46-7
+bon-fest-c1	8	apparatus:p90-4	p90-4	scripture	apparatus-explicit	Isai. 59, 1	Isai 59:1	A	verse			
+bon-fest-c1	8	apparatus:p90-4	p90-4	scripture	anaphor->apparatus-explicit	ibid. 50, 2	Isai 50:2	A	verse	yes	Isai. 59, 1	
+bon-fest-c1	8	apparatus:p90-4	p90-4	scripture	apparatus-explicit	Rom. 10, 2	Rom 10:2	A	verse			
+bon-fest-c1	8	apparatus:p90-7	p90-7	scripture	apparatus-explicit	Matth. 19, 27	Matth 19:27	A	verse			
+bon-fest-c1	8	apparatus:p90-8	p90-8	scripture	apparatus-explicit	Cor. 12, 2-4	2Cor 12:2-4	A	verse			
+bon-fest-c1	8	apparatus:p90-8	p90-8	scripture	apparatus-explicit	Luc. 7, 37	Luc 7:37	A	verse			
+bon-fest-c1	8	apparatus:p90-8	p90-8	scripture	apparatus-explicit	Ioan. 20, 1	Ioan 20:1	A	verse			
+bon-fest-c1	8	apparatus:p90-9	p90-9	scripture	apparatus-explicit	Act. 10, 34	Act 10:34	A	verse			
+bon-fest-c1	8	apparatus:p91-1	p91-1	scripture	apparatus-explicit	I. Ioan. 4, 1	1Ioan 4:1	A	verse			
+bon-fest-c1	8	apparatus:p91-3	p91-3	scripture	apparatus-explicit	Luc. 2, 13	Luc 2:13	A	verse			
+bon-fest-c1	8	apparatus:p91-4	p91-4	scripture	apparatus-explicit	Gal. 5, 17	Gal 5:17	A	verse			
+bon-fest-c1	8	apparatus:p91-4	p91-4	scripture	apparatus-explicit	Rom. 7, 22	Rom 7:22	A	verse			
+bon-fest-c1	8	apparatus:p91-6	p91-6	crossref	page	supra pag. 48	bon-sol-c2-n1-12		chunk			
+bon-fest-c1	8	apparatus:p91-6	p91-6	scripture	apparatus-explicit	Matth. 11, 29	Matth 11:29	A	verse			
+bon-fest-c1	8	apparatus:p91-7	p91-7	crossref	page	tom. VII. pag. 21, nota 10	bon-luc-c1-v26-38		chunk			fn-p21-10
+bon-fest-c1	8	apparatus:p91-9	p91-9	scripture	apparatus-explicit	Psalm. 33, 9	Ps 33:9	A	verse			
+bon-fest-c1	8	apparatus:p91-9	p91-9	scripture	apparatus-explicit	Sap. 12, 1	Sap 12:1	A	verse			
+bon-fest-c1	8	apparatus:p92-2	p92-2	scripture	apparatus-explicit	Luc. 2, 21	Luc 2:21	A	verse			
+bon-fest-c1	8	apparatus:p92-4	p92-4	crossref	page	supra pag. 43, nota 1	bon-sol-c1-n29-46		chunk			fn-p43-1
+bon-fest-c1	8	apparatus:p92-4	p92-4	crossref	anaphor->page	ibid.	bon-sol-c1-n29-46		chunk	yes	supra pag. 43, nota 1	
+bon-fest-c1	8	apparatus:p92-5	p92-5	scripture	apparatus-explicit	Act. 3, 6	Act 3:6	A	verse			
+bon-fest-c1	8	apparatus:p92-5	p92-5	scripture	anaphor->apparatus-explicit	loc. cit.	Act 3:6	A	verse	yes	Act. 3, 6	
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	Matth. 1, 21	Matth 1:21	A	verse			
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	Luc. 1, 32	Luc 1:32	A	verse			
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	Hebr. 1, 3	Hebr 1:3	A	verse			
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	Ioan. 1, 1	Ioan 1:1	A	verse			
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	I. Cor. 1, 24	1Cor 1:24	A	verse			
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	Hebr. 1, 2	Hebr 1:2	A	verse			
+bon-fest-c1	8	apparatus:p92-7	p92-7	scripture	apparatus-explicit	I. Tim. 6, 15	1Tim 6:15	A	verse			
+bon-fest-c1	8	apparatus:p92-9	p92-9	scripture	apparatus-explicit	Luc. 2, 21	Luc 2:21	A	verse			
+bon-fest-c1	8	apparatus:p93-4	p93-4	scripture	apparatus-explicit	Matth. 2, 2	Matth 2:2	A	verse			
+bon-fest-c1	8	apparatus:p93-6	p93-6	crossref	page	supra pag. 66	bon-sol-c4-n20-27		chunk			
+bon-fest-c1	8	apparatus:p93-7	p93-7	scripture	apparatus-explicit	Matth. 2, 2	Matth 2:2	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Matth. 2, 5	Matth 2:5	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Ps. 101, 5	Ps 101:5	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Ps. 113, 2	Ps 113:2	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Ps. 103, 1	Ps 103:1	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Rom. 10, 10	Rom 10:10	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Matth. 5, 6	Matth 5:6	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Rom. 10, 6	Rom 10:6	A	verse			
+bon-fest-c1	8	apparatus:p93-8	p93-8	scripture	apparatus-explicit	Rom. 4, 2	Rom 4:2	A	verse			
+bon-fest-c1	8	apparatus:p93-9	p93-9	scripture	apparatus-explicit	Matth. 2, 11	Matth 2:11	A	verse			
+bon-fest-c1	8	apparatus:p94-1	p94-1	crossref	page	supra pag. 50, nota 4	bon-sol-c2-n13-20		chunk			fn-p50-4
+bon-fest-c1	8	apparatus:p94-2	p94-2	scripture	apparatus-explicit	Matth. 2, 11	Matth 2:11	A	verse			
+bon-fest-c1	8	apparatus:p94-2	p94-2	scripture	apparatus-explicit	Ioan. 3, 1	Ioan 3:1	A	verse			
+bon-fest-c1	8	apparatus:p94-2	p94-2	scripture	apparatus-explicit	Cant. 3, 1	Cant 3:1	A	verse			
+bon-fest-c1	8	apparatus:p94-2	p94-2	scripture	apparatus-explicit	Luc. 2, 43	Luc 2:43	A	verse			
+bon-fest-c1	8	apparatus:p94-5	p94-5	scripture	apparatus-explicit	Luc. 2, 22	Luc 2:22	A	verse			
+bon-fest-c1	8	apparatus:p94-7	p94-7	scripture	apparatus-explicit	Luc. 1, 39	Luc 1:39	A	verse			
+bon-fest-c1	8	apparatus:p94-9	p94-9	scripture	apparatus-explicit	Cant. 6, 12	Cant 6:12	A	verse			
+bon-fest-c1	8	apparatus:p95-1	p95-1	scripture	apparatus-explicit	Matth. 11, 29	Matth 11:29	A	verse			
+bon-fest-c1	8	apparatus:p95-1	p95-1	scripture	apparatus-explicit	Isai. 32, 18	Isai 32:18	A	verse			
+bon-fest-c1	8	apparatus:p95-3	p95-3	scripture	apparatus-explicit	Matth. 11, 28	Matth 11:28	A	verse			
+bon-fest-c1	8	apparatus:p95-5	p95-5	scripture	apparatus-explicit	Isai. 26, 12	Isai 26:12	A	verse			
+bon-fest-c1	8	apparatus:p95-6	p95-6	scripture	apparatus-explicit	II. Cor. 1, 3	2Cor 1:3	A	verse			
+bon-fest-c1	8	apparatus:p95-7	p95-7	scripture	apparatus-explicit	Hebr. 1, 3	Hebr 1:3	A	verse			
 bon-lv-add	8	apparatus:p86a-1	p86a-1	crossref	anaphor->page	loc. cit.	bon-lv-prol		chunk	cross-chunk	bon-lv-m3: pag. 69	
 bon-lv-m1	8	apparatus:p71-2	p71-2	scripture	apparatus-explicit	Hebr. 1, 2	Hebr 1:2	A	verse			
 bon-lv-m1	8	apparatus:p71-6	p71-6	scripture	apparatus-explicit	Gal. 4, 4	Gal 4:4	A	verse			

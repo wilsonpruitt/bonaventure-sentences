@@ -313,6 +313,7 @@ const WORK_FACTS = {
   "triplici-via": { titleEn: "On the Threefold Way", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII ruling 15 (subtitle "The Fire of Love", alias Incendium amoris)
   soliloquium: { titleEn: "Soliloquy on the Four Mental Exercises", genre: "Mystical dialogue", unit: ["chapter", "chapters"] }, // Vol VIII ruling 50
   "lignum-vitae": { titleEn: "The Tree of Life", genre: "Mystical treatise", unit: ["mystery", "mysteries"] }, // Vol VIII rulings 80, 87
+  "quinque-festivitatibus": { titleEn: "On the Five Feasts of the Child Jesus", genre: "Mystical treatise", unit: ["feast", "feasts"] }, // Vol VIII rulings 110, 115
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1653,7 +1654,40 @@ const WORKS = {
         "draughtsman’s addition, named neither in the text nor in the Prologue.",
     },
   },
-};
+
+  // TOME VIII, Opusculum IV (Vol VIII rulings 106-115 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/quinque-festivitatibus-pilot-scouting.md). Slug, English
+  // title and book id 25 per ruling 110. Three chunks (ruling 107):
+  // bon-fest-c1 (division 1: the body, Prologus + Festivitates I-V, pp. 88-95,
+  // named "Festivitates I–V"; five paragraph runs restarting at 1 in each
+  // Festivitas, so no `paragraphs:` field, ruling 112), then bon-fest-add1 and
+  // bon-fest-add2 (division 2, the Additamenta, `type: additamentum`,
+  // `additamentum: 1 | 2`, named type-first; attribution "interpolatio",
+  // ruling 109, built with add1). Initial `C` for the Prologus's first word
+  // *Cum* (p. 88). `Festivitas N.` → "Feast N." in English (ruling 111).
+  "quinque-festivitatibus": {
+    book: 25,
+    tome: 8,
+    title: "De quinque festivitatibus pueri Iesu",
+    initial: "C",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Feasts and Additamenta",
+    divisions: {
+      // The body, read in place at bon-fest-c1: the `OPUSCULUM IV.` / `DE
+      // QUINQUE FESTIVITATIBUS` / `PUERI IESU` display stack and `PROLOGUS.`
+      // (p. 88), then five full-measure small-capital `Festivitas N.` headings
+      // with italic subtitles (pp. 88, 91, 92, 93, 94), every one UNANCHORED:
+      // I *Quomodo Filius Dei, Christus Iesus a mente devota spiritualiter
+      // concipiatur*; II *Quomodo Filius Dei in mente devota spiritualiter
+      // nascatur*; III *Quomodo infans Iesus a devota anima spiritualiter sit
+      // nominandus*; IV *Quomodo Filius Dei a devota anima cum Magis sit
+      // spiritualiter quaerendus et adorandus*; V *Quomodo Filius Dei a devota
+      // anima spiritualiter praesentetur in templo*. Ends on `Explicit.` at the
+      // foot of p. 95's right column, above `ADDITAMENTUM I.`
+      1: "De quinque festivitatibus",
+    },
+  },};
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
 // two Markdown tables that follow the "**THE TREE PLATE" paragraph (labels and
@@ -1784,6 +1818,10 @@ function buildWorkChunkTitle(meta) {
   // mysteria; the Prologus (0) is named by the division-0 branch above and the
   // Additamentum (4) type-first.
   if (meta.workSlug === "lignum-vitae") return `Myst. ${meta.division}`;
+  // De quinque festivitatibus (Vol VIII Opusc. IV, ruling 107): division 1 is
+  // the whole body (Prologus + Festivitates I-V, one chunk); the Additamenta
+  // (division 2) are named type-first above.
+  if (meta.workSlug === "quinque-festivitatibus") return "Festivitates I–V";
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;
