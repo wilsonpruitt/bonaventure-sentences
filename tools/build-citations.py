@@ -1414,6 +1414,9 @@ PRINTED_SLIPS = [
      "bon-ioan-c13-v21-30",
      "ruling 103/145 — p. 432 n. 9's page cross-reference lands in the wrong chunk "
      "(the passage meant is p. 430 n. 7)"),
+    # Vol VIII ruling 123 (the Opusc. IV De quinque festivitatibus work-close gate).
+    ("bon-fest-add2", "apparatus:p97-4", "p97-4", "Marc 66:22", "Marc 6:22",
+     "ruling 123 — p. 97 n. 4 prints `Marc. 66, 22`"),
 ]
 
 
