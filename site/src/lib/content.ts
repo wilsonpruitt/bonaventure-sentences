@@ -76,6 +76,7 @@ export interface Book {
   tome?: number;
   initial?: string; // Illumination glyph, e.g. "B" for Breviloquium
   divisionLabel?: string; // e.g. "Parts" — UI label replacing "Distinctions"
+  countLabel?: string; // e.g. "5 feasts and 2 additamenta" — overrides divisionCountLabel
   tomeTitle?: string; // e.g. "Book V: Opuscula Theologica" — container entry
   tomeInitial?: string; // Illumination glyph for that container, e.g. "5"
   // Tome VII Appendix works only (Vol VII ruling 162): the editors' grade,
@@ -161,6 +162,7 @@ export function tomeGroups(books: Book[]) {
  *  Division 0 is a prologue, not a numbered division, so it is excluded from
  *  the count: the Breviloquium's prologue is not one of its seven partes. */
 export function divisionCountLabel(book: Book): string {
+  if (book.countLabel) return book.countLabel;
   const n = book.distinctions.filter((d) => d.id !== 0).length;
   if (!book.divisionLabel) return `${n} distinction${n !== 1 ? "s" : ""}`;
   const label = n === 1 ? book.divisionLabel.replace(/s$/, "") : book.divisionLabel;

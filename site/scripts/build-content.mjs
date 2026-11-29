@@ -1471,6 +1471,7 @@ const WORKS = {
     // Vol VIII ruling 21a: the division list holds the three capitula and
     // the four additamenta printed after them.
     divisionLabel: "Capitula and Additamenta",
+    countLabel: "3 capitula and 4 additamenta",
     divisions: {
       // `Capitulum I.` (centred small capitals, full measure, ~0.45 of p. 3,
       // under the Prologus) and its italic subtitle read in place at
@@ -1592,6 +1593,7 @@ const WORKS = {
     initial: "C",
     classis: VOL8_CLASSIS_I,
     divisionLabel: "Mysteria and Additamentum",
+    countLabel: "3 mysteria and an additamentum",
     divisions: {
       // `PROLOGUS.` (centred capitals, full measure, under the ornamental rule
       // of the `OPUSCULUM III.` / `LIGNUM VITAE` display stack) read in place
@@ -1673,6 +1675,7 @@ const WORKS = {
     initial: "C",
     classis: VOL8_CLASSIS_I,
     divisionLabel: "Feasts and Additamenta",
+    countLabel: "5 feasts and 2 additamenta",
     divisions: {
       // The body, read in place at bon-fest-c1: the `OPUSCULUM IV.` / `DE
       // QUINQUE FESTIVITATIBUS` / `PUERI IESU` display stack and `PROLOGUS.`
@@ -2134,6 +2137,9 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
           tome: bookWork.tome,
           initial: bookWork.initial,
           divisionLabel: bookWork.divisionLabel,
+          // A work whose divisions do not count its own parts (one chunk holding
+          // five feasts; additamenta beside capitula) states the count itself.
+          ...(bookWork.countLabel ? { countLabel: bookWork.countLabel } : {}),
           // Appendix works (Vol VII ruling 162): the attribution flag travels
           // with the work, and the landing text is the registry's.
           ...(bookWork.attribution ? { attribution: bookWork.attribution } : {}),
