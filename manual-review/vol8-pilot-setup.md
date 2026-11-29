@@ -364,3 +364,18 @@ The docket of `manual-review/vol8-lignum-vitae-workclose-gate.md` § THE DOCKET,
 103. **One code commit before the first Vol VIII deploy:** `VOL8_WORKS` (`triplici-via` 3–27, `soliloquium` 28–67, `lignum-vitae` 68–87, all `complete: true`), `WORKS_BY_VOL[8]`, the Classis I heading *Opuscula mystica* (ruling 6) on `/tome/8` and `/progress`; full site build verified in `site/out/`. Push and deploy each Wilson's separate OK.
 104. **Plate deletion approved:** `raw/vision/vol8/p-069…p-087.png` and the 18 `/tmp/colcrop/vol8-p0{72,78,84}-*` files; p. 68, p. 88, the reference set and `plate-lignum-vitae.png` kept.
 105. Opusc. III closes on the record once 98 and 103 are applied. No deploy from the close. Opusc. IV (*De quinque festivitatibus pueri Iesu*, from p. 88) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 106–115 — *De quinque festivitatibus pueri Iesu* (Opusc. IV) (Wilson, 2026-11-28: "Opus go")
+
+The decisions of `manual-review/quinque-festivitatibus-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 105 + decision number):
+
+106. **Burn approved:** build *De quinque festivitatibus* (3 chunks + work-close gate + the attribution-label code line, ≈ 1.2M tokens, range 1.05–1.35M), one Opus agent per chunk, sequential. Nothing past Opusc. IV is approved.
+107. Manifest: ONE body chunk `bon-fest-c1` (pp. 88–95, Prologus + Festivitates I–V) + `bon-fest-add1` (95–96) + `bon-fest-add2` (96–98).
+108. The Additamenta one chunk each (two).
+109. New chunk-level attribution value `interpolatio`: status line "An additamentum: the Quaracchi editors print this after the work as a later interpolation into the text (codd. F G and the Vatican edition), removed from the genuine work", tag "later interpolation"; `author: null` per rulings 19 / 100.
+110. English title "On the Five Feasts of the Child Jesus", slug `quinque-festivitatibus`, prefix `bon-fest-`, book id 25.
+111. `Festivitas N.` → "Feast N.", italic subtitles rendered, no `tr-headings` note.
+112. No `paragraphs:` on `bon-fest-c1`; the five ¶ runs recorded in its Notes; J-18 (section-scoped `#fN-n-M` anchors) queued in the J-list tool job.
+113. The five apparatus interpolations (pp. 90–94) rendered in full as apparatus notes, Latin and English (ruling 52's form).
+114. Fest. III ¶ 1's Holy-Name series → "virtuous, gracious, joyous, delicious, glorious", with a `tr-virtuosum` note giving "powerful".
+115. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
