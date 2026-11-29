@@ -195,3 +195,17 @@ None. Nothing in any chunk, tool or site file was changed. The ledger pair was r
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`.
+
+## RULINGS APPLIED — CLOSED (2026-11-29)
+
+Wilson approved docket 116–132 as recommended ("approve all"); recorded as Vol VIII rulings 116–132 (`3e16538`). Applied:
+
+- **Ruling 118** (`85a1aaa`): `bon-fest-c1` English p. 89 "the company and **converse** of men still living in worldly fashion"; the Notes' *conversatio* row records the exception (the row stays "conduct" for manner of life). No other site in the chunk or the register carried the phrase.
+- **Ruling 123** (`9281faa`): one `PRINTED_SLIPS` tuple (`bon-fest-add2`, `apparatus:p97-4`, filed `Marc 66:22`, meant `Marc 6:22`). Ledger **50,920 → 50,920, byte-identical**; slips **23 → 24 annotated, 0 stale**; the slips table gains its row. ⚠ **QA stays 218, not 217 as item 123 predicted:** the slips table annotates and does not suppress the chapter-out-of-range line (the `2Cor 15:53` row, ruling 113/145, stands in both tables the same way). No other QA line moved.
+- **Rulings 126 / 127 / 128:** the J-list lives in the rulings record; J-19 queued, J-17 widened to `nota(m|s)?`, J-18 stays queued. No tool run (the J-list job is its own approval).
+- **Ruling 130** (`ce30d22`): `VOL8_WORKS` row `quinque-festivitatibus` 88–98, `complete: true`, Classis I. Full site build passed (`next build` 3,315 static pages; pagefind 2,485 pages). `site/out/tome/8.html` lists four works under *Opuscula mystica* (… *De quinque festivitatibus pueri Iesu* pp. 88–98); `/progress` shows 88–98 "11 / 11 pp. · Complete", Tome VIII 96 / 676 pp.
+- **Ruling 131:** `raw/vision/vol8/p-089…p-098.png` deleted (10 files); 20 kept (p. 88, p. 99, p. 68, the reference set, `plate-lignum-vitae.png`). No `/tmp/colcrop/vol8-*` crops existed.
+
+Suite after the edits: apparatus vol8 25 chunks / 911 entries, all pass · census vol8 25 / 25, 71 runovers (61 gutter / 10 page), rosters agree · style CLEAN (25 files) · `validate-chunk.py` 3 / 3 · live flags none · citations 50,920 / QA 218 / slips 24 · crossref 1,966 cited / 11,771 backlinks · content build 2,485 / 2,485 · `next build` passes.
+
+**Opusc. IV is closed.** No deploy (ruling 11's next boundary is after Opusc. X). Push and deploy stay Wilson's separate OKs. Opusc. V *De praeparatione ad Missam* (p. 99–) needs its own mini-pilot and its own "which model, and go?".
