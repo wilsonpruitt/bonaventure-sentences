@@ -396,6 +396,66 @@
       "permanent": true
     },
     {
+      "source": "/browse/22/d/:d/q/bon-trip-:unit",
+      "destination": "/triplici-via/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/22/d/:d",
+      "destination": "/triplici-via#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/22",
+      "destination": "/triplici-via",
+      "permanent": true
+    },
+    {
+      "source": "/browse/23/d/:d/q/bon-sol-:unit",
+      "destination": "/soliloquium/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/23/d/:d",
+      "destination": "/soliloquium#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/23",
+      "destination": "/soliloquium",
+      "permanent": true
+    },
+    {
+      "source": "/browse/24/d/:d/q/bon-lv-:unit",
+      "destination": "/lignum-vitae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/24/d/:d",
+      "destination": "/lignum-vitae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/24",
+      "destination": "/lignum-vitae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/25/d/:d/q/bon-fest-:unit",
+      "destination": "/quinque-festivitatibus/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/25/d/:d",
+      "destination": "/quinque-festivitatibus#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/25",
+      "destination": "/quinque-festivitatibus",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true
