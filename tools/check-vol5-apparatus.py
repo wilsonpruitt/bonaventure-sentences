@@ -7318,6 +7318,8 @@ KNOWN_TOTALS_VOL8 = {
     95: 7,  # MAIN register, all fest-c1 (Fest. V paras 3-4, above Explicit.); n.4 runs over the gutter. The second register (Notae ad additamentum, p95a nn.1-3, n.3 running over onto p.96) is bon-fest-add1's, to be entered as "95a": 3. Plate-counted at bon-fest-c1 (2026-11-28).
     "95a": 3,  # Notae ad additamentum, all fest-add1: n.1 *in te*, n.2 *corruerunt*, n.3 *nocte illa*; n.3 runs over the PAGE onto the head of p.96's left register (unnumbered, above p.96 n.1). Plate-counted at bon-fest-add1 (2026-11-28).
     96: 11, # nn.1-6 fest-add1 (n.6 *refectionem Angelorum*), nn.7-11 fest-add2 (n.7 *doctoribus*, Add. II); one register, restarting at 1, no heading; n.4 runs over the gutter. Entered whole at bon-fest-add1 (2026-11-28).
+    97: 14, # all fest-add2 (Add. II paras (a)-(b)); L nn.1-8 / R nn.9-14; n.4 prints *Marc. 66, 22.* (so printed); no runover. Plate-counted at bon-fest-add2 (2026-11-28).
+    98: 11, # all fest-add2 (para (c)); the work's last leaf (p.99 opens Opusc. V); L nn.1-8 / R nn.9-11; n.6's anchor printed as 8 (keyed p98-6); no runover. Plate-counted at bon-fest-add2 (2026-11-28).
 }
 
 KNOWN_TOTALS_BY_VOL = {
