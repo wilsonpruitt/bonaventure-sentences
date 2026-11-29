@@ -1686,6 +1686,16 @@ const WORKS = {
       // anima spiritualiter praesentetur in templo*. Ends on `Explicit.` at the
       // foot of p. 95's right column, above `ADDITAMENTUM I.`
       1: "De quinque festivitatibus",
+      // The Additamenta, read in place at bon-fest-add1: `ADDITAMENTUM I.`
+      // (capitals, full measure, UNANCHORED, no subtitle) below Fest. V's
+      // `Explicit.` on p. 95, to *… continebas corporaliter.* on p. 96, then
+      // `ADDITAMENTUM II.` (full measure, unanchored) mid-p. 96. Both share
+      // division 2 (ruling 107) and name themselves type-first ("Additamentum
+      // I" / "II"); the division sort orders them by `additamentum`. Chunk
+      // attribution "interpolatio" (ruling 109): I is the Vatican's
+      // continuation of Festivitas II (p. 92 n. 1), II of Festivitas IV
+      // (p. 94 n. 4).
+      2: "Additamenta",
     },
   },};
 
@@ -1726,7 +1736,12 @@ function parsePlateTranscription(notes, chunkId) {
 //                  (Lignum vitae's Additamentum, ruling 83; p. 86 add. n. 1,
 //                  *a subsequentibus auctoribus multipliciter mutatus et
 //                  adauctus*)
-const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum"]);
+//   "interpolatio" — a later interpolation into the text (codd. F G and the
+//                  Vatican edition), cut out of the genuine work by the
+//                  editors and printed after it (De quinque festivitatibus
+//                  add. I-II, ruling 109; Prolegomena c. I § 4 a, *primitivo
+//                  textui esse posterius inserta*)
+const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio"]);
 
 // Works whose single additamentum is printed with NO numeral
 // (`ADDITAMENTUM¹.`, Lignum vitae p. 86): the chunk carries no
@@ -2075,7 +2090,10 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
       const sa = a.section ?? 0, sb = b.section ?? 0;
       if (sa !== sb) return sa - sb;
       const ca = a.capitulum ?? 0, cb = b.capitulum ?? 0;
-      return ca - cb;
+      if (ca !== cb) return ca - cb;
+      // Two numbered additamenta in one division (De quinque festivitatibus
+      // division 2, Vol VIII ruling 107): Additamentum I before II.
+      return (a.additamentum ?? 0) - (b.additamentum ?? 0);
     });
 
     // A division's work registry entry (all chunks in a division share one work)

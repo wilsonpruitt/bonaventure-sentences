@@ -39,7 +39,9 @@ export interface Question {
    *  (Vol VIII ruling 14): "spurium" = judged spurious; "compilatio" = a later
    *  compilation from passages of Bonaventure's own works; "adauctum" = the
    *  genuine verses as reworked and expanded by later hands (Lignum vitae's
-   *  Additamentum, ruling 83). Distinct from the
+   *  Additamentum, ruling 83); "interpolatio" = a later interpolation into the
+   *  text, cut out of the genuine work and printed after it (De quinque
+   *  festivitatibus' Additamenta, ruling 109). Distinct from the
    *  work-level `Book.attribution` ("dubium"). */
   attribution?: ChunkAttribution;
   /** The chunk has no printed subtitle and its titles are its incipit
@@ -47,7 +49,7 @@ export interface Question {
   titleIsIncipit?: boolean;
 }
 
-export type ChunkAttribution = "spurium" | "compilatio" | "adauctum";
+export type ChunkAttribution = "spurium" | "compilatio" | "adauctum" | "interpolatio";
 
 export interface Distinction {
   id: number;

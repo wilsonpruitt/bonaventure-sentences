@@ -26,6 +26,8 @@ function chunkAuthorNote(book, q) {
     return `Printed by the Quaracchi editors after ${work} as an additamentum, compiled by a later hand from Bonaventure's works.`;
   if (q.attribution === "adauctum")
     return `Printed by the Quaracchi editors after ${work} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
+  if (q.attribution === "interpolatio")
+    return `Printed by the Quaracchi editors after ${work} as an additamentum: a later interpolation into the text (codd. F G and the Vatican edition), removed from the genuine work.`;
   return null;
 }
 const LICENSE_SOURCE = "Public Domain Mark 1.0";
