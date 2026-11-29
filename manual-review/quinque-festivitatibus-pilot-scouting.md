@@ -223,7 +223,7 @@ All 11 leaves were read whole and the register numbered on each.
   32.*, Soliloquium) corrects the note to which **p. 94 n. 1** and **p. 97 n. 14** point (*supra pag. 50, nota 4*).
   - p. 94 n. 1 itself prints the right sermon, *Bernard., Serm. 32. in Cant. n. 3*.
   - The builders of the body chunk and `add2` add one sentence each to Notes, and touch nothing in `bon-sol-*`
-    (ruling 69 already applied the p. 50 row there, if it did; check, do not re-apply).
+    (the p. 50 row is already applied there, `tr-corrigenda-p50` in `bon-sol-c2-n13-20`; do not re-apply).
 
 ## Register (ruling 10; rulings 27, 63, 89 and 96 bind the Opusc. I–III rows here)
 
