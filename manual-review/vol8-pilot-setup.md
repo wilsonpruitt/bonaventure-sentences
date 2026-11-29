@@ -379,3 +379,25 @@ The decisions of `manual-review/quinque-festivitatibus-pilot-scouting.md` § Dec
 113. The five apparatus interpolations (pp. 90–94) rendered in full as apparatus notes, Latin and English (ruling 52's form).
 114. Fest. III ¶ 1's Holy-Name series → "virtuous, gracious, joyous, delicious, glorious", with a `tr-virtuosum` note giving "powerful".
 115. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
+
+## Vol VIII rulings 116–132 — the *De quinque festivitatibus* work-close gate (Wilson, 2026-11-29: "approve all")
+
+The docket of `manual-review/vol8-quinque-festivitatibus-workclose-gate.md` § THE DOCKET, each **as its ⭐ recommendation**:
+
+116. Ruling 115's provisional rows ratified as the Opusc. IV rows, binding the later Classis I works (the ruling-89 form): *festivitas* "feast" / `Feast N.`; *solemnitas* "solemnity"; conceive / conception; *nativitas* "birth" (in the soul) / "Nativity" (feast, event), by sense; *praesepe* "manger"; *propositum* "purpose"; *spiritualiter* "spiritually"; garden of delights / cellar of wine / bedchamber; "Sulamitess"; child / infant; the imposition of the name; worldly; counsels; Magi / kings; the Holy-Name series.
+117. add1 ¶ (b) *illic post nativitatem a Matre reponitur* → "after the birth" ratified as built.
+118. **Amend** Fest. I (p. 89) *societate et conversatione* → "the company and **converse** of men …" (1 word, `bon-fest-c1` English); the *conversatio* row stays "conduct" for manner of life.
+119. The ratified corpus rules recorded as checked; no edit. Italic-span differences tracked, not verified.
+120. p. 92 n. 7 / p. 93 n. 2 *Vat. addit* rendered in full ratified (ruling 113 reaches them).
+121. p. 88 n. 1 *Bernard., Serm. 4. in Epiph.* recorded as printed; no edit.
+122. *interierunt* (p. 96 n. 2), *me dulcis Iesus solatiis* (p. 97), *digni habili sunt* (p. 98) recorded as built (ruling 70's form).
+123. p. 97 n. 4 *Marc. 66, 22.* → **(a)** one `PRINTED_SLIPS` tuple (ruling 57 C2); QA 218 → 217, slips 23 → 24.
+124. p. 98 n. 6's anchor printed ⁸, keyed `p98-6`, recorded as built.
+125. Clipped marginalia recorded as built (brackets for supplied letters; unrecoverable heads `[…]`).
+126. p. 92 n. 4's *ibid.* mis-bound to the parenthetical *supra pag. 43, nota 1* queued as **J-19** in the J-list tool job (a parenthesised page crossref must not stand as a following *ibid.*'s antecedent).
+127. **J-17 widened to `nota(m|s)?`** (the plural binds to the first note named); the rest recorded under J-13; no chunk changes.
+128. J-18 recorded; stays queued, nothing owed at the close.
+129. The `interpolatio` export / JSON-LD recorded as checked; no code owed.
+130. **One code commit:** `VOL8_WORKS` gains `quinque-festivitatibus` pp. 88–98, `complete: true`, Classis I (the ruling-103 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
+131. **Plate deletion approved:** `raw/vision/vol8/p-089…p-098.png` (10 files); p. 88, p. 99, p. 68, the reference set and `plate-lignum-vitae.png` kept.
+132. Opusc. IV closes on the record once 118, 123, 130 and 131 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. V *De praeparatione ad Missam* (p. 99–) needs its own mini-pilot and its own "which model, and go?".
