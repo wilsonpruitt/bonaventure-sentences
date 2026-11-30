@@ -475,3 +475,21 @@ The docket of `manual-review/vol8-perfectione-vitae-workclose-gate.md` § THE DO
 184. **One code commit:** `VOL8_WORKS` gains `perfectione-vitae-sorores` pp. 107–127, `complete: true`, Classis I (the ruling-130 / 155 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
 185. **Plate deletion approved:** `raw/vision/vol8/p-108…p-127.png` (20 files); p. 107, p. 128, pp. 68, 88 and 99, the reference set and `plate-lignum-vitae.png` kept.
 186. Opusc. VI closes on the record once 174, 178, 184 and 185 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. VII *De regimine animae* (pp. 128–130) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 187–199 — *De regimine animae* (Opusc. VII) (Wilson, 2026-11-30: "opus go")
+
+The decisions of `manual-review/regimine-animae-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 186 + decision number). Wilson's go also covers running the work-close gate straight after the build (the stop comes at the gate's docket).
+
+187. **Burn approved:** build *De regimine animae* (1 chunk + work-close gate + applying its rulings, ≈ 0.50M tokens, range 0.42–0.62M), one Opus agent. Nothing past Opusc. VII is approved.
+188. ONE chunk `bon-regim` (not `bon-reg`: the *Regula* works will want that prefix), pp. 128–130, `type: opusculum`, division 1, `paragraphs: "1-10"`.
+189. English title "On the Governance of the Soul", slug `regimine-animae`, book id 28; no `countLabel` (the card reads "One text").
+190. No attribution label; no addressee in the title.
+191. The p. 758 Corrigenda row applied: p. 128 n. 1 *§ 7 et 8* → *§ 6 et 7* (Latin and English), with a `tr-corrigenda-p128` note quoting the printed form and the row (the `bon-fest-c1` p. 72 form).
+192. Feminine forms (*abusa es*, *imitatrix perfecta*) in neutral English ("thou hast abused", "a perfect imitator"); one `## Notes` line citing Prolegomena § 7 b and n. 10; no `tr-` note.
+193. The triad: "most highly / most piously / most holily", "the Most High / the Most Pious / the Most Holy", *optimus Deus* "the best God".
+194. ¶ 2 *summe viscerosam* → "supremely visceral".
+195. *honestas* → "decency" (*modestia honestatis* "the modesty of decency", *moralis honestas* "moral decency"); I Cor. 14:40 keeps the Douay "decently".
+196. Tit. 2:12 adapted, inside ¶ 8's *pietas* triad → "… live soberly, and justly, and piously in this world" (exemption test fails).
+197. ¶ 5 *semper carens lumine* → "ever lacking lumen" (rulings 86 / 142).
+198. p. 128 n. 3's brace schema rendered as *si cuncta* + the three members on hard-broken lines, Latin and English.
+199. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
