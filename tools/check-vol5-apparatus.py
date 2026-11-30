@@ -7362,6 +7362,10 @@ KNOWN_TOTALS_VOL8 = {
     134: 8,  # alis-c1-2; all Cap. II; L nn.1-5 / R nn.6-8; no runover. Plate-counted at bon-alis-c1-2 (2026-11-30).
     135: 8,  # alis-c1-2; all Cap. II; L nn.1-3 / R nn.4-8; no runover (n.2 is the bare *Num. 7.* para pointer). Plate-counted at bon-alis-c1-2 (2026-11-30).
     136: 7,  # SHARED leaf -- Cap. II/III split 3/4: nn.1-3 alis-c1-2 (Cap. II paras 16-17), nn.4-7 alis-c3-4 (Cap. III paras 1-3); L nn.1-5 / R nn.6-7. Entered whole at bon-alis-c1-2 (2026-11-30).
+    137: 14, # alis-c3-4; all Cap. III; L nn.1-10 / R nn.10-14; n.10 runs over the gutter (n.14 the Bernard Serm. 23 in Cant. note). Plate-counted at bon-alis-c3-4 (2026-11-30).
+    138: 6,  # alis-c3-4; Cap. III para 9's tail on the leaf is UNANCHORED, all six notes Cap. IV's (p.124's case); L nn.1-2 / R nn.3-6; no runover. Plate-counted at bon-alis-c3-4 (2026-11-30).
+    139: 11, # alis-c3-4; all Cap. IV; L nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-alis-c3-4 (2026-11-30).
+    140: 9,  # SHARED leaf -- Cap. IV/V split 6/3: nn.1-6 alis-c3-4 (Cap. IV paras 9-10; n.3 the bare *Num. 7.* para pointer), nn.7-9 alis-c5-6 (Cap. V paras 1-2); L nn.1-5 / R nn.5-9; n.5 runs over the gutter. Entered whole at bon-alis-c3-4 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -1863,6 +1863,14 @@ const WORKS = {
       // (full measure, mid-leaf p. 133), both unanchored; to Cap. II para 17
       // at ~0.24 of p. 136's right column, above `Capitulum III.`
       1: "Prologus, Capitula I–II: Seligendi apti superiores inter multos …; De prima ala praelatorum, quae est zelus iustitiae",
+      // Read in place at bon-alis-c3-4: `Capitulum III.` *De secunda ala
+      // praelatorum, quae est pietas.* (full measure, ~0.28 of p. 136, below
+      // Cap. II para 17) and `Capitulum IV.` *De tertia praelatorum ala, quae
+      // est patientia.* (full measure, ~0.10 of p. 138, below Cap. III para
+      // 9's unanchored tail; the word order differs from Cap. III's, as
+      // printed), both unanchored; to Cap. IV para 10 at ~0.49 of p. 140's
+      // right column, above `Capitulum V.`
+      2: "Capitula III–IV: De secunda ala praelatorum, quae est pietas; De tertia praelatorum ala, quae est patientia",
     },
   },};
 
