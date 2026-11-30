@@ -1,6 +1,6 @@
 # Vol VIII — Opusc. VI *De perfectione vitae ad Sorores* WORK-CLOSE GATE (ruling 158) — DOCKET OPEN FOR WILSON
 
-**STATUS: PASSES 1–4 RUN 2026-11-30; DOCKET ITEMS 171–186 AWAIT WILSON.** The gate changed nothing: no chunk text, no tool, no site file, no scouting sheet. No mechanical defect was found in the chunks, so no fix is listed. It found one wrong word in the scouting sheet (item 178) and three resolver misbindings plus one false forward record in the ledger (items 180–182). The gate re-ran the mandatory ledger pair, and the output is byte-identical. Nothing pushed, nothing deployed, no plate deleted, no `git stash`.
+**STATUS: CLOSED 2026-11-30 — Wilson "approve all"; rulings 171–186 applied (§ RULINGS APPLIED at the end).** Gate record: The gate changed nothing: no chunk text, no tool, no site file, no scouting sheet. No mechanical defect was found in the chunks, so no fix is listed. It found one wrong word in the scouting sheet (item 178) and three resolver misbindings plus one false forward record in the ledger (items 180–182). The gate re-ran the mandatory ledger pair, and the output is byte-identical. Nothing pushed, nothing deployed, no plate deleted, no `git stash`.
 
 **Scope: the 4 chunks of pp. 107–127.** `bon-pvs-c1-2` (107–112: display stack, anchored `PROLOGUS¹`, Capp. I–II; `715aa5f`) · `bon-pvs-c3-4` (112–117, Capp. III–IV; `cadb7bc`) · `bon-pvs-c5-6` (117–124, Capp. V–VI; `670e8b9`) · `bon-pvs-c7-8` (124–127, Capp. VII–VIII; `774a50c`). That is **204 numbered apparatus entries (56 + 47 + 72 + 29) + 3 translator's notes** (`tr-suavitas` in c5-6 and in c7-8, `tr-vacare` in c5-6), zero `[?]`. Also in scope: the registry wiring (`WORKS["perfectione-vitae-sorores"]`, divisions 1–4, the `Capp. N–M` title line, `KNOWN_TOTALS_VOL8` 107–127) and the `VOL8_WORKS` row the work still owes (item 184).
 
@@ -194,3 +194,18 @@ None. No mechanical defect was found in the chunks. Nothing in any chunk, tool, 
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`. Unpushed: 43 commits before this record.
+
+## RULINGS APPLIED — CLOSED (2026-11-30)
+
+Wilson approved docket 171–186 as recommended ("approve all"); recorded as Vol VIII rulings 171–186 (`c5d7619`). Applied:
+
+- **Ruling 174 (b)** (`b660687`): `vol8/bon-pvs-c5-6.md` Cap. V ¶ 5 (p. 119), "*tasted how sweet the Lord is,*" → "*tasted how **suave** the Lord is,*" ("sweetness" kept for *dulcedinis*). The chunk's `tr-suavitas` now lists the site as the work's fourth same-sentence pair and no longer discloses it as an exception; the Notes *dulcedo / suavitas* line records the ruling. Checked and left alone: `bon-pvs-c7-8`'s `tr-suavitas` names only its own site (Cap. VIII ¶ 4) and its lone Wis. 16:20; `bon-trip-c2`'s Ps. 33:9 is a lone *suavis* and keeps "sweet"; the scouting sheet's register row (l. 237) is the pre-gate record and stands superseded by ruling 174 on this one site (not edited; ruling 178 is the sheet's only edit).
+- **Ruling 178 (a)** (`a45aab4`): `manual-review/perfectione-vitae-pilot-scouting.md` l. 26, p. 107 n. 7 *E D* → ***F D*** with the bracket "[*F D* on the plate; corrected at the gate, ruling 178]". Nothing else in the sheet touched; the chunk was already right.
+- **Rulings 180–183:** the J-list lives in the rulings record (`vol8-pilot-setup.md`): J-20 (p. 123 n. 6, Mone *pag. 172*), J-21 (p. 126 n. 5 *ibid.*), J-22 (p. 127 nn. 1–2 *Anselm., loc. cit.*) queued; the J-17 / J-18 test cases and ruling 170's resolver row recorded. No tool run (the J-list job is its own approval).
+- **Ruling 184** (`090602a`): `VOL8_WORKS` row `perfectione-vitae-sorores` 107–127, `complete: true`, Classis I. Full site build passed (`next build` 3,322 static pages; pagefind 2,490 pages). `site/out/tome/8.html` lists six works under *Opuscula mystica*, the sixth "a prologue and 8 capitula · Quaracchi pp. 107–127"; `/progress` shows pp. 107–127 "21 / 21 pp. · Complete", Tome VIII 125 / 676 pp. `site/out/perfectione-vitae-sorores/c5-6.html` carries "how suave the Lord is". `site/vercel.json` unchanged by the build (nothing derived to commit).
+- **Ruling 185:** `raw/vision/vol8/p-108…p-127.png` deleted (20 files, listed first and deleted by an explicit loop over 108..127); 22 kept (p. 107, p. 128, pp. 1, 2, 28, 68, 88, 99, 229–233, 579–583, 678, 679, 758, `plate-lignum-vitae.png`). No `/tmp/colcrop/vol8-p1*` crops existed.
+- Rulings 171–173, 175–177, 179: record / ratify as built; no edit.
+
+Suite after the edits: apparatus vol8 30 chunks / 1,191 entries, all pass · census vol8 30 / 30, 90 runovers (78 gutter / 12 page; 28 positive / 2 negative), rosters agree · style CLEAN (30 files) · `validate-chunk.py` 4 / 4 · live flags none · citations 51,186 (byte-identical: the text edit moves no record) / QA 218 / slips 24 / anaphora unresolved 486 · crossref 1,969 cited / 11,801 backlinks · authorities 89 / 444 / 20,712 · content build 2,490 / 2,490 translated, 27 books · `next build` passes (first run, no SIGSEGV).
+
+**Opusc. VI is closed** (ruling 186). No deploy (ruling 11's next boundary is after Opusc. X). Push and deploy stay Wilson's separate OKs. Opusc. VII *De regimine animae* (pp. 128–130) needs its own mini-pilot and its own "which model, and go?".
