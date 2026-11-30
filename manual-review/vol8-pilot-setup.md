@@ -436,3 +436,21 @@ The docket of `manual-review/vol8-praeparatione-missam-workclose-gate.md` § THE
 155. **One code commit:** `VOL8_WORKS` gains `praeparatione-missam` pp. 99–106, `complete: true`, Classis I (the ruling-130 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
 156. **Plate deletion approved:** `raw/vision/vol8/p-100…p-106.png` (7 files); p. 99, p. 107, pp. 68 and 88, the reference set and `plate-lignum-vitae.png` kept.
 157. Opusc. V closes on the record once 149, 155 and 156 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. VI *De perfectione vitae ad Sorores* (pp. 107–127) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 158–170 — *De perfectione vitae ad Sorores* (Opusc. VI) (Wilson, 2026-11-30: "Opus go")
+
+The decisions of `manual-review/perfectione-vitae-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 157 + decision number):
+
+158. **Burn approved:** build *De perfectione vitae ad Sorores* (4 chunks + work-close gate, ≈ 1.65M tokens, range 1.5–1.85M), one Opus agent per chunk, sequential. Nothing past Opusc. VI is approved.
+159. Manifest: four chunks of two whole capitula — `bon-pvs-c1-2` (107–112) · `bon-pvs-c3-4` (112–117) · `bon-pvs-c5-6` (117–124) · `bon-pvs-c7-8` (124–127).
+160. The Prologus folded into `bon-pvs-c1-2`.
+161. Slug `perfectione-vitae-sorores`, prefix `bon-pvs-`, book id 27, English title "On the Perfection of Life, to the Sisters", `countLabel` "a prologue and 8 capitula".
+162. No attribution label (genuine, Prolegomena § 6).
+163. "Chapter N." headings; no `tr-headings` note (the titles are the author's, Prologus *singulorum capitulorum praemisi titulos*).
+164. Cap. VII *De perfecta Dei caritate* → "On the Perfect Charity of God" (literal).
+165. The abbess's *mater* → "mother" as printed, p. 107 n. 7 in full, one `## Notes` line on the editors' *soror → mater* substitution; no `tr-` note.
+166. *famula* → "servant", *ancilla* → "handmaid".
+167. *Theutonia / Theutonice / Theutonicus* → "Germany / German / a German".
+168. *alienatio mentis* → "alienation of mind", kept apart from *excessus* "transport" and *raptus* "rapture".
+169. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
+170. J-18 (`#cN-n-M`) noted with this work as its third customer; the resolver row (*de Perfectione vitae ad sorores, c. N. n. M*, kept clear of *de Perf. evang.*) queued with it in the J-list tool job; nothing built now.
