@@ -418,3 +418,21 @@ The decisions of `manual-review/praeparatione-missam-pilot-scouting.md` § Decis
 142. ¶ 12 *de perenni et vivo fonte luminis* → "the perennial and living fount of lumen" (ruling 86's test).
 143. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
 144. J-18 generalised to section-scoped ¶ anchors (`#cN-n-M` as well as `#fN-n-M`); p. 105 n. 8 *Num. 10* carried to the gate as a resolver item.
+
+## Vol VIII rulings 145–157 — the *De praeparatione ad Missam* work-close gate (Wilson, 2026-11-30: "approve all")
+
+The docket of `manual-review/vol8-praeparatione-missam-workclose-gate.md` § THE DOCKET, each **as its ⭐ recommendation**:
+
+145. Ruling 143's provisional rows ratified as the Opusc. V rows, binding the later Classis I works (the ruling-89 / 116 form): *hostia* by sense (host for the species, victim for the offering); *probare / probatio* → prove / proving; *accedere* → approach; *percipere / perceptio / sumere* → receive / reception; *manducare / comestio* → eat / eating; *cibatio* → feeding, *refectio* → refection; *invisceratio* → invisceration; ruminate / rumination; *sacrilegi* → "sacrilegious men"; *res Sacramenti* → "the reality of the Sacrament"; "the table of the heavenly banquet"; `Oratio.` → "Prayer.".
+146. The governed rows and ratified corpus rules recorded as checked; no edit (the apparent deficits *latrinam*, *communior*, *Summe Sacerdos*, *requiruntur* are false hits). Italics tracked, not verified.
+147. The four `tr-` notes (`tr-headings` r. 138, `tr-suavitas` r. 140, `tr-lumen` r. 142, `tr-invisceratio` r. 143) ratified as built.
+148. The four "(so printed)" sites (p. 103 *similitutinem*, p. 104 *ob omni adversitate*, p. 104 *spiri-*|*ritualis*, p. 106 *ponitentiae*) recorded as built (ruling 70's form).
+149. **(a)** The scouting sheet's p. 99 n. 3 *insolita* corrected to *inusitata* (the plate's reading) in `manual-review/praeparatione-missam-pilot-scouting.md`, one word, with a bracketed note; the chunk was already right.
+150. Clipped marginalia recorded as built (ruling 125's form).
+151. **(a)** p. 105 n. 8 *Num. 10.* (= ¶ 10 above, not Numbers) recorded, with a watch: should a later ledger run ever produce a `bon-praep apparatus:p105-8` `Num 10` row, that row is a defect to be ruled then. No preventive J-list barrier.
+152. p. 103 n. 4 *Cfr. supra pag. 79, n. 29. in fine et ibi nota 6* (resolves to `bon-lv-m2`, no `fn-` anchor; *n. 29* is a ¶, *nota 6* a note) and p. 103 n. 6 *I. Sent. p. 82. nota 8* (no record) recorded as **J-17 test cases** in the queued J-list tool job; the *n. 29* ¶-not-note case is the one the widened `nota(m|s)?` must not mis-take. No chunk change.
+153. J-18 (section-scoped `#cN-n-M` anchors; `bon-praep` its second customer, inbound Opusc. XII *c. 1. n. 8*) recorded; stays queued, nothing owed at the close.
+154. The `site/src/components/tome-view.tsx` countLabel line ratified as built: an explicit `countLabel` wins on any card.
+155. **One code commit:** `VOL8_WORKS` gains `praeparatione-missam` pp. 99–106, `complete: true`, Classis I (the ruling-130 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
+156. **Plate deletion approved:** `raw/vision/vol8/p-100…p-106.png` (7 files); p. 99, p. 107, pp. 68 and 88, the reference set and `plate-lignum-vitae.png` kept.
+157. Opusc. V closes on the record once 149, 155 and 156 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. VI *De perfectione vitae ad Sorores* (pp. 107–127) needs its own mini-pilot and its own "which model, and go?".
