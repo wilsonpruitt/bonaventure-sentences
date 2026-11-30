@@ -401,3 +401,20 @@ The docket of `manual-review/vol8-quinque-festivitatibus-workclose-gate.md` § T
 130. **One code commit:** `VOL8_WORKS` gains `quinque-festivitatibus` pp. 88–98, `complete: true`, Classis I (the ruling-103 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
 131. **Plate deletion approved:** `raw/vision/vol8/p-089…p-098.png` (10 files); p. 88, p. 99, p. 68, the reference set and `plate-lignum-vitae.png` kept.
 132. Opusc. IV closes on the record once 118, 123, 130 and 131 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. V *De praeparatione ad Missam* (p. 99–) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 133–144 — *Tractatus de praeparatione ad Missam* (Opusc. V) (Wilson, 2026-11-29: "Opus go")
+
+The decisions of `manual-review/praeparatione-missam-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 132 + decision number):
+
+133. **Burn approved:** build *De praeparatione ad Missam* (1 chunk + work-close gate, ≈ 0.64M tokens, range 0.55–0.72M), one Opus agent. Nothing past Opusc. V is approved.
+134. Manifest: ONE chunk `bon-praep`, pp. 99–106 (ruling 3).
+135. Single-chunk id form: suffix-less `bon-praep`, `type: opusculum`, division 1 — the pattern for every later one-chunk Vol VIII work.
+136. English title "Treatise on Preparation for Mass", slug `praeparatione-missam`, book id 26, `countLabel` "a prologue and 2 capitula".
+137. No attribution label (genuine, Prolegomena § 5).
+138. `Capitulum N.` → "Chapter N.", §§ rendered, `Oratio.` → "Prayer."; a `tr-headings` note on "Chapter I." stating the two-chapter division and all titles are the editors' (p. 99 n. 1; ruling 18's form).
+139. Cap. I ¶ 11 *offero tibi hostiam hanc* → "this victim"; "host" kept for the species (¶ 2).
+140. ¶ 12 *dulcissimam … suavis* (Sap. 12:1 adapted) → ruling 58's same-sentence pair: "most sweet feeding … how good and suave his spirit is in us".
+141. Mass incipits kept as printed Latin italics, untranslated; "the canon", "at the *Communion*"; psalm numbers left to n. 2.
+142. ¶ 12 *de perenni et vivo fonte luminis* → "the perennial and living fount of lumen" (ruling 86's test).
+143. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
+144. J-18 generalised to section-scoped ¶ anchors (`#cN-n-M` as well as `#fN-n-M`); p. 105 n. 8 *Num. 10* carried to the gate as a resolver item.
