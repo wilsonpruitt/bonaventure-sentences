@@ -1781,6 +1781,14 @@ const WORKS = {
       // agreeing word for word with the table; to Cap. VI para 11 at ~0.14 of
       // p. 124, above `Capitulum VII.`
       3: "Capitula V–VI: De studio orationis; De passionis Christi memoria",
+      // Read in place at bon-pvs-c7-8: `Capitulum VII.` *De perfecta Dei
+      // caritate.* (full measure, ~0.17 of p. 124) and `Capitulum VIII.` *De
+      // finali perseverantia.* (full measure, ~0.29 of p. 125), both
+      // unanchored and agreeing word for word with the table; to Cap. VIII
+      // para 8's doxology *... saecula saeculorum. Amen.* at ~0.17 of p. 127,
+      // the work's END (ornament ~0.58, no Explicit in the text; p. 128 opens
+      // Opusc. VII).
+      4: "Capitula VII–VIII: De perfecta Dei caritate; De finali perseverantia",
     },
   },};
 

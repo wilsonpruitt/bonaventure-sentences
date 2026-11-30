@@ -7348,6 +7348,9 @@ KNOWN_TOTALS_VOL8 = {
     122: 10, # pvs-c5-6; all Cap. VI; L nn.1-5 / R nn.6-10; no runover. Plate-counted at bon-pvs-c5-6 (2026-11-30).
     123: 11, # pvs-c5-6; all Cap. VI; L nn.1-6 / R nn.7-11; n.6 runs over the gutter (the Bernardine hymn note). Plate-counted at bon-pvs-c5-6 (2026-11-30).
     124: 8,  # SHARED leaf -- Cap. VI/VII split 0/8: Cap. VI para 11's last lines stand on the leaf UNANCHORED; nn.1-8 all pvs-c7-8 (Cap. VII paras 1-2, n.1 *proficere*; n.3 runs over the gutter per scouting). Entered whole at bon-pvs-c5-6 (2026-11-30).
+    125: 8,  # pvs-c7-8; Cap. VII/VIII split 3/5 inside the chunk (n.4 at Cap. VIII para 1 *praemium*); L nn.1-5 / R nn.6-8; no runover. Plate-counted at bon-pvs-c7-8 (2026-11-30).
+    126: 11, # pvs-c7-8; all Cap. VIII; L nn.1-6 / R nn.7-11; n.11 runs over the PAGE (completes at the head of p. 127's left block). Plate-counted at bon-pvs-c7-8 (2026-11-30).
+    127: 2,  # pvs-c7-8; the work's last leaf (Cap. VIII para 8 + doxology, ornament, lower leaf blank); p.126 n.11's tail heads the left block; n.2 runs over the gutter (the codices' explicits). Plate-counted at bon-pvs-c7-8 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {
