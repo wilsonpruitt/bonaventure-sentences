@@ -58,7 +58,8 @@ export function TomeView({ tome }: { tome: ReturnType<typeof tomeGroups>[number]
                 <p className="card-meta" style={{ fontStyle: "italic" }}>{work.titleEn}</p>
                 <AttributionStatus book={work} />
                 <p className="card-meta">
-                  {work.distinctions.length > 1 ? divisionCountLabel(work) : "One text"}
+                  {/* An explicit countLabel wins even for a one-division work (Vol VIII ruling 136: De praeparatione ad Missam, "a prologue and 2 capitula"). */}
+                  {work.distinctions.length > 1 || work.countLabel ? divisionCountLabel(work) : "One text"}
                   {work.pages ? ` · Quaracchi ${pageSpan(work.pages)}` : ""}
                 </p>
               </div>

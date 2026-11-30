@@ -314,6 +314,7 @@ const WORK_FACTS = {
   soliloquium: { titleEn: "Soliloquy on the Four Mental Exercises", genre: "Mystical dialogue", unit: ["chapter", "chapters"] }, // Vol VIII ruling 50
   "lignum-vitae": { titleEn: "The Tree of Life", genre: "Mystical treatise", unit: ["mystery", "mysteries"] }, // Vol VIII rulings 80, 87
   "quinque-festivitatibus": { titleEn: "On the Five Feasts of the Child Jesus", genre: "Mystical treatise", unit: ["feast", "feasts"] }, // Vol VIII rulings 110, 115
+  "praeparatione-missam": { titleEn: "Treatise on Preparation for Mass", genre: "Treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 136, 143
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1699,6 +1700,39 @@ const WORKS = {
       // continuation of Festivitas II (p. 92 n. 1), II of Festivitas IV
       // (p. 94 n. 4).
       2: "Additamenta",
+    },
+  },
+
+  // TOME VIII, Opusculum V (Vol VIII rulings 133-144 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/praeparatione-missam-pilot-scouting.md). ONE chunk with a
+  // suffix-less id, bon-praep (rulings 134-135, the bon-red precedent:
+  // `type: opusculum`, division 1, named "Opusculum" type-first, no title
+  // branch). Slug, English title, book id 26 and countLabel per ruling 136
+  // (with one division the default would read "1 capitula"). Genuine, no
+  // attribution label (ruling 137). Initial `A` for the Prologus's first
+  // word *Ad honorem* (p. 99). Three paragraph runs (Cap. I's opener
+  // unnumbered, Cap. I 1-19 through §§ 1-4, Cap. II 1-5), so no
+  // `paragraphs:` field (ruling 112's form; J-18 generalised, ruling 144).
+  "praeparatione-missam": {
+    book: 26,
+    tome: 8,
+    title: "Tractatus de praeparatione ad Missam",
+    initial: "A",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Capitula",
+    countLabel: "a prologue and 2 capitula",
+    divisions: {
+      // The whole work, read in place at bon-praep: the `OPUSCULUM V.` /
+      // `TRACTATUS` / `DE PRAEPARATIONE AD MISSAM` display stack, the
+      // ANCHORED `PROLOGUS¹.` (p. 99 n. 1: title, the editors' two chapters,
+      // their variant policy), `Capitulum I.` *De praemittenda quadruplici
+      // sui ipsius probatione* (p. 99, §§ 1-4, the `Oratio.` of ¶ 11 on
+      // p. 103) and `Capitulum II.` *De contritione et confessione, de
+      // praeparatione immediata et de ipsa celebratione* (p. 105, the
+      // `Oratio.` of ¶ 4 on p. 106), to `Explicit.` in p. 106's right column.
+      // The chapter division and all titles are the editors' (tr-headings).
+      1: "De praeparatione ad Missam",
     },
   },};
 

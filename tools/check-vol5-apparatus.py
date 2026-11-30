@@ -7320,6 +7320,15 @@ KNOWN_TOTALS_VOL8 = {
     96: 11, # nn.1-6 fest-add1 (n.6 *refectionem Angelorum*), nn.7-11 fest-add2 (n.7 *doctoribus*, Add. II); one register, restarting at 1, no heading; n.4 runs over the gutter. Entered whole at bon-fest-add1 (2026-11-28).
     97: 14, # all fest-add2 (Add. II paras (a)-(b)); L nn.1-8 / R nn.9-14; n.4 prints *Marc. 66, 22.* (so printed); no runover. Plate-counted at bon-fest-add2 (2026-11-28).
     98: 11, # all fest-add2 (para (c)); the work's last leaf (p.99 opens Opusc. V); L nn.1-8 / R nn.9-11; n.6's anchor printed as 8 (keyed p98-6); no runover. Plate-counted at bon-fest-add2 (2026-11-28).
+    # Opusc. V, Tractatus de praeparatione ad Missam (bon-praep, one chunk; rulings 133-144).
+    99: 4,  # praep; n.1 on the PROLOGUS heading (runs over the gutter), n.2 Prologus, nn.3-4 Cap. I. Plate-counted at bon-praep (2026-11-29).
+    100: 10, # praep; L nn.1-5 / R nn.6-10; no runover. Plate-counted at bon-praep (2026-11-29).
+    101: 11, # praep; L nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-praep (2026-11-29).
+    102: 11, # praep; n.2 the Bede attribution; n.7 runs over the gutter. Plate-counted at bon-praep (2026-11-29).
+    103: 12, # praep; n.4 codex E's Offertory addition; L nn.1-5 / R nn.6-12; no runover. Plate-counted at bon-praep (2026-11-29).
+    104: 10, # praep; n.10 codex B ends the work after Cap. I para 15; n.6 runs over the gutter. Plate-counted at bon-praep (2026-11-29).
+    105: 10, # praep; Cap. I/II 9/1 (n.10 at Cap. II para 1 *ignis*); n.8 *Num. 10.* = para 10 above, NOT Numbers; no runover. Plate-counted at bon-praep (2026-11-29).
+    106: 8,  # praep; the work's last leaf (Explicit.; p.107 opens Opusc. VI); n.4 runs over the gutter. Plate-counted at bon-praep (2026-11-29).
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -50400,6 +50400,46 @@ bon-lv-prol	8	apparatus:p69-2	p69-2	scripture	apparatus-explicit	Sap. 16, 20	Sap
 bon-lv-prol	8	apparatus:p69-5	p69-5	scripture	apparatus-explicit	Gen. 2, 9	Gen 2:9	A	verse			
 bon-lv-prol	8	apparatus:p69-6	p69-6	crossref	work	Itinerar.	work:itinerarium		work			
 bon-lv-prol	8	apparatus:p70-1	p70-1	scripture	apparatus-explicit	Prov. 3, 18	Prov 3:18	A	verse			
+bon-praep	8	latin_body	p102-1	scripture	body-ordinal	ad Corinthios undecimo	1Cor 11	C	chapter			
+bon-praep	8	latin_body	p102-7	scripture	body-ordinal	Numerorum nono	Num 9:13	B	verse			
+bon-praep	8	latin_body	p103-2	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:19	B	verse			
+bon-praep	8	latin_body		scripture	body-ordinal	Ioannis decimo septimo	Ioan 17	C	chapter			
+bon-praep	8	apparatus:p99-3	p99-3	scripture	apparatus-explicit	I. Cor. 11, 28	1Cor 11:28	A	verse			
+bon-praep	8	apparatus:p100-1	p100-1	scripture	apparatus-explicit	Col. 2, 3	Col 2:3	A	verse			
+bon-praep	8	apparatus:p100-2	p100-2	scripture	apparatus-explicit	Hebr. 5, 11	Hebr 5:11	A	verse			
+bon-praep	8	apparatus:p100-3	p100-3	scripture	apparatus-explicit	Levit. 17, 11	Lev 17:11	A	verse			
+bon-praep	8	apparatus:p100-5	p100-5	scripture	apparatus-explicit	Isai. 63, 2	Isai 63:2	A	verse			
+bon-praep	8	apparatus:p100-6	p100-6	scripture	apparatus-explicit	Ioan. 6, 67	Ioan 6:67	A	verse			
+bon-praep	8	apparatus:p100-6	p100-6	scripture	anaphor->apparatus-explicit	ibid. v. 53	Ioan 6:53	A	verse	yes	Ioan. 6, 67	
+bon-praep	8	apparatus:p100-7	p100-7	scripture	apparatus-explicit	Matth. 28, 20	Matth 28:20	A	verse			
+bon-praep	8	apparatus:p100-9	p100-9	crossref	work	Breviloq. p. VI. c. 9.	bon-brev-p6-c9		chunk			
+bon-praep	8	apparatus:p101-3	p101-3	scripture	apparatus-explicit	Sap. 1, 4	Sap 1:4	A	verse			
+bon-praep	8	apparatus:p101-5	p101-5	scripture	apparatus-explicit	Ioan. 13, 27	Ioan 13:27	A	verse			
+bon-praep	8	apparatus:p101-5	p101-5	scripture	apparatus-explicit	Hebr. 10, 31	Hebr 10:31	A	verse			
+bon-praep	8	apparatus:p102-1	p102-1	scripture	apparatus-explicit	I. Cor. 11, 29	1Cor 11:29	A	verse			
+bon-praep	8	apparatus:p102-5	p102-5	scripture	apparatus-explicit	Ier. 48, 10	Ierem 48:10	A	verse			
+bon-praep	8	apparatus:p102-5	p102-5	scripture	apparatus-explicit	Ioan. 6, 54	Ioan 6:54	A	verse			
+bon-praep	8	apparatus:p102-10	p102-10	scripture	apparatus-explicit	I. Cor. 10, 11	1Cor 10:11	A	verse			
+bon-praep	8	apparatus:p102-10	p102-10	scripture	apparatus-explicit	Col. 2, 17	Col 2:17	A	verse			
+bon-praep	8	apparatus:p102-11	p102-11	scripture	apparatus-explicit	Hebr. 7, 27	Hebr 7:27	A	verse			
+bon-praep	8	apparatus:p103-1	p103-1	scripture	apparatus-explicit	Hebr. 2, 15	Hebr 2:15	A	verse			
+bon-praep	8	apparatus:p103-2	p103-2	scripture	apparatus-explicit	I. Cor. 11, 26	1Cor 11:26	A	verse			
+bon-praep	8	apparatus:p103-4	p103-4	scripture	apparatus-explicit	Dan. 9, 18	Dan 9:18	A	verse			
+bon-praep	8	apparatus:p103-4	p103-4	crossref	page	supra pag. 79	bon-lv-m2		chunk			
+bon-praep	8	apparatus:p103-5	p103-5	scripture	apparatus-explicit	Sap. 12, 1	Sap 12:1	A	verse			
+bon-praep	8	apparatus:p103-7	p103-7	scripture	apparatus-explicit	Ps. 35, 9	Ps 35:9	A	verse			
+bon-praep	8	apparatus:p103-10	p103-10	scripture	apparatus-explicit	Psalm. 77, 25	Ps 77:25	A	verse			
+bon-praep	8	apparatus:p103-10	p103-10	scripture	apparatus-explicit	Ioan. 6, 51	Ioan 6:51	A	verse			
+bon-praep	8	apparatus:p104-1	p104-1	scripture	apparatus-explicit	Ioan. 6, 58	Ioan 6:58	A	verse			
+bon-praep	8	apparatus:p104-5	p104-5	scripture	apparatus-explicit	Num. 16, 1	Num 16:1	A	verse			
+bon-praep	8	apparatus:p104-7	p104-7	scripture	apparatus-explicit	Psalm. 115, 3	Ps 115:3	A	verse			
+bon-praep	8	apparatus:p104-8	p104-8	scripture	apparatus-explicit	Matth. 26, 28	Matth 26:28	A	verse			
+bon-praep	8	apparatus:p104-10	p104-10	scripture	apparatus-explicit	II. Cor. 7, 1	2Cor 7:1	A	verse			
+bon-praep	8	apparatus:p104-10	p104-10	scripture	apparatus-explicit	Ioan. 17, 24	Ioan 17:24	A	verse			
+bon-praep	8	apparatus:p105-3	p105-3	scripture	apparatus-explicit	Rom. 11, 36	Rom 11:36	A	verse			
+bon-praep	8	apparatus:p105-10	p105-10	scripture	apparatus-explicit	Psalm. 38, 4	Ps 38:4	A	verse			
+bon-praep	8	apparatus:p105-10	p105-10	scripture	apparatus-explicit	Ps. 50, 19	Ps 50:19	A	verse			
+bon-praep	8	apparatus:p106-2	p106-2	scripture	apparatus-explicit	Ps. 83, 84	Ps 83:84	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p29-8	p29-8	scripture	anaphor->apparatus-explicit	ibid.	1Cor 15:28	A	verse	cross-chunk	bon-sol-prol: I. Cor. 15, 28	
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
