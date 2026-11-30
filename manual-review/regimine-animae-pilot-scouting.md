@@ -125,7 +125,9 @@ One chunk; nothing forwarded or inherited (p. 128 opens on a fresh leaf, p. 131 
 ## "(so printed)" sites
 
 - None found at 0.6×. The TEXT LAYER's *conformitaiem*, *Dolc*, *poeniteiitiam* are scan errors (plate reads
-  correctly). The builder reads every word at 1× as usual.
+  correctly) [*Dolc* is the PLATE's reading (italic *c*, no eye, 8×), not a scan error; the builder found five
+  so-printed sites, p. 128 n. 9 *Isai, 6, 4.*, ¶ 4 *conspcctu*, ¶ 6 *Dolc*, ¶ 8 *tc*, p. 129 n. 9 *Cfr Cullat.*;
+  corrected at the gate, ruling 205]. The builder reads every word at 1× as usual.
 
 ## Register (ruling 10; rulings 27, 63, 89, 96, 116, 145, 171 bind the Classis I rows here)
 
