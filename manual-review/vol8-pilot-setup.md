@@ -493,3 +493,26 @@ The decisions of `manual-review/regimine-animae-pilot-scouting.md` § Decisions,
 197. ¶ 5 *semper carens lumine* → "ever lacking lumen" (rulings 86 / 142).
 198. p. 128 n. 3's brace schema rendered as *si cuncta* + the three members on hard-broken lines, Latin and English.
 199. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
+
+## Vol VIII rulings 200–217 — the *De regimine animae* work-close gate (Wilson, 2026-11-30: "approve all")
+
+The docket of `manual-review/vol8-regimine-animae-workclose-gate.md` § THE DOCKET, each **as its ⭐ recommendation**:
+
+200. Ruling 199's provisional rows plus the builder's four ratified as the Opusc. VII rows, binding the later Classis I works (the ruling-89 / 116 / 145 / 171 form): the triad *altissime / piissime / sanctissime* → "most highly / most piously / most holily" and the datives → "the Most High / the Most Pious / the Most Holy"; *optimus Deus* "the best God"; *cor humile / devotum / illibatum* → humble / devout / unsullied heart; *viscerosam* "visceral"; *animus* → "mind" (*ex animo* "heartily"); *timor / dolor / ardor* → fear / sorrow / ardour with *vehementer / -ius / -issime* → vehemently / more / most vehemently; *modestia* "modesty"; *honestas* → "decency" with *dehonestasti* "disgraced" (kept off "decency" and off *inhonorasti* "dishonoured"); the justice and observance rows; *Explicit.* → "Here it ends."; *vilipensio* "slighting", *interpellatio* "intercession", *honorificentia* "honouring", Ps. 96:9 "the Lord most high".
+201. The governed rows and ratified corpus rules (piety 7 / 7, the lone *suav-* sites, contuition / intuition, *ratio*, devotion, affection, gifts, complacency, the penance rows, the Eucharist, idleness) recorded as checked; no edit.
+202. The two `tr-` notes (`tr-corrigenda-p128`, ruling 191; `tr-lumen`, ruling 197) ratified as built.
+203. Rulings 192–198 recorded as applied (198's site display is ruling 214).
+204. The five "(so printed)" sites, all confirmed on the plate (p. 128 n. 9 *Isai, 6, 4.*; ¶ 4 *conspcctu*; ¶ 6 *Dolc*; ¶ 8 *tc*; p. 129 n. 9 *Cfr Cullat.*), recorded as built (ruling 70's form).
+205. **(a)** The scouting sheet's l. 127 corrected by bracket (`manual-review/regimine-animae-pilot-scouting.md`): *Dolc* is the plate's reading, not a scan error, and the five so-printed sites are listed (the ruling 149 / 178 form).
+206. The sheet's "Isai. 6:3" (ll. 59, 152) identifies the *Sanctus* verse correctly; no sheet change.
+207. `bon-regim` `## Notes` "Gate items" (1): the parenthesis corrected to "(p. 128 n. 9; the resolver makes no record)". Notes-only; no text, apparatus or rendered change.
+208. Clipped marginalia (19 glosses, both scan edges) recorded as built (ruling 125's form).
+209. **J-23 queued** in the J-list tool job: *Quaestion. Disput. de Mysterio Trinit. q. N. a. N.* (and abbreviations) → `bon-qmt-qN-aN`. Test case: p. 128 n. 2 → `bon-qmt-q1-a2`. Before/after byte comparison. No chunk change.
+210. **J-24 queued:** *Collat(ion). de septem Donis Spir(itus) S. collat. N. n. M* → `bon-don-cN` (`#n-M` once J-18 lands). Test cases: p. 128 n. 2 *collat. 3. n. 5* → `bon-don-c3`; p. 129 n. 9 printed *Cullat.* *collat. 2. n. 10-13* → `bon-don-c2` (tolerate the misprint, or leave it deliberately unbound and record it). No chunk change.
+211. **J-25 queued:** *Itinerar. mentis in Deum, c. N. (n. M)* → `bon-itin-cN` (today stops at `work:itinerarium`, 26 rows / 21 chunks besides this one). Test case: p. 129 n. 3 → `bon-itin-c4`; controls that must not change: `bon-red` *Itinerar. c. 3.* → `bon-itin-c3`, `bon-brev-p4-c1` *Itinerar. c. 4.* → `bon-itin-c4`. No chunk change.
+212. **J-26 queued as a watch:** p. 128 n. 9 *Isai, 6, 4.* (comma after the book) makes no record; if a parse fix ever binds it, the row must carry the r. 57 C2 printed-slip annotation to **Isa. 6:3**, never silently 6:4. Test case only; no barrier, nothing to fix now (the ruling 151 form).
+213. **J-17 test cases recorded** in the J-list job: p. 130 n. 14 *vide pag. 128, notam 1* → `bon-regim` with no `fn-` anchor (the *notam* accusative a widened `nota(m|s)?` must catch; n. 7's *nota 1* gets `#fn-p128-1`); p. 129 n. 9's unbound coordinate locus *; p. II. a. 2. q. 1.* Nothing owed at the close.
+214. **(a) One code commit:** `build-content.mjs` `cleanApparatusEntry()` keeps hard breaks (only where the source has them; a blank line directly before a hard-broken line becomes a break), and `text-reader.tsx`'s numbered and `tr-` renderers use a small `renderLines()` (`\n` → `<br/>`). Verified: `content.json` changes only at `bon-regim` p128-3. Paragraph breaks corpus-wide (103 halves / 51 chunks) are out of scope, a separate job.
+215. **One code commit:** `VOL8_WORKS` gains `regimine-animae` pp. 128–130, `complete: true`, Classis I (the ruling-184 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
+216. **Plate deletion approved:** `raw/vision/vol8/p-129.png`, `p-130.png`; p. 128, p. 131, pp. 68, 88, 99, 107, the reference set and `plate-lignum-vitae.png` kept (23 files).
+217. Opusc. VII closes on the record once 205, 207, 214, 215 and 216 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. VIII *De sex alis Seraphim* (pp. 131–151) needs its own mini-pilot and its own "which model, and go?".
