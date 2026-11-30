@@ -212,6 +212,7 @@ const VOL8_WORKS = [
   { slug: "lignum-vitae", title: "Lignum vitae", first: 68, last: 87, complete: true, classis: CLASSIS_I },
   { slug: "quinque-festivitatibus", title: "De quinque festivitatibus pueri Iesu", first: 88, last: 98, complete: true, classis: CLASSIS_I },
   { slug: "praeparatione-missam", title: "Tractatus de praeparatione ad Missam", first: 99, last: 106, complete: true, classis: CLASSIS_I },
+  { slug: "perfectione-vitae-sorores", title: "De perfectione vitae ad Sorores", first: 107, last: 127, complete: true, classis: CLASSIS_I },
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };
