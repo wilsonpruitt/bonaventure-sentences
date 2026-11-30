@@ -23,7 +23,7 @@ words apparatus included; a prediction only), or **PRED**. The format follows `p
     St Clare** (*ut passim in textu indicatur*). The editors keep *ad Sorores* in the title because the author
     sometimes addresses the sisters in the plural and the editions have it so. ⛔ **In the text, where the author
     addresses the abbess, the editors substitute *mater* for *soror*** (*rationibus moti, quas pag. 107, nota 7
-    retulimus*). p. 107 n. 7 (PLATE): Du Cange *Mater, abbatissa*; codd. B C use *mater* throughout, often E D,
+    retulimus*). p. 107 n. 7 (PLATE): Du Cange *Mater, abbatissa*; codd. B C use *mater* throughout, often *F D* [*F D* on the plate; corrected at the gate, ruling 178],
     even Vat. at c. 6 n. 11; *Praedictos codd. sequemur substituendo mater pro soror.* So every *mater* in the
     address is an editorial choice between codex readings, documented in the apparatus (see p. 112 n. 4 *Consulo
     ergo tibi, o praedilecta soror [cfr. supra pag. 107, nota 7.]*).
