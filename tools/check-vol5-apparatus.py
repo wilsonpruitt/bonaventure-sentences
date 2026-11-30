@@ -7355,6 +7355,13 @@ KNOWN_TOTALS_VOL8 = {
     128: 9,  # regim; n.1 on the title line DE REGIMINE ANIMAE (the p.758 Corrigenda row at its line 19); L block n.1 alone / R nn.2-9; no runover. Plate-counted at bon-regim (2026-11-30).
     129: 12, # regim; L nn.1-6 / R nn.6-12; n.6 runs over the gutter. Plate-counted at bon-regim (2026-11-30).
     130: 14, # regim; the work's last leaf (Explicit.; p.131 opens Opusc. VIII); L nn.1-8 / R nn.9-14; no runover. Plate-counted at bon-regim (2026-11-30).
+    # Opusc. VIII, De sex alis Seraphim (bon-alis-*, four body chunks + the additamentum; rulings 218-232).
+    131: 6,  # alis-c1-2; Prologus/Cap. I split 2/4 (n.2 *peritias* ends the Prologus; nothing on a heading); n.3 runs over the gutter. Plate-counted at bon-alis-c1-2 (2026-11-30).
+    132: 12, # alis-c1-2; all Cap. I; L nn.1-6 / R nn.7-12; no runover. Plate-counted at bon-alis-c1-2 (2026-11-30).
+    133: 7,  # alis-c1-2; Cap. I/II split 2/5 (n.3 at Cap. II para 2 *vigesimo quinto*); L nn.1-4 / R nn.5-7; no runover. Plate-counted at bon-alis-c1-2 (2026-11-30).
+    134: 8,  # alis-c1-2; all Cap. II; L nn.1-5 / R nn.6-8; no runover. Plate-counted at bon-alis-c1-2 (2026-11-30).
+    135: 8,  # alis-c1-2; all Cap. II; L nn.1-3 / R nn.4-8; no runover (n.2 is the bare *Num. 7.* para pointer). Plate-counted at bon-alis-c1-2 (2026-11-30).
+    136: 7,  # SHARED leaf -- Cap. II/III split 3/4: nn.1-3 alis-c1-2 (Cap. II paras 16-17), nn.4-7 alis-c3-4 (Cap. III paras 1-3); L nn.1-5 / R nn.6-7. Entered whole at bon-alis-c1-2 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -39,9 +39,9 @@ VOLUMES = [
     ("vol5", "manual-review/vol5-runover-ledger.tsv", "bon-brev-"),
     ("vol6", "manual-review/vol6-runover-ledger.tsv", "bon-eccl-"),
     ("vol7", "manual-review/vol7-runover-ledger.tsv", "bon-luc-"),
-    # vol8 holds several works (bon-trip-, bon-sol-, bon-lv-, bon-fest-, bon-praep, bon-pvs-, bon-regim, ...); rows are
+    # vol8 holds several works (bon-trip-, bon-sol-, bon-lv-, bon-fest-, bon-praep, bon-pvs-, bon-regim, bon-alis-, ...); rows are
     # written as full slugs, so the default prefix is only the first work's.
-    ("vol8", "manual-review/vol8-runover-ledger.tsv", "bon-trip-"),  # + bon-sol-, bon-lv-, bon-fest-, bon-praep (suffix-less), bon-pvs-, bon-regim (suffix-less)
+    ("vol8", "manual-review/vol8-runover-ledger.tsv", "bon-trip-"),  # + bon-sol-, bon-lv-, bon-fest-, bon-praep (suffix-less), bon-pvs-, bon-regim (suffix-less), bon-alis-
 ]
 
 

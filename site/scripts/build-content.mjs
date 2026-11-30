@@ -324,6 +324,7 @@ const WORK_FACTS = {
   "praeparatione-missam": { titleEn: "Treatise on Preparation for Mass", genre: "Treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 136, 143
   "perfectione-vitae-sorores": { titleEn: "On the Perfection of Life, to the Sisters", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 161, 169
   "regimine-animae": { titleEn: "On the Governance of the Soul", genre: "Mystical treatise", unit: ["text", "texts"] }, // Vol VIII rulings 189, 199 (one chunk, the oratio-dominica unit)
+  "sex-alis-seraphim": { titleEn: "On the Six Wings of the Seraph", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 223, 231
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1825,6 +1826,44 @@ const WORKS = {
       // Opusc. VIII.
       1: "De regimine animae",
     },
+  },
+
+  // TOME VIII, Opusculum VIII (Vol VIII rulings 218-232 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/sex-alis-pilot-scouting.md). Slug, English title, book id
+  // 29 and countLabel per ruling 223. Genuine, no attribution label on the
+  // work (ruling 224). Five chunks (ruling 219): bon-alis-c1-2 (division 1,
+  // with the unnumbered, unanchored Prologus folded in, ruling 220) · c3-4 (2)
+  // · c5-6 (3) · c7 (4), `type: capitulum`, `capitulum:` the first of the
+  // chunk, named "Capp. I–II" / "Capp. III–IV" / "Capp. V–VI" / "Cap. VII"
+  // by buildWorkChunkTitle; and bon-alis-add (division 5, `type:
+  // additamentum`, no `additamentum: N`, the tabula; rulings 221-222 are that
+  // chunk's: UNNUMBERED_ADDITAMENTUM and the `tabula` attribution value go in
+  // with it). Every capitulum restarts its paragraph numbering, so no
+  // `paragraphs:` field on the pair chunks (ruling 112's form; J-18, J-27).
+  // Initial `D` for the Prologus's first word *Da* (p. 131). The chapter
+  // division and titles are the editions', not the author's (p. 147 n. 6,
+  // p. 151 n. 1), so `tr-headings` on "Chapter I." (ruling 225). Each later
+  // chunk adds its own division line after its headings are read in place.
+  "sex-alis-seraphim": {
+    book: 29,
+    tome: 8,
+    title: "De sex alis Seraphim",
+    initial: "D",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Capitula",
+    countLabel: "a prologue, 7 capitula and an additamentum",
+    divisions: {
+      // Read in place at bon-alis-c1-2: the `OPUSCULUM VIII.` / `DE SEX ALIS
+      // SERAPHIM` display stack and the full-measure `PROLOGUS.` (p. 131),
+      // none of them anchored, then `Capitulum I.` *Seligendi apti superiores
+      // inter multos; incipientes indigent magistro; magistro non indigentes
+      // debent habere quatuor perfectiones.* (full measure, p. 131) and
+      // `Capitulum II.` *De prima ala praelatorum, quae est zelus iustitiae.*
+      // (full measure, mid-leaf p. 133), both unanchored; to Cap. II para 17
+      // at ~0.24 of p. 136's right column, above `Capitulum III.`
+      1: "Prologus, Capitula I–II: Seligendi apti superiores inter multos …; De prima ala praelatorum, quae est zelus iustitiae",
+    },
   },};
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -1970,6 +2009,13 @@ function buildWorkChunkTitle(meta) {
   // 1), so the breadcrumb never says "Cap. 2" for Chapters III-IV.
   if (meta.workSlug === "perfectione-vitae-sorores")
     return `Capp. ${toRoman(2 * meta.division - 1)}–${toRoman(2 * meta.division)}`;
+  // De sex alis Seraphim (Vol VIII Opusc. VIII, ruling 219): divisions 1-3
+  // hold two whole capitula each ("Capp. I–II" ... "Capp. V–VI"); division 4
+  // is Cap. VII alone; the Additamentum (5) is named type-first above.
+  if (meta.workSlug === "sex-alis-seraphim")
+    return meta.division === 4
+      ? "Cap. VII"
+      : `Capp. ${toRoman(2 * meta.division - 1)}–${toRoman(2 * meta.division)}`;
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;

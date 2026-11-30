@@ -521,6 +521,21 @@
       "permanent": true
     },
     {
+      "source": "/browse/29/d/:d/q/bon-alis-:unit",
+      "destination": "/sex-alis-seraphim/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/29/d/:d",
+      "destination": "/sex-alis-seraphim#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/29",
+      "destination": "/sex-alis-seraphim",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true
