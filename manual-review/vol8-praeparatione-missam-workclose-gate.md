@@ -161,3 +161,17 @@ None, and no mechanical defect was found. Nothing in the chunk, any tool, any si
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`. Unpushed: 26 commits before this record.
+
+## RULINGS APPLIED — CLOSED (2026-11-30)
+
+Wilson approved docket 145–157 as recommended ("approve all"); recorded as Vol VIII rulings 145–157 (`e7be39c`). Applied:
+
+- **Ruling 149** (`45d17fd`): `manual-review/praeparatione-missam-pilot-scouting.md` l. 70, p. 99 n. 3 *insolita* → ***inusitata*** with the bracket "[*inusitata* on the plate; corrected at the gate, ruling 149]". Nothing else in the sheet touched; the chunk was already right.
+- **Rulings 151 / 152 / 153:** the J-list lives in the rulings record; p. 105 n. 8 recorded with its watch (no barrier); p. 103 nn. 4, 6 recorded as J-17 test cases; J-18 stays queued. No tool run (the J-list job is its own approval).
+- **Ruling 155** (`85ceb52`): `VOL8_WORKS` row `praeparatione-missam` 99–106, `complete: true`, Classis I. Full site build passed (`next build` 3,317 static pages; pagefind 2,486 pages). `site/out/tome/8.html` lists five works under *Opuscula mystica* (… *Tractatus de praeparatione ad Missam*, "a prologue and 2 capitula · Quaracchi pp. 99–106"); `/progress` shows 99–106 "8 / 8 pp. · Complete", Tome VIII 104 / 676 pp. `site/vercel.json` unchanged by the build (nothing derived to commit).
+- **Ruling 156:** `raw/vision/vol8/p-100…p-106.png` deleted (7 files); 21 kept (p. 99, p. 107, pp. 68 and 88, the reference set, `plate-lignum-vitae.png`). No `/tmp/colcrop/vol8-p10[0-6]*` crops existed.
+- Rulings 145–148, 150, 154: record / ratify as built; no edit.
+
+Suite after the edits: apparatus vol8 26 chunks / 987 entries, all pass · census vol8 26 / 26, 75 runovers (65 gutter / 10 page; 24 positive / 2 negative), rosters agree · style CLEAN (26 files) · `validate-chunk.py` 1 / 1 · live flags none · citations 50,960 (byte-identical) / QA 218 / slips 24 / anaphora unresolved 486 · crossref 1,967 cited / 11,773 backlinks · authorities 89 / 444 / 20,712 · content build 2,486 / 2,486 translated, 26 books · `next build` passes.
+
+**Opusc. V is closed** (ruling 157). No deploy (ruling 11's next boundary is after Opusc. X). Push and deploy stay Wilson's separate OKs. Opusc. VI *De perfectione vitae ad Sorores* (pp. 107–127) needs its own mini-pilot and its own "which model, and go?".
