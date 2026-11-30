@@ -50666,6 +50666,36 @@ bon-pvs-c7-8	8	apparatus:p127-1	p127-1	scripture	anaphor->apparatus-explicit	loc
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	scripture	anaphor->apparatus-explicit	loc. cit.	1Cor 2:9	A	verse	yes	I. Cor. 2, 9	
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	scripture	apparatus-explicit	Matth. 25, 21	Matth 25:21	A	verse			
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	crossref	page	supra pag. 66, nota 9	bon-sol-c4-n20-27		chunk			fn-p66-9
+bon-regim	8	apparatus:p128-2	p128-2	crossref	work	Breviloq. p. I. c. 2	bon-brev-p1-c2		chunk			
+bon-regim	8	apparatus:p128-5	p128-5	scripture	apparatus-explicit	Ps. 96, 8	Ps 96:8	A	verse			
+bon-regim	8	apparatus:p128-7	p128-7	scripture	apparatus-explicit	Eccli. 11, 17	Eccli 11:17	A	verse			
+bon-regim	8	apparatus:p128-8	p128-8	scripture	apparatus-explicit	Psalm. 144, 9	Ps 144:9	A	verse			
+bon-regim	8	apparatus:p129-1	p129-1	scripture	apparatus-explicit	Deut. 32, 4	Deut 32:4	A	verse			
+bon-regim	8	apparatus:p129-2	p129-2	scripture	apparatus-explicit	I. Cor. 10, 31	1Cor 10:31	A	verse			
+bon-regim	8	apparatus:p129-3	p129-3	scripture	apparatus-explicit	Cant. 3, 6	Cant 3:6	A	verse			
+bon-regim	8	apparatus:p129-3	p129-3	crossref	work	Itinerar.	work:itinerarium		work			
+bon-regim	8	apparatus:p129-4	p129-4	scripture	apparatus-explicit	Psalm. 118, 80	Ps 118:80	A	verse			
+bon-regim	8	apparatus:p129-6	p129-6	scripture	apparatus-explicit	Rom. 8, 26	Rom 8:26	A	verse			
+bon-regim	8	apparatus:p129-7	p129-7	scripture	apparatus-explicit	Psalm. 37, 18	Ps 37:18	A	verse			
+bon-regim	8	apparatus:p129-8	p129-8	scripture	apparatus-explicit	Psalm. 35, 7	Ps 35:7	A	verse			
+bon-regim	8	apparatus:p129-9	p129-9	scripture	apparatus-explicit	Psalm. 118, 120	Ps 118:120	A	verse			
+bon-regim	8	apparatus:p129-9	p129-9	crossref	logical	IV. Sent. d. 50. p. I. a. 2. q. 2	bon-sent-IV-d50-p1-a2-q2		chunk			
+bon-regim	8	apparatus:p129-11	p129-11	scripture	apparatus-explicit	Ier. 6, 26	Ierem 6:26	A	verse			
+bon-regim	8	apparatus:p129-11	p129-11	scripture	apparatus-explicit	Thren. 2, 18	Thren 2:18	A	verse			
+bon-regim	8	apparatus:p129-11	p129-11	scripture	apparatus-explicit	Prov. 6, 4	Prov 6:4	A	verse			
+bon-regim	8	apparatus:p130-1	p130-1	scripture	apparatus-explicit	Psalm. 50, 19	Ps 50:19	A	verse			
+bon-regim	8	apparatus:p130-2	p130-2	scripture	apparatus-explicit	Psalm. 41, 3	Ps 41:3	A	verse			
+bon-regim	8	apparatus:p130-4	p130-4	scripture	apparatus-explicit	Tit. 2, 12	Tit 2:12	A	verse			
+bon-regim	8	apparatus:p130-4	p130-4	scripture	apparatus-explicit	Phil. 4, 5	Phil 4:5	A	verse			
+bon-regim	8	apparatus:p130-7	p130-7	scripture	apparatus-explicit	I. Cor. 14, 40	1Cor 14:40	A	verse			
+bon-regim	8	apparatus:p130-7	p130-7	crossref	page	supra pag. 128, nota 1	bon-regim		chunk			fn-p128-1
+bon-regim	8	apparatus:p130-8	p130-8	scripture	apparatus-explicit	Psalm. 44, 5	Ps 44:5	A	verse			
+bon-regim	8	apparatus:p130-10	p130-10	scripture	apparatus-explicit	Matth. 5, 20	Matth 5:20	A	verse			
+bon-regim	8	apparatus:p130-11	p130-11	scripture	apparatus-explicit	I. Tim. 4, 7	1Tim 4:7	A	verse			
+bon-regim	8	apparatus:p130-12	p130-12	scripture	apparatus-explicit	Apoc. 22, 17	Apoc 22:17	A	verse			
+bon-regim	8	apparatus:p130-13	p130-13	scripture	apparatus-explicit	Gal. 6, 2	Gal 6:2	A	verse			
+bon-regim	8	apparatus:p130-14	p130-14	scripture	apparatus-explicit	Cant. 1, 12	Cant 1:12	A	verse			
+bon-regim	8	apparatus:p130-14	p130-14	crossref	page	pag. 128	bon-regim		chunk			
 bon-sol-c1-n1-9	8	apparatus:p29-8	p29-8	scripture	anaphor->apparatus-explicit	ibid.	1Cor 15:28	A	verse	cross-chunk	bon-sol-prol: I. Cor. 15, 28	
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			

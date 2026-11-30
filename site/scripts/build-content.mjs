@@ -316,6 +316,7 @@ const WORK_FACTS = {
   "quinque-festivitatibus": { titleEn: "On the Five Feasts of the Child Jesus", genre: "Mystical treatise", unit: ["feast", "feasts"] }, // Vol VIII rulings 110, 115
   "praeparatione-missam": { titleEn: "Treatise on Preparation for Mass", genre: "Treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 136, 143
   "perfectione-vitae-sorores": { titleEn: "On the Perfection of Life, to the Sisters", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 161, 169
+  "regimine-animae": { titleEn: "On the Governance of the Soul", genre: "Mystical treatise", unit: ["text", "texts"] }, // Vol VIII rulings 189, 199 (one chunk, the oratio-dominica unit)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1789,6 +1790,33 @@ const WORKS = {
       // the work's END (ornament ~0.58, no Explicit in the text; p. 128 opens
       // Opusc. VII).
       4: "Capitula VII–VIII: De perfecta Dei caritate; De finali perseverantia",
+    },
+  },
+
+  // TOME VIII, Opusculum VII (Vol VIII rulings 187-199 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/regimine-animae-pilot-scouting.md). ONE chunk with a
+  // suffix-less id, bon-regim (ruling 188; NOT bon-reg, which the Regula works
+  // XVI / XVII / XX will want as a prefix): `type: opusculum`, division 1,
+  // `paragraphs: "1-10"` (one run). Slug, English title and book id 28 per
+  // ruling 189; NO countLabel, so the /tome/8 card reads "One text", true of
+  // an undivided work. Genuine, no attribution label, and no addressee in the
+  // title (ruling 190: the editors leave Blanche / a religious man
+  // undecided, Prolegomena c. I § 7 b). Initial `P` for para 1's *Primum*.
+  "regimine-animae": {
+    book: 28,
+    tome: 8,
+    title: "De regimine animae",
+    initial: "P",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Opusculum",
+    divisions: {
+      // The whole work, read in place at bon-regim: the `OPUSCULUM VII.` /
+      // `DE REGIMINE ANIMAE` display stack with the anchor on the title line
+      // (p. 128 n. 1), no prologue and no headings, paras 1-10 to *Amen* and
+      // `Explicit.` at ~0.62 of p. 130's right column; p. 131 opens
+      // Opusc. VIII.
+      1: "De regimine animae",
     },
   },};
 

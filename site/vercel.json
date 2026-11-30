@@ -496,6 +496,31 @@
       "permanent": true
     },
     {
+      "source": "/browse/28/d/:d/q/bon-regim",
+      "destination": "/regimine-animae/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d/q/bon-regim.json",
+      "destination": "/regimine-animae/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d/q/bon-regim.plain.txt",
+      "destination": "/regimine-animae/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d",
+      "destination": "/regimine-animae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28",
+      "destination": "/regimine-animae",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

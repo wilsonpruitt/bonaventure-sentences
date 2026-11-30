@@ -7351,6 +7351,10 @@ KNOWN_TOTALS_VOL8 = {
     125: 8,  # pvs-c7-8; Cap. VII/VIII split 3/5 inside the chunk (n.4 at Cap. VIII para 1 *praemium*); L nn.1-5 / R nn.6-8; no runover. Plate-counted at bon-pvs-c7-8 (2026-11-30).
     126: 11, # pvs-c7-8; all Cap. VIII; L nn.1-6 / R nn.7-11; n.11 runs over the PAGE (completes at the head of p. 127's left block). Plate-counted at bon-pvs-c7-8 (2026-11-30).
     127: 2,  # pvs-c7-8; the work's last leaf (Cap. VIII para 8 + doxology, ornament, lower leaf blank); p.126 n.11's tail heads the left block; n.2 runs over the gutter (the codices' explicits). Plate-counted at bon-pvs-c7-8 (2026-11-30).
+    # Opusc. VII, De regimine animae (bon-regim, one chunk; rulings 187-199).
+    128: 9,  # regim; n.1 on the title line DE REGIMINE ANIMAE (the p.758 Corrigenda row at its line 19); L block n.1 alone / R nn.2-9; no runover. Plate-counted at bon-regim (2026-11-30).
+    129: 12, # regim; L nn.1-6 / R nn.6-12; n.6 runs over the gutter. Plate-counted at bon-regim (2026-11-30).
+    130: 14, # regim; the work's last leaf (Explicit.; p.131 opens Opusc. VIII); L nn.1-8 / R nn.9-14; no runover. Plate-counted at bon-regim (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {
