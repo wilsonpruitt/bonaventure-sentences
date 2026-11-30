@@ -1775,6 +1775,12 @@ const WORKS = {
       // unanchored and agreeing word for word with the table; to Cap. IV
       // para 5 at ~0.14 of p. 117, above `Capitulum V.`
       2: "Capitula III–IV: De perfecta paupertate; De silentio et taciturnitate",
+      // Read in place at bon-pvs-c5-6: `Capitulum V.` *De studio orationis.*
+      // (full measure, ~0.17 of p. 117) and `Capitulum VI.` *De passionis
+      // Christi memoria.* (full measure, ~0.41 of p. 120), both unanchored and
+      // agreeing word for word with the table; to Cap. VI para 11 at ~0.14 of
+      // p. 124, above `Capitulum VII.`
+      3: "Capitula V–VI: De studio orationis; De passionis Christi memoria",
     },
   },};
 

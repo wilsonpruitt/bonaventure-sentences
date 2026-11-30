@@ -7341,6 +7341,13 @@ KNOWN_TOTALS_VOL8 = {
     115: 10, # pvs-c3-4; Cap. III/IV split 5/5 inside the chunk (n.6 at Cap. IV para 1 *peccatum*); no runover. Plate-counted at bon-pvs-c3-4 (2026-11-30).
     116: 11, # pvs-c3-4; all Cap. IV; L nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-pvs-c3-4 (2026-11-30).
     117: 11, # SHARED leaf -- Cap. IV/V split 3/8: nn.1-3 pvs-c3-4 (Cap. IV para 5), nn.4-11 pvs-c5-6 (Cap. V para 1 *tepidus* on); n.6 runs over the gutter (c5-6's). Entered whole at bon-pvs-c3-4 (2026-11-30).
+    118: 11, # pvs-c5-6; all Cap. V; L nn.1-8 / R nn.9-11; n.8 runs over the gutter. Plate-counted at bon-pvs-c5-6 (2026-11-30).
+    119: 8,  # pvs-c5-6; all Cap. V; L nn.1-5 / R nn.6-8; n.5 runs over the gutter (Richard's sentence). Plate-counted at bon-pvs-c5-6 (2026-11-30).
+    120: 12, # pvs-c5-6; Cap. V/VI split 5/7 inside the chunk (n.6 at Cap. VI para 1 *semper*); L nn.1-7 / R nn.8-12; n.7 runs over the gutter. Plate-counted at bon-pvs-c5-6 (2026-11-30).
+    121: 12, # pvs-c5-6; all Cap. VI; L nn.1-8 / R nn.9-12; n.8 runs over the gutter. Plate-counted at bon-pvs-c5-6 (2026-11-30).
+    122: 10, # pvs-c5-6; all Cap. VI; L nn.1-5 / R nn.6-10; no runover. Plate-counted at bon-pvs-c5-6 (2026-11-30).
+    123: 11, # pvs-c5-6; all Cap. VI; L nn.1-6 / R nn.7-11; n.6 runs over the gutter (the Bernardine hymn note). Plate-counted at bon-pvs-c5-6 (2026-11-30).
+    124: 8,  # SHARED leaf -- Cap. VI/VII split 0/8: Cap. VI para 11's last lines stand on the leaf UNANCHORED; nn.1-8 all pvs-c7-8 (Cap. VII paras 1-2, n.1 *proficere*; n.3 runs over the gutter per scouting). Entered whole at bon-pvs-c5-6 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {
