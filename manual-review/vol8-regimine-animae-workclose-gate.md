@@ -1,6 +1,6 @@
-# Vol VIII — Opusc. VII *De regimine animae* WORK-CLOSE GATE (ruling 187) — DOCKET OPEN FOR WILSON
+# Vol VIII — Opusc. VII *De regimine animae* WORK-CLOSE GATE (ruling 187) — CLOSED
 
-**STATUS: PASSES 1–4 RUN 2026-11-30; DOCKET ITEMS 200–217 AWAIT WILSON.** The gate changed nothing: no chunk text, no tool, no site file, no scouting sheet. It re-ran the mandatory ledger pair, and the output is byte-identical. It found **one mechanical defect**, a self-contradiction in the chunk's own `## Notes` (item 207), which is listed and not fixed. It also found one wrong statement in the scouting sheet (item 205). Nothing pushed, nothing deployed, no plate deleted, no `git stash`.
+**STATUS: CLOSED 2026-11-30 — Wilson "approve all"; rulings 200–217 applied (§ RULINGS APPLIED at the end).** Gate record: The gate changed nothing: no chunk text, no tool, no site file, no scouting sheet. It re-ran the mandatory ledger pair, and the output is byte-identical. It found **one mechanical defect**, a self-contradiction in the chunk's own `## Notes` (item 207), which is listed and not fixed. It also found one wrong statement in the scouting sheet (item 205). Nothing pushed, nothing deployed, no plate deleted, no `git stash`.
 
 **Scope: the one chunk of pp. 128–130.** `bon-regim` (`506ec33`, resume `0c71a5e`) contains the `OPUSCULUM VII.` / `DE REGIMINE ANIMAE¹` display stack (anchor on the title line), ¶¶ 1–10 in one run (`paragraphs: "1-10"`), and the centred `Explicit.`. That is **35 numbered apparatus entries + 2 translator's notes** (`tr-corrigenda-p128`, `tr-lumen`), zero `[?]`. Also in scope: the registry wiring and the site's rendering of p. 128 n. 3 (ruling 198).
 
@@ -179,3 +179,19 @@ None. The one mechanical defect found (item 207, the Notes self-contradiction) i
 | `tsc --noEmit` | clean |
 
 Nothing pushed; nothing deployed; no plate deleted; no `git stash`.
+
+## RULINGS APPLIED — CLOSED (2026-11-30)
+
+Wilson approved docket 200–217 as recommended ("approve all"); recorded as Vol VIII rulings 200–217 (`1339a89`). Applied:
+
+- **Ruling 205 (a)** (`3904e4a`): `manual-review/regimine-animae-pilot-scouting.md` l. 127, sentence kept, bracket added: "[*Dolc* is the PLATE's reading (italic *c*, no eye, 8×), not a scan error; the builder found five so-printed sites, p. 128 n. 9 *Isai, 6, 4.*, ¶ 4 *conspcctu*, ¶ 6 *Dolc*, ¶ 8 *tc*, p. 129 n. 9 *Cfr Cullat.*; corrected at the gate, ruling 205]". Nothing else in the sheet touched (ruling 206: ll. 59, 152 "Isai. 6:3" left).
+- **Ruling 207** (`b565151`): `vol8/bon-regim.md` `## Notes` "Gate items" (1), "(p. 128 n. 9; the resolver records Isa. 6:4)" → "(p. 128 n. 9; the resolver makes no record)". Notes only; ledger byte-identical after.
+- **Rulings 209–213:** J-23 (*de Mysterio Trinit.* → `bon-qmt-qN-aN`), J-24 (*de septem Donis … collat. N* → `bon-don-cN`, incl. *Cullat.*), J-25 (*Itinerar. mentis in Deum, c. N* → `bon-itin-cN`, two bare-form controls), J-26 (*Isai,* comma form, watch only) queued, and the J-17 test cases (p. 130 n. 14 *notam*; p. 129 n. 9 coordinate locus) recorded, all in the rulings record (`vol8-pilot-setup.md`). No tool run (the J-list job is its own approval).
+- **Ruling 214 (a)** (`b9e3cef`, code only): `site/scripts/build-content.mjs` `cleanApparatusEntry()` keeps each hard break (`/ {2,}\n\s*/`) as `"\n"` and turns a blank line directly before a hard-broken line into a break; all other whitespace collapses as before. `site/src/components/text-reader.tsx` gains `renderLines()` (`"\n"` → `<br/>`, each line through `renderInline`), used by the numbered (editorial) and `tr-` renderers. **Verified:** a structural diff of `site/src/data/content.json` against the pre-change build finds exactly **two** changed values corpus-wide, `bon-regim` p128-3 `la` and `en`; `site/out/regimine-animae/text.html` renders *ut hoc loco* / *si cuncta {* / the three members on four lines (`<br/>`) in Latin, and "as at this place:" / "if all things {" / the three members likewise in English; `tsc` clean.
+- **Ruling 215** (`ce872e5`): `VOL8_WORKS` row `regimine-animae` 128–130, `complete: true`, Classis I. Full site build passed (`next build` 3,324 static pages, first run, no segfault; pagefind 2,491 pages); no derived `site/vercel.json` change. `site/out/tome/8.html` lists *De regimine animae* with the card "One text · Quaracchi pp. 128–130"; `/progress` Tome VIII **128 / 676** pp.; the "WORK SLUG NOT IN THE VOL V/VI MAP" warning is gone.
+- **Ruling 216:** `raw/vision/vol8/p-129.png`, `p-130.png` deleted (listed first: 2; directory 25 → 23). Kept: p. 128, p. 131, pp. 1, 2, 28, 68, 88, 99, 107, 229–233, 579–583, 678, 679, 758, `plate-lignum-vitae.png`.
+- Rulings 200–204, 206, 208: record / ratify as built; no edit.
+
+Suite after the edits: apparatus vol8 31 chunks / 1,226 entries, all pass · census vol8 31 / 31, 91 runovers (79 gutter / 12 page; 29 positive / 2 negative), rosters agree · style CLEAN (31 files) · `validate-chunk.py` 1 / 1 · live flags none · citations 51,216 (byte-identical; 30 ours) / QA 218 / slips 24 / anaphora unresolved 486 · crossref 1,969 cited / 11,803 backlinks · authorities 89 / 444 / 20,712 · content 2,491 / 2,491, 28 books · `next build` passes (3,324 pages) · `tsc` clean.
+
+**Opusc. VII is closed** (ruling 217). No deploy (ruling 11's next boundary is after Opusc. X). Push and deploy stay Wilson's separate OKs. Opusc. VIII *De sex alis Seraphim* (pp. 131–151) needs its own mini-pilot and its own "which model, and go?".
