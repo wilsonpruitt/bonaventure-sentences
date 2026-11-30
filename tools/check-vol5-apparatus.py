@@ -7329,6 +7329,13 @@ KNOWN_TOTALS_VOL8 = {
     104: 10, # praep; n.10 codex B ends the work after Cap. I para 15; n.6 runs over the gutter. Plate-counted at bon-praep (2026-11-29).
     105: 10, # praep; Cap. I/II 9/1 (n.10 at Cap. II para 1 *ignis*); n.8 *Num. 10.* = para 10 above, NOT Numbers; no runover. Plate-counted at bon-praep (2026-11-29).
     106: 8,  # praep; the work's last leaf (Explicit.; p.107 opens Opusc. VI); n.4 runs over the gutter. Plate-counted at bon-praep (2026-11-29).
+    # Opusc. VI, De perfectione vitae ad Sorores (bon-pvs-*, four chunks of paired capitula; rulings 158-170).
+    107: 7,  # pvs-c1-2; n.1 on the PROLOGUS heading, nn.2-7 Prologus para 1-2 (n.7 the mater/soror note); n.5 runs over the gutter. Plate-counted at bon-pvs-c1-2 (2026-11-30).
+    108: 10, # pvs-c1-2; Prologus/Cap. I 1/9 (n.2 at Cap. I para 1 *perfectionis*); n.5 runs over the gutter. Plate-counted at bon-pvs-c1-2 (2026-11-30).
+    109: 11, # pvs-c1-2; all Cap. I (Cap. I ends at the leaf's foot; p.110 opens Cap. II); n.6 runs over the gutter. Plate-counted at bon-pvs-c1-2 (2026-11-30).
+    110: 10, # pvs-c1-2; all Cap. II; L nn.1-6 / R nn.7-10; no runover. Plate-counted at bon-pvs-c1-2 (2026-11-30).
+    111: 10, # pvs-c1-2; all Cap. II; n.4 runs over the gutter. Plate-counted at bon-pvs-c1-2 (2026-11-30).
+    112: 10, # SHARED leaf -- Cap. II/III split 8/2: nn.1-8 pvs-c1-2 (Cap. II paras 7-8; n.7 runs over the gutter), nn.9-10 pvs-c3-4 (Cap. III para 1 *Evangelio*, *Victore*; n.10 runs over the PAGE onto p.113). Entered whole at bon-pvs-c1-2 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {

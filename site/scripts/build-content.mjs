@@ -315,6 +315,7 @@ const WORK_FACTS = {
   "lignum-vitae": { titleEn: "The Tree of Life", genre: "Mystical treatise", unit: ["mystery", "mysteries"] }, // Vol VIII rulings 80, 87
   "quinque-festivitatibus": { titleEn: "On the Five Feasts of the Child Jesus", genre: "Mystical treatise", unit: ["feast", "feasts"] }, // Vol VIII rulings 110, 115
   "praeparatione-missam": { titleEn: "Treatise on Preparation for Mass", genre: "Treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 136, 143
+  "perfectione-vitae-sorores": { titleEn: "On the Perfection of Life, to the Sisters", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 161, 169
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1734,6 +1735,41 @@ const WORKS = {
       // The chapter division and all titles are the editors' (tr-headings).
       1: "De praeparatione ad Missam",
     },
+  },
+
+  // TOME VIII, Opusculum VI (Vol VIII rulings 158-170 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/perfectione-vitae-pilot-scouting.md). Slug, English title,
+  // book id 27 and countLabel per ruling 161 (four divisions would otherwise
+  // read "4 capitula"). Genuine, no attribution label (ruling 162). Four
+  // chunks of two whole capitula (ruling 159): bon-pvs-c1-2 (division 1, with
+  // the Prologus folded in, ruling 160) · c3-4 (2) · c5-6 (3) · c7-8 (4),
+  // `type: capitulum`, `capitulum:` the first of the pair, named "Capp. I–II"
+  // ... "Capp. VII–VIII" by buildWorkChunkTitle. Every capitulum restarts its
+  // paragraph numbering, so no `paragraphs:` field (ruling 112's form; J-18,
+  // ruling 170). Initial `B` for the Prologus's first word *Beatus* (p. 107).
+  // The chapter titles are the author's (Prologus: *singulorum capitulorum
+  // praemisi titulos*), so no tr-headings (ruling 163). Each later chunk adds
+  // its own division line after its two headings are read in place.
+  "perfectione-vitae-sorores": {
+    book: 27,
+    tome: 8,
+    title: "De perfectione vitae ad Sorores",
+    initial: "B",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Capitula",
+    countLabel: "a prologue and 8 capitula",
+    divisions: {
+      // Read in place at bon-pvs-c1-2: the `OPUSCULUM VI.` / `DE PERFECTIONE
+      // VITAE` / `AD SORORES` display stack and the ANCHORED `PROLOGUS¹.`
+      // (p. 107 n. 1: the codices' prologue rubrics), Prologus paras 1-2 and
+      // the author's table of the eight capitula (p. 108 R), then
+      // `Capitulum I.` *De vera sui ipsius cognitione.* (full measure, p. 108)
+      // and `Capitulum II.` *De vera humilitate.* (head of p. 110), both
+      // unanchored and agreeing word for word with the table; to Cap. II
+      // para 8 at ~0.52 of p. 112, above `Capitulum III.`
+      1: "Prologus, Capitula I–II: De vera sui ipsius cognitione; De vera humilitate",
+    },
   },};
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -1874,6 +1910,11 @@ function buildWorkChunkTitle(meta) {
   // the whole body (Prologus + Festivitates I-V, one chunk); the Additamenta
   // (division 2) are named type-first above.
   if (meta.workSlug === "quinque-festivitatibus") return "Festivitates I–V";
+  // De perfectione vitae ad Sorores (Vol VIII Opusc. VI, ruling 159): each
+  // division holds two whole capitula, 2d-1 and 2d ("Capp. I–II" for division
+  // 1), so the breadcrumb never says "Cap. 2" for Chapters III-IV.
+  if (meta.workSlug === "perfectione-vitae-sorores")
+    return `Capp. ${toRoman(2 * meta.division - 1)}–${toRoman(2 * meta.division)}`;
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;

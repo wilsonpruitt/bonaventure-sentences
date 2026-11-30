@@ -481,6 +481,21 @@
       "permanent": true
     },
     {
+      "source": "/browse/27/d/:d/q/bon-pvs-:unit",
+      "destination": "/perfectione-vitae-sorores/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/27/d/:d",
+      "destination": "/perfectione-vitae-sorores#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/27",
+      "destination": "/perfectione-vitae-sorores",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true
