@@ -1769,6 +1769,12 @@ const WORKS = {
       // unanchored and agreeing word for word with the table; to Cap. II
       // para 8 at ~0.52 of p. 112, above `Capitulum III.`
       1: "Prologus, Capitula I–II: De vera sui ipsius cognitione; De vera humilitate",
+      // Read in place at bon-pvs-c3-4: `Capitulum III.` *De perfecta
+      // paupertate.* (full measure, ~0.55 of p. 112) and `Capitulum IV.`
+      // *De silentio et taciturnitate.* (full measure, ~0.35 of p. 115), both
+      // unanchored and agreeing word for word with the table; to Cap. IV
+      // para 5 at ~0.14 of p. 117, above `Capitulum V.`
+      2: "Capitula III–IV: De perfecta paupertate; De silentio et taciturnitate",
     },
   },};
 

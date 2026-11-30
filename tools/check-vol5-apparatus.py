@@ -7336,6 +7336,11 @@ KNOWN_TOTALS_VOL8 = {
     110: 10, # pvs-c1-2; all Cap. II; L nn.1-6 / R nn.7-10; no runover. Plate-counted at bon-pvs-c1-2 (2026-11-30).
     111: 10, # pvs-c1-2; all Cap. II; n.4 runs over the gutter. Plate-counted at bon-pvs-c1-2 (2026-11-30).
     112: 10, # SHARED leaf -- Cap. II/III split 8/2: nn.1-8 pvs-c1-2 (Cap. II paras 7-8; n.7 runs over the gutter), nn.9-10 pvs-c3-4 (Cap. III para 1 *Evangelio*, *Victore*; n.10 runs over the PAGE onto p.113). Entered whole at bon-pvs-c1-2 (2026-11-30).
+    113: 11, # pvs-c3-4; all Cap. III; the L block opens with p.112 n.10's page-runover tail, then nn.1-7 / R nn.8-11; no gutter runover. Plate-counted at bon-pvs-c3-4 (2026-11-30).
+    114: 10, # pvs-c3-4; all Cap. III; L nn.1-5 / R nn.6-10; no runover. Plate-counted at bon-pvs-c3-4 (2026-11-30).
+    115: 10, # pvs-c3-4; Cap. III/IV split 5/5 inside the chunk (n.6 at Cap. IV para 1 *peccatum*); no runover. Plate-counted at bon-pvs-c3-4 (2026-11-30).
+    116: 11, # pvs-c3-4; all Cap. IV; L nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-pvs-c3-4 (2026-11-30).
+    117: 11, # SHARED leaf -- Cap. IV/V split 3/8: nn.1-3 pvs-c3-4 (Cap. IV para 5), nn.4-11 pvs-c5-6 (Cap. V para 1 *tepidus* on); n.6 runs over the gutter (c5-6's). Entered whole at bon-pvs-c3-4 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {
