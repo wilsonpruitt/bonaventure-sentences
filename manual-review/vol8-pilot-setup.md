@@ -516,3 +516,23 @@ The docket of `manual-review/vol8-regimine-animae-workclose-gate.md` § THE DOCK
 215. **One code commit:** `VOL8_WORKS` gains `regimine-animae` pp. 128–130, `complete: true`, Classis I (the ruling-184 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
 216. **Plate deletion approved:** `raw/vision/vol8/p-129.png`, `p-130.png`; p. 128, p. 131, pp. 68, 88, 99, 107, the reference set and `plate-lignum-vitae.png` kept (23 files).
 217. Opusc. VII closes on the record once 205, 207, 214, 215 and 216 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. VIII *De sex alis Seraphim* (pp. 131–151) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 218–232 — *De sex alis Seraphim* (Opusc. VIII) (Wilson, 2026-11-30: "Opus go")
+
+The decisions of `manual-review/sex-alis-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 217 + decision number; decision 16 is a reminder, not a ruling). Wilson's go also covers running the work-close gate straight after the build (the stop comes at the gate's docket).
+
+218. **Burn approved:** build *De sex alis Seraphim* (5 chunks + work-close gate + applying its rulings, ≈ 2.1M tokens, range 1.9–2.4M), one Opus agent per chunk, sequential. Nothing past Opusc. VIII is approved.
+219. Five chunks: `bon-alis-c1-2` (pp. 131–136, with the Prologus), `bon-alis-c3-4` (136–140), `bon-alis-c5-6` (140–147), `bon-alis-c7` (147–151), `bon-alis-add` (151).
+220. The Prologus folded into `bon-alis-c1-2`, unnumbered and unanchored.
+221. The Additamentum its own chunk (`UNNUMBERED_ADDITAMENTUM`), its 42 rubrics rendered as a list in both languages, p. 151 n. 1 in full; *EXPLICIT OPUSCULUM CUM TABULA.* → "Here ends the little work, with the table."
+222. New chunk-level attribution value `tabula`, `author: null` (rulings 19 / 100 / 109); tag "table of contents"; status line: "An additamentum: a table of the work's principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495) and printed by the Quaracchi editors after the work; they do not name its author."
+223. Slug `sex-alis-seraphim`, prefix `bon-alis-`, book id 29, English title "On the Six Wings of the Seraph", `countLabel` "a prologue, 7 capitula and an additamentum".
+224. The work itself takes no attribution label (genuine, Prolegomena § 8 a–b).
+225. Headings: *Capitulum N.* → "Chapter N.", subtitles translated; a `tr-headings` note on "Chapter I." stating that the division and titles are the editions' (p. 147 n. 6, p. 151 n. 1; Quaracchi re-cut the Vatican's eight into seven) (rulings 18 / 138's form).
+226. *rector* → "ruler" (*rector animarum* "ruler of souls", *regere* "rule"); *regimen* → "governance" (ruling 189's title).
+227. Bernard's *subesse / coesse / praeesse* (Cap. I ¶ 1) → "to be under … to be with … to be over"; *praeesse* "to be over" elsewhere.
+228. *continentia* (Cap. VI ¶ 8) → "bearing", with p. 144 n. 3 (Du Cange *Contenance*) in full.
+229. Judg. 9:11 (Cap. II ¶ 5) keeps the Douay "my sweetness, and my delicious fruits" (exemption test passes: quoted as a verse, no body prose leans on either word).
+230. *pontifex* → "pontiff" at every site ("the supreme Pontiff" for the Pope); *vicarius Dei / Christi* of the prelate → lowercase "vicar".
+231. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
+232. J-list (queued, nothing built now): **J-27** *de Sex alis Seraphim, c. N. n. M* → `bon-alis-…` (Quaracchi numbering; inbound Opusc. XIV *c. 6. n. 19* → `bon-alis-c5-6`), queued with J-18; **J-28 (watch)** tomes I–VII cite the Vatican's eight chapters (`bon-serm-s3` p. 561 n. 5 *c. 8* = Quaracchi c. 7 ¶ 7, p. 149): never bind by printed number; a tome-scoped *c. N → c. N−1* rule only if a second site appears; ruling 151's *Num.* watch extended to p. 135 n. 2 and p. 140 n. 3.
