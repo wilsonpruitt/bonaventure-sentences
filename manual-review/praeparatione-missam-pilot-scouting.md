@@ -67,7 +67,7 @@ heading. Cap. I's run is **continuous through its four §§** (it does not resta
   (rulings 82, 111) → a `tr-headings` note (Decision 6).
 - **p. 99 n. 3 records an inversion the builder must not "fix":** the opener announces *qua fide, ex quanta
   caritate, in quali proposito, propter quid*, but the §§ treat *proposito* second and *caritate* third. *Nec
-  obstat … Nam apud auctorem nostrum non est insolita similis membrorum divisionis inversio.* Transcribe as printed.
+  obstat … Nam apud auctorem nostrum non est inusitata [*inusitata* on the plate; corrected at the gate, ruling 149] similis membrorum divisionis inversio.* Transcribe as printed.
 - **Prayers and liturgical matter (PLATE):**
   - **Two `Oratio.` display headings** (centred roman, in the column; p. 103 before Cap. I ¶ 11, p. 106 before
     Cap. II ¶ 4). Each prayer is **numbered prose**, set as an ordinary paragraph. No verse anywhere; ruling 8's verse
