@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import type { ApparatusEntry } from "@/lib/content";
 import { PAGE_ONLY_RE, HEADING_START_RE, CONCLUSION_RE, isOutline, joinPageTurns } from "@/lib/paragraphs";
 
@@ -300,8 +300,8 @@ function ApparatusBlock({ apparatus }: { apparatus: ApparatusEntry[] }) {
             {editorial.map((e) => (
               <li key={e.id} id={`fn-${e.id}`} className="apparatus-entry">
                 <span className="apparatus-num">{displayLabel(e.id)}</span>
-                <div className="apparatus-la">{renderInline(e.la)}</div>
-                {e.en && <div className="apparatus-en">{renderInline(e.en)}</div>}
+                <div className="apparatus-la">{renderLines(e.la)}</div>
+                {e.en && <div className="apparatus-en">{renderLines(e.en)}</div>}
               </li>
             ))}
           </ol>
@@ -316,7 +316,7 @@ function ApparatusBlock({ apparatus }: { apparatus: ApparatusEntry[] }) {
             {translator.map((e) => (
               <li key={e.id} id={`fn-${e.id}`} className="apparatus-entry apparatus-entry-tr">
                 <span className="apparatus-num">{displayLabel(e.id)}</span>
-                <div className="apparatus-en">{renderInline(e.en)}</div>
+                <div className="apparatus-en">{renderLines(e.en)}</div>
               </li>
             ))}
           </ol>
@@ -330,6 +330,18 @@ function ApparatusBlock({ apparatus }: { apparatus: ApparatusEntry[] }) {
 function unanchoredLabel(id: string): string {
   const m = id.match(/^p(\d+)-ed$/);
   return m ? `p. ${m[1]} (unnumbered)` : id;
+}
+
+// A numbered or tr- note's hard-broken lines ("\n", kept by cleanApparatusEntry)
+// render as <br/>; identical to renderInline for text without "\n" (ruling 214).
+function renderLines(text: string): React.ReactNode {
+  if (!text.includes("\n")) return renderInline(text);
+  return text.split("\n").map((line, i) => (
+    <Fragment key={i}>
+      {i > 0 && <br />}
+      {renderInline(line)}
+    </Fragment>
+  ));
 }
 
 // An unanchored note's paragraphs are the printed ones: keep each as a block.

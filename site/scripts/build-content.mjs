@@ -143,10 +143,17 @@ function cleanParagraphs(text) {
     .join("\n\n");
 }
 
+// Hard breaks (two trailing spaces) are kept as "\n" — the only line structure
+// an apparatus half keeps (Vol VIII ruling 214: p. 128 n. 3's brace schema). A
+// blank line directly before a hard-broken line opens that display on its own
+// line. Text without hard breaks collapses exactly as before.
 function cleanApparatusEntry(text) {
   return text
     .replace(/<br>\s*/g, " ")
+    .replace(/\n[ \t]*\n[ \t]*(?=[^\n]*? {2,}\n)/g, "\u0000")
+    .replace(/ {2,}\n\s*/g, "\u0000")
     .replace(/\s+/g, " ")
+    .replace(/ *\u0000 */g, "\n")
     .trim();
 }
 
