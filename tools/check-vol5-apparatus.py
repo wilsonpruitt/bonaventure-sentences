@@ -7406,7 +7406,11 @@ KNOWN_TOTALS_VOL8 = {
     176: 7,  # vit-c7-13; Cap. X/XI split 5/2 (n.6 on Cap. XI's subtitle); L block opens with p.175 n.9's tail, then nn.1-4 head / R n.4 tail + nn.5-7; n.4 runs over the gutter, n.7 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
     177: 11, # vit-c7-13; all Cap. XI; L block opens with p.176 n.7's tail, then nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter, n.11 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
     178: 8,  # vit-c7-13; Cap. XII heads the leaf (n.1 on its subtitle); L block opens with p.177 n.11's tail, then nn.1-7 head / R n.7 tail + n.8; n.7 runs over the gutter, n.8 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
-    179: 8,  # BOUNDARY LEAF Cap. XIII/XIV: Cap. XIII heads the leaf; nn.1-6 are vit-c7-13's (n.1 on Cap. XIII's subtitle); n.7 on Cap. XIV's subtitle, n.8 Cap. XIV para 1 -- a legitimate forwarded PENDING until bon-vit-c14-17 lands. L block opens with p.178 n.8's tail (~28 lines), then n.1 / R nn.2-8; no gutter runover. Plate-counted at bon-vit-c7-13 (2026-12-01).
+    179: 8,  # BOUNDARY LEAF Cap. XIII/XIV: Cap. XIII heads the leaf; nn.1-6 are vit-c7-13's (n.1 on Cap. XIII's subtitle); nn.7-8 vit-c14-17's (n.7 on Cap. XIV's subtitle, n.8 Cap. XIV para 1), landed at bon-vit-c14-17. L block opens with p.178 n.8's tail (~28 lines), then n.1 / R nn.2-8; no gutter runover. Plate-counted at bon-vit-c7-13, re-read at bon-vit-c14-17 (2026-12-01).
+    180: 11, # vit-c14-17; Cap. XIV/XV split 2/9 (n.3 on Cap. XV's subtitle); L block nn.1-7 / R nn.8-11; no runover. Plate-counted at bon-vit-c14-17 (2026-12-01).
+    181: 11, # vit-c14-17; all Cap. XV; L block nn.1-7 head / R n.7 tail + nn.8-11; n.7 runs over the gutter. Plate-counted at bon-vit-c14-17 (2026-12-01).
+    182: 10, # vit-c14-17; Cap. XV para 4 tail, XVI, XVII (subtitles of XVI and XVII unanchored); L block nn.1-5 head / R n.5 tail + nn.6-10; n.5 runs over the gutter. Plate-counted at bon-vit-c14-17 (2026-12-01).
+    183: 9,  # BOUNDARY LEAF Cap. XVII/XVIII: nn.1-2 are vit-c14-17's (Cap. XVII para 1 tail, top ~0.14 of the leaf); n.3 on Cap. XVIII's subtitle, nn.4-9 Cap. XVIII -- a legitimate forwarded PENDING until bon-vit-c18-24 lands. L block nn.1-5 / R nn.6-9; nn.1-2 do not run over. Plate-counted at bon-vit-c14-17 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

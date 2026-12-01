@@ -1989,6 +1989,15 @@ const WORKS = {
       // commendaret.* at ~0.31 of p. 179, where Capitulum XIV begins (~0.36)
       // (p. 179 split 6/2 by anchor).
       4: "Capitula VII–XIII: De foliis vitis in speciali et de primo verbo Christi in cruce; De secundo … septimo folio vitis sive verbo Christi in cruce",
+      // Read in place at bon-vit-c14-17: `Capitulum XIV.` *De tertia
+      // similitudine vitis quoad flores⁷.* at ~0.36 of p. 179, `Capitulum XV.`
+      // *De flore rosae rubentis et ardentis in genere³.* at ~0.17 of p. 180,
+      // `Capitulum XVI.` *De rosa caritatis.* and `Capitulum XVII.` *De rosa
+      // passionis.* at ~0.20 and ~0.44 of p. 182 (XIV and XV subtitles anchored,
+      // XVI and XVII NOT, read at 2x; the `Capitulum` lines not); to Cap. XVII
+      // para 1 *... memoriae arctius imprimantur.* at ~0.14 of p. 183, where
+      // Capitulum XVIII begins (~0.18) (p. 183 split 2/7 by anchor).
+      5: "Capitula XIV–XVII: De tertia similitudine vitis quoad flores; De flore rosae rubentis et ardentis in genere; De rosa caritatis; De rosa passionis",
     },
   },
 };
