@@ -11,7 +11,7 @@ pdf_pages: [284, 285, 286, 287, 288, 289, 290]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 152–158"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Phase C Tier 2 complete — Opusculum IX, Officium de passione Domini, the whole work in one chunk (Vol VIII rulings 256–269): the OPUSCULUM IX. / OFFICIUM DE PASSIONE DOMINI display stack on p. 152 with the anchor on the title line (p. 152 n. 1), then the eight hours (Matins with its Nocturn and three lessons, Lauds, Prime, Terce, Sext, None, Vespers, Compline), eight hymns each closed by the printed doxology, eight chapters, to the Compline prayer's Qui vivis et regnas etc. in p. 158's right column and the ornamental tailpiece (no Explicit; p. 159 opens Opusc. X). Latin set from the 300 dpi plates (raw L40210–41170 for orientation only; every digit, siglum and italic from the plate). Forty-nine entries (p. 152 nn. 1–10, p. 153 nn. 1–8, p. 154 nn. 1–8, p. 155 nn. 1–8, p. 156 nn. 1–7, p. 157 nn. 1–7, p. 158 n. 1) + tr-capitulum, tr-lumen; six gutter runovers and two page runovers; no Corrigenda row; zero [?] flags (2026-11-30)"
+transcription_status: "Phase C Tier 2 complete — Opusculum IX, Officium de passione Domini, the whole work in one chunk (Vol VIII rulings 256–269): the OPUSCULUM IX. / OFFICIUM DE PASSIONE DOMINI display stack on p. 152 with the anchor on the title line (p. 152 n. 1), then the eight hours (Matins with its Nocturn and three lessons, Lauds, Prime, Terce, Sext, None, Vespers, Compline), eight hymns each closed by the printed doxology, seven chapters, to the Compline prayer's Qui vivis et regnas etc. in p. 158's right column and the ornamental tailpiece (no Explicit; p. 159 opens Opusc. X). Latin set from the 300 dpi plates (raw L40210–41170 for orientation only; every digit, siglum and italic from the plate). Forty-nine entries (p. 152 nn. 1–10, p. 153 nn. 1–8, p. 154 nn. 1–8, p. 155 nn. 1–8, p. 156 nn. 1–7, p. 157 nn. 1–7, p. 158 n. 1) + tr-capitulum, tr-lumen; six gutter runovers and two page runovers; no Corrigenda row; zero [?] flags (2026-11-30)"
 format_version: 1
 ---
 
@@ -185,6 +185,7 @@ Deus, in adiutorium meum intende etc.
 > Ut sis nobis propitius,  
 > Et per tuam clementiam  
 > Perducas nos ad gloriam.
+
 <!-- page 155 -->
 
 > Laus, honor Christo vendito  
@@ -259,6 +260,7 @@ Deus, in adiutorium meum intende etc.
 > Et stans in illa sitiit  
 > Iesus, sacratis manibus  
 > Clavis fossus et[^p155-8] pedibus.
+
 <!-- page 156 -->
 
 > Honor et benedictio  
@@ -436,6 +438,7 @@ Domine Iesu Christe, qui hora diei ultima in sepulcro quievisti, et a Matre tua 
 ---
 
 ## English
+<!-- page 152 -->
 
 ### Opusculum IX.
 ### Office of the Passion of the Lord[^p152-1]
@@ -499,6 +502,7 @@ Glory be to the Father, etc. Alleluia.
 Our Father.
 
 *Absolution.* May the passion[^p152-10] of our Lord Jesus Christ bring us to the joys of paradise. ℟. Amen.
+<!-- page 153 -->
 
 Bid, sir, a blessing. *Blessing.* Through his holy passion may the Lord give us his blessing. ℟. Amen.
 
@@ -525,6 +529,7 @@ Afterwards, Jesus knowing that all things were accomplished, that the scripture 
 ℟. Darkness was made when the Jews had crucified Jesus. And about the ninth hour Jesus cried out with a loud voice: My God, my God, why hast thou forsaken me? \* And bowing his head, he yielded up the ghost. ℣. Jesus, crying out with a loud voice, said: Father, into thy hands I commend my spirit. And bowing.
 
 Glory be to the Father. And bowing[^p153-8].
+<!-- page 154 -->
 
 ### At Lauds.
 
@@ -598,6 +603,8 @@ O God, come to my assistance, etc.
 > And through thy clemency  
 > Bring us to glory.
 
+<!-- page 155 -->
+
 > Praise, honour to Christ sold  
 > And betrayed without cause,  
 > Who suffered death for the people  
@@ -670,6 +677,8 @@ O God, come to my assistance, etc.
 > And standing on it thirsted  
 > Jesus, in his sacred hands  
 > Pierced with nails, and[^p155-8] in his feet.
+
+<!-- page 156 -->
 
 > Honour and blessing  
 > Be to the crucified Son,  
@@ -745,6 +754,7 @@ O God, come to my assistance, etc.
 *Antiph.* Worthy art thou.
 
 *Psalm* 29. *Exaltabo te, Domine, quoniam suscepisti me*[^p156-7] etc.
+<!-- page 157 -->
 
 *Antiph.* Worthy art thou, O Lord, to take the book and to open the seven seals thereof, because thou wast slain, and hast redeemed us to God in thy blood[^p157-1].
 
@@ -826,6 +836,7 @@ O God, come to my assistance, etc.
 #### Chapter.
 
 Christ having suffered in the flesh, be you also armed with the same thought. ℟. Thanks be to God[^p157-7].
+<!-- page 158 -->
 
 ℣. And his place was made in peace. ℟. And his abode in Sion.
 
@@ -1043,7 +1054,7 @@ O Lord Jesus Christ, who at the last hour of the day didst rest in the sepulchre
 
      **En.** So B D. The Vatican edition after *Iesu Christe* (*Jesus Christ*) goes on: *whose sweat at the hour of Compline became like blood for sadness of soul, and thou wast buried, thou wast lamented by the women, take away sadness from us and give true joy, and truly bury us from the vanity of the world, and draw from our eyes tears of pious compassion, that while we bewail tua (!), we may merit to be consoled by thee here and in the heavenly court.* Codex D adds: *Prayer. I beseech thee, holy Mary, Lady, Mother of God, most full of piety, daughter of the supreme King, most glorious mother, mother of orphans, consolation of the desolate, way of the wandering, salvation of the life of those who hope, virgin before childbirth, virgin in childbirth, virgin after childbirth, fount of mercy and of piety and of gladness, fount of consolation and of indulgence, that thou intercede for me a sinner, thy servant, before the sight of thy Son, that through this holy intercession he may grant me, before the time and hour of my death, a pure confession of my sins and true penance, and after death eternal life with his Saints, and to all the faithful living and dead life and everlasting rest. Amen.* Codex A, besides its usual two prayers, adds further certain verses and other prayers.
 
-[^tr-capitulum]: **En.** Translator's note: *Capitulum* in this office (eight times, one at each hour from Lauds to Compline) is the liturgical "chapter": the hour's short reading from Scripture, read after the psalm and its antiphon. It is not a division of this work, and it is not the "Chapter N." by which this translation renders the numbered *capitula* of other works (Vol VIII ruling 265).
+[^tr-capitulum]: **En.** Translator's note: *Capitulum* in this office (seven times, one at each hour from Lauds to Compline) is the liturgical "chapter": the hour's short reading from Scripture, read after the psalm and its antiphon. It is not a division of this work, and it is not the "Chapter N." by which this translation renders the numbered *capitula* of other works (Vol VIII ruling 265).
 
 [^tr-lumen]: **En.** Translator's note: this translation keeps *lux* as "light" and *lumen* as "lumen", except where a verse is quoted as a verse and no surrounding prose leans on the word (Vol VIII rulings 86, 142, 197). *Consors paterni luminis* is a line of this office's own Vespers hymn, not a verse of Scripture quoted, so it is "Sharer in the Father's lumen" (ruling 266). Elsewhere in the office *lux* stands once, in the second Matins blessing (*ad gaudia verae lucis*, "to the joys of the true light"); *illuminasti* / *illumina* in the prayer of p. 153 n. 8 are "didst enlighten" / "enlighten".
 
@@ -1057,7 +1068,7 @@ O Lord Jesus Christ, who at the last hour of the day didst rest in the sepulchre
 - **End, p. 158 (read first).** A short leaf: the left column holds the Compline ℣ ℟ (*Et factus est in pace locus eius*), the antiphon cue, *Canticum Simeonis, Luc. 2. 29. Nunc dimittis etc.*, the full antiphon and *Kyrie … Pater noster.*; the right column holds `Oratio.` *Domine Iesu Christe, qui hora diei ultima in sepulcro quievisti … in ardenti desiderio retinere. Qui vivis et regnas¹ etc.*, ending at ~0.21; then the footer rule, the one-note register (~0.25–0.37, n. 1 running over the gutter) and **an ornamental tailpiece at ~0.60**; the lower 40 % of the leaf is blank. **No `Explicit`, no editors' statement.** **p. 159** (read whole at 0.3×) opens on a fresh leaf with `OPUSCULUM X.` / `VITIS MYSTICA` / `SEU` / `TRACTATUS DE PASSIONE DOMINI`, an ornament and `PROLOGUS¹.`: nothing of Opusc. IX continues, and nothing is forwarded.
 - **Start, p. 152.** `OPUSCULUM IX.` / `OFFICIUM DE PASSIONE DOMINI¹`, ornamental rule, white space (the upper ~0.22), then the two columns under the in-column `AD MATUTINUM.` Nothing inherited (p. 151's seven notes are all `bon-alis-add`'s, ruling 221).
 
-**Headings (ruling 260).** Display stack: `### Opusculum IX.` / `### Officium de passione Domini`, English "Opusculum IX." (ruling 16) / "Office of the Passion of the Lord"; **the anchor stands on the title line** (p. 152 n. 1), carried on the title heading in both languages. **Eight hours, Prime included** (`AD PRIMAM⁷`, p. 154 R; the volume sheet's row omits it): `### Ad Matutinum.` … `### Ad Completorium.` / "At Matins. / At Lauds. / At Prime. / At Terce. / At Sext. / At None. / At Vespers. / At Compline."; `AD NOCTURNUM.` is a sub-part of Matins, `#### Ad Nocturnum.` / "At the Nocturn.". Two hour headings carry anchors (`AD PRIMAM⁷`, p. 154 n. 7; `AD TERTIAM⁵`, p. 155 n. 5), carried on the heading in both languages. ⚠ `AD VESPERAS.` (p. 156 R) is set in larger full capitals, a fount difference with no note; same heading level. Centred italic display lines → `####`: *Hymnus.* "Hymn." (8), *Capitulum.* "Chapter." (8; `tr-capitulum` on the first, Lauds, ruling 265), *Lectio prima / secunda / tertia.* "First / Second / Third Lesson.", *Oratio.* "Prayer." (8). Run-in italic labels as printed: *Antiph.* (kept, ruling 8), *Psalmus* "Psalm", *Invitatorium.* "Invitatory.", *Absolutio.* "Absolution.", *Bened.* "Blessing.", *Ad Benedictus. / Ad Magnificat. Antiph.* "At the *Benedictus*. / At the *Magnificat*. Antiph." (the incipit set off in roman inside the italic label in English, ruling 141's "at the *Communion*"), *Canticum Simeonis,* "Canticle of Simeon,". Drop initials and small-capital openings are not reproduced. ℣ / ℟ items are one paragraph each where they open a line on the plate; a ℟ following on the same line stays in its paragraph. No marginalia anywhere in the work; no ¶ numbers; the running head is `OPUSCULUM IX. OFFICIUM DE PASSIONE DOMINI.` throughout.
+**Headings (ruling 260).** Display stack: `### Opusculum IX.` / `### Officium de passione Domini`, English "Opusculum IX." (ruling 16) / "Office of the Passion of the Lord"; **the anchor stands on the title line** (p. 152 n. 1), carried on the title heading in both languages. **Eight hours, Prime included** (`AD PRIMAM⁷`, p. 154 R; the volume sheet's row omits it): `### Ad Matutinum.` … `### Ad Completorium.` / "At Matins. / At Lauds. / At Prime. / At Terce. / At Sext. / At None. / At Vespers. / At Compline."; `AD NOCTURNUM.` is a sub-part of Matins, `#### Ad Nocturnum.` / "At the Nocturn.". Two hour headings carry anchors (`AD PRIMAM⁷`, p. 154 n. 7; `AD TERTIAM⁵`, p. 155 n. 5), carried on the heading in both languages. ⚠ `AD VESPERAS.` (p. 156 R) is set in larger full capitals, a fount difference with no note; same heading level. Centred italic display lines → `####`: *Hymnus.* "Hymn." (8), *Capitulum.* "Chapter." (7; `tr-capitulum` on the first, Lauds, ruling 265), *Lectio prima / secunda / tertia.* "First / Second / Third Lesson.", *Oratio.* "Prayer." (7). Run-in italic labels as printed: *Antiph.* (kept, ruling 8), *Psalmus* "Psalm", *Invitatorium.* "Invitatory.", *Absolutio.* "Absolution.", *Bened.* "Blessing.", *Ad Benedictus. / Ad Magnificat. Antiph.* "At the *Benedictus*. / At the *Magnificat*. Antiph." (the incipit set off in roman inside the italic label in English, ruling 141's "at the *Communion*"), *Canticum Simeonis,* "Canticle of Simeon,". Drop initials and small-capital openings are not reproduced. ℣ / ℟ items are one paragraph each where they open a line on the plate; a ℟ following on the same line stays in its paragraph. No marginalia anywhere in the work; no ¶ numbers; the running head is `OPUSCULUM IX. OFFICIUM DE PASSIONE DOMINI.` throughout.
 
 **Verse (ruling 261).** Eight hymns, **one `>` block per strophe, two-space hard breaks, a blank line between blocks** (the `bon-lv-add` form). The plate marks a strophe by indenting its first line, with no white line; each indent is a block here. Strophes: Matins 5 + doxology · Lauds 5 + doxology · Prime 2 + doxology · Terce 2 + doxology · Sext 2 + doxology · None 2 + doxology · Vespers 5 + doxology · Compline 2 + doxology. **The doxology quatrain *Laus, honor Christo vendito …* is transcribed at all eight sites**; the anchor *sine⁶* stands only in the first (p. 152). English line-for-line and literal, without metre or rhyme; where English word order forces a word across a line break (Prime 1, Terce 1–2, Sext 1, Vespers 5 *providi*) it moves within the strophe, never out of it. Anchors on verse lines: p. 152 nn. 3, 4, 5, 6; p. 154 nn. 3, 8; p. 155 nn. 6, 8; p. 156 n. 4; p. 157 n. 2. Two page breaks fall between strophes (p. 154 → 155 inside the Prime hymn, before its doxology; p. 155 → 156 inside the Sext hymn, before *Honor et benedictio*), each set as a page comment between blocks.
 - *Ad coenam Agni providi* (Vespers strophe 5, the Easter-hymn line p. 157 n. 2 names) → "To the supper of the Lamb, made ready": *providi* is the nominative plural of the borrowed hymn (the singers, prepared), kept on its own line.
