@@ -7385,6 +7385,10 @@ KNOWN_TOTALS_VOL8 = {
     156: 7,  # offpass; L nn.1-5 head / R n.5 tail + nn.6-7; n.5 runs over the gutter. Plate-counted at bon-offpass (2026-11-30).
     157: 7,  # offpass; L nn.1-4 head / R n.4 tail + nn.5-7 (nn.5, 6 share a line); n.4 runs over the gutter. Plate-counted at bon-offpass (2026-11-30).
     158: 1,   # offpass; the work's last leaf (ornamental tailpiece, no Explicit; p.159 opens Opusc. X); L n.1 head / R n.1 tail; n.1 runs over the gutter. Plate-counted at bon-offpass (2026-11-30).
+    # Opusc. X, Vitis mystica (bon-vit-*, six body chunks + nine Additamenta chunks; rulings 287-305).
+    159: 7,  # vit-c1-2; Prologus/Cap. I split 4/3 (n.1 on PROLOGUS, n.5 on Cap. I's subtitle); L nn.1-3 / R nn.3-7; n.3 runs over the gutter. Plate-counted at bon-vit-c1-2 (2026-12-01).
+    160: 8,  # vit-c1-2; Cap. I/II split 5/3 (n.6 on Cap. II's subtitle); L nn.1-8 / R n.8 tail (the note-borne interpolation); n.8 runs over the gutter. Plate-counted at bon-vit-c1-2 (2026-12-01).
+    161: 9,  # vit-c1-2; all Cap. II; L nn.1-9 / R n.9 cont.; n.9 runs over the gutter AND the page (tail at the head of p.162's left register, before p.162 n.1; c1-2's, not c3-4's). Plate-counted at bon-vit-c1-2 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

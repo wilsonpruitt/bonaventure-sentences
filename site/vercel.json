@@ -561,6 +561,21 @@
       "permanent": true
     },
     {
+      "source": "/browse/31/d/:d/q/bon-vit-:unit",
+      "destination": "/vitis-mystica/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/31/d/:d",
+      "destination": "/vitis-mystica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/31",
+      "destination": "/vitis-mystica",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

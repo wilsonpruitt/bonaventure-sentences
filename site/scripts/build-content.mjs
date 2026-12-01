@@ -326,6 +326,7 @@ const WORK_FACTS = {
   "regimine-animae": { titleEn: "On the Governance of the Soul", genre: "Mystical treatise", unit: ["text", "texts"] }, // Vol VIII rulings 189, 199 (one chunk, the oratio-dominica unit)
   "sex-alis-seraphim": { titleEn: "On the Six Wings of the Seraph", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 223, 231
   "officium-passione": { titleEn: "Office of the Passion of the Lord", genre: "Liturgical office", unit: ["hour", "hours"] }, // Vol VIII ruling 258 (one chunk; the unit names the eight hours of the countLabel)
+  "vitis-mystica": { titleEn: "The Mystical Vine, or Treatise on the Passion of the Lord", genre: "Passion meditation", unit: ["chapter", "chapters"] }, // Vol VIII ruling 294
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1926,6 +1927,47 @@ const WORKS = {
       1: "Officium de passione Domini",
     },
   },
+
+  // TOME VIII, Opusculum X (Vol VIII rulings 287-305 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/vitis-mystica-pilot-scouting.md). Slug, English title, book
+  // id 31, initial `E` (*Ego sum vitis vera*) and countLabel per ruling 294.
+  // The body (the genuine short form, Prolegomena c. I § 10 a, c) takes no
+  // attribution label (ruling 295); the six Additamenta (the long recension's
+  // insertions, § 10 b, d) take `interpolatio` chunk by chunk (ruling 292).
+  // FIFTEEN divisions planned (rulings 289-290), each added here only when its
+  // chunk lands and its headings are read in place:
+  //   1 bon-vit-c1-2 (Prologus folded in, unnumbered, ruling 296; Capp. I-II)
+  //   2 bon-vit-c3-4 · 3 bon-vit-c5-6 · 4 bon-vit-c7-13 · 5 bon-vit-c14-17 ·
+  //   6 bon-vit-c18-24 (body: `type: capitulum`, `capitulum:` the first of
+  //   the group, named "Capp. I–II" ... by buildWorkChunkTitle; every
+  //   capitulum restarts its paragraph numbering, so no `paragraphs:` on body
+  //   chunks, ruling 299; J-18)
+  //   7 bon-vit-add1-3 · 8 bon-vit-add4-n50-63 · 9 bon-vit-add4-n64-79 ·
+  //   10 bon-vit-add4-n80-92 · 11 bon-vit-add4-n93-107 ·
+  //   12 bon-vit-add4-n108-120 · 13 bon-vit-add5 · 14 bon-vit-add6-n153-159 ·
+  //   15 bon-vit-add6-n160-177 (`type: additamentum`, Bonelli's progressive
+  //   paragraph numbers, `paragraphs:` on the single-run chunks; their names
+  //   and the attribution line are those chunks' own code, not built yet).
+  "vitis-mystica": {
+    book: 31,
+    tome: 8,
+    title: "Vitis mystica seu Tractatus de passione Domini",
+    initial: "E",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Capitula",
+    countLabel: "a prologue, 24 capitula and 6 additamenta",
+    divisions: {
+      // Read in place at bon-vit-c1-2: the `OPUSCULUM X.` / `VITIS MYSTICA` /
+      // `SEU` / `TRACTATUS DE PASSIONE DOMINI` display stack (unanchored) and
+      // the full-measure `PROLOGUS¹.` (anchored, p. 159 n. 1), then
+      // `Capitulum I.` *De proprietatibus vitis⁵.* (p. 159) and `Capitulum
+      // II.` *De praecisione vitis⁶.* (mid-leaf p. 160), the subtitles
+      // anchored, the `Capitulum` lines not; to Cap. II para 4 *... subsecutus⁹.*
+      // at the foot of p. 161's right column (p. 162 opens Cap. III).
+      1: "Prologus, Capitula I–II: De proprietatibus vitis; De praecisione vitis",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2085,6 +2127,16 @@ function buildWorkChunkTitle(meta) {
     return meta.division === 4
       ? "Cap. VII"
       : `Capp. ${toRoman(2 * meta.division - 1)}–${toRoman(2 * meta.division)}`;
+  // Vitis mystica (Vol VIII Opusc. X, ruling 289): the six body divisions are
+  // thematic groups of whole capitula, so the breadcrumb names the group
+  // ("Capp. I–II" ... "Capp. XVIII–XXIV"); the Additamenta (7-15, `type:
+  // additamentum`) are named type-first above until their own chunks add
+  // their lines.
+  if (meta.workSlug === "vitis-mystica") {
+    const VIT_BODY = { 1: [1, 2], 2: [3, 4], 3: [5, 6], 4: [7, 13], 5: [14, 17], 6: [18, 24] };
+    const g = VIT_BODY[meta.division];
+    if (g) return `Capp. ${toRoman(g[0])}–${toRoman(g[1])}`;
+  }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;
