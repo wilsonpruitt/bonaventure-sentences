@@ -1871,6 +1871,14 @@ const WORKS = {
       // printed), both unanchored; to Cap. IV para 10 at ~0.49 of p. 140's
       // right column, above `Capitulum V.`
       2: "Capitula III–IV: De secunda ala praelatorum, quae est pietas; De tertia praelatorum ala, quae est patientia",
+      // Read in place at bon-alis-c5-6: `Capitulum V.` *De quarta praelatorum
+      // ala, quae est exemplaritas vitae.* (full measure, ~0.52 of p. 140, below
+      // Cap. IV para 10) and `Capitulum VI.` *De quinta ala praelatorum, quae est
+      // circumspecta discretio.* (full measure, ~0.46 of p. 142, below Cap. V
+      // para 9; the word order differs between the two, as printed), both
+      // unanchored; to Cap. VI para 20 at ~0.50 of p. 147's right column, above
+      // `Capitulum VII.`
+      3: "Capitula V–VI: De quarta praelatorum ala, quae est exemplaritas vitae; De quinta ala praelatorum, quae est circumspecta discretio",
     },
   },};
 

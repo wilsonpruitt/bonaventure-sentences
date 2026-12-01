@@ -7366,6 +7366,13 @@ KNOWN_TOTALS_VOL8 = {
     138: 6,  # alis-c3-4; Cap. III para 9's tail on the leaf is UNANCHORED, all six notes Cap. IV's (p.124's case); L nn.1-2 / R nn.3-6; no runover. Plate-counted at bon-alis-c3-4 (2026-11-30).
     139: 11, # alis-c3-4; all Cap. IV; L nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-alis-c3-4 (2026-11-30).
     140: 9,  # SHARED leaf -- Cap. IV/V split 6/3: nn.1-6 alis-c3-4 (Cap. IV paras 9-10; n.3 the bare *Num. 7.* para pointer), nn.7-9 alis-c5-6 (Cap. V paras 1-2); L nn.1-5 / R nn.5-9; n.5 runs over the gutter. Entered whole at bon-alis-c3-4 (2026-11-30).
+    141: 9,  # alis-c5-6; all Cap. V (paras 2-8); L nn.1-6 / R nn.7-9; no runover. Plate-counted at bon-alis-c5-6 (2026-11-30).
+    142: 9,  # alis-c5-6; Cap. V/VI seam inside the chunk, split 5/4 by anchor (nn.1-5 Cap. V para 9, nn.6-9 Cap. VI paras 1-2); L nn.1-4 / R nn.5-9; no runover. Plate-counted at bon-alis-c5-6 (2026-11-30).
+    143: 7,  # alis-c5-6; all Cap. VI; L nn.1-3 / R nn.4-7; no runover (n.2 the rationale / Glossa / Hexaem. coll. 14 note). Plate-counted at bon-alis-c5-6 (2026-11-30).
+    144: 9,  # alis-c5-6; all Cap. VI; L nn.1-4 / R nn.5-9; no runover (n.3 the Du Cange *Contenance* note, ruling 228). Plate-counted at bon-alis-c5-6 (2026-11-30).
+    145: 9,  # alis-c5-6; all Cap. VI; L nn.1-5 / R nn.6-9; no runover. Plate-counted at bon-alis-c5-6 (2026-11-30).
+    146: 7,  # alis-c5-6; all Cap. VI; L nn.1-5 / R nn.5-7; n.5 runs over the gutter. Plate-counted at bon-alis-c5-6 (2026-11-30).
+    147: 8,  # SHARED leaf -- Cap. VI/VII split 6/2: nn.1-6 alis-c5-6 (Cap. VI paras 19-20; n.6 the *inscriptio capitulorum* note), nn.7-8 alis-c7 (Cap. VII paras 1-2); L nn.1-5 / R nn.6-8; no runover. Entered whole at bon-alis-c5-6 (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {
