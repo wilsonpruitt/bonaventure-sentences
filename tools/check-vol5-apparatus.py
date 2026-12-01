@@ -7410,7 +7410,13 @@ KNOWN_TOTALS_VOL8 = {
     180: 11, # vit-c14-17; Cap. XIV/XV split 2/9 (n.3 on Cap. XV's subtitle); L block nn.1-7 / R nn.8-11; no runover. Plate-counted at bon-vit-c14-17 (2026-12-01).
     181: 11, # vit-c14-17; all Cap. XV; L block nn.1-7 head / R n.7 tail + nn.8-11; n.7 runs over the gutter. Plate-counted at bon-vit-c14-17 (2026-12-01).
     182: 10, # vit-c14-17; Cap. XV para 4 tail, XVI, XVII (subtitles of XVI and XVII unanchored); L block nn.1-5 head / R n.5 tail + nn.6-10; n.5 runs over the gutter. Plate-counted at bon-vit-c14-17 (2026-12-01).
-    183: 9,  # BOUNDARY LEAF Cap. XVII/XVIII: nn.1-2 are vit-c14-17's (Cap. XVII para 1 tail, top ~0.14 of the leaf); n.3 on Cap. XVIII's subtitle, nn.4-9 Cap. XVIII -- a legitimate forwarded PENDING until bon-vit-c18-24 lands. L block nn.1-5 / R nn.6-9; nn.1-2 do not run over. Plate-counted at bon-vit-c14-17 (2026-12-01).
+    183: 9,  # BOUNDARY LEAF Cap. XVII/XVIII: nn.1-2 are vit-c14-17's (Cap. XVII para 1 tail, top ~0.14 of the leaf); nn.3-9 vit-c18-24's (n.3 on Cap. XVIII's subtitle, nn.4-9 Cap. XVIII), landed at bon-vit-c18-24. L block nn.1-5 / R nn.6-9; no runover. Plate-counted at bon-vit-c14-17, re-read at bon-vit-c18-24 (2026-12-01).
+    184: 10, # vit-c18-24; Cap. XIX/XX within the chunk (XX's subtitle unanchored); L block nn.1-7 head / R n.7 tail + nn.8-10; n.7 runs over the gutter. Plate-counted at bon-vit-c18-24 (2026-12-01).
+    185: 9,  # vit-c18-24; Cap. XX tail, XXI, XXII (subtitles unanchored); L block nn.1-6 head / R n.6 tail + nn.7-9; n.6 runs over the gutter. Corrigenda row (col. II lin. 6 a fine, indicarent -> iudicarent) applied in the body. Plate-counted at bon-vit-c18-24 (2026-12-01).
+    186: 12, # vit-c18-24; Cap. XXII para 2 tail, XXIII (subtitle unanchored); L block nn.1-5 head / R n.5 tail + nn.6-12; n.5 runs over the gutter. Plate-counted at bon-vit-c18-24 (2026-12-01).
+    187: 11, # vit-c18-24; Cap. XXIII para 1 tail-2, XXIV (n.9 on XXIV's subtitle); L block nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-vit-c18-24 (2026-12-01).
+    188: 11, # vit-c18-24; all Cap. XXIV; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter, n.11 over the PAGE (its tail heads p.189's body register). Plate-counted at bon-vit-c18-24 (2026-12-01).
+    189: 6,  # FIRST (body) register, all vit-c18-24 (Cap. XXIV paras 3-4, the genuine end, Amen n.6 at ~0.29): L block opens with p.188 n.11's tail, then nn.1-4 head / R n.4 tail + nn.5-6; n.4 runs over the gutter. The SECOND register (Notae ad additamenta, p189a nn.1-8, under the centred heading ~0.86) is bon-vit-add1-3's, to be entered as "189a": 8. Plate-counted at bon-vit-c18-24 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -51675,6 +51675,74 @@ bon-vit-c14-17	8	apparatus:p182-9	p182-9	scripture	apparatus-explicit	Apoc. 15, 
 bon-vit-c14-17	8	apparatus:p183-1	p183-1	scripture	apparatus-explicit	Phil. 2, 30	Phil 2:30	A	verse			
 bon-vit-c14-17	8	apparatus:p183-2	p183-2	scripture	apparatus-explicit	Hebr. 5, 7	Hebr 5:7	A	verse			
 bon-vit-c14-17	8	apparatus:p183-2	p183-2	crossref	lucam	Comment. in Luc. 22, 44.	bon-luc-c22-v39-46		chunk			
+bon-vit-c18-24	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-vit-c18-24	8	apparatus:p183-4	p183-4	scripture	apparatus-explicit	Luc. 2, 21	Luc 2:21	A	verse			
+bon-vit-c18-24	8	apparatus:p183-4	p183-4	crossref	page	supra pag. 92, nota 7	bon-fest-c1		chunk			fn-p92-7
+bon-vit-c18-24	8	apparatus:p183-6	p183-6	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
+bon-vit-c18-24	8	apparatus:p183-8	p183-8	scripture	apparatus-explicit	Psalm. 95, 10	Ps 95:10	A	verse			
+bon-vit-c18-24	8	apparatus:p183-8	p183-8	scripture	apparatus-explicit	Phil. 2, 8	Phil 2:8	A	verse			
+bon-vit-c18-24	8	apparatus:p184-1	p184-1	scripture	apparatus-explicit	Luc. 22, 43	Luc 22:43	A	verse			
+bon-vit-c18-24	8	apparatus:p184-4	p184-4	scripture	apparatus-explicit	Ier. 23, 9	Ierem 23:9	A	verse			
+bon-vit-c18-24	8	apparatus:p184-4	p184-4	scripture	apparatus-explicit	Cant. 1, 4	Cant 1:4	A	verse			
+bon-vit-c18-24	8	apparatus:p184-5	p184-5	scripture	apparatus-explicit	Cant. 5, 10	Cant 5:10	A	verse			
+bon-vit-c18-24	8	apparatus:p184-7	p184-7	scripture	apparatus-explicit	Psalm. 50, 16	Ps 50:16	A	verse			
+bon-vit-c18-24	8	apparatus:p184-9	p184-9	scripture	apparatus-explicit	Isai. 50, 6	Isai 50:6	A	verse			
+bon-vit-c18-24	8	apparatus:p184-9	p184-9	scripture	apparatus-explicit	Marc. 14, 65	Marc 14:65	A	verse			
+bon-vit-c18-24	8	apparatus:p184-9	p184-9	scripture	apparatus-explicit	Luc. 22, 64	Luc 22:64	A	verse			
+bon-vit-c18-24	8	apparatus:p185-1	p185-1	scripture	apparatus-explicit	I. Petr. 1, 19	1Petr 1:19	A	verse			
+bon-vit-c18-24	8	apparatus:p185-2	p185-2	scripture	apparatus-explicit	Psalm. 68, 8	Ps 68:8	A	verse			
+bon-vit-c18-24	8	apparatus:p185-2	p185-2	scripture	apparatus-explicit	II. Cor. 11, 20	2Cor 11:20	A	verse			
+bon-vit-c18-24	8	apparatus:p185-3	p185-3	scripture	apparatus-explicit	Matth. 27, 29	Matth 27:29	A	verse			
+bon-vit-c18-24	8	apparatus:p185-3	p185-3	scripture	apparatus-explicit	Ioan. 19, 2	Ioan 19:2	A	verse			
+bon-vit-c18-24	8	apparatus:p185-5	p185-5	scripture	apparatus-explicit	Psalm. 8, 6	Ps 8:6	A	verse			
+bon-vit-c18-24	8	apparatus:p185-5	p185-5	scripture	apparatus-explicit	Hebr. 2, 7	Hebr 2:7	A	verse			
+bon-vit-c18-24	8	apparatus:p185-7	p185-7	scripture	apparatus-explicit	Matth. 27, 26	Matth 27:26	A	verse			
+bon-vit-c18-24	8	apparatus:p185-7	p185-7	scripture	apparatus-explicit	Marc. 15, 15	Marc 15:15	A	verse			
+bon-vit-c18-24	8	apparatus:p185-7	p185-7	scripture	apparatus-explicit	Ioan. 19, 1	Ioan 19:1	A	verse			
+bon-vit-c18-24	8	apparatus:p185-8	p185-8	scripture	apparatus-explicit	Ps. 31, 10	Ps 31:10	A	verse			
+bon-vit-c18-24	8	apparatus:p185-9	p185-9	scripture	apparatus-explicit	Rom. 1, 18	Rom 1:18	A	verse			
+bon-vit-c18-24	8	apparatus:p186-2	p186-2	scripture	apparatus-explicit	Iob 5, 7	Iob 5:7	A	verse			
+bon-vit-c18-24	8	apparatus:p186-2	p186-2	scripture	apparatus-explicit	I. Tim. 6, 15	1Tim 6:15	A	verse			
+bon-vit-c18-24	8	apparatus:p186-2	p186-2	scripture	apparatus-explicit	I. Petr. 2, 22	1Petr 2:22	A	verse			
+bon-vit-c18-24	8	apparatus:p186-2	p186-2	scripture	apparatus-explicit	Ps. 37, 18	Ps 37:18	A	verse			
+bon-vit-c18-24	8	apparatus:p186-3	p186-3	scripture	apparatus-explicit	Ier. 5, 21	Ierem 5:21	A	verse			
+bon-vit-c18-24	8	apparatus:p186-3	p186-3	scripture	anaphor->apparatus-explicit	ibid. 6, 8	Ierem 6:8	A	verse	yes	Ier. 5, 21	
+bon-vit-c18-24	8	apparatus:p186-3	p186-3	scripture	apparatus-explicit	Deut. 32, 6	Deut 32:6	A	verse			
+bon-vit-c18-24	8	apparatus:p186-3	p186-3	scripture	apparatus-explicit	Ps. 2, 12	Ps 2:12	A	verse			
+bon-vit-c18-24	8	apparatus:p186-3	p186-3	scripture	apparatus-explicit	Rom. 8, 32	Rom 8:32	A	verse			
+bon-vit-c18-24	8	apparatus:p186-4	p186-4	scripture	apparatus-explicit	Isai. 53, 10	Isai 53:10	A	verse			
+bon-vit-c18-24	8	apparatus:p186-4	p186-4	scripture	apparatus-explicit	Gen. 8, 21	Gen 8:21	A	verse			
+bon-vit-c18-24	8	apparatus:p186-4	p186-4	scripture	apparatus-explicit	Ps. 31, 9	Ps 31:9	A	verse			
+bon-vit-c18-24	8	apparatus:p186-4	p186-4	scripture	apparatus-explicit	Isai. 28, 19	Isai 28:19	A	verse			
+bon-vit-c18-24	8	apparatus:p186-4	p186-4	scripture	apparatus-explicit	Hebr. 12, 6	Hebr 12:6	A	verse			
+bon-vit-c18-24	8	apparatus:p186-5	p186-5	scripture	apparatus-explicit	Psalm. 21, 17	Ps 21:17	A	verse			
+bon-vit-c18-24	8	apparatus:p186-5	p186-5	scripture	apparatus-explicit	Ioan. 20, 25	Ioan 20:25	A	verse			
+bon-vit-c18-24	8	apparatus:p186-7	p186-7	scripture	apparatus-explicit	Isai. 63, 3	Isai 63:3	A	verse			
+bon-vit-c18-24	8	apparatus:p186-10	p186-10	crossref	page	supra pag. 159, nota 1	bon-vit-c1-2		chunk			fn-p159-1
+bon-vit-c18-24	8	apparatus:p187-1	p187-1	scripture	apparatus-explicit	Gal. 4, 4	Gal 4:4	A	verse			
+bon-vit-c18-24	8	apparatus:p187-1	p187-1	scripture	apparatus-explicit	Ioan. 1, 14	Ioan 1:14	A	verse			
+bon-vit-c18-24	8	apparatus:p187-4	p187-4	scripture	apparatus-explicit	Ioan. 19, 34	Ioan 19:34	A	verse			
+bon-vit-c18-24	8	apparatus:p187-4	p187-4	scripture	apparatus-explicit	I. Ioan. 5, 6	1Ioan 5:6	A	verse			
+bon-vit-c18-24	8	apparatus:p187-8	p187-8	scripture	apparatus-explicit	Ioan. 19, 34	Ioan 19:34	A	verse			
+bon-vit-c18-24	8	apparatus:p187-10	p187-10	scripture	apparatus-explicit	Psalm. 63, 7	Ps 63:7	A	verse			
+bon-vit-c18-24	8	apparatus:p187-11	p187-11	scripture	apparatus-explicit	Psalm. 87, 16	Ps 87:16	A	verse			
+bon-vit-c18-24	8	apparatus:p188-1	p188-1	scripture	apparatus-explicit	Cant. 6, 12	Cant 6:12	A	verse			
+bon-vit-c18-24	8	apparatus:p188-2	p188-2	scripture	apparatus-explicit	Luc. 7, 37	Luc 7:37	A	verse			
+bon-vit-c18-24	8	apparatus:p188-3	p188-3	scripture	apparatus-explicit	Apoc. 5, 1	Apoc 5:1	A	verse			
+bon-vit-c18-24	8	apparatus:p188-3	p188-3	crossref	work	Breviloq. p. II. c. 11.	bon-brev-p2-c11		chunk			
+bon-vit-c18-24	8	apparatus:p188-3	p188-3	scripture	apparatus-explicit	Gen. 3, 24	Gen 3:24	A	verse			
+bon-vit-c18-24	8	apparatus:p188-6	p188-6	scripture	apparatus-explicit	Cant. 2, 14	Cant 2:14	A	verse			
+bon-vit-c18-24	8	apparatus:p188-7	p188-7	scripture	apparatus-explicit	Iob 34, 13	Iob 34:13	A	verse			
+bon-vit-c18-24	8	apparatus:p188-7	p188-7	scripture	apparatus-explicit	Ps. 73, 12	Ps 73:12	A	verse			
+bon-vit-c18-24	8	apparatus:p188-7	p188-7	crossref	page	supra pag. 167, nota 8	bon-vit-c3-4		chunk			fn-p167-8
+bon-vit-c18-24	8	apparatus:p188-8	p188-8	scripture	apparatus-explicit	Psalm. 33, 9	Ps 33:9	A	verse			
+bon-vit-c18-24	8	apparatus:p188-10	p188-10	scripture	apparatus-explicit	Psalm. 50, 19	Ps 50:19	A	verse			
+bon-vit-c18-24	8	apparatus:p188-11	p188-11	scripture	apparatus-explicit	Luc. 15, 5	Luc 15:5	A	verse			
+bon-vit-c18-24	8	apparatus:p188-11	p188-11	crossref	page	supra pag. 123, nota 3	bon-pvs-c5-6		chunk			fn-p123-3
+bon-vit-c18-24	8	apparatus:p189-1	p189-1	scripture	apparatus-explicit	Cant. 8, 6	Cant 8:6	A	verse			
+bon-vit-c18-24	8	apparatus:p189-2	p189-2	scripture	apparatus-explicit	Gen. 1, 26	Gen 1:26	A	verse			
+bon-vit-c18-24	8	apparatus:p189-5	p189-5	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-vit-c18-24	8	apparatus:p189-5	p189-5	scripture	apparatus-explicit	Ioan. 15, 5	Ioan 15:5	A	verse			
 bon-vit-c3-4	8	apparatus:p162-2	p162-2	scripture	apparatus-explicit	Psalm. 56, 7	Ps 56:7	A	verse			
 bon-vit-c3-4	8	apparatus:p162-2	p162-2	scripture	apparatus-explicit	Apoc. 4, 6	Apoc 4:6	A	verse			
 bon-vit-c3-4	8	apparatus:p162-2	p162-2	scripture	apparatus-explicit	Ezech. 1, 18	Ezech 1:18	A	verse			

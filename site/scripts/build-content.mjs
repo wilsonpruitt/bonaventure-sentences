@@ -1998,6 +1998,17 @@ const WORKS = {
       // para 1 *... memoriae arctius imprimantur.* at ~0.14 of p. 183, where
       // Capitulum XVIII begins (~0.18) (p. 183 split 2/7 by anchor).
       5: "Capitula XIV–XVII: De tertia similitudine vitis quoad flores; De flore rosae rubentis et ardentis in genere; De rosa caritatis; De rosa passionis",
+      // Read in place at bon-vit-c18-24: `Capitulum XVIII.` *De prima effusione
+      // sanguinis Iesu Christi³.* at ~0.18 of p. 183 (subtitle anchored);
+      // XIX *De secunda effusione sanguinis.* (p. 184 ~0.13), XX *De tertia …*
+      // (p. 184 ~0.51), XXI *De quarta …* (p. 185 ~0.21), XXII *De quinta …*
+      // (p. 185 ~0.45), XXIII *De sexta et septima effusione sanguinis.*
+      // (p. 186 ~0.24), all five subtitles UNANCHORED; XXIV *Hortatio ad
+      // contemplandam passionem et caritatem Christi⁹.* (p. 187 ~0.37,
+      // anchored; the rubric only in F per its note). To Cap. XXIV para 4
+      // *... Amen.* at ~0.29 of p. 189 -- the genuine end -- above the
+      // full-measure ADDITAMENTUM I (p. 189 carries two registers).
+      6: "Capitula XVIII–XXIV: De prima effusione sanguinis Iesu Christi; De secunda … septima effusione sanguinis; Hortatio ad contemplandam passionem et caritatem Christi",
     },
   },
 };
