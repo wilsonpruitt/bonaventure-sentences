@@ -3587,6 +3587,13 @@ npx vercel build --prod                   # Must use --prebuilt because build-co
 npx vercel deploy --prod --prebuilt --archive=tgz
 ```
 
+⭐ **Three-step ledger at every work-close gate (Vol VIII ruling 282, 2026-11-30; from Opusc. X on).**
+The per-chunk step runs only the PAIR `build-citations.py` → `build-index-json.py`; at each
+work-close gate run all THREE: `build-citations.py` → **`build-authorities.py`** →
+`build-index-json.py`, and commit `index/authorities.tsv` if it moved, so the gate measures what will
+deploy. (Between the Vol VIII deploy `3ffc024` and the Opusc. IX close the pair alone left
+`authorities.tsv` stale by 124 rows.)
+
 ⭐ **The `/progress` tracker (the "about 61.5 % complete" page) is NOT a separate deploy step.**
 `npx vercel build --prod` runs `npm run build`, whose chain is `build-content.mjs` →
 **`build-progress.mjs`** → `build-export.mjs` → `next build` → `build-siblings.mjs`, so the tracker
