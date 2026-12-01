@@ -27,7 +27,7 @@ function chunkAuthorNote(book, q) {
   if (q.attribution === "adauctum")
     return `Printed by the Quaracchi editors after ${work} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
   if (q.attribution === "interpolatio")
-    return `Printed by the Quaracchi editors after ${work} as an additamentum: a later interpolation into the text (codd. F G and the Vatican edition), removed from the genuine work.`;
+    return `Printed by the Quaracchi editors after ${work} as an additamentum: a later interpolation into the text, removed by the editors from the genuine work.`;
   if (q.attribution === "tabula")
     return `Printed by the Quaracchi editors after ${work} as an additamentum: a table of the work's principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
   return null;

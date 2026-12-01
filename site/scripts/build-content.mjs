@@ -2050,11 +2050,12 @@ function parsePlateTranscription(notes, chunkId) {
 //                  (Lignum vitae's Additamentum, ruling 83; p. 86 add. n. 1,
 //                  *a subsequentibus auctoribus multipliciter mutatus et
 //                  adauctus*)
-//   "interpolatio" — a later interpolation into the text (codd. F G and the
-//                  Vatican edition), cut out of the genuine work by the
-//                  editors and printed after it (De quinque festivitatibus
-//                  add. I-II, ruling 109; Prolegomena c. I § 4 a, *primitivo
-//                  textui esse posterius inserta*)
+//   "interpolatio" — a later interpolation into the text, cut out of the
+//                  genuine work by the editors and printed after it (De
+//                  quinque festivitatibus add. I-II, ruling 109; Prolegomena
+//                  c. I § 4 a, *primitivo textui esse posterius inserta*;
+//                  Vitis mystica add. I-VI, ruling 292, which made the status
+//                  line witness-neutral: witnesses in each chunk's Notes)
 //   "tabula"     — a table of the work's principal sentences, transmitted
 //                  after the Prologus in the collated codex and ed. 1 and
 //                  printed by the editors after the work, its author not
