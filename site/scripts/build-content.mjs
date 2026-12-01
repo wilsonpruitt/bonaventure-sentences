@@ -1966,6 +1966,12 @@ const WORKS = {
       // anchored, the `Capitulum` lines not; to Cap. II para 4 *... subsecutus⁹.*
       // at the foot of p. 161's right column (p. 162 opens Cap. III).
       1: "Prologus, Capitula I–II: De proprietatibus vitis; De praecisione vitis",
+      // Read in place at bon-vit-c3-4: `Capitulum III.` *De circumfossione
+      // vitis¹.* heads p. 162 and `Capitulum IV.` *De ligatura vitis³.* stands
+      // full measure at ~0.17 of p. 165 (subtitles anchored, the `Capitulum`
+      // lines not); to Cap. IV para 5 *... efficiamur⁴.* at ~0.20 of p. 168,
+      // where Capitulum V begins (p. 168 split 4/3 by anchor).
+      2: "Capitula III–IV: De circumfossione vitis; De ligatura vitis",
     },
   },
 };

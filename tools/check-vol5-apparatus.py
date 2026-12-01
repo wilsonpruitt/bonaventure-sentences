@@ -7389,6 +7389,13 @@ KNOWN_TOTALS_VOL8 = {
     159: 7,  # vit-c1-2; Prologus/Cap. I split 4/3 (n.1 on PROLOGUS, n.5 on Cap. I's subtitle); L nn.1-3 / R nn.3-7; n.3 runs over the gutter. Plate-counted at bon-vit-c1-2 (2026-12-01).
     160: 8,  # vit-c1-2; Cap. I/II split 5/3 (n.6 on Cap. II's subtitle); L nn.1-8 / R n.8 tail (the note-borne interpolation); n.8 runs over the gutter. Plate-counted at bon-vit-c1-2 (2026-12-01).
     161: 9,  # vit-c1-2; all Cap. II; L nn.1-9 / R n.9 cont.; n.9 runs over the gutter AND the page (tail at the head of p.162's left register, before p.162 n.1; c1-2's, not c3-4's). Plate-counted at bon-vit-c1-2 (2026-12-01).
+    162: 7,  # vit-c3-4; Cap. III heads the leaf; L block opens with p.161 n.9's unnumbered tail (c1-2's), then nn.1-4 / R n.4 tail + nn.5-7; n.1 on Cap. III's subtitle; n.4 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
+    163: 11, # vit-c3-4; L nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
+    164: 12, # vit-c3-4; L nn.1-6 head / R n.6 tail + nn.7-12; n.6 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
+    165: 10, # vit-c3-4; Cap. III/IV split 2/8 (n.3 on Cap. IV's subtitle); L nn.1-6 head / R n.6 tail + nn.7-10; n.6 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
+    166: 12, # vit-c3-4; L nn.1-6 / R nn.7-12; no runover. Plate-counted at bon-vit-c3-4 (2026-12-01).
+    167: 11, # vit-c3-4; L nn.1-7 head / R n.7 tail + nn.8-11; n.7 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
+    168: 7,  # BOUNDARY LEAF Cap. IV/V: nn.1-4 are vit-c3-4's (Cap. IV para 5); n.5 on Cap. V's subtitle, nn.6-7 Cap. V para 1 -- a legitimate forwarded PENDING until bon-vit-c5-6 lands. L nn.1-3 head / R n.3 tail + nn.4-7; n.3 runs over the gutter; n.7 runs over the PAGE onto p.169's left register (c5-6's). Plate-counted at bon-vit-c3-4 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {
