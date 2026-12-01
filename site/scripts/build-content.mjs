@@ -325,6 +325,7 @@ const WORK_FACTS = {
   "perfectione-vitae-sorores": { titleEn: "On the Perfection of Life, to the Sisters", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 161, 169
   "regimine-animae": { titleEn: "On the Governance of the Soul", genre: "Mystical treatise", unit: ["text", "texts"] }, // Vol VIII rulings 189, 199 (one chunk, the oratio-dominica unit)
   "sex-alis-seraphim": { titleEn: "On the Six Wings of the Seraph", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 223, 231
+  "officium-passione": { titleEn: "Office of the Passion of the Lord", genre: "Liturgical office", unit: ["hour", "hours"] }, // Vol VIII ruling 258 (one chunk; the unit names the eight hours of the countLabel)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -1895,7 +1896,37 @@ const WORKS = {
       // Opusc. IX).
       5: "Additamentum",
     },
-  },};
+  },
+
+  // TOME VIII, Opusculum IX (Vol VIII rulings 256-269 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/officium-passione-pilot-scouting.md). The first liturgical
+  // office in the corpus. ONE chunk with a suffix-less id, bon-offpass (ruling
+  // 257; NOT bon-off, which Opusc. XIX Epistolae officiales may want as a
+  // prefix): `type: opusculum`, division 1, no `paragraphs:` (no paragraph
+  // numbers are printed; the eight hour headings are the only interior
+  // address). Slug, English title, book id 30, countLabel "8 hours" and the
+  // new genre "Liturgical office" per ruling 258. Genuine, no attribution
+  // label (ruling 259). Initial `D` for the opening *Domine, labia mea*.
+  "officium-passione": {
+    book: 30,
+    tome: 8,
+    title: "Officium de passione Domini",
+    initial: "D",
+    classis: VOL8_CLASSIS_I,
+    divisionLabel: "Opusculum",
+    countLabel: "8 hours",
+    divisions: {
+      // The whole work, read in place at bon-offpass: the `OPUSCULUM IX.` /
+      // `OFFICIUM DE PASSIONE DOMINI` display stack with the anchor on the
+      // title line (p. 152 n. 1), the eight hours (Matins with its Nocturn,
+      // Lauds, Prime, Terce, Sext, None, Vespers, Compline), to the Compline
+      // prayer's *Qui vivis et regnas etc.* in p. 158's right column and an
+      // ornamental tailpiece (no Explicit); p. 159 opens Opusc. X.
+      1: "Officium de passione Domini",
+    },
+  },
+};
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
 // two Markdown tables that follow the "**THE TREE PLATE" paragraph (labels and

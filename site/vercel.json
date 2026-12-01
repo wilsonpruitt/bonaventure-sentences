@@ -536,6 +536,31 @@
       "permanent": true
     },
     {
+      "source": "/browse/30/d/:d/q/bon-offpass",
+      "destination": "/officium-passione/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d/q/bon-offpass.json",
+      "destination": "/officium-passione/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d/q/bon-offpass.plain.txt",
+      "destination": "/officium-passione/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d",
+      "destination": "/officium-passione#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30",
+      "destination": "/officium-passione",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

@@ -610,7 +610,10 @@ function renderOutline(lines: string[], pageMode: PageMode): React.ReactNode {
 
 function renderInline(text: string, pageMode: PageMode = "off"): React.ReactNode[] {
   const tokens: React.ReactNode[] = [];
-  const regex = /<!--\s*page\s+(\d+)\s*-->|\[\^([^\]]+)\]|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+  // `\*` is a printed asterisk (the liturgical responsory / repetendum mark,
+  // Vol VIII ruling 262, bon-offpass), not emphasis: matched first, so an
+  // emphasis run can neither open on it nor swallow it, and emitted as "*".
+  const regex = /(\\\*)|<!--\s*page\s+(\d+)\s*-->|\[\^([^\]]+)\]|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
   let lastIndex = 0;
   let m: RegExpExecArray | null;
   let key = 0;
@@ -619,20 +622,22 @@ function renderInline(text: string, pageMode: PageMode = "off"): React.ReactNode
       tokens.push(text.slice(lastIndex, m.index));
     }
     if (m[1] !== undefined) {
-      if (pageMode !== "off") {
-        tokens.push(<PageMarker key={`pm-${key++}`} page={m[1]} mode={pageMode} />);
-      }
+      tokens.push("*");
     } else if (m[2] !== undefined) {
-      const id = m[2];
+      if (pageMode !== "off") {
+        tokens.push(<PageMarker key={`pm-${key++}`} page={m[2]} mode={pageMode} />);
+      }
+    } else if (m[3] !== undefined) {
+      const id = m[3];
       tokens.push(
         <sup key={`fn-${key++}`} className={isTranslatorNote(id) ? "fn-ref fn-ref-tr" : "fn-ref"}>
           <a href={`#fn-${id}`}>{displayLabel(id)}</a>
         </sup>
       );
-    } else if (m[3] !== undefined) {
-      tokens.push(<strong key={`b-${key++}`}>{m[3]}</strong>);
     } else if (m[4] !== undefined) {
-      tokens.push(<em key={`i-${key++}`}>{m[4]}</em>);
+      tokens.push(<strong key={`b-${key++}`}>{m[4]}</strong>);
+    } else if (m[5] !== undefined) {
+      tokens.push(<em key={`i-${key++}`}>{m[5]}</em>);
     }
     lastIndex = regex.lastIndex;
   }

@@ -7377,6 +7377,14 @@ KNOWN_TOTALS_VOL8 = {
     149: 10, # alis-c7; all Cap. VII (paras 5-11; n.7 *Supra n. 4.* intra-work, n.10 *Num. 7, 89*); L nn.1-7 / R nn.8-10; no runover. Plate-counted at bon-alis-c7 (2026-11-30).
     150: 8,  # alis-c7; all Cap. VII (paras 12-15; n.8 the codex's *Finit tractatus*); L nn.1-4 / R nn.5-8; no runover. Plate-counted at bon-alis-c7 (2026-11-30).
     151: 7,  # Cap. VII para 15's tail UNANCHORED (p.124's case): all seven notes alis-add (n.1 on ADDITAMENTUM, nn.2-7 in the tabula); L n.1 head / R n.1 tail + nn.2-7; n.1 runs over the gutter. Entered whole at bon-alis-c7, re-counted on the plate at bon-alis-add (2026-11-30): 42 rubrics, L 22 / R 20.
+    # Opusc. IX, Officium de passione Domini (bon-offpass, one chunk; rulings 256-269).
+    152: 10, # offpass; n.1 on the title line OFFICIUM DE PASSIONE DOMINI; L nn.1-7 head / R n.7 tail + nn.8-10; n.7 runs over the gutter, n.10 over the PAGE (tail at the head of p.153 L). Plate-counted at bon-offpass (2026-11-30).
+    153: 8,  # offpass; L block opens with p.152 n.10's unnumbered tail, nn.1-3 head / R n.3 tail + nn.4-8; n.3 runs over the gutter, n.8 over the PAGE (tail at the head of p.154 L). Plate-counted at bon-offpass (2026-11-30).
+    154: 8,  # offpass; L block opens with p.153 n.8's unnumbered tail, nn.1-6 head (nn.3, 4 share a line) / R n.6 tail + nn.7-8; n.6 runs over the gutter; n.7 on the AD PRIMAM heading. Plate-counted at bon-offpass (2026-11-30).
+    155: 8,  # offpass; L nn.1-4 / R nn.5-8; no runover; n.5 on the AD TERTIAM heading. Plate-counted at bon-offpass (2026-11-30).
+    156: 7,  # offpass; L nn.1-5 head / R n.5 tail + nn.6-7; n.5 runs over the gutter. Plate-counted at bon-offpass (2026-11-30).
+    157: 7,  # offpass; L nn.1-4 head / R n.4 tail + nn.5-7 (nn.5, 6 share a line); n.4 runs over the gutter. Plate-counted at bon-offpass (2026-11-30).
+    158: 1,   # offpass; the work's last leaf (ornamental tailpiece, no Explicit; p.159 opens Opusc. X); L n.1 head / R n.1 tail; n.1 runs over the gutter. Plate-counted at bon-offpass (2026-11-30).
 }
 
 KNOWN_TOTALS_BY_VOL = {
