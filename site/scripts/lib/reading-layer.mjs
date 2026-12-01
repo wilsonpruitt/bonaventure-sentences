@@ -15,7 +15,7 @@ const AUTHOR = "St. Bonaventure";
 // Corpus PLAN Appendix E: "author_note if disputed"): no author is named.
 const DUBIUM_NOTE =
   "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem dubium).";
-// Chunk-level verdicts (Vol VIII rulings 14, 19): an additamentum printed
+// Chunk-level verdicts (Vol VIII rulings 14, 19; "tabula", ruling 222): an additamentum printed
 // after a genuine work carries the editors' judgement on itself; the
 // export names no author for it and says why.
 function chunkAuthorNote(book, q) {
@@ -28,6 +28,8 @@ function chunkAuthorNote(book, q) {
     return `Printed by the Quaracchi editors after ${work} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
   if (q.attribution === "interpolatio")
     return `Printed by the Quaracchi editors after ${work} as an additamentum: a later interpolation into the text (codd. F G and the Vatican edition), removed from the genuine work.`;
+  if (q.attribution === "tabula")
+    return `Printed by the Quaracchi editors after ${work} as an additamentum: a table of the work's principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
   return null;
 }
 const LICENSE_SOURCE = "Public Domain Mark 1.0";

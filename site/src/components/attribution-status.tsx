@@ -36,6 +36,14 @@ const CHUNK_STATUS: Record<ChunkAttribution, { line: string; tag: string }> = {
     line: "An additamentum: the Quaracchi editors print this after the work as a later interpolation into the text (codd. F G and the Vatican edition), removed from the genuine work.",
     tag: "later interpolation",
   },
+  // Vol VIII ruling 222 (De sex alis Seraphim's Additamentum; p. 151 n. 1,
+  // *Haec tabula, quae refert principales sententias praecedentis
+  // opusculi*): the editors neither call it spurious nor claim it for the
+  // author.
+  tabula: {
+    line: "An additamentum: a table of the work’s principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495) and printed by the Quaracchi editors after the work; they do not name its author.",
+    tag: "table of contents",
+  },
 };
 
 /** The status line on a chunk page, under the title. Renders nothing for a
@@ -65,6 +73,8 @@ export function chunkAttributionDescription(book: Book, question: Question): str
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
   if (question.attribution === "interpolatio")
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: a later interpolation into the text (codd. F G and the Vatican edition), removed from the genuine work.`;
+  if (question.attribution === "tabula")
+    return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: a table of the work’s principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
   return null;
 }
 
@@ -74,5 +84,6 @@ export function chunkAttributionCite(question: Question): string | null {
   if (question.attribution === "compilatio") return "compiled by a later hand from Bonaventure’s works, per the editors";
   if (question.attribution === "adauctum") return "the genuine verses as reworked and expanded by later hands, per the editors";
   if (question.attribution === "interpolatio") return "a later interpolation into the text, per the editors";
+  if (question.attribution === "tabula") return "a table of the work’s principal sentences; the editors do not name its author";
   return null;
 }

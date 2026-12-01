@@ -1885,6 +1885,15 @@ const WORKS = {
       // praestare dignetur Iesus Christus. Amen.* at ~0.14 of p. 151, above
       // `ADDITAMENTUM¹.` (running head ADDITAMENTUM over the tail).
       4: "Capitulum VII: De sexta ala praelatorum, quae est devotio ad Deum",
+      // `ADDITAMENTUM¹.` (centred capitals, full measure, ~0.15 of p. 151,
+      // below Cap. VII para 15's unanchored tail) read in place at
+      // bon-alis-add: ANCHORED (p. 151 n. 1, *Haec tabula, quae refert
+      // principales sententias praecedentis opusculi …*), with NO numeral and
+      // NO subtitle: the work's only additamentum, the tabula of 42 unnumbered
+      // rubrics, closed by `EXPLICIT OPUSCULUM CUM TABULA.` Chunk-level
+      // attribution "tabula" (ruling 222). The work ends here (p. 152 opens
+      // Opusc. IX).
+      5: "Additamentum",
     },
   },};
 
@@ -1930,12 +1939,19 @@ function parsePlateTranscription(notes, chunkId) {
 //                  editors and printed after it (De quinque festivitatibus
 //                  add. I-II, ruling 109; Prolegomena c. I § 4 a, *primitivo
 //                  textui esse posterius inserta*)
-const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio"]);
+//   "tabula"     — a table of the work's principal sentences, transmitted
+//                  after the Prologus in the collated codex and ed. 1 and
+//                  printed by the editors after the work, its author not
+//                  named (De sex alis Seraphim's Additamentum, ruling 222;
+//                  p. 151 n. 1, *Haec tabula, quae refert principales
+//                  sententias praecedentis opusculi*)
+const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio", "tabula"]);
 
 // Works whose single additamentum is printed with NO numeral
-// (`ADDITAMENTUM¹.`, Lignum vitae p. 86): the chunk carries no
-// `additamentum: N` and names itself "Additamentum".
-const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae"]);
+// (`ADDITAMENTUM¹.`, Lignum vitae p. 86; De sex alis Seraphim p. 151, ruling
+// 221): the chunk carries no `additamentum: N` and names itself
+// "Additamentum".
+const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae", "sex-alis-seraphim"]);
 
 const ROMAN = [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
 function toRoman(n) {

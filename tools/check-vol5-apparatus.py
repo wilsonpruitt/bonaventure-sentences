@@ -7376,7 +7376,7 @@ KNOWN_TOTALS_VOL8 = {
     148: 12, # alis-c7; all Cap. VII (paras 2-5); L nn.1-5 / R nn.6-12; no runover. Plate-counted at bon-alis-c7 (2026-11-30).
     149: 10, # alis-c7; all Cap. VII (paras 5-11; n.7 *Supra n. 4.* intra-work, n.10 *Num. 7, 89*); L nn.1-7 / R nn.8-10; no runover. Plate-counted at bon-alis-c7 (2026-11-30).
     150: 8,  # alis-c7; all Cap. VII (paras 12-15; n.8 the codex's *Finit tractatus*); L nn.1-4 / R nn.5-8; no runover. Plate-counted at bon-alis-c7 (2026-11-30).
-    151: 7,  # Cap. VII para 15's tail UNANCHORED (p.124's case): all seven notes alis-add (n.1 on ADDITAMENTUM, nn.2-7 in the tabula); L n.1 head / R n.1 tail + nn.2-7; n.1 runs over the gutter. Entered whole at bon-alis-c7 (2026-11-30).
+    151: 7,  # Cap. VII para 15's tail UNANCHORED (p.124's case): all seven notes alis-add (n.1 on ADDITAMENTUM, nn.2-7 in the tabula); L n.1 head / R n.1 tail + nn.2-7; n.1 runs over the gutter. Entered whole at bon-alis-c7, re-counted on the plate at bon-alis-add (2026-11-30): 42 rubrics, L 22 / R 20.
 }
 
 KNOWN_TOTALS_BY_VOL = {

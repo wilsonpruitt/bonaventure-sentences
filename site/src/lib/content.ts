@@ -41,7 +41,9 @@ export interface Question {
    *  genuine verses as reworked and expanded by later hands (Lignum vitae's
    *  Additamentum, ruling 83); "interpolatio" = a later interpolation into the
    *  text, cut out of the genuine work and printed after it (De quinque
-   *  festivitatibus' Additamenta, ruling 109). Distinct from the
+   *  festivitatibus' Additamenta, ruling 109); "tabula" = a table of the
+   *  work's principal sentences printed by the editors after it, its author
+   *  not named (De sex alis Seraphim's Additamentum, ruling 222). Distinct from the
    *  work-level `Book.attribution` ("dubium"). */
   attribution?: ChunkAttribution;
   /** The chunk has no printed subtitle and its titles are its incipit
@@ -49,7 +51,7 @@ export interface Question {
   titleIsIncipit?: boolean;
 }
 
-export type ChunkAttribution = "spurium" | "compilatio" | "adauctum" | "interpolatio";
+export type ChunkAttribution = "spurium" | "compilatio" | "adauctum" | "interpolatio" | "tabula";
 
 export interface Distinction {
   id: number;
