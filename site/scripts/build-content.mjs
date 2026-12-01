@@ -2009,6 +2009,15 @@ const WORKS = {
       // *... Amen.* at ~0.29 of p. 189 -- the genuine end -- above the
       // full-measure ADDITAMENTUM I (p. 189 carries two registers).
       6: "Capitula XVIII–XXIV: De prima effusione sanguinis Iesu Christi; De secunda … septima effusione sanguinis; Hortatio ad contemplandam passionem et caritatem Christi",
+      // Read in place at bon-vit-add1-3: full-measure `ADDITAMENTUM I¹` at
+      // ~0.33 of p. 189 (below Cap. XXIV's Amen; anchored, second register
+      // *Notae ad additamenta* n. 1), `ADDITAMENTUM II⁴` mid-p. 190 and
+      // `ADDITAMENTUM III⁴` at ~0.22 of p. 191 (both anchored), no subtitles;
+      // Add. III carries the long recension's `Caput XI.` (unanchored; subtitle
+      // *De tribus caritatis speciebus, per tria priora verba commendatis¹³*).
+      // Ends at ~0.55 of p. 191; ADDITAMENTUM IV heads p. 192 (leaf edge).
+      // Attribution interpolatio (ruling 292).
+      7: "Additamenta I–III",
     },
   },
 };
@@ -2097,6 +2106,13 @@ function buildWorkChunkTitle(meta) {
   // itself with Quaracchi's roman numeral ("Additamentum I"), never by its
   // division number ("Cap. 4").
   if (meta.type === "additamentum") {
+    // Vitis mystica (ruling 290): the nine Additamenta chunks group or split
+    // the six Additamenta, so each division names its own span; one line per
+    // division as its chunk lands (7 = bon-vit-add1-3).
+    if (meta.workSlug === "vitis-mystica") {
+      const VIT_ADD = { 7: "Add. I–III" };
+      if (VIT_ADD[meta.division]) return VIT_ADD[meta.division];
+    }
     if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";
     if (!meta.additamentum) throw new Error(`build-content: ${meta.id} is type additamentum but has no additamentum: N`);
     return `Additamentum ${toRoman(meta.additamentum)}`;

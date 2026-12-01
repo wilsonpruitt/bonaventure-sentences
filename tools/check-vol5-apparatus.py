@@ -7417,6 +7417,9 @@ KNOWN_TOTALS_VOL8 = {
     187: 11, # vit-c18-24; Cap. XXIII para 1 tail-2, XXIV (n.9 on XXIV's subtitle); L block nn.1-6 / R nn.7-11; no runover. Plate-counted at bon-vit-c18-24 (2026-12-01).
     188: 11, # vit-c18-24; all Cap. XXIV; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter, n.11 over the PAGE (its tail heads p.189's body register). Plate-counted at bon-vit-c18-24 (2026-12-01).
     189: 6,  # FIRST (body) register, all vit-c18-24 (Cap. XXIV paras 3-4, the genuine end, Amen n.6 at ~0.29): L block opens with p.188 n.11's tail, then nn.1-4 head / R n.4 tail + nn.5-6; n.4 runs over the gutter. The SECOND register (Notae ad additamenta, p189a nn.1-8, under the centred heading ~0.86) is bon-vit-add1-3's, to be entered as "189a": 8. Plate-counted at bon-vit-c18-24 (2026-12-01).
+    "189a": 8,  # SECOND register (Notae ad additamenta), all vit-add1-3 (Add. I): n.1 on the ADDITAMENTUM I heading, nn.2-8 paras 20-21; L nn.1-4 / R nn.5-8; no runover. Plate-counted at bon-vit-add1-3 (2026-12-01).
+    190: 17, # vit-add1-3; Add. I/II split 3/14 (n.4 on the ADDITAMENTUM II heading); L nn.1-8 / R nn.9-17; no runover. Plate-counted at bon-vit-add1-3 (2026-12-01).
+    191: 18, # vit-add1-3; Add. II/III split 3/15 (n.4 on the ADDITAMENTUM III heading; n.13 on Caput XI's subtitle); L nn.1-9 / R nn.10-18; no runover; leaf edge (Add. IV heads p.192). Plate-counted at bon-vit-add1-3 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -51593,6 +51593,51 @@ bon-trip-c3	8	apparatus:p17-8	p17-8	crossref	work	Hexaëm. collat. 21.	bon-hex-c
 bon-trip-c3	8	apparatus:p17-9	p17-9	crossref	page	tom. I. pag. 589, nota 2			dangling			
 bon-trip-c3	8	apparatus:p17-10	p17-10	crossref	work	Itinerar.	work:itinerarium		work			
 bon-trip-c3	8	apparatus:p17-10	p17-10	crossref	work	Hexaëm. collat. 2.	bon-hex-c2		chunk			
+bon-vit-add1-3	8	apparatus:p189a-1	p189a-1	crossref	page	supra pag. 169	bon-vit-c5-6		chunk			
+bon-vit-add1-3	8	apparatus:p189a-3	p189a-3	scripture	apparatus-explicit	II. Cor. 11, 29	2Cor 11:29	A	verse			
+bon-vit-add1-3	8	apparatus:p189a-4	p189a-4	scripture	apparatus-explicit	II. Cor. 10, 10	2Cor 10:10	A	verse			
+bon-vit-add1-3	8	apparatus:p189a-4	p189a-4	scripture	apparatus-explicit	Gal. 6, 14	Gal 6:14	A	verse			
+bon-vit-add1-3	8	apparatus:p189a-7	p189a-7	scripture	apparatus-explicit	Ioan. 1, 16	Ioan 1:16	A	verse			
+bon-vit-add1-3	8	apparatus:p189a-8	p189a-8	scripture	apparatus-explicit	Matth. 23, 37	Matth 23:37	A	verse			
+bon-vit-add1-3	8	apparatus:p190-1	p190-1	crossref	page	tom. VII. pag. 357, nota 5	bon-luc-c13-v31-35		chunk			fn-p357-5
+bon-vit-add1-3	8	apparatus:p190-4	p190-4	crossref	page	supra pag. 171, nota 9	bon-vit-c5-6		chunk			fn-p171-9
+bon-vit-add1-3	8	apparatus:p190-5	p190-5	scripture	apparatus-explicit	Ioan. 7, 46	Ioan 7:46	A	verse			
+bon-vit-add1-3	8	apparatus:p190-6	p190-6	scripture	apparatus-explicit	Ioan. 6, 68	Ioan 6:68	A	verse			
+bon-vit-add1-3	8	apparatus:p190-7	p190-7	scripture	apparatus-explicit	Luc. 11, 27	Luc 11:27	A	verse			
+bon-vit-add1-3	8	apparatus:p190-8	p190-8	scripture	apparatus-explicit	Matth. 10, 32	Matth 10:32	A	verse			
+bon-vit-add1-3	8	apparatus:p190-8	p190-8	scripture	apparatus-explicit	Matth. 7, 23	Matth 7:23	A	verse			
+bon-vit-add1-3	8	apparatus:p190-8	p190-8	scripture	anaphor->apparatus-explicit	ibid. v. 41	Matth 7:41	A	verse	yes	Matth. 7, 23	
+bon-vit-add1-3	8	apparatus:p190-9	p190-9	scripture	apparatus-explicit	Matth. 4, 18-22	Matth 4:18-22	A	verse			
+bon-vit-add1-3	8	apparatus:p190-10	p190-10	scripture	apparatus-explicit	Matth. 20, 26	Matth 20:26	A	verse			
+bon-vit-add1-3	8	apparatus:p190-10	p190-10	scripture	apparatus-explicit	Luc. 14, 11	Luc 14:11	A	verse			
+bon-vit-add1-3	8	apparatus:p190-10	p190-10	scripture	apparatus-explicit	Matth. 23, 12	Matth 23:12	A	verse			
+bon-vit-add1-3	8	apparatus:p190-11	p190-11	scripture	apparatus-explicit	Matth. 11, 29	Matth 11:29	A	verse			
+bon-vit-add1-3	8	apparatus:p190-11	p190-11	scripture	apparatus-explicit	Ps. 36, 11	Ps 36:11	A	verse			
+bon-vit-add1-3	8	apparatus:p190-12	p190-12	scripture	apparatus-explicit	Matth. 5, 44	Matth 5:44	A	verse			
+bon-vit-add1-3	8	apparatus:p190-13	p190-13	scripture	apparatus-explicit	Matth. 26, 41	Matth 26:41	A	verse			
+bon-vit-add1-3	8	apparatus:p190-13	p190-13	scripture	apparatus-explicit	Luc. 18, 1	Luc 18:1	A	verse			
+bon-vit-add1-3	8	apparatus:p190-14	p190-14	scripture	apparatus-explicit	Exod. 14, 15	Exod 14:15	A	verse			
+bon-vit-add1-3	8	apparatus:p190-14	p190-14	scripture	apparatus-explicit	Ps. 9 	Ps 9	C	chapter			
+bon-vit-add1-3	8	apparatus:p190-14	p190-14	scripture	apparatus-explicit	Hebr. 10	Hebr 10	C	chapter			
+bon-vit-add1-3	8	apparatus:p190-15	p190-15	scripture	apparatus-explicit	Luc. 11, 41	Luc 11:41	A	verse			
+bon-vit-add1-3	8	apparatus:p190-15	p190-15	scripture	apparatus-explicit	Luc. 16, 9	Luc 16:9	A	verse			
+bon-vit-add1-3	8	apparatus:p190-15	p190-15	crossref	page	tom. VII. pag. 408, nota 5	bon-luc-c16-v9-18		chunk			fn-p408-5
+bon-vit-add1-3	8	apparatus:p190-16	p190-16	scripture	apparatus-explicit	Matth. 5, 7	Matth 5:7	A	verse			
+bon-vit-add1-3	8	apparatus:p190-17	p190-17	scripture	apparatus-explicit	Luc. 21, 34	Luc 21:34	A	verse			
+bon-vit-add1-3	8	apparatus:p190-17	p190-17	scripture	apparatus-explicit	Luc. 16, 19	Luc 16:19	A	verse			
+bon-vit-add1-3	8	apparatus:p191-1	p191-1	scripture	apparatus-explicit	Matth. 5, 27	Matth 5:27	A	verse			
+bon-vit-add1-3	8	apparatus:p191-4	p191-4	crossref	page	supra pag. 175, nota 5	bon-vit-c7-13		chunk			fn-p175-5
+bon-vit-add1-3	8	apparatus:p191-5	p191-5	scripture	apparatus-explicit	Ioan. 19, 26	Ioan 19:26	A	verse			
+bon-vit-add1-3	8	apparatus:p191-6	p191-6	scripture	apparatus-explicit	Gal. 6, 2	Gal 6:2	A	verse			
+bon-vit-add1-3	8	apparatus:p191-7	p191-7	scripture	apparatus-explicit	I. Petr. 2, 21	1Petr 2:21	A	verse			
+bon-vit-add1-3	8	apparatus:p191-8	p191-8	scripture	apparatus-explicit	Eccle. 4, 11	Eccle 4:11	A	verse			
+bon-vit-add1-3	8	apparatus:p191-12	p191-12	scripture	apparatus-explicit	I. Ioan. 4, 7	1Ioan 4:7	A	verse			
+bon-vit-add1-3	8	apparatus:p191-12	p191-12	scripture	apparatus-explicit	I. Tim. 1, 5	1Tim 1:5	A	verse			
+bon-vit-add1-3	8	apparatus:p191-12	p191-12	scripture	apparatus-explicit	Rom. 13, 8	Rom 13:8	A	verse			
+bon-vit-add1-3	8	apparatus:p191-14	p191-14	scripture	apparatus-explicit	Rom. 5, 10	Rom 5:10	A	verse			
+bon-vit-add1-3	8	apparatus:p191-15	p191-15	scripture	apparatus-explicit	Rom. 5, 9	Rom 5:9	A	verse			
+bon-vit-add1-3	8	apparatus:p191-16	p191-16	scripture	apparatus-explicit	Gal. 6, 10	Gal 6:10	A	verse			
+bon-vit-add1-3	8	apparatus:p191-18	p191-18	scripture	apparatus-explicit	I. Ioan. 4, 8	1Ioan 4:8	A	verse			
 bon-vit-c1-2	8	apparatus:p159-2	p159-2	scripture	apparatus-explicit	Ioan. 15, 1	Ioan 15:1	A	verse			
 bon-vit-c1-2	8	apparatus:p159-2	p159-2	scripture	apparatus-explicit	Gen. 2, 9	Gen 2:9	A	verse			
 bon-vit-c1-2	8	apparatus:p159-2	p159-2	scripture	apparatus-explicit	Ezech. 47, 12	Ezech 47:12	A	verse			
