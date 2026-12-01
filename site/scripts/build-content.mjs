@@ -2092,6 +2092,14 @@ const WORKS = {
       // above the centred `Caput XLVI.` (subtitle n. 17; p. 223 splits 16 / 1
       // by anchor). Attribution interpolatio (ruling 292).
       14: "Additamentum VI: ¶ 153 and Caput XLV (¶¶ 153–159)",
+      // Read in place at bon-vit-add6-n160-177: opens at ~0.63 of p. 223's
+      // right column on the centred `Caput XLVI.` (unanchored; *De fructu
+      // vitis nostrae seu Christi pro nobis passi et crucifixi¹⁷*, p. 223
+      // splits 16 / 1 by anchor), paras 160-177. Ends on p. 229 at ~0.21 of
+      // the right column on *optimo et dulcissimo Iesu. Amen.* and cod. A's
+      // `EXPLICIT LIBER, QUI DICITUR VITIS⁵.` (n. 5 *Ut additur in A.*); p. 230
+      // blank. The work's printed end. Attribution interpolatio (ruling 292).
+      15: "Additamentum VI: Caput XLVI (¶¶ 160–177)",
     },
   },
 };
@@ -2186,7 +2194,7 @@ function buildWorkChunkTitle(meta) {
     // 9 = bon-vit-add4-n64-79, 10 = bon-vit-add4-n80-92,
     // 11 = bon-vit-add4-n93-107, 12 = bon-vit-add4-n108-120, 13 = bon-vit-add5).
     if (meta.workSlug === "vitis-mystica") {
-      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)", 13: "Add. V", 14: "Add. VI (¶¶ 153–159)" };
+      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)", 13: "Add. V", 14: "Add. VI (¶¶ 153–159)", 15: "Add. VI (¶¶ 160–177)" };
       if (VIT_ADD[meta.division]) return VIT_ADD[meta.division];
     }
     if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";

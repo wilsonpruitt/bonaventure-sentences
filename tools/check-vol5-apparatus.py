@@ -7451,7 +7451,13 @@ KNOWN_TOTALS_VOL8 = {
     220: 14, # vit-add5; Caput XLIII paras 144-147; L block nn.1-6 / R nn.7-14; no runover. Plate-counted at bon-vit-add5 (2026-12-01).
     221: 17, # BOUNDARY LEAF Add. V / Add. VI: nn.1-14 are vit-add5's (para 148, Caput XLIV with n.9 on its subtitle, para 149 to ~0.52 of the right column); nn.15-17 vit-add6-n153-159's (n.15 on the full-measure ADDITAMENTUM VI heading, nn.16-17 para 153). L block nn.1-9 / R nn.10-17; no runover. Plate-counted at bon-vit-add5, confirmed at bon-vit-add6-n153-159 (2026-12-01).
     222: 16, # vit-add6-n153-159; paras 153-157, Caput XLV (n.12 on its subtitle); L block nn.1-6 / R nn.7-16; no runover. Plate-counted at bon-vit-add6-n153-159 (2026-12-01).
-    223: 17, # BOUNDARY LEAF Caput XLV / XLVI (Add. VI a/b): nn.1-16 are vit-add6-n153-159's (paras 157-159, right column to ~0.62); n.17 vit-add6-n160-177's (on Caput XLVI's subtitle), PENDING until that chunk lands. L block nn.1-7 / R nn.8-17; no runover. Plate-counted at bon-vit-add6-n153-159 (2026-12-01).
+    223: 17, # BOUNDARY LEAF Caput XLV / XLVI (Add. VI a/b): nn.1-16 are vit-add6-n153-159's (paras 157-159, right column to ~0.62); n.17 vit-add6-n160-177's (on Caput XLVI's subtitle). L block nn.1-7 / R nn.8-17; no runover. Plate-counted at bon-vit-add6-n153-159, confirmed at bon-vit-add6-n160-177 (2026-12-01).
+    224: 15, # vit-add6-n160-177; paras 160-163; L block nn.1-8 / R nn.8-15; n.8 runs over the gutter. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
+    225: 13, # vit-add6-n160-177; paras 163-167; L block nn.1-6 / R nn.7-13; no runover. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
+    226: 15, # vit-add6-n160-177; paras 167-170; L block nn.1-9 / R nn.9-15; n.9 runs over the gutter. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
+    227: 15, # vit-add6-n160-177; paras 170-173; L block nn.1-6 / R nn.7-15; no runover. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
+    228: 15, # vit-add6-n160-177; paras 173-176; L block nn.1-6 / R nn.7-15; no runover. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
+    229: 5, # vit-add6-n160-177; paras 176-177 and cod. A's Explicit (n.5); L block nn.1-3 / R nn.3-5; n.3 runs over the gutter. The work's last page (p. 230 blank). Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {
