@@ -51830,6 +51830,59 @@ bon-vit-add4-n80-92	8	apparatus:p205-15	p205-15	scripture	apparatus-explicit	Rom
 bon-vit-add4-n80-92	8	apparatus:p205-16	p205-16	scripture	apparatus-explicit	Luc. 10, 39	Luc 10:39	A	verse			
 bon-vit-add4-n80-92	8	apparatus:p206-2	p206-2	scripture	apparatus-explicit	Marc. 16, 20	Marc 16:20	A	verse			
 bon-vit-add4-n80-92	8	apparatus:p206-3	p206-3	scripture	apparatus-explicit	I. Ioan. 4, 1	1Ioan 4:1	A	verse			
+bon-vit-add4-n93-107	8	latin_body	p208-18	crossref	relative-bare	ibid			unresolvable			
+bon-vit-add4-n93-107	8	apparatus:p206-6	p206-6	scripture	apparatus-explicit	Matth. 6, 28	Matth 6:28	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p206-6	p206-6	scripture	apparatus-explicit	Luc. 12, 27	Luc 12:27	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p206-7	p206-7	scripture	apparatus-explicit	III. Reg. 10, 23	3Reg 10:23	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p206-10	p206-10	scripture	apparatus-explicit	Matth. 6, 29	Matth 6:29	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p206-12	p206-12	scripture	apparatus-explicit	Cant. 2, 2	Cant 2:2	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p206-13	p206-13	scripture	apparatus-explicit	Apoc. 8, 3	Apoc 8:3	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p206-14	p206-14	scripture	apparatus-explicit	Eph. 5, 27	Eph 5:27	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p207-3	p207-3	scripture	apparatus-explicit	I. Cor. 7, 28	1Cor 7:28	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p207-8	p207-8	authority	authority:Bonav.	IV. Sent. d. 33. a. 2. q. 3.			excluded			
+bon-vit-add4-n93-107	8	apparatus:p207-10	p207-10	scripture	apparatus-explicit	II. Reg. 11, 2	2Reg 11:2	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p207-10	p207-10	scripture	apparatus-explicit	Dan. 13, 15	Dan 13:15	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p207-12	p207-12	scripture	apparatus-explicit	Psalm. 10 	Ps 10	C	chapter			
+bon-vit-add4-n93-107	8	apparatus:p207-16	p207-16	scripture	apparatus-explicit	Matth. 22, 30	Matth 22:30	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-1	p208-1	scripture	apparatus-explicit	Gen. 3, 19	Gen 3:19	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-1	p208-1	scripture	apparatus-explicit	Ps. 102, 14	Ps 102:14	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-3	p208-3	crossref	page	tom. VII. pag. 455, nota 8	bon-luc-c18-v9-14		chunk			fn-p455-8
+bon-vit-add4-n93-107	8	apparatus:p208-9	p208-9	scripture	apparatus-explicit	I. Cor 4, 7	1Cor 4:7	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-9	p208-9	scripture	apparatus-explicit	Eph. 2, 8	Eph 2:8	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-10	p208-10	scripture	apparatus-explicit	Ioan. 1, 16	Ioan 1:16	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-10	p208-10	scripture	apparatus-explicit	I. Cor. 15, 10	1Cor 15:10	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-11	p208-11	scripture	apparatus-explicit	Luc. 18, 11	Luc 18:11	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p208-17	p208-17	scripture	apparatus-explicit	I. Cor. 4, 3	1Cor 4:3	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-2	p209-2	scripture	apparatus-explicit	Eccle. 9, 1	Eccle 9:1	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-4	p209-4	scripture	apparatus-explicit	Prov. 27, 1	Prov 27:1	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-7	p209-7	scripture	apparatus-explicit	Psalm. 31, 2	Ps 31:2	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-9	p209-9	scripture	apparatus-explicit	Eccli. 3, 20	Eccli 3:20	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-10	p209-10	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-10	p209-10	scripture	apparatus-explicit	Ioan. 1, 9	Ioan 1:9	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-12	p209-12	crossref	relative-bare	ibid. v. 1			unresolvable			
+bon-vit-add4-n93-107	8	apparatus:p209-17	p209-17	scripture	apparatus-explicit	Gen. 3, 14	Gen 3:14	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-17	p209-17	scripture	anaphor->apparatus-explicit	ibid. v. 16	Gen 3:16	A	verse	yes	Gen. 3, 14	
+bon-vit-add4-n93-107	8	apparatus:p209-18	p209-18	scripture	apparatus-explicit	Deut. 2, 25	Deut 2:25	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-18	p209-18	scripture	apparatus-explicit	Ps. 47, 7	Ps 47:7	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-18	p209-18	scripture	apparatus-explicit	Eccli. 48, 21	Eccli 48:21	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-18	p209-18	scripture	apparatus-explicit	Isai. 13, 8	Isai 13:8	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-18	p209-18	scripture	apparatus-explicit	Ier. 6, 24	Ierem 6:24	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p209-19	p209-19	scripture	apparatus-explicit	Ioan. 16, 21	Ioan 16:21	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-1	p210-1	scripture	apparatus-explicit	I. Thess. 5, 3	1Thess 5:3	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-2	p210-2	scripture	apparatus-explicit	Gen. 35, 18	Gen 35:18	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-2	p210-2	scripture	apparatus-explicit	I. Reg. 4, 19	1Reg 4:19	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-2	p210-2	scripture	apparatus-explicit	I. Paral. 4, 9	1Par 4:9	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-5	p210-5	scripture	apparatus-explicit	Psalm. 101, 29	Ps 101:29	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-7	p210-7	scripture	apparatus-explicit	I. Cor. 7, 34	1Cor 7:34	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-9	p210-9	scripture	apparatus-explicit	Matth. 11, 30	Matth 11:30	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-9	p210-9	scripture	apparatus-explicit	Ps. 44, 3	Ps 44:3	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-9	p210-9	scripture	apparatus-explicit	I. Cor. 7, 34	1Cor 7:34	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-13	p210-13	scripture	apparatus-explicit	Luc. 10, 27	Luc 10:27	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-14	p210-14	scripture	apparatus-explicit	Psalm. 102, 2	Ps 102:2	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-14	p210-14	scripture	apparatus-explicit	Ps. 45, 11	Ps 45:11	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-15	p210-15	crossref	page	tom. VI. pag. 576, nota 7	bon-cioan-c8		chunk			fn-p576-7
+bon-vit-add4-n93-107	8	apparatus:p210-16	p210-16	scripture	apparatus-explicit	Apoc. 20, 6	Apoc 20:6	A	verse			
+bon-vit-add4-n93-107	8	apparatus:p210-17	p210-17	scripture	apparatus-explicit	Rom. 8, 17	Rom 8:17	A	verse			
 bon-vit-c1-2	8	apparatus:p159-2	p159-2	scripture	apparatus-explicit	Ioan. 15, 1	Ioan 15:1	A	verse			
 bon-vit-c1-2	8	apparatus:p159-2	p159-2	scripture	apparatus-explicit	Gen. 2, 9	Gen 2:9	A	verse			
 bon-vit-c1-2	8	apparatus:p159-2	p159-2	scripture	apparatus-explicit	Ezech. 47, 12	Ezech 47:12	A	verse			
