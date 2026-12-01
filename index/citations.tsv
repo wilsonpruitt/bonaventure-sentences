@@ -50233,6 +50233,95 @@ bon-alis-c5-6	8	apparatus:p147-2	p147-2	scripture	apparatus-explicit	Exod. 33, 1
 bon-alis-c5-6	8	apparatus:p147-2	p147-2	scripture	apparatus-explicit	Exod. 18, 18	Exod 18:18	A	verse			
 bon-alis-c5-6	8	apparatus:p147-2	p147-2	scripture	apparatus-explicit	Gal. 2, 1	Gal 2:1	A	verse			
 bon-alis-c5-6	8	apparatus:p147-2	p147-2	scripture	apparatus-explicit	Eccli. 32, 24	Eccli 32:24	A	verse			
+bon-alis-c7	8	latin_body	p147-7	scripture	body-ordinal	Ioannis secundo	1Ioan 2:27	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Ioannis decimo quarto	Ioan 14	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Ecclesiastici vigesimo quarto	Eccli 24	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	ad Philippenses secundo	Phil 2	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Canticorum secundo	Cant 2	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Tobiae tertio	Tob 3	C	chapter			
+bon-alis-c7	8	latin_body	p148-1	scripture	body-ordinal	Ecclesiastici sexto	Eccli 6:23	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	ad Romanos octavo	Rom 8	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	ad Romanos quinto	Rom 5	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Exodi trigesimo tertio	Exod 33	C	chapter			
+bon-alis-c7	8	latin_body	p148-2	scripture	body-ordinal	Ioannis tertio	1Ioan 3:21	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Ecclesiastici trigesimo octavo	Eccli 38	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Sapientiae septimo	Sap 7	C	chapter			
+bon-alis-c7	8	latin_body	p148-3	scripture	body-ordinal	Isaiae sexagesimo sexto	Isai 66:2	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Sapientiae octavo	Sap 8	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Iob trigesimo quarto	Iob 34	C	chapter			
+bon-alis-c7	8	latin_body	p148-5	scripture	body-ordinal	Ecclesiastae primo	Eccle 1:14	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	ad Philippenses primo	Phil 1	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Lucae septimo	Luc 7	C	chapter			
+bon-alis-c7	8	latin_body	p148-6	scripture	body-ordinal	Ecclesiastici quadragesimo quinto	Eccli 45:20	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	ad Corinthios secundo	2Cor 2	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Tobiae sexto	Tob 6	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Tobiae duodecimo	Tob 12	C	chapter			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Deuteronomii quinto	Deut 5	C	chapter			
+bon-alis-c7	8	latin_body	p148-10	scripture	body-ordinal	ad Corinthios decimo quarto	1Cor 14:40	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Paralipomenon vigesimo quinto	1Par 25	C	chapter			
+bon-alis-c7	8	latin_body	p148-11	scripture	body-ordinal	Ieremiae quadragesimo octavo	Ierem 48:10	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Ecclesiastici trigesimo nono	Eccli 39	C	chapter			
+bon-alis-c7	8	latin_body	p149-1	scripture	body-ordinal	ad Galatas quarto	Gal 4:26	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Isaiae sexagesimo tertio	Isai 63	C	chapter			
+bon-alis-c7	8	latin_body	p149-4	scripture	body-ordinal	Levitici sexto	Lev 6:13	B	verse			
+bon-alis-c7	8	latin_body		scripture	anaphor->body-ordinal	ibid	Lev 6:13	B	verse	yes	Levitici sexto	
+bon-alis-c7	8	latin_body	p149-5	scripture	body-ordinal	Lucae primo	Luc 1:10	B	verse			
+bon-alis-c7	8	latin_body	p149-6	scripture	body-ordinal	Ecclesiastici quadragesimo septimo	Eccli 47:12	B	verse			
+bon-alis-c7	8	latin_body	p149-8	scripture	body-ordinal	Lucae undecimo	Luc 11:2	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Regum decimo octavo	3Reg 18	C	chapter			
+bon-alis-c7	8	latin_body	p150-3	scripture	body-ordinal	ad Corinthios quinto	2Cor 5:9	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Lucae duodecimo	Luc 12	C	chapter			
+bon-alis-c7	8	latin_body	p150-4	scripture	body-ordinal	Ecclesiastici vigesimo tertio	Eccli 23:25	B	verse			
+bon-alis-c7	8	latin_body	p150-5	scripture	body-ordinal	Paralipomenon vigesimo	2Par 20:12	B	verse			
+bon-alis-c7	8	latin_body		scripture	body-ordinal	Isaiae quinquagesimo secundo	Isai 52	C	chapter			
+bon-alis-c7	8	apparatus:p147-7	p147-7	scripture	apparatus-explicit	Ioan. 14, 26	Ioan 14:26	A	verse			
+bon-alis-c7	8	apparatus:p147-7	p147-7	scripture	apparatus-explicit	Eccli. 24, 29	Eccli 24:29	A	verse			
+bon-alis-c7	8	apparatus:p147-7	p147-7	scripture	apparatus-explicit	Phil. 2, 13	Phil 2:13	A	verse			
+bon-alis-c7	8	apparatus:p147-8	p147-8	scripture	apparatus-explicit	Psalm. 118, 163	Ps 118:163	A	verse			
+bon-alis-c7	8	apparatus:p147-8	p147-8	scripture	apparatus-explicit	Apoc. 10, 10	Apoc 10:10	A	verse			
+bon-alis-c7	8	apparatus:p147-8	p147-8	scripture	apparatus-explicit	Cant. 2, 4	Cant 2:4	A	verse			
+bon-alis-c7	8	apparatus:p147-8	p147-8	scripture	apparatus-explicit	Tob. 3, 17	Tob 3:17	A	verse			
+bon-alis-c7	8	apparatus:p148-1	p148-1	scripture	apparatus-explicit	Rom. 8, 16	Rom 8:16	A	verse			
+bon-alis-c7	8	apparatus:p148-1	p148-1	scripture	anaphor->apparatus-explicit	ibid. 5, 5	Rom 5:5	A	verse	yes	Rom. 8, 16	
+bon-alis-c7	8	apparatus:p148-1	p148-1	scripture	apparatus-explicit	Exod. 33, 11	Exod 33:11	A	verse			
+bon-alis-c7	8	apparatus:p148-2	p148-2	scripture	apparatus-explicit	Ps. 19, 4	Ps 19:4	A	verse			
+bon-alis-c7	8	apparatus:p148-2	p148-2	scripture	apparatus-explicit	Eccli. 38, 11	Eccli 38:11	A	verse			
+bon-alis-c7	8	apparatus:p148-2	p148-2	scripture	apparatus-explicit	Sap. 7, 22	Sap 7:22	A	verse			
+bon-alis-c7	8	apparatus:p148-4	p148-4	scripture	apparatus-explicit	Psalm. 26, 1	Ps 26:1	A	verse			
+bon-alis-c7	8	apparatus:p148-4	p148-4	scripture	apparatus-explicit	Rom. 8, 35	Rom 8:35	A	verse			
+bon-alis-c7	8	apparatus:p148-4	p148-4	scripture	apparatus-explicit	Sap. 8, 16	Sap 8:16	A	verse			
+bon-alis-c7	8	apparatus:p148-4	p148-4	scripture	apparatus-explicit	Iob 34, 14	Iob 34:14	A	verse			
+bon-alis-c7	8	apparatus:p148-5	p148-5	scripture	apparatus-explicit	Phil. 1, 23	Phil 1:23	A	verse			
+bon-alis-c7	8	apparatus:p148-5	p148-5	scripture	apparatus-explicit	Luc. 7, 47	Luc 7:47	A	verse			
+bon-alis-c7	8	apparatus:p148-5	p148-5	scripture	apparatus-explicit	Sap. 8, 5	Sap 8:5	A	verse			
+bon-alis-c7	8	apparatus:p148-6	p148-6	scripture	apparatus-explicit	II. Cor. 2, 15	2Cor 2:15	A	verse			
+bon-alis-c7	8	apparatus:p148-6	p148-6	scripture	apparatus-explicit	Tob. 6, 8	Tob 6:8	A	verse			
+bon-alis-c7	8	apparatus:p148-7	p148-7	scripture	apparatus-explicit	Psalm. 67, 26	Ps 67:26	A	verse			
+bon-alis-c7	8	apparatus:p148-7	p148-7	scripture	apparatus-explicit	Tob. 12, 12	Tob 12:12	A	verse			
+bon-alis-c7	8	apparatus:p148-8	p148-8	scripture	apparatus-explicit	Psalm. 126, 1	Ps 126:1	A	verse			
+bon-alis-c7	8	apparatus:p148-8	p148-8	scripture	apparatus-explicit	Deut. 5, 5	Deut 5:5	A	verse			
+bon-alis-c7	8	apparatus:p148-11	p148-11	scripture	apparatus-explicit	Eccli. 39, 41	Eccli 39:41	A	verse			
+bon-alis-c7	8	apparatus:p148-12	p148-12	scripture	apparatus-explicit	Psalm. 83, 5	Ps 83:5	A	verse			
+bon-alis-c7	8	apparatus:p148-12	p148-12	scripture	apparatus-explicit	Matth. 28, 20	Matth 28:20	A	verse			
+bon-alis-c7	8	apparatus:p149-3	p149-3	scripture	apparatus-explicit	Isai. 63, 7	Isai 63:7	A	verse			
+bon-alis-c7	8	apparatus:p149-4	p149-4	scripture	apparatus-explicit	Ps. 33, 2	Ps 33:2	A	verse			
+bon-alis-c7	8	apparatus:p149-8	p149-8	scripture	apparatus-explicit	Matth. 6 	Matth 6	C	chapter			
+bon-alis-c7	8	apparatus:p149-9	p149-9	scripture	apparatus-explicit	Psalm. 76, 7	Ps 76:7	A	verse			
+bon-alis-c7	8	apparatus:p149-9	p149-9	scripture	apparatus-explicit	I. Cor. 6, 17	1Cor 6:17	A	verse			
+bon-alis-c7	8	apparatus:p149-9	p149-9	scripture	apparatus-explicit	Rom. 8, 26	Rom 8:26	A	verse			
+bon-alis-c7	8	apparatus:p149-10	p149-10	scripture	apparatus-explicit	Exod. 33, 9-11	Exod 33:9-11	A	verse			
+bon-alis-c7	8	apparatus:p149-10	p149-10	scripture	apparatus-explicit	Lev. 9, 23	Lev 9:23	A	verse			
+bon-alis-c7	8	apparatus:p149-10	p149-10	scripture	apparatus-explicit	Num. 7, 89	Num 7:89	A	verse			
+bon-alis-c7	8	apparatus:p149-10	p149-10	scripture	apparatus-explicit	Luc. 6, 12	Luc 6:12	A	verse			
+bon-alis-c7	8	apparatus:p150-1	p150-1	scripture	apparatus-explicit	Psalm. 15, 8	Ps 15:8	A	verse			
+bon-alis-c7	8	apparatus:p150-1	p150-1	scripture	apparatus-explicit	III. Reg. 17, 1	3Reg 17:1	A	verse			
+bon-alis-c7	8	apparatus:p150-1	p150-1	scripture	apparatus-explicit	IV. Reg. 3, 14	4Reg 3:14	A	verse			
+bon-alis-c7	8	apparatus:p150-3	p150-3	scripture	apparatus-explicit	Luc. 12, 40	Luc 12:40	A	verse			
+bon-alis-c7	8	apparatus:p150-5	p150-5	scripture	apparatus-explicit	Ps. 122, 2	Ps 122:2	A	verse			
+bon-alis-c7	8	apparatus:p150-6	p150-6	scripture	apparatus-explicit	Isai. 6, 1	Isai 6:1	A	verse			
+bon-alis-c7	8	apparatus:p150-7	p150-7	scripture	apparatus-explicit	Psalm. 118, 112	Ps 118:112	A	verse			
+bon-alis-c7	8	apparatus:p150-7	p150-7	scripture	apparatus-explicit	Isai. 52, 1	Isai 52:1	A	verse			
+bon-alis-c7	8	apparatus:p150-7	p150-7	scripture	apparatus-explicit	Col. 3, 1	Col 3:1	A	verse			
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			

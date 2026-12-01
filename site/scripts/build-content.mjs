@@ -1879,6 +1879,12 @@ const WORKS = {
       // unanchored; to Cap. VI para 20 at ~0.50 of p. 147's right column, above
       // `Capitulum VII.`
       3: "Capitula V–VI: De quarta praelatorum ala, quae est exemplaritas vitae; De quinta ala praelatorum, quae est circumspecta discretio",
+      // Read in place at bon-alis-c7: `Capitulum VII.` *De sexta ala
+      // praelatorum, quae est devotio ad Deum.* (full measure, ~0.53 of p. 147,
+      // below Cap. VI para 20), unanchored; to Cap. VII para 15's *... quod nobis
+      // praestare dignetur Iesus Christus. Amen.* at ~0.14 of p. 151, above
+      // `ADDITAMENTUM¹.` (running head ADDITAMENTUM over the tail).
+      4: "Capitulum VII: De sexta ala praelatorum, quae est devotio ad Deum",
     },
   },};
 
