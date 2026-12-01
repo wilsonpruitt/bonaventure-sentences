@@ -215,6 +215,7 @@ const VOL8_WORKS = [
   { slug: "perfectione-vitae-sorores", title: "De perfectione vitae ad Sorores", first: 107, last: 127, complete: true, classis: CLASSIS_I },
   { slug: "regimine-animae", title: "De regimine animae", first: 128, last: 130, complete: true, classis: CLASSIS_I },
   { slug: "sex-alis-seraphim", title: "De sex alis Seraphim", first: 131, last: 151, complete: true, classis: CLASSIS_I },
+  { slug: "officium-passione", title: "Officium de passione Domini", first: 152, last: 158, complete: true, classis: CLASSIS_I },
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };
