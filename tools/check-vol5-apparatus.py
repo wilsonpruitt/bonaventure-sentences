@@ -7444,7 +7444,12 @@ KNOWN_TOTALS_VOL8 = {
     213: 17, # vit-add4-n108-120; Caput XXXI paras 111-114; L block nn.1-9 / R nn.10-17; no runover. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
     214: 14, # vit-add4-n108-120; Caput XXXI paras 114-115, Caput XXXII (n.10 on its subtitle) para 116; L block nn.1-7 / R nn.8-14; no runover. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
     215: 13, # vit-add4-n108-120; Caput XXXII paras 117-119; L block nn.1-5 + n.6 head / R n.6 tail + nn.7-13; n.6 runs over the gutter. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
-    216: 11, # BOUNDARY LEAF Add. IV / Add. V: nn.1-6 are vit-add4-n108-120's (paras 119-120, both columns to ~0.43); nn.7-11 vit-add5's (n.7 on the full-measure ADDITAMENTUM V heading, n.8 on Caput XLII's subtitle, nn.9-11 paras 134-135), PENDING until that chunk lands. L block nn.1-5 / R nn.6-11. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
+    216: 11, # BOUNDARY LEAF Add. IV / Add. V: nn.1-6 are vit-add4-n108-120's (paras 119-120, both columns to ~0.43); nn.7-11 vit-add5's (n.7 on the full-measure ADDITAMENTUM V heading, n.8 on Caput XLII's subtitle, nn.9-11 paras 134-135). L block nn.1-5 / R nn.6-11; no runover. Plate-counted at bon-vit-add4-n108-120, confirmed at bon-vit-add5 (2026-12-01).
+    217: 13, # vit-add5; Caput XLII paras 135-137 (the Lucan Pharsalia IV 373-381 block); L block nn.1-7 / R nn.7 tail + 8-13; n.7 runs over the gutter. Plate-counted at bon-vit-add5 (2026-12-01).
+    218: 14, # vit-add5; Caput XLII paras 138-140, Caput XLIII (n.13 on its subtitle) para 141; L block nn.1-6 / R nn.7-14; no runover. Plate-counted at bon-vit-add5 (2026-12-01).
+    219: 15, # vit-add5; Caput XLIII paras 141-144; L block nn.1-8 / R nn.9-15; no runover. Plate-counted at bon-vit-add5 (2026-12-01).
+    220: 14, # vit-add5; Caput XLIII paras 144-147; L block nn.1-6 / R nn.7-14; no runover. Plate-counted at bon-vit-add5 (2026-12-01).
+    221: 17, # BOUNDARY LEAF Add. V / Add. VI: nn.1-14 are vit-add5's (para 148, Caput XLIV with n.9 on its subtitle, para 149 to ~0.52 of the right column); nn.15-17 vit-add6-n153-159's (n.15 on the full-measure ADDITAMENTUM VI heading, nn.16-17 para 153), PENDING until that chunk lands. L block nn.1-9 / R nn.10-17; no runover. Plate-counted at bon-vit-add5 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

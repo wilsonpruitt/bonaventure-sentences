@@ -2073,6 +2073,17 @@ const WORKS = {
       // column above the full-measure `ADDITAMENTUM V⁷` heading (p. 216 splits
       // 6 / 5 by anchor). Attribution interpolatio (ruling 292).
       12: "Additamentum IV: Capita XXXI–XXXII (¶¶ 108–120)",
+      // Read in place at bon-vit-add5: opens mid-leaf at ~0.46 of p. 216 on the
+      // full-measure `ADDITAMENTUM V⁷` heading (p. 216 splits 6 / 5 by anchor),
+      // then `Caput XLII.` (*De croco abstinentiae vitis nostrae⁸*), `Caput
+      // XLIII.` (*De odore florum vitis¹³*, p. 218 right), `Caput XLIV.` (*Quod
+      // flores inveniendi sunt in vite nostra⁹*, p. 221 right), Bonelli paras
+      // 134-149, each Caput unanchored. Ends at ~0.52 of p. 221's right column
+      // on *capite inclinato¹⁴* (paras 150-152 = body Cap. XXIV paras 1-4, not
+      // reprinted, p. 221 n. 14), above the full-measure `ADDITAMENTUM VI¹⁵`
+      // heading (p. 221 splits 14 / 3 by anchor). Attribution interpolatio
+      // (ruling 292).
+      13: "Additamentum V: Capita XLII–XLIV (¶¶ 134–149)",
     },
   },
 };
@@ -2165,9 +2176,9 @@ function buildWorkChunkTitle(meta) {
     // the six Additamenta, so each division names its own span; one line per
     // division as its chunk lands (7 = bon-vit-add1-3, 8 = bon-vit-add4-n50-63,
     // 9 = bon-vit-add4-n64-79, 10 = bon-vit-add4-n80-92,
-    // 11 = bon-vit-add4-n93-107, 12 = bon-vit-add4-n108-120).
+    // 11 = bon-vit-add4-n93-107, 12 = bon-vit-add4-n108-120, 13 = bon-vit-add5).
     if (meta.workSlug === "vitis-mystica") {
-      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)" };
+      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)", 13: "Add. V" };
       if (VIT_ADD[meta.division]) return VIT_ADD[meta.division];
     }
     if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";
