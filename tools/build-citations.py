@@ -743,8 +743,19 @@ def scan_relative(text, cfg):
                     if d["rel"].lower().startswith("ibid") else None)
             if not prev:
                 # Nothing to inherit — genuinely unresolvable, and recorded as such.
+                # Vol VIII ruling 344 (the Opusc. X Gate B, the own-source barrier): in Vol VIII a
+                # bare `loc. cit.` / `ibid.` directly preceded by an author siglum with comma
+                # (`August., loc. cit.`, `Richard. a S. Vict., loc. cit.`) or by `Hoc`, or directly
+                # followed by `c. N` / `n. N` (a work's chapter or number, never a verse), names
+                # its OWN non-scripture source: it stays `unresolvable` and the walk never binds it
+                # to the previous note's verse. Work-word anaphors (`ibid. II. homil. 25`,
+                # `Cfr. ibid. enarrat. 2`) are not caught: J-37.
+                own = (cfg.get("_citing_volume") == 8 and bool(
+                    re.search(r"(?:\b[A-Z][a-z]+\.,|\bHoc)\s*$", text[max(0, m.start() - 14): m.start()])
+                    or re.match(r"\.?\s*(?:c|n)\.\s*\d", text[m.end(): m.end() + 10])))
                 yield {"cls": "crossref", "sub": "relative-bare", "dist": None,
-                       "raw": m.group(0).strip(), "pos": m.start(), "rel": d["rel"]}
+                       "raw": m.group(0).strip(), "pos": m.start(), "rel": d["rel"],
+                       "own_source": own}
                 continue
             # `ibid.` inherits the GOVERNANCE of the locus it inherits from, not just
             # its coordinates: `Richard. a Med. … II. Sent. d. 23 …; ibid. d. 24. a. 3.
@@ -1433,6 +1444,9 @@ PRINTED_SLIPS = [
      "ruling 319 — p. 163 n. 5 prints `Col. 3, 7`"),
     ("bon-vit-c3-4", "apparatus:p166-5", "p166-5", "Matth 27:25", "Matth 27:26",
      "ruling 319 — p. 166 n. 5 prints `Matth. 27, 25`"),
+    # Vol VIII ruling 343 (the Opusc. X Gate B).
+    ("bon-vit-add6-n160-177", "apparatus:p228-15", "p228-15", "2Cor 1:27", "2Cor 11:27",
+     "ruling 343 — p. 228 n. 15 prints `II. Cor. 1, 27`"),
 ]
 
 
@@ -1516,6 +1530,10 @@ D1_SITES = [
     # `Vers. 12. Loci duo, qui sequuntur, sunt ibid. c. 12, 36. et 1, 12.` — the body's
     # `Ioannis octavo`[^p568-5], so John 12:36 (the D7 run had moved it to bon-hex-c9).
     ("bon-serm-s4", "apparatus:p568-5", "ibid.", "retarget", "Ioan 12:36"),
+    # Vol VIII ruling 345 (the Opusc. X Gate B): p. 190 n. 8 `Nescio vos; cfr. 25, 12: …; ibid.
+    # v. 41` — the bare `25, 12` makes no record, so the coordinate ibid. took `Matth. 7, 23`
+    # (Matt. 7 has 29 verses). The bare continuation is J-37's test case.
+    ("bon-vit-add1-3", "apparatus:p190-8", "ibid. v. 41", "retarget", "Matth 25:41"),
 ]
 
 
@@ -1828,6 +1846,9 @@ def resolve_anaphora(chunk_rows, sections=None, cfg=None, qa=None):
     for i, r in enumerate(chunk_rows):
         if r["subclass"] != "relative-bare":
             continue
+        if r.get("_own"):  # ruling 344: names its own source
+            unresolved += 1
+            continue
         if r.get("_coords"):
             if sections is None or not resolve_coord_ibid(i, r, chunk_rows, sections, cfg, qa):
                 unresolved += 1
@@ -1911,6 +1932,8 @@ def resolve_anaphora_across_chunks(chunks, per_chunk, cfg=None, qa=None):
                            if not lab.startswith("tr-")), None)
         for r in per_chunk.get(c.cid, []):
             if r["subclass"] != "relative-bare" or r["ibid_resolved"]:
+                continue
+            if r.get("_own"):  # ruling 344: names its own source
                 continue
             if not r["section"].startswith("apparatus:"):
                 continue
@@ -2068,6 +2091,7 @@ def extract(chunks, cfg, by_locus, by_dist, by_page, by_id):
                         "_end": rec["pos"] + len(rec["raw"]),
                         "_coords": rec.get("ibid_coords"),
                         "_d5": rec.get("_d5", False),
+                        "_own": rec.get("own_source", False),
                     })
 
         for cid_, sec_, raw_, lchap, lverse, _why in LUCAM_SITES:
