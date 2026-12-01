@@ -605,3 +605,27 @@ The docket of `manual-review/vol8-officium-passione-workclose-gate.md` § THE DO
 284. **One code commit:** `VOL8_WORKS` gains `officium-passione` pp. 152–158, `complete: true`, Classis I (the ruling-184 / 215 / 253 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
 285. **Plate deletion approved:** `raw/vision/vol8/p-153.png` … `p-158.png` (6 files); p. 152, p. 159, pp. 68, 88, 99, 107, 128, 131, the reference set and `plate-lignum-vitae.png` kept (25 files).
 286. Opusc. IX closes on the record once 275, 276, 282, 284 and 285 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. X *Vitis mystica* (pp. 159–229) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 287–305 — *Vitis mystica* (Opusc. X) (Wilson, 2026-12-01: "Opus go whenever it finishes", given before the scouting reported)
+
+The decisions of `manual-review/vitis-mystica-pilot-scouting.md` § Decisions (commit `51d8f69`), each **as its ⭐ recommendation** (ruling = 286 + decision number; decision 20 is a reminder, not a ruling). Wilson's go also covers running Gate A straight after the body build (the stop comes at Gate A's docket, where Go 2 is asked).
+
+287. **Go 1 approved:** build the body (6 chunks), run Gate A straight after, apply its rulings, ≈ 2.7M tokens (range 2.4–3.1M), one Opus agent per chunk, sequential.
+288. **Go 2 asked separately at Gate A's docket** (Additamenta: 9 chunks + work-close Gate B + apply, ≈ 3.95M, range 3.4–4.6M). Nothing past the body and Gate A is approved.
+289. Body manifest, six thematic groups: `bon-vit-c1-2` pp. 159–161 (with the Prologus) · `bon-vit-c3-4` 162–168 · `bon-vit-c5-6` 168–172 · `bon-vit-c7-13` 172–179 · `bon-vit-c14-17` 179–183 · `bon-vit-c18-24` 183–189.
+290. Additamenta manifest, nine chunks: `add1-3` · Add. IV in five (split at Caput XIX / XXIV / XXVIII / XXXI) · `add5` · Add. VI in two (split at Caput XLVI), ids as the scouting sheet tables them.
+291. Two gates: Gate A (body) and Gate B (Additamenta; the work close).
+292. Additamenta label: reuse `interpolatio`, its status line made witness-neutral ("a later interpolation into the text, removed by the editors from the genuine work"; witnesses in each chunk's Notes); Opusc. IV's line is re-worded with it.
+293. The Additamenta are in scope and translated in full (§ 10 d *quia utilia continent*; ruling 4's presumption).
+294. Slug `vitis-mystica`, prefix `bon-vit-`, book id 31, English title "The Mystical Vine, or Treatise on the Passion of the Lord", initial E, `countLabel` "a prologue, 24 capitula and 6 additamenta".
+295. The body takes no attribution label (the genuine short form, § 10 a, c).
+296. The Prologus folded into `bon-vit-c1-2`, unnumbered.
+297. Headings: `Capitulum N.` → "Chapter N.", subtitles translated, one `tr-headings` note on "Chapter I." (the inscriptions vary and are omitted in some codices: p. 160 n. 6, p. 172 n. 7, p. 187 n. 9); Additamenta `Caput N.` → "Chapter N." with a `tr-` note that these are the longer recension's numbers and collide with the body's XVI–XXIV.
+298. Note-borne interpolations rendered in full, Latin and English, unlabelled, named in each chunk's Notes.
+299. ¶ numbers as printed in both systems (body restarts per chapter; Additamenta keep Bonelli's running numbers); `paragraphs:` on the single-run Additamenta chunks only.
+300. The new register rows as tabled in the scouting sheet, provisional until the gates.
+301. *excessus* ¶ 120 → "excess" (the measure sense; the writer's own digression).
+302. Cap. IX ¶ 1 *Dulce verbum et suave* → "a sweet word and a suave" (ruling 58); Ecclus. 24 at ¶ 148 Douay.
+303. Ps. 103:2 *amictus lumine* Douay "light"; Add. IV ¶ 118 *in cuius lumine videbitur lumen* → "lumen" (ruling 86's test).
+304. Corrigenda rows for pp. 185 and 223 applied at build and recorded in Notes.
+305. J-list (queued, nothing built now): **J-33** resolver rows for the *Vitis* in Quaracchi numbering (body *c. N. n. M* → the group chunk, J-18's fifth customer; Additamenta *n. M* by Bonelli range); **J-34 (watch)** tomes III / IV / VII cite the long recension "inter opera Bernardi" (*c. 2 n. 4* → p. 161 n. 9; *c. 36-41* → Capp. XVIII–XXIII; *c. 43 n. 148* → `add5`; *c. 46 n. 163* → `add6-n160-177`): bind by Bonelli *n.* where it falls in an Additamentum, never to `bernard`; **J-35** the twelve intra-work `pag. N nota M` pointers as J-17 test cases.
