@@ -846,6 +846,13 @@ def scan_page(text, cfg):
                                                     splitter=CHAIN_SPLIT_RE))
             if lb:
                 tom = ROMAN.get(lb[-1])
+        if tom is None and not d["rel"] and not d["ibid"] and re.search(
+                r"\bp\.\s*[IVX]+\.,?\s*$", text[max(0, m.start() - 12): m.start()]):
+            # `Mone, Hymni latini …, p. I. pag. 172` — the page of an outside book's part,
+            # not a page of the citing volume; it makes no record (Vol VIII ruling 322,
+            # the Vitis mystica Gate A: before it, `bon-pvs-c5-6` p. 123 n. 6 bound
+            # falsely to `bon-vit-c5-6+bon-vit-c7-13`). One site in the corpus.
+            continue
         if tom is None and not d["rel"] and not d["ibid"]:
             # T9 (ruling 37): `Cfr. Breviloq. Prolog. § 2, ubi (pag. 203, in nota 8.) …` —
             # a bare page in a parenthesis right after a named Vol V work is that work's
@@ -1420,6 +1427,12 @@ PRINTED_SLIPS = [
     # Vol VIII ruling 245 (the Opusc. VIII De sex alis Seraphim work-close gate).
     ("bon-alis-c1-2", "latin_body", "p131-3", "1Tim 3:13", "1Tim 3:14",
      "ruling 245 — body `ad Timotheum tertio` + n. 3 `Vers. 13. 14.`"),
+    # Vol VIII ruling 319 (the Opusc. X Vitis mystica Gate A). p. 167 n. 3 `Psalm. 18, 6`
+    # (→ Ps 44:3) waits for J-36: its note carries two `Ps 18:6` records.
+    ("bon-vit-c3-4", "apparatus:p163-5", "p163-5", "Col 3:7", "Col 3:3",
+     "ruling 319 — p. 163 n. 5 prints `Col. 3, 7`"),
+    ("bon-vit-c3-4", "apparatus:p166-5", "p166-5", "Matth 27:25", "Matth 27:26",
+     "ruling 319 — p. 166 n. 5 prints `Matth. 27, 25`"),
 ]
 
 
