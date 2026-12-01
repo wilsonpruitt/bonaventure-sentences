@@ -1417,6 +1417,9 @@ PRINTED_SLIPS = [
     # Vol VIII ruling 123 (the Opusc. IV De quinque festivitatibus work-close gate).
     ("bon-fest-add2", "apparatus:p97-4", "p97-4", "Marc 66:22", "Marc 6:22",
      "ruling 123 — p. 97 n. 4 prints `Marc. 66, 22`"),
+    # Vol VIII ruling 245 (the Opusc. VIII De sex alis Seraphim work-close gate).
+    ("bon-alis-c1-2", "latin_body", "p131-3", "1Tim 3:13", "1Tim 3:14",
+     "ruling 245 — body `ad Timotheum tertio` + n. 3 `Vers. 13. 14.`"),
 ]
 
 
