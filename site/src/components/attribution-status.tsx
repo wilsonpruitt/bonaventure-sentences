@@ -35,7 +35,7 @@ const CHUNK_STATUS: Record<ChunkAttribution, { line: string; tag: string }> = {
   // witness-neutral by ruling 292 (Vitis mystica's Additamenta, the long
   // recension's insertions): the witnesses go in each chunk's Notes.
   interpolatio: {
-    line: "An additamentum: the Quaracchi editors print this after the work as a later interpolation into the text, removed by the editors from the genuine work.",
+    line: "An additamentum, printed after the work in the Quaracchi edition: a later interpolation into the text, removed by the editors from the genuine work.",
     tag: "later interpolation",
   },
   // Vol VIII ruling 222 (De sex alis Seraphim's Additamentum; p. 151 n. 1,
@@ -74,7 +74,7 @@ export function chunkAttributionDescription(book: Book, question: Question): str
   if (question.attribution === "adauctum")
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: the genuine verses as reworked and expanded by later hands.`;
   if (question.attribution === "interpolatio")
-    return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: a later interpolation into the text, removed by the editors from the genuine work.`;
+    return `Printed after ${book.titleLa} in the Quaracchi edition as an additamentum: a later interpolation into the text, removed by the editors from the genuine work.`;
   if (question.attribution === "tabula")
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: a table of the work’s principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
   return null;
