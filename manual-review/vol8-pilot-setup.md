@@ -564,3 +564,22 @@ The docket of `manual-review/vol8-sex-alis-workclose-gate.md` § THE DOCKET, eac
 253. **One code commit:** `VOL8_WORKS` gains `sex-alis-seraphim` pp. 131–151, `complete: true`, Classis I (the ruling-184 / 215 form); full site build verified in `site/out/` (`/tome/8`, `/progress`).
 254. **Plate deletion approved:** `raw/vision/vol8/p-132.png` … `p-151.png` (20 files); p. 131, p. 152, pp. 68, 88, 99, 107, 128, the reference set and `plate-lignum-vitae.png` kept (24 files).
 255. Opusc. VIII closes on the record once 240, 243, 245, 246, 247, 253 and 254 are applied. No deploy (ruling 11's next boundary is after Opusc. X). Opusc. IX *Officium de Passione Domini* (p. 152 on) needs its own mini-pilot and its own "which model, and go?".
+
+## Vol VIII rulings 256–269 — *Officium de passione Domini* (Opusc. IX) (Wilson, 2026-11-30: "Opus go")
+
+The decisions of `manual-review/officium-passione-pilot-scouting.md` § Decisions, each **as its ⭐ recommendation** (ruling = 255 + decision number; decision 15 is a reminder, not a ruling). Wilson's go also covers running the work-close gate straight after the build (the stop comes at the gate's docket).
+
+256. **Burn approved:** build the *Officium de passione Domini* (1 chunk + work-close gate + applying its rulings, ≈ 0.78M tokens, range 0.64–0.94M), one Opus agent per step, sequential. Nothing past Opusc. IX is approved.
+257. ONE chunk `bon-offpass` (not `bon-off`: kept clear for Opusc. XIX *Epistolae officiales*), pp. 152–158, `type: opusculum`, division 1, no `paragraphs:` (no ¶ numbers printed).
+258. English title "Office of the Passion of the Lord", slug `officium-passione`, book id 30, `countLabel` "8 hours", unit "hour", new genre "Liturgical office".
+259. No attribution label (genuine, *satis certum*, Prolegomena § 9 a: the St Louis testimony); one `## Notes` line that the printed text is the editors' choice among divergent codices, mostly A B D (§ 9 b, p. 152 n. 1).
+260. Headings: the eight hours (Prime included) as `###` "At Matins. / At Lauds. / At Prime. / At Terce. / At Sext. / At None. / At Vespers. / At Compline.", `#### At the Nocturn.` under Matins; *Hymnus.* / *Capitulum.* / *Lectio N.* / *Oratio.* as `####` display lines ("Hymn." / "Chapter." / "First Lesson." / "Prayer."); *Antiph.*, *Psalm*, *Invitatory.*, *Absolution.*, *Blessing.* as run-in italic labels, *Antiph.* kept as printed (ruling 8).
+261. Verse: each strophe a `>` block with hard breaks (the `bon-lv-add` form, a blank line between strophes); the English line-for-line and literal, without metre or rhyme; the doxology transcribed at all eight sites.
+262. ℣ (U+2123) and ℟ (U+211F) kept as symbols in both languages; the printed `*` kept and escaped `\*`.
+263. Cues split: (a) psalm and canticle incipits keep the printed Latin, italic and untranslated, numbered as printed (ruling 141); (b) antiphon cues, responsory repetenda and the Invitatory refrain in English, the cue being the opening words of the full English text printed nearby.
+264. Fixed formulas in English ("Glory be to the Father, etc.", "Our Father.", "Thanks be to God.", "Who livest and reignest, etc.", "Bid, sir, a blessing." / "Blessing.", "But thou." + a Notes line); *Kyrie eleison, Christe eleison*, *Alleluia*, *Amen* kept.
+265. *Capitulum.* (the hour's short reading) → "Chapter.", with one `tr-capitulum` note saying it is a liturgical reading and not a division.
+266. Vespers hymn *Consors paterni luminis* → "Sharer in the Father's lumen" (rulings 86 / 142 / 197), one `tr-lumen` note on `bon-praep`'s model.
+267. *versus / versiculus* by sense: "verse" for a hymn line, "versicle" for the liturgical ℣ (ruling 87's row scoped to the strophe sense).
+268. The new register rows as tabled in the scouting sheet, provisional until the work-close gate.
+269. J-list: no resolver row (no inbound citation exists); p. 155 nn. 1, 2, 6 recorded as J-17 test cases and the five Breviary / Missal pointers as J-14 test cases in the queued tool job; nothing built now.
