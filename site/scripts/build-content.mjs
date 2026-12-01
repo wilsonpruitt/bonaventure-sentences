@@ -2064,6 +2064,15 @@ const WORKS = {
       // `Caput XXXI.` (p. 211 splits 6 / 11 by anchor). Attribution
       // interpolatio (ruling 292).
       11: "Additamentum IV: Capita XXVIII–XXX (¶¶ 93–107)",
+      // Read in place at bon-vit-add4-n108-120: opens mid-column at ~0.53 of
+      // p. 211's left column with `Caput XXXI.` (*De tribus commodis futurae
+      // vitae, quae obtinebunt virgines⁷*), then `Caput XXXII.` (*De sex
+      // flosculis flavis in medio lilii, id est de dilectione proximi et sex
+      // operibus misericordiae¹⁰*, p. 214 right), Bonelli paras 108-120 (para 120
+      // the Epilogus), each Caput unanchored. Ends at ~0.43 of p. 216's right
+      // column above the full-measure `ADDITAMENTUM V⁷` heading (p. 216 splits
+      // 6 / 5 by anchor). Attribution interpolatio (ruling 292).
+      12: "Additamentum IV: Capita XXXI–XXXII (¶¶ 108–120)",
     },
   },
 };
@@ -2156,9 +2165,9 @@ function buildWorkChunkTitle(meta) {
     // the six Additamenta, so each division names its own span; one line per
     // division as its chunk lands (7 = bon-vit-add1-3, 8 = bon-vit-add4-n50-63,
     // 9 = bon-vit-add4-n64-79, 10 = bon-vit-add4-n80-92,
-    // 11 = bon-vit-add4-n93-107).
+    // 11 = bon-vit-add4-n93-107, 12 = bon-vit-add4-n108-120).
     if (meta.workSlug === "vitis-mystica") {
-      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)" };
+      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)" };
       if (VIT_ADD[meta.division]) return VIT_ADD[meta.division];
     }
     if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";

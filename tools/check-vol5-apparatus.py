@@ -7439,7 +7439,12 @@ KNOWN_TOTALS_VOL8 = {
     208: 18, # vit-add4-n93-107; Caput XXIX paras 98-101; L block nn.1-9 / R nn.10-18; no runover. Plate-counted at bon-vit-add4-n93-107 (2026-12-01).
     209: 19, # vit-add4-n93-107; Caput XXIX paras 101-103, Caput XXX (n.14 inside its subtitle, on nostri) paras 104-105; L block nn.1-10 / R nn.11-19; no runover. nn.16 and 19 print as "10" (worn 6/9); fixed by sequence and by the note. Plate-counted at bon-vit-add4-n93-107 (2026-12-01).
     210: 18, # vit-add4-n93-107; Caput XXX paras 105-107; L block nn.1-10 / R nn.11-18; no runover. Plate-counted at bon-vit-add4-n93-107 (2026-12-01).
-    211: 17, # BOUNDARY LEAF Caput XXX/XXXI (Add. IV d/e): nn.1-6 are vit-add4-n93-107's (para 107, left column to ~0.52); nn.7-17 vit-add4-n108-120's (n.7 on Caput XXXI's subtitle, nn.8-17 para 108), PENDING until that chunk lands. L block nn.1-10 / R nn.11-17. Plate-counted at bon-vit-add4-n93-107 (2026-12-01).
+    211: 17, # BOUNDARY LEAF Caput XXX/XXXI (Add. IV d/e): nn.1-6 are vit-add4-n93-107's (para 107, left column to ~0.52); nn.7-17 vit-add4-n108-120's (n.7 on Caput XXXI's subtitle, nn.8-17 para 108). L block nn.1-10 / R nn.11-17; no runover. Plate-counted at bon-vit-add4-n93-107, confirmed at bon-vit-add4-n108-120 (2026-12-01).
+    212: 14, # vit-add4-n108-120; Caput XXXI paras 108-111; L block nn.1-7 / R nn.8-14; no runover. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
+    213: 17, # vit-add4-n108-120; Caput XXXI paras 111-114; L block nn.1-9 / R nn.10-17; no runover. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
+    214: 14, # vit-add4-n108-120; Caput XXXI paras 114-115, Caput XXXII (n.10 on its subtitle) para 116; L block nn.1-7 / R nn.8-14; no runover. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
+    215: 13, # vit-add4-n108-120; Caput XXXII paras 117-119; L block nn.1-5 + n.6 head / R n.6 tail + nn.7-13; n.6 runs over the gutter. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
+    216: 11, # BOUNDARY LEAF Add. IV / Add. V: nn.1-6 are vit-add4-n108-120's (paras 119-120, both columns to ~0.43); nn.7-11 vit-add5's (n.7 on the full-measure ADDITAMENTUM V heading, n.8 on Caput XLII's subtitle, nn.9-11 paras 134-135), PENDING until that chunk lands. L block nn.1-5 / R nn.6-11. Plate-counted at bon-vit-add4-n108-120 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {
