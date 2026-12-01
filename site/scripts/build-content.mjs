@@ -2084,6 +2084,14 @@ const WORKS = {
       // heading (p. 221 splits 14 / 3 by anchor). Attribution interpolatio
       // (ruling 292).
       13: "Additamentum V: Capita XLII–XLIV (¶¶ 134–149)",
+      // Read in place at bon-vit-add6-n153-159: opens mid-leaf at ~0.58 of
+      // p. 221 on the full-measure `ADDITAMENTUM VI¹⁵` heading (p. 221 splits
+      // 14 / 3 by anchor), para 153 unheaded, then `Caput XLV.` (unanchored;
+      // *De odore florum vitis¹²*, p. 222 right) and paras 154-159. Ends at
+      // ~0.61 of p. 223's right column on *petamus et obtinebimus liberari.*,
+      // above the centred `Caput XLVI.` (subtitle n. 17; p. 223 splits 16 / 1
+      // by anchor). Attribution interpolatio (ruling 292).
+      14: "Additamentum VI: ¶ 153 and Caput XLV (¶¶ 153–159)",
     },
   },
 };
@@ -2178,7 +2186,7 @@ function buildWorkChunkTitle(meta) {
     // 9 = bon-vit-add4-n64-79, 10 = bon-vit-add4-n80-92,
     // 11 = bon-vit-add4-n93-107, 12 = bon-vit-add4-n108-120, 13 = bon-vit-add5).
     if (meta.workSlug === "vitis-mystica") {
-      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)", 13: "Add. V" };
+      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)", 9: "Add. IV (¶¶ 64–79)", 10: "Add. IV (¶¶ 80–92)", 11: "Add. IV (¶¶ 93–107)", 12: "Add. IV (¶¶ 108–120)", 13: "Add. V", 14: "Add. VI (¶¶ 153–159)" };
       if (VIT_ADD[meta.division]) return VIT_ADD[meta.division];
     }
     if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";
