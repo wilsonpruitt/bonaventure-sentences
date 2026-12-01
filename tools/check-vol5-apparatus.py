@@ -7395,7 +7395,11 @@ KNOWN_TOTALS_VOL8 = {
     165: 10, # vit-c3-4; Cap. III/IV split 2/8 (n.3 on Cap. IV's subtitle); L nn.1-6 head / R n.6 tail + nn.7-10; n.6 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
     166: 12, # vit-c3-4; L nn.1-6 / R nn.7-12; no runover. Plate-counted at bon-vit-c3-4 (2026-12-01).
     167: 11, # vit-c3-4; L nn.1-7 head / R n.7 tail + nn.8-11; n.7 runs over the gutter. Plate-counted at bon-vit-c3-4 (2026-12-01).
-    168: 7,  # BOUNDARY LEAF Cap. IV/V: nn.1-4 are vit-c3-4's (Cap. IV para 5); n.5 on Cap. V's subtitle, nn.6-7 Cap. V para 1 -- a legitimate forwarded PENDING until bon-vit-c5-6 lands. L nn.1-3 head / R n.3 tail + nn.4-7; n.3 runs over the gutter; n.7 runs over the PAGE onto p.169's left register (c5-6's). Plate-counted at bon-vit-c3-4 (2026-12-01).
+    168: 7,  # BOUNDARY LEAF Cap. IV/V: nn.1-4 are vit-c3-4's (Cap. IV para 5); n.5 on Cap. V's subtitle, nn.6-7 Cap. V para 1 are vit-c5-6's (landed 2026-12-01). L nn.1-3 head / R n.3 tail + nn.4-7; n.3 runs over the gutter; n.7 runs over the PAGE onto p.169's left register (c5-6's). Plate-counted at bon-vit-c3-4, re-read at bon-vit-c5-6 (2026-12-01).
+    169: 10, # vit-c5-6; all Cap. V; L block opens with p.168 n.7's unnumbered tail (~25 lines), then nn.1-4 head / R n.4 tail + nn.5-10; n.4 runs over the gutter. Plate-counted at bon-vit-c5-6 (2026-12-01).
+    170: 14, # vit-c5-6; all Cap. V; L nn.1-8 head / R n.8 tail + nn.9-14; n.8 runs over the gutter. Plate-counted at bon-vit-c5-6 (2026-12-01).
+    171: 10, # vit-c5-6; Cap. V/VI split 7/3 (n.8 on Cap. VI's subtitle); L nn.1-5 head / R n.5 tail + nn.6-10; n.5 runs over the gutter. Plate-counted at bon-vit-c5-6 (2026-12-01).
+    172: 9,  # BOUNDARY LEAF Cap. VI/VII: nn.1-6 are vit-c5-6's (Cap. VI paras 2-3); n.7 on Cap. VII's subtitle, nn.8-9 Cap. VII paras 1-2 -- a legitimate forwarded PENDING until bon-vit-c7-13 lands. L nn.1-7 head / R n.7 tail + nn.8-9; n.7 runs over the gutter (c7-13's). Plate-counted at bon-vit-c5-6 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

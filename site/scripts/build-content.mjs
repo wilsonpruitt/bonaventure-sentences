@@ -1972,6 +1972,14 @@ const WORKS = {
       // lines not); to Cap. IV para 5 *... efficiamur⁴.* at ~0.20 of p. 168,
       // where Capitulum V begins (p. 168 split 4/3 by anchor).
       2: "Capitula III–IV: De circumfossione vitis; De ligatura vitis",
+      // Read in place at bon-vit-c5-6: `Capitulum V.` *De similitudine ipsius
+      // vitis et primo quoad eius corpus⁵.* stands full measure at ~0.24 of
+      // p. 168 and `Capitulum VI.` *De secunda similitudine sive de foliis
+      // vitis, et primo in generali⁸.* at ~0.36 of p. 171 (subtitles anchored,
+      // the `Capitulum` lines not); to Cap. VI para 3 *... a voluntaria Christi
+      // sponsa.* at ~0.30 of p. 172, where Capitulum VII begins (~0.33) (p. 172 split
+      // 6/3 by anchor).
+      3: "Capitula V–VI: De similitudine ipsius vitis et primo quoad eius corpus; De secunda similitudine sive de foliis vitis, et primo in generali",
     },
   },
 };
