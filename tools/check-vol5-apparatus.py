@@ -7429,7 +7429,12 @@ KNOWN_TOTALS_VOL8 = {
     198: 18, # vit-add4-n64-79; Caput XIX para 68 end, Caput XX (n.1 on its subtitle), XXI (n.4 on its subtitle) paras 69-72; L block nn.1-10 / R nn.11-18; no runover. Plate-counted at bon-vit-add4-n64-79 (2026-12-01).
     199: 17, # vit-add4-n64-79; Caput XXII (n.1 on its subtitle) paras 73-75, Caput XXIII (n.15 inside its subtitle, on corrodunt) para 76; L block nn.1-9 / R nn.10-17; no runover. Plate-counted at bon-vit-add4-n64-79 (2026-12-01).
     200: 20, # vit-add4-n64-79; Caput XXIII paras 76-79; L block nn.1-11 / R nn.12-20; no runover. Plate-counted at bon-vit-add4-n64-79 (2026-12-01).
-    201: 18, # BOUNDARY LEAF Caput XXIII/XXIV (Add. IV b/c): nn.1-6 are vit-add4-n64-79's (para 79, left column to ~0.50); nn.7-18 vit-add4-n80-92's (n.7 on Caput XXIV's subtitle, nn.8-18 paras 80-82), PENDING until that chunk lands. L block nn.1-9 + n.10 head / R n.10 tail + nn.11-18; n.10 (the next chunk's) runs over the gutter. Plate-counted at bon-vit-add4-n64-79 (2026-12-01).
+    201: 18, # BOUNDARY LEAF Caput XXIII/XXIV (Add. IV b/c): nn.1-6 are vit-add4-n64-79's (para 79, left column to ~0.50); nn.7-18 vit-add4-n80-92's (n.7 on Caput XXIV's subtitle, nn.8-14 paras 80-81, n.15 on Caput XXV's subtitle, nn.16-18 para 82). L block nn.1-9 + n.10 head / R n.10 tail + nn.11-18; n.10 runs over the gutter (vit-add4-n80-92's ledger line). Plate-counted at bon-vit-add4-n64-79, confirmed at bon-vit-add4-n80-92 (2026-12-01).
+    202: 19, # vit-add4-n80-92; Caput XXV paras 82-84; L block nn.1-11 + n.12 head / R n.12 tail + nn.13-19; n.12 runs over the gutter. Plate-counted at bon-vit-add4-n80-92 (2026-12-01).
+    203: 18, # vit-add4-n80-92; Caput XXV para 84 end, Caput XXVI (n.2 on its subtitle) paras 85-86; L block nn.1-11 / R nn.12-18; no runover. Plate-counted at bon-vit-add4-n80-92 (2026-12-01).
+    204: 13, # vit-add4-n80-92; Caput XXVI paras 86-87, Caput XXVII (n.9 on its subtitle) paras 88-89; L block nn.1-8 / R nn.9-13; no runover. Plate-counted at bon-vit-add4-n80-92 (2026-12-01).
+    205: 16, # vit-add4-n80-92; Caput XXVII paras 89-92; L block nn.1-8 + n.9 head / R n.9 tail + nn.10-16; n.9 runs over the gutter. Plate-counted at bon-vit-add4-n80-92 (2026-12-01).
+    206: 16, # BOUNDARY LEAF Caput XXVII/XXVIII (Add. IV c/d): nn.1-3 are vit-add4-n80-92's (para 92, left column to ~0.39); nn.4-16 vit-add4-n93-107's (n.4 on Caput XXVIII's subtitle, nn.5-16 paras 93-95), PENDING until that chunk lands. L block nn.1-8 / R nn.9-16. Plate-counted at bon-vit-add4-n80-92 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

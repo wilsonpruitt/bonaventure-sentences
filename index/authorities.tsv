@@ -20853,6 +20853,15 @@ bon-vit-add4-n64-79	8	p197-5	bernard	sermones		cited		21.	21	title	Bernard. … 
 bon-vit-add4-n64-79	8	p199-6	augustine	de-bono-viduitatis		cited		c. 21. n. 26	21.26	body-join+note-title	Augustinus … De Bono viduitatis, c. 21. n. 26: Ieiunia quoque ac vigiliae, in quantum valetudinem non perturbant, si orando
 bon-vit-add4-n64-79	8	p200-11	augustine	enarrationes-in-psalmos		cited		55. n. 3	55.3	title	August. Enarrat. in Ps. 55. n. 3
 bon-vit-add4-n64-79	8	p200-12	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nominib. Hebraicis
+bon-vit-add4-n80-92	8	p202-8	gregory-the-great	moralia		cited	7	c. 17. n. 58.	7.17.58	body-join+note-title	Gregorio … Libr. VII. Moral. c. 17. n. 58. et I. Homil. in Evang. homil. 6. n. 6.
+bon-vit-add4-n80-92	8	p202-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 6. n. 6.	1.6.6	body-join+continued	… I. Homil. in Evang. homil. 6. n. 6.
+bon-vit-add4-n80-92	8	p202-16	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-vit-add4-n80-92	8	p202-16	augustine	de-genesi-ad-litteram		cited	9	c. 10. n. 16	9.10.16	title	August. IX. de Gen. ad lit. c. 10. n. 16
+bon-vit-add4-n80-92	8	p202-16	augustine	de-civitate-dei		cited	13	c. 23. n. 1	13.23.1	title	August. … XIII. de Civ. Dei c. 23. n. 1
+bon-vit-add4-n80-92	8	p202-17	gregory-the-great	moralia		cited	4	c. 21. n. 39	4.21.39	title	Gregor. IV. Moral. c. 21. n. 39
+bon-vit-add4-n80-92	8	p202-19	peter-comestor	historia-scholastica		cited				title	Petr. Comestor Histor. scholast.
+bon-vit-add4-n80-92	8	p203-13	augustine	in-epistolam-ioannis		same-passage		tr. 1. n. 6. in fine	1.6	here+verse	August. in hunc loc., tr. 1. n. 6. in fine.
+bon-vit-add4-n80-92	8	p204-11	vitae-patrum	vitae-patrum		cited		c. 50.	50	default-work	de Vitis Patrum, c. 50. (Palladii Historia Lausiaca, qui sequitur Rufinum, Histor. Monach. c. 6.).
 bon-vit-c1-2	8	p160-2	augustine	in-ioannis-evangelium		cited		tr. 80. n. 2	80.2	title	August. in Ioan. Evang. tr. 80. n. 2
 bon-vit-c1-2	8	p161-9	gregory-the-great	moralia		cited	14	c. 49. n. 57. et c. 50. n. 58.	14.49.57.50.58	title	Gregor. XIV. Moral. c. 49. n. 57. et c. 50. n. 58.
 bon-vit-c1-2	8	p161-9	theophylact	in-lucam		same-passage				here+verse	Theophylact. in hunc loc. et in Marc. 16, 1.], tamen illum [A B omittunt tamen illum] resurrecturum, nequaquam credebant. Et fortasse propte
