@@ -7420,6 +7420,11 @@ KNOWN_TOTALS_VOL8 = {
     "189a": 8,  # SECOND register (Notae ad additamenta), all vit-add1-3 (Add. I): n.1 on the ADDITAMENTUM I heading, nn.2-8 paras 20-21; L nn.1-4 / R nn.5-8; no runover. Plate-counted at bon-vit-add1-3 (2026-12-01).
     190: 17, # vit-add1-3; Add. I/II split 3/14 (n.4 on the ADDITAMENTUM II heading); L nn.1-8 / R nn.9-17; no runover. Plate-counted at bon-vit-add1-3 (2026-12-01).
     191: 18, # vit-add1-3; Add. II/III split 3/15 (n.4 on the ADDITAMENTUM III heading; n.13 on Caput XI's subtitle); L nn.1-9 / R nn.10-18; no runover; leaf edge (Add. IV heads p.192). Plate-counted at bon-vit-add1-3 (2026-12-01).
+    192: 16, # vit-add4-n50-63; ADDITAMENTUM IV heads the leaf (n.1 on the heading; leaf edge from p.191), opening + para 50, Caput XVI (n.11 on its subtitle), XVII (n.16 on its subtitle); L block nn.1-9 head / R n.9 tail + nn.10-16; n.9 runs over the gutter. Plate-counted at bon-vit-add4-n50-63 (2026-12-01).
+    193: 17, # vit-add4-n50-63; Caput XVII paras 53-56; L block nn.1-8 / R nn.9-17; no runover. Plate-counted at bon-vit-add4-n50-63 (2026-12-01).
+    194: 18, # vit-add4-n50-63; Caput XVII paras 56-58; L block nn.1-8 head / R n.8 tail + nn.9-18; n.8 runs over the gutter. Plate-counted at bon-vit-add4-n50-63 (2026-12-01).
+    195: 19, # vit-add4-n50-63; Caput XVII paras 58-61, Caput XVIII (n.19 on its subtitle); L block nn.1-10 head / R n.10 tail + nn.11-19; n.10 runs over the gutter. Plate-counted at bon-vit-add4-n50-63 (2026-12-01).
+    196: 14, # BOUNDARY LEAF Caput XVIII/XIX (Add. IV a/b): nn.1-6 are vit-add4-n50-63's (Caput XVIII paras 62-63, left column to ~0.60); nn.7-14 vit-add4-n64-79's (n.7 on Caput XIX's subtitle, nn.8-14 paras 64-65), PENDING until that chunk lands. L block nn.1-6 / R nn.7-14; no runover. Plate-counted at bon-vit-add4-n50-63 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {

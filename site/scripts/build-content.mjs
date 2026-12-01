@@ -2018,6 +2018,15 @@ const WORKS = {
       // Ends at ~0.55 of p. 191; ADDITAMENTUM IV heads p. 192 (leaf edge).
       // Attribution interpolatio (ruling 292).
       7: "Additamenta I–III",
+      // Read in place at bon-vit-add4-n50-63: full-measure `ADDITAMENTUM IV¹`
+      // heads p. 192 (anchored, n. 1; leaf edge), an unnumbered opening and
+      // Bonelli paras 50-63: the long recension's `Caput XVI.` (*De iucunditate
+      // florum vitis, id est de virtutibus Christi¹¹*), `Caput XVII.` (*De flore
+      // humilitatis, quae est viola¹⁶*), `Caput XVIII.` (*De flore castitatis,
+      // quae est lilium¹⁹*, p. 195), each Caput unanchored, each subtitle
+      // anchored. Ends at ~0.60 of p. 196's left column above `Caput XIX.`
+      // (p. 196 splits 6 / 8 by anchor). Attribution interpolatio (ruling 292).
+      8: "Additamentum IV: Capita XVI–XVIII (¶¶ 50–63)",
     },
   },
 };
@@ -2108,9 +2117,9 @@ function buildWorkChunkTitle(meta) {
   if (meta.type === "additamentum") {
     // Vitis mystica (ruling 290): the nine Additamenta chunks group or split
     // the six Additamenta, so each division names its own span; one line per
-    // division as its chunk lands (7 = bon-vit-add1-3).
+    // division as its chunk lands (7 = bon-vit-add1-3, 8 = bon-vit-add4-n50-63).
     if (meta.workSlug === "vitis-mystica") {
-      const VIT_ADD = { 7: "Add. I–III" };
+      const VIT_ADD = { 7: "Add. I–III", 8: "Add. IV (¶¶ 50–63)" };
       if (VIT_ADD[meta.division]) return VIT_ADD[meta.division];
     }
     if (!meta.additamentum && UNNUMBERED_ADDITAMENTUM.has(meta.workSlug)) return "Additamentum";
