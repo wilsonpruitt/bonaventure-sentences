@@ -20363,6 +20363,37 @@ bon-thren-prooem	7	p608-3	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-thren-prooem	7	p609-2	glossa	ordinaria		cited				title	Glossa ordinaria
 bon-thren-prooem	7	p609-8	cicero	de-inventione		cited	1	c. 55	1.55	title	Cicero I. Rhetoricorum c. 55
 bon-thren-prooem	7	p609-15	jerome	epistolae		cited				title	Hieron. Epist.
+bon-alis-c1-2	8	p131-2	isidore	etymologiae		cited	19	c. 19. n. 9.	19.19.9	title	Isidor. XIX. Etymolog. c. 19. n. 9.
+bon-alis-c1-2	8	p131-4	bernard	sermones		cited		23.	23	body-join+note-title	Bernardus … Serm. 23. in Cant. n. 8, mutatis nonnullis.
+bon-alis-c1-2	8	p133-7	gregory-the-great	regula-pastoralis		cited		p. II. c. 3.	2.3	title	Gregor. Regula pastoral. p. II. c. 3.
+bon-alis-c3-4	8	p136-4	gregory-the-great	regula-pastoralis		cited		p. II. c. 6. circa finem	2.6	title	Gregor. Regula pastoral. p. II. c. 6. circa finem
+bon-alis-c3-4	8	p137-14	bernard	sermones		cited		23.	23	title	Bernardi … Serm. 23.
+bon-alis-c5-6	8	p141-5	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 3. n. 4.	1.3.4	body-join+note-title	Gregorius … Libr. I. Homil. in Ezech. homil. 3. n. 4.
+bon-alis-c5-6	8	p142-2	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 12. n. 1.	1.12.1	title	Gregor. I. Homil. in Evang. homil. 12. n. 1.
+bon-alis-c5-6	8	p142-8	bernard	sermones		cited		49.	49	body-join+note-title	Bernardus … Serm. 49. in Cant. n. 5. — Sequitur Rom. 10, 2.
+bon-alis-c5-6	8	p143-2	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-alis-c5-6	8	p145-7	gregory-the-great	dialogi		cited	1	c. 4	1.4	title	Gregor. I. Dialog. c. 4
+bon-alis-c5-6	8	p145-7	gregory-the-great	regula-pastoralis		cited		p. I. c. 4.	1.4	title	Gregor. … Regul. pastoral. p. I. c. 4.
+bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.
+bon-fest-add1	8	p95a-2	jerome	in-isaiam		cited	5	19, 1.	5.19.1	title	Hieron. V. Comment. in Isai. 19, 1.
+bon-fest-add1	8	p96-6	bernard	sermones		cited		35.	35	title	Bernard. Serm. 35.
+bon-fest-c1	8	p88-1	anselm	meditationes		cited		12	12	title	Anselm. Meditat. 12
+bon-fest-c1	8	p88-1	bernard	sermones		cited		4.	4	title	Bernard. Serm. 4.
+bon-fest-c1	8	p88-1	bernard	sermones		cited		29.	29	title	Bernard. … Serm. 29.
+bon-fest-c1	8	p89-4	bernard	epistolae		cited		111. n. 3	111.3	title	Bernard. Epist. 111. n. 3
+bon-fest-c1	8	p89-5	bede	homiliae		cited	1		1	title	Beda I. Homil.
+bon-fest-c1	8	p89-6	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 5. n. 6	1.5.6	body-join+note-title	Gregorium … Libr. I. Homil. in Ezech. homil. 5. n. 6, ubi pro in amore veritatis et amore divinae lucis textus originalis 
+bon-fest-c1	8	p89-7	isidore	synonyma		cited	2	n. 44. (alias c. 8.)	2.44.8	body-join+note-title	Isidorus … Libr. II. Synonymor. n. 44. (alias c. 8.): Bonis te adiunge, bonorum consortium appete, bonorum societatem qua
+bon-fest-c1	8	p90-2	bernard	sermones		cited		30.	30	title	Bernardi … Serm. 30.
+bon-fest-c1	8	p90-4	bernard	sermones		cited		27.	27	title	Bernard. Serm. 27.
+bon-fest-c1	8	p91-6	bernard	sermones		cited		6.	6	title	Bernard. Serm. 6.
+bon-fest-c1	8	p91-6	bernard	sermones		cited		2.	2	title	Bernard. … Serm. 2.
+bon-fest-c1	8	p91-7	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nominibus Hebraicis
+bon-fest-c1	8	p92-4	bernard	sermones		cited		15.	15	title	Bernard. Serm. 15.
+bon-fest-c1	8	p92-5	bernard	sermones		cited				anaphor	Bernard. loc. cit.
+bon-fest-c1	8	p92-7	jerome	in-matthaeum		cited	1	1, 21	1.1.21	title	Hieron. I. Comment. in Matth. 1, 21
+bon-fest-c1	8	p93-8	bernard	sermones		cited		1.	1	title	Bernard. Serm. 1.
+bon-fest-c1	8	p94-1	bernard	sermones		cited		32.	32	title	Bernard. Serm. 32.
 bon-lv-m1	8	p72-1	leo-the-great	sermones		cited		21 (2. in Nativ.).	21.2	title	Leo Serm. 21 (2. in Nativ.).
 bon-lv-m1	8	p73-3	bede	in-lucam		cited	1	3, 21.	1.3.21	title	Beda I. in Lucam 3, 21.
 bon-lv-m1	8	p73-4	anselm	meditationes		cited		15.	15	title	Anselm. Meditat. 15.
@@ -20379,6 +20410,99 @@ bon-lv-m3	8	p82-6	anselm	meditationes		cited				anaphor	Anselm. loc. cit.
 bon-lv-m3	8	p83-7	boethius	de-consolatione		cited	5	prosa 6.	5.6	title	Boeth. V. de Consolat. prosa 6.
 bon-lv-m3	8	p85-6	anselm	meditationes		cited		circa finem		anaphor	Anselm. loc. cit. circa finem.
 bon-lv-m3	8	p85-13	anselm	meditationes		cited				anaphor	Anselm., loc. cit., ubi allegatur Ioan. 1, 16. Supra post unica A C N W Z ponunt spes et pro merces et, ac post summi Dei D addit et aeterni
+bon-praep	8	p100-7	augustine	de-trinitate		cited				title	Augustinus … de Trinitate
+bon-praep	8	p102-3	ambrose	de-sacramentis		cited	4	c. 6. n. 28.	4.6.28	body-join+note-title	Ambrosius … Libr. IV. de Sacrament. c. 6. n. 28. — Post Ambrosius plures codd. omittunt si.
+bon-praep	8	p103-6	augustine	de-trinitate		cited	14	c. 8, n. 11	14.8.11	title	August. XIV. de Trin. c. 8, n. 11
+bon-praep	8	p104-2	augustine	confessiones		cited	7	c. 10. n. 16.	7.10.16	body-join+note-title	Augustino … Libr. VII. Confess. c. 10. n. 16. — Infra pro ferrum in sui similitudinem Vat. ferrum sibi in similitudinem.
+bon-pvs-c1-2	8	p107-4	augustine	in-epistolam-ioannis		cited		tr. 3. n. 13	3.13	title	August. in I. Ioan. tr. 3. n. 13
+bon-pvs-c1-2	8	p107-6	bernard	sermones		cited		73.	73	body-join+note-title	Bernardus … Serm. 73. de Diversis (alias 36. ex Parvis): « Discat quantum vult, ego sapientem non dixerim, dum nec timebit
+bon-pvs-c1-2	8	p107-7	jerome	epistolae		cited		147.	147	title	Hieron. … Epist. 147.
+bon-pvs-c1-2	8	p107-7	jerome	epistolae		cited		28.	28	title	Hieron. … Epist. 28.
+bon-pvs-c1-2	8	p107-7	jerome	epistolae		cited		lib. 9.	9	title	Hieron. … Epist. lib. 9.
+bon-pvs-c1-2	8	p107-7	jerome	epistolae		cited		29.	29	title	Hieron. … Epist. 29.
+bon-pvs-c1-2	8	p109-6	richard-of-st-victor	beniamin-maior		cited	3	c. 5. seq.	3.5	title	Richard. a S. Vict. III. Beniamin maior c. 5. seq.
+bon-pvs-c1-2	8	p109-10	augustine	de-ordine		cited	1	c. 1. n. 3	1.1.3	title	August. I. de Ordine c. 1. n. 3
+bon-pvs-c1-2	8	p109-11	augustine	sermones		cited		40. n. 3.	40.3	title	Augustini … Serm. 40. n. 3.
+bon-pvs-c1-2	8	p109-11	augustine	sermones		cited		36.	36	title	Augustini … Serm. 36.
+bon-pvs-c1-2	8	p110-2	bernard	de-gradibus-humilitatis		cited		c. 1. n. 2.	1.2	body-join+note-title	Bernardus … De Gradibus humilitatis, c. 1. n. 2. Pro cognitione textus originalis agnitione.
+bon-pvs-c1-2	8	p110-5	bernard	sermones		cited		16.	16	title	Bernard. Serm. 16.
+bon-pvs-c1-2	8	p110-7	augustine	enarrationes-in-psalmos		cited		106. n. 15.	106.15	title	August. Enarrat. in Ps. 106. n. 15.
+bon-pvs-c1-2	8	p110-9	bernard	sermones		cited		54. n. 8	54.8	body-join+note-title	Bernardus … Serm. 54. n. 8; cfr. supra pag. 54, nota 9. — Inferius C F omittunt semper.
+bon-pvs-c1-2	8	p111-1	bernard	sermones		cited				title	Bernard. Serm.
+bon-pvs-c1-2	8	p111-3	bernard	sermones		cited		1.	1	title	Bernard. Serm. 1.
+bon-pvs-c1-2	8	p111-4	augustine	sermones		cited		304.	304	body-join+note-title	Augustinus … Serm. 304. (alias 37. de Diversis vel Serm. 3. in solemnitate Laurentii martyris) c. 4. n. 3. Textus originali
+bon-pvs-c1-2	8	p111-4	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-pvs-c1-2	8	p111-9	augustine	de-trinitate		cited	8	c. 8. n. 12	8.8.12	body-join+note-title	Augustinus … Libr. VIII. de Trin. c. 8. n. 12, ubi pro inaniores textus originalis substituit saniores. Cfr. tom. VII. pag.
+bon-pvs-c1-2	8	p112-2	augustine	epistolae		cited		17.	17	body-join+note-title	Augustinus … Epist. 17. in Appendice (alias 142; est Pelagii ad Demetriadem et invenitur etiam in Append. operum Hieron. Ep
+bon-pvs-c1-2	8	p112-2	jerome	epistolae		cited		1.	1	title	Hieron. Epist. 1.
+bon-pvs-c1-2	8	p112-7	prosper	de-vita-contemplativa	true	cited	3		3	unique-title	Libr. III. de Vita contemplativa (inter opera Prosperi, est tamen Iuliani Pomerii, qui claruit circa an. 498),
+bon-pvs-c3-4	8	p112-10	augustine			cited		c. 1. et 2	1.2	no-title	August. c. 1. et 2, ubi paupertas religiosis proponitur tenenda in ipsaque eis gloriandum. Eucherius Lugdun. episc. (†450), Homil. 4. ad Mon
+bon-pvs-c3-4	8	p112-10	jerome	epistolae		cited		14. (alias 1.) n. 6	14.1.6	title	Hieron. Epist. 14. (alias 1.) n. 6
+bon-pvs-c3-4	8	p112-10	bernard	sermones		cited		27.	27	title	Bernard. Serm. 27.
+bon-pvs-c3-4	8	p113-4	bernard	sermones		cited		1.	1	body-join+note-title	Bernardus … Serm. 1. in Vigilia Nativit. Domini, n. 5. Codd. B C D F omittunt Porro in terris... pretium eius; pro eligat 
+bon-pvs-c3-4	8	p113-5	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-pvs-c3-4	8	p113-5	bede			same-passage				here	Beda in hunc loc. Cfr. tom. V. pag. 137, nota 5.
+bon-pvs-c3-4	8	p113-10	bernard	sermones		cited		3.	3	body-join+note-title	Bernardus … Serm. 3. in Tempore Resurrectionis, n. 1: Descendit ab inenarrabilibus caeli divitiis, et veniens in mundum, n
+bon-pvs-c3-4	8	p113-10	augustine	sermones		cited		14. (alias 110. de Tempore) c. 7. n. 9	14.110.7.9	title	August. Serm. 14. (alias 110. de Tempore) c. 7. n. 9
+bon-pvs-c3-4	8	p114-1	bernard	sermones		cited		1.	1	title	Bernard. Serm. 1.
+bon-pvs-c3-4	8	p114-7	jerome	epistolae		cited		125. (alias 4.) n. 20	125.4.20	title	Hieron. Epist. 125. (alias 4.) n. 20
+bon-pvs-c3-4	8	p115-1	gregory-the-great	moralia		cited	10	c. 21. n. 39	10.21.39	body-join+note-title	Gregorius … Libr. X. Moral. c. 21. n. 39; cfr. supra pag. 44, nota 3.
+bon-pvs-c3-4	8	p115-7	gregory-the-great	moralia		cited	7	c. 17. n. 58	7.17.58	title	Gregor. VII. Moral. c. 17. n. 58
+bon-pvs-c3-4	8	p115-7	bernard	epistolae		cited		89. n. 2.	89.2	title	Bernard. Epist. 89. n. 2.
+bon-pvs-c3-4	8	p115-7	bernard	epistolae		cited		385. (alias 341.) n. 3. seq.	385.341.3	title	Bernard. … Epist. 385. (alias 341.) n. 3. seq.
+bon-pvs-c3-4	8	p115-9	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-pvs-c3-4	8	p116-2	bernard	sermones		cited				title	Bernard. Serm.
+bon-pvs-c3-4	8	p116-5	bernard	epistolae		cited		78. n. 4	78.4	title	Bernard. Epist. 78. n. 4
+bon-pvs-c3-4	8	p116-8	jerome	epistolae		cited		1.	1	body-join+note-title	Hieronymus … Epist. 1. in Appendice (cfr. supra pag. 112, nota 2.), c. 19: Sit autem sermo virginis prudens, modestus etc. 
+bon-pvs-c3-4	8	p116-9	seneca	epistolae-ad-lucilium		cited		40. in fine	40	title	Senec. Epist. 40. in fine
+bon-pvs-c3-4	8	p116-9	aristotle	ethica-nicomachea		cited	8		8	title	Philosophus VIII. Ethicorum
+bon-pvs-c3-4	8	p117-2	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-pvs-c3-4	8	p117-2	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-pvs-c3-4	8	p117-2	gregory-the-great	moralia		cited	7	c. 17. n. 58.	7.17.58	title	Gregor. VII. Moral. c. 17. n. 58.
+bon-pvs-c3-4	8	p117-2	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 6. n. 6.	1.6.6	title	Gregor. … I. Homil. in Evang. homil. 6. n. 6.
+bon-pvs-c3-4	8	p117-3	ambrose	de-officiis		cited	1	c. 2. n. 5	1.2.5	title	Ambros. I. de Officiis c. 2. n. 5
+bon-pvs-c5-6	8	p117-5	isidore	sententiae		cited	3	c. 7. n. 1.	3.7.1	body-join+note-title	Isidorus … Libr. III. Sentent. c. 7. n. 1. Textus originalis voci quoties praefigit ut.
+bon-pvs-c5-6	8	p118-1	isidore	sententiae		cited	3	c. 7. n. 5	3.7.5	body-join+note-title	Isidorus … Libr. III. Sentent. c. 7. n. 5, ubi textus originalis sint pro sunt et dira pro dura. — Inferius post Et huius
+bon-pvs-c5-6	8	p118-3	augustine	epistolae		cited		41. (alias 77.) n. 1.	41.77.1	body-join+note-title	Augustinus … Epist. 41. (alias 77.) n. 1.
+bon-pvs-c5-6	8	p118-6	bernard	sermones		cited		51.	51	body-join+note-title	Bernardus … Serm. 51. in Cant. n. 6; cfr. supra pag. 40, nota 6. — Superius pro Talis gratiarum actio (ita B C) Vat. Est e
+bon-pvs-c5-6	8	p118-8	glossa			same-passage				here	Glossa in hunc locum est interlinearis apud Lyranum: Mens divisa non impetrat. Cfr.
+bon-pvs-c5-6	8	p118-8	augustine	enarrationes-in-psalmos		cited		118.	118	title	August. Enarrat. in Ps. 118.
+bon-pvs-c5-6	8	p118-8	augustine	sermones		cited		29. n. 1	29.1	title	August. … Serm. 29. n. 1
+bon-pvs-c5-6	8	p118-9	augustine	de-sermone-domini		cited	2	c. 3. n. 11	2.3.11	title	August. II. de Serm. Domini in monte c. 3. n. 11
+bon-pvs-c5-6	8	p118-9	augustine	enarrationes-in-psalmos		cited				title	August. … in Psalmo
+bon-pvs-c5-6	8	p118-10	augustine	de-spiritu-et-anima	true	cited		c. 50.	50	inter-opera	de Spiritu et anima (inter opera August.), c. 50.
+bon-pvs-c5-6	8	p119-1	glossa			same-passage				here	Glossa in hunc locum est ordinaria ex
+bon-pvs-c5-6	8	p119-1	augustine	enarrationes-in-psalmos		cited		118. serm. 27. n. 4	118.27.4	title	August. Enarrat. in Ps. 118. serm. 27. n. 4
+bon-pvs-c5-6	8	p119-1	peter-lombard	in-psalmos		same-passage				here+verse	Petr. Lombard. in hunc locum. Mutilam lectionem Vat. Os meum aperui dicit, et hausi correximus ex B C F.
+bon-pvs-c5-6	8	p119-5	richard-of-st-victor	beniamin-maior		cited	5	c. 5	5.5	title	Richard. a S. Vict. V. Beniamin maior c. 5
+bon-pvs-c5-6	8	p119-8	richard-of-st-victor	beniamin-maior		cited				anaphor	Richard. a S. Vict., loc. cit. Respicitur Ezech. 1, 14: In similitudinem fulguris coruscantis. Pro per summorum desideriorum ardorem relevat
+bon-pvs-c5-6	8	p120-1	richard-of-st-victor	beniamin-maior		cited				anaphor	Richard. a S. Vict., loc. cit. Textus originalis post obliviscitur addit et in abalienationis excessum tripudii sui nimietate traducitur et 
+bon-pvs-c5-6	8	p120-5	bernard	sermones		cited		35.	35	body-join+note-title	Bernardus … Serm. 35. in Cant. n. 3. Textus originalis hinc inde plura interserit.
+bon-pvs-c5-6	8	p120-7	gregory-the-great	moralia		cited	25	c. 7. n. 15	25.7.15	title	Gregor. XXV. Moral. c. 7. n. 15
+bon-pvs-c5-6	8	p121-6	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. in Feria 4. Hebdomadae sanctae, n. 10. In principio allegatur Phil. 2, 7. Textus originalis voci servus 
+bon-pvs-c5-6	8	p121-8	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-pvs-c5-6	8	p121-8	peter-lombard	collectanea		same-passage				here+verse	Petr. Lombard., in hunc loc.: « Humiliavit se Christus usque ad incarnationem... usque ad mortem. Et si parum est hoc, aliquid de genere mor
+bon-pvs-c5-6	8	p121-8	augustine	sermones		cited		304.	304	title	August. Serm. 304.
+bon-pvs-c5-6	8	p122-1	bernard	sermones		cited				title	Bernardi … Sermo
+bon-pvs-c5-6	8	p122-6	bernard	sermones		cited		22.	22	title	Bernardi … Serm. 22.
+bon-pvs-c5-6	8	p122-6	bernard	sermones		cited		43.	43	title	Bernardi … Serm. 43.
+bon-pvs-c5-6	8	p123-10	gregory-the-great	moralia		cited	7	c. 15. n. 18.	7.15.18	title	Gregor. VII. Moral. c. 15. n. 18.
+bon-pvs-c7-8	8	p124-2	prosper	de-vita-contemplativa	true	cited	3	c. 13	3.13	body-join+title	Prosper … Libr. III. c. 13: Caritas est... mors criminum, vita virtutum. — Subinde respicitur Ps. 67, 3: Sicut fluit cer
+bon-pvs-c7-8	8	p124-3	augustine	sermones		cited		350.	350	title	August. Serm. 350.
+bon-pvs-c7-8	8	p124-3	augustine	sermones		cited		304.	304	title	August. … Serm. 304.
+bon-pvs-c7-8	8	p124-3	augustine	sermones		cited		3.	3	title	August. … Serm. 3.
+bon-pvs-c7-8	8	p124-4	peter-lombard	collectanea		cited		13, 1	13.1	title	Petr. Lombard. in I. Cor. 13, 1
+bon-pvs-c7-8	8	p124-4	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-pvs-c7-8	8	p124-4	augustine	in-ioannis-evangelium		cited		tr. 9. n. 8.	9.8	title	August. in Ioan. Evang. tr. 9. n. 8.
+bon-pvs-c7-8	8	p124-5	augustine	de-moribus-ecclesiae		cited	1		1	body-join+note-title	Augustinus … Libr. I. de Moribus Ecclesiae cathol. c. 15. n. 25. — Inferius pro propter Deum (ita B C F) Vat. post Deum.
+bon-pvs-c7-8	8	p124-8	augustine	confessiones		cited	10	c. 29. n. 40.	10.29.40	body-join+note-title	Augustinus … Libr. X. Confess. c. 29. n. 40. Cfr. supra pag. 44, nota 2. — Superius ex B C F supplevimus Rogo te... iam non
+bon-pvs-c7-8	8	p125-1	augustine	sermones		cited		5.	5	title	August. … Serm. 5.
+bon-pvs-c7-8	8	p125-1	augustine	de-spiritu-et-anima	true	cited		c. 35	35	inter-opera	de Spiritu et anima (inter opera August.), c. 35, lib. de Dil
+bon-pvs-c7-8	8	p125-4	bernard	epistolae		cited		129. n. 2.	129.2	title	Bernard. Epist. 129. n. 2.
+bon-pvs-c7-8	8	p125-7	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 37. n. 1	2.37.1	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 37. n. 1: Si consideremus, fratres carissimi, quae et quanta sunt quae nobis
+bon-pvs-c7-8	8	p126-7	anselm	proslogion		cited		c. 24.	24	title	Anselm. Proslog. c. 24.
+bon-pvs-c7-8	8	p127-1	anselm	proslogion		cited		c. 26.	26	anaphor	Anselm., loc. cit. c. 26.
+bon-pvs-c7-8	8	p127-2	anselm	proslogion		cited				anaphor	Anselm., loc. cit. Allegatur Matth. 25, 21. Sicut Breviloquium et Soliloquium, ita et hoc Opusculum S. Doctor iisdem concludit verbis Anselm
 bon-sol-c1-n1-9	8	p29-8	ambrose	sermones		cited		4.	4	body-join+note-title	Ambrosium … Serm. 4. in Ps. 118, 27. n. 12: « Ordinis ignorantia conturbat negotiorum naturam formamque meritorum »; ibid.
 bon-sol-c1-n1-9	8	p29-8	ambrose	in-psalmos		cited		118, 27. n. 12	118.27.12	body-join+continued	… in Ps. 118, 27. n. 12
 bon-sol-c1-n1-9	8	p30-1	bernard	meditationes-piissimae	true	cited		c. 1. n. 1	1.1	inter-opera	Meditationibus piissimis de cognitione humanae conditionis (inter opera Bernardi), c. 1. n. 1, ubi pr
