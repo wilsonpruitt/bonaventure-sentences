@@ -32,7 +32,7 @@ The format follows `sex-alis-pilot-scouting.md`.
     unitatem*. **Their genuineness verdict is restricted to the short form, which they give to Bonaventure.**
   - **§ 10 b: the Additamenta are NOT Bonaventure's.** *Hinc omnino constare videtur, dicta additamenta abiudicanda
     esse S. Bonaventurae. Quis autem haec scripserit, incertum est* (PLATE, PDF 70). Three grounds: (1) from *c. 17.
-    n. 53.* (**p. 192**, PLATE PDF 69 foot) the writer leaves the theme for violet / lily / saffron, and confesses it
+    n. 53.* [Bonelli's numbering, inside Add. IV (p. 192), not Quaracchi Cap. XVII, which prints nothing of the long text; Bonelli's own footnote p. 181 n. 7 puts the sheddings at *c. 17. seqq.*; ruling 321] (**p. 192**, PLATE PDF 69 foot) the writer leaves the theme for violet / lily / saffron, and confesses it
     himself at **n. 120 (p. 216)**: *per quendam excessum de flore lilii … nec timemus linguas detractorum dicentium,
     nos uniformitatem materiae non servasse, qui a tractatu vitis in tractatum lilii deciderimus*; (2) **from n. 72
     (p. 198) he addresses nuns** (*Vobis autem, o virgines Christi*), whom the genuine part never mentions; (3) the
@@ -115,7 +115,7 @@ chapter numbers** (XI; XVI–XXXII; XLII–XLVI): Add. IV's Caput XVI–XXIV **c
 
 - **⛔ Headings: transmitted unevenly, not clearly authorial.** Body subtitle notes record codices omitting or varying
   the rubrics: p. 160 n. 6 (*Codd. AB omittunt vitis, nonnulli, ut CH, omittunt totam capituli inscriptionem*);
-  p. 172 n. 7 (*alii codd. rubricam omittunt*); p. 187 n. 9 (Cap. XXIV's rubric only in F). There is no *praemisi
+  p. 172 n. 7 (*alii codd. rubricam omittunt*); p. 187 n. 9 (Cap. XXIV's rubric only in F) [on the plate: codd. A C D E and the editions omit it, F has a different rubric in its place (*Concludit, sermonem convertens ad animas*); ruling 321]. There is no *praemisi
   titulos* (Opusc. VI) and no explicit *a nobis additae* (Opusc. I). Decision 11.
 - **Genre:** affective passion meditation in apostrophe (*O Iesu*, *O anima*), sermon origin (cod. C). Prayer
   closes Capp. III (*Amen*), V, XXIV. No `Oratio.` heading.
@@ -144,7 +144,7 @@ chapter numbers** (XI; XVI–XXXII; XLII–XLVI): Add. IV's Caput XVI–XXIV **c
 
 ## Unit boundaries and forwarding (p. 498 rule), every leaf counted on the plate
 
-**Page-crossing runovers (6, all in the body): p. 161 n. 9 → 162 · 175 n. 9 → 176 · 176 last → 177 · 177 n. 11 →
+**Page-crossing runovers (6, all in the body) [8, measured at the build: also p. 168 n. 7 → 169 (`bon-vit-c5-6`) and p. 174 n. 9 → 175 (`bon-vit-c7-13`); corrected at Gate A, ruling 321]: p. 161 n. 9 → 162 · 175 n. 9 → 176 · 176 last → 177 · 177 n. 11 →
 178 · 178 n. 8 → 179 · 188 n. 11 → 189.** They are the long note-borne interpolations. ⚠ **p. 161 n. 9's tail on
 p. 162 belongs to `bon-vit-c1-2`, though p. 162 opens `bon-vit-c3-4`.** None seen in the Additamenta. Gutter
 runovers were not counted at 0.42× (builders count at 1×).
@@ -379,7 +379,7 @@ chunk and note count, plus the ruling-282 three-step ledger at each; apply from 
 - **The genuine end is p. 189 ¶ 4 *Amen⁶***; `EXPLICIT LIBER, QUI DICITUR VITIS` (p. 229) is cod. A's, closing
   Add. VI.
 - **p. 189 has two registers** (body / *Notae ad additamenta*).
-- **Six page-crossing runovers in the body** (161→162, 175→176, 176→177, 177→178, 178→179, 188→189); p. 161 n. 9's
+- **Six page-crossing runovers in the body** [8, measured at the build: also p. 168 n. 7 → 169 (`bon-vit-c5-6`) and p. 174 n. 9 → 175 (`bon-vit-c7-13`); corrected at Gate A, ruling 321] (161→162, 175→176, 176→177, 177→178, 178→179, 188→189); p. 161 n. 9's
   tail is `bon-vit-c1-2`'s on `bon-vit-c3-4`'s first leaf.
 - **`PROLOGUS¹` and most capitulum subtitles are anchored**; the display title and the `Cᴀᴘɪᴛᴜʟᴜᴍ N.` lines are not.
 - **Headings are transmitted unevenly** (some codices omit them): no "Bonaventure divides".
