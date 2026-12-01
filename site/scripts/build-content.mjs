@@ -1980,6 +1980,15 @@ const WORKS = {
       // sponsa.* at ~0.30 of p. 172, where Capitulum VII begins (~0.33) (p. 172 split
       // 6/3 by anchor).
       3: "Capitula V–VI: De similitudine ipsius vitis et primo quoad eius corpus; De secunda similitudine sive de foliis vitis, et primo in generali",
+      // Read in place at bon-vit-c7-13: `Capitulum VII.` *De foliis vitis in
+      // speciali et de primo verbo Christi in cruce⁷.* at ~0.33 of p. 172, then
+      // `Capitulum VIII.`-`XIII.` *De secundo ... septimo folio vitis sive verbo
+      // Christi in cruce* (p. 173 ~0.29, p. 174 ~0.27, p. 175 ~0.38, p. 176
+      // ~0.27, heading p. 178 and p. 179); every subtitle anchored, the
+      // `Capitulum` lines not; to Cap. XIII para 1 *... Patris sui manibus
+      // commendaret.* at ~0.31 of p. 179, where Capitulum XIV begins (~0.36)
+      // (p. 179 split 6/2 by anchor).
+      4: "Capitula VII–XIII: De foliis vitis in speciali et de primo verbo Christi in cruce; De secundo … septimo folio vitis sive verbo Christi in cruce",
     },
   },
 };

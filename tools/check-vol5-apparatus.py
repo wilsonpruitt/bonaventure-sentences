@@ -7399,7 +7399,14 @@ KNOWN_TOTALS_VOL8 = {
     169: 10, # vit-c5-6; all Cap. V; L block opens with p.168 n.7's unnumbered tail (~25 lines), then nn.1-4 head / R n.4 tail + nn.5-10; n.4 runs over the gutter. Plate-counted at bon-vit-c5-6 (2026-12-01).
     170: 14, # vit-c5-6; all Cap. V; L nn.1-8 head / R n.8 tail + nn.9-14; n.8 runs over the gutter. Plate-counted at bon-vit-c5-6 (2026-12-01).
     171: 10, # vit-c5-6; Cap. V/VI split 7/3 (n.8 on Cap. VI's subtitle); L nn.1-5 head / R n.5 tail + nn.6-10; n.5 runs over the gutter. Plate-counted at bon-vit-c5-6 (2026-12-01).
-    172: 9,  # BOUNDARY LEAF Cap. VI/VII: nn.1-6 are vit-c5-6's (Cap. VI paras 2-3); n.7 on Cap. VII's subtitle, nn.8-9 Cap. VII paras 1-2 -- a legitimate forwarded PENDING until bon-vit-c7-13 lands. L nn.1-7 head / R n.7 tail + nn.8-9; n.7 runs over the gutter (c7-13's). Plate-counted at bon-vit-c5-6 (2026-12-01).
+    172: 9,  # BOUNDARY LEAF Cap. VI/VII: nn.1-6 are vit-c5-6's (Cap. VI paras 2-3); n.7 on Cap. VII's subtitle, nn.8-9 Cap. VII paras 1-2 are vit-c7-13's (landed 2026-12-01). L nn.1-7 head / R n.7 tail + nn.8-9; n.7 runs over the gutter (c7-13's). Plate-counted at bon-vit-c5-6 (2026-12-01).
+    173: 7,  # vit-c7-13; Cap. VII/VIII split 4/3 (n.5 on Cap. VIII's subtitle); L nn.1-4 head / R n.4 tail + nn.5-7; n.4 runs over the gutter. Plate-counted at bon-vit-c7-13 (2026-12-01).
+    174: 9,  # vit-c7-13; Cap. VIII/IX split 5/4 (n.6 on Cap. IX's subtitle); L nn.1-2 / R nn.3-9; n.9 runs over the PAGE (tail at the head of p.175's left register). Plate-counted at bon-vit-c7-13 (2026-12-01).
+    175: 9,  # vit-c7-13; Cap. IX/X split 5/4 (n.6 on Cap. X's subtitle); L block opens with p.174 n.9's unnumbered tail, then nn.1-4 head / R n.4 tail + nn.5-9; n.4 runs over the gutter, n.9 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
+    176: 7,  # vit-c7-13; Cap. X/XI split 5/2 (n.6 on Cap. XI's subtitle); L block opens with p.175 n.9's tail, then nn.1-4 head / R n.4 tail + nn.5-7; n.4 runs over the gutter, n.7 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
+    177: 11, # vit-c7-13; all Cap. XI; L block opens with p.176 n.7's tail, then nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter, n.11 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
+    178: 8,  # vit-c7-13; Cap. XII heads the leaf (n.1 on its subtitle); L block opens with p.177 n.11's tail, then nn.1-7 head / R n.7 tail + n.8; n.7 runs over the gutter, n.8 over the page. Plate-counted at bon-vit-c7-13 (2026-12-01).
+    179: 8,  # BOUNDARY LEAF Cap. XIII/XIV: Cap. XIII heads the leaf; nn.1-6 are vit-c7-13's (n.1 on Cap. XIII's subtitle); n.7 on Cap. XIV's subtitle, n.8 Cap. XIV para 1 -- a legitimate forwarded PENDING until bon-vit-c14-17 lands. L block opens with p.178 n.8's tail (~28 lines), then n.1 / R nn.2-8; no gutter runover. Plate-counted at bon-vit-c7-13 (2026-12-01).
 }
 
 KNOWN_TOTALS_BY_VOL = {
