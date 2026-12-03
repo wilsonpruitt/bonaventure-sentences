@@ -2199,6 +2199,16 @@ const WORKS = {
       // `section:` (the ordering key after `capitulum`'s peers) and their
       // breadcrumbs name their paragraph runs ("Cap. 7 (¶¶ 1-20)").
       7: "Cap. VII: Tertiae responsionis prima particula; voluntaria et penuriosa paupertas fundamentum evangelicae perfectionis adstruitur, et quae huic videri possunt contraria dissolvuntur",
+      // Read in place at bon-apol-c8: `Capitulum VIII.` stands full measure at
+      // ~0.17 of p. 286 (unanchored), below the three-line strip that closes
+      // Cap. VII, with its italic three-line subtitle *Tertiae responsionis
+      // secunda particula octavumque capitulum, in quo possessionum
+      // leviticarum et ecclesiasticarum affluentia monstratur perfectioni
+      // paupertatis non esse contraria, sed et commendatio divitiarum
+      // ostenditur non esse secura.* (unanchored); to Cap. VIII para 23
+      // *... sed illicitum rapere aliena.* in p. 294's left column;
+      // `Capitulum IX.` stands full measure at ~0.46 of p. 294.
+      8: "Cap. VIII: Tertiae responsionis secunda particula; possessionum leviticarum et ecclesiasticarum affluentia monstratur perfectioni paupertatis non esse contraria, sed et commendatio divitiarum ostenditur non esse secura",
     },
   },
 };

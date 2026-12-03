@@ -7512,6 +7512,14 @@ KNOWN_TOTALS_VOL8 = {
     284: 9, # apol-c7-b; paras 34-38; L block nn.1-6 head / R n.6 tail + nn.7-9; n.6 (Chrysostom hom. 64 on John) runs over the gutter. Plate-counted at bon-apol-c7-b (2026-12-03).
     285: 9, # apol-c7-b; paras 38-40; L block nn.1-5 head / R n.5 tail + nn.6-9; n.5 (Bede on Luke 22) runs over the gutter. Plate-counted at bon-apol-c7-b (2026-12-03).
     286: 10, # BOUNDARY LEAF Cap. VII / Cap. VIII: nn.1-2 are apol-c7-b's (para 40: n.1 *extremis*, n.2 *qui ait*; Cap. VII closes in the three-line strip at the head of the leaf); nn.3-10 are apol-c8's (para 1 n.3 *odibile bonum* onward; n.5 and n.6 and n.8 cite back to pp. 233-235 and 279); L block nn.1-5 / R nn.6-10; no runover seen. Plate-counted at bon-apol-c7-b (2026-12-03).
+    287: 11, # apol-c8; paras 3-5; L block nn.1-5 + n.6 head / R n.6 tail + nn.7-11; n.6 (Ezechiel 45, Gregory II Homil. in Ezech.) runs over the gutter. Plate-counted at bon-apol-c8 (2026-12-03).
+    288: 11, # apol-c8; paras 5-8; L block nn.1-5 + n.6 head / R n.6 tail + nn.7-11; n.6 (Matth. 19, 27 / Baruch 3, 38) runs over the gutter. Plate-counted at bon-apol-c8 (2026-12-03).
+    289: 12, # apol-c8; paras 8-11; L block nn.1-6 + n.7 head / R n.7 tail + nn.8-12; n.7 (Ambrose, De Officiis III c.2 n.9) runs over the gutter; footer signature mark `S. Bonav. - Tom. VIII.` + `37`, not a note. Plate-counted at bon-apol-c8 (2026-12-03).
+    290: 10, # apol-c8; paras 11-14; L block nn.1-4 + n.5 head / R n.5 tail + nn.6-10; n.5 (Ambrose cited above n.9, Eccle. 7, 12, editions' readings) runs over the gutter. Plate-counted at bon-apol-c8 (2026-12-03).
+    291: 15, # apol-c8; paras 15-17; L block nn.1-7 / R nn.8-15; n.15 (Isai. 24, 2, textus originalis) runs over the PAGE into the head of p. 292's footer. Plate-counted at bon-apol-c8 (2026-12-03).
+    292: 12, # apol-c8; paras 17-19; footer opens with the tail of p. 291 n.15 (not counted here), then L block nn.1-5 head / R n.5 tail + nn.6-12; n.5 (Ambrose Libr. I c.30 n.154, 2 Cor. 8, 15) runs over the gutter. Plate-counted at bon-apol-c8 (2026-12-03).
+    293: 12, # apol-c8; paras 19-22; L block nn.1-5 / R nn.6-12; no runover. Plate-counted at bon-apol-c8 (2026-12-03).
+    294: 7, # BOUNDARY LEAF Cap. VIII / Cap. IX: nn.1-4 are apol-c8's (para 22 n.1 *Maria*; para 23 n.2 *dicebat*, n.3 *ibidem*, n.4 *diripi*; Cap. VIII closes at *... sed illicitum rapere aliena.* ~0.43 of the leaf); nn.5-7 are apol-c9's (para 1 n.5 *Dei*, para 1 n.6 *mortem*, para 2 n.7 *sunt*); `Capitulum IX.` stands full measure at ~0.46; L block nn.1-2 / R nn.3-7; no runover. Plate-counted at bon-apol-c8 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

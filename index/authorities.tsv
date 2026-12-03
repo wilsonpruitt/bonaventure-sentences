@@ -20601,6 +20601,25 @@ bon-apol-c7-b	8	p285-4	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-apol-c7-b	8	p285-4	bede	in-lucam		cited		22, 36.	22.36	title	Beda in Luc. 22, 36.
 bon-apol-c7-b	8	p285-5	bede	in-lucam		cited	6	22, 35. seq. V	6.22.35.5	body-join+note-title	Beda … Libr. VI. in Luc. 22, 35. seq. Voci informat textus originalis praefigit discipulos vocique tempore praemittit
 bon-apol-c7-b	8	p285-8	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c8	8	p286-4	jerome			cited		n. 1	1	anaphor-unresolved	Hieron., loc. cit. n. 1: Vigilantius seu verius Dormitantius.
+bon-apol-c8	8	p286-8	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 6. n. 12	1.6.12	title	Gregor. I. Homil. in Ezech. homil. 6. n. 12
+bon-apol-c8	8	p287-2	glossa	interlinearis		cited		(ex Alcuino)		title	Glossa interlinearis (ex Alcuino)
+bon-apol-c8	8	p287-4	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-apol-c8	8	p287-6	gregory-the-great	homiliae-in-ezechielem		cited	2	homil. 1. seqq.	2.1	title	Gregor. II. Homil. in Ezech. homil. 1. seqq.
+bon-apol-c8	8	p287-8	jerome	epistolae		cited		52. (alias 2.) n. 10.	52.2.10	body-join+note-title	Hieronymus … Epist. 52. (alias 2.) n. 10. Textus originalis hinc inde plura interserit. De templo cfr. III. Reg. c. 5. et 6
+bon-apol-c8	8	p288-2	jerome	epistolae		cited		22. n. 21.	22.21	body-join+note-title	Hieronymus … Epist. 22. n. 21. Allegatur Isai. 31, 9. secundum Septuaginta (Vulgata: Cuius ignis in Sion). Subinde textus o
+bon-apol-c8	8	p289-7	ambrose	de-officiis		cited	3		3	body-join+note-title	Ambrosius … Lib. III. de Officiis ministrorum, c. 2. n. 9: Nec honestum esse posse nisi quod utile, nec utile nisi quod ho
+bon-apol-c8	8	p289-12	jerome	epistolae		cited		130. (alias 8.) n. 14.	130.8.14	body-join+note-title	Hieronymus … Epist. 130. (alias 8.) n. 14. Textus originalis hinc inde nonnulla interserit. Respicitur Matth. 25, 35. seq. 
+bon-apol-c8	8	p290-2	ambrose	de-officiis		cited	1		1	body-join+note-title	Ambrosii … Libr. I. de Officiis ministrorum, c. 9. n. 28.
+bon-apol-c8	8	p292-4	ambrose	de-officiis		cited	2	c. 28. n. 137.	2.28.137	body-join+title	Ambrosius … Libr. II. c. 28. n. 137. Respicitur Matth. 10, 9: Nolite possidere aurum etc.
+bon-apol-c8	8	p292-5	ambrose	de-officiis		cited	1	c. 30. n. 154	1.30.154	body-join+title	Ambrosius … Libr. I. c. 30. n. 154, ubi exponitur II. Cor. 8, 15: « Qui multum, non abundavit; et qui modicum, non minorav
+bon-apol-c8	8	p293-1	jerome	epistolae		cited		64. (alias 128.) n. 21	64.128.21	title	Hieronym. Epist. 64. (alias 128.) n. 21
+bon-apol-c8	8	p293-3	gregory-the-great	regula-pastoralis		cited		p. II. c. 3	2.3	title	Gregor. Regul. pastoral. p. II. c. 3
+bon-apol-c8	8	p293-5	jerome	epistolae		cited		71. (alias 28.) n. 3.	71.28.3	body-join+note-title	Hieronymus … Epist. 71. (alias 28.) n. 3. Respiciuntur Gen. 39, 12; Marc. 14, 51. seq.; IV. Reg. 2, 11. seqq. (de Elia; pro
+bon-apol-c8	8	p293-7	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c8	8	p293-7	bede	in-cantica		cited		5, 3	5.3	title	Beda in Cant. 5, 3
+bon-apol-c8	8	p293-9	jerome	epistolae		cited		125. (alias 4.) n. 20.	125.4.20	body-join+note-title	Hieronymus … Epist. 125. (alias 4.) n. 20. De vidua Sareptana, sive ut habet textus originalis, Sareptensi cfr. III. Reg. 1
+bon-apol-c8	8	p294-2	gregory-nazianzen	orationes		cited		4.	4	title	Gregor. Nazianz. Orat. 4.
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.
