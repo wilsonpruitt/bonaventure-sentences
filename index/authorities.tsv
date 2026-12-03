@@ -20453,6 +20453,56 @@ bon-apol-c4	8	p255-1	augustine	in-ioannis-evangelium		cited		tr. 123. n. 5	123.5
 bon-apol-c4	8	p255-4	ambrose	sermones		cited				title	Ambros. … Serm.
 bon-apol-c4	8	p256-7	gregory-the-great	dialogi		cited	2	c. 3	2.3	title	Gregor. II. Dialog. c. 3
 bon-apol-c4	8	p256-8	jerome	in-matthaeum		cited	4	23, 35. seq.	4.23.35	body-join+note-title	Hieronymus … Libr. IV. Comment. in Matth. 23, 35. seq.
+bon-apol-c5	8	p257-7	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c5	8	p257-7	jerome	epistolae		cited		52. (alias 2.) n. 11	52.2.11	title	Hieron. Epist. 52. (alias 2.) n. 11
+bon-apol-c5	8	p257-7	jerome	in-isaiam		cited	2	5, 11. seq.	2.5.11	title	Hieron. … II. Comment. in Isai. 5, 11. seq.
+bon-apol-c5	8	p257-7	jerome	de-nominibus-hebraicis		cited				title	Hieron. … de Nominib. Hebraic.
+bon-apol-c5	8	p258-1	ambrose	hexaemeron		cited	3	Cap. 7. 28	3.7.28	body-join+title	Ambrosius … Cap. 7. 28; in textu originali nonnulla adduntur et mutantur.
+bon-apol-c5	8	p258-3	jerome	epistolae		cited		22. n. 35. et 36.	22.35.36	body-join+note-title	Hieronymus … Epist. 22. n. 35. et 36.
+bon-apol-c5	8	p258-5	basil	regulae		cited				body-join+note-title	Basilius … Regulae fusius tractatae. Interrogatio 19, n. 2.
+bon-apol-c5	8	p258-8	jerome	epistolae		cited				body-join+note-title	Hieronymus … Epist. I. in Appendice, c. 9. (cfr. supra pag. 116, nota 8.).
+bon-apol-c5	8	p258-9	jerome	contra-iovinianum		cited	2	n. 6.	2.6	body-join+title	Hieronymus … Libr. II. n. 6. Allegatur Matth. 19, 21. Textus originalis omittit nam. Pro quam corpus (ita A B cum textu ori
+bon-apol-c5	8	p258-10	augustine	de-fide-ad-petrum	true	cited		Cap. 3. n. 45.	3.45	body-join+title	Augustinus … Cap. 3. n. 45. (Non est Augustini, sed Fulgentii). Textus originalis nonnulla interseruit.
+bon-apol-c5	8	p258-11	gregory-the-great	moralia		cited	30	Cap. 18. n. 58.	30.18.58	body-join+title	Gregorius … Cap. 18. n. 58. Vocibus afflictam concupiscentiam textus originalis interseruit ventris.
+bon-apol-c5	8	p258-12	jerome	contra-iovinianum		cited	2	n. 9.	2.9	body-join+title	Hieronymus … Lib. II. n. 9. Pro potuumque textus originalis potionumque.
+bon-apol-c5	8	p259-1	jerome	epistolae		cited		22. n. 35. (cfr. supra n. 2.).	22.35.2	body-join+note-title	Hieronymus … Epist. 22. n. 35. (cfr. supra n. 2.). Ibidem habentur etiam duo seqq. loci.
+bon-apol-c5	8	p259-7	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-apol-c5	8	p259-8	augustine	de-doctrina-christiana		cited	3	Cap. 12. n. 19.	3.12.19	body-join+title	Augustinus … Cap. 12. n. 19. In fine respiciuntur Luc. 24, 42. seq. et Gen. 25, 34. Pro foedissimae textus originalis foedi
+bon-apol-c5	8	p259-9	gregory-the-great	moralia		cited	30	Cap. 18. n. 60.	30.18.60	body-join+title	Gregorius … Cap. 18. n. 60. Respiciuntur Gen. 25, 32. seqq.; III. Reg. 17, 6; Gen. 3, 6. et Matth. 4, 3.
+bon-apol-c5	8	p259-11	jerome	contra-iovinianum		cited	2	n. 7.	2.7	body-join+title	Hieronymus … Libr. II. n. 7. Allegatur Phil. 3, 20.
+bon-apol-c5	8	p260-1	jerome	epistolae		cited		22. n. 10. seq.	22.10	body-join+note-title	Hieronymus … Epist. 22. n. 10. seq. Post esuries reducat textus originalis plura addit.
+bon-apol-c5	8	p260-2	jerome	epistolae		cited		79. (alias 9.) n. 4.	79.9.4	body-join+note-title	Hieronymus … Epist. 79. (alias 9.) n. 4.
+bon-apol-c5	8	p260-3	jerome	contra-iovinianum		cited	2	n. 6	2.6	body-join+title	Hieronymus … Libr. II. n. 6, ubi allegatur Matth. 19, 21. Cfr. supra pag. 258, nota 9. Secundus loc. est ibid. n. 11, in qu
+bon-apol-c5	8	p260-4	bernard	epistolae		cited		254. n. 5.	254.5	body-join+note-title	Bernardi … Epist. 254. n. 5. In fine allegatur II. Cor. 12, 10. Textus originalis nonnulla interserit et mutat.
+bon-apol-c5	8	p260-5	seneca	epistolae-ad-lucilium		cited		18. § 8.	18.8	body-join+note-title	Senecae … Epist. 18. § 8.
+bon-apol-c5	8	p260-9	augustine			cited		Cap. 14. n. 2.	14.2	body-join	Augustinum … Cap. 14. n. 2. Allegantur I. Tim. 4, 1. et 3.
+bon-apol-c5	8	p260-10	jerome	contra-iovinianum		cited	2	n. 16.	2.16	body-join+title	Hieronymum … Libr. II. n. 16. In principio respicitur I. Tim. 4, 3. et in fine allegatur Matth. 11, 12. Textus originalis p
+bon-apol-c5	8	p261-2	augustine	de-civitate-dei		cited	19	c. 19	19.19	title	August. … XIX. de Civ. Dei c. 19
+bon-apol-c5	8	p261-5	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c5	8	p261-5	jerome	in-matthaeum		cited		15, 12.	15.12	title	Hieron. in Matth. 15, 12.
+bon-apol-c5	8	p261-6	augustine	de-civitate-dei		cited	19	c. 19	19.19	body-join+note-title	Augustinus … Libr. XIX. de Civ. Dei, c. 19; cfr. supra nota 2.
+bon-apol-c5	8	p261-7	jerome	contra-iovinianum		cited	2	n. 6.	2.6	body-join+title	Hieronymus … Libr. II. n. 6. Textus originalis hinc inde plura interserit. Pro reliquas animantes esse creatas Vat. cum edd
+bon-apol-c5	8	p261-9	jerome	epistolae		cited		79. (alias 9.) n. 7.	79.9.7	body-join+note-title	Hieronymus … Epist. 79. (alias 9.) n. 7. Allegantur I. Tim. 4, 4. et Rom. 14, 21, post quem textus originalis nonnulla addi
+bon-apol-c5	8	p261-10	jerome	epistolae		cited		22. n. 8.	22.8	body-join+note-title	Hieronymus … Epist. 22. n. 8. Post veneno in textu originali plura adduntur. — Superius pro contrahitur A B C D G et ed. 1 
+bon-apol-c5	8	p262-5	augustine	confessiones		cited	10	c. 31. n. 46	10.31.46	body-join+title	Augustini … Libr. X. c. 31. n. 46: Non ego immunditiam obsonii timeo, sed immunditiam cupiditatis. Scio, Noe umne carnis g
+bon-apol-c5	8	p262-9	jerome	epistolae		cited		22. n. 8. et 9	22.8.9	body-join+note-title	Hieronymus … Epist. 22. n. 8. et 9, ubi tamen textus originalis multa hinc inde interseruit. De Noe vide Gen. 9, 21; de Eli
+bon-apol-c5	8	p263-1	jerome	contra-iovinianum		cited	1	n. 3.	1.3	body-join+note-title	Hieronymus … Libr. I. adversus Iovinian. n. 3. quatuor propositiones Ioviniani falsas recenset, de quibus prima et tertia s
+bon-apol-c5	8	p263-7	glossa			same-passage				here	Glossa in hunc locum est ordinaria (ex Hesychio).
+bon-apol-c5	8	p263-10	jerome	epistolae		cited		22. n. 7.	22.7	body-join+note-title	Hieronymus … Epist. 22. n. 7. Voci utantur Vat. cum ed. 1 et 2 praefigit vix (etiam contra textum originalem), et pro luxur
+bon-apol-c5	8	p263-11	jerome	epistolae		cited		108. (alias 27.)	108.27	body-join+note-title	Hieronymus … Epist. 108. (alias 27.) ad Eustochium virginem. Epitaphium Paulae matris, n. 20.
+bon-apol-c5	8	p264-1	gregory-the-great	dialogi		cited	4	Cap. 16	4.16	body-join+title	Gregorius … Cap. 16: Unde et hoc quod de Tharsilla, amita mea, in Homiliis [homil. 38. n. 15.] Evangelii dixisse me recolo
+bon-apol-c5	8	p264-2	jerome	contra-iovinianum		cited	2	n. 15.	2.15	body-join+title	Hieronymus … Libr. II. n. 15. Respiciuntur II. Cor. 11, 26. seq. et I. Tim. 5, 23.
+bon-apol-c5	8	p264-3	jerome	contra-iovinianum		cited	2	n. 9-14.	2.9.14	body-join+title	Hieronymi … Libr. II. n. 9-14. — Liber de Vita brachmanorum habetur inter opera incerta Ambrosii.
+bon-apol-c5	8	p264-4	jerome	epistolae		cited		107. (alias 7.) n. 8.	107.7.8	body-join+note-title	Hieronymus … Epist. 107. (alias 7.) n. 8. Pro in polenta et oriza (ita A B C D G et ed. 1) Vat. et ed. 2 cum textu original
+bon-apol-c5	8	p264-8	jerome	contra-iovinianum		cited	2	n. 15.	2.15	body-join+title	Hieronymus … Libr. II. n. 15. Respicitur Matth. 3, 4.
+bon-apol-c5	8	p264-9	jerome	in-matthaeum		cited	1	3, 4	1.3.4	body-join+note-title	Hieronymus … Libr. I. Comment. in Matth. 3, 4: Habitatori solitudinis congruum est, ut... carnis expleret.
+bon-apol-c5	8	p264-10	bede	historia-ecclesiastica		cited	5	c. 15.	5.15	title	Beda V. Histor. ecclesiast. c. 15.
+bon-apol-c5	8	p265-2	augustine	quaestiones-evangeliorum		cited	2	q. 11.	2.11	body-join+title	Augustini … Libr. II. q. 11.
+bon-apol-c5	8	p265-4	gregory-the-great	registrum		cited	11	epist. 45.	11.45	body-join+note-title	Gregorius … Libr. XI. Epist. epist. 45. ad Theoctistam patriciam.
+bon-apol-c5	8	p265-5	augustine	de-doctrina-christiana		cited	3	c. 12. n. 18.	3.12.18	body-join+title	Augustino … Libr. III. c. 12. n. 18.
+bon-apol-c5	8	p265-11	augustine	de-moribus-ecclesiae		cited	2	c. 14. n. 31. et 35.	2.14.31.35	body-join+title	Augustino … Libr. II. c. 14. n. 31. et 35.
+bon-apol-c5	8	p265-12	augustine	contra-faustum		cited	10	Cap. 14	10.14	body-join+title	Augustinus … Cap. 14, ubi pro tempore prohibito textus originalis tempore prophetico.
+bon-apol-c5	8	p266-2	augustine	de-civitate-dei		cited	5	c. 1. et 8.	5.1.8	title	August. V. de Civitate Dei c. 1. et 8.
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.

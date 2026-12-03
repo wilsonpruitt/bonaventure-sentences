@@ -2168,6 +2168,15 @@ const WORKS = {
       // p. 257, where `Capitulum V.` stands full measure (p. 257's eight notes
       // split 6/2 by anchor: nn. 7-8 are Cap. V's).
       4: "Cap. IV: Secundae responsionis prima particula; appetitus martyrii de se perfectus ostenditur, et e contrario fuga martyrii de se imperfecta monstratur",
+      // Read in place at bon-apol-c5: `Capitulum V.` stands full measure at
+      // ~0.53 of p. 257 (unanchored) with its italic two-line subtitle
+      // *Secundae responsionis secunda particula quintumque capitulum, in quo
+      // abstinentiae laus et perfectio declaratur, et eiusdem impugnatio
+      // calumniosa refellitur.* (unanchored); to Cap. V para 31 *... iusto Dei
+      // iudicio semetipsum prius ipse configit.* at ~0.40 of p. 266, where
+      // `Capitulum VI.` stands full measure (p. 266's eight notes split 4/4 by
+      // anchor: nn. 5-8 are Cap. VI's).
+      5: "Cap. V: Secundae responsionis secunda particula; abstinentiae laus et perfectio declaratur, et eiusdem impugnatio calumniosa refellitur",
     },
   },
 };

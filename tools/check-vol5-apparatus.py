@@ -7483,6 +7483,15 @@ KNOWN_TOTALS_VOL8 = {
     255: 6, # apol-c4; paras 10-14; L block nn.1-4 head / R n.4 tail + nn.5-6; n.4 (Ambrose, Epist. 21, Peter's flight) runs over the gutter. Plate-counted at bon-apol-c4 (2026-12-03).
     256: 8, # apol-c4; paras 14-18; L block nn.1-4 head / R n.4 tail + nn.5-8; n.4 (Bede/Glossa on Matt. 26, 56) runs over the gutter. Plate-counted at bon-apol-c4 (2026-12-03).
     257: 8, # BOUNDARY LEAF Cap. IV/V: nn.1-6 are apol-c4's (paras 18 tail-20, Cap. IV closes at *ad ima.* in the right column ~0.53; n.1 anchors para 18 *erat*, n.6 para 20 *superius*); nn.7-8 are apol-c5's (n.7 anchors Cap. V para 1 *Lucas*, n.8 *Corinthios*); `Capitulum V.` stands full measure at ~0.53; L block nn.1-7 head / R n.7 tail + n.8; n.7 (Glossa ordinaria on Luc. 1, 15) runs over the gutter and is c5's. Footer carries signature mark `S. Bonav. - Tom. VIII.` + `33`, not a note. Plate-counted at bon-apol-c4 (2026-12-03).
+    258: 14, # apol-c5; paras 1-4; L block nn.1-7 / R nn.8-14; no runover. Plate-counted at bon-apol-c5 (2026-12-03).
+    259: 11, # apol-c5; paras 4-8; L block nn.1-7 head / R n.7 tail + nn.8-11; n.7 (Glossa interlinearis on 1 Cor. 8, 8) runs over the gutter. Plate-counted at bon-apol-c5 (2026-12-03).
+    260: 11, # apol-c5; paras 8-11; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 (the codices note on iucunda) runs over the gutter. Plate-counted at bon-apol-c5 (2026-12-03).
+    261: 10, # apol-c5; paras 12-14; L block nn.1-4 / R nn.5-10; no runover. Plate-counted at bon-apol-c5 (2026-12-03).
+    262: 9, # apol-c5; paras 15-18; L block nn.1-5 head / R n.5 tail + nn.6-9; n.5 (Augustine, Conf. X c. 31) runs over the gutter. Plate-counted at bon-apol-c5 (2026-12-03).
+    263: 11, # apol-c5; paras 18-21; L block nn.1-4 / R nn.5-11; no runover. Plate-counted at bon-apol-c5 (2026-12-03).
+    264: 11, # apol-c5; paras 21-25; L block nn.1-8 / R nn.9-11; no runover. Plate-counted at bon-apol-c5 (2026-12-03).
+    265: 12, # apol-c5; paras 25-30; L block nn.1-7 head / R n.7 tail + nn.8-12; n.7 (Augustine's passage, De doctr. christ.) runs over the gutter. Footer carries signature mark `S. Bonav. - Tom. VIII.` + `34`, not a note. Plate-counted at bon-apol-c5 (2026-12-03).
+    266: 8, # BOUNDARY LEAF Cap. V/VI: nn.1-4 are apol-c5's (paras 30-31, Cap. V closes at *semetipsum prius ipse configit.* ~0.40; n.1 anchors para 30 *carnis*, n.4 para 31 *doloso*); nn.5-8 are apol-c6's (n.5 anchors Cap. VI para 1 *novae*, n.6 *praedicans*, n.7 *eum*, n.8 *circumstantiarum*); `Capitulum VI.` stands full measure at ~0.42; L block nn.1-6 head / R n.6 tail + nn.7-8; n.6 (Secundum A fuit vel Fr. Robertus de Vegli...) runs over the gutter and is c6's. Plate-counted at bon-apol-c5 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {
