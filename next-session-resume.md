@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-03, **OPUSC. XI *APOLOGIA PAUPERUM* — `bon-apol-c12-b` BUILT (pp. 323–330, 82 entries, zero `[?]`); ALL 15 CHUNKS BUILT, THE WORK'S TEXT IS COMPLETE; NEXT = the Apologia work-close gate (Wilson's rulings), then the next work** — rulings 357–361; chunk commit `78540cf`.)
+> # ⛔⛔⛔ START HERE (2026-12-03) — GATE RUN — DOCKET 362–387 AWAITS WILSON
+>
+> The Opusc. XI *Apologia pauperum* work-close gate was RUN read-only (Sonnet). Record: `manual-review/vol8-apologia-pauperum-gate.md`. Suite all green, ledger byte-identical, 98 leaves / 15 boundaries exact, 13 plates read. Docket 362–387, each with a ⭐ (386 push and 387 deploy carry none; each its own OK; site NOT git-connected; 32+ commits unpushed). Top rulings: 365 *dominium* rule, 367 purse words (*zona* girdle), 368 *caligae* boots, 372/373 small English edits, 376 J-40/41/42 queue, 381 `complete: true` (Classis II stays open), 382 plate deletion (96 files, ~220 MB). Nothing applied: no chunk, flag, plate, push or deploy.
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-03, **OPUSC. XI *APOLOGIA PAUPERUM* — `bon-apol-c12-b` BUILT (pp. 323–330, 82 entries, zero `[?]`); ALL 15 CHUNKS BUILT, THE WORK'S TEXT IS COMPLETE; NEXT = the Apologia work-close gate (Wilson's rulings), then the next work** — rulings 357–361; chunk commit `78540cf`.)
 >
 > **Built:** `vol8/bon-apol-c12-b.md` (`division: 12`, `capitulum: 12`, `section: 2`, `paragraphs: "21-41"`): ¶ 21 mid-leaf p. 323 to ¶ 41 on p. 330, colophon `EXPLICIT APOLOGIA PAUPERUM.` and a printed ornamental rule (Notes line only); p. 331 (Opusc. XII) never read. Per-page notes 323 nn. 7–13 (received) · 324 = 9 · 325 = 15 · 326 = 12 · 327 = 12 · 328 = 14 · 329 = 9 · 330 = 4 (footer opens with the tail of p. 329 n. 9). Runovers: gutter p. 323 n. 7, p. 324 n. 5, p. 328 n. 6, p. 329 n. 6; page p. 329 n. 9. `KNOWN_TOTALS_VOL8` 324–330 added, p. 323 PENDING cleared; `VOL8_WORKS` `apologia-pauperum` stays `complete: false`; roster = 15 chunks (`prol`, `c1`–`c6`, `c7-a/b`, `c8`–`c11`, `c12-a/b`).
 >
