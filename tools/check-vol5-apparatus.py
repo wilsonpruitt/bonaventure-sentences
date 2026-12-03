@@ -7536,6 +7536,12 @@ KNOWN_TOTALS_VOL8 = {
     308: 10, # apol-c10; paras 9-12; L block nn.1-7 head / R n.7 tail + nn.8-10; n.7 (Can. 57, a successori- | bus placuit custodiri) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
     309: 11, # apol-c10; paras 12-16 (the four communitates); L block nn.1-4 / R nn.5-11; no runover. Plate-counted at bon-apol-c10 (2026-12-03).
     310: 9, # BOUNDARY LEAF Cap. X / Cap. XI: nn.1-9 are ALL apol-c10's by body anchor (paras 16-19: quia, communitate, ecclesiasticae, carnalis, praedicat, contentus, mendacium, primae, requirat); Cap. X closes at *... ab erroris devio revocare.* ~0.60 of the leaf; `Capitulum XI.` stands full measure at ~0.68; no Cap. XI anchor on p.310 (para 1 carries none), so c11 starts p.311 at n.1; L block nn.1-6 head / R n.6 tail + nn.7-9; n.6 (1 Tim. 6, 8, et quibus | tegamur) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
+    311: 12, # apol-c11; paras 1-4; L block nn.1-5 / R nn.6-12 (n.6 anchors in the L column); no runover. Plate-counted at bon-apol-c11 (2026-12-03).
+    312: 7, # apol-c11; paras 4-7; L block nn.1-5 head / R n.5 tail + nn.6-7; n.5 (Digest, essent proprie- | tates) runs over the gutter. Plate-counted at bon-apol-c11 (2026-12-03).
+    313: 12, # apol-c11; paras 8-11; L block nn.1-6 / R nn.7-12; no runover. Plate-counted at bon-apol-c11 (2026-12-03).
+    314: 10, # apol-c11; paras 11-14; L block nn.1-3 / R nn.4-10 (nn.4-5 anchor in the L column); no runover. Plate-counted at bon-apol-c11 (2026-12-03).
+    315: 11, # apol-c11; paras 14-17; L block nn.1-5 head / R n.5 tail + nn.6-11; n.5 (edd. Quod, verum etiam uni- | versalem) runs over the gutter. Plate-counted at bon-apol-c11 (2026-12-03).
+    316: 12, # BOUNDARY LEAF Cap. XI / Cap. XII: nn.1-6 are apol-c11's by body anchor (humilitas, textum, columbarum, spiritu, fovere, fiat); Cap. XI closes at *... et spiritus salvus fiat* ~0.27 of the leaf; `Capitulum XII.` stands full measure at ~0.30; nn.7-12 are apol-c12-a's (para 1 n.7 antiquus, n.8 quam, n.9 nodos, n.10 excrescent; para 2 n.11 quarto, n.12 suae); L block nn.1-7 / R n.7 tail + nn.8-12; n.7 (Gen. 3, 1 / Exod. 1, 22) runs over the gutter. Plate-counted at bon-apol-c11 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

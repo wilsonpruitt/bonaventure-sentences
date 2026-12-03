@@ -50435,6 +50435,40 @@ bon-apol-c10	8	apparatus:p310-6	p310-6	scripture	apparatus-explicit	I. Tim. 6, 8
 bon-apol-c10	8	apparatus:p310-7	p310-7	scripture	apparatus-explicit	Psalm. 4, 3	Ps 4:3	A	verse			
 bon-apol-c10	8	apparatus:p310-8	p310-8	scripture	apparatus-explicit	Matth. 23, 13	Matth 23:13	A	verse			
 bon-apol-c10	8	apparatus:p310-9	p310-9	scripture	apparatus-explicit	Gen. 9, 5	Gen 9:5	A	verse			
+bon-apol-c11	8	apparatus:p311-1	p311-1	scripture	apparatus-explicit	Eccli. 11, 33	Eccli 11:33	A	verse			
+bon-apol-c11	8	apparatus:p311-1	p311-1	crossref	lucam	Comment. in Luc. c. 4. n. 48.	bon-luc-c4-v22-30		chunk			
+bon-apol-c11	8	apparatus:p311-2	p311-2	scripture	apparatus-explicit	Luc. 6, 28	Luc 6:28	A	verse			
+bon-apol-c11	8	apparatus:p311-3	p311-3	scripture	apparatus-explicit	Iob 30, 1	Iob 30:1	A	verse			
+bon-apol-c11	8	apparatus:p311-4	p311-4	crossref	page	supra pag. 292, nota 12	bon-apol-c8		chunk			fn-p292-12
+bon-apol-c11	8	apparatus:p311-4	p311-4	scripture	apparatus-explicit	Prov. 30, 17	Prov 30:17	A	verse			
+bon-apol-c11	8	apparatus:p311-5	p311-5	scripture	apparatus-explicit	Iob 30, 1	Iob 30:1	A	verse			
+bon-apol-c11	8	apparatus:p311-6	p311-6	scripture	apparatus-explicit	II. Cor. 11, 1	2Cor 11:1	A	verse			
+bon-apol-c11	8	apparatus:p311-7	p311-7	scripture	apparatus-explicit	II. Cor. 11, 1	2Cor 11:1	A	verse			
+bon-apol-c11	8	apparatus:p311-7	p311-7	scripture	apparatus-explicit	Rom. 1, 22	Rom 1:22	A	verse			
+bon-apol-c11	8	apparatus:p311-8	p311-8	crossref	page	supra pag. 233, nota 1	bon-apol-prol		chunk			fn-p233-1
+bon-apol-c11	8	apparatus:p311-8	p311-8	crossref	page	pag. 235, nota 8	bon-apol-c1		chunk			fn-p235-8
+bon-apol-c11	8	apparatus:p311-8	p311-8	crossref	page	pag. 266, nota 6	bon-apol-c6		chunk			fn-p266-6
+bon-apol-c11	8	apparatus:p311-10	p311-10	scripture	apparatus-explicit	Esther 3, 6	Esth 3:6	A	verse			
+bon-apol-c11	8	apparatus:p311-11	p311-11	scripture	apparatus-explicit	Sap. 2, 24	Sap 2:24	A	verse			
+bon-apol-c11	8	apparatus:p311-12	p311-12	scripture	apparatus-explicit	Gen. 11, 1	Gen 11:1	A	verse			
+bon-apol-c11	8	apparatus:p312-3	p312-3	crossref	page	pag. 69	bon-sent-I-d3-p1-a1-q1		chunk			
+bon-apol-c11	8	apparatus:p313-7	p313-7	scripture	apparatus-explicit	Gen. 1, 16	Gen 1:16	A	verse			
+bon-apol-c11	8	apparatus:p314-1	p314-1	crossref	page	tom. V. pag. 145, nota 7	bon-qpe-q2-a2		chunk			fn-p145-7
+bon-apol-c11	8	apparatus:p314-2	p314-2	crossref	page	supra pag. 233, nota 2	bon-apol-prol		chunk			fn-p233-2
+bon-apol-c11	8	apparatus:p314-2	p314-2	scripture	apparatus-explicit	Mal. 4, 2	Malach 4:2	A	verse			
+bon-apol-c11	8	apparatus:p314-2	p314-2	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-apol-c11	8	apparatus:p314-9	p314-9	crossref	page	supra pag. 312, nota 3	bon-apol-c11		chunk			fn-p312-3
+bon-apol-c11	8	apparatus:p315-1	p315-1	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-apol-c11	8	apparatus:p315-1	p315-1	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-apol-c11	8	apparatus:p315-1	p315-1	scripture	apparatus-explicit	Luc. 9, 3	Luc 9:3	A	verse			
+bon-apol-c11	8	apparatus:p315-2	p315-2	scripture	apparatus-explicit	II. Cor. 11, 27	2Cor 11:27	A	verse			
+bon-apol-c11	8	apparatus:p315-6	p315-6	scripture	apparatus-explicit	Esther 3, 6	Esth 3:6	A	verse			
+bon-apol-c11	8	apparatus:p315-9	p315-9	scripture	apparatus-explicit	Psalm. 73, 22	Ps 73:22	A	verse			
+bon-apol-c11	8	apparatus:p315-11	p315-11	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
+bon-apol-c11	8	apparatus:p316-2	p316-2	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
+bon-apol-c11	8	apparatus:p316-3	p316-3	scripture	apparatus-explicit	Luc. 2, 24	Luc 2:24	A	verse			
+bon-apol-c11	8	apparatus:p316-4	p316-4	scripture	apparatus-explicit	Rom. 2, 28	Rom 2:28	A	verse			
+bon-apol-c11	8	apparatus:p316-6	p316-6	scripture	apparatus-explicit	I. Cor. 5, 5	1Cor 5:5	A	verse			
 bon-apol-c2	8	latin_body		scripture	body-ordinal	ad Corinthios sexto	1Cor 6	C	chapter			
 bon-apol-c2	8	apparatus:p239-6	p239-6	scripture	apparatus-explicit	Iob 38, 2	Iob 38:2	A	verse			
 bon-apol-c2	8	apparatus:p239-8	p239-8	scripture	apparatus-explicit	Rom. 6, 12	Rom 6:12	A	verse			

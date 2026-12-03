@@ -2226,6 +2226,15 @@ const WORKS = {
       // 19 *... ab erroris devio revocare.* at ~0.60 of p. 310;
       // `Capitulum XI.` stands full measure at ~0.68 of p. 310.
       10: "Cap. X: Quartae responsionis prima particula; Religio carentium loculis ab errore defenditur, et verum ius possessionis ecclesiasticae declaratur",
+      // Read in place at bon-apol-c11: `Capitulum XI.` stands full measure at
+      // ~0.68 of p. 310 (unanchored) with its italic three-line subtitle
+      // *Quartae responsionis secunda particula undecimumque capitulum, in quo
+      // professio Fratrum Minorum veraciter carere ostenditur et
+      // appropriatione rerum immobilium sive mobilium et proprietate
+      // pecuniarum tam in proprio quam in communi.* (unanchored); to Cap. XI
+      // para 17 *... et spiritus salvus fiat* at ~0.27 of p. 316;
+      // `Capitulum XII.` stands full measure at ~0.30 of p. 316.
+      11: "Cap. XI: Quartae responsionis secunda particula; professio Fratrum Minorum veraciter carere ostenditur et appropriatione rerum immobilium sive mobilium et proprietate pecuniarum tam in proprio quam in communi",
     },
   },
 };
