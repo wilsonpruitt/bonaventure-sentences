@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-03) — GATE RUN — DOCKET 362–387 AWAITS WILSON
+> # ⛔⛔⛔ START HERE (2026-12-03) — GATE CLOSED — 362–385 APPLIED; push/deploy awaiting Wilson's separate OK; next front: Vol VIII Classis II Opusc. XII
+>
+> Wilson answered "Approve all": items 362–385 applied exactly per their ⭐ (commit `5a77640`; per-item status table at the foot of `manual-review/vol8-apologia-pauperum-gate.md`). `VOL8_WORKS` apologia-pauperum `complete: true`, Classis II stays incomplete; 96 plates pp. 234–329 deleted. Suite re-run green (apparatus 3,431, census 67/67, validate 15/15, build-content 2,527, tsc, `npm run build`, ledger unchanged). **386 push and 387 deploy are NOT approved: nothing pushed, nothing deployed.** Next front: Vol VIII Classis II, Opusc. XII (its own mini-pilot and its own "which model, and go?" first).
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-03) — GATE RUN — DOCKET 362–387 AWAITS WILSON
 >
 > The Opusc. XI *Apologia pauperum* work-close gate was RUN read-only (Sonnet). Record: `manual-review/vol8-apologia-pauperum-gate.md`. Suite all green, ledger byte-identical, 98 leaves / 15 boundaries exact, 13 plates read. Docket 362–387, each with a ⭐ (386 push and 387 deploy carry none; each its own OK; site NOT git-connected; 32+ commits unpushed). Top rulings: 365 *dominium* rule, 367 purse words (*zona* girdle), 368 *caligae* boots, 372/373 small English edits, 376 J-40/41/42 queue, 381 `complete: true` (Classis II stays open), 382 plate deletion (96 files, ~220 MB). Nothing applied: no chunk, flag, plate, push or deploy.
 >
