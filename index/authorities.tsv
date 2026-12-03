@@ -20409,6 +20409,35 @@ bon-apol-c11	8	p313-5	justinian	digesta		cited	41	tit. 2.	41.2	unique-title	Libr
 bon-apol-c11	8	p313-8	justinian	digesta		cited	49	tit. 15	49.15	unique-title	Libr. XLIX. Digest. tit. 15: De captivis et de postliminio et de redemptis ab hostibus; leg.: Eos qui ab hosti
 bon-apol-c11	8	p314-3	jerome			cited		Cap. 7. n. 6-8	7.6.8	body-join	Hieronymus … Cap. 7. n. 6-8, ubi etiam sententia Hieron. ad Nepotianum (epist. 52. alias 2. n. 11.) allegata est.
 bon-apol-c11	8	p314-8	justinian	digesta		cited	3	tit. 5.	3.5	unique-title	Libr. III. Digest. tit. 5. leg. Si hac mente pecuniam procuratori dem etc. (25.).
+bon-apol-c12-a	8	p317-8	gratian			cited		dist. 40. per totam	40	no-title	Gratian., dist. 40. per totam.
+bon-apol-c12-a	8	p317-10	gregory-the-great	regula-pastoralis		cited		p. III. c. 4	3.4	title	Gregor. Regul. pastoral. p. III. c. 4
+bon-apol-c12-a	8	p317-10	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-apol-c12-a	8	p317-11	gregory-the-great	regula-pastoralis		cited		p. II. c. 6 circa finem	2.6	title	Gregor. Regul. pastoral. p. II. c. 6 circa finem
+bon-apol-c12-a	8	p319-5	dionysius	de-ecclesiastica-hierarchia		cited		c. 6. § 3	6.3	body-join+note-title	Dionysius … De Ecclesiastica Hierarchia, c. 6. § 3, ubi secundum versionem abbatis Vercellensis: Summus autem inter eos qu
+bon-apol-c12-a	8	p319-6	jerome			cited				body-join	Hieronymus … Libr. contra Vigilantium, n. 16: Monachus autem non doctoris habet, sed plangentis officium. Pro lugentis (ita
+bon-apol-c12-a	8	p319-7	dionysius	de-ecclesiastica-hierarchia		cited		c. 6. § 3. (de monachis) et c. 5. § 3. et 6. seq.	6.3.5.3.6	anaphor	Dionysius, loc. cit. c. 6. § 3. (de monachis) et c. 5. § 3. et 6. seq.
+bon-apol-c12-a	8	p319-9	augustine	enarrationes-in-psalmos		cited		132. n. 3	132.3	title	August. Enarrat. in Ps. 132. n. 3
+bon-apol-c12-a	8	p319-9	augustine	de-opere-monachorum		cited		c. 28. n. 36.	28.36	title	August. de Opere monachor. c. 28. n. 36.
+bon-apol-c12-a	8	p319-9	isidore	de-ecclesiasticis-officiis		cited	2	c. 16. n. 7.	2.16.7	title	Isidor. II. de Ecclesiast. Officiis c. 16. n. 7.
+bon-apol-c12-a	8	p319-9	bede	in-acta		cited		5, 5	5.5	title	Beda in Act. 5, 5
+bon-apol-c12-a	8	p319-9	isidore	de-ecclesiasticis-officiis		cited	2	c. 16. n. 9	2.16.9	title	Isidor. II. de Ecclesiast. Officiis c. 16. n. 9
+bon-apol-c12-a	8	p319-9	jerome	epistolae		cited		22. n. 34	22.34	title	Hieron. Epist. 22. n. 34
+bon-apol-c12-a	8	p320-9	gregory-the-great	regula-pastoralis		cited		p. II. c. 11	2.11	body-join+note-title	Gregorius … Regul. pastoral. p. II. c. 11: Qui ad officium praedicationis excubant a sacrae lectionis studio non recedant.
+bon-apol-c12-a	8	p320-12	ambrose	in-lucam		cited	7	10, 42. n. 85	7.10.42.85	body-join+note-title	Ambrosius … Libr. VII. in Luc. 10, 42. n. 85: Nec arguas eos et otiosos iudices... Salomon ille pacificus [cfr. I. Paral. 
+bon-apol-c12-a	8	p321-1	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-apol-c12-a	8	p321-1	peter-lombard	in-psalmos		same-passage				here+verse	Petr. Lombard., in hunc loc., ubi pro expositione versus istius allegantur
+bon-apol-c12-a	8	p321-3	augustine	de-haeresibus		cited		haeres. 57	57	title	August. de Haeresibus haeres. 57
+bon-apol-c12-a	8	p321-3	augustine	de-opere-monachorum		cited				title	August. … de Opere monachorum
+bon-apol-c12-a	8	p321-4	augustine	de-opere-monachorum		cited		c. 21. n. 24. seq.	21.24	body-join+note-title	Augustinus … De Opere monachorum, c. 21. n. 24. seq. Textus originalis, paucis hinc inde interiectis, pro artificio substit
+bon-apol-c12-a	8	p321-6	gregory-the-great	moralia		cited	2	c. 30. n. 49	2.30.49	title	Gregor. II. Moral. c. 30. n. 49
+bon-apol-c12-a	8	p321-6	gregory-ix	decretales		cited		libr. V. tit. 12. c. 3	5.12.3	default-work	Decretal. libr. V. tit. 12. c. 3, in qua multa ex Apologia Bonav. sumta inveniuntur; cfr. supra pag. 239, nota 1.
+bon-apol-c12-a	8	p322-1	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c12-a	8	p322-4	ambrose	de-officiis		cited	1		1	body-join+note-title	Ambrosius … Libr. I. de Officiis ministror. c. 30. n. 149: Ceterum Dominus non vult, simul effundi opes, sed dispensari. C
+bon-apol-c12-a	8	p322-4	aristotle	ethica-nicomachea		cited	2	c. 6.	2.6	title	Aristot. II. Ethic. c. 6.
+bon-apol-c12-a	8	p322-5	aristotle	ethica-nicomachea		cited	2	c. 7	2.7	title	Aristot. II. Ethic. c. 7
+bon-apol-c12-a	8	p322-8	prosper	de-vita-contemplativa	true	cited	2	c. 9.	2.9	title	Prosper. … II. de Vita contemplativa c. 9.
+bon-apol-c12-a	8	p323-2	glossa			same-passage				here	Glossa in hunc loc. cfr. supra pag. 293, nota 7.
+bon-apol-c12-a	8	p323-3	jerome	epistolae		cited		71. (alias 28.) n. 3.	71.28.3	body-join+note-title	Hieronymus … Epist. 71. (alias 28.) n. 3. Respicitur Luc. 21, 2. (cfr. Marc. 12, 42; A B C D G et ed. 1 omittunt cum vidua)
 bon-apol-c2	8	p239-8	gregory-the-great	moralia		cited	21	c. 3. n. 7	21.3.7	title	Gregor. XXI. Moral. c. 3. n. 7
 bon-apol-c2	8	p239-8	augustine	de-perfectione-iustitiae		cited				title	August. de Perfectione iustitiae
 bon-apol-c2	8	p239-8	augustine	opus-imperfectum-contra-iulianum		cited	2	n. 226.	2.226	title	August. … II. Operis imperf. contra Iulian. n. 226.

@@ -2235,6 +2235,18 @@ const WORKS = {
       // para 17 *... et spiritus salvus fiat* at ~0.27 of p. 316;
       // `Capitulum XII.` stands full measure at ~0.30 of p. 316.
       11: "Cap. XI: Quartae responsionis secunda particula; professio Fratrum Minorum veraciter carere ostenditur et appropriatione rerum immobilium sive mobilium et proprietate pecuniarum tam in proprio quam in communi",
+      // Read in place at bon-apol-c12-a: `Capitulum XII.` stands full measure at
+      // ~0.30 of p. 316 (unanchored) with its italic two-line subtitle
+      // *Quartae responsionis tertia particula duodecimumque capitulum, in quo
+      // evangelizantium pauperum fructificatio multiformis ostenditur,
+      // eorumque status a multiplicibus cavillationum versutiis defensatur.*
+      // (unanchored). ONE division, TWO chunks (ruling 357): c12-a (`section: 1`,
+      // paras 1-20, pp. 316-323) cut at the para 20/21 boundary mid-leaf of
+      // p. 323 (para 20 ends *... de excessu vitioso culpare.* in the left
+      // column, para 21 begins directly beneath it); c12-b (`section: 2`,
+      // paras 21-41 to the end of the work on p. 330) reuses this entry. p. 323's
+      // thirteen notes split 6/7 by anchor (nn. 7-13 are c12-b's).
+      12: "Cap. XII: Quartae responsionis tertia particula; evangelizantium pauperum fructificatio multiformis ostenditur, eorumque status a multiplicibus cavillationum versutiis defensatur",
     },
   },
 };
