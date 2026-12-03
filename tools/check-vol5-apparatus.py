@@ -7519,7 +7519,17 @@ KNOWN_TOTALS_VOL8 = {
     291: 15, # apol-c8; paras 15-17; L block nn.1-7 / R nn.8-15; n.15 (Isai. 24, 2, textus originalis) runs over the PAGE into the head of p. 292's footer. Plate-counted at bon-apol-c8 (2026-12-03).
     292: 12, # apol-c8; paras 17-19; footer opens with the tail of p. 291 n.15 (not counted here), then L block nn.1-5 head / R n.5 tail + nn.6-12; n.5 (Ambrose Libr. I c.30 n.154, 2 Cor. 8, 15) runs over the gutter. Plate-counted at bon-apol-c8 (2026-12-03).
     293: 12, # apol-c8; paras 19-22; L block nn.1-5 / R nn.6-12; no runover. Plate-counted at bon-apol-c8 (2026-12-03).
-    294: 7, # BOUNDARY LEAF Cap. VIII / Cap. IX: nn.1-4 are apol-c8's (para 22 n.1 *Maria*; para 23 n.2 *dicebat*, n.3 *ibidem*, n.4 *diripi*; Cap. VIII closes at *... sed illicitum rapere aliena.* ~0.43 of the leaf); nn.5-7 are apol-c9's (para 1 n.5 *Dei*, para 1 n.6 *mortem*, para 2 n.7 *sunt*); `Capitulum IX.` stands full measure at ~0.46; L block nn.1-2 / R nn.3-7; no runover. Plate-counted at bon-apol-c8 (2026-12-03).
+    294: 7, # BOUNDARY LEAF Cap. VIII / Cap. IX: nn.1-4 are apol-c8's (para 22 n.1 *Maria*; para 23 n.2 *dicebat*, n.3 *ibidem*, n.4 *diripi*; Cap. VIII closes at *... sed illicitum rapere aliena.* ~0.43 of the leaf); nn.5-7 are apol-c9's (para 1 n.5 *Dei*, para 1 n.6 *mortem*, para 2 n.7 *sunt*); `Capitulum IX.` stands full measure at ~0.46; L block nn.1-2 / R nn.3-7; no runover. Plate-counted at bon-apol-c8 (2026-12-03); nn.5-7 re-derived at bon-apol-c9 (2026-12-03).
+    295: 15, # apol-c9; paras 2-5; L block nn.1-8 / R nn.9-15; no runover. Plate-counted at bon-apol-c9 (2026-12-03).
+    296: 15, # apol-c9; paras 5-9; L block nn.1-7 / R nn.8-15; no runover. Plate-counted at bon-apol-c9 (2026-12-03).
+    297: 8, # apol-c9; paras 9-11; L block nn.1-5 / R nn.6-8; no runover; footer signature mark `S. Bonav. - Tom. VIII.` + `38`, not a note. Plate-counted at bon-apol-c9 (2026-12-03).
+    298: 11, # apol-c9; paras 11-15; L block nn.1-5 + n.6 head / R n.6 tail + nn.7-11; n.6 (textus originalis, Dan. 3, 87) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
+    299: 13, # apol-c9; paras 15-17; L block nn.1-8 head / R n.8 tail + nn.9-13; n.8 (IV. Reg. 1, 8 and 2, 13) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
+    300: 10, # apol-c9; paras 17-19; L block nn.1-8 head / R n.8 tail + nn.9-10; n.8 (Declamationes de colloquio Simonis cum Iesu, XXXVI. n.42 / XL. n.49) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
+    301: 9, # apol-c9; paras 20-22; L block nn.1-5 head / R n.5 tail + nn.6-9; n.5 (Eusebius, Cap. 37) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
+    302: 11, # apol-c9; paras 22-26; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 (Greek, neminem aversans) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
+    303: 9, # apol-c9; paras 26-29; L block nn.1-4 head / R n.4 tail + nn.5-9; n.4 (textus originalis on Chrysostom hom. 38) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
+    304: 10, # BOUNDARY LEAF Cap. IX / Cap. X: n.1 is apol-c9's (para 29 n.1 *latronum*, Matth. 21, 13; Cap. IX closes at *... assumamus armaturam.* ~0.12 of the leaf); nn.2-10 are apol-c10's (para 1 n.2 *cupiditas* onward; to be re-derived there); `Capitulum X.` stands full measure at ~0.21. Plate-counted at bon-apol-c9 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

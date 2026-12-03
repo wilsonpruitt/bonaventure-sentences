@@ -2209,6 +2209,15 @@ const WORKS = {
       // *... sed illicitum rapere aliena.* in p. 294's left column;
       // `Capitulum IX.` stands full measure at ~0.46 of p. 294.
       8: "Cap. VIII: Tertiae responsionis secunda particula; possessionum leviticarum et ecclesiasticarum affluentia monstratur perfectioni paupertatis non esse contraria, sed et commendatio divitiarum ostenditur non esse secura",
+      // Read in place at bon-apol-c9: `Capitulum IX.` stands full measure at
+      // ~0.46 of p. 294 (unanchored), below the last line of Cap. VIII, with
+      // its italic two-line subtitle *Tertiae responsionis tertia particula
+      // nonumque capitulum, in quo abrenuntiationis ratio falsa eliditur, et
+      // penuriosae paupertatis duodenaria praerogativa monstratur.*
+      // (unanchored); to Cap. IX para 29 *... novae responsionis cum
+      // adiutorio Christi assumamus armaturam.* at ~0.12 of p. 304;
+      // `Capitulum X.` stands full measure at ~0.21 of p. 304.
+      9: "Cap. IX: Tertiae responsionis tertia particula; abrenuntiationis ratio falsa eliditur, et penuriosae paupertatis duodenaria praerogativa monstratur",
     },
   },
 };
