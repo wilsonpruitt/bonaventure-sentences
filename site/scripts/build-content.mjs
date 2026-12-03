@@ -2185,6 +2185,20 @@ const WORKS = {
       // *... ita de conversione in posterum gaudeamus.* at the foot of p. 271's
       // right column; `Capitulum VII.` opens p. 272 (wholly Cap. VII's).
       6: "Cap. VI: Secundae responsionis tertia particula; ieiunii arctitudo ut consona perfectioni defenditur, et eius multiplex commendatio subinfertur",
+      // Read in place at bon-apol-c7-a: `Capitulum VII.` stands full measure at
+      // the HEAD of p. 272 (unanchored) with its italic two-line subtitle
+      // *Tertiae responsionis prima particula septimumque capitulum, in quo
+      // voluntaria et penuriosa paupertas fundamentum evangelicae perfectionis
+      // adstruitur, et quae huic videri possunt contraria dissolvuntur.*
+      // (unanchored). ONE division, TWO chunks (ruling 357): c7-a (`section: 1`,
+      // paras 1-20, pp. 272-279) cut at the para 20/21 boundary mid-leaf of
+      // p. 279 (the right column: para 20 ends *... intelligentia sane
+      // capiatur.* and para 21 begins directly beneath it); c7-b (`section: 2`,
+      // paras 21-40 to the top of p. 286) reuses this entry. p. 279's nine notes
+      // split 4/5 by anchor (nn. 5-9 are c7-b's). The two chunks sort by
+      // `section:` (the ordering key after `capitulum`'s peers) and their
+      // breadcrumbs name their paragraph runs ("Cap. 7 (¶¶ 1-20)").
+      7: "Cap. VII: Tertiae responsionis prima particula; voluntaria et penuriosa paupertas fundamentum evangelicae perfectionis adstruitur, et quae huic videri possunt contraria dissolvuntur",
     },
   },
 };
@@ -2364,7 +2378,13 @@ function buildWorkChunkTitle(meta) {
   // Apologia pauperum (Vol VIII Opusc. XI, ruling 357): division N is Capitulum
   // N; Cap. VII and Cap. XII are each two chunks (-a, -b) of one division, so
   // their builders refine this line ("Cap. 7 (a)").
-  if (meta.workSlug === "apologia-pauperum") return `Cap. ${meta.division}`;
+  if (meta.workSlug === "apologia-pauperum") {
+    // Cap. VII (and XII) are two chunks of one division (-a, -b): the
+    // breadcrumb names the paragraph run, as the Vitis Additamentum IV chunks do.
+    const pm = Array.isArray(meta.paragraphs) ? meta.paragraphs : null;
+    if ((meta.division === 7 || meta.division === 12) && pm) return `Cap. ${meta.division} (¶¶ ${pm[0]}–${pm[1]})`;
+    return `Cap. ${meta.division}`;
+  }
   if (meta.workSlug === "vitis-mystica") {
     const VIT_BODY = { 1: [1, 2], 2: [3, 4], 3: [5, 6], 4: [7, 13], 5: [14, 17], 6: [18, 24] };
     const g = VIT_BODY[meta.division];

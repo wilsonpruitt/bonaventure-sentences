@@ -20519,6 +20519,50 @@ bon-apol-c6	8	p271-5	ambrose	de-elia-et-ieiunio		cited		Cap. 7. n. 19. et 20.	7.
 bon-apol-c6	8	p271-6	gregory-the-great	liber-sacramentorum		cited				unique-title	Libr. Sacramentorum, Feria IV. Cinerum, in capite ieiunii. In Missali Romano, Praefatio in Quadragesima: Aeter
 bon-apol-c6	8	p271-7	augustine	sermones		cited		73.	73	body-join+note-title	Augustinus … Serm. 73. in Appendice (alias 230. de Tempore), n. 1. Respicitur Ps. 50, 19: Cor contritum et humiliatum, Deus
 bon-apol-c6	8	p271-8	ambrose	de-elia-et-ieiunio		cited		c. 8. n. 22.	8.22	body-join+note-title	Ambrosius … Libr. de Elia et ieiunio, c. 8. n. 22. Pro castitatis origo textus originalis caritatis illecebra.
+bon-apol-c7-a	8	p272-3	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-a	8	p272-5	augustine	enarrationes-in-psalmos		cited		64. n. 2	64.2	body-join+note-title	Augustino … Enarrat. in Ps. 64. n. 2; XI. de Gen. ad lit. c. 15. n. 20. et XIV. de Civ. Dei, c. 28. Cfr. tom. V. pag. 127,
+bon-apol-c7-a	8	p272-5	augustine	de-genesi-ad-litteram		cited	11	c. 15. n. 20.	11.15.20	body-join+continued	… XI. de Gen. ad lit. c. 15. n. 20.
+bon-apol-c7-a	8	p272-5	augustine	de-civitate-dei		cited	14	c. 28.	14.28	body-join+continued	… XIV. de Civ. Dei c. 28.
+bon-apol-c7-a	8	p272-6	augustine	epistolae		cited				body-join+note-title	Augustino … Epist. I. Ioan. 3, 8.
+bon-apol-c7-a	8	p272-8	bernard	sermones		cited		1.	1	title	Bernard. Serm. 1.
+bon-apol-c7-a	8	p272-11	jerome	epistolae		cited		130. (alias 8.) n. 14.	130.8.14	body-join+note-title	Hieronymus … Epist. 130. (alias 8.) n. 14.
+bon-apol-c7-a	8	p273-4	jerome	epistolae		cited		130. (alias 8.) n. 14.	130.8.14	body-join+note-title	Hieronymus … Epist. 130. (alias 8.) n. 14. Allegatur Act. 4, 34. seq., ubi pro proiiciebant G cum Vulgata ponebant, Hieron.
+bon-apol-c7-a	8	p273-5	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-a	8	p273-5	bede	in-acta		cited				title	Beda … in Act.
+bon-apol-c7-a	8	p273-7	jerome			same-passage				here	Hieron. in hunc locum; secunda iuxta
+bon-apol-c7-a	8	p273-7	augustine	de-consensu-evangelistarum		cited	2	c. 30. n. 74	2.30.74	title	August. II. de Consensu Evangelist. c. 30. n. 74
+bon-apol-c7-a	8	p273-9	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-a	8	p273-9	jerome			same-passage				here	Hieron., in hunc locum.
+bon-apol-c7-a	8	p274-2	jerome	epistolae		cited		52. (alias 2.) n. 11.	52.2.11	body-join+note-title	Hieronymus … Epist. 52. (alias 2.) n. 11.
+bon-apol-c7-a	8	p274-6	bede	in-marcum		cited	3	10, 52	3.10.52	body-join+note-title	Beda … Libr. III. in Marc. 10, 52, ubi exponit Ioan. 12, 26: Si quis mihi ministrat etc. Respicitur Luc. 2, 24.
+bon-apol-c7-a	8	p274-9	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-apol-c7-a	8	p274-10	bede	in-marcum		cited	3	11, 11	3.11.11	body-join+note-title	Beda … Libr. III. in Marc. 11, 11: Et circumspectis omnibus, cum iam vesperae esset hora, exiit in Bethaniam [ubi Laz
+bon-apol-c7-a	8	p274-12	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-a	8	p275-1	jerome	epistolae		cited		22. n. 19.	22.19	body-join+note-title	Hieronymus … Epist. 22. n. 19. Respiciuntur Matth. 10, 10. (de calceamentis) et Ioan. 19, 23. seq. (de divisione vestium).
+bon-apol-c7-a	8	p275-3	john-chrysostom	in-matthaeum		cited		n. 4.	4	title	Chrysost. … in Matth. n. 4.
+bon-apol-c7-a	8	p275-8	bede	in-marcum		cited	2	6, 8.	2.6.8	body-join+note-title	Beda … Libr. II. in Marc. 6, 8. Beda sequitur Gregor., I. Homil. in Evang. homil. 17. n. 5.
+bon-apol-c7-a	8	p275-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 17. n. 5.	1.17.5	title	Gregor. I. Homil. in Evang. homil. 17. n. 5.
+bon-apol-c7-a	8	p275-10	ambrose	in-lucam		cited	6	9, 5. n. 65	6.9.5.65	body-join+note-title	Ambrosius … Libr. VI. in Luc. 9, 5. n. 65, ubi exponitur v. 5: Et quicumque non receperint vos etc., dum verba Nihil tuler
+bon-apol-c7-a	8	p276-1	augustine	de-mirabilibus-sacrae-scripturae	true	cited	3	c. 16. (inter opera Augustini).	3.16	body-join+title	Augustinus … Libr. III. c. 16. (inter opera Augustini). Allegantur Act. 3, 6. et Matth. 10, 9. Cfr. ibid. 4, 10: Illi soli 
+bon-apol-c7-a	8	p276-2	bernard	de-consideratione		cited	2	Cap. 6. n. 10.	2.6.10	body-join+title	Bernardus … Cap. 6. n. 10. Allegantur II. Cor. 11, 28. et Act. 3, 6. — Seq. sententia habetur ibidem.
+bon-apol-c7-a	8	p276-3	jerome	epistolae		cited		123. (alias 11.) n. 15.	123.11.15	body-join+note-title	Hieronymus … Epist. 123. (alias 11.) n. 15. Pro Ageruchiam A B C E Gerontiam, quae lectio etiam in ed. Maurin. in nota adie
+bon-apol-c7-a	8	p276-10	augustine	de-bono-coniugali		cited		Cap. 8. n. 8.	8.8	body-join+title	Augustinus … Cap. 8. n. 8. Pro perfectum textus originalis perfectionem.
+bon-apol-c7-a	8	p277-1	jerome	epistolae		cited		14. (alias 1.) n. 1	14.1.1	body-join+note-title	Hieronymus … Epist. 14. (alias 1.) n. 1: Nolo, te antiquae peregrinationis etc. Allegatur Matth. 6, 33. et respicitur Matth
+bon-apol-c7-a	8	p277-5	gennadius	de-ecclesiasticis-dogmatibus		cited		Cap. 38. (alias 71.).	38.71	body-join+title	Gennadius … Cap. 38. (alias 71.). Pro semel (ita B C D E G cum textu originali) edd. simul.
+bon-apol-c7-a	8	p277-7	bede	in-marcum		cited	1	2, 14	1.2.14	body-join+note-title	Beda … Libr. I. in Marc. 2, 14: Et surgens [Levi Alphaei sive Matthaeus] secutus est eum, ubi Beda, Luc. 5, 28. verbi
+bon-apol-c7-a	8	p277-10	jerome	epistolae		cited		48. (alias 50.) n. 20.	48.50.20	body-join+note-title	Hieronymus … Epist. 48. (alias 50.) n. 20.
+bon-apol-c7-a	8	p278-2	origen	homiliae		cited		16.	16	title	Origenes Homil. 16.
+bon-apol-c7-a	8	p278-2	origen	homiliae-in-genesim		cited				title	Origenes … in Gen.
+bon-apol-c7-a	8	p278-2	ambrose			cited		homil. 16.	16	no-title	Ambros., homil. 16. super Genesi) n. 5. In principio allegatur Luc. 14, 33. et in fine respicitur Num. 18, 20. (cfr. Deut. 18, 2) de levitis
+bon-apol-c7-a	8	p278-3	gregory-the-great	dialogi		cited	3	Cap. 14.	3.14	body-join+title	Gregorius … Cap. 14. Cfr. tom. V. pag. 148, nota 4. Pro ad quod textus originalis ad quem.
+bon-apol-c7-a	8	p278-5	augustine			cited		Cap. 20. n. 1	20.1	body-join	Augustini … Cap. 20. n. 1: « Quae tamen omnia spiritualiter perscrutanda sunt, ne ipse Dominus hominibus impiis contra sua
+bon-apol-c7-a	8	p278-5	augustine	de-mendacio		cited		c. 15. n. 30	15.30	body-join+continued	… de Mendacio c. 15. n. 30
+bon-apol-c7-a	8	p279-2	bede	in-lucam		cited	6	22, 36	6.22.36	body-join+note-title	Beda … Libr. VI. in Luc. 22, 36; vide inferius n. 39. huius capituli, ubi integer locus Bedae affertur. Allegatur Mar
+bon-apol-c7-a	8	p279-2	bede	in-marcum		cited	2	6, 8.	2.6.8	body-join+continued	… II. in Marc. 6, 8.
+bon-apol-c7-a	8	p279-3	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-a	8	p279-3	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 17. n. 7	1.17.7	title	Gregor. I. Homil. in Evang. homil. 17. n. 7
+bon-apol-c7-a	8	p279-3	bede	in-lucam		cited	3	10, 6.	3.10.6	title	Beda III. in Luc. 10, 6.
+bon-apol-c7-a	8	p279-4	augustine	de-consensu-evangelistarum		cited	2	c. 30. n. 73.	2.30.73	title	August. II. de Consensu Evangelist. c. 30. n. 73.
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.

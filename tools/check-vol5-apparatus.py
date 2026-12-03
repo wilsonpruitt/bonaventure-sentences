@@ -7497,6 +7497,14 @@ KNOWN_TOTALS_VOL8 = {
     269: 9, # apol-c6; paras 9-12; L block nn.1-5 head / R n.5 tail + nn.6-9; n.5 (the two Glossae on Matth. 4) runs over the gutter. Plate-counted at bon-apol-c6 (2026-12-03).
     270: 9, # apol-c6; paras 12-16; L block nn.1-8 head / R n.8 tail + n.9; n.8 (Dan. 3, 92 and the original text's variants) runs over the gutter. Plate-counted at bon-apol-c6 (2026-12-03).
     271: 9, # apol-c6; paras 16-20; L block nn.1-5 / R nn.6-9; no runover. Cap. VI closes at *... in posterum gaudeamus.*; p. 272 opens Cap. VII (not yet counted). Plate-counted at bon-apol-c6 (2026-12-03).
+    272: 11, # apol-c7-a; paras 1-3; L block nn.1-7 + n.8 head / R n.8 tail + nn.9-11; n.8 (Bernard, Serm. 1 in Festo omnium Sanct.) runs over the gutter. Cap. VII opens at the head of the leaf (`Capitulum VII.` + two-line subtitle unanchored). Plate-counted at bon-apol-c7-a (2026-12-03).
+    273: 9, # apol-c7-a; paras 3-6; L block nn.1-6 / R nn.7-9; no runover. Footer signature mark `S. Bonav. - Tom. VIII.` + `35`, not a note. Plate-counted at bon-apol-c7-a (2026-12-03).
+    274: 12, # apol-c7-a; paras 6-8; L block nn.1-5 / R nn.6-12; no runover. Plate-counted at bon-apol-c7-a (2026-12-03).
+    275: 11, # apol-c7-a; paras 8-11; L block nn.1-7 / R nn.8-11; no runover. Plate-counted at bon-apol-c7-a (2026-12-03).
+    276: 12, # apol-c7-a; paras 11-14; L block nn.1-5 + n.6 head / R n.6 tail + nn.7-12; n.6 (Rabanus on Matth. 19, 21) runs over the gutter. Plate-counted at bon-apol-c7-a (2026-12-03).
+    277: 11, # apol-c7-a; paras 15-17; L block nn.1-3 + n.4 head / R n.4 tail + nn.5-11; n.4 (Bernard, Declamationes VIII) runs over the gutter; n.11 (Chrysostom on Matth., textual note) runs over the PAGE into p. 278's footer. Plate-counted at bon-apol-c7-a (2026-12-03).
+    278: 6, # apol-c7-a; paras 17-20; footer opens with the tail of p. 277 n.11, then nn.1-3 + n.4 head (L) / n.4 tail + nn.5-6 (R); n.4 (Gregory's Dialogues, Isaac) runs over the gutter. Plate-counted at bon-apol-c7-a (2026-12-03).
+    279: 9, # BOUNDARY LEAF Cap. VII first/second half (cut at para 20/21): nn.1-4 are apol-c7-a's (para 20: n.1 *textus*, n.2 *Beda*, n.3 *Lucae*, n.4 *Rabanus*); nn.5-9 are apol-c7-b's (para 21 n.5 *Nepotianum*, n.6 *homilia*; para 22 n.7 *Nepotianum*, n.8 *Heliodorum*, n.9 *Simonis et Iesu*); para 20 ends *... intelligentia sane capiatur.* at the head of the right column, para 21 begins directly beneath it; L block nn.1-6 / R nn.7-9; no runover. Plate-counted at bon-apol-c7-a (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {
