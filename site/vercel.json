@@ -576,6 +576,21 @@
       "permanent": true
     },
     {
+      "source": "/browse/32/d/:d/q/bon-apol-:unit",
+      "destination": "/apologia-pauperum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/32/d/:d",
+      "destination": "/apologia-pauperum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/32",
+      "destination": "/apologia-pauperum",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

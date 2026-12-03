@@ -327,6 +327,7 @@ const WORK_FACTS = {
   "sex-alis-seraphim": { titleEn: "On the Six Wings of the Seraph", genre: "Mystical treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 223, 231
   "officium-passione": { titleEn: "Office of the Passion of the Lord", genre: "Liturgical office", unit: ["hour", "hours"] }, // Vol VIII ruling 258 (one chunk; the unit names the eight hours of the countLabel)
   "vitis-mystica": { titleEn: "The Mystical Vine, or Treatise on the Passion of the Lord", genre: "Passion meditation", unit: ["chapter", "chapters"] }, // Vol VIII ruling 294
+  "apologia-pauperum": { titleEn: "Apology for the Poor against the Calumniator", genre: "Apologetic treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 357-361 (title proposed at bon-apol-prol: not frozen by a ruling)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -334,6 +335,9 @@ const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} 
 // Vol VIII's class headings (ruling 6), as the pilot's work map prints them.
 // Must match build-progress.mjs's CLASSIS_I.
 const VOL8_CLASSIS_I = "Classis I. Opuscula mystica";
+// Classis II: the contents list's own heading (raw L138) and the p. 231 half-title
+// ("OPUSCULA AD ORDINEM SPECTANTIA"). Must match build-progress.mjs's CLASSIS_II.
+const VOL8_CLASSIS_II = "Classis II. Opuscula ad Ordinem spectantia";
 
 const WORKS = {
   breviloquium: {
@@ -2102,6 +2106,35 @@ const WORKS = {
       15: "Additamentum VI: Caput XLVI (¶¶ 160–177)",
     },
   },
+
+  // TOME VIII, Opusculum XI (Vol VIII rulings 357-361 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/apologia-pauperum-pilot-scouting.md). The first work of
+  // Classis II (Opuscula ad Ordinem spectantia). Slug, book id 32, initial `S`
+  // (*Summi legislatoris*), countLabel "a prologue and 12 capitula". Genuine
+  // (Prolegomena c. I § 1): no attribution label. FIFTEEN chunks (ruling 357),
+  // each division added here only when its chunk lands and its headings are
+  // read in place: 0 bon-apol-prol (Prologus + the capitula list) · 1 c1 ...
+  // 6 c6 · 7 c7-a, c7-b (one division, two chunks) · 8 c8 · 9 c9 · 10 c10 ·
+  // 11 c11 · 12 c12-a, c12-b (one division, two chunks).
+  "apologia-pauperum": {
+    book: 32,
+    tome: 8,
+    title: "Apologia pauperum contra calumniatorem",
+    initial: "S",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Capitula",
+    countLabel: "a prologue and 12 capitula",
+    divisions: {
+      // Read in place at bon-apol-prol: the `OPUSCULUM XI.` / `APOLOGIA
+      // PAUPERUM` / `CONTRA CALUMNIATOREM` display stack (unanchored) and the
+      // full-measure `PROLOGUS¹.` (anchored, p. 233 n. 1, the editors' long
+      // scholion), ¶¶ 1-3 (pp. 233-234), then `CAPITULA HUIUS OPUSCULI.`
+      // (unanchored heading; the table's placement is the editors', p. 234
+      // n. 6) and `EXPLICIUNT CAPITULA. INCIPIT TRACTATUS.`; p. 235 opens Cap. I.
+      0: "Prologus; Capitula huius opusculi",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2276,6 +2309,10 @@ function buildWorkChunkTitle(meta) {
   // ("Capp. I–II" ... "Capp. XVIII–XXIV"); the Additamenta (7-15, `type:
   // additamentum`) are named type-first above until their own chunks add
   // their lines.
+  // Apologia pauperum (Vol VIII Opusc. XI, ruling 357): division N is Capitulum
+  // N; Cap. VII and Cap. XII are each two chunks (-a, -b) of one division, so
+  // their builders refine this line ("Cap. 7 (a)").
+  if (meta.workSlug === "apologia-pauperum") return `Cap. ${meta.division}`;
   if (meta.workSlug === "vitis-mystica") {
     const VIT_BODY = { 1: [1, 2], 2: [3, 4], 3: [5, 6], 4: [7, 13], 5: [14, 17], 6: [18, 24] };
     const g = VIT_BODY[meta.division];

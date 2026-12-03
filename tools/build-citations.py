@@ -1600,6 +1600,16 @@ CROSSREF_SLIPS = [
     ("bon-luc-c2-v1-7", "apparatus:p44-7", "tom. VI. pag. 91, nota 3",
      "T4 — `tom. VI. pag. 91, nota 3` was filed to `bon-eccl-c11-v1-10`, whose note does not match "
      "the citation (same note: `ibid. v. 45` is itself unresolved); unresolvable rather than a wrong `chunk`"),
+    ("bon-apol-prol", "apparatus:p233-1", "pag. 149",
+     "`V. tomo nostrae editionis pag. 149` names Vol V (the Quaestio disputata de paupertate, bon-qpe-q2-a2), but the scanner read the bare `pag.` into the citing volume and filed it to bon-alis-c7; NOT a printed slip, a wrong edge retired (Vol VIII Opusc. XI, bon-apol-prol; J-40 queued: a `V. tomo … pag.` / outside-work page barrier)"),
+    ("bon-apol-prol", "apparatus:p233-1", "pag. 495",
+     "`Chartular. pag. 495` cites Denifle's Chartularium Universitatis Parisiensis, not a page of this edition; NOT a printed slip, a wrong `forward` edge retired (bon-apol-prol; J-40)"),
+    ("bon-apol-prol", "apparatus:p233-1", "ibid. pag. 497, nota 1",
+     "`ibid. pag. 497, nota 1` continues the Chartularium (Denifle), not this volume's p. 497; a wrong `forward` edge retired (bon-apol-prol; J-40)"),
+    ("bon-apol-prol", "apparatus:p233-1", "pag. 415, nota 2",
+     "`Chartular. pag. 415, nota 2` cites Denifle's Chartularium, not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)"),
+    ("bon-apol-prol", "apparatus:p233-1", "ibid. pag. 415, nota 2",
+     "`ibid. pag. 415, nota 2` continues the Chartularium (Denifle), not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)"),
 ]
 
 

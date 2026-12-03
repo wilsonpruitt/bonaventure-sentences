@@ -206,6 +206,10 @@ const VOL7_WORKS = [
 // and /tome/8 as a heading over its works; build-content.mjs's WORKS carries
 // the same string, and the two must agree.
 const CLASSIS_I = "Classis I. Opuscula mystica";
+// Classis II heading: the volume's own contents list ("CLASSIS II. OPUSCULA AD
+// ORDINEM SPECTANTIA.", raw L138) and the Classis II half-title leaf, p. 231
+// ("OPUSCULA AD ORDINEM SPECTANTIA"). Must match build-content.mjs.
+const CLASSIS_II = "Classis II. Opuscula ad Ordinem spectantia";
 const VOL8_WORKS = [
   { slug: "triplici-via", title: "De triplici via", first: 3, last: 27, complete: true, classis: CLASSIS_I },
   { slug: "soliloquium", title: "Soliloquium de quatuor mentalibus exercitiis", first: 28, last: 67, complete: true, classis: CLASSIS_I },
@@ -217,6 +221,7 @@ const VOL8_WORKS = [
   { slug: "sex-alis-seraphim", title: "De sex alis Seraphim", first: 131, last: 151, complete: true, classis: CLASSIS_I },
   { slug: "officium-passione", title: "Officium de passione Domini", first: 152, last: 158, complete: true, classis: CLASSIS_I },
   { slug: "vitis-mystica", title: "Vitis mystica seu Tractatus de passione Domini", first: 159, last: 229, complete: true, classis: CLASSIS_I }, // Vol VIII ruling 352: Classis I complete
+  { slug: "apologia-pauperum", title: "Apologia pauperum contra calumniatorem", first: 233, last: 330, complete: false, classis: CLASSIS_II }, // Vol VIII rulings 357-361; complete: true at the work-close gate
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

@@ -7458,6 +7458,8 @@ KNOWN_TOTALS_VOL8 = {
     227: 15, # vit-add6-n160-177; paras 170-173; L block nn.1-6 / R nn.7-15; no runover. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
     228: 15, # vit-add6-n160-177; paras 173-176; L block nn.1-6 / R nn.7-15; no runover. Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
     229: 5, # vit-add6-n160-177; paras 176-177 and cod. A's Explicit (n.5); L block nn.1-3 / R nn.3-5; n.3 runs over the gutter. The work's last page (p. 230 blank). Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
+    233: 5, # apol-prol; Prologus heading n.1 (the editors' scholion) + nn.2-5 in para 1; L block n.1 head / R n.1 tail + nn.2-5; n.1 runs over the gutter. Work-opening leaf. Plate-counted at bon-apol-prol (2026-12-03).
+    234: 6, # apol-prol; Prologus paras 2-3 + capitula table; L block nn.1-4 / R nn.5-6; no runover. p. 235 opens Cap. I. Plate-counted at bon-apol-prol (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {
