@@ -20503,6 +20503,22 @@ bon-apol-c5	8	p265-5	augustine	de-doctrina-christiana		cited	3	c. 12. n. 18.	3.1
 bon-apol-c5	8	p265-11	augustine	de-moribus-ecclesiae		cited	2	c. 14. n. 31. et 35.	2.14.31.35	body-join+title	Augustino … Libr. II. c. 14. n. 31. et 35.
 bon-apol-c5	8	p265-12	augustine	contra-faustum		cited	10	Cap. 14	10.14	body-join+title	Augustinus … Cap. 14, ubi pro tempore prohibito textus originalis tempore prophetico.
 bon-apol-c5	8	p266-2	augustine	de-civitate-dei		cited	5	c. 1. et 8.	5.1.8	title	August. V. de Civitate Dei c. 1. et 8.
+bon-apol-c6	8	p268-4	augustine	epistolae		cited				title	August. … Epistolas
+bon-apol-c6	8	p268-8	augustine	epistolae		cited		36. (alias 86.) c. 1. n. 2. seqq.	36.86.1.2	title	August. Epist. 36. (alias 86.) c. 1. n. 2. seqq.
+bon-apol-c6	8	p268-9	bede	in-lucam		cited		Cap. 22, 35.	22.35	body-join+title	Beda … Cap. 22, 35. Respicitur Col. 3, 12: Induite... viscera misericordiae, benignitatem, humilitatem, modestiam, pa
+bon-apol-c6	8	p268-10	augustine	de-bono-coniugali		cited		Cap. 21. n. 25.	21.25	body-join+title	Augustinus … Cap. 21. n. 25. Allegatur I. Tim. 5, 23.
+bon-apol-c6	8	p269-4	jerome	epistolae		cited		130. (alias 8.) n. 10.	130.8.10	body-join+note-title	Hieronymus … Epist. 130. (alias 8.) n. 10. Post contra diabolum textus originalis plura addit. Respicitur Matth. 4, 1. seqq
+bon-apol-c6	8	p269-5	john-chrysostom	in-matthaeum		cited		4, 2	4.2	title	Chrysost. … in Matth. 4, 2
+bon-apol-c6	8	p269-5	rabanus-maurus	in-matthaeum		cited		4, 1.	4.1	title	Rabanus in Matth. 4, 1.
+bon-apol-c6	8	p269-9	jerome			cited		Cap. 5. n. 15.	5.15	body-join	Hieronymus … Cap. 5. n. 15.
+bon-apol-c6	8	p270-7	jerome	epistolae		cited		130. (alias 8.) n. 10.	130.8.10	body-join+note-title	Hieronymus … Epist. 130. (alias 8.) n. 10. Allegantur Ps. 34, 13. et 101, 10.
+bon-apol-c6	8	p270-9	ambrose	de-elia-et-ieiunio		cited		c. 9. n. 29-31	9.29.31	body-join+note-title	Ambrosii … Libr. de Elia et ieiunio c. 9. n. 29-31, ubi tamen textus originalis plura interserit. De Iudith vide Iudith 8
+bon-apol-c6	8	p271-2	jerome	contra-iovinianum		cited	2	n. 15.	2.15	body-join+title	Hieronymus … Libr. II. n. 15. Vide Dan. 1, 8. seqq.
+bon-apol-c6	8	p271-4	ambrose	de-elia-et-ieiunio		cited		c. 2. n. 2. seq. et c. 3. n. 4	2.2.3.4	body-join+note-title	Ambrosius … Libr. de Elia et ieiunio, c. 2. n. 2. seq. et c. 3. n. 4, ex quo est ultima propositio Quis enim etc., in qua 
+bon-apol-c6	8	p271-5	ambrose	de-elia-et-ieiunio		cited		Cap. 7. n. 19. et 20.	7.19.20	body-join+same-work	Ambrosius … Cap. 7. n. 19. et 20. Respiciuntur Dan. 3, 23. seqq. (de tribus pueris in camino ignis) et 14, 30. seqq. (de D
+bon-apol-c6	8	p271-6	gregory-the-great	liber-sacramentorum		cited				unique-title	Libr. Sacramentorum, Feria IV. Cinerum, in capite ieiunii. In Missali Romano, Praefatio in Quadragesima: Aeter
+bon-apol-c6	8	p271-7	augustine	sermones		cited		73.	73	body-join+note-title	Augustinus … Serm. 73. in Appendice (alias 230. de Tempore), n. 1. Respicitur Ps. 50, 19: Cor contritum et humiliatum, Deus
+bon-apol-c6	8	p271-8	ambrose	de-elia-et-ieiunio		cited		c. 8. n. 22.	8.22	body-join+note-title	Ambrosius … Libr. de Elia et ieiunio, c. 8. n. 22. Pro castitatis origo textus originalis caritatis illecebra.
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.

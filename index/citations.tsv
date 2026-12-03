@@ -50612,6 +50612,56 @@ bon-apol-c5	8	apparatus:p265-8	p265-8	scripture	apparatus-explicit	Gal. 2, 11	Ga
 bon-apol-c5	8	apparatus:p265-8	p265-8	authority	authority:Bonav.	IV. Sent. d. 3. p. II. a. 3. q. 2.			excluded			
 bon-apol-c5	8	apparatus:p265-9	p265-9	scripture	apparatus-explicit	Luc. 22, 7	Luc 22:7	A	verse			
 bon-apol-c5	8	apparatus:p266-4	p266-4	scripture	apparatus-explicit	Osee 7, 16	Osee 7:16	A	verse			
+bon-apol-c6	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-apol-c6	8	apparatus:p266-6	p266-6	crossref	page	supra pag. 235, nota 8	bon-apol-c1		chunk			fn-p235-8
+bon-apol-c6	8	apparatus:p266-7	p266-7	scripture	apparatus-explicit	Gen. 16, 12	Gen 16:12	A	verse			
+bon-apol-c6	8	apparatus:p267-3	p267-3	scripture	apparatus-explicit	Deut. 32, 4	Deut 32:4	A	verse			
+bon-apol-c6	8	apparatus:p267-4	p267-4	scripture	apparatus-explicit	I. Cor. 7, 7	1Cor 7:7	A	verse			
+bon-apol-c6	8	apparatus:p267-5	p267-5	scripture	apparatus-explicit	Marc. 10, 21	Marc 10:21	A	verse			
+bon-apol-c6	8	apparatus:p267-5	p267-5	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-apol-c6	8	apparatus:p267-6	p267-6	scripture	apparatus-explicit	Ioan. 14, 28	Ioan 14:28	A	verse			
+bon-apol-c6	8	apparatus:p267-6	p267-6	crossref	ioan-paragraph	Comment. in Ioan. c. 14. n. 47.	bon-ioan-c14-v25-31		chunk			n-47
+bon-apol-c6	8	apparatus:p267-6	p267-6	crossref	logical	III. Sent. d. 17. a. 2. q. 1.	bon-sent-III-d17-a2-q1		chunk			
+bon-apol-c6	8	apparatus:p267-6	p267-6	crossref	relative-inherited	ibid. a. 1. q. 1	bon-sent-III-d17-a1-q1		chunk			
+bon-apol-c6	8	apparatus:p267-7	p267-7	scripture	apparatus-explicit	Rom. 14, 4	Rom 14:4	A	verse			
+bon-apol-c6	8	apparatus:p267-8	p267-8	scripture	apparatus-explicit	Eccli. 37, 3	Eccli 37:3	A	verse			
+bon-apol-c6	8	apparatus:p267-8	p267-8	crossref	page	tom. VII. pag. 360, nota 2	bon-luc-c14-v1-6		chunk			fn-p360-2
+bon-apol-c6	8	apparatus:p267-8	p267-8	scripture	apparatus-explicit	Rom. 14, 4	Rom 14:4	A	verse			
+bon-apol-c6	8	apparatus:p268-5	p268-5	scripture	apparatus-explicit	Gen. 1, 2	Gen 1:2	A	verse			
+bon-apol-c6	8	apparatus:p268-5	p268-5	scripture	apparatus-explicit	Ps. 103, 24	Ps 103:24	A	verse			
+bon-apol-c6	8	apparatus:p268-5	p268-5	scripture	apparatus-explicit	Prov. 3, 19	Prov 3:19	A	verse			
+bon-apol-c6	8	apparatus:p268-7	p268-7	scripture	apparatus-explicit	II. Cor. 12, 9	2Cor 12:9	A	verse			
+bon-apol-c6	8	apparatus:p268-9	p268-9	scripture	apparatus-explicit	Col. 3, 12	Col 3:12	A	verse			
+bon-apol-c6	8	apparatus:p268-10	p268-10	scripture	apparatus-explicit	I. Tim. 5, 23	1Tim 5:23	A	verse			
+bon-apol-c6	8	apparatus:p269-1	p269-1	scripture	apparatus-explicit	Matth. 4, 2	Matth 4:2	A	verse			
+bon-apol-c6	8	apparatus:p269-4	p269-4	scripture	apparatus-explicit	Matth. 4, 1	Matth 4:1	A	verse			
+bon-apol-c6	8	apparatus:p269-7	p269-7	scripture	apparatus-explicit	Exod. 34, 28	Exod 34:28	A	verse			
+bon-apol-c6	8	apparatus:p269-7	p269-7	scripture	apparatus-explicit	III. Reg. 19, 8	3Reg 19:8	A	verse			
+bon-apol-c6	8	apparatus:p269-7	p269-7	scripture	apparatus-explicit	Dan. 1, 8	Dan 1:8	A	verse			
+bon-apol-c6	8	apparatus:p269-8	p269-8	scripture	apparatus-explicit	I. Cor. 9, 27	1Cor 9:27	A	verse			
+bon-apol-c6	8	apparatus:p270-3	p270-3	crossref	page	supra pag. 263, nota 1	bon-apol-c5		chunk			fn-p263-1
+bon-apol-c6	8	apparatus:p270-4	p270-4	scripture	apparatus-explicit	Gen. 3, 1	Gen 3:1	A	verse			
+bon-apol-c6	8	apparatus:p270-5	p270-5	scripture	apparatus-explicit	IV. Reg. 2, 11	4Reg 2:11	A	verse			
+bon-apol-c6	8	apparatus:p270-5	p270-5	scripture	apparatus-explicit	Eccli. 48, 9	Eccli 48:9	A	verse			
+bon-apol-c6	8	apparatus:p270-5	p270-5	scripture	apparatus-explicit	Luc. 1, 17	Luc 1:17	A	verse			
+bon-apol-c6	8	apparatus:p270-5	p270-5	scripture	apparatus-explicit	Matth. 3, 1	Matth 3:1	A	verse			
+bon-apol-c6	8	apparatus:p270-6	p270-6	crossref	page	supra pag. 3, nota 4	bon-trip-c1		chunk			fn-p3-4
+bon-apol-c6	8	apparatus:p270-7	p270-7	scripture	apparatus-explicit	Ps. 34, 13	Ps 34:13	A	verse			
+bon-apol-c6	8	apparatus:p270-8	p270-8	scripture	apparatus-explicit	Dan. 3, 15	Dan 3:15	A	verse			
+bon-apol-c6	8	apparatus:p270-9	p270-9	scripture	apparatus-explicit	Iudith 8, 6	Iudith 8:6	A	verse			
+bon-apol-c6	8	apparatus:p270-9	p270-9	scripture	apparatus-explicit	Esther 4, 16	Esth 4:16	A	verse			
+bon-apol-c6	8	apparatus:p271-1	p271-1	scripture	apparatus-explicit	Exod. 24, 12	Exod 24:12	A	verse			
+bon-apol-c6	8	apparatus:p271-2	p271-2	scripture	apparatus-explicit	Dan. 1, 8	Dan 1:8	A	verse			
+bon-apol-c6	8	apparatus:p271-3	p271-3	scripture	apparatus-explicit	III. Reg. 19, 13	3Reg 19:13	A	verse			
+bon-apol-c6	8	apparatus:p271-3	p271-3	scripture	apparatus-explicit	Gen. 3, 9	Gen 3:9	A	verse			
+bon-apol-c6	8	apparatus:p271-4	p271-4	scripture	apparatus-explicit	Matth. 4, 1	Matth 4:1	A	verse			
+bon-apol-c6	8	apparatus:p271-4	p271-4	scripture	apparatus-explicit	III. Reg. 17, 1	3Reg 17:1	A	verse			
+bon-apol-c6	8	apparatus:p271-4	p271-4	scripture	apparatus-explicit	IV. Reg. 1, 10	4Reg 1:10	A	verse			
+bon-apol-c6	8	apparatus:p271-4	p271-4	scripture	apparatus-explicit	III. Reg. 19, 8	3Reg 19:8	A	verse			
+bon-apol-c6	8	apparatus:p271-5	p271-5	scripture	apparatus-explicit	Dan. 3, 23	Dan 3:23	A	verse			
+bon-apol-c6	8	apparatus:p271-7	p271-7	scripture	apparatus-explicit	Ps. 50, 19	Ps 50:19	A	verse			
+bon-apol-c6	8	apparatus:p271-9	p271-9	scripture	apparatus-explicit	Ioel 2, 12	Ioel 2:12	A	verse			
+bon-apol-c6	8	apparatus:p271-9	p271-9	scripture	apparatus-explicit	II. Cor. 1, 3	2Cor 1:3	A	verse			
 bon-apol-prol	8	apparatus:p233-1	p233-1	crossref	page	pag. 149			unresolvable			
 bon-apol-prol	8	apparatus:p233-1	p233-1	crossref	page	pag. 495			unresolvable			
 bon-apol-prol	8	apparatus:p233-1	p233-1	crossref	page	ibid. pag. 497, nota 1			unresolvable			

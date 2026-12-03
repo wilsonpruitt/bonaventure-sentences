@@ -2177,6 +2177,14 @@ const WORKS = {
       // `Capitulum VI.` stands full measure (p. 266's eight notes split 4/4 by
       // anchor: nn. 5-8 are Cap. VI's).
       5: "Cap. V: Secundae responsionis secunda particula; abstinentiae laus et perfectio declaratur, et eiusdem impugnatio calumniosa refellitur",
+      // Read in place at bon-apol-c6: `Capitulum VI.` stands full measure at
+      // ~0.42 of p. 266 (unanchored) with its italic two-line subtitle
+      // *Secundae responsionis tertia particula sextumque capitulum, in quo
+      // ieiunii arctitudo ut consona perfectioni defenditur, et eius multiplex
+      // commendatio subinfertur.* (unanchored); to Cap. VI para 20 (*Epilogus*)
+      // *... ita de conversione in posterum gaudeamus.* at the foot of p. 271's
+      // right column; `Capitulum VII.` opens p. 272 (wholly Cap. VII's).
+      6: "Cap. VI: Secundae responsionis tertia particula; ieiunii arctitudo ut consona perfectioni defenditur, et eius multiplex commendatio subinfertur",
     },
   },
 };
