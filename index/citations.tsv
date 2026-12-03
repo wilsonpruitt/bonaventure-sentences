@@ -50504,6 +50504,47 @@ bon-apol-c3	8	apparatus:p250-11	p250-11	scripture	apparatus-explicit	Luc. 19, 3	
 bon-apol-c3	8	apparatus:p250-11	p250-11	scripture	apparatus-explicit	I. Reg. 17, 4	1Reg 17:4	A	verse			
 bon-apol-c3	8	apparatus:p251-2	p251-2	scripture	apparatus-explicit	III. Reg. 20, 39	3Reg 20:39	A	verse			
 bon-apol-c3	8	apparatus:p251-10	p251-10	scripture	apparatus-explicit	Ps. 21, 7	Ps 21:7	A	verse			
+bon-apol-c4	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-apol-c4	8	latin_body	p253-6	scripture	body-ordinal	Ioannis septimo	Ioan 7:1	B	verse			
+bon-apol-c4	8	latin_body	p255-6	scripture	anaphor->body-ordinal	ibid	Ioan 7:1	B	verse	yes	Ioannis septimo	
+bon-apol-c4	8	apparatus:p252-1	p252-1	scripture	apparatus-explicit	Cant. 4, 4	Cant 4:4	A	verse			
+bon-apol-c4	8	apparatus:p252-5	p252-5	scripture	apparatus-explicit	I. Ioan. 3, 16	1Ioan 3:16	A	verse			
+bon-apol-c4	8	apparatus:p252-5	p252-5	scripture	apparatus-explicit	Phil. 1, 23	Phil 1:23	A	verse			
+bon-apol-c4	8	apparatus:p252-6	p252-6	scripture	apparatus-explicit	II. Tim. 4, 7	2Tim 4:7	A	verse			
+bon-apol-c4	8	apparatus:p252-8	p252-8	crossref	page	tom. I. pag. 202, nota 3	bon-sent-I-d10-a2-q2		chunk			
+bon-apol-c4	8	apparatus:p252-9	p252-9	scripture	apparatus-explicit	Act. 5, 41	Act 5:41	A	verse			
+bon-apol-c4	8	apparatus:p252-10	p252-10	crossref	page	supra pag. 30, nota 7	bon-sol-c1-n1-9		chunk			fn-p30-7
+bon-apol-c4	8	apparatus:p253-1	p253-1	scripture	apparatus-explicit	Cant. 8, 6	Cant 8:6	A	verse			
+bon-apol-c4	8	apparatus:p253-2	p253-2	crossref	page	supra pag. 9, nota 10	bon-trip-c2		chunk			fn-p9-10
+bon-apol-c4	8	apparatus:p253-7	p253-7	scripture	apparatus-explicit	Matth. 26, 39	Matth 26:39	A	verse			
+bon-apol-c4	8	apparatus:p253-7	p253-7	scripture	apparatus-explicit	Phil. 1, 23	Phil 1:23	A	verse			
+bon-apol-c4	8	apparatus:p253-9	p253-9	scripture	apparatus-explicit	Matth. 10, 23	Matth 10:23	A	verse			
+bon-apol-c4	8	apparatus:p253-12	p253-12	scripture	apparatus-explicit	Matth. 10, 5	Matth 10:5	A	verse			
+bon-apol-c4	8	apparatus:p254-1	p254-1	scripture	apparatus-explicit	Gen. 28, 5	Gen 28:5	A	verse			
+bon-apol-c4	8	apparatus:p254-1	p254-1	scripture	apparatus-explicit	I. Reg. 19, 12	1Reg 19:12	A	verse			
+bon-apol-c4	8	apparatus:p254-1	p254-1	scripture	apparatus-explicit	Ier. 26, 21	Ierem 26:21	A	verse			
+bon-apol-c4	8	apparatus:p254-1	p254-1	scripture	apparatus-explicit	I. Mach. 2, 28	1Mach 2:28	A	verse			
+bon-apol-c4	8	apparatus:p254-3	p254-3	scripture	apparatus-explicit	Num. 25, 7	Num 25:7	A	verse			
+bon-apol-c4	8	apparatus:p254-3	p254-3	scripture	apparatus-explicit	Ps. 105, 30	Ps 105:30	A	verse			
+bon-apol-c4	8	apparatus:p254-3	p254-3	scripture	apparatus-explicit	I. Mach. 2, 24-26	1Mach 2:24-26	A	verse			
+bon-apol-c4	8	apparatus:p254-7	p254-7	scripture	apparatus-explicit	I. Reg. 13, 6	1Reg 13:6	A	verse			
+bon-apol-c4	8	apparatus:p254-8	p254-8	authority	authority:Bonav.	III. Sent. d. 34. p. II. a. 1. q. 1.			excluded			
+bon-apol-c4	8	apparatus:p254-9	p254-9	scripture	apparatus-explicit	Exod. 2, 15	Exod 2:15	A	verse			
+bon-apol-c4	8	apparatus:p254-9	p254-9	scripture	apparatus-explicit	IV. Reg. 6, 13	4Reg 6:13	A	verse			
+bon-apol-c4	8	apparatus:p254-9	p254-9	scripture	apparatus-explicit	III. Reg. 19, 3	3Reg 19:3	A	verse			
+bon-apol-c4	8	apparatus:p254-9	p254-9	scripture	apparatus-explicit	Ier. 26, 21	Ierem 26:21	A	verse			
+bon-apol-c4	8	apparatus:p254-9	p254-9	crossref	page	supra pag. 238, nota 6	bon-apol-c1		chunk			fn-p238-6
+bon-apol-c4	8	apparatus:p255-1	p255-1	scripture	apparatus-explicit	Matth. 26, 39	Matth 26:39	A	verse			
+bon-apol-c4	8	apparatus:p255-3	p255-3	scripture	apparatus-explicit	Ioan. 10, 11	Ioan 10:11	A	verse			
+bon-apol-c4	8	apparatus:p255-4	p255-4	scripture	apparatus-explicit	I. Mach. 1, 40	1Mach 1:40	A	verse			
+bon-apol-c4	8	apparatus:p255-6	p255-6	scripture	anaphor->apparatus-explicit	ibid	1Mach 1:40	A	verse	yes	I. Mach. 1, 40	
+bon-apol-c4	8	apparatus:p256-2	p256-2	scripture	apparatus-explicit	I. Tim. 1, 20	1Tim 1:20	A	verse			
+bon-apol-c4	8	apparatus:p256-3	p256-3	scripture	apparatus-explicit	II. Cor. 11, 32	2Cor 11:32	A	verse			
+bon-apol-c4	8	apparatus:p256-3	p256-3	scripture	apparatus-explicit	Act. 9, 24	Act 9:24	A	verse			
+bon-apol-c4	8	apparatus:p256-4	p256-4	scripture	apparatus-explicit	Matth. 26, 70-75	Matth 26:70-75	A	verse			
+bon-apol-c4	8	apparatus:p256-4	p256-4	scripture	apparatus-explicit	Ioan. 21, 15-17	Ioan 21:15-17	A	verse			
+bon-apol-c4	8	apparatus:p256-7	p256-7	crossref	page	supra pag. 254, nota 3	bon-apol-c4		chunk			fn-p254-3
+bon-apol-c4	8	apparatus:p257-5	p257-5	scripture	apparatus-explicit	Hebr. 12, 1	Hebr 12:1	A	verse			
 bon-apol-prol	8	apparatus:p233-1	p233-1	crossref	page	pag. 149			unresolvable			
 bon-apol-prol	8	apparatus:p233-1	p233-1	crossref	page	pag. 495			unresolvable			
 bon-apol-prol	8	apparatus:p233-1	p233-1	crossref	page	ibid. pag. 497, nota 1			unresolvable			

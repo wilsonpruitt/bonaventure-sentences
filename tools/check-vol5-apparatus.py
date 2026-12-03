@@ -7478,6 +7478,11 @@ KNOWN_TOTALS_VOL8 = {
     250: 11, # apol-c3; paras 19-23; L block nn.1-7 head / R n.7 tail + nn.8-11; n.7 (Dionys., de Eccl. Hier.) runs over the gutter. Plate-counted at bon-apol-c3 (2026-12-03).
     251: 13, # apol-c3; paras 23-26; L block nn.1-6 / R nn.7-13, no runover. Plate-counted at bon-apol-c3 (2026-12-03).
     252: 10, # BOUNDARY LEAF Cap. III/IV: NONE of the ten is apol-c3's. Cap. III closes in the top six lines (para 26 to *vel ex protervitate contempsit.*, ~0.18) with no anchor; `Capitulum IV.` stands full measure at ~0.18 and ALL ten notes are apol-c4's by body anchor (n.1 anchors Cap. IV para 1 *munitum*); L block nn.1-6 head / R n.6 tail + nn.7-10; n.6 (Glossa on Phil. 1, 23, Petrus Lombardus) runs over the gutter. Plate-counted at bon-apol-c3 (2026-12-03).
+    253: 12, # apol-c4; paras 2-6; L block nn.1-7 head / R n.7 tail + nn.8-12; n.7 (Augustine, Enarrat. in Ps. 93) runs over the gutter. Plate-counted at bon-apol-c4 (2026-12-03).
+    254: 10, # apol-c4; paras 6-10; L block nn.1-6 / R nn.7-10; no runover. Plate-counted at bon-apol-c4 (2026-12-03).
+    255: 6, # apol-c4; paras 10-14; L block nn.1-4 head / R n.4 tail + nn.5-6; n.4 (Ambrose, Epist. 21, Peter's flight) runs over the gutter. Plate-counted at bon-apol-c4 (2026-12-03).
+    256: 8, # apol-c4; paras 14-18; L block nn.1-4 head / R n.4 tail + nn.5-8; n.4 (Bede/Glossa on Matt. 26, 56) runs over the gutter. Plate-counted at bon-apol-c4 (2026-12-03).
+    257: 8, # BOUNDARY LEAF Cap. IV/V: nn.1-6 are apol-c4's (paras 18 tail-20, Cap. IV closes at *ad ima.* in the right column ~0.53; n.1 anchors para 18 *erat*, n.6 para 20 *superius*); nn.7-8 are apol-c5's (n.7 anchors Cap. V para 1 *Lucas*, n.8 *Corinthios*); `Capitulum V.` stands full measure at ~0.53; L block nn.1-7 head / R n.7 tail + n.8; n.7 (Glossa ordinaria on Luc. 1, 15) runs over the gutter and is c5's. Footer carries signature mark `S. Bonav. - Tom. VIII.` + `33`, not a note. Plate-counted at bon-apol-c4 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

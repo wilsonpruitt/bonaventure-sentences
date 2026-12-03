@@ -2159,6 +2159,15 @@ const WORKS = {
       // `Capitulum IV.` stands full measure (all ten of p. 252's notes are
       // Cap. IV's by body anchor).
       3: "Cap. III: Primae responsionis tertia particula; evangelicae perfectionis integritas panditur, eiusque status sublimis et gradus multiformis aperitur",
+      // Read in place at bon-apol-c4: `Capitulum IV.` stands full measure at
+      // ~0.18 of p. 252 (unanchored) with its italic two-line subtitle
+      // *Secundae responsionis prima particula quartumque capitulum, in quo
+      // appetitus martyrii de se perfectus ostenditur, et e contrario fuga
+      // martyrii de se imperfecta monstratur.* (unanchored); to Cap. IV para 20
+      // *... a virtutum culmine revocat et inclinat ad ima.* at ~0.53 of
+      // p. 257, where `Capitulum V.` stands full measure (p. 257's eight notes
+      // split 6/2 by anchor: nn. 7-8 are Cap. V's).
+      4: "Cap. IV: Secundae responsionis prima particula; appetitus martyrii de se perfectus ostenditur, et e contrario fuga martyrii de se imperfecta monstratur",
     },
   },
 };
