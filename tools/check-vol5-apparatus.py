@@ -7470,6 +7470,14 @@ KNOWN_TOTALS_VOL8 = {
     242: 13, # apol-c2; paras 9-12; L block nn.1-6 / R nn.7-13; no runover. Plate-counted at bon-apol-c2 (2026-12-03).
     243: 11, # apol-c2; paras 12-15; L block nn.1-5 / R nn.6-11; no runover. Plate-counted at bon-apol-c2 (2026-12-03).
     244: 10, # BOUNDARY LEAF Cap. II/III: nn.1-8 are apol-c2's (para 15 to its end *nulla tamen est infectus labe peccati.*, right column ~0.475); nn.9-10 are apol-c3's (n.9 anchors Cap. III para 1 *quidve*, n.10 para 2 *reducit*); L block nn.1-4 / R nn.5-10, no runover. Cap. III opens mid-leaf at ~0.52. Plate-counted at bon-apol-c2 (2026-12-03).
+    245: 10, # apol-c3; paras 2-6; L block nn.1-6 / R nn.7-10; no runover. Plate-counted at bon-apol-c3 (2026-12-03).
+    246: 10, # apol-c3; paras 6-10; L block nn.1-5 head / R n.5 tail + nn.6-10; n.5 (Luke 6, 40 with Bonav., Comment. in Luc.) runs over the gutter. Plate-counted at bon-apol-c3 (2026-12-03).
+    247: 11, # apol-c3; paras 10-13; L block nn.1-7 head / R n.7 tail + nn.8-11; n.7 (Psalm. 131, 2) runs over the gutter. Plate-counted at bon-apol-c3 (2026-12-03).
+    248: 12, # apol-c3; paras 13-17; L block nn.1-3 / R nn.4-12, no runover. Plate-counted at bon-apol-c3 (2026-12-03).
+    249: 10, # apol-c3; paras 17-19; L block nn.1-4 / R nn.5-10, no runover; footer carries signature mark `S. Bonav. - Tom. VIII.` + `32`, not a note. Plate-counted at bon-apol-c3 (2026-12-03).
+    250: 11, # apol-c3; paras 19-23; L block nn.1-7 head / R n.7 tail + nn.8-11; n.7 (Dionys., de Eccl. Hier.) runs over the gutter. Plate-counted at bon-apol-c3 (2026-12-03).
+    251: 13, # apol-c3; paras 23-26; L block nn.1-6 / R nn.7-13, no runover. Plate-counted at bon-apol-c3 (2026-12-03).
+    252: 10, # BOUNDARY LEAF Cap. III/IV: NONE of the ten is apol-c3's. Cap. III closes in the top six lines (para 26 to *vel ex protervitate contempsit.*, ~0.18) with no anchor; `Capitulum IV.` stands full measure at ~0.18 and ALL ten notes are apol-c4's by body anchor (n.1 anchors Cap. IV para 1 *munitum*); L block nn.1-6 head / R n.6 tail + nn.7-10; n.6 (Glossa on Phil. 1, 23, Petrus Lombardus) runs over the gutter. Plate-counted at bon-apol-c3 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

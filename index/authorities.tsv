@@ -20399,6 +20399,45 @@ bon-apol-c2	8	p243-11	ambrose	de-officiis		cited	1	Cap. 11. n. 36. seq.	1.11.36	
 bon-apol-c2	8	p244-2	augustine	de-bono-coniugali		cited		Cap. 10. n. 11.	10.11	body-join+title	Augustinus … Cap. 10. n. 11. Allegantur I. Cor. 7, 36. et 28: Si autem acceperis etc. Cfr. supra pag. 241, nota 3. et 4.
 bon-apol-c2	8	p244-5	jerome	epistolae		cited		120. (alias 150.) c. 1.	120.150.1	body-join+note-title	Hieronymus … Epist. 120. (alias 150.) c. 1.
 bon-apol-c2	8	p244-7	jerome	epistolae		cited		1.	1	body-join+note-title	Hieronymus … Epist. 1. in Appendice, c. 9. Post suadentur perfecta textus originalis plura addit. Haec epistola non est Hie
+bon-apol-c3	8	p245-1	glossa			same-passage				here	Glossa in hunc locum est apud Lyranum interlinearis.
+bon-apol-c3	8	p245-2	prosper	de-vita-contemplativa	true	cited	3	c. 15. n. 4	3.15.4	body-join+title	Prosper … Libr. III. c. 15. n. 4: Sic ergo possunt in hac vita illi esse perfecti, qui perfecte diligunt Deum; et illi p
+bon-apol-c3	8	p245-3	prosper	de-vita-contemplativa	true	cited		Cap. 19, 21.	19.21	body-join+title	Prosper … Cap. 19, 21. — Sententia Hieron. habetur in Epist. 14. (alias 1.) n. 6.
+bon-apol-c3	8	p245-3	jerome	epistolae		cited		14. (alias 1.) n. 6.	14.1.6	title	Hieron. … Epist. 14. (alias 1.) n. 6.
+bon-apol-c3	8	p245-4	augustine	soliloquia		cited	1	c. 6. n. 13	1.6.13	title	August. I. Soliloq. c. 6. n. 13
+bon-apol-c3	8	p245-6	augustine	de-doctrina-christiana		cited	1	c. 40. n. 44.	1.40.44	title	August. I. de Doctr. christiana c. 40. n. 44.
+bon-apol-c3	8	p245-6	augustine	enarrationes-in-psalmos		cited	2	31. n. 5. seq.	2.31.5	title	August. … II. in Ps. 31. n. 5. seq.
+bon-apol-c3	8	p245-7	peter-lombard			same-passage				here	Petr. Lombard. in hunc locum.
+bon-apol-c3	8	p245-7	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-apol-c3	8	p245-9	augustine	de-libero-arbitrio		cited	2	c. 19. n. 53	2.19.53	title	August. II. de Lib. Arb. c. 19. n. 53
+bon-apol-c3	8	p246-4	origen	homiliae		cited		2.	2	title	Origen. Homil. 2.
+bon-apol-c3	8	p246-4	origen	homiliae-in-genesim		cited				title	Origen. … in Gen.
+bon-apol-c3	8	p246-4	augustine	quaestiones-in-heptateuchum		cited		9, 6.	9.6	title	August. Qq. in Gen. 9, 6.
+bon-apol-c3	8	p246-4	augustine	de-civitate-dei		cited	15	c. 26. n. 2	15.26.2	title	August. … XV. de Civ. Dei c. 26. n. 2
+bon-apol-c3	8	p246-4	peter-comestor	historia-scholastica		cited				title	Petr. Comestor Histor. scholast.
+bon-apol-c3	8	p246-7	jerome	epistolae		cited		46. (alias 17.) n. 3	46.17.3	title	Hieron. Epist. 46. (alias 17.) n. 3
+bon-apol-c3	8	p246-8	augustine	de-sermone-domini		cited	1	c. 4. n. 12	1.4.12	title	August. I. de Serm. Domini in monte c. 4. n. 12
+bon-apol-c3	8	p246-9	peter-comestor	historia-scholastica		cited				title	Petr. Comestor Histor. scholast.
+bon-apol-c3	8	p247-8	anselm	de-similitudinibus	true	cited		Cap. 34.	34	body-join+title	Anselmus … Cap. 34. Liber iste non est Anselmi, sed Eadmari, discipuli Anselmi.
+bon-apol-c3	8	p247-11	gregory-the-great	registrum		cited	12	epist. 35. (alias 39.).	12.35.39	body-join+note-title	Gregorius … Libr. XII. Epist. epist. 35. (alias 39.). Pro saecularium turbarum textus originalis curarum saecularium.
+bon-apol-c3	8	p248-1	bernard	de-praecepto-et-dispensatione		cited		Cap. 17. n. 54.	17.54	body-join+title	Bernardus … Cap. 17. n. 54. Pro dum per id, quod textus originalis Et quasi denique secundo baptizamur, cum per hoc quod. 
+bon-apol-c3	8	p248-2	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c3	8	p248-5	aristotle	ethica-nicomachea		cited	2	c. 3	2.3	title	Aristot. II. Ethic. c. 3
+bon-apol-c3	8	p248-7	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c3	8	p248-9	jerome	epistolae		cited		125. (alias 4.) n. 20.	125.4.20	body-join+note-title	Hieronymus … Epist. 125. (alias 4.) n. 20. Allegantur Gen. 12, 1. (cfr. Act. 7, 3.) et Matth. 19, 21.
+bon-apol-c3	8	p248-11	jerome	epistolae		cited		22. n. 15.	22.15	body-join+note-title	Hieronymus … Epist. 22. n. 15.
+bon-apol-c3	8	p249-1	bede	in-marcum		cited	3	10, 24.	3.10.24	title	Beda III. in Marc. 10, 24.
+bon-apol-c3	8	p249-1	jerome	in-matthaeum		cited	3	19, 23.	3.19.23	title	Hieron. III. in Matth. 19, 23.
+bon-apol-c3	8	p249-10	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 30. n. 2.	2.30.2	body-join+note-title	Gregorio … Libr. II. Homil. in Evang. homil. 30. n. 2.
+bon-apol-c3	8	p250-7	dionysius	de-ecclesiastica-hierarchia		cited		c. 5. n. 3. seqq.	5.3	title	Dionys. de Ecclesiast. Hierarch. c. 5. n. 3. seqq.
+bon-apol-c3	8	p250-11	augustine	de-bono-coniugali		cited		Cap. 23. n. 29.	23.29	body-join+title	Augustinus … Cap. 23. n. 29. Ibid. est etiam seq. locus, in quo respiciuntur Luc. 19, 3: Quia statura pusillus erat; et I. 
+bon-apol-c3	8	p251-3	dionysius	de-ecclesiastica-hierarchia		cited		Cap. 1. § 3.	1.3	body-join+title	Dionysius … Cap. 1. § 3. — Superius post comparatio edd. supplent statuum.
+bon-apol-c3	8	p251-4	jerome	epistolae		cited		64. (alias 128.) n. 23.	64.128.23	body-join+note-title	Hieronymus … Epist. 64. (alias 128.) n. 23. Cum textu originali substituimus in fine doctrina populorum pro doctrina Aposto
+bon-apol-c3	8	p251-5	jerome	epistolae		cited		69. (alias 83.) n. 8	69.83.8	body-join+note-title	Hieronymus … Epist. 69. (alias 83.) n. 8: Futurus pastor Ecclesiae talis eligatur, ad cuius comparationem recte grex ceteri
+bon-apol-c3	8	p251-8	augustine	enarrationes-in-psalmos		cited		106. n. 7.	106.7	body-join+note-title	Augustini … Enarrat. in Ps. 106. n. 7.
+bon-apol-c3	8	p251-9	gregory-the-great	moralia		cited	24	c. 25. n. 52.	24.25.52	body-join+note-title	Gregorius … Libr. XXIV. Moral. c. 25. n. 52. in Iob 33, 18. — Superius pro periculi occasionem edd. periculum.
+bon-apol-c3	8	p251-11	gregory-the-great	moralia		cited	2	Cap. 48. n. 75.	2.48.75	body-join+title	Gregorius … Cap. 48. n. 75. Post patet textus originalis multa addit.
+bon-apol-c3	8	p251-12	augustine	de-civitate-dei		cited	10	Cap. 19.	10.19	body-join+title	Augustinus … Cap. 19. Voci administretur textus originalis praefigit teneatur atque.
+bon-apol-c3	8	p251-13	gregory-the-great	moralia		cited	10	Cap. 43. n. 70.	10.43.70	body-join+title	Gregorius … Cap. 43. n. 70.
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.

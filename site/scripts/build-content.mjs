@@ -2150,6 +2150,15 @@ const WORKS = {
       // tamen est infectus labe peccati.* at ~0.475 of p. 244, where `Capitulum
       // III.` stands full measure (p. 244 split 8/2 by anchor).
       2: "Cap. II: Primae responsionis secunda particula; capitalis error circa notificationem perfectionis et imperfectionis eliditur, et verae perfectionis exemplaritas et differentia ipsius ad imperfectionem reseratur",
+      // Read in place at bon-apol-c3: `Capitulum III.` stands full measure at
+      // ~0.51 of p. 244 (unanchored) with its italic two-line subtitle
+      // *Primae responsionis tertia particula tertiumque capitulum, in quo
+      // evangelicae perfectionis integritas panditur, eiusque status sublimis
+      // et gradus multiformis aperitur.* (unanchored); to Cap. III para 26
+      // *... vel ex protervitate contempsit.* at ~0.18 of p. 252, where
+      // `Capitulum IV.` stands full measure (all ten of p. 252's notes are
+      // Cap. IV's by body anchor).
+      3: "Cap. III: Primae responsionis tertia particula; evangelicae perfectionis integritas panditur, eiusque status sublimis et gradus multiformis aperitur",
     },
   },
 };
