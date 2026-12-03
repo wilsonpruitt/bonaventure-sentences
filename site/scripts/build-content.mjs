@@ -2141,6 +2141,15 @@ const WORKS = {
       // ~0.52 of p. 239, where `Capitulum II.` stands full measure (p. 239
       // split 5/4 by anchor).
       1: "Cap. I: Primae responsionis prima particula; calumniatoris intentio perversa detegitur, et verae condescensionis Christi sublimis perfectio declaratur",
+      // Read in place at bon-apol-c2: `Capitulum II.` stands full measure at
+      // ~0.40 of p. 239 (unanchored) with its italic three-line subtitle
+      // *Primae responsionis secunda particula secundumque capitulum, in quo
+      // capitalis error circa notificationem perfectionis et imperfectionis
+      // eliditur, et verae perfectionis exemplaritas et differentia ipsius ad
+      // imperfectionem reseratur.* (unanchored); to Cap. II para 15 *... nulla
+      // tamen est infectus labe peccati.* at ~0.475 of p. 244, where `Capitulum
+      // III.` stands full measure (p. 244 split 8/2 by anchor).
+      2: "Cap. II: Primae responsionis secunda particula; capitalis error circa notificationem perfectionis et imperfectionis eliditur, et verae perfectionis exemplaritas et differentia ipsius ad imperfectionem reseratur",
     },
   },
 };

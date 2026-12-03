@@ -7465,6 +7465,11 @@ KNOWN_TOTALS_VOL8 = {
     237: 9, # apol-c1; paras 6-7; L block nn.1-6 / R nn.7-9; no runover. Plate-counted at bon-apol-c1 (2026-12-03).
     238: 11, # apol-c1; paras 7-10; L block nn.1-7 / R nn.8-11; no runover. Plate-counted at bon-apol-c1 (2026-12-03).
     239: 9, # BOUNDARY LEAF Cap. I/II: nn.1-5 are apol-c1's (paras 10-11, left column to ~0.52; Cap. I ends *quam subiecti.*); nn.6-9 are apol-c2's (n.6 anchors Cap. II para 1 *sententias*, nn.7-9 paras 1-2); L block nn.1-8 head / R n.8 tail + n.9, n.8 (Gregory, Moral. XXI) runs over the gutter and is c2's. Plate-counted at bon-apol-c1 (2026-12-03).
+    240: 13, # apol-c2; paras 2-6; L block nn.1-7 head / R n.7 tail + nn.8-13; n.7 (Augustine, Soliloq.) runs over the gutter. Plate-counted at bon-apol-c2 (2026-12-03).
+    241: 8, # apol-c2; paras 6-9; L block nn.1-3 head / R n.3 tail + nn.4-8; n.3 (Glossa on I Cor. 6, 7) runs over the gutter; nn.6 and 7 print on one line. Plate-counted at bon-apol-c2 (2026-12-03).
+    242: 13, # apol-c2; paras 9-12; L block nn.1-6 / R nn.7-13; no runover. Plate-counted at bon-apol-c2 (2026-12-03).
+    243: 11, # apol-c2; paras 12-15; L block nn.1-5 / R nn.6-11; no runover. Plate-counted at bon-apol-c2 (2026-12-03).
+    244: 10, # BOUNDARY LEAF Cap. II/III: nn.1-8 are apol-c2's (para 15 to its end *nulla tamen est infectus labe peccati.*, right column ~0.475); nn.9-10 are apol-c3's (n.9 anchors Cap. III para 1 *quidve*, n.10 para 2 *reducit*); L block nn.1-4 / R nn.5-10, no runover. Cap. III opens mid-leaf at ~0.52. Plate-counted at bon-apol-c2 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {
