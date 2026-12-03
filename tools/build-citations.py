@@ -1610,6 +1610,8 @@ CROSSREF_SLIPS = [
      "`Chartular. pag. 415, nota 2` cites Denifle's Chartularium, not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)"),
     ("bon-apol-prol", "apparatus:p233-1", "ibid. pag. 415, nota 2",
      "`ibid. pag. 415, nota 2` continues the Chartularium (Denifle), not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)"),
+    ("bon-apol-c1", "apparatus:p235-8", "tom. I. pag. 239",
+     "`Analecta Franciscana, tom. I. pag. 239. 270. et 272.` cites the Analecta (an outside work), but the scanner read `tom. I. pag. 239` as Vol I of this edition and filed it to bon-sent-I-d13-dubia; NOT a printed slip, a wrong `chunk` edge retired (bon-apol-c1; J-40)"),
 ]
 
 

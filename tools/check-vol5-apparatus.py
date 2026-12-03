@@ -7460,6 +7460,11 @@ KNOWN_TOTALS_VOL8 = {
     229: 5, # vit-add6-n160-177; paras 176-177 and cod. A's Explicit (n.5); L block nn.1-3 / R nn.3-5; n.3 runs over the gutter. The work's last page (p. 230 blank). Plate-counted at bon-vit-add6-n160-177 (2026-12-01).
     233: 5, # apol-prol; Prologus heading n.1 (the editors' scholion) + nn.2-5 in para 1; L block n.1 head / R n.1 tail + nn.2-5; n.1 runs over the gutter. Work-opening leaf. Plate-counted at bon-apol-prol (2026-12-03).
     234: 6, # apol-prol; Prologus paras 2-3 + capitula table; L block nn.1-4 / R nn.5-6; no runover. p. 235 opens Cap. I. Plate-counted at bon-apol-prol (2026-12-03).
+    235: 8, # apol-c1; Cap. I opens at the head of the leaf (CAPITULUM I. + subtitle unanchored), paras 1-3; anchors L 1-4 / R 5-8; L block nn.1-7 / R n.8; no runover. Plate-counted at bon-apol-c1 (2026-12-03).
+    236: 10, # apol-c1; paras 3-6; L block nn.1-7 / R nn.8-10; no runover. Plate-counted at bon-apol-c1 (2026-12-03).
+    237: 9, # apol-c1; paras 6-7; L block nn.1-6 / R nn.7-9; no runover. Plate-counted at bon-apol-c1 (2026-12-03).
+    238: 11, # apol-c1; paras 7-10; L block nn.1-7 / R nn.8-11; no runover. Plate-counted at bon-apol-c1 (2026-12-03).
+    239: 9, # BOUNDARY LEAF Cap. I/II: nn.1-5 are apol-c1's (paras 10-11, left column to ~0.52; Cap. I ends *quam subiecti.*); nn.6-9 are apol-c2's (n.6 anchors Cap. II para 1 *sententias*, nn.7-9 paras 1-2); L block nn.1-8 head / R n.8 tail + n.9, n.8 (Gregory, Moral. XXI) runs over the gutter and is c2's. Plate-counted at bon-apol-c1 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

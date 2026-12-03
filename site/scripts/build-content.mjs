@@ -2133,6 +2133,14 @@ const WORKS = {
       // (unanchored heading; the table's placement is the editors', p. 234
       // n. 6) and `EXPLICIUNT CAPITULA. INCIPIT TRACTATUS.`; p. 235 opens Cap. I.
       0: "Prologus; Capitula huius opusculi",
+      // Read in place at bon-apol-c1: `Capitulum I.` heads p. 235 (full measure,
+      // unanchored) with its italic two-line subtitle *Primae responsionis
+      // prima particula primumque capitulum, in quo calumniatoris intentio
+      // perversa detegitur, et verae condescensionis Christi sublimis perfectio
+      // declaratur.* (unanchored); to Cap. I para 11 *... quam subiecti.* at
+      // ~0.52 of p. 239, where `Capitulum II.` stands full measure (p. 239
+      // split 5/4 by anchor).
+      1: "Cap. I: Primae responsionis prima particula; calumniatoris intentio perversa detegitur, et verae condescensionis Christi sublimis perfectio declaratur",
     },
   },
 };
