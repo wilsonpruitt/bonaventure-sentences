@@ -20563,6 +20563,44 @@ bon-apol-c7-a	8	p279-3	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-apol-c7-a	8	p279-3	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 17. n. 7	1.17.7	title	Gregor. I. Homil. in Evang. homil. 17. n. 7
 bon-apol-c7-a	8	p279-3	bede	in-lucam		cited	3	10, 6.	3.10.6	title	Beda III. in Luc. 10, 6.
 bon-apol-c7-a	8	p279-4	augustine	de-consensu-evangelistarum		cited	2	c. 30. n. 73.	2.30.73	title	August. II. de Consensu Evangelist. c. 30. n. 73.
+bon-apol-c7-b	8	p279-5	jerome	epistolae		cited		52. (alias 2.) n. 5.	52.2.5	body-join+note-title	Hieronymi … Epist. 52. (alias 2.) n. 5. Vide paulo inferius notam 7.
+bon-apol-c7-b	8	p279-6	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 32. n. 2.	2.32.2	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 32. n. 2. — Col. 3, 9: Exspoliantes vos veterem hominem cum actibus suis.
+bon-apol-c7-b	8	p279-7	jerome	epistolae		cited				anaphor	Hieron. ibid. praemisit: « Si enim κλῆρος Graece, sors Latine appellatur, propterea vocantur clerici, vel quia de sorte sunt Domini, vel qui
+bon-apol-c7-b	8	p279-8	jerome	epistolae		cited		14. (alias 1.) n. 1	14.1.1	body-join+note-title	Hieronymus … Epist. 14. (alias 1.) n. 1: Nolo pristinarum necessitatum recorderis etc.
+bon-apol-c7-b	8	p280-1	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-b	8	p280-2	jerome	epistolae		cited		145. (alias 35.).	145.35	body-join+note-title	Hieronymus … Epist. 145. (alias 35.). Cfr. de Apostolis Matth. 4, 18. seqq., et de vidua Marc. 12, 41. seqq.; Luc. 21, 1. s
+bon-apol-c7-b	8	p280-3	jerome	epistolae		cited		108. (alias 27.)	108.27	body-join+note-title	Hieronymus … Epist. 108. (alias 27.) ad Eustochium virginem, sive Epitaphium Paulae matris, n. 15. et 30. Textus originalis
+bon-apol-c7-b	8	p280-4	jerome	epistolae		cited		120. (alias 150.) c. 1.	120.150.1	body-join+note-title	Hieronymus … Epist. 120. (alias 150.) c. 1. Allegantur Matth. 19, 21. Cfr. supra pag. 244, nota 5. et 6.
+bon-apol-c7-b	8	p280-5	gregory-the-great	moralia		cited	10	c. 30. n. 49	10.30.49	body-join+note-title	Gregorii … Libr. X. Moral. c. 30. n. 49: Non est ergo census in crimine, sed affectus.
+bon-apol-c7-b	8	p280-10	augustine	sermones		cited		14. (alias 110. de Tempore) c. 1. n. 2	14.110.1.2	body-join+note-title	Augustinus … Serm. 14. (alias 110. de Tempore) c. 1. n. 2, ubi pro divitias textus originalis substituit pecuniam. Ed. Maur
+bon-apol-c7-b	8	p280-11	augustine	sermones		cited		5	5	body-join+note-title	Augustinus … Serm. 5; nunc Serm. 61. c. 9. n. 10: Nihil enim est, quod sic generent divitiae, quomodo superbiam. Omne pomum
+bon-apol-c7-b	8	p281-1	gregory-the-great	moralia		cited	1	Cap. 5. n. 6.	1.5.6	body-join+title	Gregorius … Cap. 5. n. 6. Post tanto et quanto textus originalis addit magis et subinde omittit foris.
+bon-apol-c7-b	8	p281-5	augustine	sermones		cited		14. (alias 110. de Tempore) c. 4. n. 6.	14.110.4.6	body-join+note-title	Augustinus … Serm. 14. (alias 110. de Tempore) c. 4. n. 6. Cfr. supra pag. 280, nota 10.
+bon-apol-c7-b	8	p281-6	gregory-the-great	moralia		cited	5	c. 11. n. 17	5.11.17	body-join+title	Gregorio … Libr. V. c. 11. n. 17: Solus enim in illicitis non cadit qui se aliquando et a licitis caute restringit. — Pro
+bon-apol-c7-b	8	p281-9	ambrose	de-officiis		cited	2	c. 25. n. 128.	2.25.128	body-join+title	Ambrosius … Libr. II. c. 25. n. 128. Allegatur Matth. 10, 9.
+bon-apol-c7-b	8	p281-11	gregory-the-great	moralia		cited	2	Cap. 52. n. 84.	2.52.84	body-join+title	Gregorius … Cap. 52. n. 84. De Nazaraeis cfr. Num. 6, 18.
+bon-apol-c7-b	8	p281-12	jerome	in-matthaeum		cited	3	19, 29	3.19.29	body-join+note-title	Hieronymus … Libr. III. in Matth. 19, 29: Et omnis, qui reliquerit domum... centuplum accipiet etc.; in cuius expositione R
+bon-apol-c7-b	8	p282-1	gregory-the-great	homiliae-in-ezechielem		cited	2	n. 16.	2.16	body-join+title	Gregorius … Libr. II. n. 16. Textus originalis plura hinc inde interserit.
+bon-apol-c7-b	8	p282-4	bede	in-marcum		cited	3	10, 29 seq.	3.10.29	body-join+note-title	Beda … Libr. III. in Marc. 10, 29 seq.
+bon-apol-c7-b	8	p282-6	augustine			cited		Cap. 18. n. 1	18.1	body-join	Augustinus … Cap. 18. n. 1: Si autem in ipso novo testamento, cuius praemium et hereditas ad novum hominem pertinet, tamen 
+bon-apol-c7-b	8	p282-6	augustine	epistolae		cited		157. (alias 89.) c. 4. n. 32.	157.89.4.32	body-join+continued	… Epist. 157. (alias 89.) c. 4. n. 32.
+bon-apol-c7-b	8	p282-7	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-b	8	p282-8	augustine	in-ioannis-evangelium		cited		tr. 122. n. 4.	122.4	body-join+note-title	Augustinus … In Ioan. Evang. tr. 122. n. 4. in Ioan. 21, 3. Allegatur Matth. 6, 33.
+bon-apol-c7-b	8	p282-10	augustine	de-diversis-quaestionibus-83		cited		Quaest. 36. n. 1	36.1	body-join+title	Augustinus … Quaest. 36. n. 1, ubi post adipiscendorum a textu originali additur aut retinendorum.
+bon-apol-c7-b	8	p283-2	bede	in-acta		cited		4, 33.	4.33	title	Beda in Act. 4, 33.
+bon-apol-c7-b	8	p283-3	jerome	epistolae		cited		130. (alias 8.) n. 14	130.8.14	title	Hieron. … Epist. 130. (alias 8.) n. 14
+bon-apol-c7-b	8	p283-6	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-b	8	p283-8	eusebius			cited		libr. I. c. 13. in fine	1.13	no-title	Euseb., libr. I. c. 13. in fine.
+bon-apol-c7-b	8	p283-9	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-apol-c7-b	8	p283-9	peter-lombard			same-passage				here	Petr. Lombard., in hunc locum, affert: Id est continue, id est usque ad hoc tempus (ultimam explicationem exhibet
+bon-apol-c7-b	8	p283-12	augustine			cited		Cap. 4. n. 25.	4.25	body-join	Augustinus … Cap. 4. n. 25. In fine legit textus originalis: non eum istarum rerum franget inopia.
+bon-apol-c7-b	8	p284-3	augustine	de-opere-monachorum		cited		Cap. 5. n. 6.	5.6	body-join+title	Augustinus … Cap. 5. n. 6. Respiciuntur Matth. 4, 11: Et ecce, Angeli accesserunt et ministrabant ei; Ioan. 12, 6. (de locu
+bon-apol-c7-b	8	p284-8	augustine	epistolae		cited		211. (alias 109.) n. 12.	211.109.12	title	August. … Epist. 211. (alias 109.) n. 12.
+bon-apol-c7-b	8	p285-1	prosper	de-vita-contemplativa	true	cited	2	c. 9. n. 2.	2.9.2	body-join+title	Prosper … Libr. II. c. 9. n. 2. In fine textus originalis legit: Quod habet Ecclesia... habet commune, nec aliquid inde 
+bon-apol-c7-b	8	p285-4	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c7-b	8	p285-4	bede	in-lucam		cited		22, 36.	22.36	title	Beda in Luc. 22, 36.
+bon-apol-c7-b	8	p285-5	bede	in-lucam		cited	6	22, 35. seq. V	6.22.35.5	body-join+note-title	Beda … Libr. VI. in Luc. 22, 35. seq. Voci informat textus originalis praefigit discipulos vocique tempore praemittit
+bon-apol-c7-b	8	p285-8	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.
