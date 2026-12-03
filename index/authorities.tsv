@@ -20438,6 +20438,34 @@ bon-apol-c12-a	8	p322-5	aristotle	ethica-nicomachea		cited	2	c. 7	2.7	title	Aris
 bon-apol-c12-a	8	p322-8	prosper	de-vita-contemplativa	true	cited	2	c. 9.	2.9	title	Prosper. … II. de Vita contemplativa c. 9.
 bon-apol-c12-a	8	p323-2	glossa			same-passage				here	Glossa in hunc loc. cfr. supra pag. 293, nota 7.
 bon-apol-c12-a	8	p323-3	jerome	epistolae		cited		71. (alias 28.) n. 3.	71.28.3	body-join+note-title	Hieronymus … Epist. 71. (alias 28.) n. 3. Respicitur Luc. 21, 2. (cfr. Marc. 12, 42; A B C D G et ed. 1 omittunt cum vidua)
+bon-apol-c12-b	8	p323-13	bede	in-marcum		cited	2	6, 8	2.6.8	body-join+note-title	Beda … Libr. II. in Marc. 6, 8, ubi sequitur Gregor., I. Homil. in Evang. homil. 17. n. 5. Cfr. supra pag. 275, nota 
+bon-apol-c12-b	8	p323-13	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 17. n. 5.	1.17.5	title	Gregor. I. Homil. in Evang. homil. 17. n. 5.
+bon-apol-c12-b	8	p324-6	augustine			cited		Cap. 17.	17	body-join	Augustinus … Cap. 17. Cfr. III. Reg. 17, 10. seqq.
+bon-apol-c12-b	8	p324-7	cyprian			cited		c. 15.	15	anaphor-unresolved	Cyprian., loc. cit. c. 15. De seqq. vide supra pag. 320. col. 1.
+bon-apol-c12-b	8	p324-8	jerome	epistolae		cited		12.	12	title	Hieron. Epist. 12.
+bon-apol-c12-b	8	p325-4	gregory-the-great	moralia		cited	14	c. 15. n. 17. seq.	14.15.17	title	Gregor. XIV. Moral. c. 15. n. 17. seq.
+bon-apol-c12-b	8	p325-5	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c12-b	8	p325-13	augustine	de-opere-monachorum		cited		Cap. 17. n. 20	17.20	body-join+title	Augustinus … Cap. 17. n. 20: Ad hoc enim et illa bona opera fidelium subsidio supplendorum necessariorum deesse non debent,
+bon-apol-c12-b	8	p326-2	gregory-the-great	registrum		cited	5	epist. 42. (alias 35.)	5.42.35	body-join+note-title	Gregorius … Libr. V. Epist. epist. 42. (alias 35.): Quamvis enim inaestimabilis sit caelestis patriae dulcedo, quae trahat
+bon-apol-c12-b	8	p326-2	gregory-the-great	moralia		cited	26	c. 13. n. 21	26.13.21	body-join+continued	… XXVI. Moral. c. 13. n. 21
+bon-apol-c12-b	8	p326-4	gregory-the-great	dialogi		cited	1	Cap. 5	1.5	body-join+title	Gregorius … Cap. 5, ubi pro vilescere sentiunt textus originalis viles aspiciunt, qui etiam post et ipsi addit apud semeti
+bon-apol-c12-b	8	p326-6	jerome	epistolae		cited		108. (alias 27.) n. 15.	108.27.15	body-join+note-title	Hieronymus … Epist. 108. (alias 27.) n. 15. Cfr. supra pag. 280, nota 3.
+bon-apol-c12-b	8	p326-10	jerome	epistolae		cited		52. (alias 2.) n. 16.	52.2.16	body-join+note-title	Hieronymus … Epist. 52. (alias 2.) n. 16.
+bon-apol-c12-b	8	p326-11	augustine	sermones		cited		3. n. 11.	3.11	body-join+note-title	Augustinus … Serm. 3. n. 11. Pro Christus non petendo, sed praebendo textus originalis non petenda, sed praebenda (in ed. M
+bon-apol-c12-b	8	p326-12	prosper	de-vita-contemplativa	true	cited	2	c. 9. n. 2.	2.9.2	body-join+note-title	Prosper … Libr. II. de Vita contemplat. c. 9. n. 2. Cfr. supra pag. 285, nota 1. — Superius pro bona plura (ita A B C D)
+bon-apol-c12-b	8	p327-1	john-chrysostom	in-matthaeum		cited		5, 3	5.3	title	Chrysost. … in Matth. 5, 3
+bon-apol-c12-b	8	p327-2	ambrose	de-officiis		cited	2	c. 25. n. 127	2.25.127	body-join+title	Ambrosius … Libr. II. c. 25. n. 127, ubi pro reddit gratiam textus originalis refert gratiam.
+bon-apol-c12-b	8	p327-3	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-apol-c12-b	8	p327-3	bede	in-acta		same-passage				here+verse	Beda in hunc loc.
+bon-apol-c12-b	8	p327-8	augustine	enarrationes-in-psalmos		cited		146, 8. n. 17	146.8.17	title	August. … Enarrat. in Ps. 146, 8. n. 17
+bon-apol-c12-b	8	p327-11	jerome	epistolae		cited		118. (alias 34.) n. 5.	118.34.5	body-join+note-title	Hieronymus … Epist. 118. (alias 34.) n. 5. Post a te textus originalis addit per insulas Dalmatiae, et pro viveres Vat. et 
+bon-apol-c12-b	8	p327-12	bernard	epistolae		cited		103. n. 1.	103.1	body-join+note-title	Bernardus … Epist. 103. n. 1. — Inferius post quam sit D et ed. 2 prosequuntur fieri amicum pauperum et ipsos etc., A B am
+bon-apol-c12-b	8	p328-2	gratian			cited		dist. 91. c. 3	91.3	no-title	Gratian., dist. 91. c. 3, qui etiam ibid. c. 4. alios canones (c. 51. et 53.) ex eodem concilio affert. Cfr. tom. V. pag. 157, nota 8.
+bon-apol-c12-b	8	p328-4	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 14.) ab Innoc. III.
+bon-apol-c12-b	8	p329-4	bernard			cited	1	c. 13. n. 39.	1.13.39	body-join	Bernardus … Libr. I. c. 13. n. 39. (cfr. supra pag. 294, nota 5, in cuius fine de auctore huius tractatus sive epistolae).
+bon-apol-c12-b	8	p329-5	jerome	epistolae		cited		130. (alias 8.) n. 14.	130.8.14	body-join+note-title	Hieronymus … Epist. 130. (alias 8.) n. 14. Cfr. supra pag. 289, nota 12. Allegatur Rom. 14, 5.
+bon-apol-c12-b	8	p329-9	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-apol-c12-b	8	p329-9	rabanus-maurus	in-ecclesiasticum		same-passage				here+verse	Rabanus, in hunc locum: Multi ergo per inopiam delinquunt, sed magis propter inopiam cordis quam corporis, quia multos viros sanctos paupere
 bon-apol-c2	8	p239-8	gregory-the-great	moralia		cited	21	c. 3. n. 7	21.3.7	title	Gregor. XXI. Moral. c. 3. n. 7
 bon-apol-c2	8	p239-8	augustine	de-perfectione-iustitiae		cited				title	August. de Perfectione iustitiae
 bon-apol-c2	8	p239-8	augustine	opus-imperfectum-contra-iulianum		cited	2	n. 226.	2.226	title	August. … II. Operis imperf. contra Iulian. n. 226.
