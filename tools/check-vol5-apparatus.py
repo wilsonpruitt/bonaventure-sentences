@@ -7529,7 +7529,13 @@ KNOWN_TOTALS_VOL8 = {
     301: 9, # apol-c9; paras 20-22; L block nn.1-5 head / R n.5 tail + nn.6-9; n.5 (Eusebius, Cap. 37) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
     302: 11, # apol-c9; paras 22-26; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 (Greek, neminem aversans) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
     303: 9, # apol-c9; paras 26-29; L block nn.1-4 head / R n.4 tail + nn.5-9; n.4 (textus originalis on Chrysostom hom. 38) runs over the gutter. Plate-counted at bon-apol-c9 (2026-12-03).
-    304: 10, # BOUNDARY LEAF Cap. IX / Cap. X: n.1 is apol-c9's (para 29 n.1 *latronum*, Matth. 21, 13; Cap. IX closes at *... assumamus armaturam.* ~0.12 of the leaf); nn.2-10 are apol-c10's (para 1 n.2 *cupiditas* onward; to be re-derived there); `Capitulum X.` stands full measure at ~0.21. Plate-counted at bon-apol-c9 (2026-12-03).
+    304: 10, # BOUNDARY LEAF Cap. IX / Cap. X: n.1 is apol-c9's (para 29 n.1 *latronum*, Matth. 21, 13; Cap. IX closes at *... assumamus armaturam.* ~0.12 of the leaf); nn.2-10 are apol-c10's (para 1 n.2 *cupiditas* onward; to be re-derived there); `Capitulum X.` stands full measure at ~0.21. Plate-counted at bon-apol-c9 (2026-12-03). nn.2-10 re-derived at bon-apol-c10 (2026-12-03): n.2 *cupiditas*, n.3 *mortem*, n.4 *tribuit*, n.5/n.6 *magistrum* x2, n.7 *perversum*, n.8 *superstitiosa*, n.9 *consequentis*, n.10 *dixit*; L block nn.1-5 / R nn.6-10; no runover.
+    305: 11, # apol-c10; paras 4-5; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 (Faustus, quotidiano con- | tentus cibo) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
+    306: 15, # apol-c10; paras 5-8; L block nn.1-9 head / R n.9 tail + nn.10-15; n.9 (Luc. 3, 17, arborum posita est) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
+    307: 13, # apol-c10; paras 8-9; L block nn.1-8 head / R n.8 tail + nn.9-13; n.8 (Gregory Nazianzen Orat. 6, post silentium, | praesente patre) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
+    308: 10, # apol-c10; paras 9-12; L block nn.1-7 head / R n.7 tail + nn.8-10; n.7 (Can. 57, a successori- | bus placuit custodiri) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
+    309: 11, # apol-c10; paras 12-16 (the four communitates); L block nn.1-4 / R nn.5-11; no runover. Plate-counted at bon-apol-c10 (2026-12-03).
+    310: 9, # BOUNDARY LEAF Cap. X / Cap. XI: nn.1-9 are ALL apol-c10's by body anchor (paras 16-19: quia, communitate, ecclesiasticae, carnalis, praedicat, contentus, mendacium, primae, requirat); Cap. X closes at *... ab erroris devio revocare.* ~0.60 of the leaf; `Capitulum XI.` stands full measure at ~0.68; no Cap. XI anchor on p.310 (para 1 carries none), so c11 starts p.311 at n.1; L block nn.1-6 head / R n.6 tail + nn.7-9; n.6 (1 Tim. 6, 8, et quibus | tegamur) runs over the gutter. Plate-counted at bon-apol-c10 (2026-12-03).
 }
 
 KNOWN_TOTALS_BY_VOL = {

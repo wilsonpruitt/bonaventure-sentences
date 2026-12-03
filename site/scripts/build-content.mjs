@@ -2218,6 +2218,14 @@ const WORKS = {
       // adiutorio Christi assumamus armaturam.* at ~0.12 of p. 304;
       // `Capitulum X.` stands full measure at ~0.21 of p. 304.
       9: "Cap. IX: Tertiae responsionis tertia particula; abrenuntiationis ratio falsa eliditur, et penuriosae paupertatis duodenaria praerogativa monstratur",
+      // Read in place at bon-apol-c10: `Capitulum X.` stands full measure at
+      // ~0.21 of p. 304 (unanchored) with its italic two-line subtitle
+      // *Quartae responsionis prima particula decimumque capitulum, in quo
+      // Religio carentium loculis ab errore defenditur, et verum ius
+      // possessionis ecclesiasticae declaratur.* (unanchored); to Cap. X para
+      // 19 *... ab erroris devio revocare.* at ~0.60 of p. 310;
+      // `Capitulum XI.` stands full measure at ~0.68 of p. 310.
+      10: "Cap. X: Quartae responsionis prima particula; Religio carentium loculis ab errore defenditur, et verum ius possessionis ecclesiasticae declaratur",
     },
   },
 };

@@ -50369,6 +50369,72 @@ bon-apol-c1	8	apparatus:p239-1	p239-1	crossref	page	tom. V. pag. 131, nota 6	bon
 bon-apol-c1	8	apparatus:p239-2	p239-2	scripture	apparatus-explicit	Deut. 32, 4	Deut 32:4	A	verse			
 bon-apol-c1	8	apparatus:p239-3	p239-3	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
 bon-apol-c1	8	apparatus:p239-3	p239-3	scripture	apparatus-explicit	Luc. 6, 40	Luc 6:40	A	verse			
+bon-apol-c10	8	latin_body		scripture	body-ordinal	Iudae primo	Iudae 1	C	chapter			
+bon-apol-c10	8	apparatus:p304-2	p304-2	scripture	apparatus-explicit	I. Tim. 6, 10	1Tim 6:10	A	verse			
+bon-apol-c10	8	apparatus:p304-2	p304-2	crossref	page	supra pag. 272, nota 4	bon-apol-c7-a		chunk			fn-p272-4
+bon-apol-c10	8	apparatus:p304-2	p304-2	scripture	apparatus-explicit	Eph. 5, 5	Eph 5:5	A	verse			
+bon-apol-c10	8	apparatus:p304-2	p304-2	scripture	apparatus-explicit	Col. 3, 5	Col 3:5	A	verse			
+bon-apol-c10	8	apparatus:p304-3	p304-3	crossref	page	supra pag. 292, nota 3	bon-apol-c8		chunk			fn-p292-3
+bon-apol-c10	8	apparatus:p304-4	p304-4	scripture	apparatus-explicit	Matth. 26, 49	Matth 26:49	A	verse			
+bon-apol-c10	8	apparatus:p304-5	p304-5	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
+bon-apol-c10	8	apparatus:p304-6	p304-6	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
+bon-apol-c10	8	apparatus:p304-10	p304-10	scripture	apparatus-explicit	Act. 3, 6	Act 3:6	A	verse			
+bon-apol-c10	8	apparatus:p304-10	p304-10	scripture	apparatus-explicit	Isai. 66, 1	Isai 66:1	A	verse			
+bon-apol-c10	8	apparatus:p305-1	p305-1	scripture	apparatus-explicit	Exod. 3, 5	Exod 3:5	A	verse			
+bon-apol-c10	8	apparatus:p305-2	p305-2	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-apol-c10	8	apparatus:p305-3	p305-3	crossref	page	supra pag. 292, nota 12	bon-apol-c8		chunk			fn-p292-12
+bon-apol-c10	8	apparatus:p305-8	p305-8	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-apol-c10	8	apparatus:p305-8	p305-8	scripture	apparatus-explicit	Matth. 25, 35	Matth 25:35	A	verse			
+bon-apol-c10	8	apparatus:p305-9	p305-9	scripture	apparatus-explicit	Col. 3, 18	Col 3:18	A	verse			
+bon-apol-c10	8	apparatus:p305-10	p305-10	scripture	apparatus-explicit	Matth. 10, 38	Matth 10:38	A	verse			
+bon-apol-c10	8	apparatus:p305-10	p305-10	scripture	apparatus-explicit	Luc. 14, 27	Luc 14:27	A	verse			
+bon-apol-c10	8	apparatus:p306-1	p306-1	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-apol-c10	8	apparatus:p306-2	p306-2	scripture	apparatus-explicit	Exod. 3, 5	Exod 3:5	A	verse			
+bon-apol-c10	8	apparatus:p306-2	p306-2	scripture	apparatus-explicit	Iosue 5, 16	Ios 5:16	A	verse			
+bon-apol-c10	8	apparatus:p306-2	p306-2	crossref	page	supra pag. 305, nota 1	bon-apol-c10		chunk			fn-p305-1
+bon-apol-c10	8	apparatus:p306-2	p306-2	crossref	page	supra pag. 275	bon-apol-c7-a		chunk			
+bon-apol-c10	8	apparatus:p306-3	p306-3	crossref	page	supra pag. 276, nota 3	bon-apol-c7-a		chunk			fn-p276-3
+bon-apol-c10	8	apparatus:p306-5	p306-5	scripture	apparatus-explicit	Luc. 22, 35	Luc 22:35	A	verse			
+bon-apol-c10	8	apparatus:p306-8	p306-8	scripture	apparatus-explicit	Luc. 3, 16	Luc 3:16	A	verse			
+bon-apol-c10	8	apparatus:p306-9	p306-9	scripture	apparatus-explicit	Luc. 3, 17	Luc 3:17	A	verse			
+bon-apol-c10	8	apparatus:p306-9	p306-9	scripture	apparatus-explicit	Matth. 3, 12	Matth 3:12	A	verse			
+bon-apol-c10	8	apparatus:p306-10	p306-10	scripture	apparatus-explicit	Marc. 1, 7	Marc 1:7	A	verse			
+bon-apol-c10	8	apparatus:p306-10	p306-10	scripture	apparatus-explicit	Luc. 3, 16	Luc 3:16	A	verse			
+bon-apol-c10	8	apparatus:p306-10	p306-10	scripture	apparatus-explicit	Ioan. 1, 27	Ioan 1:27	A	verse			
+bon-apol-c10	8	apparatus:p306-10	p306-10	crossref	page	tom. III. pag. 466, nota 1	bon-sent-III-d22-dubia		chunk			fn-p466-1
+bon-apol-c10	8	apparatus:p306-10	p306-10	crossref	page	tom. VII. pag. 79, nota 3	bon-luc-c3-v15-20		chunk			fn-p79-3
+bon-apol-c10	8	apparatus:p306-11	p306-11	scripture	apparatus-explicit	Marc. 1, 7	Marc 1:7	A	verse			
+bon-apol-c10	8	apparatus:p306-11	p306-11	scripture	apparatus-explicit	Luc. 3, 16	Luc 3:16	A	verse			
+bon-apol-c10	8	apparatus:p306-12	p306-12	scripture	apparatus-explicit	Marc. 1, 7	Marc 1:7	A	verse			
+bon-apol-c10	8	apparatus:p306-12	p306-12	scripture	apparatus-explicit	Luc. 3, 16	Luc 3:16	A	verse			
+bon-apol-c10	8	apparatus:p306-12	p306-12	scripture	apparatus-explicit	Ioan. 1, 27	Ioan 1:27	A	verse			
+bon-apol-c10	8	apparatus:p306-12	p306-12	crossref	lucam	Comment. in Luc. c. 3. n. 38.	bon-luc-c3-v15-20		chunk			
+bon-apol-c10	8	apparatus:p306-13	p306-13	scripture	apparatus-explicit	Act. 12, 8	Act 12:8	A	verse			
+bon-apol-c10	8	apparatus:p307-2	p307-2	crossref	page	supra pag. 306, nota 5	bon-apol-c10		chunk			fn-p306-5
+bon-apol-c10	8	apparatus:p307-2	p307-2	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-apol-c10	8	apparatus:p307-3	p307-3	scripture	apparatus-explicit	Matth. 6, 34	Matth 6:34	A	verse			
+bon-apol-c10	8	apparatus:p307-8	p307-8	scripture	apparatus-explicit	Ps. 1, 2	Ps 1:2	A	verse			
+bon-apol-c10	8	apparatus:p307-10	p307-10	scripture	apparatus-explicit	Ps. 44, 10	Ps 44:10	A	verse			
+bon-apol-c10	8	apparatus:p307-10	p307-10	crossref	page	supra pag. 250, nota 6	bon-apol-c3		chunk			fn-p250-6
+bon-apol-c10	8	apparatus:p307-10	p307-10	crossref	page	pag. 277, nota 9	bon-apol-c7-a		chunk			fn-p277-9
+bon-apol-c10	8	apparatus:p307-11	p307-11	scripture	apparatus-explicit	Iob 13, 7	Iob 13:7	A	verse			
+bon-apol-c10	8	apparatus:p307-12	p307-12	scripture	apparatus-explicit	Matth. 5, 14	Matth 5:14	A	verse			
+bon-apol-c10	8	apparatus:p307-12	p307-12	scripture	apparatus-explicit	II. Cor. 5, 20	2Cor 5:20	A	verse			
+bon-apol-c10	8	apparatus:p308-2	p308-2	scripture	apparatus-explicit	Ps. 7, 16	Ps 7:16	A	verse			
+bon-apol-c10	8	apparatus:p308-5	p308-5	crossref	relative-bare	ibid.			unresolvable			
+bon-apol-c10	8	apparatus:p309-2	p309-2	scripture	apparatus-explicit	Matth. 22, 21	Matth 22:21	A	verse			
+bon-apol-c10	8	apparatus:p309-3	p309-3	scripture	apparatus-explicit	Ps. 23, 1	Ps 23:1	A	verse			
+bon-apol-c10	8	apparatus:p309-4	p309-4	scripture	apparatus-explicit	Ioan. 1, 33	Ioan 1:33	A	verse			
+bon-apol-c10	8	apparatus:p309-4	p309-4	scripture	apparatus-explicit	Cant. 6, 8	Cant 6:8	A	verse			
+bon-apol-c10	8	apparatus:p309-4	p309-4	scripture	apparatus-explicit	Ps. 113, 15	Ps 113:15	A	verse			
+bon-apol-c10	8	apparatus:p309-7	p309-7	scripture	apparatus-explicit	Ps. 113, 15	Ps 113:15	A	verse			
+bon-apol-c10	8	apparatus:p309-9	p309-9	scripture	apparatus-explicit	Psalm. 44, 11	Ps 44:11	A	verse			
+bon-apol-c10	8	apparatus:p309-11	p309-11	scripture	apparatus-explicit	Act. 4, 32	Act 4:32	A	verse			
+bon-apol-c10	8	apparatus:p310-5	p310-5	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-apol-c10	8	apparatus:p310-6	p310-6	scripture	apparatus-explicit	I. Tim. 6, 8	1Tim 6:8	A	verse			
+bon-apol-c10	8	apparatus:p310-7	p310-7	scripture	apparatus-explicit	Psalm. 4, 3	Ps 4:3	A	verse			
+bon-apol-c10	8	apparatus:p310-8	p310-8	scripture	apparatus-explicit	Matth. 23, 13	Matth 23:13	A	verse			
+bon-apol-c10	8	apparatus:p310-9	p310-9	scripture	apparatus-explicit	Gen. 9, 5	Gen 9:5	A	verse			
 bon-apol-c2	8	latin_body		scripture	body-ordinal	ad Corinthios sexto	1Cor 6	C	chapter			
 bon-apol-c2	8	apparatus:p239-6	p239-6	scripture	apparatus-explicit	Iob 38, 2	Iob 38:2	A	verse			
 bon-apol-c2	8	apparatus:p239-8	p239-8	scripture	apparatus-explicit	Rom. 6, 12	Rom 6:12	A	verse			
