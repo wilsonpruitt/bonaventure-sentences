@@ -690,3 +690,13 @@ The docket of `manual-review/vol8-vitis-mystica-gate-b.md` § THE DOCKET, each *
 354. Opusc. X *Vitis mystica* closes on the record once 331–353 are applied. **Opusc. XI *Apologia pauperum*** (Classis II, pp. 233–330, ≈ 92K words) is next: its own mini-pilot and its own "which model, and go?" before anything is built.
 355. **Wilson approved push and deploy** (ruling 11's "after X" boundary, reached once this docket is applied); carried out by the main session after this apply, push and deploy each as its own step (one deploy per OK; the site is not git-connected).
 356. Gate B recorded as run (`manual-review/vol8-vitis-mystica-gate-b.md`); the J-list extended to J-39 (J-37 anaphor work-words and bare continuations, J-38 Hebrew-psalter barrier, J-39 authorities job).
+
+## Vol VIII rulings 357–361 — Opusc. XI *Apologia pauperum* mini-pilot (Wilson, 2026-12-03: "go with your choices for the decisions, sonnet go for the build")
+
+Scouting sheet: `manual-review/apologia-pauperum-pilot-scouting.md`. Each decision as its ⭐ recommendation:
+
+357. **Chunking: 15 chunks** — `bon-apol-prol` (Prologus + *Capitula* list, pp. 233–235) · `bon-apol-c1` … `c6` · `c7-a`, `c7-b` · `c8` · `c9` · `c10` · `c11` · `c12-a`, `c12-b`. The Cap. VII and Cap. XII cuts at a paragraph boundary near the midpoint, fixed on the plate at the build.
+358. **Prologus n. 1 (the editors' scholion, ¶¶ 1–4, incl. *non ante 1269*) translated in full.**
+359. **The Vol V *Perfectione evangelica* rulings bind** (*dominium* split by sense, *ius/lex* held; census per site).
+360. **Register:** *abdicatio / abrenuntiatio / renuntiatio* kept as three words (abdication / abrenunciation / renunciation); *loculi* = "purses"; both tested on the census at the first chunk that carries them, any departure disclosed in that chunk's Notes and carried to the work-close gate.
+361. **Go: Sonnet builds all fifteen chunks**, one subagent per chunk, sequentially; Wilson's rulings at the work-close gate (Gate B-style docket). Budget ≈ 8–12M tokens all-in. Push and deploy are NOT covered (each its own OK).
