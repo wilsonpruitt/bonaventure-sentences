@@ -1,4 +1,4 @@
-# Vol VIII — Opusc. XI *Apologia pauperum* WORK-CLOSE GATE (pp. 233–330; rulings 357–361) — RUN, DOCKET 362–387 AWAITS WILSON
+# Vol VIII — Opusc. XI *Apologia pauperum* WORK-CLOSE GATE (pp. 233–330; rulings 357–361) — DOCKET 362–385 APPLIED (Wilson: "Approve all", 2026-12-03); 386 / 387 NOT APPROVED
 
 **STATUS: RUN 2026-12-03 (Sonnet, read-only).** Nothing was applied: no chunk text, no Notes, no tool, no site file, no plate, no `VOL8_WORKS` flag, no push, no deploy, no `git stash`. The three-step ledger was re-run and is **byte-identical** to the committed files (`git status` clean after it). The only files this gate writes are this record and the START HERE block in `next-session-resume.md`. **Scope:** all fifteen chunks of the work, `bon-apol-prol`, `c1`–`c6`, `c7-a`, `c7-b`, `c8`–`c11`, `c12-a`, `c12-b` (1,036 apparatus entries, pp. 233–330); last chunk commits `78540cf` + `dee1711`.
 
@@ -225,3 +225,38 @@ npx vercel deploy --prod --prebuilt --archive=tgz      # add --scope wilson-prui
 | paragraphs / titles | 15 / 15 `paragraphs:` = printed ¶ runs; the four c7 / c12 pair titles render |
 
 Nothing pushed; nothing deployed; no plate deleted; no chunk edited; no `git stash`. Unpushed: 32 commits before this record.
+
+---
+
+## APPLIED STATUS (2026-12-03, after Wilson's "Approve all" = items 362-385 exactly as their star recommendations)
+
+| item | status |
+|---|---|
+| 362 title (a) ratify as built | APPLIED (record only; ALREADY SO in code) |
+| 363 Capitula table stays in `bon-apol-prol` | APPLIED (record only) |
+| 364 rulings 357-361 recorded as applied | APPLIED (record) |
+| 365 *dominium* rule (a) | APPLIED (rule recorded; census stands, no edit) |
+| 366 c7-a ¶ 3 pair | APPLIED: "dominion and ownership" (+ Notes row); 13 other "property" sites ratified as listed |
+| 367 *zona* "girdle" | APPLIED: c7-a ¶ 5 and c8 ¶ 19 "in your girdles" (+ Notes, c8 Notes row rewritten); *loculi* / *sacculus* stay "purse" |
+| 368 *caliga* "boots" | APPLIED: c7-a ¶ 8 "no boots to take away", ¶ 12 "no boots on the feet" (+ Notes); *calceamentum* stays "shoe" |
+| 369 "On the Duties" | APPLIED: c12-b ¶ 31 "On Duties" (+ Notes row) |
+| 370 *notificatio* | APPLIED (ratified, no edit) |
+| 371 *cumulus* / *culmen* | APPLIED (ratified, no edit) |
+| 372 *intellectus / affectus* | APPLIED: c3 ¶ 8 "limpid in the intellect" (+ Notes row) |
+| 373 *abdicat* | APPLIED: c6 ¶ 20 and p. 271 n. 7 "abdicates" (+ Notes row) |
+| 374 registers (i)-(x) ratify-all | APPLIED (ratified) |
+| 375 printed slips as built | APPLIED (no annotation added) |
+| 376 J-40 / J-41 / J-42 | APPLIED as QUEUED tool jobs, with the test cases above; nothing built |
+| 377 carried-items file | APPLIED, but see note: the docket recommendation (a) was "superseded" header only; the five errors were ALSO corrected in place per Wilson's task brief |
+| 378 Douay adjustments ratified as a class | APPLIED (ratified) |
+| 379 no `tr-` notes | APPLIED (record) |
+| 380 Classis II heading | APPLIED (ratified, already live) |
+| 381 `VOL8_WORKS` apologia-pauperum | APPLIED: `complete: true`; Classis II stays incomplete (no per-Classis flag; Opusc. XII-XV unbuilt); full site build passes |
+| 382 plates | APPLIED: 96 files p-234..p-329 deleted, ~210 MiB freed (docket said 220.1 MB); `raw/vision/vol8/` 122 -> 26 files (28 MiB); keep files verified present (p-233, p-330, 231, plate-lignum-vitae, etc.) |
+| 383 derived data / QA slips label | APPLIED (record; the six rows go when J-40 lands) |
+| 384 close Opusc. XI | APPLIED: closed |
+| 385 burn tally | APPLIED: recorded as ESTIMATED, NOT MEASURED |
+| **386 push** | **NOT APPROVED, awaiting Wilson's own OK; not pushed** |
+| **387 deploy** | **NOT APPROVED, awaiting Wilson's own OK; not deployed, vercel not run** |
+
+**Suite after the apply:** apparatus vol8 67 chunks / 3,431 entries, all pass; census vol8 67/67, 207 runovers, rosters agree; validate-chunk 15/15; live flags none; polish-style-scan corpus 11 issues / 6 chunks (unchanged, zero ours); build-content 2,527/2,527; tsc clean; npm run build exit 0; three-step ledger re-run, crossref 2,001 / 11,980, authorities 21,323 (unchanged).

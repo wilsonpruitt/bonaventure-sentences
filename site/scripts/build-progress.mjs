@@ -221,7 +221,7 @@ const VOL8_WORKS = [
   { slug: "sex-alis-seraphim", title: "De sex alis Seraphim", first: 131, last: 151, complete: true, classis: CLASSIS_I },
   { slug: "officium-passione", title: "Officium de passione Domini", first: 152, last: 158, complete: true, classis: CLASSIS_I },
   { slug: "vitis-mystica", title: "Vitis mystica seu Tractatus de passione Domini", first: 159, last: 229, complete: true, classis: CLASSIS_I }, // Vol VIII ruling 352: Classis I complete
-  { slug: "apologia-pauperum", title: "Apologia pauperum contra calumniatorem", first: 233, last: 330, complete: false, classis: CLASSIS_II }, // Vol VIII rulings 357-361; complete: true at the work-close gate
+  { slug: "apologia-pauperum", title: "Apologia pauperum contra calumniatorem", first: 233, last: 330, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 357-361; complete: true at the work-close gate (item 381, 2026-12-03)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };
