@@ -20726,6 +20726,12 @@ bon-apol-c9	8	p303-5	jerome	epistolae		cited		130. (alias 8.) n. 17.	130.8.17	bo
 bon-apol-c9	8	p303-7	jerome	epistolae		cited		108.	108	body-join+note-title	Hieronymus … Epist. 108. (alias 27; cfr. supra pag. 280, nota 3.) n. 3. Voci parvipendere A B C praefigunt pro Christo, tex
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
+bon-det-p1-q1-6	8	p339-8	jerome	epistolae		cited		53. (alias 103.)	53.103	title	Hieron. Epist. 53. (alias 103.)
+bon-det-p1-q1-6	8	p339-8	augustine	de-doctrina-christiana		cited	2	c. 9. n. 14	2.9.14	title	August. II. de Doctrina christiana c. 9. n. 14
+bon-det-p1-q1-6	8	p339-8	augustine	epistolae		cited		137. (alias 3.) c. 1. n. 3	137.3.1.3	title	August. … Epist. 137. (alias 3.) c. 1. n. 3
+bon-det-p1-q1-6	8	p339-8	gregory-the-great	moralia		cited	2	c. 1. n. 1	2.1.1	title	Gregor. II. Moral. c. 1. n. 1
+bon-det-p1-q1-6	8	p339-8	isidore	sententiae		cited	1	c. 18. n. 2. seqq.	1.18.2	title	Isidor. I. Sent. c. 18. n. 2. seqq.
+bon-det-p1-q1-6	8	p339-9	jerome	epistolae		cited		53. (alias 103.) n. 3	53.103.3	body-join+note-title	Hieronymus … Epist. 53. (alias 103.) n. 3, ubi pro resistentibus (ita A B C) ed. 1 cum textu originali destruentibus, Vat. 
 bon-fest-add1	8	p95a-2	peter-comestor	historia-scholastica		cited				title	Petr. Comestor … Histor. scholast.
 bon-fest-add1	8	p95a-2	jerome	in-isaiam		cited	5	19, 1.	5.19.1	title	Hieron. V. Comment. in Isai. 19, 1.
 bon-fest-add1	8	p96-6	bernard	sermones		cited		35.	35	title	Bernard. Serm. 35.

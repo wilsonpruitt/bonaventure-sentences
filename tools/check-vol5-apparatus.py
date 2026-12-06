@@ -7563,6 +7563,13 @@ KNOWN_TOTALS_VOL8 = {
     334: 11, # trib; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter.
     335: 12, # trib; L block nn.1-8 head / R n.8 tail + nn.9-12; n.8 runs over the gutter.
     336: 6, # trib; END OF THE WORK (Explicit); L block nn.1-6 head / R n.6 tail; n.6 (cod. L's closing addition, the editors' gloss, A B E's explicit) runs over the gutter.
+    # Opusc. XIII, Determinationes quaestionum circa Regulam Fratrum Minorum (bon-det-*, eight chunks; rulings 414-422). Plate-counted at bon-det-p1-q1-6 (2026-12-05).
+    337: 6, # det-p1-q1-6; work-opening leaf; n.1 on the display line PARS I (editors' note on the work's two parts, rendered in full, ruling 419); nn.2-6 Prologus; no gutter runover.
+    338: 12, # det-p1-q1-6; Q. I-II (and the head of Q. II's Respondeo); n.12 carries the Corrigenda correction 3, 11 -> 3, 1 (tr-corrigenda-p338, ruling 420); no gutter runover.
+    339: 9, # det-p1-q1-6; Q. II tail and Q. III; no gutter runover.
+    340: 14, # det-p1-q1-6; Q. III tail, Q. IV and Q. V; n.8 RUNS OVER THE GUTTER.
+    341: 11, # det-p1-q1-6; Q. V tail and Q. VI; n.6 prints in a block other than its anchor's (block vs anchor, see Notes); no further runover.
+    342: 10, # det-p1-q1-6 / det-p1-q7-14 SHARED leaf (boundary at the Quaest. VII heading, ~0.48 of the leaf): nn.1-3 are q1-6's by body anchor (Q. VI's fivefold sin); nn.4-10 are PENDING until bon-det-p1-q7-14 lands (n.4 anchors the Q. VII rubric *pauperes*).
 }
 
 KNOWN_TOTALS_BY_VOL = {

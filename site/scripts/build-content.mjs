@@ -329,6 +329,7 @@ const WORK_FACTS = {
   "vitis-mystica": { titleEn: "The Mystical Vine, or Treatise on the Passion of the Lord", genre: "Passion meditation", unit: ["chapter", "chapters"] }, // Vol VIII ruling 294
   "apologia-pauperum": { titleEn: "Apology for the Poor against the Calumniator", genre: "Apologetic treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 357-361 (title proposed at bon-apol-prol: not frozen by a ruling)
   "tribus-quaestionibus": { titleEn: "Letter on Three Questions to an Unnamed Master", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 389-390 (one chunk, the regimine-animae unit)
+  "determinationes-quaestionum": { titleEn: "Determinations of Questions concerning the Rule of the Friars Minor", genre: "Questions", unit: ["question", "questions"] }, // Vol VIII rulings 414-417 (eight chunks of whole quaestiones; the citation unit is `p. I. q. N` / `p. II. q. N`)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2275,6 +2276,41 @@ const WORKS = {
       1: "Epistola de tribus quaestionibus ad magistrum innominatum",
     },
   },
+
+  // TOME VIII, Opusculum XIII (Vol VIII rulings 414-425 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/determinationes-quaestionum-pilot-scouting.md). Two partes
+  // (Pars I: Prologus + Quaest. I-XXVII, pp. 337-356 top; Pars II: Quaest.
+  // I-XXII, pp. 356-374), 49 quaestiones, NO paragraph numbers: the citation
+  // unit is `p. I. q. N` / `p. II. q. N`. EIGHT chunks of whole consecutive
+  // quaestiones, never across the part boundary (ruling 415), ids
+  // `bon-det-p{1,2}-q{a}-{b}`; `division` = the pars (1, 2), a new
+  // `quaestiones: "a-b"` frontmatter field instead of `paragraphs:` (ruling
+  // 416), `type: quaestiones`. Slug, English title and book id 34 per ruling
+  // 417. Initial `C` for the Prologus's *Cum inter alios*. Third work of
+  // Classis II. The Pars II chunks will carry the chunk-level attribution
+  // "minus-certum" (ruling 418), added to CHUNK_ATTRIBUTIONS with
+  // bon-det-p2-q1-3, not before.
+  "determinationes-quaestionum": {
+    book: 34,
+    tome: 8,
+    title: "Determinationes quaestionum circa Regulam Fratrum Minorum",
+    initial: "C",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Partes",
+    countLabel: "two parts, 49 questions",
+    divisions: {
+      // Pars I, read in place at p. 337: the `OPUSCULUM XIII.` /
+      // `DETERMINATIONES QUAESTIONUM` / `CIRCA REGULAM FRATRUM MINORUM` /
+      // `PARS I.` stack (anchor n. 1 on PARS I), then the unanchored centred
+      // `PROLOGUS.`; Quaest. I-XXVII to the top of p. 356.
+      1: "Pars I",
+      // Pars II: the centred full-measure `PARS II.` on p. 356 (unanchored);
+      // Quaest. I-XXII to p. 374. Added with its first chunk (bon-det-p2-q1-3).
+      // (Title entered when that chunk lands, after verifying it in place.)
+      2: "Pars II",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2464,6 +2500,16 @@ function buildWorkChunkTitle(meta) {
     const g = VIT_BODY[meta.division];
     if (g) return `Capp. ${toRoman(g[0])}–${toRoman(g[1])}`;
   }
+  // Determinationes quaestionum (Vol VIII Opusc. XIII, ruling 416): division is
+  // the pars, the chunk a run of whole quaestiones ("P. I, Qq. 1–6"; a single
+  // quaestio "P. I, Q. 7").
+  if (meta.workSlug === "determinationes-quaestionum") {
+    const q = meta.quaestiones;
+    if (!q) return `P. ${toRoman(meta.division)}`;
+    return q[0] === q[1]
+      ? `P. ${toRoman(meta.division)}, Q. ${q[0]}`
+      : `P. ${toRoman(meta.division)}, Qq. ${q[0]}–${q[1]}`;
+  }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;
@@ -2614,6 +2660,13 @@ for (const { file, dir } of latinFiles) {
     // `#n-N` anchors, which Comment. in Ioan. c. N. n. M citations land on.
     paragraphs: (() => {
       const m = String(meta.paragraphs ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
+      return m ? [Number(m[1]), Number(m[2])] : undefined;
+    })(),
+    // Quaestiones range [first, last] (`quaestiones: "1-6"`, Vol VIII ruling
+    // 416): the Determinationes quaestionum has no paragraph numbers, so a chunk
+    // of whole consecutive quaestiones records the group instead. Title only.
+    quaestiones: (() => {
+      const m = String(meta.quaestiones ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
       return m ? [Number(m[1]), Number(m[2])] : undefined;
     })(),
     title: meta.title || "",

@@ -51312,6 +51312,40 @@ bon-apol-prol	8	apparatus:p234-3	p234-3	scripture	apparatus-explicit	Act. 9, 3	A
 bon-apol-prol	8	apparatus:p234-4	p234-4	scripture	apparatus-explicit	Prov. 27, 6	Prov 27:6	A	verse			
 bon-apol-prol	8	apparatus:p234-4	p234-4	scripture	apparatus-explicit	Ps. 140, 5	Ps 140:5	A	verse			
 bon-apol-prol	8	apparatus:p234-6	p234-6	crossref	page	tom. V. pag. 209, nota 1			dangling			
+bon-det-p1-q1-6	8	latin_body	p337-4	scripture	body-ordinal	Matthaei quinto	Matth 5:14	B	verse			
+bon-det-p1-q1-6	8	latin_body	p337-6	scripture	body-ordinal	Matthaei undecimo	Matth 11:6	B	verse			
+bon-det-p1-q1-6	8	latin_body	p338-8	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:37	B	verse			
+bon-det-p1-q1-6	8	latin_body	p339-4	scripture	body-ordinal	Lucae quinto	Luc 5:7	B	verse			
+bon-det-p1-q1-6	8	latin_body	p340-4	scripture	body-ordinal	Matthaei decimo nono	Matth 19:28	B	verse			
+bon-det-p1-q1-6	8	latin_body	p340-5	scripture	body-ordinal	Matthaei octavo	Matth 8:20	B	verse			
+bon-det-p1-q1-6	8	latin_body	p340-8	scripture	body-ordinal	Matthaei quinto	Matth 5:3	B	verse			
+bon-det-p1-q1-6	8	latin_body	p340-9	scripture	body-ordinal	Lucae decimo	Luc 10:7	B	verse			
+bon-det-p1-q1-6	8	latin_body	p342-2	scripture	body-ordinal	Isaiae quadragesimo nono	Isai 49:17	B	verse			
+bon-det-p1-q1-6	8	apparatus:p337-4	p337-4	scripture	apparatus-explicit	Lev. 19, 14	Lev 19:14	A	verse			
+bon-det-p1-q1-6	8	apparatus:p337-5	p337-5	scripture	apparatus-explicit	Prov. 25, 4	Prov 25:4	A	verse			
+bon-det-p1-q1-6	8	apparatus:p337-5	p337-5	scripture	apparatus-explicit	I. Petr. 3, 15	1Petr 3:15	A	verse			
+bon-det-p1-q1-6	8	apparatus:p337-6	p337-6	scripture	apparatus-explicit	Ps. 17, 26	Ps 17:26	A	verse			
+bon-det-p1-q1-6	8	apparatus:p338-4	p338-4	crossref	page	supra pag. 258, nota 3	bon-apol-c5		chunk			fn-p258-3
+bon-det-p1-q1-6	8	apparatus:p338-4	p338-4	crossref	page	pag. 273, nota 5	bon-apol-c7-a		chunk			fn-p273-5
+bon-det-p1-q1-6	8	apparatus:p338-8	p338-8	scripture	apparatus-explicit	Ps. 41, 9	Ps 41:9	A	verse			
+bon-det-p1-q1-6	8	apparatus:p338-10	p338-10	scripture	apparatus-explicit	Deut. 23, 25	Deut 23:25	A	verse			
+bon-det-p1-q1-6	8	apparatus:p338-12	p338-12	scripture	apparatus-explicit	II. Tim. 3, 1	2Tim 3:1	A	verse			
+bon-det-p1-q1-6	8	apparatus:p338-12	p338-12	scripture	apparatus-explicit	Luc. 5, 4	Luc 5:4	A	verse			
+bon-det-p1-q1-6	8	apparatus:p339-1	p339-1	scripture	apparatus-explicit	Ioan. 10, 1	Ioan 10:1	A	verse			
+bon-det-p1-q1-6	8	apparatus:p339-2	p339-2	authority	authority:Bonav.	IV. Sent. d. 17. p. III. a. 1. q. 2.			excluded			
+bon-det-p1-q1-6	8	apparatus:p339-3	p339-3	scripture	apparatus-explicit	Ioan. 21, 6	Ioan 21:6	A	verse			
+bon-det-p1-q1-6	8	apparatus:p339-5	p339-5	scripture	apparatus-explicit	I. Cor. 9, 14	1Cor 9:14	A	verse			
+bon-det-p1-q1-6	8	apparatus:p339-9	p339-9	scripture	apparatus-explicit	Tit. 1, 9	Tit 1:9	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-5	p340-5	scripture	apparatus-explicit	Luc. 9, 58	Luc 9:58	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-6	p340-6	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-7	p340-7	scripture	apparatus-explicit	I. Tim. 6, 9	1Tim 6:9	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-7	p340-7	scripture	apparatus-explicit	Prov. 6, 31	Prov 6:31	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-8	p340-8	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-8	p340-8	scripture	apparatus-explicit	Luc. 10, 4	Luc 10:4	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-9	p340-9	scripture	apparatus-explicit	I. Cor. 9, 11	1Cor 9:11	A	verse			
+bon-det-p1-q1-6	8	apparatus:p340-9	p340-9	crossref	page	supra pag. 275, nota 6	bon-apol-c7-a		chunk			fn-p275-6
+bon-det-p1-q1-6	8	apparatus:p340-9	p340-9	crossref	page	pag. 279, nota 7	bon-apol-c7-b		chunk			fn-p279-7
+bon-det-p1-q1-6	8	apparatus:p342-1	p342-1	scripture	apparatus-explicit	Gal. 2, 18	Gal 2:18	A	verse			
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			
