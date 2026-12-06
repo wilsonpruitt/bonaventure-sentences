@@ -1,6 +1,15 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 2 BUILT (`bon-det-p1-q7-14`); NEXT = `bon-det-p1-q15-19`
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 3 BUILT (`bon-det-p1-q15-19`); NEXT = `bon-det-p1-q20-27`
+>
+> **Built:** `vol8/bon-det-p1-q15-19.md` (local only, not pushed, not deployed): Pars I Quaest. XV-XIX, pp. 347-351, 49 apparatus entries (p. 347 = nn. 7-14 of 14; 348 = 14; 349 = 12; 350 = 14; 351 = n. 1 of 8). One gutter runover ledgered (`p.349 n.7:gutter`), no page-crossing. Slips kept as printed and listed in its Notes (`Religinsis`, `cognoseatur`, `non-csse`, `invenes`, `couveniens`; p. 348 n. 6 `Matth. 25.` for 23; p. 349 n. 2 `mati`; three p. 347 marginalia). Word-by-word plate pass done page by page, pp. 347-351, body and La notes. Suite green: apparatus vol8 71 chunks / 3,648 entries, census 218 runovers, validate OK, build-citations/authorities/index-json, build-content 2,531, tsc.
+>
+> **NEXT = `bon-det-p1-q20-27`.** Exact hand-off: **p. 351 nn. 2-8 are this chunk's**, from the `QUAESTIO XX.` heading (left column of p. 351, about 0.19 of the leaf); n. 1 (anchored at *dimittit*, Q. XIX's close) was q15-19's. Split by BODY ANCHOR (n. 2 anchors at *intelligit*). **p. 351 n. 4 (*Libr. XVII. Moral.*) runs over the gutter** (left block ends *...Angelum Persarum sive Angelum,*, right block opens *cui Persis credita est...*): ledger it as `p.351 n.4:gutter`. The chunk starts at the Q. XX heading and its Latin begins *Item quaero: cum nihil debeatis appetere terrenum*. p. 351 stays shared, so its `KNOWN_TOTALS_VOL8` entry (8, already set) loses its PENDING note when that chunk lands. Q. XX-XXVII end at the head of p. 356 (Pars II begins mid-leaf there); fix the boundary on the plate. Re-derive every digit on the plate.
+>
+> Still not approved: Opusc. XII push (412) and deploy (413). Plates pp. 347-352 remain on disk under `raw/vision/vol8/` (delete at the work close).
+>
+
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 2 BUILT (`bon-det-p1-q7-14`); NEXT = `bon-det-p1-q15-19`
 >
 > **Built:** `vol8/bon-det-p1-q7-14.md` (local only, not pushed, not deployed): Pars I Quaest. VII-XIV, pp. 342-347, 52 apparatus entries (p. 342 = nn. 4-10 of 10; 343 = 11; 344 = 10; 345 = 8; 346 = 10; 347 = nn. 1-6 of 14). Two gutter runovers ledgered (`p.346 n.6:gutter`, `p.347 n.6:gutter`), no page-crossing. Slips kept as printed and listed in its Notes. Word-by-word plate pass done page by page, pp. 342-347, body and La notes.
 >
