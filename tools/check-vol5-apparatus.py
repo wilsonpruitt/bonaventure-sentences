@@ -7578,7 +7578,12 @@ KNOWN_TOTALS_VOL8 = {
     348: 14, # det-p1-q15-19; Q. XVI tail, Q. XVII and the head of Q. XVIII; no gutter runover.
     349: 12, # det-p1-q15-19; Q. XVIII tail, Q. XIX; n.7 RUNS OVER THE GUTTER.
     350: 14, # det-p1-q15-19; Q. XIX; no gutter runover.
-    351: 8, # det-p1-q15-19 / det-p1-q20-27 SHARED leaf (boundary at the Quaestio XX heading, ~0.19 of the leaf): n.1 is q15-19's by body anchor (Q. XIX's close, *dimittit*), nn.2-8 are PENDING until bon-det-p1-q20-27 lands; n.4 RUNS OVER THE GUTTER (q20-27's).
+    351: 8, # det-p1-q15-19 / det-p1-q20-27 SHARED leaf (boundary at the Quaestio XX heading, ~0.19 of the leaf): n.1 is q15-19's by body anchor (Q. XIX's close, *dimittit*), nn.2-8 are q20-27's (n.2 anchors *intelligit*); n.4 RUNS OVER THE GUTTER (q20-27's). Landed at bon-det-p1-q20-27.
+    352: 16, # det-p1-q20-27; Q. XXI tail, Q. XXII; L block nn.1-8 / R block nn.9-16; no gutter runover.
+    353: 13, # det-p1-q20-27; Q. XXII tail, Q. XXIII, Q. XXIV head; L block nn.1-7 / R block nn.8-13; nn.3 and 4 share one printed line; no gutter runover.
+    354: 10, # det-p1-q20-27; Q. XXIV tail, Q. XXV; L block nn.1-4 / R block nn.5-10; no gutter runover.
+    355: 11, # det-p1-q20-27; Q. XXV tail, Q. XXVI, Q. XXVII head; L block nn.1-5 / R block nn.6-11; no gutter runover.
+    356: 9, # det-p1-q20-27 / det-p2-q1-3 SHARED leaf (Pars I ends at ~0.22 of the leaf, then the centred PARS II.): nn.1-5 are Pars I q.27's by body anchor (landed at bon-det-p1-q20-27), nn.6-9 are PENDING until bon-det-p2-q1-3 lands (n.6 anchors the Pars II Q. I rubric); n.6 RUNS OVER THE GUTTER (p2-q1-3's).
 }
 
 KNOWN_TOTALS_BY_VOL = {
