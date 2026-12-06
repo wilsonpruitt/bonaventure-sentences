@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — `bon-trib` BUILT; NEXT = THE OPUSC. XII WORK-CLOSE GATE (ruling 388)
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII WORK-CLOSE GATE RUN; DOCKET 399–413 AWAITS WILSON
+>
+> The read-only gate for `vol8/bon-trib.md` (Opusc. XII, pp. 331–336) is run: `manual-review/vol8-tribus-quaestionibus-workclose-gate.md`. Mechanical suite green, ledger byte-identical, nothing applied. It found five printed slips silently normalised (p. 332 `qna`, p. 335 `ct`, p. 333 `cuiuscun?que`, p. 334 marginalia `nnnm.` / `Notandnm.`), three Notes defects, one English error (¶ 6 "imposing the Friars", missing *on*), and no `tribus-quaestionibus` row in `VOL8_WORKS`. Docket items 399–413 (⭐ on all but push 412 and deploy 413) await Wilson. Nothing pushed, nothing deployed, no plate deleted. Next work after the close: Opusc. XIII (p. 337), needing its own mini-pilot and a "which model, and go?".
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — `bon-trib` BUILT; NEXT = THE OPUSC. XII WORK-CLOSE GATE (ruling 388)
 >
 > `vol8/bon-trib.md` (Opusc. XII, pp. 331-336, the whole work, 61 apparatus entries: 6/13/13/11/12/6, zero `[?]`) and its registry are built and committed locally (`f8923cd`; NOT pushed, NOT deployed). Seven runovers ledgered (six gutter, `p.332 n.13:page`). `VOL8_WORKS` NOT flipped complete. Next: run the work-close gate; its items are listed in the chunk's `## Notes`.
 >
