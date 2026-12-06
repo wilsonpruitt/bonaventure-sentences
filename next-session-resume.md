@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII WORK-CLOSE GATE RUN; DOCKET 399–413 AWAITS WILSON
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII CLOSED; 399–411 APPLIED; 412 PUSH AND 413 DEPLOY NOT APPROVED; NEXT = OPUSC. XIII MINI-PILOT SCOUTING
+>
+> Wilson answered "approve all": items 399–411 applied exactly per their ⭐ (per-item table at the foot of `manual-review/vol8-tribus-quaestionibus-workclose-gate.md`; rulings recorded in `manual-review/vol8-pilot-setup.md`, "rulings 399–411"). `vol8/bon-trib.md`: Latin `qna` (p. 332 ¶ 2) and `ct` (p. 335 ¶ 12) as printed, Notes CORRIGENDA lists S1–S5, marginalia list corrected (25), doubled *magister* clause fixed, English "imposing on the Friars" and "whited wall". `VOL8_WORKS` `tribus-quaestionibus` `complete: true` (Classis II stays incomplete; build-progress warning gone). Plates `p-331` … `p-336` deleted (p-337 kept). J-43 queued beside J-42 in `manual-review/vol8-apologia-pauperum-gate.md` item 376. Register rows of Opusc. XII ratified, binding Opusc. XIII–XV. Suite all green, three-step ledger unchanged (QA 220, slips 34, crossref 2,001 / 11,983); `npm run build` passes.
+>
+> **Push (412) and deploy (413) are NOT approved.** Nothing pushed, nothing deployed. Unpushed commits: **7** on `master` (`git rev-list --count origin/master..master`, counted after these two commits; `origin/master` = `60191f3`). Each of push and deploy needs Wilson's own OK, separately (the site is not git-connected; the deploy may wait for Opusc. XIII's).
+>
+> **NEXT FRONT: Opusc. XIII *Determinationes quaestionum circa Regulam Fratrum Minorum* (p. 337 onward; Classis II).** Mini-pilot scouting first (form: `manual-review/tribus-quaestionibus-pilot-scouting.md`), then its own "which model, and go?" before anything is built (ruling 388 approved nothing past Opusc. XII). Size the burn on build ≈ 0.18M + gate ≈ 0.17M + apply ≈ 0.1M (estimates, not measured).
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII WORK-CLOSE GATE RUN; DOCKET 399–413 AWAITS WILSON
 >
 > The read-only gate for `vol8/bon-trib.md` (Opusc. XII, pp. 331–336) is run: `manual-review/vol8-tribus-quaestionibus-workclose-gate.md`. Mechanical suite green, ledger byte-identical, nothing applied. It found five printed slips silently normalised (p. 332 `qna`, p. 335 `ct`, p. 333 `cuiuscun?que`, p. 334 marginalia `nnnm.` / `Notandnm.`), three Notes defects, one English error (¶ 6 "imposing the Friars", missing *on*), and no `tribus-quaestionibus` row in `VOL8_WORKS`. Docket items 399–413 (⭐ on all but push 412 and deploy 413) await Wilson. Nothing pushed, nothing deployed, no plate deleted. Next work after the close: Opusc. XIII (p. 337), needing its own mini-pilot and a "which model, and go?".
 >
