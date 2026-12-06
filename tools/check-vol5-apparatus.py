@@ -7592,7 +7592,11 @@ KNOWN_TOTALS_VOL8 = {
     362: 7, # det-p2-q4-9; Q. V, Q. VI, Q. VII head; anchors L 1-5 / R 6-7; blocks L nn.1-4 / R nn.5-7 (n.5 prints right, anchored left); no gutter runover.
     363: 4, # det-p2-q4-9; Q. VII, Q. VIII; anchors L 1-2 / R 3-4; blocks L n.1 head / R n.1 tail + nn.2-4 (n.2 prints right, anchored left); n.1 RUNS OVER THE GUTTER.
     364: 7, # det-p2-q4-9; Q. VIII tail, Q. IX; anchors L 1-5 / R 6-7; blocks L nn.1-5 head / R n.5 tail + nn.6-7; n.5 RUNS OVER THE GUTTER.
-    365: 10, # det-p2-q4-9 / det-p2-q10-16 SHARED leaf (boundary at the Quaestio X heading, ~0.45 of the leaf, left column): nn.1-2 are q4-9's by body anchor (n.1 iure, n.2 docet, Q. IX's close), nn.3-10 are PENDING until bon-det-p2-q10-16 lands (n.3 anchors Respondeo in Q. X); blocks L nn.1-2 head / R n.2 tail + nn.3-10; n.2 RUNS OVER THE GUTTER (q4-9's).
+    365: 10, # det-p2-q4-9 / det-p2-q10-16 SHARED leaf (boundary at the Quaestio X heading, ~0.45 of the leaf, left column): nn.1-2 are q4-9's by body anchor (n.1 iure, n.2 docet, Q. IX's close), nn.3-10 are q10-16's (n.3 anchors Respondeo in Q. X, n.4 destinatus, n.5 Iudaeos, n.6 Episcopis, n.7 sicut, n.8 in, n.9 Domino, n.10 annui); blocks L nn.1-2 head / R n.2 tail + nn.3-10; n.2 RUNS OVER THE GUTTER (q4-9's). Landed at bon-det-p2-q10-16.
+    366: 9, # det-p2-q10-16; Q. X tail, Q. XI, Q. XII; anchors L 1-4 / R 5-9; blocks L nn.1-4 head / R n.4 tail + nn.5-9; n.4 RUNS OVER THE GUTTER.
+    367: 10, # det-p2-q10-16; Q. XIII, Q. XIV, Q. XV head; anchors L 1-6 / R 7-10; blocks L nn.1-6 / R nn.7-10; no gutter runover.
+    368: 6, # det-p2-q10-16; Q. XV tail, Q. XVI; anchors L 1-3 / R 4-6; blocks L nn.1-5 head / R n.5 tail + n.6 (n.4 prints left, anchored right); n.5 RUNS OVER THE GUTTER.
+    369: 4, # det-p2-q10-16 / det-p2-q17-22 SHARED leaf (boundary at the Quaestio XVII heading, head of the right column): nn.1-2 are q10-16's by body anchor (n.1 offenderent, n.2 terrae, Q. XVI's close), nn.3-4 are PENDING until bon-det-p2-q17-22 lands (n.3 anchors Ordini in Q. XVII); blocks L nn.1-2 + n.3 head / R n.3 tail + n.4; n.3 RUNS OVER THE GUTTER (q17-22's).
 }
 
 KNOWN_TOTALS_BY_VOL = {

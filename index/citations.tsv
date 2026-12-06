@@ -51449,6 +51449,13 @@ bon-det-p2-q1-3	8	apparatus:p358-11	p358-11	authority	authority:Bonav.	IV. Sent.
 bon-det-p2-q1-3	8	apparatus:p358-11	p358-11	authority	authority:Bonav.	d. 45. a. 2. q. 2.			excluded			
 bon-det-p2-q1-3	8	apparatus:p359-1	p359-1	crossref	page	supra pag. 345, nota 1	bon-det-p1-q7-14		chunk			fn-p345-1
 bon-det-p2-q1-3	8	apparatus:p359-4	p359-4	crossref	anaphor->page	ibid.	bon-det-p1-q7-14		chunk	yes	supra pag. 345, nota 1	
+bon-det-p2-q10-16	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-det-p2-q10-16	8	latin_body	p366-9	scripture	body-ordinal	Actuum vigesimo quinto	Act 25:11	B	verse			
+bon-det-p2-q10-16	8	latin_body		scripture	anaphor->body-ordinal	ibid	Act 25:11	B	verse	yes	Actuum vigesimo quinto	
+bon-det-p2-q10-16	8	apparatus:p367-8	p367-8	crossref	page	supra pag. 356, nota 6	bon-det-p2-q1-3		chunk			fn-p356-6
+bon-det-p2-q10-16	8	apparatus:p368-1	p368-1	crossref	page	supra pag. 364, nota 5	bon-det-p2-q4-9		chunk			fn-p364-5
+bon-det-p2-q10-16	8	apparatus:p368-4	p368-4	scripture	apparatus-explicit	IV. Reg. 4, 1	4Reg 4:1	A	verse			
+bon-det-p2-q10-16	8	apparatus:p369-2	p369-2	crossref	page	supra pag. 357, nota 7	bon-det-p2-q1-3		chunk			fn-p357-7
 bon-det-p2-q4-9	8	apparatus:p360-6	p360-6	scripture	apparatus-explicit	I. Cor. 12, 11	1Cor 12:11	A	verse			
 bon-det-p2-q4-9	8	apparatus:p360-8	p360-8	crossref	page	supra pag. 142, nota 2	bon-alis-c5-6		chunk			fn-p142-2
 bon-det-p2-q4-9	8	apparatus:p361-1	p361-1	crossref	anaphor->page	ibid.	bon-alis-c5-6		chunk	yes	supra pag. 142, nota 2	
