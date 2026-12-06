@@ -700,3 +700,23 @@ Scouting sheet: `manual-review/apologia-pauperum-pilot-scouting.md`. Each decisi
 359. **The Vol V *Perfectione evangelica* rulings bind** (*dominium* split by sense, *ius/lex* held; census per site).
 360. **Register:** *abdicatio / abrenuntiatio / renuntiatio* kept as three words (abdication / abrenunciation / renunciation); *loculi* = "purses"; both tested on the census at the first chunk that carries them, any departure disclosed in that chunk's Notes and carried to the work-close gate.
 361. **Go: Sonnet builds all fifteen chunks**, one subagent per chunk, sequentially; Wilson's rulings at the work-close gate (Gate B-style docket). Budget ≈ 8–12M tokens all-in. Push and deploy are NOT covered (each its own OK).
+
+## Vol VIII rulings 362–385 — the *Apologia pauperum* work-close gate (Wilson, 2026-12-03: "Approve all")
+
+The docket of `manual-review/vol8-apologia-pauperum-gate.md` § THE DOCKET, items 362–385, each **as its ⭐ recommendation**; full text and the per-item applied-status table live in that file (copied here by pointer, 2026-12-05). The ones that bind later works: **365** *dominium* "ownership" in the property sense (against *usus*), "dominion" for lordship / sway and where it stands beside *proprietas*; **366** the pair *dominium et proprietatem* "dominion and ownership"; **367** *loculi* "purses", *zona* by verse; **374** the Opusc. XI registers ratified as binding Opusc. XII–XV; **375** printed slips kept as printed; **376** J-40 / J-41 / J-42 queued; **378** Douay adjustments ratified as a class; **379** no `tr-` note owed. 386 (push) and 387 (deploy) carried no ⭐ and were given separately.
+
+## Vol VIII rulings 388–398 — Opusc. XII *Epistola de tribus quaestionibus* mini-pilot (Wilson, 2026-12-05: "yes on all decisions")
+
+Scouting sheet: `manual-review/tribus-quaestionibus-pilot-scouting.md`. Each decision as its ⭐ recommendation (ruling = 387 + decision number):
+
+388. **Burn approved:** build Opusc. XII (1 chunk + work-close gate + applying its rulings, ≈ 0.68M tokens, range 0.53–0.87M), **one Sonnet agent per step, sequential**. Wilson's go covers running the gate straight after the build (the stop comes at the gate's docket). Push and deploy are NOT covered. Nothing past Opusc. XII is approved.
+389. ONE chunk `bon-trib`, pp. 331–336, `type: opusculum`, division 1, `paragraphs: "1-13"`.
+390. English title "Letter on Three Questions to an Unnamed Master", slug `tribus-quaestionibus`, book id 33, no `countLabel` ("One text"), genre "Letter", `unit: ["text", "texts"]`, `classis: VOL8_CLASSIS_II`, initial `I`.
+391. No attribution label; the master unnamed everywhere (title and English).
+392. p. 331 n. 1 translated as printed, plus a `tr-corrigenda-p331` note quoting the Prolegomena (p. LXVIII) correction (cod. L is saec. XV, elenchus n. 8) and recording that the Prolegomena print "pag. 332" for p. 331; no emendation of the Latin.
+393. p. 336 n. 6 (cod. L's closing addition + A B E's explicit) rendered in full in the apparatus; one `## Notes` line pointing to it from the Explicit; not promoted to the body.
+394. The Opusc. XI rows bind: *dominium* "ownership" (both sites), *dominus* "owner", *proprietas* "ownership" incl. ¶ 2's plural, *interposita persona* "interposed person", *Fratres* "the Friars".
+395. *magister* "master" / *magisterium* "the mastership"; *Magister Ordinis* (n. 6) "the Master of the Order", the editors' gloss rendered; II Tim. 1:11 Douay "teacher of the Gentiles" with a Notes line on *magister*.
+396. *cedit solo* → "yields to the soil", one `## Notes` line on the Roman-law maxim (Digest XLI. 1, n. 10).
+397. New register rows as tabled in the scouting sheet, provisional until the work-close gate.
+398. Deploy reminder noted: push and deploy each Wilson's own OK; the close may ride with Opusc. XIII's.
