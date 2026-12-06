@@ -1,6 +1,16 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII SCOUTED; DECISIONS 1–12 AWAIT WILSON
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 1 BUILT (`bon-det-p1-q1-6`); NEXT = `bon-det-p1-q7-14`
+>
+> **Built:** `vol8/bon-det-p1-q1-6.md` (commit `9babe80`, local only): display heading (anchor p. 337 n. 1 on `PARS I`, rendered in full, ruling 419), Prologus, Pars I Quaest. I–VI, pp. 337–342, ending at the `Quaestio VII.` heading on p. 342. 55 apparatus entries (p. 337 = 6, 338 = 12, 339 = 9, 340 = 14, 341 = 11, 342 = nn. 1–3 of 10) plus `tr-corrigenda-p338` (p. 338 n. 12 `3, 11` → `3, 1`, ruling 420). Zero `[?]`. Runover ledger: `p.340 n.8:gutter`. Registry done (`WORKS["determinationes-quaestionum"]`, meta row, `KNOWN_TOTALS_VOL8` 337–342, census comment, ledger). Build change: the new frontmatter field `quaestiones: "a-b"` feeds only the chunk title (`P. I, Qq. 1–6`); build-content 2,528 → 2,529, no other chunk title changed. The `VOL8_WORKS` progress row is NOT added (work close).
+>
+> **NEXT = `bon-det-p1-q7-14`.** Exact hand-off: **p. 342 nn. 4–10 are this chunk's, from the Q. VII rubric anchor `pauperes⁴`** (split by BODY ANCHOR; n. 6 prints in a block other than its anchor's). The chunk starts at the `Quaestio VII.` heading on p. 342 (left column, about 0.48 of the leaf); the p. 342 marginalia below the heading (`Pauperum…`, `Exemplum`, `Prohibetur sollicitudo de crastino, non provisio.`) are its own. Frontmatter: `quaestiones: "7-14"`, division 1, no `paragraphs:`; the apparatus checker already carries `342: 10` with nn. 4–10 PENDING.
+>
+> **Chunk 5 (`bon-det-p2-q1-3`) must add `minus-certum` label support** (the `CHUNK_ATTRIBUTIONS` value plus its status line from Prolegomena § 3 c); it was deliberately NOT added here (Pars II only).
+>
+> Still not approved: Opusc. XII push (412) and deploy (413); unpushed local commits now 9 or more. Plates pp. 337–342 remain on disk under `raw/vision/vol8/` (delete at the work close).
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII SCOUTED; DECISIONS 1–12 AWAIT WILSON
 >
 > The Opusc. XIII *Determinationes quaestionum circa Regulam Fratrum Minorum* mini-pilot scouting is written: `manual-review/determinationes-quaestionum-pilot-scouting.md` (pp. 337–374; **Pars I = Prologus + Quaest. I–XXVII, pp. 337–356 top; Pars II = Quaest. I–XXII, pp. 356–374**; no paragraph numbers, the citation unit is `p. I. q. N` / `p. II. q. N`). Proposed: **8 chunks** of whole consecutive quaestiones (`bon-det-p1-q1-6` · `p1-q7-14` · `p1-q15-19` · `p1-q20-27` · `p2-q1-3` · `p2-q4-9` · `p2-q10-16` · `p2-q17-22`), book 34, slug `determinationes-quaestionum`; Pars II (one lost codex, Prolegomena § 3 c *minus certum … saltem quoad integrum opusculum*) labelled with a new chunk-level `"minus-certum"`. Burn ≈ 1.7M (range 1.3–2.45M), ⭐ Sonnet. **Nothing approved, nothing built.** Plates pp. 338, 344–345, 355–357, 366–367, 373–375 extracted and left in place (337, 758 pre-existed).
 >
