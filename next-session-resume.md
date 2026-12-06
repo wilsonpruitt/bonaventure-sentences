@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-03) — GATE CLOSED — 362–385 APPLIED; push/deploy awaiting Wilson's separate OK; next front: Vol VIII Classis II Opusc. XII
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII SCOUTED; DECISIONS 1–11 AWAIT WILSON
+>
+> Opusc. XI is closed, pushed (`60191f3`) and DEPLOYED (`dpl_CnN4gbdYdtoHM7AmNcKo3FyP4Gpn`, 2026-12-03). The Opusc. XII *Epistola de tribus quaestionibus ad magistrum innominatum* mini-pilot scouting is written: `manual-review/tribus-quaestionibus-pilot-scouting.md` (pp. 331–336, ONE chunk `bon-trib`, ¶¶ 1–13, 61 notes counted on the plate, book 33; burn ≈ 0.68M, range 0.53–0.87M, ⭐ Sonnet). Plates pp. 331–337 extracted and left in place. Nothing built. Next = Wilson's answers to Decisions 1–11, recorded as rulings 388 ff. in `manual-review/vol8-pilot-setup.md`, then the build. ⚠ Rulings 362–385 (Apologia gate, "approve all") live only in `manual-review/vol8-apologia-pauperum-gate.md`; not yet copied into vol8-pilot-setup.md.
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-03) — GATE CLOSED — 362–385 APPLIED; push/deploy awaiting Wilson's separate OK; next front: Vol VIII Classis II Opusc. XII
 >
 > Wilson answered "Approve all": items 362–385 applied exactly per their ⭐ (commit `5a77640`; per-item status table at the foot of `manual-review/vol8-apologia-pauperum-gate.md`). `VOL8_WORKS` apologia-pauperum `complete: true`, Classis II stays incomplete; 96 plates pp. 234–329 deleted. Suite re-run green (apparatus 3,431, census 67/67, validate 15/15, build-content 2,527, tsc, `npm run build`, ledger unchanged). **386 push and 387 deploy are NOT approved: nothing pushed, nothing deployed.** Next front: Vol VIII Classis II, Opusc. XII (its own mini-pilot and its own "which model, and go?" first).
 >
