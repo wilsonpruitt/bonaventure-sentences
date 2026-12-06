@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII CLOSED; 399–411 APPLIED; 412 PUSH AND 413 DEPLOY NOT APPROVED; NEXT = OPUSC. XIII MINI-PILOT SCOUTING
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII SCOUTED; DECISIONS 1–12 AWAIT WILSON
+>
+> The Opusc. XIII *Determinationes quaestionum circa Regulam Fratrum Minorum* mini-pilot scouting is written: `manual-review/determinationes-quaestionum-pilot-scouting.md` (pp. 337–374; **Pars I = Prologus + Quaest. I–XXVII, pp. 337–356 top; Pars II = Quaest. I–XXII, pp. 356–374**; no paragraph numbers, the citation unit is `p. I. q. N` / `p. II. q. N`). Proposed: **8 chunks** of whole consecutive quaestiones (`bon-det-p1-q1-6` · `p1-q7-14` · `p1-q15-19` · `p1-q20-27` · `p2-q1-3` · `p2-q4-9` · `p2-q10-16` · `p2-q17-22`), book 34, slug `determinationes-quaestionum`; Pars II (one lost codex, Prolegomena § 3 c *minus certum … saltem quoad integrum opusculum*) labelled with a new chunk-level `"minus-certum"`. Burn ≈ 1.7M (range 1.3–2.45M), ⭐ Sonnet. **Nothing approved, nothing built.** Plates pp. 338, 344–345, 355–357, 366–367, 373–375 extracted and left in place (337, 758 pre-existed).
+>
+> Opusc. XII's push (412) and deploy (413) are still NOT approved; unpushed commits now 8 (7 + this scouting commit).
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII CLOSED; 399–411 APPLIED; 412 PUSH AND 413 DEPLOY NOT APPROVED; NEXT = OPUSC. XIII MINI-PILOT SCOUTING
 >
 > Wilson answered "approve all": items 399–411 applied exactly per their ⭐ (per-item table at the foot of `manual-review/vol8-tribus-quaestionibus-workclose-gate.md`; rulings recorded in `manual-review/vol8-pilot-setup.md`, "rulings 399–411"). `vol8/bon-trib.md`: Latin `qna` (p. 332 ¶ 2) and `ct` (p. 335 ¶ 12) as printed, Notes CORRIGENDA lists S1–S5, marginalia list corrected (25), doubled *magister* clause fixed, English "imposing on the Friars" and "whited wall". `VOL8_WORKS` `tribus-quaestionibus` `complete: true` (Classis II stays incomplete; build-progress warning gone). Plates `p-331` … `p-336` deleted (p-337 kept). J-43 queued beside J-42 in `manual-review/vol8-apologia-pauperum-gate.md` item 376. Register rows of Opusc. XII ratified, binding Opusc. XIII–XV. Suite all green, three-step ledger unchanged (QA 220, slips 34, crossref 2,001 / 11,983); `npm run build` passes.
 >
