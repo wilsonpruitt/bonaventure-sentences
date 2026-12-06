@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII CHUNK 8 BUILT (`bon-det-p2-q17-22`): ALL 8 CHUNKS BUILT, THE WORK'S TEXT IS COMPLETE; NEXT = THE OPUSC. XIII WORK-CLOSE GATE (ruling 424)
+> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII WORK-CLOSE GATE RUN; DOCKET 429-440 AWAITS WILSON
+>
+> **Done:** `manual-review/vol8-determinationes-quaestionum-workclose-gate.md` (read-only; nothing in chunks, registry, ledger, tools or plates changed). Defects: D1 Latin `<!-- page 350 -->` missing in `bon-det-p1-q15-19`; D2 `build-content.mjs` chunk order lacks a `quaestiones` tie-break; D3 `VOL8_WORKS` row absent. `cod.` resolved (ed. 3's lost Roman codex). Ledger re-run byte-identical.
+>
+> **NEXT:** Wilson answers the docket (429-438 carry a star; 439 push and 440 deploy do not); then apply, close, then Opusc. XIV. Not pushed, not deployed.
+
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII CHUNK 8 BUILT (`bon-det-p2-q17-22`): ALL 8 CHUNKS BUILT, THE WORK'S TEXT IS COMPLETE; NEXT = THE OPUSC. XIII WORK-CLOSE GATE (ruling 424)
 >
 > **Built:** `vol8/bon-det-p2-q17-22.md` (commit `6725726`, local only, not pushed, not deployed): Pars II Quaest. XVII-XXII, pp. 369-374, to the centred *Expliciunt Determinationes Quaestionum circa Regulam.* on p. 374 (p. 375 = the `OPUSCULUM XIV.` display stack, confirmed on the plate), 41 apparatus entries (p. 369 = nn. 3-4 of 4; 370 = 12; 371 = 9; 372 = 7; 373 = 9; 374 = 2). Two gutter runovers ledgered (`p.369 n.3:gutter`, `p.374 n.2:gutter`), no page-crossing; `369: 4` PENDING cleared in `KNOWN_TOTALS_VOL8` (370-374 added). No body slips. **The printed slips are in the apparatus:** p. 374 n. 1 `nota 1` and n. 2 `notam 1` (the second `pag. 356`), both meaning p. 356 n. 6 (ruling 420), kept as printed and recorded in Notes; `build-citations.py` `CROSSREF_SLIPS` gained three entries (p. 369 n. 3 `tom. III. pag. 330` and `ibid. pag. 359` = the Analecta Franciscana, outside work; p. 374 n. 1 `supra pag. 356, nota 1`), all `unresolvable` with the reason in the QA report. The Explicit renders "Here end the Determinations of Questions concerning the Rule." (mirrors `bon-trib`). Marginalia o/u/a/n/e-for-s forms and the clipped stubs of pp. 369-373 are disclosed in its Notes; no `[?]` flag needed. Word-by-word second pass done page by page from fresh crops, plus the djvu letter-stream diff (every difference an OCR garble of the layer). Suite green: apparatus check (76 chunks, 3,846 entries, no PENDING left in the work) · census (76 / 76) · `validate-chunk` · ledger three-step · `build-content.mjs` (2,536 / 2,536) · `npx tsc --noEmit`.
 >
