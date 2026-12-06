@@ -7574,7 +7574,11 @@ KNOWN_TOTALS_VOL8 = {
     344: 10, # det-p1-q7-14; Q. IX tail, Q. X; no gutter runover.
     345: 8, # det-p1-q7-14; Q. XI-XIII and the head of Q. XIV; no gutter runover.
     346: 10, # det-p1-q7-14; Q. XIV; n.6 RUNS OVER THE GUTTER.
-    347: 14, # det-p1-q7-14 / det-p1-q15-19 SHARED leaf (boundary at the Quaestio XV heading, ~0.65 of the leaf): nn.1-6 are q7-14's by body anchor, nn.7-14 are PENDING until bon-det-p1-q15-19 lands; n.6 RUNS OVER THE GUTTER.
+    347: 14, # det-p1-q7-14 / det-p1-q15-19 SHARED leaf (boundary at the Quaestio XV heading, ~0.63 of the leaf): nn.1-6 are q7-14's by body anchor, nn.7-14 are q15-19's (n.7 anchors the Q. XV rubric *Ordinem*); n.6 RUNS OVER THE GUTTER (q7-14's). Landed at bon-det-p1-q15-19.
+    348: 14, # det-p1-q15-19; Q. XVI tail, Q. XVII and the head of Q. XVIII; no gutter runover.
+    349: 12, # det-p1-q15-19; Q. XVIII tail, Q. XIX; n.7 RUNS OVER THE GUTTER.
+    350: 14, # det-p1-q15-19; Q. XIX; no gutter runover.
+    351: 8, # det-p1-q15-19 / det-p1-q20-27 SHARED leaf (boundary at the Quaestio XX heading, ~0.19 of the leaf): n.1 is q15-19's by body anchor (Q. XIX's close, *dimittit*), nn.2-8 are PENDING until bon-det-p1-q20-27 lands; n.4 RUNS OVER THE GUTTER (q20-27's).
 }
 
 KNOWN_TOTALS_BY_VOL = {

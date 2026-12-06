@@ -51346,6 +51346,37 @@ bon-det-p1-q1-6	8	apparatus:p340-9	p340-9	scripture	apparatus-explicit	I. Cor. 9
 bon-det-p1-q1-6	8	apparatus:p340-9	p340-9	crossref	page	supra pag. 275, nota 6	bon-apol-c7-a		chunk			fn-p275-6
 bon-det-p1-q1-6	8	apparatus:p340-9	p340-9	crossref	page	pag. 279, nota 7	bon-apol-c7-b		chunk			fn-p279-7
 bon-det-p1-q1-6	8	apparatus:p342-1	p342-1	scripture	apparatus-explicit	Gal. 2, 18	Gal 2:18	A	verse			
+bon-det-p1-q15-19	8	latin_body	p347-12	scripture	body-ordinal	Lucae octavo	Luc 8:5	B	verse			
+bon-det-p1-q15-19	8	latin_body	p348-3	scripture	body-ordinal	ad Romanos decimo quinto	Rom 15:1	B	verse			
+bon-det-p1-q15-19	8	latin_body		scripture	body-ordinal	ad Corinthios decimo tertio	1Cor 13	C	chapter			
+bon-det-p1-q15-19	8	latin_body		scripture	body-ordinal	ad Romanos septimo	Rom 7	C	chapter			
+bon-det-p1-q15-19	8	latin_body	p348-6	scripture	body-ordinal	Matthaei vigesimo tertio	Matth 23:27	B	verse			
+bon-det-p1-q15-19	8	latin_body	p349-2	scripture	body-ordinal	Ecclesiastici decimo nono	Eccli 19:1	B	verse			
+bon-det-p1-q15-19	8	latin_body	p349-8	scripture	body-ordinal	Actuum quarto	Act 4:32	B	verse			
+bon-det-p1-q15-19	8	latin_body	p350-5	scripture	body-ordinal	Iudicum decimo sexto	Iudic 16:21	B	verse			
+bon-det-p1-q15-19	8	apparatus:p347-11	p347-11	scripture	apparatus-explicit	Gen. 6, 4	Gen 6:4	A	verse			
+bon-det-p1-q15-19	8	apparatus:p348-1	p348-1	scripture	apparatus-explicit	Rom. 10, 2	Rom 10:2	A	verse			
+bon-det-p1-q15-19	8	apparatus:p348-2	p348-2	scripture	apparatus-explicit	Psalm. 17, 26	Ps 17:26	A	verse			
+bon-det-p1-q15-19	8	apparatus:p348-3	p348-3	scripture	apparatus-explicit	I. Cor. 13, 11	1Cor 13:11	A	verse			
+bon-det-p1-q15-19	8	apparatus:p348-4	p348-4	scripture	apparatus-explicit	Eccli. 37, 31	Eccli 37:31	A	verse			
+bon-det-p1-q15-19	8	apparatus:p348-4	p348-4	scripture	apparatus-explicit	Rom. 7, 18	Rom 7:18	A	verse			
+bon-det-p1-q15-19	8	apparatus:p348-6	p348-6	scripture	apparatus-explicit	Matth. 25	Matth 25	C	chapter			
+bon-det-p1-q15-19	8	apparatus:p348-12	p348-12	crossref	page	tom. VI. pag. 413, nota 2	bon-ioan-c12-v1-8		chunk			fn-p413-2
+bon-det-p1-q15-19	8	apparatus:p349-3	p349-3	scripture	apparatus-explicit	Rom. 12, 2	Rom 12:2	A	verse			
+bon-det-p1-q15-19	8	apparatus:p349-5	p349-5	crossref	page	supra pag. 348, nota 13	bon-det-p1-q15-19		chunk			fn-p348-13
+bon-det-p1-q15-19	8	apparatus:p349-9	p349-9	scripture	apparatus-explicit	I. Tim. 4, 8	1Tim 4:8	A	verse			
+bon-det-p1-q15-19	8	apparatus:p349-12	p349-12	scripture	apparatus-explicit	Matth. 23, 3	Matth 23:3	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-1	p350-1	scripture	apparatus-explicit	III. Reg. 9, 7	3Reg 9:7	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-1	p350-1	scripture	apparatus-explicit	Deut. 28, 37	Deut 28:37	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-1	p350-1	scripture	apparatus-explicit	Tob. 3, 4	Tob 3:4	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-9	p350-9	scripture	apparatus-explicit	Rom. 8, 28	Rom 8:28	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-10	p350-10	scripture	apparatus-explicit	II. Cor. 11, 26	2Cor 11:26	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-11	p350-11	scripture	apparatus-explicit	II. Cor. 11, 29	2Cor 11:29	A	verse			
+bon-det-p1-q15-19	8	apparatus:p350-14	p350-14	crossref	page	tom. I. pag. 495, nota 1	bon-sent-I-d28-divisio		chunk			
+bon-det-p1-q15-19	8	apparatus:p350-14	p350-14	crossref	page	pag. 786, nota 7	bon-sent-I-d44-a1-q3		chunk			
+bon-det-p1-q15-19	8	apparatus:p350-14	p350-14	crossref	page	tom. IV. pag. 1049, nota 3	bon-sent-IV-d50-p2-a1-q3		chunk			fn-p1049-3
+bon-det-p1-q15-19	8	apparatus:p351-1	p351-1	authority	authority:Bonav.	I. Sent. d. 46. q. 5.			excluded			
+bon-det-p1-q15-19	8	apparatus:p351-1	p351-1	authority	authority:Bonav.	IV. Sent. d. 50. p. II. a. 1. q. 3.			excluded			
 bon-det-p1-q7-14	8	latin_body	p342-6	scripture	body-ordinal	ad Galatas secundo	Gal 2	C	chapter			
 bon-det-p1-q7-14	8	latin_body	p342-10	scripture	body-ordinal	Exodi decimo sexto	Exod 16:21	B	verse			
 bon-det-p1-q7-14	8	latin_body	p345-5	scripture	body-ordinal	ad Timotheum quarto	Tim* 4	C	chapter			
