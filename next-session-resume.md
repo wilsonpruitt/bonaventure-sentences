@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII SCOUTED; DECISIONS 1–11 AWAIT WILSON
+> # ⛔⛔⛔ START HERE (2026-12-05) — `bon-trib` BUILT; NEXT = THE OPUSC. XII WORK-CLOSE GATE (ruling 388)
+>
+> `vol8/bon-trib.md` (Opusc. XII, pp. 331-336, the whole work, 61 apparatus entries: 6/13/13/11/12/6, zero `[?]`) and its registry are built and committed locally (`f8923cd`; NOT pushed, NOT deployed). Seven runovers ledgered (six gutter, `p.332 n.13:page`). `VOL8_WORKS` NOT flipped complete. Next: run the work-close gate; its items are listed in the chunk's `## Notes`.
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XII SCOUTED; DECISIONS 1–11 AWAIT WILSON
 >
 > Opusc. XI is closed, pushed (`60191f3`) and DEPLOYED (`dpl_CnN4gbdYdtoHM7AmNcKo3FyP4Gpn`, 2026-12-03). The Opusc. XII *Epistola de tribus quaestionibus ad magistrum innominatum* mini-pilot scouting is written: `manual-review/tribus-quaestionibus-pilot-scouting.md` (pp. 331–336, ONE chunk `bon-trib`, ¶¶ 1–13, 61 notes counted on the plate, book 33; burn ≈ 0.68M, range 0.53–0.87M, ⭐ Sonnet). Plates pp. 331–337 extracted and left in place. Nothing built. Next = Wilson's answers to Decisions 1–11, recorded as rulings 388 ff. in `manual-review/vol8-pilot-setup.md`, then the build. ⚠ Rulings 362–385 (Apologia gate, "approve all") live only in `manual-review/vol8-apologia-pauperum-gate.md`; not yet copied into vol8-pilot-setup.md.
 >
