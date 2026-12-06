@@ -755,3 +755,4 @@ Scouting sheet: `manual-review/determinationes-quaestionum-pilot-scouting.md` §
 423. New register rows as tabled, provisional until the work-close gate.
 424. One work-close gate at p. 374, no shakedown.
 425. Reminder recorded: Opusc. XII's push (412) and deploy (413) are still unapproved.
+426. **Burn extension (Wilson, 2026-12-06: "go"):** Pars I measured ≈ 1.01M for chunks 1–4 (0.21 / 0.26 / 0.25 / 0.29M, the per-page plate verification pass added after the Opusc. XII gate); projected total ≈ 2.5M, over ruling 414's 2.45M top. Approved to finish Pars II + gate + apply; stop and ask again if the projection passes ≈ 2.7M.
