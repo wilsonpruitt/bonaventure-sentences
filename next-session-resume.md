@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 1 BUILT (`bon-det-p1-q1-6`); NEXT = `bon-det-p1-q7-14`
+> # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 2 BUILT (`bon-det-p1-q7-14`); NEXT = `bon-det-p1-q15-19`
+>
+> **Built:** `vol8/bon-det-p1-q7-14.md` (local only, not pushed, not deployed): Pars I Quaest. VII-XIV, pp. 342-347, 52 apparatus entries (p. 342 = nn. 4-10 of 10; 343 = 11; 344 = 10; 345 = 8; 346 = 10; 347 = nn. 1-6 of 14). Two gutter runovers ledgered (`p.346 n.6:gutter`, `p.347 n.6:gutter`), no page-crossing. Slips kept as printed and listed in its Notes. Word-by-word plate pass done page by page, pp. 342-347, body and La notes.
+>
+> **NEXT = `bon-det-p1-q15-19`.** Exact hand-off: **p. 347 nn. 7-14 are this chunk's**, from the `QUAESTIO XV.` heading (left column of p. 347, about 0.65 of the leaf); n. 7 anchors the Q. XV rubric at *Ordinem*. Split by BODY ANCHOR. The chunk starts at the `Quaestio XV.` heading and its Latin begins *Item quaero: cum multitudo sit saepe occasio confusionis*. p. 347 stays shared, so its `KNOWN_TOTALS_VOL8` entry (14, already set) loses its PENDING note when that chunk lands. Re-derive every digit on the plate. p. 347 n. 6 (mine) ran over the gutter; check n. 7-14 for their own runovers.
+>
+> Still not approved: Opusc. XII push (412) and deploy (413). Plates pp. 342-347 remain on disk under `raw/vision/vol8/` (delete at the work close).
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-05) — OPUSC. XIII CHUNK 1 BUILT (`bon-det-p1-q1-6`); NEXT = `bon-det-p1-q7-14`
 >
 > **Built:** `vol8/bon-det-p1-q1-6.md` (commit `9babe80`, local only): display heading (anchor p. 337 n. 1 on `PARS I`, rendered in full, ruling 419), Prologus, Pars I Quaest. I–VI, pp. 337–342, ending at the `Quaestio VII.` heading on p. 342. 55 apparatus entries (p. 337 = 6, 338 = 12, 339 = 9, 340 = 14, 341 = 11, 342 = nn. 1–3 of 10) plus `tr-corrigenda-p338` (p. 338 n. 12 `3, 11` → `3, 1`, ruling 420). Zero `[?]`. Runover ledger: `p.340 n.8:gutter`. Registry done (`WORKS["determinationes-quaestionum"]`, meta row, `KNOWN_TOTALS_VOL8` 337–342, census comment, ledger). Build change: the new frontmatter field `quaestiones: "a-b"` feeds only the chunk title (`P. I, Qq. 1–6`); build-content 2,528 → 2,529, no other chunk title changed. The `VOL8_WORKS` progress row is NOT added (work close).
 >
