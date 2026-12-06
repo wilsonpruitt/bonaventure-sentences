@@ -7596,7 +7596,12 @@ KNOWN_TOTALS_VOL8 = {
     366: 9, # det-p2-q10-16; Q. X tail, Q. XI, Q. XII; anchors L 1-4 / R 5-9; blocks L nn.1-4 head / R n.4 tail + nn.5-9; n.4 RUNS OVER THE GUTTER.
     367: 10, # det-p2-q10-16; Q. XIII, Q. XIV, Q. XV head; anchors L 1-6 / R 7-10; blocks L nn.1-6 / R nn.7-10; no gutter runover.
     368: 6, # det-p2-q10-16; Q. XV tail, Q. XVI; anchors L 1-3 / R 4-6; blocks L nn.1-5 head / R n.5 tail + n.6 (n.4 prints left, anchored right); n.5 RUNS OVER THE GUTTER.
-    369: 4, # det-p2-q10-16 / det-p2-q17-22 SHARED leaf (boundary at the Quaestio XVII heading, head of the right column): nn.1-2 are q10-16's by body anchor (n.1 offenderent, n.2 terrae, Q. XVI's close), nn.3-4 are PENDING until bon-det-p2-q17-22 lands (n.3 anchors Ordini in Q. XVII); blocks L nn.1-2 + n.3 head / R n.3 tail + n.4; n.3 RUNS OVER THE GUTTER (q17-22's).
+    369: 4, # det-p2-q10-16 / det-p2-q17-22 SHARED leaf (boundary at the Quaestio XVII heading, head of the right column): nn.1-2 are q10-16's by body anchor (n.1 offenderent, n.2 terrae, Q. XVI's close), nn.3-4 are q17-22's (n.3 anchors Ordini in Q. XVII, n.4 Regula nostra); blocks L nn.1-2 + n.3 head / R n.3 tail + n.4; n.3 RUNS OVER THE GUTTER (q17-22's).
+    370: 12, # det-p2-q17-22; Q. XVIII tail, Q. XIX, Q. XX head; anchors L 1-3 / R 4-12; blocks L nn.1-7 / R nn.8-12 (n.4-7 print left, anchored right); no gutter runover.
+    371: 9, # det-p2-q17-22; Q. XX, Q. XXI head; anchors L 1-5 / R 6-9; blocks L nn.1-4 / R nn.5-9 (n.5 prints right, anchored left); no gutter runover.
+    372: 7, # det-p2-q17-22; Q. XXI tail, Q. XXII head; anchors L 1-4 / R 5-7; blocks L nn.1-4 / R nn.5-7; no gutter runover.
+    373: 9, # det-p2-q17-22; Q. XXII (the eight reasons); anchors L 1-4 / R 5-9; blocks L nn.1-4 / R nn.5-9; no gutter runover.
+    374: 2, # det-p2-q17-22, THE WORK'S LAST LEAF (four body lines, centred Expliciunt, two notes; p.375 opens Opusc. XIV): anchors R 1-2 (addere, legens); blocks L n.1 + n.2 head / R n.2 tail; n.2 RUNS OVER THE GUTTER.
 }
 
 KNOWN_TOTALS_BY_VOL = {

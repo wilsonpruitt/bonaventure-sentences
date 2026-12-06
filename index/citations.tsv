@@ -51456,6 +51456,44 @@ bon-det-p2-q10-16	8	apparatus:p367-8	p367-8	crossref	page	supra pag. 356, nota 6
 bon-det-p2-q10-16	8	apparatus:p368-1	p368-1	crossref	page	supra pag. 364, nota 5	bon-det-p2-q4-9		chunk			fn-p364-5
 bon-det-p2-q10-16	8	apparatus:p368-4	p368-4	scripture	apparatus-explicit	IV. Reg. 4, 1	4Reg 4:1	A	verse			
 bon-det-p2-q10-16	8	apparatus:p369-2	p369-2	crossref	page	supra pag. 357, nota 7	bon-det-p2-q1-3		chunk			fn-p357-7
+bon-det-p2-q17-22	8	latin_body	p370-2	scripture	body-ordinal	Ecclesiastici vigesimo septimo	Eccli 27:1	B	verse			
+bon-det-p2-q17-22	8	latin_body		scripture	anaphor->body-ordinal	ibid	Eccli 27:1	B	verse	yes	Ecclesiastici vigesimo septimo	
+bon-det-p2-q17-22	8	latin_body	p370-11	scripture	body-ordinal	Matthaei decimo	Matth 10:8	B	verse			
+bon-det-p2-q17-22	8	latin_body	p370-12	scripture	body-ordinal	Matthaei sexto	Matth 6:2	B	verse			
+bon-det-p2-q17-22	8	latin_body		scripture	body-ordinal	ad Romanos duodecimo	Rom 12	C	chapter			
+bon-det-p2-q17-22	8	latin_body		scripture	body-ordinal	ad Romanos decimo quarto	Rom 14	C	chapter			
+bon-det-p2-q17-22	8	latin_body		scripture	body-ordinal	Matthaei decimo octavo	Matth 18	C	chapter			
+bon-det-p2-q17-22	8	latin_body	p371-5	scripture	body-ordinal	Proverbiorum vigesimo quarto	Prov 24:21	B	verse			
+bon-det-p2-q17-22	8	latin_body		scripture	body-ordinal	ad Galatas quinto	Gal 5	C	chapter			
+bon-det-p2-q17-22	8	latin_body	p371-8	scripture	body-ordinal	Sapientiae quarto	Sap 4:13	B	verse			
+bon-det-p2-q17-22	8	latin_body	p372-7	scripture	body-ordinal	ad Thessalonicenses secundo	1Thess 2:5	B	verse			
+bon-det-p2-q17-22	8	latin_body	p373-2	scripture	body-ordinal	Proverbiorum vigesimo octavo	Prov 28:4	B	verse			
+bon-det-p2-q17-22	8	latin_body	p373-4	scripture	body-ordinal	ad Hebraeos decimo tertio	Hebr 13:17	B	verse			
+bon-det-p2-q17-22	8	apparatus:p369-3	p369-3	crossref	page	tom. III. pag. 330			unresolvable			
+bon-det-p2-q17-22	8	apparatus:p369-3	p369-3	crossref	page	ibid. pag. 359			unresolvable			
+bon-det-p2-q17-22	8	apparatus:p370-2	p370-2	crossref	page	supra pag. 329, nota 9	bon-apol-c12-b		chunk			fn-p329-9
+bon-det-p2-q17-22	8	apparatus:p370-4	p370-4	scripture	apparatus-explicit	Eph. 4, 1	Eph 4:1	A	verse			
+bon-det-p2-q17-22	8	apparatus:p370-5	p370-5	scripture	apparatus-explicit	Iac. 2, 1	Iac 2:1	A	verse			
+bon-det-p2-q17-22	8	apparatus:p370-6	p370-6	scripture	apparatus-explicit	Matth. 9, 37	Matth 9:37	A	verse			
+bon-det-p2-q17-22	8	apparatus:p370-6	p370-6	scripture	apparatus-explicit	Luc. 10, 2	Luc 10:2	A	verse			
+bon-det-p2-q17-22	8	apparatus:p370-8	p370-8	crossref	page	supra pag. 364, nota 5	bon-det-p2-q4-9		chunk			fn-p364-5
+bon-det-p2-q17-22	8	apparatus:p370-12	p370-12	scripture	apparatus-explicit	Thren. 1, 11	Thren 1:11	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-1	p371-1	scripture	apparatus-explicit	Rom. 12, 10	Rom 12:10	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-2	p371-2	scripture	apparatus-explicit	Gal. 6, 14	Gal 6:14	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-3	p371-3	scripture	apparatus-explicit	Phil. 2, 3	Phil 2:3	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-3	p371-3	scripture	apparatus-explicit	Rom. 14, 13	Rom 14:13	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-4	p371-4	scripture	apparatus-explicit	Col. 3, 13	Col 3:13	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-4	p371-4	scripture	apparatus-explicit	Matth. 18, 10	Matth 18:10	A	verse			
+bon-det-p2-q17-22	8	apparatus:p371-5	p371-5	scripture	apparatus-explicit	Gal. 5, 13	Gal 5:13	A	verse			
+bon-det-p2-q17-22	8	apparatus:p373-6	p373-6	scripture	apparatus-explicit	Luc. 4, 23	Luc 4:23	A	verse			
+bon-det-p2-q17-22	8	apparatus:p373-6	p373-6	scripture	apparatus-explicit	Matth. 15, 14	Matth 15:14	A	verse			
+bon-det-p2-q17-22	8	apparatus:p373-7	p373-7	scripture	apparatus-explicit	Sap. 6, 6	Sap 6:6	A	verse			
+bon-det-p2-q17-22	8	apparatus:p373-8	p373-8	scripture	apparatus-explicit	Gen. 19, 20	Gen 19:20	A	verse			
+bon-det-p2-q17-22	8	apparatus:p373-8	p373-8	crossref	page	supra pag. 346, nota 10	bon-det-p1-q7-14		chunk			fn-p346-10
+bon-det-p2-q17-22	8	apparatus:p373-9	p373-9	scripture	apparatus-explicit	Iosue 1, 12	Ios 1:12	A	verse			
+bon-det-p2-q17-22	8	apparatus:p374-1	p374-1	crossref	page	supra pag. 356, nota 1			unresolvable			
+bon-det-p2-q17-22	8	apparatus:p374-2	p374-2	crossref	page	supra pag. 337	bon-det-p1-q1-6		chunk			
+bon-det-p2-q17-22	8	apparatus:p374-2	p374-2	crossref	page	pag. 356	bon-det-p1-q20-27+bon-det-p2-q1-3		page-multi			
 bon-det-p2-q4-9	8	apparatus:p360-6	p360-6	scripture	apparatus-explicit	I. Cor. 12, 11	1Cor 12:11	A	verse			
 bon-det-p2-q4-9	8	apparatus:p360-8	p360-8	crossref	page	supra pag. 142, nota 2	bon-alis-c5-6		chunk			fn-p142-2
 bon-det-p2-q4-9	8	apparatus:p361-1	p361-1	crossref	anaphor->page	ibid.	bon-alis-c5-6		chunk	yes	supra pag. 142, nota 2	

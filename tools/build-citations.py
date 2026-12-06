@@ -1612,6 +1612,12 @@ CROSSREF_SLIPS = [
      "`ibid. pag. 415, nota 2` continues the Chartularium (Denifle), not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)"),
     ("bon-apol-c1", "apparatus:p235-8", "tom. I. pag. 239",
      "`Analecta Franciscana, tom. I. pag. 239. 270. et 272.` cites the Analecta (an outside work), but the scanner read `tom. I. pag. 239` as Vol I of this edition and filed it to bon-sent-I-d13-dubia; NOT a printed slip, a wrong `chunk` edge retired (bon-apol-c1; J-40)"),
+    ("bon-det-p2-q17-22", "apparatus:p369-3", "tom. III. pag. 330",
+     "`Chronica XXIV Generalium (Analecta Franciscana, Quaracchi 1897 tom. III. pag. 330)` cites the Analecta (an outside work), but the scanner read `tom. III. pag. 330` as Vol III of this edition and filed it to bon-sent-III-d15-a1-q1; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)"),
+    ("bon-det-p2-q17-22", "apparatus:p369-3", "ibid. pag. 359",
+     "`ibid. pag. 359` continues the Analecta Franciscana vol. III (the same note, the Chronicle of the XXIV Generals), not p. 359 of this volume; a wrong `page-multi` edge retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)"),
+    ("bon-det-p2-q17-22", "apparatus:p374-1", "supra pag. 356, nota 1",
+     "p. 374 n. 1 prints `nota 1` where the editors mean p. 356 n. 6 (their long note on the Liber apologeticus; p. 356 n. 1 is a Vat. variant of Pars I q. 27): a Quaracchi slip kept as printed (ruling 420); the standing `chunk` edge to p. 356 n. 1 retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)"),
 ]
 
 
