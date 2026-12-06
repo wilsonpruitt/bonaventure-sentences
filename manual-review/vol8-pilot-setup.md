@@ -738,3 +738,20 @@ The docket of `manual-review/vol8-tribus-quaestionibus-workclose-gate.md` § THE
 409. **Plates `raw/vision/vol8/p-331.png` … `p-336.png` deleted** (six files; p-337 kept for Opusc. XIII); regenerable with `extract-pages.py`.
 410. **Opusc. XII CLOSED** once 399–409 applied. Next work: Opusc. XIII *Determinationes quaestionum circa Regulam Fratrum Minorum* (p. 337 onward), needing its own mini-pilot and its own "which model, and go?"; ruling 388 approved nothing past Opusc. XII.
 411. **Burn note, recorded as ESTIMATED, not measured:** build ≈ 0.18M, gate ≈ 0.17M, apply ≈ 0.1M, total ≈ 0.45M against ruling 388's approved ≈ 0.68M (range 0.53–0.87M); under budget. Size Opusc. XIII on the build and gate figures, not on the gate-notes' earlier 0.4–0.6M guess.
+
+## Vol VIII rulings 414–425 — Opusc. XIII *Determinationes quaestionum* mini-pilot (Wilson, 2026-12-05: "keep going yes on all decisions")
+
+Scouting sheet: `manual-review/determinationes-quaestionum-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 413 + decision number; the full text of each is in the sheet). Items 412 (Opusc. XII push) and 413 (deploy) remain NOT approved.
+
+414. **Burn approved:** build Opusc. XIII (8 chunks + work-close gate + applying its rulings, ≈ 1.7M tokens, range 1.3–2.45M), **one Sonnet agent per chunk, sequential**; the go covers running the work-close gate straight after the last chunk (the stop comes at the gate's docket). Push and deploy NOT covered. Nothing past Opusc. XIII is approved.
+415. Manifest: eight chunks of whole consecutive quaestiones, never across the part boundary, as tabled in the sheet (`bon-det-p1-q1-6` … `bon-det-p2-q17-22`).
+416. Frontmatter: `division` = the pars (1, 2), a new `quaestiones: "a-b"` field (no `paragraphs:`), a heading per quaestio inside the chunk, as decision 3.
+417. English title "Determinations of Questions concerning the Rule of the Friars Minor", book id 34, as decision 4.
+418. Pars II chunks carry the new chunk-level attribution `"minus-certum"` (Prolegomena C. II § 3 c); Pars I none.
+419. The editors' long notes (p. 337 n. 1, p. 356 n. 6, p. 357 n. 7) rendered in full; one `tr-headings` note, as decision 6.
+420. Corrigendum p. 338 n. 12 (`3, 11` → `3, 1`) applied at build and recorded; the printed slips kept as printed and recorded, as decision 7.
+421. The Opusc. XI and XII rows bind (rulings 374, 394, 403).
+422. *otium contemplandi* → "leisure", a disclosed departure from ruling 42 at those sites only.
+423. New register rows as tabled, provisional until the work-close gate.
+424. One work-close gate at p. 374, no shakedown.
+425. Reminder recorded: Opusc. XII's push (412) and deploy (413) are still unapproved.
