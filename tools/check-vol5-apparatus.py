@@ -7583,7 +7583,11 @@ KNOWN_TOTALS_VOL8 = {
     353: 13, # det-p1-q20-27; Q. XXII tail, Q. XXIII, Q. XXIV head; L block nn.1-7 / R block nn.8-13; nn.3 and 4 share one printed line; no gutter runover.
     354: 10, # det-p1-q20-27; Q. XXIV tail, Q. XXV; L block nn.1-4 / R block nn.5-10; no gutter runover.
     355: 11, # det-p1-q20-27; Q. XXV tail, Q. XXVI, Q. XXVII head; L block nn.1-5 / R block nn.6-11; no gutter runover.
-    356: 9, # det-p1-q20-27 / det-p2-q1-3 SHARED leaf (Pars I ends at ~0.22 of the leaf, then the centred PARS II.): nn.1-5 are Pars I q.27's by body anchor (landed at bon-det-p1-q20-27), nn.6-9 are PENDING until bon-det-p2-q1-3 lands (n.6 anchors the Pars II Q. I rubric); n.6 RUNS OVER THE GUTTER (p2-q1-3's).
+    356: 9, # det-p1-q20-27 / det-p2-q1-3 SHARED leaf (Pars I ends at ~0.22 of the leaf, then the centred PARS II.): nn.1-5 are Pars I q.27's by body anchor (landed at bon-det-p1-q20-27), nn.6-9 are p2-q1-3's (n.6 anchors the Pars II Q. I rubric); n.6 RUNS OVER THE GUTTER (p2-q1-3's). Landed at bon-det-p2-q1-3.
+    357: 7, # det-p2-q1-3; Q. I tail; anchors L 1-4 / R 5-7; blocks L nn.1-7 head / R n.7 tail; n.7 RUNS OVER THE GUTTER (nn.5-6 print in the left block, anchored right).
+    358: 11, # det-p2-q1-3; Q. I tail; anchors L 1-7 / R 8-11; blocks L nn.1-6 / R nn.7-11 (n.7 prints right, anchored left); no gutter runover.
+    359: 5, # det-p2-q1-3; Q. I tail, Q. II head; anchors L 1-4 / R 5; blocks L nn.1-4 head / R n.4 tail + n.5; n.4 RUNS OVER THE GUTTER.
+    360: 8, # det-p2-q1-3 / det-p2-q4-9 SHARED leaf (boundary at the Quaestio IV heading, ~0.28 of the right column): nn.1-5 are q1-3's by body anchor (n.5 anchors autem in Q. III's close), nn.6-8 are PENDING until bon-det-p2-q4-9 lands (n.6 dividentis, n.7 reputantur, n.8 Nam, all in Q. IV); blocks L nn.1-4 / R nn.5-8; no gutter runover.
 }
 
 KNOWN_TOTALS_BY_VOL = {

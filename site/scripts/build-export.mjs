@@ -95,9 +95,10 @@ by the editors as at the least doubtful (*saltem dubium*) and carry
 work; a verdict on one piece inside a work (an additamentum the editors print
 after it, judged spurious, a later compilation, genuine verses reworked and
 expanded by later hands, a later interpolation cut out of the genuine text, or
-a table of the work's principal sentences whose author the editors do not name)
+a table of the work's principal sentences whose author the editors do not name, or
+Part II of the *Determinationes quaestionum*, held less certain, *minus certum*)
 is on the chunk: its record carries \`attribution\` (\`spurium\` /
-\`compilatio\` / \`adauctum\` / \`interpolatio\` / \`tabula\`),
+\`compilatio\` / \`adauctum\` / \`interpolatio\` / \`tabula\` / \`minus-certum\`),
 \`author: null\` and an \`author_note\`.
 
 ## License

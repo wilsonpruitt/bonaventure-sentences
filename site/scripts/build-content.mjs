@@ -2288,9 +2288,9 @@ const WORKS = {
   // `quaestiones: "a-b"` frontmatter field instead of `paragraphs:` (ruling
   // 416), `type: quaestiones`. Slug, English title and book id 34 per ruling
   // 417. Initial `C` for the Prologus's *Cum inter alios*. Third work of
-  // Classis II. The Pars II chunks will carry the chunk-level attribution
+  // Classis II. The Pars II chunks carry the chunk-level attribution
   // "minus-certum" (ruling 418), added to CHUNK_ATTRIBUTIONS with
-  // bon-det-p2-q1-3, not before.
+  // bon-det-p2-q1-3.
   "determinationes-quaestionum": {
     book: 34,
     tome: 8,
@@ -2362,7 +2362,13 @@ function parsePlateTranscription(notes, chunkId) {
 //                  named (De sex alis Seraphim's Additamentum, ruling 222;
 //                  p. 151 n. 1, *Haec tabula, quae refert principales
 //                  sententias praecedentis opusculi*)
-const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio", "tabula"]);
+//   "minus-certum" — Pars II of the Determinationes quaestionum (the old
+//                  *Liber apologeticus*): kept among the genuine works but
+//                  judged less certain (ruling 418; Prolegomena c. II § 3 c,
+//                  *nos tamen hoc minus certum esse putamus, saltem quoad
+//                  integrum opusculum*); the single lost codex and the
+//                  editors' suspicion of added passages go in each chunk's Notes
+const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio", "tabula", "minus-certum"]);
 
 // Works whose single additamentum is printed with NO numeral
 // (`ADDITAMENTUM¹.`, Lignum vitae p. 86; De sex alis Seraphim p. 151, ruling

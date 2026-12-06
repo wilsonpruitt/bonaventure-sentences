@@ -46,6 +46,13 @@ const CHUNK_STATUS: Record<ChunkAttribution, { line: string; tag: string }> = {
     line: "An additamentum: a table of the work’s principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495) and printed by the Quaracchi editors after the work; they do not name its author.",
     tag: "table of contents",
   },
+  // Vol VIII ruling 418 (Determinationes quaestionum, Pars II; Prolegomena
+  // c. II § 3 c, *nos tamen hoc minus certum esse putamus, saltem quoad
+  // integrum opusculum*): kept in the catalogue, the doubt partial.
+  "minus-certum": {
+    line: "Part II of the work, which earlier editions printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure’s works (Prolegomena, c. II § 3 c).",
+    tag: "less certain (minus certum)",
+  },
 };
 
 /** The status line on a chunk page, under the title. Renders nothing for a
@@ -77,6 +84,8 @@ export function chunkAttributionDescription(book: Book, question: Question): str
     return `Printed after ${book.titleLa} in the Quaracchi edition as an additamentum: a later interpolation into the text, removed by the editors from the genuine work.`;
   if (question.attribution === "tabula")
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: a table of the work’s principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
+  if (question.attribution === "minus-certum")
+    return `Part II of ${book.titleLa}, earlier printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure’s works (Prolegomena, c. II § 3 c).`;
   return null;
 }
 
@@ -87,5 +96,6 @@ export function chunkAttributionCite(question: Question): string | null {
   if (question.attribution === "adauctum") return "the genuine verses as reworked and expanded by later hands, per the editors";
   if (question.attribution === "interpolatio") return "a later interpolation into the text, per the editors";
   if (question.attribution === "tabula") return "a table of the work’s principal sentences; the editors do not name its author";
+  if (question.attribution === "minus-certum") return "less certain (minus certum) as to the whole opusculum, per the editors";
   return null;
 }

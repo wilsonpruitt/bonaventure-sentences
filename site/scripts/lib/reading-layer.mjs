@@ -30,6 +30,8 @@ function chunkAuthorNote(book, q) {
     return `Printed after ${work} in the Quaracchi edition as an additamentum: a later interpolation into the text, removed by the editors from the genuine work.`;
   if (q.attribution === "tabula")
     return `Printed by the Quaracchi editors after ${work} as an additamentum: a table of the work's principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
+  if (q.attribution === "minus-certum")
+    return `Part II of ${work}, earlier printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure's works (Prolegomena, c. II § 3 c).`;
   return null;
 }
 const LICENSE_SOURCE = "Public Domain Mark 1.0";

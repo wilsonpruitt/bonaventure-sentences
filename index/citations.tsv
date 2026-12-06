@@ -51439,6 +51439,16 @@ bon-det-p1-q7-14	8	apparatus:p346-10	p346-10	scripture	apparatus-explicit	Gen. 1
 bon-det-p1-q7-14	8	apparatus:p347-2	p347-2	crossref	page	supra pag. 345	bon-det-p1-q7-14		chunk			
 bon-det-p1-q7-14	8	apparatus:p347-3	p347-3	crossref	page	pag. 371	bon-sent-I-d20-a1-q2+bon-sent-I-d20-a2-q1		page-multi			
 bon-det-p1-q7-14	8	apparatus:p347-6	p347-6	scripture	apparatus-explicit	Ier. 38, 22	Ierem 38:22	A	verse			
+bon-det-p2-q1-3	8	apparatus:p356-6	p356-6	crossref	page	pag. 337	bon-det-p1-q1-6		chunk			
+bon-det-p2-q1-3	8	apparatus:p356-7	p356-7	scripture	apparatus-explicit	Hebr. 13, 17	Hebr 13:17	A	verse			
+bon-det-p2-q1-3	8	apparatus:p357-1	p357-1	scripture	apparatus-explicit	Iac. 2, 1	Iac 2:1	A	verse			
+bon-det-p2-q1-3	8	apparatus:p357-5	p357-5	scripture	apparatus-explicit	Act. 20, 29	Act 20:29	A	verse			
+bon-det-p2-q1-3	8	apparatus:p358-8	p358-8	scripture	apparatus-explicit	Hebr. 6, 6	Hebr 6:6	A	verse			
+bon-det-p2-q1-3	8	apparatus:p358-8	p358-8	crossref	page	supra pag. 292, nota 3	bon-apol-c8		chunk			fn-p292-3
+bon-det-p2-q1-3	8	apparatus:p358-11	p358-11	authority	authority:Bonav.	IV. Sent. d. 13. a. 1. q. 4.			excluded			
+bon-det-p2-q1-3	8	apparatus:p358-11	p358-11	authority	authority:Bonav.	d. 45. a. 2. q. 2.			excluded			
+bon-det-p2-q1-3	8	apparatus:p359-1	p359-1	crossref	page	supra pag. 345, nota 1	bon-det-p1-q7-14		chunk			fn-p345-1
+bon-det-p2-q1-3	8	apparatus:p359-4	p359-4	crossref	anaphor->page	ibid.	bon-det-p1-q7-14		chunk	yes	supra pag. 345, nota 1	
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			
