@@ -222,6 +222,7 @@ const VOL8_WORKS = [
   { slug: "officium-passione", title: "Officium de passione Domini", first: 152, last: 158, complete: true, classis: CLASSIS_I },
   { slug: "vitis-mystica", title: "Vitis mystica seu Tractatus de passione Domini", first: 159, last: 229, complete: true, classis: CLASSIS_I }, // Vol VIII ruling 352: Classis I complete
   { slug: "apologia-pauperum", title: "Apologia pauperum contra calumniatorem", first: 233, last: 330, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 357-361; complete: true at the work-close gate (item 381, 2026-12-03)
+  { slug: "tribus-quaestionibus", title: "Letter on Three Questions to an Unnamed Master", first: 331, last: 336, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 388-398; complete: true at the work-close gate (item 408, 2026-12-05)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

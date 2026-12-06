@@ -213,3 +213,25 @@ None. The defects found (S1–S5, the Notes sentences, E1, E2, the missing `VOL8
 | `build-progress.mjs` | warns: no `VOL8_WORKS` row (item 408) |
 
 Nothing pushed; nothing deployed; no plate deleted; no chunk edited; no `git stash`. Unpushed: 4 commits before this record.
+
+---
+
+## APPLIED STATUS (2026-12-05, after Wilson's "approve all" = items 399–411 exactly as their star recommendations)
+
+| item | status |
+|---|---|
+| 399 so-printed slips | APPLIED: Latin `qna` (¶ 2) and italic `ct` (¶ 12) transcribed as printed; CORRIGENDA Notes sentence lists S1–S5 with intended readings; S3 recorded as damaged letters, *cuiuscunque* kept; English unchanged. S1 re-read on `p-332.png` (turned *u*) before deletion |
+| 400 marginalia | APPLIED: Notes list corrected to the plate (clipped `[S]ecunda.`, `vita …`, four / five clipped lines, `nnnm.` / `Notandnm.` so printed, `Notan[d]m.` / `Notao a`); "about 22" becomes 25 |
+| 401 Notes fixes | APPLIED: false "none silently normalised" replaced; doubled *magister* clause reduced; Notes item (6) marked discharged |
+| 402 English | APPLIED: "imposing on the Friars" (¶ 6, p. 333 line); "whited wall" (p. 336 n. 6) |
+| 403 register rows | RECORDED (ratified, binding Opusc. XIII–XV) |
+| 404 Opusc. XI rows / Douay | RECORDED (checked, no edit) |
+| 405 n. 1 / `tr-` note / n. 6 / cross-refs | RECORDED (ratified as built) |
+| 406 `ibid.` p. 335 n. 12 | RECORDED (no chunk change) |
+| 407 J-43 | RECORDED: queued beside J-42 in `manual-review/vol8-apologia-pauperum-gate.md` (item 376); nothing built |
+| 408 `VOL8_WORKS` | APPLIED: `tribus-quaestionibus` row, `complete: true`; Classis II stays incomplete; the build-progress warning is gone |
+| 409 plates | APPLIED: `p-331.png` … `p-336.png` deleted (6 files); `p-337.png` kept; `raw/vision/vol8/` 33 → 27 files |
+| 410 close | APPLIED: Opusc. XII CLOSED; next = Opusc. XIII (p. 337+), mini-pilot + its own "which model, and go?" |
+| 411 burn note | RECORDED as ESTIMATED, not measured: build ≈ 0.18M, gate ≈ 0.17M, apply ≈ 0.1M |
+| **412 push** | **NOT APPROVED; not pushed** |
+| **413 deploy** | **NOT APPROVED; not deployed, vercel not run** |

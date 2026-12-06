@@ -591,6 +591,31 @@
       "permanent": true
     },
     {
+      "source": "/browse/33/d/:d/q/bon-trib",
+      "destination": "/tribus-quaestionibus/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d/q/bon-trib.json",
+      "destination": "/tribus-quaestionibus/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d/q/bon-trib.plain.txt",
+      "destination": "/tribus-quaestionibus/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d",
+      "destination": "/tribus-quaestionibus#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33",
+      "destination": "/tribus-quaestionibus",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

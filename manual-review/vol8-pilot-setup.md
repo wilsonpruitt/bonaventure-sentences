@@ -720,3 +720,21 @@ Scouting sheet: `manual-review/tribus-quaestionibus-pilot-scouting.md`. Each dec
 396. *cedit solo* → "yields to the soil", one `## Notes` line on the Roman-law maxim (Digest XLI. 1, n. 10).
 397. New register rows as tabled in the scouting sheet, provisional until the work-close gate.
 398. Deploy reminder noted: push and deploy each Wilson's own OK; the close may ride with Opusc. XIII's.
+
+## Vol VIII rulings 399–411 — the *Epistola de tribus quaestionibus* work-close gate (Wilson, 2026-12-05: "approve all")
+
+The docket of `manual-review/vol8-tribus-quaestionibus-workclose-gate.md` § THE DOCKET, items 399–411, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Items 412 (push) and 413 (deploy) are NOT approved.
+
+399. **Printed slips transcribed as printed:** p. 332 ¶ 2 `de qna tu intelligis`, p. 335 ¶ 12 italic `naturam temporis ct materiae`; both stated, with the intended reading, in a "(so printed)" sentence in the chunk's Notes (CORRIGENDA paragraph); S3 p. 333 ¶ 6 `cuiuscun?que` recorded there as damaged letters, standard form *cuiuscunque* kept. English unchanged.
+400. **Marginalia list corrected to the plate:** p. 331 `[S]ecunda.`; p. 332 R `Obiectio …` with its legible second line `vita …`; p. 333 L first gloss four lines; p. 334 L `nnnm.` and `Notandnm.` as printed; p. 334 R `Notan[d]m.` / `Notao a` clipped; p. 335 L five clipped lines; "about 22" becomes **25**.
+401. **Three Notes defects fixed:** the false "none is silently normalised" sentence replaced by the S1–S5 list; the doubled *magister* clause reduced to one; Notes item (6) marked discharged.
+402. **English edits both made:** ¶ 6 "imposing on the Friars the authority"; p. 336 n. 6 "whited wall" (Douay, Acts 23:3); the Latin *parietem dealbatum* unchanged.
+403. **Ruling 397's provisional register rows ratified** as the Opusc. XII rows, **binding Opusc. XIII–XV** (*magister* "master" / *magisterium* "the mastership"; *Magister Ordinis* "the Master of the Order"; *Minister Angliae* / *generalis*; *cathedra* "the chair"; *doctor* kept apart; *philosophantes* "those who philosophize"; *curiositas / curiosus* against *studiosus*; *conscientia Fratrum* refrain; *nuntius* "messenger"; *numismatum percussores* "coiners of money"; *lectitant, scriptitant*; *laniant, dissipant et aedificant*; *cedit solo* "yields to the soil"; *ruminare tanquam munda animalia*; *zelus secundum scientiam*; *Vale in Domino / in Christo*; the Explicit "Here ends the Letter on Three Questions."). No standing note for the *magister* / *magisterium* pun.
+404. **Opusc. XI rows held, and the Douay class,** recorded as checked; no edit.
+405. **p. 331 n. 1, `tr-corrigenda-p331`, p. 336 n. 6 (apparatus only) and the eleven cross-references ratified as built** (rulings 392 / 393).
+406. **The citation-QA `ibid.` at p. 335 n. 12** recorded; no chunk change.
+407. **J-43 queued** (resolver job; nothing built), test cases in the gate file item 407 and `next-session-resume.md`: same-work `ibid.` binding (p. 335 n. 12 → *De doctrina christiana* II. 40. 60), the unrecorded loci (p. 335 n. 7, n. 12, n. 8; p. 333 nn. 3–4), the J-17 class (p. 336 n. 6 `notam 1`), with the three unresolved `ibid.` rows as controls; before / after byte comparison.
+408. **`VOL8_WORKS` row added:** `tribus-quaestionibus`, pp. 331–336, `complete: true`; Classis II stays incomplete (no per-Classis flag; Opusc. XIII–XV and the Appendix follow).
+409. **Plates `raw/vision/vol8/p-331.png` … `p-336.png` deleted** (six files; p-337 kept for Opusc. XIII); regenerable with `extract-pages.py`.
+410. **Opusc. XII CLOSED** once 399–409 applied. Next work: Opusc. XIII *Determinationes quaestionum circa Regulam Fratrum Minorum* (p. 337 onward), needing its own mini-pilot and its own "which model, and go?"; ruling 388 approved nothing past Opusc. XII.
+411. **Burn note, recorded as ESTIMATED, not measured:** build ≈ 0.18M, gate ≈ 0.17M, apply ≈ 0.1M, total ≈ 0.45M against ruling 388's approved ≈ 0.68M (range 0.53–0.87M); under budget. Size Opusc. XIII on the build and gate figures, not on the gate-notes' earlier 0.4–0.6M guess.
