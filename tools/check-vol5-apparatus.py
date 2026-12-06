@@ -7587,7 +7587,12 @@ KNOWN_TOTALS_VOL8 = {
     357: 7, # det-p2-q1-3; Q. I tail; anchors L 1-4 / R 5-7; blocks L nn.1-7 head / R n.7 tail; n.7 RUNS OVER THE GUTTER (nn.5-6 print in the left block, anchored right).
     358: 11, # det-p2-q1-3; Q. I tail; anchors L 1-7 / R 8-11; blocks L nn.1-6 / R nn.7-11 (n.7 prints right, anchored left); no gutter runover.
     359: 5, # det-p2-q1-3; Q. I tail, Q. II head; anchors L 1-4 / R 5; blocks L nn.1-4 head / R n.4 tail + n.5; n.4 RUNS OVER THE GUTTER.
-    360: 8, # det-p2-q1-3 / det-p2-q4-9 SHARED leaf (boundary at the Quaestio IV heading, ~0.28 of the right column): nn.1-5 are q1-3's by body anchor (n.5 anchors autem in Q. III's close), nn.6-8 are PENDING until bon-det-p2-q4-9 lands (n.6 dividentis, n.7 reputantur, n.8 Nam, all in Q. IV); blocks L nn.1-4 / R nn.5-8; no gutter runover.
+    360: 8, # det-p2-q1-3 / det-p2-q4-9 SHARED leaf (boundary at the Quaestio IV heading, ~0.28 of the right column): nn.1-5 are q1-3's by body anchor (n.5 anchors autem in Q. III's close), nn.6-8 are q4-9's (n.6 dividentis, n.7 reputantur, n.8 Nam, all in Q. IV); blocks L nn.1-4 / R nn.5-8; no gutter runover. Landed at bon-det-p2-q4-9.
+    361: 5, # det-p2-q4-9; Q. IV tail, Q. V head; anchors L 1-2 / R 3-5; blocks L n.1 head / R n.1 tail + nn.2-5; n.1 RUNS OVER THE GUTTER (nn.3-5 print right, n.2 anchored left prints right).
+    362: 7, # det-p2-q4-9; Q. V, Q. VI, Q. VII head; anchors L 1-5 / R 6-7; blocks L nn.1-4 / R nn.5-7 (n.5 prints right, anchored left); no gutter runover.
+    363: 4, # det-p2-q4-9; Q. VII, Q. VIII; anchors L 1-2 / R 3-4; blocks L n.1 head / R n.1 tail + nn.2-4 (n.2 prints right, anchored left); n.1 RUNS OVER THE GUTTER.
+    364: 7, # det-p2-q4-9; Q. VIII tail, Q. IX; anchors L 1-5 / R 6-7; blocks L nn.1-5 head / R n.5 tail + nn.6-7; n.5 RUNS OVER THE GUTTER.
+    365: 10, # det-p2-q4-9 / det-p2-q10-16 SHARED leaf (boundary at the Quaestio X heading, ~0.45 of the leaf, left column): nn.1-2 are q4-9's by body anchor (n.1 iure, n.2 docet, Q. IX's close), nn.3-10 are PENDING until bon-det-p2-q10-16 lands (n.3 anchors Respondeo in Q. X); blocks L nn.1-2 head / R n.2 tail + nn.3-10; n.2 RUNS OVER THE GUTTER (q4-9's).
 }
 
 KNOWN_TOTALS_BY_VOL = {

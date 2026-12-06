@@ -51449,6 +51449,24 @@ bon-det-p2-q1-3	8	apparatus:p358-11	p358-11	authority	authority:Bonav.	IV. Sent.
 bon-det-p2-q1-3	8	apparatus:p358-11	p358-11	authority	authority:Bonav.	d. 45. a. 2. q. 2.			excluded			
 bon-det-p2-q1-3	8	apparatus:p359-1	p359-1	crossref	page	supra pag. 345, nota 1	bon-det-p1-q7-14		chunk			fn-p345-1
 bon-det-p2-q1-3	8	apparatus:p359-4	p359-4	crossref	anaphor->page	ibid.	bon-det-p1-q7-14		chunk	yes	supra pag. 345, nota 1	
+bon-det-p2-q4-9	8	apparatus:p360-6	p360-6	scripture	apparatus-explicit	I. Cor. 12, 11	1Cor 12:11	A	verse			
+bon-det-p2-q4-9	8	apparatus:p360-8	p360-8	crossref	page	supra pag. 142, nota 2	bon-alis-c5-6		chunk			fn-p142-2
+bon-det-p2-q4-9	8	apparatus:p361-1	p361-1	crossref	anaphor->page	ibid.	bon-alis-c5-6		chunk	yes	supra pag. 142, nota 2	
+bon-det-p2-q4-9	8	apparatus:p361-1	p361-1	scripture	apparatus-explicit	Ier. 1, 6	Ierem 1:6	A	verse			
+bon-det-p2-q4-9	8	apparatus:p361-1	p361-1	scripture	apparatus-explicit	Exod. 3, 11	Exod 3:11	A	verse			
+bon-det-p2-q4-9	8	apparatus:p361-3	p361-3	scripture	apparatus-explicit	Rom. 10, 15	Rom 10:15	A	verse			
+bon-det-p2-q4-9	8	apparatus:p361-3	p361-3	scripture	apparatus-explicit	Hebr. 5, 4	Hebr 5:4	A	verse			
+bon-det-p2-q4-9	8	apparatus:p361-3	p361-3	scripture	apparatus-explicit	Ioan. 8, 42	Ioan 8:42	A	verse			
+bon-det-p2-q4-9	8	apparatus:p361-4	p361-4	scripture	apparatus-explicit	Num. 16, 1	Num 16:1	A	verse			
+bon-det-p2-q4-9	8	apparatus:p362-6	p362-6	scripture	apparatus-explicit	Hebr. 13, 14	Hebr 13:14	A	verse			
+bon-det-p2-q4-9	8	apparatus:p363-1	p363-1	crossref	page	pag. 142	bon-sent-II-d4-a3-q2+bon-sent-II-d4-dubia		page-multi			
+bon-det-p2-q4-9	8	apparatus:p363-1	p363-1	crossref	page	pag. 223	bon-sent-II-d8-p1-a3-q2+bon-sent-II-d8-p1-dubia		page-multi			
+bon-det-p2-q4-9	8	apparatus:p363-1	p363-1	crossref	page	pag. 405	bon-sent-II-d16-a2-q3		chunk			
+bon-det-p2-q4-9	8	apparatus:p363-1	p363-1	crossref	page	tom. I. pag. 353	bon-sent-I-d19-p1-dubia		chunk			
+bon-det-p2-q4-9	8	apparatus:p363-4	p363-4	crossref	page	pag. 289	bon-sent-I-d15-p1-divisio+bon-sent-I-d17-littera		page-multi			
+bon-det-p2-q4-9	8	apparatus:p363-4	p363-4	crossref	page	pag. 319	bon-sent-I-d17-p2-dubia+bon-sent-I-d18-littera		page-multi			
+bon-det-p2-q4-9	8	apparatus:p365-2	p365-2	scripture	apparatus-explicit	Matth. 10, 17	Matth 10:17	A	verse			
+bon-det-p2-q4-9	8	apparatus:p365-2	p365-2	scripture	apparatus-explicit	I. Thess. 5, 22	1Thess 5:22	A	verse			
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			
