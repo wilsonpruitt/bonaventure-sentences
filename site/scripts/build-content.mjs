@@ -328,6 +328,7 @@ const WORK_FACTS = {
   "officium-passione": { titleEn: "Office of the Passion of the Lord", genre: "Liturgical office", unit: ["hour", "hours"] }, // Vol VIII ruling 258 (one chunk; the unit names the eight hours of the countLabel)
   "vitis-mystica": { titleEn: "The Mystical Vine, or Treatise on the Passion of the Lord", genre: "Passion meditation", unit: ["chapter", "chapters"] }, // Vol VIII ruling 294
   "apologia-pauperum": { titleEn: "Apology for the Poor against the Calumniator", genre: "Apologetic treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 357-361 (title proposed at bon-apol-prol: not frozen by a ruling)
+  "tribus-quaestionibus": { titleEn: "Letter on Three Questions to an Unnamed Master", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 389-390 (one chunk, the regimine-animae unit)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2247,6 +2248,31 @@ const WORKS = {
       // paras 21-41 to the end of the work on p. 330) reuses this entry. p. 323's
       // thirteen notes split 6/7 by anchor (nn. 7-13 are c12-b's).
       12: "Cap. XII: Quartae responsionis tertia particula; evangelizantium pauperum fructificatio multiformis ostenditur, eorumque status a multiplicibus cavillationum versutiis defensatur",
+    },
+  },
+
+  // TOME VIII, Opusculum XII (Vol VIII rulings 388-398 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/tribus-quaestionibus-pilot-scouting.md). ONE chunk with a
+  // suffix-less id, bon-trib (ruling 389): `type: opusculum`, division 1,
+  // `paragraphs: "1-13"` (one run). Slug, English title and book id 33 per
+  // ruling 390; NO countLabel, so the /tome/8 card reads "One text". Genuine,
+  // no attribution label, the master unnamed everywhere (ruling 391). Initial
+  // `I` for para 1's *Innominato*. Second work of Classis II.
+  "tribus-quaestionibus": {
+    book: 33,
+    tome: 8,
+    title: "Epistola de tribus quaestionibus ad magistrum innominatum",
+    initial: "I",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Opusculum",
+    divisions: {
+      // The whole work, read in place at bon-trib: the `OPUSCULUM XII.` /
+      // `EPISTOLA DE TRIBUS QUAESTIONIBUS` / `AD MAGISTRUM INNOMINATUM` display
+      // stack with the anchor on the third line (p. 331 n. 1), no prologue and
+      // no headings, paras 1-13 to *Amen* and the centred `Explicit Epistola de
+      // tribus quaestionibus.` at ~0.34 of p. 336; p. 337 opens Opusc. XIII.
+      1: "Epistola de tribus quaestionibus ad magistrum innominatum",
     },
   },
 };

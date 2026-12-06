@@ -7556,6 +7556,13 @@ KNOWN_TOTALS_VOL8 = {
     328: 14, # apol-c12-b; paras 33-37; L block nn.1-6 head / R n.6 tail + nn.7-14; n.6 (Augustine on Ps. 103) runs over the gutter. Plate-counted at bon-apol-c12-b (2026-12-03).
     329: 9, # apol-c12-b; paras 37-40; L block nn.1-6 head / R n.6 tail + nn.7-9; n.6 runs over the gutter; n.9 (Lyra / Rabanus on Ecclus. 27:1) breaks off at the foot of the right block, sicque, and runs on at the head of p.330's footer. Footer signatures S. Bonav. - Tom. VIII. and 42 are the printer's. Plate-counted at bon-apol-c12-b (2026-12-03).
     330: 4, # apol-c12-b; END OF THE WORK; paras 40 tail-41; footer opens with the tail of p.329 n.9, then L block nn.1-2 / R nn.3-4; no gutter runover. Plate-counted at bon-apol-c12-b (2026-12-03).
+    # Opusc. XII, Epistola de tribus quaestionibus (bon-trib, one chunk; rulings 388-398). Plate-counted at bon-trib (2026-12-05).
+    331: 6, # trib; work-opening leaf; n.1 on the title line AD MAGISTRUM INNOMINATUM (cod. P rubric, cod. L addition, the variants policy); L block n.1 head / R n.1 tail + nn.2-6; n.1 runs over the gutter.
+    332: 13, # trib; L block nn.1-9 head / R n.9 tail + nn.10-13; n.9 (Quo elongati) runs over the gutter; n.13 (Nicholas III, Exiit qui seminat) breaks off at the foot of the right block and runs on at the head of p.333's footer.
+    333: 13, # trib; footer opens with the tail of p.332 n.13 (not counted here), then L block nn.1-7 head / R n.7 tail + nn.8-13; n.7 runs over the gutter.
+    334: 11, # trib; L block nn.1-6 head / R n.6 tail + nn.7-11; n.6 runs over the gutter.
+    335: 12, # trib; L block nn.1-8 head / R n.8 tail + nn.9-12; n.8 runs over the gutter.
+    336: 6, # trib; END OF THE WORK (Explicit); L block nn.1-6 head / R n.6 tail; n.6 (cod. L's closing addition, the editors' gloss, A B E's explicit) runs over the gutter.
 }
 
 KNOWN_TOTALS_BY_VOL = {

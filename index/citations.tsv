@@ -52369,6 +52369,34 @@ bon-sol-prol	8	apparatus:p29-1	p29-1	scripture	apparatus-explicit	IV. Reg. 2, 11
 bon-sol-prol	8	apparatus:p29-2	p29-2	scripture	apparatus-explicit	Cant. 3, 1	Cant 3:1	A	verse			
 bon-sol-prol	8	apparatus:p29-3	p29-3	scripture	apparatus-explicit	Exod. 15, 18	Exod 15:18	A	verse			
 bon-sol-prol	8	apparatus:p29-5	p29-5	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-trib	8	apparatus:p332-1	p332-1	scripture	apparatus-explicit	II. Tim. 2, 7	2Tim 2:7	A	verse			
+bon-trib	8	apparatus:p332-2	p332-2	scripture	apparatus-explicit	Ioan. 6, 71	Ioan 6:71	A	verse			
+bon-trib	8	apparatus:p332-2	p332-2	crossref	page	supra pag. 292, nota 1	bon-apol-c8		chunk			fn-p292-1
+bon-trib	8	apparatus:p332-3	p332-3	scripture	apparatus-explicit	II. Tim. 4, 1	2Tim 4:1	A	verse			
+bon-trib	8	apparatus:p332-9	p332-9	crossref	page	supra pag. 312, nota 3	bon-apol-c11		chunk			fn-p312-3
+bon-trib	8	apparatus:p332-10	p332-10	crossref	page	supra pag. 314, nota 9	bon-apol-c11		chunk			fn-p314-9
+bon-trib	8	apparatus:p332-13	p332-13	crossref	page	supra pag. 321, nota 6	bon-apol-c12-a		chunk			fn-p321-6
+bon-trib	8	apparatus:p334-5	p334-5	scripture	apparatus-explicit	II. Thess. 3, 11	2Thess 3:11	A	verse			
+bon-trib	8	apparatus:p334-5	p334-5	crossref	page	supra pag. 320, nota 5	bon-apol-c12-a		chunk			fn-p320-5
+bon-trib	8	apparatus:p334-8	p334-8	scripture	apparatus-explicit	Matth. 25, 26	Matth 25:26	A	verse			
+bon-trib	8	apparatus:p334-8	p334-8	scripture	apparatus-explicit	Luc. 12, 47	Luc 12:47	A	verse			
+bon-trib	8	apparatus:p334-10	p334-10	scripture	apparatus-explicit	Matth. 23, 8	Matth 23:8	A	verse			
+bon-trib	8	apparatus:p334-10	p334-10	crossref	page	supra pag. 331, nota 6	bon-trib		chunk			fn-p331-6
+bon-trib	8	apparatus:p334-11	p334-11	scripture	apparatus-explicit	I. Cor. 7, 24	1Cor 7:24	A	verse			
+bon-trib	8	apparatus:p334-11	p334-11	scripture	apparatus-explicit	Eph. 4, 1	Eph 4:1	A	verse			
+bon-trib	8	apparatus:p335-4	p335-4	scripture	apparatus-explicit	Matth. 5, 19	Matth 5:19	A	verse			
+bon-trib	8	apparatus:p335-4	p335-4	scripture	apparatus-explicit	Matth. 5, 3	Matth 5:3	A	verse			
+bon-trib	8	apparatus:p335-5	p335-5	scripture	apparatus-explicit	Lev. 11, 3	Lev 11:3	A	verse			
+bon-trib	8	apparatus:p335-5	p335-5	scripture	apparatus-explicit	Deut. 14, 6	Deut 14:6	A	verse			
+bon-trib	8	apparatus:p335-7	p335-7	scripture	apparatus-explicit	Rom. 10, 2	Rom 10:2	A	verse			
+bon-trib	8	apparatus:p335-10	p335-10	authority	authority:Bonav.	II. Sent. d. 7. p. II. a. 2. q. 1.			excluded			
+bon-trib	8	apparatus:p335-10	p335-10	authority	authority:Bonav.	d. 18. a. 1. q. 2.			excluded			
+bon-trib	8	apparatus:p335-12	p335-12	crossref	relative-bare	ibid.			unresolvable			
+bon-trib	8	apparatus:p335-12	p335-12	scripture	apparatus-explicit	Exod. 3, 22	Exod 3:22	A	verse			
+bon-trib	8	apparatus:p336-4	p336-4	scripture	apparatus-explicit	I. Cor. 3, 18	1Cor 3:18	A	verse			
+bon-trib	8	apparatus:p336-5	p336-5	scripture	apparatus-explicit	Rom. 14, 5	Rom 14:5	A	verse			
+bon-trib	8	apparatus:p336-6	p336-6	scripture	apparatus-explicit	Act. 23, 3	Act 23:3	A	verse			
+bon-trib	8	apparatus:p336-6	p336-6	crossref	page	supra pag. 331	bon-trib		chunk			
 bon-trip-add1	8	apparatus:p18a-1	p18a-1	crossref	page	supra pag. 3	bon-trip-c1		chunk			
 bon-trip-add2	8	apparatus:p18a-2	p18a-2	crossref	page	supra pag. 11, nota 1	bon-trip-c2		chunk			fn-p11-1
 bon-trip-add2	8	apparatus:p19-2	p19-2	crossref	page	supra pag. 11, nota 7	bon-trip-c2		chunk			fn-p11-7

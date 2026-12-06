@@ -21156,6 +21156,11 @@ bon-sol-prol	8	p29-4	bernard	sermones		cited		11.	11	title	Bernard. Serm. 11.
 bon-sol-prol	8	p29-5	bernard	sermones		cited		11.	11	title	Bernardi Serm. 11.
 bon-sol-prol	8	p29-6	hugh-of-st-victor	de-arrha-animae		cited				title	Hugo a S. Vict. … Soliloquio de arrha animae
 bon-sol-prol	8	p29-6	isidore	synonyma		cited				title	Isidor. … de Synonymis
+bon-trib	8	p333-10	justinian	digesta		cited	41	tit. 1.	41.1	unique-title	Libr. XLI. Digest. tit. 1. leg. Adeo quidem (7.) § Praeterea dicitur: Omne, quod inaedificatur [id est in ipsa
+bon-trib	8	p334-3	augustine	in-ioannis-evangelium		cited		tr. 28. n. 9	28.9	title	August. in Ioan. Evang. tr. 28. n. 9
+bon-trib	8	p334-3	gregory-the-great	moralia		cited	15	c. 57. n. 68.	15.57.68	title	Gregor. XV. Moral. c. 57. n. 68.
+bon-trib	8	p334-3	bede	in-epistolas-catholicas		cited		2, 11.	2.11	title	Beda in I. Petr. 2, 11.
+bon-trib	8	p335-12	augustine	de-doctrina-christiana		cited	2	c. 27. n. 41. seqq.	2.27.41	body-join+title	Augustinum … Libr. II. c. 27. n. 41. seqq.; ibid. c. 40. n. 60. seq. asportatio vasorum Aegyptiorum per filios Israel [cfr.
 bon-trip-add2	8	p19-3	bernard	sermones		cited		22.	22	title	Bernard. Serm. 22.
 bon-trip-add3	8	p21-4	augustine	de-civitate-dei		cited	10	c. 1. n. 3.	10.1.3	body-join+note-title	Augustinus … Libr. X. de Civ. Dei, c. 1. n. 3. secundum sensum. Cfr. III. Sent. d. 35. q. 6. in principio corp.
 bon-trip-add4	8	p24-2	bernard	sermones		cited		22.	22	title	Bernardi … Serm. 22.
