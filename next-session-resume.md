@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV WORK-CLOSE GATE RUN; DOCKET 453–467 AWAITS WILSON
+> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV CLOSED; 453–464 APPLIED; NEXT = OPUSC. XV MINI-PILOT SCOUTING (MODEL NOT YET NAMED, 465)
+>
+> Wilson answered "approve all": 453–462 and 464 applied as starred (commit `cf0ff184`; table at the foot of `manual-review/vol8-quare-fratres-workclose-gate.md`; rulings in `manual-review/vol8-pilot-setup.md`, "rulings 453–467"). Four `CROSSREF_SLIPS` entries (ledger re-run: slips 37 → 41, 0 stale), `paragraphs: "1-13"` on `bon-quare-add`, shelfmark 550 as printed, edition-name reading flagged, Notes tidied, `VOL8_WORKS` row `complete: true`, J-44 recorded. Suite green (apparatus vol8 78 chunks / 3,941, census 78/78, validate-chunk, build-content 2,538, tsc 0).
+>
+> **463 (plates pp. 337–385, keep p-386) approved; deletion carried out separately by the coordinator.** **465** (Opusc. XV, *Epistola de sandaliis Apostolorum*, p. 386 on): needs Wilson to name the model and say go. **466 (push) and 467 (joint deploy XII + XIII + XIV, one deploy per OK)** are NOT approved: awaiting Wilson.
+
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV WORK-CLOSE GATE RUN; DOCKET 453–467 AWAITS WILSON
 >
 > **Gate record:** `manual-review/vol8-quare-fratres-workclose-gate.md` (read-only; nothing applied; ledger three-step re-run changed nothing in git). Suite green (apparatus 78 chunks / 3,941, census 78/78, validate-chunk, build-content 2,538, tsc 0). **`addresses.mjs` (b3df5eb6): no other chunk's address changes** (34 books, 2,536 chunks identical; old code only threw on `bon-quare-add`). **Defects:** D1 four false Sbaralea cross-ref edges (453, 4 `CROSSREF_SLIPS`); D2 `bon-quare-add` lacks `paragraphs: "1-13"` (454); stale Notes statements (457); `VOL8_WORKS` row absent (460). **Shelfmark settled as printed: 550** on both plates (p. LXXI and Tabulae p. CXX; text layer 530 is OCR) (455); edition names explained by the Tabulae (ed. 1 = Venice 1504, ed. 2 = Rome 1773; Strassburg 1495 only in § 4), wording proposed (456). Plates: delete pp. 337–385 (49 files), keep p-386 (463). Push (466) and deploy (467) are Wilson's own OK, unstarred. **NEXT: Wilson answers 453–467 ("approve all" = every star), then apply, close XIV, then Opusc. XV (p. 386) needs its model + go (465).**
 >
