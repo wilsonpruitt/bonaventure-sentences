@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c7-9` BUILT (pp. 425–431); NEXT = `bon-exreg-c10`
+> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c10` BUILT (pp. 431–435); NEXT = `bon-exreg-c11-12`
+>
+> **Built (commit `98ce5be1`, local only, not pushed, not deployed):** `vol8/bon-exreg-c10.md` — Cap. X (Rule block + nn. 1–11), pp. 431–435, **37 apparatus entries** (p. 431 = nn. 2–6, 5 · 432 = 10 · 433 = 10 · 434 = 11 · 435 = n. 1, 1), zero `[?]`. Runovers ledgered: `p.432 n.3:gutter`, `p.433 n.7:gutter`, `p.433 n.10:page` (continuation heads p. 434's left footer, uncounted). Frontmatter `division: 10`, no `chapters`; built title `Cap. 10`. Corrigenda p. 758 row for 432 n. 7 (`n. 10` vs printed `n. 11`) handled by the `tr-corrigenda-p432` note, digit left as printed. Rule block / lemma identity verified by script (4 inflection/word-order exceptions in Notes). No `CROSSREF_SLIPS` needed (slips stay 58, 0 stale). Second pass done on all five pages; only change: roman (not italic) *The City of God* / *On Heresies* in the English. Gutters 962 / 1148 / 963 / 1147 / 975.
+>
+> **NEXT CHUNK: `bon-exreg-c11-12` — Cap. XI from p. 435 LEFT column at the centred `(CAPITULUM XI.)` (≈ 0.18 down), through Cap. XII, the Conclusio and the closing Confirmatio to p. 437; p. 438 = Opusc. XVII (not this chunk). Verify the END on the plate.** **HAND-OFF: p. 435 n. 1 (*caelorum*) is c10's; nn. 2–10 (first anchor *turpitudinis*) are THIS next chunk's** — `KNOWN_TOTALS_VOL8` `435: 10` marks nn. 2–10 PENDING. Gutter p. 435 = 975; profile pp. 436+ afresh. **MUST carry `division: 11` AND `chapters: "11-12"`.**
+>
+> ---
+>
+> **(superseded)** # START HERE (2026-12-07) — `bon-exreg-c7-9` BUILT (pp. 425–431); NEXT = `bon-exreg-c10`
 >
 > **Built (commit `084c9ba0`, local only, not pushed, not deployed):** `vol8/bon-exreg-c7-9.md` — Cap. VII (Rule block + nn. 1–4), Caput VIII (Rule block + nn. 1–5; the scouting's "1–4" was wrong) and Cap. IX (Rule block + nn. 1–13), pp. 425–431, **55 apparatus entries** (p. 425 = n. 11, 1 · 426 = 11 · 427 = 7 · 428 = 12 · 429 = 14 · 430 = 9 · 431 = n. 1, 1), zero `[?]`. Runovers ledgered: `p.427 n.6:gutter`, `p.428 n.8:gutter`, `p.429 n.14:page` (the continuation heads p. 430's left footer, uncounted). Frontmatter `division: 7` + `chapters: "7-9"`; built title reads `Capp. 7–9`. Four `CROSSREF_SLIPS` rows added (slips 58, 0 stale). Worn type: sound readings kept and the doubtful sites LISTED in Notes (no non-words), as the 300 dpi zooms are not decisive. Second pass done on all seven pages; changes: Cap. VIII block `majorem` (j), the `te` roman in the Lk 9:49 quotation (p. 428). Suite green: apparatus vol8 87 chunks / 4427 entries, census rosters agree, validate-chunk 1/1, tsc 0.
 >
