@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XV SCOUTED; DECISIONS 1–9 AWAIT WILSON
+> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XV TEXT BUILT (`bon-sand`, pp. 386–390, 50 entries); NEXT = THE OPUSC. XV WORK-CLOSE GATE
+>
+> `vol8/bon-sand.md` built (commit `2f58db52`): display stack, ¶¶ 1–16, centred Explicit; apparatus 8 / 12 / 8 / 13 / 9 on pp. 386–390 (50); runovers `p.387 n.8:gutter`, `p.388 n.6:gutter`; no page-crossing note. Rulings 468–476 applied. Full second pass on body and apparatus from fresh crops plus OCR letter-stream diff done; suite green (apparatus vol8, census, validate-chunk, citations then index-json, build-content, tsc). Worn-*u* readings (`anctoritatibus`, `intellectnm`, `inxta`, `Sanctornm`) and slips S1–S4 are logged in the chunk's Notes, Latin kept as printed. `WORKS`/`WORK_FACTS` rows added in `build-content.mjs`; the `VOL8_WORKS` row in `build-progress.mjs` is NOT yet added.
+>
+> **The gate inherits:** (1) the `VOL8_WORKS` row; (2) the footwear register sites (ruling 474; per-¶ counts in the chunk's Notes); (3) the sigla note (A / ed. 1 / ed. 2 / Vat.; numbering differs from Opusc. XIV, flagged not settled); (4) a plate cleanup proposal for pp. 386–390 that KEEPS `p-391` (Opusc. XVI starts there). Nothing pushed or deployed.
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XV SCOUTED; DECISIONS 1–9 AWAIT WILSON
 >
 > Scouting sheet `manual-review/sandaliis-pilot-scouting.md` (commit `81ca567e`). Opusc. XV *Epistola de sandaliis Apostolorum*, pp. 386–390 (+132 confirmed), ONE chunk `bon-sand`, ¶¶ 1–16, 50 notes (8/12/8/13/9), book 36; no attribution label (Prolegomena C. II § 5, p. LXXI: genuine, one codex, Munich Univ. 15); ends p. 390 on the Explicit, Opusc. XVI opens p. 391. Plates p-386…p-390 at 300 dpi on disk (p-391 at 200 dpi). Decisions 1–9 = rulings 468–476 (burn ≈ 0.48M, range 0.36–0.65M, Sonnet; manifest; title; ¶ 1 salutation numbering; no label; sigla; footwear register (no precedent); new rows; Explicit). **NEXT = Wilson answers the decisions; then build `bon-sand` (Sonnet, one agent per step).** No push/deploy owed beyond his separate OKs.
 >
