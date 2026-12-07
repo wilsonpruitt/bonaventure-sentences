@@ -1629,7 +1629,16 @@ CROSSREF_SLIPS = [
     ("bon-sand", "apparatus:p387-1", "pag. 497",
      "cites the Bollandists' *Acta Sanctorum* tom. XI (an outside work); the scanner read the page as a page of this edition and filed it to `tom11:p497`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XV, bon-sand; J-44 class, item 477)"),
     ("bon-sand", "apparatus:p387-4", "ibid.",
-     "the *ibid.* means the Gloss of n. 3 (`nota praecedens`), not the Bollandist page; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XV, bon-sand; item 477)"),
+     "the *ibid.* means the Gloss of n. 3 (`nota praecedens`), not the Bollandist page; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XV, bon-sand; item 477)"),    ("bon-exreg-c2-n13-26", "apparatus:p402-1", "pag. 605",
+     "cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d35-a1-q1+bon-sent-I-d35-a1-q2`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)"),
+    ("bon-exreg-c2-n13-26", "apparatus:p402-1", "pag. 134",
+     "cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d4-a1-q2`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)"),
+    ("bon-exreg-c2-n13-26", "apparatus:p402-1", "pag. 219",
+     "cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d8-p1-a3-q1`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)"),
+    ("bon-exreg-c2-n13-26", "apparatus:p402-9", "ibid",
+     "the `ibid` is the word *ibidem* inside the Vat. quotation (*Quae autem ibidem dicuntur…*), not a back-reference; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)"),
+    ("bon-exreg-c2-n13-26", "apparatus:p406-1", "pag. 62",
+     "`Paris. 1571, pag. 62b` cites the Paris 1571 edition of the pseudo-Abdias *Historia certaminis Apostolorum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sol-c4-n20-27+bon-sol-c4-n9-19`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)"),
 ]
 
 

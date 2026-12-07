@@ -7631,7 +7631,12 @@ KNOWN_TOTALS_VOL8 = {
     398: 13, # exreg-c2; n.4 RUNS OVER THE GUTTER.
     399: 11, # exreg-c2; block split 1-5 L / 6-11 R, no runover.
     400: 11, # exreg-c2; block split 1-6 L / 7-11 R; nn.8 and 9 share a printed line.
-    401: 9,  # SHARED LEAF: nn.1-6 = exreg-c2-n1-12 (n.5 RUNS OVER THE GUTTER); nn.7-9 PENDING for bon-exreg-c2-n13-26 (anchored in n. 13).
+    401: 9,  # SHARED LEAF: nn.1-6 = exreg-c2-n1-12 (n.5 RUNS OVER THE GUTTER); nn.7-9 = exreg-c2-n13-26 (anchored in nn. 13-14). Complete.
+    402: 13, # exreg-c2-n13-26; block split 1-5 L / 6-13 R; n.5 RUNS OVER THE GUTTER.
+    403: 13, # exreg-c2-n13-26; block split 1-6 L / 7-13 R; n.6 RUNS OVER THE GUTTER; n.13 RUNS OVER THE PAGE into p.404 L head.
+    404: 10, # exreg-c2-n13-26; block split 1-6 L / 7-10 R; head of L = p.403 n.13 tail; n.6 RUNS OVER THE GUTTER; n.10 RUNS OVER THE PAGE into p.405 L head.
+    405: 10, # exreg-c2-n13-26; block split 1-6 L / 7-10 R; head of L = p.404 n.10 tail; n.6 RUNS OVER THE GUTTER.
+    406: 10, # exreg-c2-n13-26; block split 1-4 L / 5-10 R, no runover. SHARED LEAF with bon-exreg-c3 (Cap. III heading below n.26) but ALL ten notes are exreg-c2-n13-26's; nothing pending for c3.
 }
 
 KNOWN_TOTALS_BY_VOL = {

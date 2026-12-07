@@ -51630,6 +51630,70 @@ bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 6	bon-sent-I-pro
 bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	relative-bare	loc. cit.			unresolvable			
 bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 198	bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3		page-multi			
 bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 312	bon-sent-I-d17-p2-a1-q2		chunk			
+bon-exreg-c2-n13-26	8	latin_body	p402-6	scripture	body-ordinal	Matthaei decimo	Matth 10:10	B	verse			
+bon-exreg-c2-n13-26	8	latin_body		scripture	body-ordinal	Matthaei decimo	Matth 10	C	chapter			
+bon-exreg-c2-n13-26	8	latin_body	p402-7	scripture	body-ordinal	Actuum duodecimo	Act 12:8	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p402-9	scripture	anaphor->body-ordinal	ibid	Act 12:8	B	verse	yes	Actuum duodecimo	
+bon-exreg-c2-n13-26	8	latin_body	p402-11	scripture	body-ordinal	ad Ephesios sexto	Eph 6:15	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p403-4	scripture	body-ordinal	Lucae septimo	Luc 7:44	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p403-11	scripture	body-ordinal	Ioannis primo	Ioan 1:27	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p403-12	scripture	body-ordinal	Exodi tertio	Exod 3:5	B	verse			
+bon-exreg-c2-n13-26	8	latin_body		scripture	body-ordinal	Isaiae vigesimo	Isai 20	C	chapter			
+bon-exreg-c2-n13-26	8	latin_body	p404-1	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:35	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p404-10	scripture	body-ordinal	Exodi trigesimo	Exod 30:35	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p405-6	scripture	body-ordinal	Isaiae vigesimo	Isai 20:2	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p405-8	scripture	body-ordinal	Deuteronomii trigesimo tertio	Deut 33:16	B	verse			
+bon-exreg-c2-n13-26	8	latin_body		scripture	body-ordinal	Ioannis decimo nono	Ioan 19	C	chapter			
+bon-exreg-c2-n13-26	8	latin_body	p406-6	scripture	body-ordinal	Ioannis sexto	Ioan 6:9	B	verse			
+bon-exreg-c2-n13-26	8	latin_body	p406-7	scripture	body-ordinal	Matthaei duodecimo	Matth 12:1	B	verse			
+bon-exreg-c2-n13-26	8	apparatus:p401-8	p401-8	scripture	apparatus-explicit	Luc. 9, 62	Luc 9:62	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p401-9	p401-9	scripture	apparatus-explicit	Luc. 9, 62	Luc 9:62	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p402-1	p402-1	scripture	apparatus-explicit	Isai. 14, 13	Isai 14:13	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p402-1	p402-1	crossref	page	pag. 605			unresolvable			
+bon-exreg-c2-n13-26	8	apparatus:p402-1	p402-1	crossref	page	pag. 134			unresolvable			
+bon-exreg-c2-n13-26	8	apparatus:p402-1	p402-1	crossref	page	pag. 219			unresolvable			
+bon-exreg-c2-n13-26	8	apparatus:p402-2	p402-2	scripture	apparatus-explicit	Ps. 49, 14	Ps 49:14	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p402-6	p402-6	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p402-7	p402-7	crossref	page	supra pag. 306, nota 13	bon-apol-c10		chunk			fn-p306-13
+bon-exreg-c2-n13-26	8	apparatus:p402-8	p402-8	crossref	page	supra pag. 306	bon-apol-c10		chunk			
+bon-exreg-c2-n13-26	8	apparatus:p402-9	p402-9	crossref	anaphor->page	ibid			unresolvable	yes	supra pag. 306	
+bon-exreg-c2-n13-26	8	apparatus:p402-11	p402-11	crossref	page	supra pag. 387, nota 12	bon-sand		chunk			fn-p387-12
+bon-exreg-c2-n13-26	8	apparatus:p402-11	p402-11	crossref	page	supra pag. 388, nota 5	bon-sand		chunk			fn-p388-5
+bon-exreg-c2-n13-26	8	apparatus:p402-12	p402-12	crossref	page	supra pag. 389	bon-sand		chunk			
+bon-exreg-c2-n13-26	8	apparatus:p402-13	p402-13	crossref	page	supra pag. 386, nota 6	bon-sand		chunk			fn-p386-6
+bon-exreg-c2-n13-26	8	apparatus:p403-1	p403-1	crossref	page	supra pag. 387, nota 6	bon-sand		chunk			fn-p387-6
+bon-exreg-c2-n13-26	8	apparatus:p403-2	p403-2	crossref	page	supra pag. 307, nota 8	bon-apol-c10		chunk			fn-p307-8
+bon-exreg-c2-n13-26	8	apparatus:p403-2	p403-2	crossref	page	pag. 387, nota 7	bon-sand		chunk			fn-p387-7
+bon-exreg-c2-n13-26	8	apparatus:p403-5	p403-5	crossref	page	supra pag. 276, nota 3	bon-apol-c7-a		chunk			fn-p276-3
+bon-exreg-c2-n13-26	8	apparatus:p403-5	p403-5	crossref	page	pag. 306, nota 3	bon-apol-c10		chunk			fn-p306-3
+bon-exreg-c2-n13-26	8	apparatus:p403-5	p403-5	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-5	p403-5	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-7	p403-7	scripture	apparatus-explicit	II. Cor. 11, 27	2Cor 11:27	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-7	p403-7	scripture	apparatus-explicit	Act. 5, 41	Act 5:41	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-9	p403-9	crossref	page	supra pag. 305, nota 1	bon-apol-c10		chunk			fn-p305-1
+bon-exreg-c2-n13-26	8	apparatus:p403-9	p403-9	scripture	apparatus-explicit	Exod. 3, 5	Exod 3:5	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-9	p403-9	scripture	apparatus-explicit	Isai. 20, 2	Isai 20:2	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-12	p403-12	scripture	apparatus-explicit	Isai. 20, 2	Isai 20:2	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-13	p403-13	crossref	page	supra pag. 307, nota 7	bon-apol-c10		chunk			fn-p307-7
+bon-exreg-c2-n13-26	8	apparatus:p403-13	p403-13	scripture	apparatus-explicit	Deut. 25, 9	Deut 25:9	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-13	p403-13	scripture	apparatus-explicit	Ioan. 3, 29	Ioan 3:29	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-13	p403-13	scripture	apparatus-explicit	Ioan. 1, 27	Ioan 1:27	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p403-13	p403-13	crossref	page	supra pag. 307	bon-apol-c10		chunk			
+bon-exreg-c2-n13-26	8	apparatus:p404-1	p404-1	crossref	page	supra pag. 388, nota 6	bon-sand		chunk			fn-p388-6
+bon-exreg-c2-n13-26	8	apparatus:p404-5	p404-5	crossref	page	supra pag. 306, nota 12	bon-apol-c10		chunk			fn-p306-12
+bon-exreg-c2-n13-26	8	apparatus:p404-7	p404-7	scripture	apparatus-explicit	Matth. 3, 10	Matth 3:10	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p404-7	p404-7	scripture	apparatus-explicit	Luc. 3, 17	Luc 3:17	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p404-8	p404-8	scripture	apparatus-explicit	Act. 1, 1	Act 1:1	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p404-8	p404-8	crossref	page	supra pag. 403, nota 8	bon-exreg-c2-n13-26		chunk			fn-p403-8
+bon-exreg-c2-n13-26	8	apparatus:p405-5	p405-5	scripture	apparatus-explicit	Marc. 2, 21	Marc 2:21	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p405-6	p405-6	crossref	page	supra pag. 307, nota 5	bon-apol-c10		chunk			fn-p307-5
+bon-exreg-c2-n13-26	8	apparatus:p405-10	p405-10	scripture	apparatus-explicit	Matth. 27, 27-29	Matth 27:27-29	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p405-10	p405-10	scripture	apparatus-explicit	Marc. 15, 16	Marc 15:16	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p405-10	p405-10	scripture	apparatus-explicit	Ioan. 19, 2	Ioan 19:2	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p406-1	p406-1	crossref	page	supra pag. 283, nota 7	bon-apol-c7-b		chunk			fn-p283-7
+bon-exreg-c2-n13-26	8	apparatus:p406-1	p406-1	crossref	page	pag. 62			unresolvable			
+bon-exreg-c2-n13-26	8	apparatus:p406-6	p406-6	scripture	apparatus-explicit	Matth. 4, 1	Matth 4:1	A	verse			
+bon-exreg-c2-n13-26	8	apparatus:p406-8	p406-8	crossref	page	supra pag. 258, nota 7	bon-apol-c5		chunk			fn-p258-7
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			
