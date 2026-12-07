@@ -331,6 +331,7 @@ const WORK_FACTS = {
   "tribus-quaestionibus": { titleEn: "Letter on Three Questions to an Unnamed Master", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 389-390 (one chunk, the regimine-animae unit)
   "determinationes-quaestionum": { titleEn: "Determinations of Questions concerning the Rule of the Friars Minor", genre: "Questions", unit: ["question", "questions"] }, // Vol VIII rulings 414-417 (eight chunks of whole quaestiones; the citation unit is `p. I. q. N` / `p. II. q. N`)
   "quare-fratres-minores": { titleEn: "Why the Friars Minor Preach and Hear Confessions", genre: "Treatise", unit: ["text", "texts"] }, // Vol VIII rulings 442-443 (the body and its Additamentum, two chunks)
+  "sandaliis-apostolorum": { titleEn: "Letter on the Sandals of the Apostles", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 468-476 (one chunk)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2345,6 +2346,20 @@ const WORKS = {
       // *manifeste spurium* (p. 381 n. 9; Prolegomena C. II § 4), chunk-level
       // attribution `spurium` (ruling 445).
       2: "Sicut medicina, non, sicut expedit, aegro porrecta",
+    },
+  },
+  // Opusc. XV, pp. 386-390 (rulings 468-476). ONE chunk with a suffix-less id,
+  // bon-sand: `type: opusculum`, division 1, `paragraphs: "1-16"`; no
+  // countLabel; no attribution label (ruling 472). Fifth work of Classis II.
+  "sandaliis-apostolorum": {
+    book: 36,
+    tome: 8,
+    title: "Epistola de sandaliis Apostolorum",
+    initial: "T",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Opusculum",
+    divisions: {
+      1: "Epistola de sandaliis Apostolorum",
     },
   },
 };

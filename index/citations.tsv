@@ -52328,6 +52328,82 @@ bon-regim	8	apparatus:p130-12	p130-12	scripture	apparatus-explicit	Apoc. 22, 17	
 bon-regim	8	apparatus:p130-13	p130-13	scripture	apparatus-explicit	Gal. 6, 2	Gal 6:2	A	verse			
 bon-regim	8	apparatus:p130-14	p130-14	scripture	apparatus-explicit	Cant. 1, 12	Cant 1:12	A	verse			
 bon-regim	8	apparatus:p130-14	p130-14	crossref	page	pag. 128	bon-regim		chunk			
+bon-sand	8	latin_body	p386-7	scripture	body-ordinal	Actuum primo	Act 1:1	B	verse			
+bon-sand	8	latin_body		scripture	body-ordinal	Lucae vigesimo secundo	Luc 22	C	chapter			
+bon-sand	8	latin_body	p387-3	scripture	body-ordinal	Marci sexto	Marc 6:9	B	verse			
+bon-sand	8	latin_body	p387-4	scripture	body-ordinal	ad Ephesios sexto	Eph 6	C	chapter			
+bon-sand	8	latin_body	p387-4	scripture	body-ordinal	Matthaei decimo	Matth 10	C	chapter			
+bon-sand	8	latin_body	p387-11	scripture	body-ordinal	Actuum duodecimo	Act 12:8	B	verse			
+bon-sand	8	latin_body	p387-12	scripture	body-ordinal	Lucae duodecimo	Luc 12:35	B	verse			
+bon-sand	8	latin_body	p388-5	scripture	body-ordinal	ad Ephesios sexto	Eph 6:15	B	verse			
+bon-sand	8	latin_body	p388-6	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:35	B	verse			
+bon-sand	8	latin_body	p388-8	scripture	body-ordinal	Matthaei decimo	Matth 10:9	B	verse			
+bon-sand	8	latin_body		scripture	body-ordinal	Marci sexto	Marc 6	C	chapter			
+bon-sand	8	latin_body		scripture	body-ordinal	Lucae decimo	Luc 10	C	chapter			
+bon-sand	8	latin_body		scripture	anaphor->body-ordinal	ibid	Luc 10	C	chapter	yes	Lucae decimo	
+bon-sand	8	latin_body	p389-4	scripture	body-ordinal	Iosue quinto	Ios 5:16	B	verse			
+bon-sand	8	latin_body	p389-6	scripture	anaphor->body-ordinal	ibid	Ios 5:16	B	verse	yes	Iosue quinto	
+bon-sand	8	latin_body	p389-7	scripture	body-ordinal	Actuum tertio	Act 3:6	B	verse			
+bon-sand	8	latin_body		scripture	body-ordinal	Actuum octavo	Act 8	C	chapter			
+bon-sand	8	latin_body		scripture	body-ordinal	Actuum nono	Act 9	C	chapter			
+bon-sand	8	latin_body	p389-13	scripture	anaphor->body-ordinal	ibid	Act 9	C	chapter	yes	Actuum nono	
+bon-sand	8	latin_body	p389-13	scripture	body-ordinal	Ioannis primo	Ioan 1:27	B	verse			
+bon-sand	8	latin_body	p390-1	scripture	body-ordinal	Lucae tertio	Luc 3:16	B	verse			
+bon-sand	8	latin_body	p390-2	scripture	body-ordinal	Marci primo	Marc 1:7	B	verse			
+bon-sand	8	latin_body	p390-3	scripture	body-ordinal	Matthaei tertio	Matth 3:11	B	verse			
+bon-sand	8	apparatus:p386-3	p386-3	crossref	page	supra pag. 306, nota 4	bon-apol-c10		chunk			fn-p306-4
+bon-sand	8	apparatus:p386-4	p386-4	crossref	page	supra pag. 306, nota 3	bon-apol-c10		chunk			fn-p306-3
+bon-sand	8	apparatus:p386-4	p386-4	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-sand	8	apparatus:p386-4	p386-4	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-sand	8	apparatus:p386-5	p386-5	crossref	page	supra pag. 293, nota 9	bon-apol-c8		chunk			fn-p293-9
+bon-sand	8	apparatus:p386-6	p386-6	crossref	page	supra pag. 275, nota 1	bon-apol-c7-a		chunk			fn-p275-1
+bon-sand	8	apparatus:p386-6	p386-6	crossref	page	pag. 306, nota 2	bon-apol-c10		chunk			fn-p306-2
+bon-sand	8	apparatus:p386-7	p386-7	scripture	apparatus-explicit	Luc. 22, 35	Luc 22:35	A	verse			
+bon-sand	8	apparatus:p386-8	p386-8	crossref	page	tom. VII. pag. 244, nota 2	bon-luc-c9-v46-56		chunk			fn-p244-2
+bon-sand	8	apparatus:p387-1	p387-1	crossref	page	pag. 497	tom11:p497		forward			
+bon-sand	8	apparatus:p387-4	p387-4	crossref	anaphor->page	ibid.	tom11:p497		forward	yes	pag. 497	
+bon-sand	8	apparatus:p387-4	p387-4	crossref	page	supra pag. 307	bon-apol-c10		chunk			
+bon-sand	8	apparatus:p387-6	p387-6	crossref	page	supra pag. 306	bon-apol-c10		chunk			
+bon-sand	8	apparatus:p387-6	p387-6	scripture	apparatus-explicit	Matth. 10, 10	Matth 10:10	A	verse			
+bon-sand	8	apparatus:p387-7	p387-7	crossref	page	supra pag. 307, nota 8	bon-apol-c10		chunk			fn-p307-8
+bon-sand	8	apparatus:p387-12	p387-12	scripture	apparatus-explicit	Eph. 6, 15	Eph 6:15	A	verse			
+bon-sand	8	apparatus:p388-1	p388-1	crossref	page	supra pag. 306, nota 13	bon-apol-c10		chunk			fn-p306-13
+bon-sand	8	apparatus:p388-2	p388-2	crossref	page	supra pag. 306	bon-apol-c10		chunk			
+bon-sand	8	apparatus:p388-2	p388-2	crossref	relative-bare	loc. cit.			unresolvable			
+bon-sand	8	apparatus:p388-3	p388-3	crossref	page	supra pag. 387, nota 5	bon-sand		chunk			fn-p387-5
+bon-sand	8	apparatus:p388-4	p388-4	crossref	page	supra pag. 306, nota 13	bon-apol-c10		chunk			fn-p306-13
+bon-sand	8	apparatus:p388-5	p388-5	crossref	page	supra pag. 387, nota 3	bon-sand		chunk			fn-p387-3
+bon-sand	8	apparatus:p388-6	p388-6	crossref	page	supra pag. 285, nota 5	bon-apol-c7-b		chunk			fn-p285-5
+bon-sand	8	apparatus:p388-6	p388-6	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-sand	8	apparatus:p388-6	p388-6	scripture	apparatus-explicit	Act. 12, 8	Act 12:8	A	verse			
+bon-sand	8	apparatus:p388-7	p388-7	scripture	apparatus-explicit	Marc. 6, 9	Marc 6:9	A	verse			
+bon-sand	8	apparatus:p388-8	p388-8	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-sand	8	apparatus:p388-8	p388-8	scripture	apparatus-explicit	Luc. 10, 4	Luc 10:4	A	verse			
+bon-sand	8	apparatus:p389-1	p389-1	scripture	apparatus-explicit	Matth. 10, 10	Matth 10:10	A	verse			
+bon-sand	8	apparatus:p389-1	p389-1	scripture	apparatus-explicit	Luc. 9, 3	Luc 9:3	A	verse			
+bon-sand	8	apparatus:p389-1	p389-1	crossref	page	supra pag. 275, nota 9	bon-apol-c7-a		chunk			fn-p275-9
+bon-sand	8	apparatus:p389-2	p389-2	crossref	page	supra pag. 307, nota 6	bon-apol-c10		chunk			fn-p307-6
+bon-sand	8	apparatus:p389-2	p389-2	crossref	page	supra pag. 387, nota 8	bon-sand		chunk			fn-p387-8
+bon-sand	8	apparatus:p389-3	p389-3	crossref	page	supra pag. 388, nota 2	bon-sand		chunk			fn-p388-2
+bon-sand	8	apparatus:p389-4	p389-4	scripture	apparatus-explicit	Ioan. 13, 5	Ioan 13:5	A	verse			
+bon-sand	8	apparatus:p389-5	p389-5	scripture	apparatus-explicit	Marc. 16, 20	Marc 16:20	A	verse			
+bon-sand	8	apparatus:p389-6	p389-6	scripture	apparatus-explicit	Matth. 10, 8	Matth 10:8	A	verse			
+bon-sand	8	apparatus:p389-6	p389-6	scripture	anaphor->apparatus-explicit	ibid. v. 9	Matth 10:9	A	verse	yes	Matth. 10, 8	
+bon-sand	8	apparatus:p389-7	p389-7	scripture	apparatus-explicit	Act. 8, 20	Act 8:20	A	verse			
+bon-sand	8	apparatus:p389-10	p389-10	scripture	apparatus-explicit	Iob 7, 15	Iob 7:15	A	verse			
+bon-sand	8	apparatus:p389-12	p389-12	scripture	apparatus-explicit	Matth. 3, 11	Matth 3:11	A	verse			
+bon-sand	8	apparatus:p389-12	p389-12	scripture	apparatus-explicit	Marc. 1, 7	Marc 1:7	A	verse			
+bon-sand	8	apparatus:p389-12	p389-12	scripture	apparatus-explicit	Luc. 3, 16	Luc 3:16	A	verse			
+bon-sand	8	apparatus:p389-12	p389-12	scripture	apparatus-explicit	Ioan. 1, 27	Ioan 1:27	A	verse			
+bon-sand	8	apparatus:p390-1	p390-1	crossref	page	supra pag. 306, nota 11	bon-apol-c10		chunk			fn-p306-11
+bon-sand	8	apparatus:p390-1	p390-1	scripture	apparatus-explicit	Ioan. 3, 29	Ioan 3:29	A	verse			
+bon-sand	8	apparatus:p390-2	p390-2	scripture	apparatus-explicit	Ioan. 1, 14	Ioan 1:14	A	verse			
+bon-sand	8	apparatus:p390-3	p390-3	crossref	page	supra pag. 306	bon-apol-c10		chunk			
+bon-sand	8	apparatus:p390-3	p390-3	crossref	anaphor->page	ibid.	bon-apol-c10		chunk	yes	supra pag. 306	
+bon-sand	8	apparatus:p390-6	p390-6	scripture	apparatus-explicit	Act. 1, 1	Act 1:1	A	verse			
+bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
+bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	I. Cor. 4, 16	1Cor 4:16	A	verse			
+bon-sand	8	apparatus:p390-9	p390-9	scripture	apparatus-explicit	I. Ioan. 2, 27	1Ioan 2:27	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p29-8	p29-8	scripture	anaphor->apparatus-explicit	ibid.	1Cor 15:28	A	verse	cross-chunk	bon-sol-prol: I. Cor. 15, 28	
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			

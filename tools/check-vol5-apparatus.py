@@ -7615,6 +7615,11 @@ KNOWN_TOTALS_VOL8 = {
     383: 8, # quare-add; Add. paras 5-9 (head); anchors L 1-3 / R 4-8; blocks L nn.1-3 / R nn.4-8; no gutter runover. Gutter 954.
     384: 6, # quare-add; Add. para 9 (the Videmus series, ordinal marginalia Primo-Undecimo, Duodecimo), paras 10-11 head; anchors L 1-3 / R 4-6; blocks L nn.1-3 / R nn.4-6; no gutter runover. Gutter 1157.
     385: 4, # quare-add, THE WORK'S LAST LEAF (para 11 tail, 12, 13, centred Explicit Additamentum. at ~0.45; the register 4 notes; ornamental rule ~0.70); anchors L 1-2 / R 3-4; blocks L nn.1-2 / R nn.3-4; no gutter runover. Gutter 974.
+    386: 8, # sand (Opusc. XV); display stack + paras 1-3 head; plate-counted; no gutter runover. Gutter 974.
+    387: 12, # sand; paras 3 tail-6 head; n.8 RUNS OVER THE GUTTER (tail at head of the right block). Plate-counted.
+    388: 8, # sand; paras 6 tail-9; n.6 RUNS OVER THE GUTTER. Plate-counted.
+    389: 13, # sand; paras 10-13 head; no gutter runover. Plate-counted.
+    390: 9, # sand, THE WORK'S LAST LEAF (paras 13 tail-16, centred Explicit); no gutter runover. Plate-counted.
 }
 
 KNOWN_TOTALS_BY_VOL = {
