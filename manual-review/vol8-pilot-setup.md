@@ -858,3 +858,20 @@ The docket of `manual-review/vol8-sandaliis-workclose-gate.md` § Docket, items 
 488 (answered, Wilson 2026-12-07: "I would like to save deploys for the end of the volume"). **No further Vol VIII deploys until the volume closes** (Opusc. XVI–XXIV + Appendix I–VII); Opusc. XV and everything after it deploy together at the Vol VIII close, with its own OK. 486 (Opusc. XVI scouting) and 487 (push) still unanswered.
 486 (answered, Wilson 2026-12-07: "sonnet go"). **Opusc. XVI *Expositio super Regulam* (pp. 391–437) mini-pilot scouting on Sonnet: go.** Scouting only; its decisions and build burn come to Wilson before any chunk. 487 (push) still unanswered.
 487 (answered, Wilson 2026-12-07: "push"). **Pushed** `d1332dc0..6ed1c8fb` to `origin/master`. No deploy (488).
+
+## Vol VIII rulings 489–500 — Opusc. XVI *Expositio super Regulam* mini-pilot (Wilson, 2026-12-07: "yes on all")
+
+Scouting sheet: `manual-review/expositio-regulae-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 488 + decision number; full text in the sheet).
+
+489. **Burn approved:** build Opusc. XVI (10 chunks + work-close gate + apply, ≈ 4.0M, range 3.3–5.0M), one Sonnet agent per chunk, sequential, each with the full second pass; the go covers running the gate straight after the last chunk (stop at its docket). **Checkpoint: stop and ask if chunks 1–2 together pass ≈ 0.75M, or if the projection passes ≈ 5.0M.** Push and deploy not covered (deploys held to the Vol VIII close, 488).
+490. Ten chunks as tabled (`bon-exreg-c1` … `bon-exreg-c11-12`).
+491. Frontmatter / ids as decision 3 (`work: expositio-regulae`, prefix `bon-exreg-`).
+492. Title "Exposition on the Rule of the Friars Minor", book 37, initial H, divisionLabel "Chapters".
+493. Rule block per chapter as a blockquote under `### Chapter N.`, commentary below (decision 5).
+494. One translation, one home: the Rule is translated ONCE (the blocks); every lemma / *Sequitur* quotation reuses the block's English word for word. This work is the Rule's home on Wroot sites.
+495. Marginalia in Notes only.
+496. Corrigenda p. 758 (pp. 413, 416, 432 n. 7) applied and recorded; worn-type non-words kept as printed (ruling 478).
+497. No attribution label.
+498. Sigla A–G as printed.
+499. New register rows ratified provisionally until the gate.
+500. One work-close gate at p. 437 incl. the lemma = block word-for-word check; no shakedown.
