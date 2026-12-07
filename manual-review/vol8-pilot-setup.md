@@ -795,3 +795,4 @@ Scouting sheet: `manual-review/quare-fratres-pilot-scouting.md` § Decisions for
 449. New register rows ratified as tabled (provisional until the gate).
 450. Edition names and cod. A shelfmark discrepancies: kept as printed, flagged, not hunted.
 451. Reminder: deploy held until XIV closes (440); push (412 / 439) unanswered; plate cleanup (436 + pp. 376–385) after the close.
+452. **Burn extension (Wilson, 2026-12-06: "Continue"):** `bon-quare` + its owed second pass measured ≈ 0.45–0.9M (harness vs agent estimates); projected total ≈ 1.2–1.6M, over ruling 441's 1.3M stop. Approved to finish `bon-quare-add` + work-close gate + apply, up to ≈ 1.7M; the stop comes at the gate's docket.
