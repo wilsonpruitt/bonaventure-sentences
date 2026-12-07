@@ -779,3 +779,19 @@ The docket of `manual-review/vol8-determinationes-quaestionum-workclose-gate.md`
 438. **Opusc. XIV (*Quare Fratres Minores praedicent*, pp. 375–385): Sonnet, go.** One Sonnet agent for the mini-pilot scouting, then one Sonnet agent per chunk, in order. The scouting sheet's decisions still come to Wilson before the first chunk is built (a new work needs its mini-pilot ruled).
 436 (amended). **Plate deletion held:** pp. 337–374 stay on disk until Opusc. XIV closes, then they go with XIV's plates in one cleanup.
 440. **Deploy held until Opusc. XIV closes:** Opusc. XII, XIII and XIV then deploy together, with their own OK. 439 (push) not answered → still NOT approved; nor are 412 / 413.
+
+## Vol VIII rulings 441–451 — Opusc. XIV *Quare Fratres Minores praedicent* mini-pilot (Wilson, 2026-12-06: "Yes to all")
+
+Scouting sheet: `manual-review/quare-fratres-pilot-scouting.md` § Decisions for Wilson. Each decision **as its ⭐ recommendation** (ruling = 440 + decision number; full text in the sheet).
+
+441. **Burn approved:** build Opusc. XIV (2 chunks + work-close gate + applying its rulings, ≈ 0.90M, range 0.70–1.16M), one Sonnet agent per chunk, sequential; the go covers running the work-close gate straight after the last chunk (the stop comes at the gate's docket). Stop and ask if the projection passes ≈ 1.3M. Push and deploy NOT covered.
+442. Manifest: `bon-quare` (body, pp. 375–381, ¶¶ 1–20, to `Explicit.`) + `bon-quare-add` (Additamentum, pp. 381–385, proem + ¶¶ 1–13).
+443. Title "Why the Friars Minor Preach and Hear Confessions", slug `quare-fratres-minores`, book 35, countLabel as decision 3.
+444. Body carries no attribution label.
+445. Additamentum carries `spurium` (ruling 14's twin), not `interpolatio`.
+446. p. 381 n. 9 rendered in full; Notes lines quote Prolegomena C. II § 4.
+447. Explicits: "Here it ends." / "Here ends the Additamentum."
+448. The unnumbered proem sits inside `bon-quare-add`; checker totals carry `"381a": 1` as decision 8.
+449. New register rows ratified as tabled (provisional until the gate).
+450. Edition names and cod. A shelfmark discrepancies: kept as printed, flagged, not hunted.
+451. Reminder: deploy held until XIV closes (440); push (412 / 439) unanswered; plate cleanup (436 + pp. 376–385) after the close.
