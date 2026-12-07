@@ -7655,7 +7655,13 @@ KNOWN_TOTALS_VOL8 = {
     422: 14, # exreg-c5-6; block split 1-9 L (n.9 begins at the foot) / 9 tail-14 R; n.9 RUNS OVER THE GUTTER (Can. 2 ... violarunt et / « nobis praesentibus ...); nn.4 and 5 share a printed line. Gutter 1147.
     423: 14, # exreg-c5-6; block split 1-4 L / 5-14 R; no runover. Gutter 959.
     424: 11, # exreg-c5-6; block split 1-4 L (n.4 begins at the foot) / 4 tail-11 R; n.4 RUNS OVER THE GUTTER (... miserunt eis / praedicatores ab Ierosolymis ...). Gutter 1169.
-    425: 11, # SHARED LEAF (Cap. VII heading, Rule block and n.1 begin in R below Cap. VI n.26): nn.1-10 are exreg-c5-6's by body anchor (quinto, prohibente, viventium, supra, consolatio, sanos, socialitatem, horrorem, tertio, septimo; all in Cap. VI nn.25-26), n.11 is PENDING for exreg-c7-9 (anchors on occidentali in Cap. VII n.1). Blocks L 1-6 (then the signature line S. Bonav. - Tom. VIII., not an entry) / R 7-11; the sheet number 54 is not an entry; no runover. Gutter 964.
+    425: 11, # SHARED LEAF (Cap. VII heading, Rule block and n.1 begin in R below Cap. VI n.26): nn.1-10 are exreg-c5-6's by body anchor (quinto, prohibente, viventium, supra, consolatio, sanos, socialitatem, horrorem, tertio, septimo; all in Cap. VI nn.25-26), n.11 is exreg-c7-9's (anchors on occidentali in Cap. VII n.1; filled at exreg-c7-9, 2026-12-07). Blocks L 1-6 (then the signature line S. Bonav. - Tom. VIII., not an entry) / R 7-11; the sheet number 54 is not an entry; no runover. Gutter 964.
+    426: 11, # exreg-c7-9; block split 1-5 L / 6-11 R; no runover. Gutter 1148.
+    427: 7,  # exreg-c7-9; block split 1-5 L (n.6 begins at the foot) / 6 tail-7 R; n.6 RUNS OVER THE GUTTER (Dionysius De Caelesti Hierarchia ... Cfr. tom. II. / pag. 262, nota 5 ...). Gutter 974.
+    428: 12, # exreg-c7-9; block split 1-7 L (n.8 begins at the foot) / 8 tail-12 R; n.8 RUNS OVER THE GUTTER (Dionysius De Ecclesiastica Hierarchia ... secundum quam divinus hierarches / perfectus omnium habebit ...). Gutter 1147.
+    429: 14, # exreg-c7-9; block split 1-10 L / 11-14 R; no gutter runover; n.14 (Gregory IX Quo elongati) RUNS OVER THE PAGE (... sed qui, / head of p. 430 L footer: examinatione indigere creduntur ...). Gutter 969.
+    430: 9,  # exreg-c7-9; the footer OPENS with the tail of p. 429 n.14 (unnumbered, not counted here), then block L 1-3 / R 4-9; no runover. Gutter 1154.
+    431: 6,  # SHARED LEAF (Cap. IX n.13 ends in L at ~0.20, then the centred (CAPITULUM X.)): n.1 is exreg-c7-9's by body anchor (profitentur, in Cap. IX n.13), nn.2-6 are PENDING for exreg-c10 (austri, Ezechiele... in Cap. X nn.1-2). Block L 1-4 / R 5-6; no runover. Gutter 962.
 }
 
 KNOWN_TOTALS_BY_VOL = {

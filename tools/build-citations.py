@@ -1651,6 +1651,14 @@ CROSSREF_SLIPS = [
      "the `ibid.` of `Cfr. ibid. lex In tantum (6.)` means the Digest, Libr. I tit. 8 named at the head of the same note, not Apologia pauperum p. 322 note 8; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c5-6)"),
     ("bon-exreg-c5-6", "apparatus:p422-6", "ibid.",
      "the `ibid.` of `Ibid. leg. In tantum...` means the Digest, Libr. I tit. 8 named at the head of the same note, not Epist. 130 (p. 295 note 14); wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c5-6)"),
+    ("bon-exreg-c7-9", "apparatus:p428-10", "ibid.",
+     "the `ibid.` of `Cfr. ibid. Glossam ... vide etiam ibid. regulam 72` means the Decretals VI, Libr. V tit. 12 *de Regulis iuris* named at the head of the same note, not Apologia pauperum p. 251 note 3; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),
+    ("bon-exreg-c7-9", "apparatus:p429-14", "pag. 287",
+     "`Sbaralea, Bullar. Franciscan. tom. I. n. 325. pag. 287` is a page of the Bullarium Franciscanum, an outside work, not p. 287 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),
+    ("bon-exreg-c7-9", "apparatus:p429-14", "pag. 312",
+     "`Sbaralea, loc. cit. n. 13. pag. 312` is a page of the Bullarium Franciscanum, an outside work, not p. 312 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),
+    ("bon-exreg-c7-9", "apparatus:p429-14", "pag. 347",
+     "`Sbaralea, loc. cit. n. 60. pag. 347` is a page of the Bullarium Franciscanum, an outside work, not p. 347 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),
 ]
 
 
