@@ -51625,6 +51625,15 @@ bon-exreg-c10	8	apparatus:p434-7	p434-7	scripture	apparatus-explicit	Prov. 13, 1
 bon-exreg-c10	8	apparatus:p434-8	p434-8	scripture	apparatus-explicit	II. Tim. 3, 12	2Tim 3:12	A	verse			
 bon-exreg-c10	8	apparatus:p434-8	p434-8	scripture	apparatus-explicit	I. Cor. 4, 11	1Cor 4:11	A	verse			
 bon-exreg-c10	8	apparatus:p435-1	p435-1	scripture	apparatus-explicit	Matth. 5, 10	Matth 5:10	A	verse			
+bon-exreg-c11-12	8	latin_body	p436-5	scripture	body-ordinal	ad Hebraeos secundo	Hebr 2:1	B	verse			
+bon-exreg-c11-12	8	apparatus:p435-6	p435-6	scripture	apparatus-explicit	Matth. 5, 27	Matth 5:27	A	verse			
+bon-exreg-c11-12	8	apparatus:p435-9	p435-9	crossref	page	pag. 400	bon-sent-I-d22-dubia		chunk			
+bon-exreg-c11-12	8	apparatus:p436-2	p436-2	scripture	apparatus-explicit	I. Cor. 13, 3	1Cor 13:3	A	verse			
+bon-exreg-c11-12	8	apparatus:p437-6	p437-6	crossref	page	pag. 391	bon-exreg-c1		chunk			
+bon-exreg-c11-12	8	apparatus:p437-8	p437-8	scripture	apparatus-explicit	Ps. 64, 12	Ps 64:12	A	verse			
+bon-exreg-c11-12	8	apparatus:p437-9	p437-9	scripture	apparatus-explicit	Matth. 19, 28	Matth 19:28	A	verse			
+bon-exreg-c11-12	8	apparatus:p437-10	p437-10	crossref	page	supra pag. 408, nota 5	bon-exreg-c3		chunk			fn-p408-5
+bon-exreg-c11-12	8	apparatus:p437-10	p437-10	crossref	page	supra pag. 391, nota 1	bon-exreg-c1		chunk			fn-p391-1
 bon-exreg-c2-n1-12	8	latin_body	p397-4	scripture	body-ordinal	Matthaei decimo nono	Matth 19:21	B	verse			
 bon-exreg-c2-n1-12	8	latin_body	p397-5	scripture	body-ordinal	Ioannis tertio	Ioan 3:27	B	verse			
 bon-exreg-c2-n1-12	8	latin_body		scripture	body-ordinal	Matthaei octavo	Matth 8	C	chapter			

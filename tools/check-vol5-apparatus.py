@@ -7665,7 +7665,9 @@ KNOWN_TOTALS_VOL8 = {
     432: 10, # exreg-c10; block split 1-3 L (n.3 begins at the foot) / 3 tail-10 R; n.3 RUNS OVER THE GUTTER (Expositio quatuor Magistrorum in c. 10 ... Fratres necessario / tenentur. - Secundam explicationem ...). n.7 prints Regula ad servos Dei, n. 11 (Corrigenda p. 758 reads n. 10; see tr-corrigenda-p432). Gutter 1148.
     433: 10, # exreg-c10; block split 1-7 L (n.7 begins at the foot) / 7 tail-10 R; n.7 RUNS OVER THE GUTTER (... Vat. propter istam distinctionem, / ed. 1 ibi legit ...); n.10 RUNS OVER THE PAGE (... occulte sub susurrio / head of p. 434 L footer: detrahentes ». August., Enarrat. in Ps. 132 ...). The sheet number 53 and signature S. Bonav. - Tom. VIII. are not entries. Gutter 963.
     434: 11, # exreg-c10; the footer OPENS with the tail of p. 433 n.10 (unnumbered, not counted here), then block L 1-5 / R 6-11; no runover (n.10 and n.11 share the last printed line). Gutter 1147.
-    435: 10, # SHARED LEAF (Cap. X n.11 ends in L, then the centred (CAPITULUM XI.)): n.1 is exreg-c10's by body anchor (caelorum, in Cap. X n.11); nn.2-10 are PENDING for exreg-c11-12 (anchors in Cap. XI). Gutter 975.
+    435: 10, # SHARED LEAF (Cap. X n.11 ends in L, then the centred (CAPITULUM XI.)): n.1 is exreg-c10's by body anchor (caelorum, in Cap. X n.11); nn.2-10 are exreg-c11-12's (anchors in Cap. XI): anchors turpitudinis, probabiliter, concurrentibus, credo, Dominus, inquinatur, Damiani, Gregorii, praecedentis; blocks L 1-9 (n.9 begins) / R 9 (continues) and 10; n.9 runs over the gutter; n.10 crosses to p. 436 (page runover). Gutter 975.
+    436: 6,   # exreg-c11-12; the footer OPENS with the tail of p. 435 n.10 (unnumbered, not counted here), then block L 1-2 (n.2 begins) / R 2 (continues), 3-6; n.2 runs over the gutter. Anchors Placuit, tertio, licentiam, sanctae, secundo, Quaeritur. Gutter 1143.
+    437: 10,  # exreg-c11-12 (the work's last leaf; ends Amen.); blocks L 1-8 (n.8 begins) / R 8 (continues), 9, 10; n.8 runs over the gutter. Anchors transgressio, similibus, ubi, particulari, convertatur, conclusiva, declarationem, Decembris, possidendum, commendetur. Gutter 972.
 }
 
 KNOWN_TOTALS_BY_VOL = {
