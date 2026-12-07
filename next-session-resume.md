@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV CLOSED; 453–464 APPLIED; NEXT = OPUSC. XV MINI-PILOT SCOUTING (MODEL NOT YET NAMED, 465)
+> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XII–XIV PUSHED + DEPLOYED; NEXT = OPUSC. XV MINI-PILOT SCOUTING (SONNET, 465)
+>
+> Pushed `d1332dc0` (466); DEPLOYED `dpl_CnYY5h5PWkiQAzx3YqnDcDzCc6sG` (467), verified by served content (rulings 465–467 in `manual-review/vol8-pilot-setup.md`). Progress 85 %. **NEXT = Opusc. XV *Epistola de sandaliis Apostolorum* (pp. 386–390) mini-pilot scouting, Sonnet**; decisions to Wilson before the build. p-386 is on disk.
+
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV CLOSED; 453–464 APPLIED; NEXT = OPUSC. XV MINI-PILOT SCOUTING (MODEL NOT YET NAMED, 465)
 >
 > Wilson answered "approve all": 453–462 and 464 applied as starred (commit `cf0ff184`; table at the foot of `manual-review/vol8-quare-fratres-workclose-gate.md`; rulings in `manual-review/vol8-pilot-setup.md`, "rulings 453–467"). Four `CROSSREF_SLIPS` entries (ledger re-run: slips 37 → 41, 0 stale), `paragraphs: "1-13"` on `bon-quare-add`, shelfmark 550 as printed, edition-name reading flagged, Notes tidied, `VOL8_WORKS` row `complete: true`, J-44 recorded. Suite green (apparatus vol8 78 chunks / 3,941, census 78/78, validate-chunk, build-content 2,538, tsc 0).
 >

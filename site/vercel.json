@@ -616,6 +616,46 @@
       "permanent": true
     },
     {
+      "source": "/browse/34/d/:d/q/bon-det-:unit",
+      "destination": "/determinationes-quaestionum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/34/d/:d",
+      "destination": "/determinationes-quaestionum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/34",
+      "destination": "/determinationes-quaestionum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d/q/bon-quare",
+      "destination": "/quare-fratres-minores/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d/q/bon-quare.json",
+      "destination": "/quare-fratres-minores/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d/q/bon-quare.plain.txt",
+      "destination": "/quare-fratres-minores/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d",
+      "destination": "/quare-fratres-minores#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35",
+      "destination": "/quare-fratres-minores",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

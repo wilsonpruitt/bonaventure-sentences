@@ -817,3 +817,9 @@ The docket of `manual-review/vol8-quare-fratres-workclose-gate.md` § Docket, it
 465. Next work / model for Opusc. XV: **NOT approved, unanswered** (model not yet named).
 466. Push: **NOT approved, unanswered.** 467. Deploy (Opusc. XII + XIII + XIV jointly, ruling 440): **NOT approved, unanswered.**
 
+
+## Rulings 465–467 answered (Wilson, 2026-12-07: "Sonnet for the next one, push, and then deploy")
+
+465. **Opusc. XV (*Epistola de sandaliis Apostolorum*, pp. 386–390): Sonnet, go** — mini-pilot scouting first; its decisions come to Wilson before the build.
+466. **Pushed** `60191f39..d1332dc0` to `origin/master` (also discharges 412 / 439).
+467. **DEPLOYED** 2026-12-07 `dpl_CnYY5h5PWkiQAzx3YqnDcDzCc6sG` (prebuilt; Opusc. XII + XIII + XIV live; also discharges 413 / 440). Verified by served content: `/quare-fratres-minores/text` ("Here it ends."), `/quare-fratres-minores/add` (JSON-LD "judged spurious"), `/determinationes-quaestionum/p2-q17-22` ("less certain (minus certum)"), `/tome/8` lists the *Epistola de tribus quaestionibus*, `/progress` 85 % (6,018 of 7,078 pp.; build log 2538/2539 carry printed_pages).
