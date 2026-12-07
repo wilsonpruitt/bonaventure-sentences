@@ -1641,6 +1641,8 @@ CROSSREF_SLIPS = [
      "`Paris. 1571, pag. 62b` cites the Paris 1571 edition of the pseudo-Abdias *Historia certaminis Apostolorum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sol-c4-n20-27+bon-sol-c4-n9-19`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)"),
     ("bon-exreg-c3", "apparatus:p408-4", "ibid.",
      "the `ibid.` (*ibid. in praecedentibus capp. agitur etiam de aliis partibus officii*) refers back to Almarius of Metz, *de Ecclesiasticis Officiis* (an outside work, named earlier in the same note), not to Bonaventure's *Comment. in Luc.* of p. 407 n. 9; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c3)"),
+    ("bon-exreg-c4-n1-11", "apparatus:p413-12", "pag. 78",
+     "`pag. 78ª` is the page of the pseudo-Abdias *Historia certaminis Apostolorum* (libr. VI, an outside work) cited in the note, but the scanner read it as a page of this edition and filed it to `bon-lv-m2`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n1-11)"),
 ]
 
 

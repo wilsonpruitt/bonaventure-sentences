@@ -7642,6 +7642,11 @@ KNOWN_TOTALS_VOL8 = {
     409: 10, # exreg-c3; block split 1-5 L / 6-10 R; n.5 RUNS OVER THE GUTTER (... per numerum 77 non / solum significari ...); n.9 and n.10 share the last line of R.
     410: 10, # exreg-c3; block split 1-5 L / 6-10 R, no runover; n.8 is a long Bernard note wholly in R.
     411: 11, # exreg-c3; block split 1-8 L / 9-11 R; n.8 RUNS OVER THE GUTTER (... cum infirmos in / bono opere curat ...). SHARED LEAF: Cap. IV heading and Rule block begin below n.15 in R; all eleven notes anchor in Cap. III text, nothing pending for exreg-c4-n1-11.
+    412: 9, # exreg-c4-n1-11; block split 1-5 L / 6-9 R; n.5 RUNS OVER THE GUTTER (... Idcirco omnia ea quorum est permutatio, com- / parabilia esse ...). Gutter 1149.
+    413: 12, # exreg-c4-n1-11; block split 1-6 L / 7-12 R; n.6 RUNS OVER THE GUTTER (... dimitte largitorem, ut sua / ipse distribuat ...).
+    414: 14, # exreg-c4-n1-11; block split 1-9 L / 10-14 R; n.9 RUNS OVER THE GUTTER (... probatur aperte ex Opusc. / XI. Apologia pauperum ...); n.6 and n.7 share one printed line in L.
+    415: 10, # exreg-c4-n1-11; block split 1-5 L / 6-10 R; n.5 RUNS OVER THE GUTTER (Luc. 22, 35: ... et pera etc. / Cfr. 8, 1. seqq. ...).
+    416: 11, # SHARED LEAF (Cap. IV n.12 *Cum dicit: Sufficit discipulo etc.* begins in L at ~0.36 of the leaf): nn.1-4 are exreg-c4-n1-11's by body anchor (supra, quarto, lapidandus, passioni; all in nn.10-11), nn.5-11 are PENDING for exreg-c4-n12-22 (n.5 Apostolus ... n.11 Hedibiam). Blocks L 1-6 / R 7-11; no runover, both blocks open numbered.
 }
 
 KNOWN_TOTALS_BY_VOL = {
