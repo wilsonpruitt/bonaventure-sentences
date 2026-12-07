@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII WORK-CLOSE GATE RUN; DOCKET 429-440 AWAITS WILSON
+> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII CLOSED; 429–437 APPLIED; NEXT = OPUSC. XIV MINI-PILOT SCOUTING (MODEL NOT YET NAMED, 438)
+>
+> Wilson answered "approve all": 429–437 applied as starred (table at the foot of `manual-review/vol8-determinationes-quaestionum-workclose-gate.md`; rulings in `manual-review/vol8-pilot-setup.md`, "rulings 429–438"). D1 p. 350 marker, D2 `quaestioFirst` sort tie-break, D3 `VOL8_WORKS` row `complete: true`; *cod.* Notes sentence corrected in `p2-q4-9` / `p2-q10-16`; J-42/J-17 additions recorded. Ledger re-run unchanged. Suite green.
+>
+> ⚠ **Plates pp. 337–374 NOT deleted** (436 approved; the `rm` was blocked by the session permission guard). Wilson runs: `rm ~/bonaventure-sentences/raw/vision/vol8/p-3{37..74}.png` (keep p-375).
+>
+> **NEXT = Opusc. XIV (*Quare Fratres Minores praedicent*, pp. 375 ff.) scouting**, once Wilson names the model and says go (438; mixed authenticity, last part probably another hand). Not approved: push (412 / 439) and deploy (413 / 440); unpushed local commits ≈ 30.
+
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII WORK-CLOSE GATE RUN; DOCKET 429-440 AWAITS WILSON
 >
 > **Done:** `manual-review/vol8-determinationes-quaestionum-workclose-gate.md` (read-only; nothing in chunks, registry, ledger, tools or plates changed). Defects: D1 Latin `<!-- page 350 -->` missing in `bon-det-p1-q15-19`; D2 `build-content.mjs` chunk order lacks a `quaestiones` tie-break; D3 `VOL8_WORKS` row absent. `cod.` resolved (ed. 3's lost Roman codex). Ledger re-run byte-identical.
 >

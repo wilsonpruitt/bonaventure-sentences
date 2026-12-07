@@ -758,3 +758,18 @@ Scouting sheet: `manual-review/determinationes-quaestionum-pilot-scouting.md` §
 426. **Burn extension (Wilson, 2026-12-06: "go"):** Pars I measured ≈ 1.01M for chunks 1–4 (0.21 / 0.26 / 0.25 / 0.29M, the per-page plate verification pass added after the Opusc. XII gate); projected total ≈ 2.5M, over ruling 414's 2.45M top. Approved to finish Pars II + gate + apply; stop and ask again if the projection passes ≈ 2.7M.
 427. **Second burn extension (Wilson, 2026-12-06: "go"):** chunks 1–6 measured ≈ 1.67M (… 0.36M for `bon-det-p2-q1-3` incl. the `minus-certum` label code, 0.30M for `bon-det-p2-q4-9`); projected total ≈ 2.77M. Approved to finish chunks 7–8 + gate + apply.
 428. **Third burn extension (Wilson, 2026-12-06: "go"):** all eight chunks built, measured ≈ 2.37M (chunk 7 0.34M, chunk 8 0.36M); projected total with gate + apply ≈ 2.87M. Approved: run the work-close gate (≈ 0.35M); the stop comes at its docket (items numbered from 429).
+
+## Vol VIII rulings 429–438 — the *Determinationes quaestionum* work-close gate (Wilson, 2026-12-06: "approve all")
+
+The docket of `manual-review/vol8-determinationes-quaestionum-workclose-gate.md` § Docket, items 429–437, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 438 (model for Opusc. XIV) is a question, still open. Items 439 (push) and 440 (deploy) are NOT approved, nor are Opusc. XII's 412 / 413.
+
+429. **D1 + D2 fixed:** `<!-- page 350 -->` in the Latin of `bon-det-p1-q15-19` (in place of the blank line at the p. 349/350 break, mirroring the English); `build-content.mjs` gains a sort-only `quaestioFirst` tie-break (stripped from output), so the work's chunks run q1-6, q7-14, q15-19, q20-27. content.json: only book 34's order and that one chunk changed.
+430. **Register ratified as built:** *Religio* by sense; *abditi loci* "secluded places"; *incurialis* "uncourtly"; *quaterni* "quires"; *pro posse* "as far as they can"; the Explicit "Here end the Determinations of Questions concerning the Rule." Binding on Opusc. XIV–XV.
+431. **`CROSSREF_SLIPS` ratified:** the three entries of commit 6725726 stay `unresolvable`.
+432. ***cod.* in Pars II** = ed. 3's lost Roman codex as reported by its editor (the editors' usage; Latin as printed). The "never a codex, which agrees with that" sentence in the Notes of `bon-det-p2-q4-9` and `bon-det-p2-q10-16` corrected.
+433. ***eum* in Q. XXVII** stays "Him"; no edit.
+434. **J-list:** J-42 gains `bon-det-p2-q10-16`; J-17 gains p. 374 nn. 1–2 → p. 356 n. 6 as test cases (recorded beside J-43 in `vol8-apologia-pauperum-gate.md` item 376). Nothing built.
+435. **`VOL8_WORKS` row** `determinationes-quaestionum`, pp. 337–374, `complete: true`, Classis II (Classis II stays incomplete).
+436. **Plates pp. 337–374 to be deleted** (p-375 kept). Approved; the deletion was blocked by the session's permission guard, so it is left for Wilson to run by hand: `rm ~/bonaventure-sentences/raw/vision/vol8/p-3{37..74}.png`.
+437. **Opusc. XIII CLOSED** 2026-12-06. Ledger three-step re-run: citations, authorities, index JSON unchanged in git (37 slips annotated, 0 stale). Suite green: apparatus vol8 76 chunks / 3,846 entries, census 76 / 76, validate-chunk, build-progress, build-content 2,536, tsc.
+

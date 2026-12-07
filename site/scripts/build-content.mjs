@@ -2717,6 +2717,9 @@ for (const { file, dir } of latinFiles) {
     firstPage: chunkMeta.firstPage,
     pages: chunkMeta.pages,
     paragraphs: chunkMeta.paragraphs,
+    // Sort-only: first quaestio of a `quaestiones: "a-b"` chunk (Vol VIII
+    // ruling 429, D2), so p1-q7-14 sorts before p1-q15-19. Stripped below.
+    quaestioFirst: chunkMeta.quaestiones?.[0],
   });
 }
 
@@ -2779,7 +2782,10 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
       if (ca !== cb) return ca - cb;
       // Two numbered additamenta in one division (De quinque festivitatibus
       // division 2, Vol VIII ruling 107): Additamentum I before II.
-      return (a.additamentum ?? 0) - (b.additamentum ?? 0);
+      const da = a.additamentum ?? 0, db = b.additamentum ?? 0;
+      if (da !== db) return da - db;
+      // Runs of whole quaestiones (Determinationes quaestionum, ruling 429).
+      return (a.quaestioFirst ?? 0) - (b.quaestioFirst ?? 0);
     });
 
     // A division's work registry entry (all chunks in a division share one work)
@@ -2798,7 +2804,7 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
 
     // Strip grouping fields from output
     const cleaned = questions.map(
-      ({ book, distinctio, workSlug, isFront, firstPage, ...rest }) => rest
+      ({ book, distinctio, workSlug, isFront, firstPage, quaestioFirst, ...rest }) => rest
     );
     distinctions.push({ id: distId, title: divTitle, questions: cleaned });
   }

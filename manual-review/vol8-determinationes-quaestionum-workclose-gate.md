@@ -4,7 +4,7 @@
 
 **How to answer.** "Approve all" takes every ⭐ (items 439 and 440, push and deploy, carry no ⭐: each is Wilson's own OK, separately; the site is NOT git-connected, so a push never deploys, and one deploy per OK, ruling 398). Otherwise give the item number and the option letter. Vol VIII rulings run 1-428 (`vol8-pilot-setup.md`), so this docket is numbered **429-440**.
 
-**APPLIED STATUS:** (left blank, filled after Wilson answers)
+**APPLIED STATUS:** Wilson 2026-12-06 "approve all": 429–437 applied as starred (table at the foot); 436 approved but the `rm` was blocked by the session permission guard, left for Wilson; 438 open; 439 / 440 not approved.
 
 ## Verdicts
 
@@ -72,3 +72,20 @@ No other chunk defect found. The p. 356 n. 6 "short" reading during the run was 
 **439. Push** the local commits (about 28, Opusc. XII and XIII included) to `main`. Exact command to be shown at the time; a push does not deploy.
 
 **440. Deploy** (`npx vercel --prod`, separate manual step, one deploy per OK, ruling 398).
+
+## APPLIED STATUS (2026-12-06, after Wilson's "approve all" = items 429–437 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 429 D1 + D2 | APPLIED: p. 350 marker in the Latin of `bon-det-p1-q15-19`; `quaestioFirst` sort tie-break in `build-content.mjs`; validate, apparatus check, build-content (2,536), tsc green; only book 34 order + that chunk changed in content.json |
+| 430 register | RATIFIED as built |
+| 431 CROSSREF_SLIPS | RATIFIED |
+| 432 *cod.* | APPLIED: Notes sentence corrected in `p2-q4-9` and `p2-q10-16`; Latin untouched |
+| 433 *eum* | RATIFIED, "Him", no edit |
+| 434 J-items | RECORDED beside J-43 in `vol8-apologia-pauperum-gate.md`; nothing built |
+| 435 VOL8_WORKS | APPLIED: row added, `complete: true` |
+| 436 plates | APPROVED, NOT DONE: `rm` blocked by the permission guard; Wilson to run `rm ~/bonaventure-sentences/raw/vision/vol8/p-3{37..74}.png` |
+| 437 close | CLOSED; ledger re-run unchanged in git |
+| 438 model | OPEN (Wilson to name model + go for Opusc. XIV scouting) |
+| 439 push / 440 deploy | NOT approved |
+
