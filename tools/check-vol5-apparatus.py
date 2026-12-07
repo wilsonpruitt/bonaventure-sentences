@@ -7661,7 +7661,11 @@ KNOWN_TOTALS_VOL8 = {
     428: 12, # exreg-c7-9; block split 1-7 L (n.8 begins at the foot) / 8 tail-12 R; n.8 RUNS OVER THE GUTTER (Dionysius De Ecclesiastica Hierarchia ... secundum quam divinus hierarches / perfectus omnium habebit ...). Gutter 1147.
     429: 14, # exreg-c7-9; block split 1-10 L / 11-14 R; no gutter runover; n.14 (Gregory IX Quo elongati) RUNS OVER THE PAGE (... sed qui, / head of p. 430 L footer: examinatione indigere creduntur ...). Gutter 969.
     430: 9,  # exreg-c7-9; the footer OPENS with the tail of p. 429 n.14 (unnumbered, not counted here), then block L 1-3 / R 4-9; no runover. Gutter 1154.
-    431: 6,  # SHARED LEAF (Cap. IX n.13 ends in L at ~0.20, then the centred (CAPITULUM X.)): n.1 is exreg-c7-9's by body anchor (profitentur, in Cap. IX n.13), nn.2-6 are PENDING for exreg-c10 (austri, Ezechiele... in Cap. X nn.1-2). Block L 1-4 / R 5-6; no runover. Gutter 962.
+    431: 6,  # SHARED LEAF (Cap. IX n.13 ends in L at ~0.20, then the centred (CAPITULUM X.)): n.1 is exreg-c7-9's by body anchor (profitentur, in Cap. IX n.13), nn.2-6 are exreg-c10's (austri, secundo, quarto, tertio, disciplinae; all in Cap. X nn.1-2). Block L 1-4 / R 5-6; no runover. Gutter 962.
+    432: 10, # exreg-c10; block split 1-3 L (n.3 begins at the foot) / 3 tail-10 R; n.3 RUNS OVER THE GUTTER (Expositio quatuor Magistrorum in c. 10 ... Fratres necessario / tenentur. - Secundam explicationem ...). n.7 prints Regula ad servos Dei, n. 11 (Corrigenda p. 758 reads n. 10; see tr-corrigenda-p432). Gutter 1148.
+    433: 10, # exreg-c10; block split 1-7 L (n.7 begins at the foot) / 7 tail-10 R; n.7 RUNS OVER THE GUTTER (... Vat. propter istam distinctionem, / ed. 1 ibi legit ...); n.10 RUNS OVER THE PAGE (... occulte sub susurrio / head of p. 434 L footer: detrahentes ». August., Enarrat. in Ps. 132 ...). The sheet number 53 and signature S. Bonav. - Tom. VIII. are not entries. Gutter 963.
+    434: 11, # exreg-c10; the footer OPENS with the tail of p. 433 n.10 (unnumbered, not counted here), then block L 1-5 / R 6-11; no runover (n.10 and n.11 share the last printed line). Gutter 1147.
+    435: 10, # SHARED LEAF (Cap. X n.11 ends in L, then the centred (CAPITULUM XI.)): n.1 is exreg-c10's by body anchor (caelorum, in Cap. X n.11); nn.2-10 are PENDING for exreg-c11-12 (anchors in Cap. XI). Gutter 975.
 }
 
 KNOWN_TOTALS_BY_VOL = {

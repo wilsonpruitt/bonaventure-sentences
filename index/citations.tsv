@@ -51584,6 +51584,47 @@ bon-exreg-c1	8	apparatus:p396-10	p396-10	authority	authority:Bonav.	ibid.			excl
 bon-exreg-c1	8	apparatus:p396-11	p396-11	scripture	apparatus-explicit	Exod. 28, 13	Exod 28:13	A	verse			
 bon-exreg-c1	8	apparatus:p396-12	p396-12	scripture	apparatus-explicit	Gen. 28, 12	Gen 28:12	A	verse			
 bon-exreg-c1	8	apparatus:p396-12	p396-12	scripture	apparatus-explicit	Cant. 3, 10	Cant 3:10	A	verse			
+bon-exreg-c10	8	latin_body	p431-3	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:32	B	verse			
+bon-exreg-c10	8	latin_body	p431-4	scripture	body-ordinal	Ezechielis trigesimo quarto	Ezech 34:21	B	verse			
+bon-exreg-c10	8	latin_body	p431-5	scripture	body-ordinal	Matthaei vigesimo tertio	Matth 23:37	B	verse			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	Ioannis secundo	Ioan 2	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	Matthaei decimo sexto	Matth 16	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	Matthaei vigesimo tertio	Matth 23	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	Lucae undecimo	Luc 11	C	chapter			
+bon-exreg-c10	8	latin_body	p432-4	scripture	body-ordinal	Matthaei undecimo	Matth 11:28	B	verse			
+bon-exreg-c10	8	latin_body	p432-6	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:26	B	verse			
+bon-exreg-c10	8	latin_body	p432-8	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:27	B	verse			
+bon-exreg-c10	8	latin_body	p433-2	scripture	body-ordinal	Matthaei sexto	Matth 6:31	B	verse			
+bon-exreg-c10	8	latin_body	p434-2	scripture	body-ordinal	ad Romanos octavo	Rom 8:26	B	verse			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	Lucae decimo octavo	Luc 18	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	ad Thessalonicenses quinto	1Thess 5	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	Proverbiorum decimo tertio	Prov 13	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	ad Timotheum tertio	2Tim 3	C	chapter			
+bon-exreg-c10	8	latin_body		scripture	body-ordinal	ad Corinthios quarto	1Cor 4	C	chapter			
+bon-exreg-c10	8	latin_body	p434-11	scripture	body-ordinal	Matthaei quinto	Matth 5:44	B	verse			
+bon-exreg-c10	8	apparatus:p431-2	p431-2	scripture	apparatus-explicit	Iob 9, 9	Iob 9:9	A	verse			
+bon-exreg-c10	8	apparatus:p431-5	p431-5	scripture	apparatus-explicit	Ioan. 2, 15	Ioan 2:15	A	verse			
+bon-exreg-c10	8	apparatus:p431-5	p431-5	scripture	apparatus-explicit	Matth. 16, 23	Matth 16:23	A	verse			
+bon-exreg-c10	8	apparatus:p431-5	p431-5	scripture	apparatus-explicit	Marc. 8, 33	Marc 8:33	A	verse			
+bon-exreg-c10	8	apparatus:p431-5	p431-5	scripture	apparatus-explicit	Matth. 23, 13	Matth 23:13	A	verse			
+bon-exreg-c10	8	apparatus:p431-5	p431-5	scripture	apparatus-explicit	Luc. 11, 39	Luc 11:39	A	verse			
+bon-exreg-c10	8	apparatus:p432-1	p432-1	scripture	apparatus-explicit	I. Ioan. 4, 8	1Ioan 4:8	A	verse			
+bon-exreg-c10	8	apparatus:p432-5	p432-5	crossref	page	supra pag. 431, nota 6	bon-exreg-c10		chunk			fn-p431-6
+bon-exreg-c10	8	apparatus:p433-10	p433-10	crossref	lucam	Comment. in Luc. 15, 2.	bon-luc-c15-v1-7		chunk			
+bon-exreg-c10	8	apparatus:p433-10	p433-10	scripture	apparatus-explicit	Eccli. 33, 5	Eccli 33:5	A	verse			
+bon-exreg-c10	8	apparatus:p433-10	p433-10	crossref	page	tom. VII. pag. 382, nota 8	bon-luc-c15-v1-7		chunk			fn-p382-8
+bon-exreg-c10	8	apparatus:p433-10	p433-10	crossref	anaphor->page	loc. cit.	bon-luc-c15-v1-7		chunk	yes	tom. VII. pag. 382, nota 8	
+bon-exreg-c10	8	apparatus:p434-2	p434-2	scripture	apparatus-explicit	Deut. 13, 3	Deut 13:3	A	verse			
+bon-exreg-c10	8	apparatus:p434-3	p434-3	scripture	apparatus-explicit	Luc. 18, 1	Luc 18:1	A	verse			
+bon-exreg-c10	8	apparatus:p434-3	p434-3	scripture	apparatus-explicit	I. Thess. 5, 17	1Thess 5:17	A	verse			
+bon-exreg-c10	8	apparatus:p434-4	p434-4	crossref	lucam	Comment. in Luc. 18, 1.	bon-luc-c18-v1-8		chunk			
+bon-exreg-c10	8	apparatus:p434-6	p434-6	scripture	apparatus-explicit	Luc. 18, 1	Luc 18:1	A	verse			
+bon-exreg-c10	8	apparatus:p434-6	p434-6	scripture	apparatus-explicit	I. Thess. 5, 17	1Thess 5:17	A	verse			
+bon-exreg-c10	8	apparatus:p434-6	p434-6	crossref	page	supra pag. 409, nota 7	bon-exreg-c3		chunk			fn-p409-7
+bon-exreg-c10	8	apparatus:p434-7	p434-7	scripture	apparatus-explicit	Prov. 13, 10	Prov 13:10	A	verse			
+bon-exreg-c10	8	apparatus:p434-8	p434-8	scripture	apparatus-explicit	II. Tim. 3, 12	2Tim 3:12	A	verse			
+bon-exreg-c10	8	apparatus:p434-8	p434-8	scripture	apparatus-explicit	I. Cor. 4, 11	1Cor 4:11	A	verse			
+bon-exreg-c10	8	apparatus:p435-1	p435-1	scripture	apparatus-explicit	Matth. 5, 10	Matth 5:10	A	verse			
 bon-exreg-c2-n1-12	8	latin_body	p397-4	scripture	body-ordinal	Matthaei decimo nono	Matth 19:21	B	verse			
 bon-exreg-c2-n1-12	8	latin_body	p397-5	scripture	body-ordinal	Ioannis tertio	Ioan 3:27	B	verse			
 bon-exreg-c2-n1-12	8	latin_body		scripture	body-ordinal	Matthaei octavo	Matth 8	C	chapter			
