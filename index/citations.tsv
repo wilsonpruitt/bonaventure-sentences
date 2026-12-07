@@ -52234,6 +52234,22 @@ bon-pvs-c7-8	8	apparatus:p127-1	p127-1	crossref	relative-bare	loc. cit.			unreso
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	crossref	relative-bare	loc. cit.			unresolvable			
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	scripture	apparatus-explicit	Matth. 25, 21	Matth 25:21	A	verse			
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	crossref	page	supra pag. 66, nota 9	bon-sol-c4-n20-27		chunk			fn-p66-9
+bon-quare-add	8	apparatus:p381a-1	p381a-1	crossref	page	tom. IV. pag. 97, nota 2	bon-sent-IV-d4-p1-a1-q2		chunk			
+bon-quare-add	8	apparatus:p381a-1	p381a-1	crossref	page	pag. 493, nota 6	bon-sent-IV-d18-p2-a1-q5+bon-sent-IV-d18-p2-a1-q6		page-multi			
+bon-quare-add	8	apparatus:p382-3	p382-3	scripture	apparatus-explicit	Matth. 16, 19	Matth 16:19	A	verse			
+bon-quare-add	8	apparatus:p382-3	p382-3	scripture	apparatus-explicit	Ioan. 20, 23	Ioan 20:23	A	verse			
+bon-quare-add	8	apparatus:p382-4	p382-4	crossref	page	pag. 357, nota 7	bon-det-p2-q1-3		chunk			fn-p357-7
+bon-quare-add	8	apparatus:p382-4	p382-4	crossref	anaphor->page	ibid	bon-det-p2-q1-3		chunk	yes	pag. 357, nota 7	
+bon-quare-add	8	apparatus:p382-5	p382-5	crossref	page	tom. IV. pag. 314, nota 1	bon-sent-IV-d13-dubia+bon-sent-IV-d14-p1-littera		page-multi			
+bon-quare-add	8	apparatus:p382-5	p382-5	crossref	page	pag. 584, nota 2	bon-sent-IV-d22-a3-q1+bon-sent-IV-d22-a3-q2		page-multi			
+bon-quare-add	8	apparatus:p382-6	p382-6	scripture	apparatus-explicit	Gal. 5, 22	Gal 5:22	A	verse			
+bon-quare-add	8	apparatus:p383-3	p383-3	scripture	apparatus-explicit	II. Cor. 10, 8	2Cor 10:8	A	verse			
+bon-quare-add	8	apparatus:p383-3	p383-3	crossref	page	supra pag. 381, nota 8	bon-quare		chunk			fn-p381-8
+bon-quare-add	8	apparatus:p383-4	p383-4	crossref	page	tom. IV. pag. 495, nota 3	bon-sent-IV-d18-p2-dubia		chunk			
+bon-quare-add	8	apparatus:p383-5	p383-5	authority	authority:Bonav.	IV. Sent. d. 18. p. II. dub. 2.			excluded			
+bon-quare-add	8	apparatus:p383-6	p383-6	scripture	apparatus-explicit	Num. 23, 8	Num 23:8	A	verse			
+bon-quare-add	8	apparatus:p383-7	p383-7	scripture	apparatus-explicit	Phil. 2, 21	Phil 2:21	A	verse			
+bon-quare-add	8	apparatus:p384-6	p384-6	crossref	page	pag. 358, nota 2	bon-det-p2-q1-3		chunk			fn-p358-2
 bon-quare	8	latin_body	p375-3	scripture	body-ordinal	Ioannis vigesimo primo	Ioan 21:17	B	verse			
 bon-quare	8	latin_body	p375-5	scripture	anaphor->body-ordinal	ibid	Ioan 21:17	B	verse	yes	Ioannis vigesimo primo	
 bon-quare	8	latin_body	p377-6	scripture	body-ordinal	Ezechielis trigesimo quarto	Ezech 34:10	B	verse			

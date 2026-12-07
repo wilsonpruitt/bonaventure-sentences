@@ -59,7 +59,13 @@ export function assignAddresses(books, slugForBook) {
       for (const q of dist.questions) {
         let unit;
         if (q.id === prefix) unit = "text"; // one-chunk work, bare id
-        else if (q.id.startsWith(prefix)) unit = q.id.slice(prefix.length);
+        else if (q.id.startsWith(prefix)) {
+          // A work whose body chunk takes the bare prefix (`bon-quare`, ruling
+          // 135) and whose other chunks hang a suffix on it (`bon-quare-add`):
+          // the prefix carries no trailing dash, so the suffix's own dash goes.
+          unit = q.id.slice(prefix.length);
+          if (!prefix.endsWith("-")) unit = unit.replace(/^-/, "");
+        }
         else throw new Error(`addresses: ${q.id} does not start with its work's prefix ${prefix}`);
 
         if (sentences && dist.id !== 0) {

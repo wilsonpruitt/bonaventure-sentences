@@ -2338,6 +2338,13 @@ const WORKS = {
       // headings, paras 1-20 (¶ 19's seventeen cases run in) to *Amen* and
       // the centred `Explicit.` at ~0.54 of p. 381.
       1: "Quare Fratres Minores praedicent et confessiones audiant",
+      // The Additamentum (`bon-quare-add`, pp. 381-385): the full-measure
+      // `ADDITAMENTUM.` (no numeral, so the work is in UNNUMBERED_ADDITAMENTUM)
+      // at ~0.58 of p. 381, the unnumbered proem *Sicut medicina...* and its own
+      // paras 1-13, to `Explicit Additamentum.` at ~0.45 of p. 385; the editors'
+      // *manifeste spurium* (p. 381 n. 9; Prolegomena C. II § 4), chunk-level
+      // attribution `spurium` (ruling 445).
+      2: "Sicut medicina, non, sicut expedit, aegro porrecta",
     },
   },
 };
@@ -2401,9 +2408,9 @@ const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interp
 
 // Works whose single additamentum is printed with NO numeral
 // (`ADDITAMENTUM¹.`, Lignum vitae p. 86; De sex alis Seraphim p. 151, ruling
-// 221): the chunk carries no `additamentum: N` and names itself
+// 221; Quare Fratres Minores p. 381, `ADDITAMENTUM.`, ruling 445's chunk): the chunk carries no `additamentum: N` and names itself
 // "Additamentum".
-const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae", "sex-alis-seraphim"]);
+const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae", "sex-alis-seraphim", "quare-fratres-minores"]);
 
 const ROMAN = [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
 function toRoman(n) {

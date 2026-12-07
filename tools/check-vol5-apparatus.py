@@ -7609,7 +7609,12 @@ KNOWN_TOTALS_VOL8 = {
     378: 11, # quare; blocks L 1-3 / R 4-11; no gutter runover.
     379: 10, # quare; blocks L 1-6 / R 7-10; no gutter runover.
     380: 10, # quare; blocks L 1-5 / R 6-10 (n.5 prints in the left block, anchors in the right column: block vs anchor); no gutter runover.
-    381: 9, # quare / quare-add SHARED leaf (the bare Explicit. at ~0.54, then ADDITAMENTUM. full measure at ~0.58): the MAIN register nn.1-9 is ALL bon-quare's by body anchor (nn.1-4 ¶ 19, nn.5-9 ¶ 20); n.9 (the editors' four reasons) RUNS OVER THE GUTTER into the right block, where its continuation is set in larger type. The second register `Notae ad additamentum` ("381a", n.1 anchored on *effectus*) is bon-quare-add's: PENDING until bon-quare-add lands, to be entered as "381a": 1.
+    381: 9, # quare / quare-add SHARED leaf (the bare Explicit. at ~0.54, then ADDITAMENTUM. full measure at ~0.58): the MAIN register nn.1-9 is ALL bon-quare's by body anchor (nn.1-4 ¶ 19, nn.5-9 ¶ 20); n.9 (the editors' four reasons) RUNS OVER THE GUTTER into the right block, where its continuation is set in larger type. The second register `Notae ad additamentum` ("381a", n.1 anchored on *effectus*) is bon-quare-add's, entered below as "381a": 1.
+    "381a": 1, # quare-add; `Notae ad additamentum` n.1 (*effectus*, Aristotle / Avicenna): RUNS OVER THE GUTTER (L ends `vide Aristot.,` | R opens `II. Phys. text. 37`). Plate-counted at bon-quare-add (2026-12-06).
+    382: 7, # quare-add; the proem's tail + Add. paras 1-4; anchors L 1-3 / R 4-7; blocks L nn.1-5 head / R n.5 tail + nn.6-7; n.5 RUNS OVER THE GUTTER (L ends `II. Com-` | R opens `ment. in Isai.`). Gutter 1165.
+    383: 8, # quare-add; Add. paras 5-9 (head); anchors L 1-3 / R 4-8; blocks L nn.1-3 / R nn.4-8; no gutter runover. Gutter 954.
+    384: 6, # quare-add; Add. para 9 (the Videmus series, ordinal marginalia Primo-Undecimo, Duodecimo), paras 10-11 head; anchors L 1-3 / R 4-6; blocks L nn.1-3 / R nn.4-6; no gutter runover. Gutter 1157.
+    385: 4, # quare-add, THE WORK'S LAST LEAF (para 11 tail, 12, 13, centred Explicit Additamentum. at ~0.45; the register 4 notes; ornamental rule ~0.70); anchors L 1-2 / R 3-4; blocks L nn.1-2 / R nn.3-4; no gutter runover. Gutter 974.
 }
 
 KNOWN_TOTALS_BY_VOL = {

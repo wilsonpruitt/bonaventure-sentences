@@ -20880,6 +20880,14 @@ bon-pvs-c7-8	8	p125-7	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 37
 bon-pvs-c7-8	8	p126-7	anselm	proslogion		cited		c. 24.	24	title	Anselm. Proslog. c. 24.
 bon-pvs-c7-8	8	p127-1	anselm	proslogion		cited		c. 26.	26	anaphor	Anselm., loc. cit. c. 26.
 bon-pvs-c7-8	8	p127-2	anselm	proslogion		cited				anaphor	Anselm., loc. cit. Allegatur Matth. 25, 21. Sicut Breviloquium et Soliloquium, ita et hoc Opusculum S. Doctor iisdem concludit verbis Anselm
+bon-quare-add	8	p381a-1	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 28.) affertur, vide
+bon-quare-add	8	p381a-1	aristotle	physica		cited	2	text. 37. (c. 3.)	2.37.3	title	Aristot. II. Phys. text. 37. (c. 3.)
+bon-quare-add	8	p381a-1	aristotle	metaphysica		cited	5	text. 3. (IV. c. 2.)	5.3.4.2	title	Aristot. … V. Metaph. text. 3. (IV. c. 2.)
+bon-quare-add	8	p381a-1	avicenna	metaphysica		cited		tr. 4. c. 1.	4.1	title	Avicenna Metaph. tr. 4. c. 1.
+bon-quare-add	8	p382-5	jerome	epistolae		cited		130. (alias 8.) n. 9.	130.8.9	title	Hieron. Epist. 130. (alias 8.) n. 9.
+bon-quare-add	8	p382-5	jerome	in-isaiam		cited	2	3, 9	2.3.9	title	Hieron. … II. Comment. in Isai. 3, 9
+bon-quare-add	8	p383-4	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 26. n. 6.	2.26.6	title	Gregor. II. Homil. in Evang. homil. 26. n. 6.
+bon-quare-add	8	p385-1	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 23, ubi c. Cum satis sit absurdum (4.) statuitur, quod archidiaconus sine licentia et mandato episcopi curam animar
 bon-quare	8	p376-5	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 30. de Decimis, primitiis et oblationibus per totum.
 bon-quare	8	p376-6	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 38.). Cfr.
 bon-quare	8	p378-1	bede	in-lucam		cited	2	5, 6	2.5.6	title	Beda II. in Luc. 5, 6
