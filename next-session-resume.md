@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XII–XIV PUSHED + DEPLOYED; NEXT = OPUSC. XV MINI-PILOT SCOUTING (SONNET, 465)
+> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XV SCOUTED; DECISIONS 1–9 AWAIT WILSON
+>
+> Scouting sheet `manual-review/sandaliis-pilot-scouting.md` (commit `81ca567e`). Opusc. XV *Epistola de sandaliis Apostolorum*, pp. 386–390 (+132 confirmed), ONE chunk `bon-sand`, ¶¶ 1–16, 50 notes (8/12/8/13/9), book 36; no attribution label (Prolegomena C. II § 5, p. LXXI: genuine, one codex, Munich Univ. 15); ends p. 390 on the Explicit, Opusc. XVI opens p. 391. Plates p-386…p-390 at 300 dpi on disk (p-391 at 200 dpi). Decisions 1–9 = rulings 468–476 (burn ≈ 0.48M, range 0.36–0.65M, Sonnet; manifest; title; ¶ 1 salutation numbering; no label; sigla; footwear register (no precedent); new rows; Explicit). **NEXT = Wilson answers the decisions; then build `bon-sand` (Sonnet, one agent per step).** No push/deploy owed beyond his separate OKs.
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XII–XIV PUSHED + DEPLOYED; NEXT = OPUSC. XV MINI-PILOT SCOUTING (SONNET, 465)
 >
 > Pushed `d1332dc0` (466); DEPLOYED `dpl_CnYY5h5PWkiQAzx3YqnDcDzCc6sG` (467), verified by served content (rulings 465–467 in `manual-review/vol8-pilot-setup.md`). Progress 85 %. **NEXT = Opusc. XV *Epistola de sandaliis Apostolorum* (pp. 386–390) mini-pilot scouting, Sonnet**; decisions to Wilson before the build. p-386 is on disk.
 
