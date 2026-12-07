@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c10` BUILT (pp. 431–435); NEXT = `bon-exreg-c11-12`
+> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c11-12` BUILT: ALL TEN OPUSC. XVI CHUNKS ARE BUILT; NEXT = the Opusc. XVI WORK-CLOSE GATE (ruling 500)
+>
+> **Built (commit `48908823`, local only, not pushed, not deployed):** `vol8/bon-exreg-c11-12.md` — Cap. XI and Cap. XII (Rule blocks + *Expositio*), the *Conclusio* nn. 1–3 and the *Confirmatio Regulae* (bull paragraph + *Expositio* nn. 1–2), pp. 435–437, ends at *Amen.*; **25 apparatus entries** (p. 435 = nn. 2–10, 9 · 436 = 6 · 437 = 10), zero `[?]`. Runovers ledgered: `p.435 n.9:gutter`, `p.435 n.10:page` (continues unnumbered at the head of p. 436's left footer), `p.436 n.2:gutter`, `p.437 n.8:gutter`. `division: 11`, `chapters: "11-12"`; built title `Capp. 11–12`. No `PENDING` remains in `KNOWN_TOTALS_VOL8` for this work. Second pass done on all three pages; changes: p. 437 n. 9 `Matth. 49, 28` read **19, 28** (heavy-flag 1), p. 437 n. 5 `Exiri` read **Exivi**. Suite: apparatus check vol8 89 chunks / 4,489 entries · census vol8 89 / 89 · `validate-chunk` 1/0 · build-index-json 2,025 chunks / 12,107 backlinks · `build-content` 2,549 / 2,549 · `tsc` clean.
+>
+> **NEXT = the Opusc. XVI work-close gate (ruling 500).** It inherits: (1) **the `VOL8_WORKS` row** (deliberately NOT added by any chunk); (2) **the lemma = Rule-block word-for-word check across all ten chunks**, with the documented exceptions in c3, c4-n1-11, c4-n12-22, c5-6, c7-9, c10 and c11-12; (3) **the p. 432 n. 7 corrigendum**, which c10 kept as printed with a `tr-` note although ruling 496 said "applied"; (4) **the scouting sheet's paragraph/note counts that the plates corrected**; (5) **plate cleanup pp. 391–437, keeping p-438.**
+>
+> ---
+>
+> **(superseded)** # START HERE (2026-12-07) — `bon-exreg-c10` BUILT (pp. 431–435); NEXT = `bon-exreg-c11-12`
 >
 > **Built (commit `98ce5be1`, local only, not pushed, not deployed):** `vol8/bon-exreg-c10.md` — Cap. X (Rule block + nn. 1–11), pp. 431–435, **37 apparatus entries** (p. 431 = nn. 2–6, 5 · 432 = 10 · 433 = 10 · 434 = 11 · 435 = n. 1, 1), zero `[?]`. Runovers ledgered: `p.432 n.3:gutter`, `p.433 n.7:gutter`, `p.433 n.10:page` (continuation heads p. 434's left footer, uncounted). Frontmatter `division: 10`, no `chapters`; built title `Cap. 10`. Corrigenda p. 758 row for 432 n. 7 (`n. 10` vs printed `n. 11`) handled by the `tr-corrigenda-p432` note, digit left as printed. Rule block / lemma identity verified by script (4 inflection/word-order exceptions in Notes). No `CROSSREF_SLIPS` needed (slips stay 58, 0 stale). Second pass done on all five pages; only change: roman (not italic) *The City of God* / *On Heresies* in the English. Gutters 962 / 1148 / 963 / 1147 / 975.
 >
