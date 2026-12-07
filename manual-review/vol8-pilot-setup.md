@@ -837,3 +837,20 @@ Scouting sheet: `manual-review/sandaliis-pilot-scouting.md` § Decisions. Each d
 474. Footwear register: one English word per Latin term (shoe, sandal, sole, rustic boots, boot), never mixed.
 475. New register rows ratified provisionally (until the gate); Opusc. XII and XIV rows binding.
 476. Explicit "Here ends the Letter on the Sandals of the Apostles."; *Vale in Domino* "Farewell in the Lord."
+
+
+## Vol VIII rulings 477–488 — the *De sandaliis* work-close gate (Wilson, 2026-12-07: "approve all")
+
+The docket of `manual-review/vol8-sandaliis-workclose-gate.md` § Docket, items 477–483 and 485, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 484 is approved, its deletion carried out separately. Items 486, 487 and 488 are NOT approved.
+
+477. **D1 fixed:** two `CROSSREF_SLIPS` entries (`bon-sand`: p. 387 n. 1 `pag. 497`, the Bollandists' *Acta Sanctorum* tom. XI; p. 387 n. 4 `ibid.`, the Gloss of n. 3) retire the false edges to `tom11:p497`. Ledger three-step re-run: printed slips 41 → 43 annotated, 0 stale.
+478. **D2 fixed, the Opusc. XII/XIII rule:** the worn-type non-words are transcribed AS PRINTED in `vol8/bon-sand.md` (`anctoritatibus`, `gloriosnm`, `intellectnm` ×2, `inxta`, `nnctio`, `doccre`, `habcbimus`, `Sanctornm`) and recorded in the Notes "(so printed)", the withdrawn "worn *u*, not slips" paragraph replaced. The bounded ≤2× re-read of pp. 386–390 found no further decisive non-word; six pixel-marginal sites (`cuius`, `inbente`, `sicnt`, `nndis`, `snique`, `nt`) are read sound and listed in the Notes as undecidable. English and ledger unchanged.
+479. **D3 + D4 applied (Notes only):** S3 `expo- / sitio.` dropped (plain hyphenation); footwear counts gain the display stack (sandal 18, unshod 3) and a barefoot column (10); *socci* and *sculponeae* in the register; p. 389 third marginal narrowed to `[…]entam.`; Bollandist `pag. 497` and the `ibid.` in the cross-references paragraph; stale gate / registry lines closed.
+480. **`index/authorities.tsv` +35 `bon-sand` rows committed** with `citations.tsv` and the QA report (ruling 282 effect).
+481. **J-45 recorded** (authority misfiles `origen` p387-6, `plato` p389-3), beside J-44 in `vol8-apologia-pauperum-gate.md`. Nothing built.
+482. **Register ratified as built**, with *socci* "slippers" and *sculponeae* kept; binding on Opusc. XVI (c. 2 n. 16 ff.).
+483. **`VOL8_WORKS` row** `sandaliis-apostolorum`, pp. 386–390, `complete: true`, Classis II (Classis II stays incomplete).
+484. **Plate deletion pp. 386–390 (keep p-391): approved**; carried out separately by the coordinator, not by this apply.
+485. **Opusc. XV CLOSED** 2026-12-07.
+486. Opusc. XVI (*Expositio super Regulam FF. Minorum*, pp. 391–437) model / go: **NOT approved, unanswered.**
+487. Push: **NOT approved, unanswered.** 488. Deploy: **NOT approved, unanswered.**

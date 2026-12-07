@@ -196,3 +196,20 @@ None. The defects are listed, not fixed. The ledger trio moved `index/authoritie
 ## SUITE AT THE GATE (2026-12-07)
 
 Apparatus vol8 79 chunks / 3,991 entries · census 79 / 79, 236 runovers, "Rosters agree" · `validate-chunk` 1 / 0 failed · live `[?]` none · polish-style CLEAN (79) · `build-content` 36 books, 2,539 / 2,539 · `tsc` 0 · `build-progress` warns only for the absent row (Tome VIII 385 / 676) · ledger three-step: `authorities.tsv` +35 (restored).
+
+
+## APPLIED STATUS (2026-12-07, after Wilson's "approve all" = items 477-483 and 485 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 477 D1 | APPLIED: two `CROSSREF_SLIPS` entries; ledger re-run: slips 41 -> 43 annotated, 0 stale; `citations.tsv` (2 rows) + QA report moved |
+| 478 D2 | APPLIED: nine worn-type forms as printed (`anctoritatibus`, `gloriosnm`, `intellectnm` x2, `inxta`, `nnctio`, `doccre`, `habcbimus`, `Sanctornm`); Notes "(so printed)" list; bounded re-read of pp. 386-390 at <=2x found no further decisive non-word (six pixel-marginal sites listed as undecidable, read sound); English unchanged |
+| 479 D3 + D4 | APPLIED: S3 dropped; counts (display stack, barefoot 10); *socci* / *sculponeae*; `[...]entam.`; Bollandist + `ibid.` in cross-references; gate / registry lines closed |
+| 480 authorities | APPLIED: `index/authorities.tsv` +35 `bon-sand` rows committed |
+| 481 J-45 | RECORDED in `vol8-apologia-pauperum-gate.md`; nothing built |
+| 482 register | RATIFIED as built, with *socci* / *sculponeae*; binding on Opusc. XVI |
+| 483 VOL8_WORKS | APPLIED: row added, `complete: true` |
+| 484 plates | APPROVED; deletion carried out separately (not in this apply) |
+| 485 close | CLOSED 2026-12-07 |
+| 486 Opusc. XVI model / go | NOT approved, unanswered |
+| 487 push / 488 deploy | NOT approved, unanswered |

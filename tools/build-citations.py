@@ -1626,6 +1626,10 @@ CROSSREF_SLIPS = [
      "cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d11-a1-q2`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)"),
     ("bon-quare", "apparatus:p380-1", "pag. 29",
      "cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d1-p1-a2-q2`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)"),
+    ("bon-sand", "apparatus:p387-1", "pag. 497",
+     "cites the Bollandists' *Acta Sanctorum* tom. XI (an outside work); the scanner read the page as a page of this edition and filed it to `tom11:p497`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XV, bon-sand; J-44 class, item 477)"),
+    ("bon-sand", "apparatus:p387-4", "ibid.",
+     "the *ibid.* means the Gloss of n. 3 (`nota praecedens`), not the Bollandist page; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XV, bon-sand; item 477)"),
 ]
 
 

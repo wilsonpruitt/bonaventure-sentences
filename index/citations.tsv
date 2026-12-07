@@ -52360,8 +52360,8 @@ bon-sand	8	apparatus:p386-6	p386-6	crossref	page	supra pag. 275, nota 1	bon-apol
 bon-sand	8	apparatus:p386-6	p386-6	crossref	page	pag. 306, nota 2	bon-apol-c10		chunk			fn-p306-2
 bon-sand	8	apparatus:p386-7	p386-7	scripture	apparatus-explicit	Luc. 22, 35	Luc 22:35	A	verse			
 bon-sand	8	apparatus:p386-8	p386-8	crossref	page	tom. VII. pag. 244, nota 2	bon-luc-c9-v46-56		chunk			fn-p244-2
-bon-sand	8	apparatus:p387-1	p387-1	crossref	page	pag. 497	tom11:p497		forward			
-bon-sand	8	apparatus:p387-4	p387-4	crossref	anaphor->page	ibid.	tom11:p497		forward	yes	pag. 497	
+bon-sand	8	apparatus:p387-1	p387-1	crossref	page	pag. 497			unresolvable			
+bon-sand	8	apparatus:p387-4	p387-4	crossref	anaphor->page	ibid.			unresolvable	yes	pag. 497	
 bon-sand	8	apparatus:p387-4	p387-4	crossref	page	supra pag. 307	bon-apol-c10		chunk			
 bon-sand	8	apparatus:p387-6	p387-6	crossref	page	supra pag. 306	bon-apol-c10		chunk			
 bon-sand	8	apparatus:p387-6	p387-6	scripture	apparatus-explicit	Matth. 10, 10	Matth 10:10	A	verse			
