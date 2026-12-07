@@ -850,7 +850,7 @@ The docket of `manual-review/vol8-sandaliis-workclose-gate.md` § Docket, items 
 481. **J-45 recorded** (authority misfiles `origen` p387-6, `plato` p389-3), beside J-44 in `vol8-apologia-pauperum-gate.md`. Nothing built.
 482. **Register ratified as built**, with *socci* "slippers" and *sculponeae* kept; binding on Opusc. XVI (c. 2 n. 16 ff.).
 483. **`VOL8_WORKS` row** `sandaliis-apostolorum`, pp. 386–390, `complete: true`, Classis II (Classis II stays incomplete).
-484. **Plate deletion pp. 386–390 (keep p-391): approved**; carried out separately by the coordinator, not by this apply.
+484. **Plate deletion pp. 386–390 (keep p-391): approved**; carried out separately by the coordinator, not by this apply. **DONE 2026-12-07**: p-386…p-390 deleted; p-391 kept.
 485. **Opusc. XV CLOSED** 2026-12-07.
 486. Opusc. XVI (*Expositio super Regulam FF. Minorum*, pp. 391–437) model / go: **NOT approved, unanswered.**
 487. Push: **NOT approved, unanswered.** 488. Deploy: **NOT approved, unanswered.**
