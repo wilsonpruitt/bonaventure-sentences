@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c5-6` BUILT (pp. 419–425); NEXT = `bon-exreg-c7-9`
+> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c7-9` BUILT (pp. 425–431); NEXT = `bon-exreg-c10`
+>
+> **Built (commit `084c9ba0`, local only, not pushed, not deployed):** `vol8/bon-exreg-c7-9.md` — Cap. VII (Rule block + nn. 1–4), Caput VIII (Rule block + nn. 1–5; the scouting's "1–4" was wrong) and Cap. IX (Rule block + nn. 1–13), pp. 425–431, **55 apparatus entries** (p. 425 = n. 11, 1 · 426 = 11 · 427 = 7 · 428 = 12 · 429 = 14 · 430 = 9 · 431 = n. 1, 1), zero `[?]`. Runovers ledgered: `p.427 n.6:gutter`, `p.428 n.8:gutter`, `p.429 n.14:page` (the continuation heads p. 430's left footer, uncounted). Frontmatter `division: 7` + `chapters: "7-9"`; built title reads `Capp. 7–9`. Four `CROSSREF_SLIPS` rows added (slips 58, 0 stale). Worn type: sound readings kept and the doubtful sites LISTED in Notes (no non-words), as the 300 dpi zooms are not decisive. Second pass done on all seven pages; changes: Cap. VIII block `majorem` (j), the `te` roman in the Lk 9:49 quotation (p. 428). Suite green: apparatus vol8 87 chunks / 4427 entries, census rosters agree, validate-chunk 1/1, tsc 0.
+>
+> **NEXT CHUNK: `bon-exreg-c10` — Cap. X, from p. 431 LEFT column at the centred `(CAPITULUM X.)` (≈ 0.20 down; verify the END on the plate).** **HAND-OFF: p. 431 n. 1 (*profitentur*) is c7-9's; nn. 2–6 (anchors *austri*, *Et moneant*, *quarto*, *Mt 23*, *disciplinae*) are THIS next chunk's** — set `KNOWN_TOTALS_VOL8` `431: 6` to be filled (comment currently marks 2–6 PENDING). Gutter p. 431 = 962; profile pp. 432+ afresh. Corrigenda p. 758 has a row at p. 432. **`c11-12` MUST carry `chapters: "11-12"`** (and `division: 11`); same for any later grouped chunk.
+>
+> ---
+>
+> **(superseded)** # START HERE (2026-12-07) — `bon-exreg-c5-6` BUILT (pp. 419–425); NEXT = `bon-exreg-c7-9`
 >
 > ▶ (Paused by Wilson after `bon-exreg-c5-6`; resumed 2026-12-07, "keep going".) Coordinator fix after the build: `chapters: "5-6"` added to `bon-exreg-c5-6` frontmatter (title had rendered "Cap. 5"; now "Capp. 5–6", the branch ruling 491 / c1 built). **Every later grouped chunk (`c7-9`, `c11-12`) MUST carry `chapters: "a-b"`.** Burn so far (harness): 7 chunks ≈ 1.67M + scouting 0.32M; projection ≈ 3.9M all-in (approved 3.3–5.0M, ruling 489). Gate items to inherit: lemma ≠ block exceptions documented per chunk (c3, c4-n1-11, c4-n12-22, c5-6).
 >
