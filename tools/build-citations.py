@@ -1645,6 +1645,12 @@ CROSSREF_SLIPS = [
      "the `ibid.` (*ibid. in praecedentibus capp. agitur etiam de aliis partibus officii*) refers back to Almarius of Metz, *de Ecclesiasticis Officiis* (an outside work, named earlier in the same note), not to Bonaventure's *Comment. in Luc.* of p. 407 n. 9; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c3)"),
     ("bon-exreg-c4-n1-11", "apparatus:p413-12", "pag. 78",
      "`pag. 78ª` is the page of the pseudo-Abdias *Historia certaminis Apostolorum* (libr. VI, an outside work) cited in the note, but the scanner read it as a page of this edition and filed it to `bon-lv-m2`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n1-11)"),
+    ("bon-exreg-c5-6", "apparatus:p421-4", "pag. 687",
+     "`pag. 687-689` is the page range in the Basel 1529 edition of Seneca's works (an outside work, named in the same note); the scanner read it as a page of this edition and filed it to `tom8:p687`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XVI, bon-exreg-c5-6)"),
+    ("bon-exreg-c5-6", "apparatus:p421-7", "ibid.",
+     "the `ibid.` of `Cfr. ibid. lex In tantum (6.)` means the Digest, Libr. I tit. 8 named at the head of the same note, not Apologia pauperum p. 322 note 8; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c5-6)"),
+    ("bon-exreg-c5-6", "apparatus:p422-6", "ibid.",
+     "the `ibid.` of `Ibid. leg. In tantum...` means the Digest, Libr. I tit. 8 named at the head of the same note, not Epist. 130 (p. 295 note 14); wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c5-6)"),
 ]
 
 
