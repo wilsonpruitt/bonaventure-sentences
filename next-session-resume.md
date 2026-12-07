@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII CLOSED; 429–437 APPLIED; NEXT = OPUSC. XIV MINI-PILOT SCOUTING (MODEL NOT YET NAMED, 438)
+> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV SCOUTED; DECISIONS 1–11 AWAIT WILSON
+>
+> **Done:** `manual-review/quare-fratres-pilot-scouting.md` (scouting only; no chunk, registry, tool or plate changed or deleted; pp. 376–386 extracted and left in place). **Work = pp. 375–385** (offset +132 verified by folios 376–385; p. 386 = Opusc. XV's display leaf). **Body** pp. 375–381, ¶¶ 1–20, to the bare `Explicit.` mid-p. 381 (genuine part = cod. A's: Prolegomena C. II § 4, p. LXXI, *certo genuinum* … *Hoc tamen non de toto opusculo … intelligendum est*); **Additamentum** pp. 381–385 (unnumbered proem + ¶¶ 1–13, `Explicit Additamentum.` p. 385), *manifeste spurium* (p. 381 n. 9) / *supposititia* (Prolegomena), another hand, Germany. 95 apparatus notes (body 69, Additamentum 26, with a second register `p381a` on the shared leaf p. 381). No p. 758 corrigendum.
+>
+> **Proposed:** two chunks `bon-quare` + `bon-quare-add`, slug `quare-fratres-minores`, book 35; Additamentum label `spurium` (ruling 14's twin), NOT `interpolatio` (the choice between precedents is Decision 5); ≈ 0.90M tokens (0.70–1.16M), Sonnet.
+>
+> **NEXT:** Wilson answers Decisions 1–11 (the sheet's last section); then build `bon-quare`, `bon-quare-add`, gate, apply. Not pushed, not deployed (412 / 439 push and 413 / 440 deploy unanswered; deploy held until XIV closes). Plates pp. 337–374 still await Wilson's `rm` (436), and now pp. 376–385 join that cleanup.
+
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIII CLOSED; 429–437 APPLIED; NEXT = OPUSC. XIV MINI-PILOT SCOUTING (MODEL NOT YET NAMED, 438)
 >
 > Wilson answered "approve all": 429–437 applied as starred (table at the foot of `manual-review/vol8-determinationes-quaestionum-workclose-gate.md`; rulings in `manual-review/vol8-pilot-setup.md`, "rulings 429–438"). D1 p. 350 marker, D2 `quaestioFirst` sort tie-break, D3 `VOL8_WORKS` row `complete: true`; *cod.* Notes sentence corrected in `p2-q4-9` / `p2-q10-16`; J-42/J-17 additions recorded. Ledger re-run unchanged. Suite green.
 >
