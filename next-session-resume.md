@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — ALL OF OPUSC. XIV IS BUILT; NEXT = THE OPUSC. XIV WORK-CLOSE GATE
+> # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV WORK-CLOSE GATE RUN; DOCKET 453–467 AWAITS WILSON
+>
+> **Gate record:** `manual-review/vol8-quare-fratres-workclose-gate.md` (read-only; nothing applied; ledger three-step re-run changed nothing in git). Suite green (apparatus 78 chunks / 3,941, census 78/78, validate-chunk, build-content 2,538, tsc 0). **`addresses.mjs` (b3df5eb6): no other chunk's address changes** (34 books, 2,536 chunks identical; old code only threw on `bon-quare-add`). **Defects:** D1 four false Sbaralea cross-ref edges (453, 4 `CROSSREF_SLIPS`); D2 `bon-quare-add` lacks `paragraphs: "1-13"` (454); stale Notes statements (457); `VOL8_WORKS` row absent (460). **Shelfmark settled as printed: 550** on both plates (p. LXXI and Tabulae p. CXX; text layer 530 is OCR) (455); edition names explained by the Tabulae (ed. 1 = Venice 1504, ed. 2 = Rome 1773; Strassburg 1495 only in § 4), wording proposed (456). Plates: delete pp. 337–385 (49 files), keep p-386 (463). Push (466) and deploy (467) are Wilson's own OK, unstarred. **NEXT: Wilson answers 453–467 ("approve all" = every star), then apply, close XIV, then Opusc. XV (p. 386) needs its model + go (465).**
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — ALL OF OPUSC. XIV IS BUILT; NEXT = THE OPUSC. XIV WORK-CLOSE GATE
 >
 > **Done:** `vol8/bon-quare.md` (body, pp. 375–381, 69 entries) and `vol8/bon-quare-add.md` (Additamentum, pp. 381–385, 26 entries: p381a 1, p382 7, p383 8, p384 6, p385 4; runovers `p.381a n.1:gutter`, `p.382 n.5:gutter`). Full second pass and djvu letter-stream diff done on every page. Suite green (apparatus vol8 78 chunks / 3941 entries, census 78/78, validate-chunk, ledger three-step, build-content 2538/2538, tsc 0). Not pushed, not deployed.
 >
