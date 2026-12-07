@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c1` BUILT (pp. 391–396); NEXT = `bon-exreg-c2-n1-12`
+> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c2-n1-12` BUILT (pp. 397–401); NEXT = `bon-exreg-c2-n13-26`
+>
+> **Built (commit `a0a4cadc`):** `vol8/bon-exreg-c2-n1-12.md` — Cap. II heading, Rule block, nn. 1–12; 47 apparatus entries (6/13/11/11/6), zero `[?]`. Full manual second pass done on all five pages (changed `aptus`→`aplus` in the Rule block's Gospel quotation and `chlamyde`→`chlumyde` at n. 6, both decisive worn-type non-words kept as printed). Registry done: `KNOWN_TOTALS_VOL8` 397–401 (401 = 9 with nn. 7–9 PENDING), runover ledger `p.397 n.3:gutter, p.398 n.4:gutter, p.401 n.5:gutter`, `divisions` 2 = "Caput II".
+>
+> **NEXT CHUNK: `bon-exreg-c2-n13-26` — pp. 401–406: Cap. II nn. 13–26 (through the end of Cap. II; verify the END on the plate by the next `(CAPITULUM III.)` heading, likely a shared leaf).** n. 13 (*Et nullo modo.*) begins MID-LEFT-COLUMN of p. 401, directly beneath the last line of n. 12 (*…ista ad cautelam ex voto perenniter sunt habenda.*). **HAND-OFF: p. 401's footer nn. 7–9 are THIS chunk's** (n. 7 anchors on *aspicere*⁷ in n. 13; all three print in the RIGHT footer block after the tail of n. 5 and n. 6; re-derive each by body anchor, and re-read their digits on the plate). Update `KNOWN_TOTALS_VOL8[401]` is already 9; do not restart p. 401's numbering at 1. The p. 401 gutter is **953**. Two marginalia beside n. 13 (`[…]ndum.`, `[…]liciter potest.`) are this chunk's Notes. Rule-block English for the tail of Cap. II (from *Et nullo modo licebit* to the end) is fixed in `bon-exreg-c2-n1-12`'s Notes; copy it, and write a lemma as a substring of it. Same recipe, same mandatory second pass, same suite with denominators, two commits.
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c1` BUILT (pp. 391–396); NEXT = `bon-exreg-c2-n1-12`
 >
 > **Full manual second pass DONE (2026-12-07, after the tesseract/djvu screens):** every body column and footer block of pp. 391–396 re-read word by word against fresh crops, with zooms. It changed two things the screens missed: `iudicabunt` → `indicabunt` (p. 392 n. 3, printed with a clear n; English → "shall indicate to thee") and `Respicit` → `Respicitur` (p. 394 n. 6). Nothing else differed.
 >
