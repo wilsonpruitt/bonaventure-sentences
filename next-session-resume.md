@@ -4,6 +4,8 @@
 >
 > Wilson answered "approve all": 453–462 and 464 applied as starred (commit `cf0ff184`; table at the foot of `manual-review/vol8-quare-fratres-workclose-gate.md`; rulings in `manual-review/vol8-pilot-setup.md`, "rulings 453–467"). Four `CROSSREF_SLIPS` entries (ledger re-run: slips 37 → 41, 0 stale), `paragraphs: "1-13"` on `bon-quare-add`, shelfmark 550 as printed, edition-name reading flagged, Notes tidied, `VOL8_WORKS` row `complete: true`, J-44 recorded. Suite green (apparatus vol8 78 chunks / 3,941, census 78/78, validate-chunk, build-content 2,538, tsc 0).
 >
+> ✅ **Plates pp. 337–385 DELETED** (463, also discharging 436); p-386 kept for Opusc. XV.
+>
 > **463 (plates pp. 337–385, keep p-386) approved; deletion carried out separately by the coordinator.** **465** (Opusc. XV, *Epistola de sandaliis Apostolorum*, p. 386 on): needs Wilson to name the model and say go. **466 (push) and 467 (joint deploy XII + XIII + XIV, one deploy per OK)** are NOT approved: awaiting Wilson.
 
 > (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — OPUSC. XIV WORK-CLOSE GATE RUN; DOCKET 453–467 AWAITS WILSON

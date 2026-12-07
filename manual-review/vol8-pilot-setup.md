@@ -812,7 +812,7 @@ The docket of `manual-review/vol8-quare-fratres-workclose-gate.md` § Docket, it
 460. **`VOL8_WORKS` row** `quare-fratres-minores`, pp. 375–385, `complete: true`, Classis II (Classis II stays incomplete).
 461. **`addresses.mjs` (`b3df5eb6`) ratified:** `/quare-fratres-minores/text` and `/add` permanent at the first deploy.
 462. **J-44 recorded** (outside-work page cites), beside J-43 in `vol8-apologia-pauperum-gate.md`; J-27's inbound list gains p. 376 n. 3. Nothing built.
-463. **Plate deletion pp. 337–385 (keep p-386): approved**; carried out separately by the coordinator, not by this apply.
+463. **Plate deletion pp. 337–385 (keep p-386): approved**; carried out separately by the coordinator, not by this apply. **DONE 2026-12-06**: 49 plates p-337…p-385 deleted (also discharges 436); p-386 kept.
 464. **Opusc. XIV CLOSED** 2026-12-06.
 465. Next work / model for Opusc. XV: **NOT approved, unanswered** (model not yet named).
 466. Push: **NOT approved, unanswered.** 467. Deploy (Opusc. XII + XIII + XIV jointly, ruling 440): **NOT approved, unanswered.**
