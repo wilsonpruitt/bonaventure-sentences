@@ -823,3 +823,17 @@ The docket of `manual-review/vol8-quare-fratres-workclose-gate.md` § Docket, it
 465. **Opusc. XV (*Epistola de sandaliis Apostolorum*, pp. 386–390): Sonnet, go** — mini-pilot scouting first; its decisions come to Wilson before the build.
 466. **Pushed** `60191f39..d1332dc0` to `origin/master` (also discharges 412 / 439).
 467. **DEPLOYED** 2026-12-07 `dpl_CnYY5h5PWkiQAzx3YqnDcDzCc6sG` (prebuilt; Opusc. XII + XIII + XIV live; also discharges 413 / 440). Verified by served content: `/quare-fratres-minores/text` ("Here it ends."), `/quare-fratres-minores/add` (JSON-LD "judged spurious"), `/determinationes-quaestionum/p2-q17-22` ("less certain (minus certum)"), `/tome/8` lists the *Epistola de tribus quaestionibus*, `/progress` 85 % (6,018 of 7,078 pp.; build log 2538/2539 carry printed_pages).
+
+## Vol VIII rulings 468–476 — Opusc. XV *Epistola de sandaliis Apostolorum* mini-pilot (Wilson, 2026-12-07: "Yes on all")
+
+Scouting sheet: `manual-review/sandaliis-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 467 + decision number; full text in the sheet).
+
+468. **Burn approved:** build `bon-sand` (≈ 0.48M, range 0.36–0.65M), one Sonnet agent per step, sequential; the go covers the chunk, its full second pass, and running the work-close gate straight after (the stop comes at the gate's docket). Stop and ask if the projection passes ≈ 0.75M. Push and deploy NOT covered.
+469. Manifest: one chunk `bon-sand`, pp. 386–390, ¶¶ 1–16, slug `sandaliis-apostolorum`, book 36.
+470. Title "Letter on the Sandals of the Apostles"; the *sive de eo quod Christus … incesserunt discalceati* line rendered in the display stack; genre "Letter".
+471. Salutation stays numbered ¶ 1; the *Quoniam* paragraph unnumbered beneath it, as printed.
+472. No attribution label; the editors' hedge (Prolegomena C. II § 5) quoted in Notes.
+473. Sigla `A`, `ed. 1`, `ed. 2` as printed; Notes line on the numbering's difference from Opusc. XIV.
+474. Footwear register: one English word per Latin term (shoe, sandal, sole, rustic boots, boot), never mixed.
+475. New register rows ratified provisionally (until the gate); Opusc. XII and XIV rows binding.
+476. Explicit "Here ends the Letter on the Sandals of the Apostles."; *Vale in Domino* "Farewell in the Lord."
