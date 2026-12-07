@@ -854,3 +854,5 @@ The docket of `manual-review/vol8-sandaliis-workclose-gate.md` § Docket, items 
 485. **Opusc. XV CLOSED** 2026-12-07.
 486. Opusc. XVI (*Expositio super Regulam FF. Minorum*, pp. 391–437) model / go: **NOT approved, unanswered.**
 487. Push: **NOT approved, unanswered.** 488. Deploy: **NOT approved, unanswered.**
+
+488 (answered, Wilson 2026-12-07: "I would like to save deploys for the end of the volume"). **No further Vol VIII deploys until the volume closes** (Opusc. XVI–XXIV + Appendix I–VII); Opusc. XV and everything after it deploy together at the Vol VIII close, with its own OK. 486 (Opusc. XVI scouting) and 487 (push) still unanswered.
