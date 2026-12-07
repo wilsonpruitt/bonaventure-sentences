@@ -3,6 +3,7 @@ id: "bon-exreg-c5-6"
 volume: 8
 work: "expositio-regulae"
 division: 5
+chapters: "5-6"
 type: capitulum
 paragraphs: "V.1-4, VI.1-26"
 title_la: "Expositio super Regulam Fratrum Minorum, Capitula V et VI"
