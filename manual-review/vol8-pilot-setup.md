@@ -773,3 +773,9 @@ The docket of `manual-review/vol8-determinationes-quaestionum-workclose-gate.md`
 436. **Plates pp. 337–374 to be deleted** (p-375 kept). Approved; the deletion was blocked by the session's permission guard, so it is left for Wilson to run by hand: `rm ~/bonaventure-sentences/raw/vision/vol8/p-3{37..74}.png`.
 437. **Opusc. XIII CLOSED** 2026-12-06. Ledger three-step re-run: citations, authorities, index JSON unchanged in git (37 slips annotated, 0 stale). Suite green: apparatus vol8 76 chunks / 3,846 entries, census 76 / 76, validate-chunk, build-progress, build-content 2,536, tsc.
 
+
+## Vol VIII rulings 438–440 answered (Wilson, 2026-12-06: "Let's hold deploy until 14 and same with image deletions. Sonnet go to build")
+
+438. **Opusc. XIV (*Quare Fratres Minores praedicent*, pp. 375–385): Sonnet, go.** One Sonnet agent for the mini-pilot scouting, then one Sonnet agent per chunk, in order. The scouting sheet's decisions still come to Wilson before the first chunk is built (a new work needs its mini-pilot ruled).
+436 (amended). **Plate deletion held:** pp. 337–374 stay on disk until Opusc. XIV closes, then they go with XIV's plates in one cleanup.
+440. **Deploy held until Opusc. XIV closes:** Opusc. XII, XIII and XIV then deploy together, with their own OK. 439 (push) not answered → still NOT approved; nor are 412 / 413.
