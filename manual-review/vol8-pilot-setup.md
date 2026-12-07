@@ -857,3 +857,4 @@ The docket of `manual-review/vol8-sandaliis-workclose-gate.md` § Docket, items 
 
 488 (answered, Wilson 2026-12-07: "I would like to save deploys for the end of the volume"). **No further Vol VIII deploys until the volume closes** (Opusc. XVI–XXIV + Appendix I–VII); Opusc. XV and everything after it deploy together at the Vol VIII close, with its own OK. 486 (Opusc. XVI scouting) and 487 (push) still unanswered.
 486 (answered, Wilson 2026-12-07: "sonnet go"). **Opusc. XVI *Expositio super Regulam* (pp. 391–437) mini-pilot scouting on Sonnet: go.** Scouting only; its decisions and build burn come to Wilson before any chunk. 487 (push) still unanswered.
+487 (answered, Wilson 2026-12-07: "push"). **Pushed** `d1332dc0..6ed1c8fb` to `origin/master`. No deploy (488).
