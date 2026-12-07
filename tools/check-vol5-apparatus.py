@@ -7602,6 +7602,14 @@ KNOWN_TOTALS_VOL8 = {
     372: 7, # det-p2-q17-22; Q. XXI tail, Q. XXII head; anchors L 1-4 / R 5-7; blocks L nn.1-4 / R nn.5-7; no gutter runover.
     373: 9, # det-p2-q17-22; Q. XXII (the eight reasons); anchors L 1-4 / R 5-9; blocks L nn.1-4 / R nn.5-9; no gutter runover.
     374: 2, # det-p2-q17-22, THE WORK'S LAST LEAF (four body lines, centred Expliciunt, two notes; p.375 opens Opusc. XIV): anchors R 1-2 (addere, legens); blocks L n.1 + n.2 head / R n.2 tail; n.2 RUNS OVER THE GUTTER.
+    # Opusc. XIV, Quare Fratres Minores praedicent et confessiones audiant (bon-quare, bon-quare-add; rulings 441-451). Plate-counted at bon-quare (2026-12-06).
+    375: 8, # quare; OPUSCULUM XIV display leaf (n.1 on the last display word AUDIANT, cod. B / ed. 1's incipit); blocks L nn.1-4 head / R n.4 tail + nn.5-8; n.4 RUNS OVER THE GUTTER.
+    376: 13, # quare; blocks L 1-6 / R 7-13; no gutter runover.
+    377: 8, # quare; blocks L 1-5 / R 6-8; no gutter runover.
+    378: 11, # quare; blocks L 1-3 / R 4-11; no gutter runover.
+    379: 10, # quare; blocks L 1-6 / R 7-10; no gutter runover.
+    380: 10, # quare; blocks L 1-5 / R 6-10 (n.5 prints in the left block, anchors in the right column: block vs anchor); no gutter runover.
+    381: 9, # quare / quare-add SHARED leaf (the bare Explicit. at ~0.54, then ADDITAMENTUM. full measure at ~0.58): the MAIN register nn.1-9 is ALL bon-quare's by body anchor (nn.1-4 ¶ 19, nn.5-9 ¶ 20); n.9 (the editors' four reasons) RUNS OVER THE GUTTER into the right block, where its continuation is set in larger type. The second register `Notae ad additamentum` ("381a", n.1 anchored on *effectus*) is bon-quare-add's: PENDING until bon-quare-add lands, to be entered as "381a": 1.
 }
 
 KNOWN_TOTALS_BY_VOL = {

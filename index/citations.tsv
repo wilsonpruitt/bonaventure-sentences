@@ -52234,6 +52234,54 @@ bon-pvs-c7-8	8	apparatus:p127-1	p127-1	crossref	relative-bare	loc. cit.			unreso
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	crossref	relative-bare	loc. cit.			unresolvable			
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	scripture	apparatus-explicit	Matth. 25, 21	Matth 25:21	A	verse			
 bon-pvs-c7-8	8	apparatus:p127-2	p127-2	crossref	page	supra pag. 66, nota 9	bon-sol-c4-n20-27		chunk			fn-p66-9
+bon-quare	8	latin_body	p375-3	scripture	body-ordinal	Ioannis vigesimo primo	Ioan 21:17	B	verse			
+bon-quare	8	latin_body	p375-5	scripture	anaphor->body-ordinal	ibid	Ioan 21:17	B	verse	yes	Ioannis vigesimo primo	
+bon-quare	8	latin_body	p377-6	scripture	body-ordinal	Ezechielis trigesimo quarto	Ezech 34:10	B	verse			
+bon-quare	8	latin_body	p378-9	scripture	body-ordinal	Lucae decimo	Luc 10:2	B	verse			
+bon-quare	8	latin_body		scripture	body-ordinal	ad Romanos quinto	Rom 5	C	chapter			
+bon-quare	8	latin_body	p380-2	scripture	body-ordinal	Deuteronomii vigesimo quarto	Deut 24:19	B	verse			
+bon-quare	8	latin_body	p380-4	scripture	body-ordinal	Matthaei quarto	Matth 4:17	B	verse			
+bon-quare	8	latin_body		scripture	body-ordinal	Ioannis primo	1Ioan 1	C	chapter			
+bon-quare	8	latin_body	p381-8	scripture	body-ordinal	ad Corinthios decimo	2Cor 10:8	B	verse			
+bon-quare	8	apparatus:p375-7	p375-7	scripture	apparatus-explicit	Exod. 18, 25	Exod 18:25	A	verse			
+bon-quare	8	apparatus:p376-2	p376-2	scripture	apparatus-explicit	Hebr. 5, 1	Hebr 5:1	A	verse			
+bon-quare	8	apparatus:p376-3	p376-3	scripture	apparatus-explicit	Tit. 2, 7	Tit 2:7	A	verse			
+bon-quare	8	apparatus:p376-3	p376-3	scripture	apparatus-explicit	I. Tim. 4, 12	1Tim 4:12	A	verse			
+bon-quare	8	apparatus:p376-6	p376-6	authority	authority:Bonav.	IV. Sent. d. 17. p. III. a. 1. q. 2.			excluded			
+bon-quare	8	apparatus:p376-7	p376-7	scripture	apparatus-explicit	Prov. 27, 23	Prov 27:23	A	verse			
+bon-quare	8	apparatus:p376-10	p376-10	authority	authority:Bonav.	IV. Sent. d. 17. p. III. q. 2.			excluded			
+bon-quare	8	apparatus:p377-2	p377-2	scripture	apparatus-explicit	I. Cor. 3, 9	1Cor 3:9	A	verse			
+bon-quare	8	apparatus:p377-3	p377-3	scripture	apparatus-explicit	II. Tim. 3, 1	2Tim 3:1	A	verse			
+bon-quare	8	apparatus:p377-3	p377-3	scripture	anaphor->apparatus-explicit	ibid.	2Tim 3:1	A	verse	yes	II. Tim. 3, 1	
+bon-quare	8	apparatus:p377-3	p377-3	crossref	page	supra pag. 338	bon-det-p1-q1-6		chunk			
+bon-quare	8	apparatus:p377-7	p377-7	crossref	page	pag. 58	bon-sent-I-d2-a1-q4		chunk			
+bon-quare	8	apparatus:p377-7	p377-7	crossref	page	infra pag. 380, nota 1	bon-quare		chunk			fn-p380-1
+bon-quare	8	apparatus:p377-8	p377-8	crossref	page	supra pag. 339, nota 4	bon-det-p1-q1-6		chunk			fn-p339-4
+bon-quare	8	apparatus:p378-2	p378-2	scripture	apparatus-explicit	Ioan. 21, 6	Ioan 21:6	A	verse			
+bon-quare	8	apparatus:p378-2	p378-2	crossref	page	supra pag. 339	bon-det-p1-q1-6		chunk			
+bon-quare	8	apparatus:p378-3	p378-3	crossref	lucam	Comment. in Luc. 9, 28.	bon-luc-c9-v28-31		chunk			
+bon-quare	8	apparatus:p378-3	p378-3	scripture	apparatus-explicit	Gen. 32, 24	Gen 32:24	A	verse			
+bon-quare	8	apparatus:p378-5	p378-5	scripture	apparatus-explicit	Matth. 18, 16	Matth 18:16	A	verse			
+bon-quare	8	apparatus:p378-5	p378-5	scripture	apparatus-explicit	Deut. 19, 15	Deut 19:15	A	verse			
+bon-quare	8	apparatus:p378-9	p378-9	scripture	apparatus-explicit	Rom. 5, 20	Rom 5:20	A	verse			
+bon-quare	8	apparatus:p379-1	p379-1	scripture	apparatus-explicit	Matth. 8, 24	Matth 8:24	A	verse			
+bon-quare	8	apparatus:p379-4	p379-4	authority	authority:Bonav.	IV. Sent. d. 17. p. III. a. 1. q. 2.			excluded			
+bon-quare	8	apparatus:p379-6	p379-6	scripture	apparatus-explicit	Matth. 15, 14	Matth 15:14	A	verse			
+bon-quare	8	apparatus:p379-6	p379-6	scripture	apparatus-explicit	Luc. 6, 39	Luc 6:39	A	verse			
+bon-quare	8	apparatus:p379-10	p379-10	crossref	page	supra pag. 358, nota 2	bon-det-p2-q1-3		chunk			fn-p358-2
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 377, nota 7	bon-quare		chunk			fn-p377-7
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 2	bon-sent-I-proem		chunk			
+bon-quare	8	apparatus:p380-1	p380-1	crossref	relative-bare	loc. cit.			unresolvable			
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 214	bon-sent-I-d11-a1-q2		chunk			
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 29	bon-sent-II-d1-p1-a2-q2		chunk			
+bon-quare	8	apparatus:p380-4	p380-4	scripture	apparatus-explicit	I. Ioan. 1, 9	1Ioan 1:9	A	verse			
+bon-quare	8	apparatus:p380-5	p380-5	authority	authority:Bonav.	IV. Sent. d. 17. p. III. a. 1. q. 2.			excluded			
+bon-quare	8	apparatus:p380-7	p380-7	crossref	page	supra pag. 332, nota 13	bon-trib		chunk			fn-p332-13
+bon-quare	8	apparatus:p380-7	p380-7	crossref	page	supra pag. 318	bon-apol-c12-a		chunk			
+bon-quare	8	apparatus:p381-7	p381-7	scripture	apparatus-explicit	I. Cor. 8, 11	1Cor 8:11	A	verse			
+bon-quare	8	apparatus:p381-9	p381-9	crossref	page	tom. IV. pag. 453, nota 3	bon-sent-IV-d17-p3-a1-q2		chunk			
+bon-quare	8	apparatus:p381-9	p381-9	crossref	page	pag. 456, nota 5	bon-sent-IV-d17-p3-a1-q3		chunk			
+bon-quare	8	apparatus:p381-9	p381-9	crossref	page	pag. 821, nota 9	bon-sent-IV-d38-a2-q2		chunk			fn-p821-9
 bon-regim	8	apparatus:p128-2	p128-2	crossref	work	Breviloq. p. I. c. 2	bon-brev-p1-c2		chunk			
 bon-regim	8	apparatus:p128-5	p128-5	scripture	apparatus-explicit	Ps. 96, 8	Ps 96:8	A	verse			
 bon-regim	8	apparatus:p128-7	p128-7	scripture	apparatus-explicit	Eccli. 11, 17	Eccli 11:17	A	verse			

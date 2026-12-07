@@ -20880,6 +20880,13 @@ bon-pvs-c7-8	8	p125-7	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 37
 bon-pvs-c7-8	8	p126-7	anselm	proslogion		cited		c. 24.	24	title	Anselm. Proslog. c. 24.
 bon-pvs-c7-8	8	p127-1	anselm	proslogion		cited		c. 26.	26	anaphor	Anselm., loc. cit. c. 26.
 bon-pvs-c7-8	8	p127-2	anselm	proslogion		cited				anaphor	Anselm., loc. cit. Allegatur Matth. 25, 21. Sicut Breviloquium et Soliloquium, ita et hoc Opusculum S. Doctor iisdem concludit verbis Anselm
+bon-quare	8	p376-5	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 30. de Decimis, primitiis et oblationibus per totum.
+bon-quare	8	p376-6	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 38.). Cfr.
+bon-quare	8	p378-1	bede	in-lucam		cited	2	5, 6	2.5.6	title	Beda II. in Luc. 5, 6
+bon-quare	8	p378-1	ambrose	in-lucam		cited	4	5, 6. seq. n. 77.	4.5.6.77	title	Ambros. IV. in Luc. 5, 6. seq. n. 77.
+bon-quare	8	p379-9	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 38.): Si quis autem alieno sacerdoti voluerit iusta de causa sua confiteri peccata, licentiam prius postulet et obt
+bon-quare	8	p379-10	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 38.): Quia pro non dato habetur quod ab illo datur, qui non potest de iure donare. De praenotatis cfr. supra pag. 3
+bon-quare	8	p381-9	thomas-aquinas	summa-theologiae		cited				title	S. Thomae … S.
 bon-sol-c1-n1-9	8	p29-8	ambrose	sermones		cited		4.	4	body-join+note-title	Ambrosium … Serm. 4. in Ps. 118, 27. n. 12: « Ordinis ignorantia conturbat negotiorum naturam formamque meritorum »; ibid.
 bon-sol-c1-n1-9	8	p29-8	ambrose	in-psalmos		cited		118, 27. n. 12	118.27.12	body-join+continued	… in Ps. 118, 27. n. 12
 bon-sol-c1-n1-9	8	p30-1	bernard	meditationes-piissimae	true	cited		c. 1. n. 1	1.1	inter-opera	Meditationibus piissimis de cognitione humanae conditionis (inter opera Bernardi), c. 1. n. 1, ubi pr

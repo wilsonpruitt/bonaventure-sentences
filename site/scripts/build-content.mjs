@@ -330,6 +330,7 @@ const WORK_FACTS = {
   "apologia-pauperum": { titleEn: "Apology for the Poor against the Calumniator", genre: "Apologetic treatise", unit: ["chapter", "chapters"] }, // Vol VIII rulings 357-361 (title proposed at bon-apol-prol: not frozen by a ruling)
   "tribus-quaestionibus": { titleEn: "Letter on Three Questions to an Unnamed Master", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 389-390 (one chunk, the regimine-animae unit)
   "determinationes-quaestionum": { titleEn: "Determinations of Questions concerning the Rule of the Friars Minor", genre: "Questions", unit: ["question", "questions"] }, // Vol VIII rulings 414-417 (eight chunks of whole quaestiones; the citation unit is `p. I. q. N` / `p. II. q. N`)
+  "quare-fratres-minores": { titleEn: "Why the Friars Minor Preach and Hear Confessions", genre: "Treatise", unit: ["text", "texts"] }, // Vol VIII rulings 442-443 (the body and its Additamentum, two chunks)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2309,6 +2310,34 @@ const WORKS = {
       // Quaest. I-XXII to p. 374. Added with its first chunk (bon-det-p2-q1-3).
       // (Title entered when that chunk lands, after verifying it in place.)
       2: "Pars II",
+    },
+  },
+
+  // TOME VIII, Opusculum XIV (Vol VIII rulings 441-451 of
+  // manual-review/vol8-pilot-setup.md; evidence in
+  // manual-review/quare-fratres-pilot-scouting.md). Pp. 375-385: the body
+  // (division 1, `bon-quare`, pp. 375-381, paras 1-20, to the bare
+  // `Explicit.` mid-p. 381; the genuine part, cod. A's, Prolegomena C. II
+  // § 4) and the Additamentum (division 2, `bon-quare-add`, pp. 381-385, the
+  // editors' *manifeste spurium*; added with its chunk). Slug, English title
+  // and book id 35 per ruling 443; the body carries no attribution label
+  // (ruling 444). Initial `Q` for ¶ 1's *Quia plerique*. Fourth work of
+  // Classis II (after Opusc. XIII).
+  "quare-fratres-minores": {
+    book: 35,
+    tome: 8,
+    title: "Quare Fratres Minores praedicent et confessiones audiant",
+    initial: "Q",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Treatise and Additamentum",
+    countLabel: "the treatise and an additamentum",
+    divisions: {
+      // The body, read in place at bon-quare: the `OPUSCULUM XIV.` / `QUARE
+      // FRATRES MINORES PRAEDICENT` / `ET CONFESSIONES AUDIANT` display stack
+      // with the anchor on the last word (p. 375 n. 1), no prologue and no
+      // headings, paras 1-20 (¶ 19's seventeen cases run in) to *Amen* and
+      // the centred `Explicit.` at ~0.54 of p. 381.
+      1: "Quare Fratres Minores praedicent et confessiones audiant",
     },
   },
 };
