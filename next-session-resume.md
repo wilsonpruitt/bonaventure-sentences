@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-06) — `bon-quare` BUILT (pp. 375–381, 69 entries); NEXT = `bon-quare-add`
+> # ⛔⛔⛔ START HERE (2026-12-06) — ALL OF OPUSC. XIV IS BUILT; NEXT = THE OPUSC. XIV WORK-CLOSE GATE
+>
+> **Done:** `vol8/bon-quare.md` (body, pp. 375–381, 69 entries) and `vol8/bon-quare-add.md` (Additamentum, pp. 381–385, 26 entries: p381a 1, p382 7, p383 8, p384 6, p385 4; runovers `p.381a n.1:gutter`, `p.382 n.5:gutter`). Full second pass and djvu letter-stream diff done on every page. Suite green (apparatus vol8 78 chunks / 3941 entries, census 78/78, validate-chunk, ledger three-step, build-content 2538/2538, tsc 0). Not pushed, not deployed.
+>
+> **NEXT: the Opusc. XIV work-close gate.** It inherits: (1) the `VOL8_WORKS` row (deliberately not added); (2) the cod. A shelfmark 530/550, unsettled (ruling 450: flagged, not hunted); (3) the edition-name flag (ruling 450); (4) register rows; (5) the printed slips (bon-quare-add S1 `praececeptum`, S3, S4, S5, S6 `praeindicat`, plus those in `bon-quare`); (6) the plate cleanup for pp. 337–385, held by rulings 436/440 (no plate deleted).
+>
+> (superseded) # ⛔⛔⛔ START HERE (2026-12-06) — `bon-quare` BUILT (pp. 375–381, 69 entries); NEXT = `bon-quare-add`
 >
 > **Done:** `vol8/bon-quare.md` (the body, ¶¶ 1–20, to the bare `Explicit.` ~0.54 of p. 381), commit `54bb906c`; registry (`WORKS`/`WORK_FACTS` `quare-fratres-minores`, book 35), `KNOWN_TOTALS_VOL8` 375–381 = 8, 13, 8, 11, 10, 10, 9, census comment, `index/works.tsv`, ledger line `p.375 n.4:gutter,p.381 n.9:gutter`. Suite green (apparatus vol8 77 chunks / 3915 entries, census 77/77, validate-chunk, ledger three-step, build-content 2537/2537, tsc). Not pushed, not deployed (451: deploy held until XIV closes). **SECOND PASS DONE (2026-12-06, commit `d000be78`):** full word-by-word pass of pp. 375–381, body and apparatus Latin, from fresh 300 dpi crops (300 dpi is the scan's native ceiling). Changes: p. 378 n. 3 `Iacobus` -> `Iacubus` (printed slip, was silently emended); p. 380 n. 9 `saec.` -> `sacc.` (printed, English unchanged); p. 381 n. 9 `an. 1437` -> `an. 1457` (third digit is the worn flat-topped 5, same glyph as `c. 2. n. 5`; the Prolegomena colophon also reads 1457), Latin and English; Notes S1/S2 revised, S4/S5 added. Everything else matched the plate. Still DISCLOSED, not resolved: cod. A shelfmark (p. LXXI plate reads `550`, text layer `530`; Tabulae leaf not re-read) and Strassburg 1495 vs Venice 1504 edition names (ruling 450, flag only); both are for the work-close gate.
 >
