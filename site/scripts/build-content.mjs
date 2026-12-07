@@ -332,6 +332,7 @@ const WORK_FACTS = {
   "determinationes-quaestionum": { titleEn: "Determinations of Questions concerning the Rule of the Friars Minor", genre: "Questions", unit: ["question", "questions"] }, // Vol VIII rulings 414-417 (eight chunks of whole quaestiones; the citation unit is `p. I. q. N` / `p. II. q. N`)
   "quare-fratres-minores": { titleEn: "Why the Friars Minor Preach and Hear Confessions", genre: "Treatise", unit: ["text", "texts"] }, // Vol VIII rulings 442-443 (the body and its Additamentum, two chunks)
   "sandaliis-apostolorum": { titleEn: "Letter on the Sandals of the Apostles", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 468-476 (one chunk)
+  "expositio-regulae": { titleEn: "Exposition on the Rule of the Friars Minor", genre: "Commentary", unit: ["chapter", "chapters"] }, // Vol VIII rulings 489-500 (ten chunks; the citation unit is `c. N n. M`)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2362,6 +2363,25 @@ const WORKS = {
       1: "Epistola de sandaliis Apostolorum",
     },
   },
+  // Opusc. XVI, pp. 391-437 (rulings 489-500). TEN chunks, prefix `bon-exreg-`,
+  // `work: expositio-regulae`, `type: capitulum`, division = chapter, `paragraphs:`
+  // = the printed `n.` run of the chapter in the chunk (numbers restart per
+  // chapter). Chunk 1 (bon-exreg-c1, pp. 391-396) holds the display stack, the
+  // Honorius bull `CONFIRMATIO REGULAE` (its own `###` unit, no division) and
+  // Cap. I. Sixth work of Classis II. Division 1 only for now; each later chunk
+  // adds its own line after verifying the in-place heading.
+  "expositio-regulae": {
+    book: 37,
+    tome: 8,
+    title: "Expositio super Regulam Fratrum Minorum",
+    initial: "H",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Chapters",
+    countLabel: "twelve chapters",
+    divisions: {
+      1: "Caput I",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2567,6 +2587,15 @@ function buildWorkChunkTitle(meta) {
       ? `P. ${toRoman(meta.division)}, Q. ${q[0]}`
       : `P. ${toRoman(meta.division)}, Qq. ${q[0]}–${q[1]}`;
   }
+  // Expositio super Regulam (Vol VIII Opusc. XVI, rulings 489-500): division is
+  // the chapter. A chunk of whole chapters carries `chapters: "5-6"` ("Capp. 5-6");
+  // a chapter split across chunks is named by its id suffix (`-n1-12`) as
+  // "Cap. 2, nn. 1-12".
+  if (meta.workSlug === "expositio-regulae") {
+    if (meta.chapters) return `Capp. ${meta.chapters[0]}–${meta.chapters[1]}`;
+    const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
+    return nn ? `Cap. ${meta.division}, nn. ${nn[1]}–${nn[2]}` : `Cap. ${meta.division}`;
+  }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;
@@ -2724,6 +2753,12 @@ for (const { file, dir } of latinFiles) {
     // of whole consecutive quaestiones records the group instead. Title only.
     quaestiones: (() => {
       const m = String(meta.quaestiones ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
+      return m ? [Number(m[1]), Number(m[2])] : undefined;
+    })(),
+    // Chapters range [first, last] (`chapters: "5-6"`, Vol VIII ruling 491): a
+    // chunk of whole consecutive chapters of the Expositio super Regulam. Title only.
+    chapters: (() => {
+      const m = String(meta.chapters ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
       return m ? [Number(m[1]), Number(m[2])] : undefined;
     })(),
     title: meta.title || "",

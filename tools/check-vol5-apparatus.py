@@ -7620,6 +7620,13 @@ KNOWN_TOTALS_VOL8 = {
     388: 8, # sand; paras 6 tail-9; n.6 RUNS OVER THE GUTTER. Plate-counted.
     389: 13, # sand; paras 10-13 head; no gutter runover. Plate-counted.
     390: 9, # sand, THE WORK'S LAST LEAF (paras 13 tail-16, centred Explicit); no gutter runover. Plate-counted.
+    # Opusc. XVI, Expositio super Regulam Fratrum Minorum (bon-exreg-*, ten chunks; rulings 489-500). Plate-counted at bon-exreg-c1 (2026-12-07).
+    391: 8, # exreg-c1; display stack (n.1 on MINORUM) + bull (n.2 on Regulae) + Confirmatio nn.1-3; no gutter runover.
+    392: 12, # exreg-c1; Confirmatio tail and Cap. I Rule block; n.7 RUNS OVER THE GUTTER.
+    393: 10, # exreg-c1; Cap. I Expositio; n.10 RUNS OVER THE PAGE into the head of p. 394's left block.
+    394: 10, # exreg-c1; n.6 RUNS OVER THE GUTTER; the unnumbered head of the left block is p. 393 n. 10's tail.
+    395: 11, # exreg-c1; n.6 RUNS OVER THE GUTTER; small-face Juvenal verse in the body.
+    396: 12, # exreg-c1; Cap. I tail (to the end of n. 11); CLEAN LEAF BREAK 396 | 397, nothing shared, nothing pending; no runover.
 }
 
 KNOWN_TOTALS_BY_VOL = {

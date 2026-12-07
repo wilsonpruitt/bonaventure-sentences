@@ -51512,6 +51512,78 @@ bon-det-p2-q4-9	8	apparatus:p363-4	p363-4	crossref	page	pag. 289	bon-sent-I-d15-
 bon-det-p2-q4-9	8	apparatus:p363-4	p363-4	crossref	page	pag. 319	bon-sent-I-d17-p2-dubia+bon-sent-I-d18-littera		page-multi			
 bon-det-p2-q4-9	8	apparatus:p365-2	p365-2	scripture	apparatus-explicit	Matth. 10, 17	Matth 10:17	A	verse			
 bon-det-p2-q4-9	8	apparatus:p365-2	p365-2	scripture	apparatus-explicit	I. Thess. 5, 22	1Thess 5:22	A	verse			
+bon-exreg-c1	8	latin_body	p391-3	scripture	body-ordinal	ad Galatas sexto	Gal 6:16	B	verse			
+bon-exreg-c1	8	latin_body	p391-7	scripture	body-ordinal	Ioannis vigesimo primo	Ioan 21:7	B	verse			
+bon-exreg-c1	8	latin_body	p392-1	scripture	body-ordinal	Matthaei decimo sexto	Matth 16:18	B	verse			
+bon-exreg-c1	8	latin_body	p392-2	scripture	body-ordinal	Lucae vigesimo secundo	Luc 22:32	B	verse			
+bon-exreg-c1	8	latin_body		scripture	body-ordinal	Sapientiae decimo octavo	Sap 18	C	chapter			
+bon-exreg-c1	8	latin_body	p392-3	scripture	body-ordinal	Deuteronomii decimo septimo	Deut 17:8	B	verse			
+bon-exreg-c1	8	latin_body	p392-5	scripture	body-ordinal	Ezechielis quadragesimo secundo	Ezech 42:5	B	verse			
+bon-exreg-c1	8	latin_body	p392-6	scripture	body-ordinal	Ecclesiastici tertio	Eccli 3:11	B	verse			
+bon-exreg-c1	8	latin_body	p392-8	scripture	body-ordinal	ad Timotheum tertio	2Tim 3:12	B	verse			
+bon-exreg-c1	8	latin_body	p392-9	scripture	body-ordinal	ad Romanos decimo tertio	Rom 13:13	B	verse			
+bon-exreg-c1	8	latin_body	p392-10	scripture	body-ordinal	Isaiae vigesimo	Isai 20	C	chapter			
+bon-exreg-c1	8	latin_body		scripture	body-ordinal	Deuteronomii decimo septimo	Deut 17	C	chapter			
+bon-exreg-c1	8	latin_body	p393-1	scripture	body-ordinal	Iosue quarto	Ios 4:2	B	verse			
+bon-exreg-c1	8	latin_body	p393-5	scripture	body-ordinal	ad Timotheum sexto	1Tim 6:7	B	verse			
+bon-exreg-c1	8	latin_body	p393-6	scripture	body-ordinal	Regum sexto	3Reg 6:35	B	verse			
+bon-exreg-c1	8	latin_body	p393-7	scripture	body-ordinal	Matthaei vigesimo quinto	Matth 25:45	B	verse			
+bon-exreg-c1	8	latin_body	p394-4	scripture	body-ordinal	Petri primo	1Petr 1:22	B	verse			
+bon-exreg-c1	8	latin_body	p394-5	scripture	body-ordinal	ad Philippenses secundo	Phil 2:8	B	verse			
+bon-exreg-c1	8	latin_body		scripture	body-ordinal	Matthaei decimo sexto	Matth 16	C	chapter			
+bon-exreg-c1	8	latin_body	p394-8	scripture	body-ordinal	Lucae secundo	Luc 2:51	B	verse			
+bon-exreg-c1	8	latin_body	p396-7	scripture	body-ordinal	Matthaei decimo nono	Matth 19:12	B	verse			
+bon-exreg-c1	8	latin_body	p396-10	scripture	body-ordinal	Ecclesiastici trigesimo secundo	Eccli 32:9	B	verse			
+bon-exreg-c1	8	apparatus:p391-3	p391-3	scripture	apparatus-explicit	Eccle. 4, 12	Eccle 4:12	A	verse			
+bon-exreg-c1	8	apparatus:p391-3	p391-3	crossref	page	supra pag. 318, nota 12	bon-apol-c12-a		chunk			fn-p318-12
+bon-exreg-c1	8	apparatus:p391-3	p391-3	crossref	page	pag. 332, nota 9	bon-trib		chunk			fn-p332-9
+bon-exreg-c1	8	apparatus:p391-4	p391-4	scripture	apparatus-explicit	II. Cor. 10, 13	2Cor 10:13	A	verse			
+bon-exreg-c1	8	apparatus:p391-4	p391-4	scripture	anaphor->apparatus-explicit	ibid. v. 16	2Cor 10:16	A	verse	yes	II. Cor. 10, 13	
+bon-exreg-c1	8	apparatus:p391-7	p391-7	crossref	page	supra pag. 378, nota 2	bon-quare		chunk			fn-p378-2
+bon-exreg-c1	8	apparatus:p392-2	p392-2	scripture	apparatus-explicit	Sap. 18, 24	Sap 18:24	A	verse			
+bon-exreg-c1	8	apparatus:p392-3	p392-3	scripture	apparatus-explicit	Iob 9, 33	Iob 9:33	A	verse			
+bon-exreg-c1	8	apparatus:p392-5	p392-5	crossref	page	supra pag. 121, nota 7	bon-pvs-c5-6		chunk			fn-p121-7
+bon-exreg-c1	8	apparatus:p392-8	p392-8	scripture	apparatus-explicit	Iob 28, 28	Iob 28:28	A	verse			
+bon-exreg-c1	8	apparatus:p392-9	p392-9	scripture	apparatus-explicit	I. Cor. 14, 40	1Cor 14:40	A	verse			
+bon-exreg-c1	8	apparatus:p392-10	p392-10	crossref	page	supra pag. 307	bon-apol-c10		chunk			
+bon-exreg-c1	8	apparatus:p392-11	p392-11	scripture	apparatus-explicit	Deut. 17, 11	Deut 17:11	A	verse			
+bon-exreg-c1	8	apparatus:p393-1	p393-1	scripture	apparatus-explicit	Iosue 2	Ios 2	C	chapter			
+bon-exreg-c1	8	apparatus:p393-2	p393-2	scripture	apparatus-explicit	Apoc. 21, 16	Apoc 21:16	A	verse			
+bon-exreg-c1	8	apparatus:p393-2	p393-2	scripture	anaphor->apparatus-explicit	ibid. v. 21	Apoc 21:21	A	verse	yes	Apoc. 21, 16	
+bon-exreg-c1	8	apparatus:p393-3	p393-3	crossref	page	supra pag. 251, nota 3	bon-apol-c3		chunk			fn-p251-3
+bon-exreg-c1	8	apparatus:p393-4	p393-4	crossref	page	supra pag. 286, nota 1	bon-apol-c7-b		chunk			fn-p286-1
+bon-exreg-c1	8	apparatus:p393-8	p393-8	crossref	page	supra pag. 333	bon-trib		chunk			
+bon-exreg-c1	8	apparatus:p393-9	p393-9	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-exreg-c1	8	apparatus:p393-9	p393-9	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
+bon-exreg-c1	8	apparatus:p393-10	p393-10	scripture	apparatus-explicit	Psalm. 75, 12	Ps 75:12	A	verse			
+bon-exreg-c1	8	apparatus:p394-3	p394-3	crossref	page	supra pag. 312, nota 3	bon-apol-c11		chunk			fn-p312-3
+bon-exreg-c1	8	apparatus:p394-3	p394-3	crossref	page	supra pag. 321, nota 6	bon-apol-c12-a		chunk			fn-p321-6
+bon-exreg-c1	8	apparatus:p394-4	p394-4	scripture	anaphor->body-ordinal	ibid. v. 14	1Petr 1:14	B	verse	yes	body: Petri primo	
+bon-exreg-c1	8	apparatus:p394-4	p394-4	authority	authority:Bonav.	II. Sent. d. 35. dub. 4.			excluded			
+bon-exreg-c1	8	apparatus:p394-5	p394-5	scripture	apparatus-explicit	Matth. 16, 24	Matth 16:24	A	verse			
+bon-exreg-c1	8	apparatus:p394-7	p394-7	scripture	apparatus-explicit	I. Reg. 15, 22	1Reg 15:22	A	verse			
+bon-exreg-c1	8	apparatus:p394-7	p394-7	scripture	apparatus-explicit	Exod. 29, 41	Exod 29:41	A	verse			
+bon-exreg-c1	8	apparatus:p394-7	p394-7	scripture	apparatus-explicit	Lev. 2, 9	Lev 2:9	A	verse			
+bon-exreg-c1	8	apparatus:p394-8	p394-8	crossref	logical	II. Sent. d. 25. p. I. q. 6.	bon-sent-II-d25-p1-a1-q6		chunk			
+bon-exreg-c1	8	apparatus:p394-10	p394-10	crossref	page	supra pag. 284, nota 8	bon-apol-c7-b		chunk			fn-p284-8
+bon-exreg-c1	8	apparatus:p395-5	p395-5	crossref	page	supra pag. 251, nota 1	bon-apol-c3		chunk			fn-p251-1
+bon-exreg-c1	8	apparatus:p395-5	p395-5	crossref	page	pag. 313, nota 1	bon-apol-c11		chunk			fn-p313-1
+bon-exreg-c1	8	apparatus:p395-5	p395-5	crossref	page	pag. 322, nota 8	bon-apol-c12-a		chunk			fn-p322-8
+bon-exreg-c1	8	apparatus:p395-7	p395-7	crossref	page	supra pag. 211, nota 2	bon-vit-add4-n93-107		chunk			fn-p211-2
+bon-exreg-c1	8	apparatus:p395-8	p395-8	scripture	apparatus-explicit	Phil. 2, 7	Phil 2:7	A	verse			
+bon-exreg-c1	8	apparatus:p395-8	p395-8	scripture	apparatus-explicit	Matth. 8, 20	Matth 8:20	A	verse			
+bon-exreg-c1	8	apparatus:p395-8	p395-8	scripture	apparatus-explicit	Luc. 9, 58	Luc 9:58	A	verse			
+bon-exreg-c1	8	apparatus:p395-9	p395-9	crossref	page	supra pag. 274, nota 2	bon-apol-c7-a		chunk			fn-p274-2
+bon-exreg-c1	8	apparatus:p395-9	p395-9	crossref	page	supra pag. 312, nota 3	bon-apol-c11		chunk			fn-p312-3
+bon-exreg-c1	8	apparatus:p395-9	p395-9	crossref	page	pag. 333, nota 4	bon-trib		chunk			fn-p333-4
+bon-exreg-c1	8	apparatus:p396-4	p396-4	scripture	apparatus-explicit	Matth. 16, 24	Matth 16:24	A	verse			
+bon-exreg-c1	8	apparatus:p396-6	p396-6	scripture	apparatus-explicit	Matth. 5, 3	Matth 5:3	A	verse			
+bon-exreg-c1	8	apparatus:p396-6	p396-6	scripture	anaphor->apparatus-explicit	ibid. 12, 36	Matth 12:36	A	verse	yes	Matth. 5, 3	
+bon-exreg-c1	8	apparatus:p396-10	p396-10	authority	authority:Bonav.	III. Sent. d. 9. a. 1. q. 4.			excluded			
+bon-exreg-c1	8	apparatus:p396-10	p396-10	authority	authority:Bonav.	ibid.			excluded			
+bon-exreg-c1	8	apparatus:p396-11	p396-11	scripture	apparatus-explicit	Exod. 28, 13	Exod 28:13	A	verse			
+bon-exreg-c1	8	apparatus:p396-12	p396-12	scripture	apparatus-explicit	Gen. 28, 12	Gen 28:12	A	verse			
+bon-exreg-c1	8	apparatus:p396-12	p396-12	scripture	apparatus-explicit	Cant. 3, 10	Cant 3:10	A	verse			
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			
