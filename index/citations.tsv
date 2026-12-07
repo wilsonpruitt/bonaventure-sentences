@@ -51694,6 +51694,36 @@ bon-exreg-c2-n13-26	8	apparatus:p406-1	p406-1	crossref	page	supra pag. 283, nota
 bon-exreg-c2-n13-26	8	apparatus:p406-1	p406-1	crossref	page	pag. 62			unresolvable			
 bon-exreg-c2-n13-26	8	apparatus:p406-6	p406-6	scripture	apparatus-explicit	Matth. 4, 1	Matth 4:1	A	verse			
 bon-exreg-c2-n13-26	8	apparatus:p406-8	p406-8	crossref	page	supra pag. 258, nota 7	bon-apol-c5		chunk			fn-p258-7
+bon-exreg-c3	8	latin_body	p409-4	scripture	body-ordinal	Ioannis undecimo	Ioan 11:9	B	verse			
+bon-exreg-c3	8	latin_body	p409-6	scripture	body-ordinal	Exodi trigesimo quarto	Exod 34:28	B	verse			
+bon-exreg-c3	8	latin_body		scripture	body-ordinal	Regum decimo nono	3Reg 19	C	chapter			
+bon-exreg-c3	8	latin_body		scripture	body-ordinal	Matthaei quarto	Matth 4	C	chapter			
+bon-exreg-c3	8	latin_body	p410-5	scripture	body-ordinal	Proverbiorum duodecimo	Prov 12:11	B	verse			
+bon-exreg-c3	8	latin_body	p410-6	scripture	body-ordinal	Machabaeorum decimo quinto	2Mach 15:11	B	verse			
+bon-exreg-c3	8	latin_body	p410-9	scripture	body-ordinal	Matthaei decimo	Matth 10:23	B	verse			
+bon-exreg-c3	8	latin_body		scripture	body-ordinal	Matthaei decimo	Matth 10	C	chapter			
+bon-exreg-c3	8	latin_body	p411-3	scripture	body-ordinal	Ioannis quarto	Ioan 4:6	B	verse			
+bon-exreg-c3	8	latin_body	p411-4	scripture	body-ordinal	Ecclesiastae decimo	Eccle 10:7	B	verse			
+bon-exreg-c3	8	latin_body	p411-5	scripture	body-ordinal	Matthaei sexto	Matth 6:33	B	verse			
+bon-exreg-c3	8	latin_body	p411-8	scripture	body-ordinal	Lucae decimo	Luc 10:8	B	verse			
+bon-exreg-c3	8	apparatus:p407-4	p407-4	crossref	page	supra pag. 332, nota 13	bon-trib		chunk			fn-p332-13
+bon-exreg-c3	8	apparatus:p407-8	p407-8	scripture	apparatus-explicit	Psalm. 49, 23	Ps 49:23	A	verse			
+bon-exreg-c3	8	apparatus:p407-9	p407-9	scripture	apparatus-explicit	II. Cor. 12, 14	2Cor 12:14	A	verse			
+bon-exreg-c3	8	apparatus:p407-9	p407-9	crossref	lucam	Comment. in Luc. 11, 2	bon-luc-c11-v1-4		chunk			
+bon-exreg-c3	8	apparatus:p407-9	p407-9	crossref	anaphor->lucam	ibid.	bon-luc-c11-v1-4		chunk	yes	Comment. in Luc. 11, 2	
+bon-exreg-c3	8	apparatus:p408-4	p408-4	crossref	anaphor->lucam	ibid.			unresolvable	yes	Comment. in Luc. 11, 2	
+bon-exreg-c3	8	apparatus:p409-1	p409-1	scripture	apparatus-explicit	Act. 2, 15	Act 2:15	A	verse			
+bon-exreg-c3	8	apparatus:p409-4	p409-4	crossref	page	tom. VI. pag. 400, nota 6	bon-ioan-c11-v7-32		chunk			fn-p400-6
+bon-exreg-c3	8	apparatus:p409-4	p409-4	crossref	lucam	Comment. in Luc. 6, 12.	bon-luc-c6-v12-19		chunk			
+bon-exreg-c3	8	apparatus:p409-5	p409-5	crossref	page	tom. VII. pag. 87	bon-luc-c3-v23-38		chunk			
+bon-exreg-c3	8	apparatus:p409-6	p409-6	scripture	apparatus-explicit	III. Reg. 19, 8	3Reg 19:8	A	verse			
+bon-exreg-c3	8	apparatus:p409-6	p409-6	scripture	apparatus-explicit	Matth. 4, 2	Matth 4:2	A	verse			
+bon-exreg-c3	8	apparatus:p409-7	p409-7	scripture	apparatus-explicit	Zach. 8, 19	Zach 8:19	A	verse			
+bon-exreg-c3	8	apparatus:p410-3	p410-3	scripture	apparatus-explicit	Matth. 9, 14	Matth 9:14	A	verse			
+bon-exreg-c3	8	apparatus:p410-3	p410-3	scripture	apparatus-explicit	Marc. 2, 18	Marc 2:18	A	verse			
+bon-exreg-c3	8	apparatus:p410-3	p410-3	scripture	apparatus-explicit	Luc. 5, 33	Luc 5:33	A	verse			
+bon-exreg-c3	8	apparatus:p410-8	p410-8	crossref	page	supra pag. 110, nota 2	bon-pvs-c1-2		chunk			fn-p110-2
+bon-exreg-c3	8	apparatus:p411-1	p411-1	scripture	apparatus-explicit	Matth. 10, 23	Matth 10:23	A	verse			
 bon-fest-add1	8	apparatus:p95a-1	p95a-1	crossref	page	supra pag. 92, nota 1	bon-fest-c1		chunk			fn-p92-1
 bon-fest-add1	8	apparatus:p96-1	p96-1	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-fest-add1	8	apparatus:p96-2	p96-2	scripture	apparatus-explicit	Eccli. 36, 6	Eccli 36:6	A	verse			

@@ -7637,6 +7637,11 @@ KNOWN_TOTALS_VOL8 = {
     404: 10, # exreg-c2-n13-26; block split 1-6 L / 7-10 R; head of L = p.403 n.13 tail; n.6 RUNS OVER THE GUTTER; n.10 RUNS OVER THE PAGE into p.405 L head.
     405: 10, # exreg-c2-n13-26; block split 1-6 L / 7-10 R; head of L = p.404 n.10 tail; n.6 RUNS OVER THE GUTTER.
     406: 10, # exreg-c2-n13-26; block split 1-4 L / 5-10 R, no runover. SHARED LEAF with bon-exreg-c3 (Cap. III heading below n.26) but ALL ten notes are exreg-c2-n13-26's; nothing pending for c3.
+    407: 10, # exreg-c3; block split 1-8 L / 9-10 R; n.8 RUNS OVER THE GUTTER (Psalm. 49, 23 ... Expositio quatuor Magistrorum, ubi / insinuatur ...). SHARED LEAF with exreg-c3 only (the leaf's first body lines are the Cap. III Rule block).
+    408: 9, # exreg-c3; block split 1-5 L / 6-9 R; n.5 RUNS OVER THE GUTTER (Enarrat. in Ps. 6 ... Quaternario in cor- / pus, ternario ...).
+    409: 10, # exreg-c3; block split 1-5 L / 6-10 R; n.5 RUNS OVER THE GUTTER (... per numerum 77 non / solum significari ...); n.9 and n.10 share the last line of R.
+    410: 10, # exreg-c3; block split 1-5 L / 6-10 R, no runover; n.8 is a long Bernard note wholly in R.
+    411: 11, # exreg-c3; block split 1-8 L / 9-11 R; n.8 RUNS OVER THE GUTTER (... cum infirmos in / bono opere curat ...). SHARED LEAF: Cap. IV heading and Rule block begin below n.15 in R; all eleven notes anchor in Cap. III text, nothing pending for exreg-c4-n1-11.
 }
 
 KNOWN_TOTALS_BY_VOL = {
