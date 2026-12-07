@@ -1618,6 +1618,8 @@ CROSSREF_SLIPS = [
      "`ibid. pag. 359` continues the Analecta Franciscana vol. III (the same note, the Chronicle of the XXIV Generals), not p. 359 of this volume; a wrong `page-multi` edge retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)"),
     ("bon-det-p2-q17-22", "apparatus:p374-1", "supra pag. 356, nota 1",
      "p. 374 n. 1 prints `nota 1` where the editors mean p. 356 n. 6 (their long note on the Liber apologeticus; p. 356 n. 1 is a Vat. variant of Pars I q. 27): a Quaracchi slip kept as printed (ruling 420); the standing `chunk` edge to p. 356 n. 1 retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)"),
+    ("bon-exreg-c4-n12-22", "apparatus:p418-3", "pag. 250",
+     "cites Sbaralea's *Bullarium Franciscanum* vol. II (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d9-a1-q5`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n12-22; J-40 class)"),
     ("bon-quare", "apparatus:p377-7", "pag. 58",
      "cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d2-a1-q4`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)"),
     ("bon-quare", "apparatus:p380-1", "pag. 2",

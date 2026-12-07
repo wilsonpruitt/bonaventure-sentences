@@ -7646,7 +7646,10 @@ KNOWN_TOTALS_VOL8 = {
     413: 12, # exreg-c4-n1-11; block split 1-6 L / 7-12 R; n.6 RUNS OVER THE GUTTER (... dimitte largitorem, ut sua / ipse distribuat ...).
     414: 14, # exreg-c4-n1-11; block split 1-9 L / 10-14 R; n.9 RUNS OVER THE GUTTER (... probatur aperte ex Opusc. / XI. Apologia pauperum ...); n.6 and n.7 share one printed line in L.
     415: 10, # exreg-c4-n1-11; block split 1-5 L / 6-10 R; n.5 RUNS OVER THE GUTTER (Luc. 22, 35: ... et pera etc. / Cfr. 8, 1. seqq. ...).
-    416: 11, # SHARED LEAF (Cap. IV n.12 *Cum dicit: Sufficit discipulo etc.* begins in L at ~0.36 of the leaf): nn.1-4 are exreg-c4-n1-11's by body anchor (supra, quarto, lapidandus, passioni; all in nn.10-11), nn.5-11 are PENDING for exreg-c4-n12-22 (n.5 Apostolus ... n.11 Hedibiam). Blocks L 1-6 / R 7-11; no runover, both blocks open numbered.
+    416: 11, # SHARED LEAF (Cap. IV n.12 *Cum dicit: Sufficit discipulo etc.* begins in L at ~0.36 of the leaf): nn.1-4 are exreg-c4-n1-11's by body anchor (supra, quarto, lapidandus, passioni; all in nn.10-11), nn.5-11 are exreg-c4-n12-22's (Apostolus, perseverent, superius, residentes, Videntes, Consideratione, Hedibiam; all in nn.12-14). Blocks L 1-6 / R 7-11; no runover, both blocks open numbered.
+    417: 13, # exreg-c4-n12-22; block split 1-8 L / 9-13 R; no runover (n.8 closes L, then the signature line S. Bonav. - Tom. VIII., not an entry; R opens numbered); the folio signature 53 is not an entry.
+    418: 10, # exreg-c4-n12-22; block split 1-8 L (n.8 begins at the foot) / 8 tail-10 R; n.8 RUNS OVER THE GUTTER (... Vide etiam Expositionem quatuor Magistrorum in / c. 4, ubi dicitur ...). Gutter 1156.
+    419: 12, # SHARED LEAF (Cap. V heading and Rule block begin in L below n.22): nn.1-6 are exreg-c4-n12-22's by body anchor (Isaiae vigesimo primo, Regula, ipsius, historia, commutata, colliguntur; all in n.22), nn.7-12 are PENDING for exreg-c5-6 (n.7 anchors on otiosa in Cap. V n.1). Blocks L 1-6 / R 6 tail-12; n.6 RUNS OVER THE GUTTER (Matth. 7, 16 ... aut de / tribulis ficus? Isai. 7, 24 ...). Gutter 965.
 }
 
 KNOWN_TOTALS_BY_VOL = {
