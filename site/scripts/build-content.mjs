@@ -2380,6 +2380,7 @@ const WORKS = {
     countLabel: "twelve chapters",
     divisions: {
       1: "Caput I",
+      2: "Caput II",
     },
   },
 };

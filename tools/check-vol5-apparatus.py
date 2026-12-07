@@ -7627,6 +7627,11 @@ KNOWN_TOTALS_VOL8 = {
     394: 10, # exreg-c1; n.6 RUNS OVER THE GUTTER; the unnumbered head of the left block is p. 393 n. 10's tail.
     395: 11, # exreg-c1; n.6 RUNS OVER THE GUTTER; small-face Juvenal verse in the body.
     396: 12, # exreg-c1; Cap. I tail (to the end of n. 11); CLEAN LEAF BREAK 396 | 397, nothing shared, nothing pending; no runover.
+    397: 6,  # exreg-c2; Cap. II opens clean at the top; n.3 RUNS OVER THE GUTTER.
+    398: 13, # exreg-c2; n.4 RUNS OVER THE GUTTER.
+    399: 11, # exreg-c2; block split 1-5 L / 6-11 R, no runover.
+    400: 11, # exreg-c2; block split 1-6 L / 7-11 R; nn.8 and 9 share a printed line.
+    401: 9,  # SHARED LEAF: nn.1-6 = exreg-c2-n1-12 (n.5 RUNS OVER THE GUTTER); nn.7-9 PENDING for bon-exreg-c2-n13-26 (anchored in n. 13).
 }
 
 KNOWN_TOTALS_BY_VOL = {
