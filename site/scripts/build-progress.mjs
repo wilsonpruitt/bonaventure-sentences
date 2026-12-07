@@ -224,6 +224,7 @@ const VOL8_WORKS = [
   { slug: "apologia-pauperum", title: "Apologia pauperum contra calumniatorem", first: 233, last: 330, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 357-361; complete: true at the work-close gate (item 381, 2026-12-03)
   { slug: "tribus-quaestionibus", title: "Letter on Three Questions to an Unnamed Master", first: 331, last: 336, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 388-398; complete: true at the work-close gate (item 408, 2026-12-05)
   { slug: "determinationes-quaestionum", title: "Determinations of Questions concerning the Rule of the Friars Minor", first: 337, last: 374, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 414-428; complete: true at the work-close gate (item 435, 2026-12-06)
+  { slug: "quare-fratres-minores", title: "Why the Friars Minor Preach and Hear Confessions", first: 375, last: 385, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 441-452; complete: true at the work-close gate (item 460, 2026-12-06)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

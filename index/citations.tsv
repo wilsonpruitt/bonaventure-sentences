@@ -52270,7 +52270,7 @@ bon-quare	8	apparatus:p377-2	p377-2	scripture	apparatus-explicit	I. Cor. 3, 9	1C
 bon-quare	8	apparatus:p377-3	p377-3	scripture	apparatus-explicit	II. Tim. 3, 1	2Tim 3:1	A	verse			
 bon-quare	8	apparatus:p377-3	p377-3	scripture	anaphor->apparatus-explicit	ibid.	2Tim 3:1	A	verse	yes	II. Tim. 3, 1	
 bon-quare	8	apparatus:p377-3	p377-3	crossref	page	supra pag. 338	bon-det-p1-q1-6		chunk			
-bon-quare	8	apparatus:p377-7	p377-7	crossref	page	pag. 58	bon-sent-I-d2-a1-q4		chunk			
+bon-quare	8	apparatus:p377-7	p377-7	crossref	page	pag. 58			unresolvable			
 bon-quare	8	apparatus:p377-7	p377-7	crossref	page	infra pag. 380, nota 1	bon-quare		chunk			fn-p380-1
 bon-quare	8	apparatus:p377-8	p377-8	crossref	page	supra pag. 339, nota 4	bon-det-p1-q1-6		chunk			fn-p339-4
 bon-quare	8	apparatus:p378-2	p378-2	scripture	apparatus-explicit	Ioan. 21, 6	Ioan 21:6	A	verse			
@@ -52286,10 +52286,10 @@ bon-quare	8	apparatus:p379-6	p379-6	scripture	apparatus-explicit	Matth. 15, 14	M
 bon-quare	8	apparatus:p379-6	p379-6	scripture	apparatus-explicit	Luc. 6, 39	Luc 6:39	A	verse			
 bon-quare	8	apparatus:p379-10	p379-10	crossref	page	supra pag. 358, nota 2	bon-det-p2-q1-3		chunk			fn-p358-2
 bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 377, nota 7	bon-quare		chunk			fn-p377-7
-bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 2	bon-sent-I-proem		chunk			
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 2			unresolvable			
 bon-quare	8	apparatus:p380-1	p380-1	crossref	relative-bare	loc. cit.			unresolvable			
-bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 214	bon-sent-I-d11-a1-q2		chunk			
-bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 29	bon-sent-II-d1-p1-a2-q2		chunk			
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 214			unresolvable			
+bon-quare	8	apparatus:p380-1	p380-1	crossref	page	pag. 29			unresolvable			
 bon-quare	8	apparatus:p380-4	p380-4	scripture	apparatus-explicit	I. Ioan. 1, 9	1Ioan 1:9	A	verse			
 bon-quare	8	apparatus:p380-5	p380-5	authority	authority:Bonav.	IV. Sent. d. 17. p. III. a. 1. q. 2.			excluded			
 bon-quare	8	apparatus:p380-7	p380-7	crossref	page	supra pag. 332, nota 13	bon-trib		chunk			fn-p332-13

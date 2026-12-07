@@ -1,4 +1,4 @@
-# Vol VIII — Opusc. XIV *Quare Fratres Minores praedicent et confessiones audiant* WORK-CLOSE GATE (pp. 375–385; rulings 441–452) — DOCKET 453–467 AWAITS WILSON
+# Vol VIII — Opusc. XIV *Quare Fratres Minores praedicent et confessiones audiant* WORK-CLOSE GATE (pp. 375–385; rulings 441–452) — DOCKET 453–467 ANSWERED (APPLIED; 465–467 OPEN)
 
 **STATUS: RUN 2026-12-06 (Sonnet, read-only).** Nothing was applied: no chunk, no Notes, no registry row, no tool, no ledger file, no plate, no `VOL8_WORKS` flag, no push, no deploy, no `git stash`, no deletion, no memory file. The three-step ledger was re-run and **changed nothing in git** (`git status` shows only the untracked `.claude/settings.local.json`, which is not ours). Files written: this record and the START HERE block of `next-session-resume.md`. **Scope:** `vol8/bon-quare.md` (body, pp. 375–381, ¶¶ 1–20, 69 entries, commits `54bb906c` + `d000be78`) and `vol8/bon-quare-add.md` (Additamentum, pp. 381–385, `spurium`, proem + ¶¶ 1–13, 26 entries, commit `b3df5eb6`); 95 entries in all, zero `[?]`.
 
@@ -201,3 +201,22 @@ None. The defects (D1, D2, the Notes statements, the absent `VOL8_WORKS` row) ar
 ## SUITE AT THE GATE (2026-12-06)
 
 Apparatus vol8 78 chunks / 3,941 entries · census 78 / 78, 234 runovers, "Rosters agree" · `validate-chunk` both chunks · live `[?]` none · polish-style CLEAN (78) · `build-content` 35 books, 2,538 / 2,538 · `tsc` 0 · `build-progress` warns only for the absent row · ledger three-step: no change in git.
+
+## APPLIED STATUS (2026-12-06, after Wilson's "approve all" = items 453–462 and 464 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 453 D1 | APPLIED: four `CROSSREF_SLIPS` entries; ledger re-run: slips 37 → 41 annotated, 0 stale; `citations.tsv` (4 rows) + QA report moved, authorities / index JSON unchanged |
+| 454 D2 | APPLIED: `paragraphs: "1-13"` on `bon-quare-add` |
+| 455 shelfmark | APPLIED: 550 as printed, flagged unchecked outside the volume (Notes, both chunks) |
+| 456 edition names | APPLIED: Tabulae reading in Notes of both chunks, still flagged |
+| 457 Notes | APPLIED: stale lines tidied, S3 before S4 |
+| 458 register | RATIFIED as built |
+| 459 slips | RATIFIED as printed |
+| 460 VOL8_WORKS | APPLIED: row added, `complete: true` |
+| 461 addresses.mjs | RATIFIED |
+| 462 J-items | RECORDED (J-44; J-27 inbound) in `vol8-apologia-pauperum-gate.md`; nothing built |
+| 463 plates | APPROVED; deletion carried out separately (not in this apply) |
+| 464 close | CLOSED 2026-12-06 |
+| 465 next work / model | NOT approved, unanswered |
+| 466 push / 467 deploy | NOT approved, unanswered |

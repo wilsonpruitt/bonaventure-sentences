@@ -796,3 +796,24 @@ Scouting sheet: `manual-review/quare-fratres-pilot-scouting.md` § Decisions for
 450. Edition names and cod. A shelfmark discrepancies: kept as printed, flagged, not hunted.
 451. Reminder: deploy held until XIV closes (440); push (412 / 439) unanswered; plate cleanup (436 + pp. 376–385) after the close.
 452. **Burn extension (Wilson, 2026-12-06: "Continue"):** `bon-quare` + its owed second pass measured ≈ 0.45–0.9M (harness vs agent estimates); projected total ≈ 1.2–1.6M, over ruling 441's 1.3M stop. Approved to finish `bon-quare-add` + work-close gate + apply, up to ≈ 1.7M; the stop comes at the gate's docket.
+
+
+## Vol VIII rulings 453–467 — the *Quare Fratres* work-close gate (Wilson, 2026-12-06: "approve all")
+
+The docket of `manual-review/vol8-quare-fratres-workclose-gate.md` § Docket, items 453–462 and 464, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 463 is approved, its deletion carried out separately. Items 465, 466 and 467 are NOT approved.
+
+453. **D1 fixed:** four `CROSSREF_SLIPS` entries (`bon-quare`: p. 377 n. 7 `pag. 58`; p. 380 n. 1 `pag. 2`, `pag. 214`, `pag. 29`) retire the false Sbaralea edges to Sentences chunks. Ledger three-step re-run: printed slips 37 → 41 annotated, 0 stale; only `index/citations.tsv` (the four rows) and the QA report moved; authorities and index JSON unchanged.
+454. **D2 fixed:** `paragraphs: "1-13"` added to `vol8/bon-quare-add.md`.
+455. **Cod. A shelfmark settled as printed, 550** (elenchus p. LXXI and Tabulae p. CXX; the text layer's 530 is OCR), flagged as unchecked outside the volume; Notes of both chunks.
+456. **Edition names:** the Tabulae reading (ed. 1 = Venice 1504, ed. 2 = Rome 1773; Strassburg 1495 only in § 4, never collated) stated in the Notes of both chunks, still flagged, not settled (ruling 450).
+457. **Notes housekeeping applied** in both chunks (stale PENDING / "not built here" / "Remaining for the gate" / "NOT touched" lines; S3 reordered before S4 in `bon-quare`). No Latin or English text changed.
+458. **Register ratified as built** (rulings 443–449 on top of 430); binding on Opusc. XV.
+459. **Printed slips kept as printed, ratified** (`Iacubus`, `sacc. XIII.`, `praececeptum`, `praeindicat`, the worn 5, `Num. 3.`, `allegatus`); no Corrigenda row.
+460. **`VOL8_WORKS` row** `quare-fratres-minores`, pp. 375–385, `complete: true`, Classis II (Classis II stays incomplete).
+461. **`addresses.mjs` (`b3df5eb6`) ratified:** `/quare-fratres-minores/text` and `/add` permanent at the first deploy.
+462. **J-44 recorded** (outside-work page cites), beside J-43 in `vol8-apologia-pauperum-gate.md`; J-27's inbound list gains p. 376 n. 3. Nothing built.
+463. **Plate deletion pp. 337–385 (keep p-386): approved**; carried out separately by the coordinator, not by this apply.
+464. **Opusc. XIV CLOSED** 2026-12-06.
+465. Next work / model for Opusc. XV: **NOT approved, unanswered** (model not yet named).
+466. Push: **NOT approved, unanswered.** 467. Deploy (Opusc. XII + XIII + XIV jointly, ruling 440): **NOT approved, unanswered.**
+
