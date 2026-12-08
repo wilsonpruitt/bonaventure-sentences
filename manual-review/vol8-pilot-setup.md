@@ -973,3 +973,4 @@ The docket of `manual-review/vol8-constitutiones-narbonenses-workclose-gate.md` 
 569. **Opusc. XVIII CLOSED** 2026-12-08.
 570. Opusc. XIX (*Epistolae officiales*) model / go: **NOT approved, unanswered.**
 571. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
+570 (answered, Wilson 2026-12-08: "Go on scout"). **Opusc. XIX *Epistolae officiales* (pp. 468–474) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk. 571 (push) still unanswered.
