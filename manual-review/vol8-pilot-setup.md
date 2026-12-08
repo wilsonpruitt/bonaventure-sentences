@@ -1005,7 +1005,7 @@ The docket of `manual-review/vol8-epistolae-officiales-workclose-gate.md` § Doc
 590. **Rule fragment ratified:** a variant, NONRULE, 0 FAIL; no `LISTED_EXCEPTIONS` entry.
 591. **Recorded:** 11 `CROSSREF_SLIPS` rows live, 0 stale; the `p472-1` `pag. 369` page-multi left as is.
 592. **`VOL8_WORKS` row** `epistolae-officiales`, pp. 468–474, `complete: true`, Classis II.
-593. **Plate deletion pp. 468–474 (keep p-475, p-476): approved**; carried out separately by the coordinator, not by this apply.
+593. **Plate deletion pp. 468–474 (keep p-475, p-476): approved**; carried out separately by the coordinator, not by this apply. **DONE 2026-12-08**: p-468…p-474 deleted; p-475/p-476 kept.
 594. **Opusc. XIX CLOSED** 2026-12-08.
 595. Opusc. XX (*Regula novitiorum*) model / go: **NOT approved, unanswered.**
 596. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
