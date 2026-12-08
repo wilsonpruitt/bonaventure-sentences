@@ -1,6 +1,15 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII SCOUTED; DECISIONS 1–12 AWAIT WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c1-3` BUILT; NEXT = `bon-narb-c4-6`
+>
+> **Done:** `vol8/bon-narb-c1-3.md` (pp. 449–453, Prologue + Rubrics I–III, 23 apparatus entries: 449=4, 450=7, 451=5, 452=3, 453=4; 4 gutter runovers, no page runover; 15 worn forms kept as printed; zero `[?]`; title "Rubr. 1–3"; work registered as book 39; content.json diff = exactly one new chunk). **The PATTERN for the five later chunks is in that chunk's `## Notes`** (frontmatter incl. `rubrics:`, heading form, bracket convention, `author_note` text, register as applied, Rule-concordance variants, worn-type rule).
+>
+> **Next: `bon-narb-c4-6`** (Rubrics IV–VI, `division: 4`, `rubrics: "4-6"`). Starts mid-leaf p. 453 at `De forma interius conversandi.` / `Rubrica IV.` (*Cum secundum Regulam teneamur duas Quadragesimas ieiunare ...*). **p. 453 apparatus nn. 5–11 are THIS chunk's** (n. 5 Trier at *hora sexta*; n. 6 *Scilicet vel 24, vel 25 die Augusti*; n. 7 bracket note; nn. 8–10 variants; n. 11 Trier); `KNOWN_TOTALS_VOL8[453]` = 11 already set. Also: add `bon-narb-c4-6` ledger line, the Rubr. IV bracket span, p. 453 R marginalia (`De carnibus vitandis.`, `De parcitate ciborum.`). **Open at the work-close gate:** `VOL8_WORKS` row, Rule concordance across chunks, `author_note` code wiring (not wired), *locis*/"houses" penalty wording, plate cleanup pp. 449–467 (keep p-468).
+>
+> ---
+>
+
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08, earlier) — OPUSC. XVIII SCOUTED; DECISIONS 1–12 AWAIT WILSON (answered: rulings 542–553 approved)
 >
 > **Scouting sheet:** `manual-review/constitutiones-narbonenses-pilot-scouting.md` (Sonnet, ruling 540; scouting only, no chunk built). Opusc. XVIII = pp. 449–467, +132 verified on all 18 folio leaves, 115 notes, no corrigenda, no printed Explicit, p. 468 = XIX's clean opening. Legislation: paragraphs UNNUMBERED, cite = `Rubr. N`. Body *genuinae et authenticae* (Bonaventure compiler/promulgator for the Chapter of Narbonne 1260; one codex, Vat. 7339); Definitiones (Fir.-only tail), Rubricae Breviarii (Pisa 1263) unlabelled; **Additamentum** (editors: *probabiliter alius auctoris*, Lyons 1274) proposed NEW label `alius-capituli` (NO PRECEDENT; alt `spurium`). Six chunks (5,5,5,4,4,1 pp.), ≈ 1.8M (1.4–2.3M), ⭐ Sonnet.
 >
