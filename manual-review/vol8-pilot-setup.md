@@ -974,3 +974,17 @@ The docket of `manual-review/vol8-constitutiones-narbonenses-workclose-gate.md` 
 570. Opusc. XIX (*Epistolae officiales*) model / go: **NOT approved, unanswered.**
 571. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
 570 (answered, Wilson 2026-12-08: "Go on scout"). **Opusc. XIX *Epistolae officiales* (pp. 468–474) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk. 571 (push) still unanswered.
+
+## Vol VIII rulings 572–580 — Opusc. XIX *Epistolae officiales* mini-pilot (Wilson, 2026-12-08: "Yes on all")
+
+Scouting sheet: `manual-review/epistolae-officiales-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 571 + decision number; full text in the sheet).
+
+572. **Burn approved:** build Opusc. XIX (1 chunk + work-close gate + apply, ≈ 0.85M, range 0.65–1.15M), Sonnet, with the full manual second pass; the go covers running the gate straight after the chunk (stop at its docket). Stop and ask if the projection passes ≈ 1.15M. Push and deploy not covered (488).
+573. One chunk `bon-epoff` (pp. 468–474, Letters I–VII).
+574. id `bon-epoff`, slug / book 40 / title as decision 3.
+575. Each letter a heading inside the chunk; no `paragraphs:` field (I–II ¶¶ 1–5 printed, III–VII unnumbered).
+576. No attribution label.
+577. Narbonne register (551/567) binds, plus the new rows tabled.
+578. Roman calendar dates kept as printed; modern equivalent in Notes.
+579. Source slips transcribed as printed (e.g. p. 473 n. 2 "Opusc. XVII" for XVIII), recorded in Notes.
+580. Letter VII's Rule fragment reuses `bon-exreg-c5-6` English (494/521).
