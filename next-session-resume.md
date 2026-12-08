@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c4-6` BUILT; NEXT = `bon-narb-c7-9`
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c7-9` BUILT; NEXT = `bon-narb-c10-12`
+>
+> **Done:** `vol8/bon-narb-c7-9.md` (pp. 457–461, Rubrics VII–IX, 18 apparatus entries: 457 nn. 3–6 = 4, 458 = 5, 459 = 2, 460 = 2, 461 nn. 1–5 = 5; no runover (ledger `-`); 16 worn forms kept as printed; zero `[?]`; no slips; one Rule fragment (Rubr. VIII), a variant; six bracket spans; second pass done per page, one change (p. 457 `nt`); title "Rubr. 7–9"; `KNOWN_TOTALS_VOL8` 457–461 set (461 = 6 with n. 6 PENDING); commit 3b6b7d5c). Its `## Notes` carries the register additions (Scrutators, Poor Ladies, legitimate act, light/grave person, workshops, transmontane/cismontane, the *providere de* pattern), marginalia and bracket list.
+>
+> **Next: `bon-narb-c10-12`** (Rubrics X–XII, `division: 10`, `rubrics: "10-12"`, pp. 461–464). Starts mid-leaf p. 461 L (≈ 0.55) at `De Capitulo provinciali.` / `Rubrica X.` (*Cum Regula dicat, quod « Ministri et Custodes possint in singulis Provinciis Fratres ad Capitulum convocare »*), after *... maxime in vestimentis, cibis et lectis.* (c7-9's last words). **p. 461 apparatus n. 6** (*E noverint*, right column, Rubr. X) is THIS chunk's (`KNOWN_TOTALS_VOL8[461]` = 6 already set; 7 entries p. 462 predicted, 2 p. 463, 11 p. 464 shared with Definitiones: fix the p. 464 end on the plate, Rubr. XII ends in the left column and Definitiones open at p. 464 R ≈ 0.52). The Rubr. X glosses of p. 461 (`...d fiat / ...i anno.`, `...vocali- / ...ons.`, and the right column's `De Discretis.`, `Capitulum Guardiani.`, `Quid portan- / dum sit ad Capitulum.`, `De excessi- / bus Superio- / rum.`, `Modus pro- / cedendi.`) are this chunk's. Rubr. X has a Rule fragment (« Ministri et Custodes possint in singulis Provinciis Fratres ad Capitulum convocare »): reuse the Rule-block English via `tools/rule-concordance.py`. Two Trier notes are expected in this span (sheet: p. 464 and p. 463). Follow the c1-3 / c4-6 / c7-9 Notes pattern. **Open at the work-close gate (unchanged):** `VOL8_WORKS` row, Rule concordance across chunks, `author_note` code wiring, *locis*/"houses" penalty wording, plate cleanup pp. 449–467 (keep p-468).
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08, earlier) — OPUSC. XVIII: `bon-narb-c4-6` BUILT; NEXT = `bon-narb-c7-9`
 >
 > **Done:** `vol8/bon-narb-c4-6.md` (pp. 453–457, Rubrics IV–VI, 35 apparatus entries: 453 nn. 5–11 = 7, 454 = 10, 455 = 6, 456 = 10, 457 nn. 1–2 = 2; one gutter runover `p.455 n.5` (Trier), no page runover; 17 worn forms kept as printed; zero `[?]`; no slips; 3 Rule fragments, all variants; six bracket spans; second pass done per page with the apparatus and marginalia re-read; title "Rubr. 4–6"; `KNOWN_TOTALS_VOL8` 453–457 set (457 = 6 with nn. 3–6 PENDING); ledger line added; commit 0eb9c683). Its `## Notes` carries the register additions, marginalia and bracket list.
 >
