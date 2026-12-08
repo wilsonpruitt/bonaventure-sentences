@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-07) — `bon-sermo-n1-22` BUILT (pp. 438–443); NEXT = `bon-sermo-n23-41`
+> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVII TEXT COMPLETE; NEXT = THE OPUSC. XVII WORK-CLOSE GATE
+>
+> **Built:** `vol8/bon-sermo-n23-41.md`, ¶¶ 23–41 plus the unnumbered closing paragraph and the printed Explicit, pp. 443–448 (pdf 575–580), 38 apparatus entries (443 n.10 only · 444=11 · 445=5 · 446=9 · 447=6 · 448=6) plus `tr-corrigenda-p446`, zero `[?]`; commit `35032c23`. With `bon-sermo-n1-22` (`bfbe18e9` + `75bf98e2`) the whole of Opusc. XVII is on disk. Runover ledger line `p.444 n.7:gutter, p.445 n.3:gutter, p.446 n.4:gutter, p.447 n.5:gutter, p.448 n.4:gutter`; `KNOWN_TOTALS_VOL8` 443 is 10 with no PENDING left, 444–448 added; suite: apparatus checker vol8 91 chunks / 4588 entries all passed, census rosters agree (vol8 91 chunks on disk, 91 in ledger, 282 runovers), validate-chunk 1 checked 0 failed, tsc clean. Rendered title "nn. 23–41" confirmed in `content.json`. Rule concordance of this chunk: 81 fragments, 58 PASS, 0 FAIL, 5 VARIANT, 17 NON-RULE, 1 SHORT.
+>
+> **NEXT = the Opusc. XVII work-close gate. It inherits:** (1) **the `VOL8_WORKS` row** (not added by either chunk); (2) **Rule-quotation concordance across both chunks**, including the variant-Latin quotations the script does not pass (listed in each chunk's Notes; chunk 2's ¶ 34 *Moneo et exhortor* is rendered without "I" to keep the block's words); (3) **corrigendum p. 446 n. 4** (`v. 11` -> `v. 22`, applied in chunk 2 with `tr-corrigenda-p446`) and **the p. 438 n. 1 slip** (ruling 523, chunk 1, recorded not emended); (4) **plate cleanup pp. 438–448**, keeping `p-449` (Opusc. XVIII).
+>
+> ---
+>
+> **(superseded)** # NEW START HERE (2026-12-07) — `bon-sermo-n1-22` BUILT (pp. 438–443); NEXT = `bon-sermo-n23-41`
 >
 > **Built (rulings 517–527):** `vol8/bon-sermo-n1-22.md`, ¶¶ 1–22, pp. 438–443 (pdf 570–575), 61 apparatus entries (438=7 · 439=10 · 440=13 · 441=11 · 442=11 · 443=9), zero `[?]`; commits `bfbe18e9` + title fix `75bf98e2`. Runover ledger (`p.438 n.4:gutter, p.438 n.7:page, p.439 n.5:gutter, p.443 n.6:gutter`; p. 440 has none) and all marginalia pp. 438–443 re-verified on fresh plate crops. Suite green (apparatus vol8 90 chunks / 4550 entries with p. 443 PENDING n.10; census; 90/90 chunks valid; `npx tsc` clean; content.json differs only by the new chunk; rendered title "nn. 1–22").
 >
