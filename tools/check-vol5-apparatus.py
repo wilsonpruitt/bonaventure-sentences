@@ -7683,7 +7683,11 @@ KNOWN_TOTALS_VOL8 = {
     450: 7,  # narb-c1-3; n.4 runs over the gutter (generali- | bus). Gutter 1147-1153.
     451: 5,  # narb-c1-3; n.3 runs over the gutter (sine | consutura). Gutter 963-966.
     452: 3,  # narb-c1-3; n.1 runs over the gutter (de proximo | non necessaria). Gutter 1156-1158.
-    453: 11, # narb-c1-3 nn.1-4 (amoveantur, aurifrigiatos, utantur in bracket, de illa; Rubr. III) / nn.5-11 PENDING for bon-narb-c4-6 (n.5 at hora sexta, Rubr. IV). Gutter 977-980.
+    453: 11, # narb-c1-3 nn.1-4 (amoveantur, aurifrigiatos, utantur in bracket, de illa; Rubr. III) / nn.5-11 narb-c4-6 (n.5 at hora sexta, Rubr. IV; Trier nn.5 and 11). Gutter 977-980.
+    454: 10, # narb-c4-6; no runover. Gutter 1148.
+    455: 6,  # narb-c4-6; n.5 (Trier) runs over the gutter. Gutter 966-968.
+    456: 10, # narb-c4-6; no runover. Gutter 1138-1142.
+    457: 6,  # narb-c4-6 nn.1-2 (suam, provinciali) / nn.3-6 PENDING for bon-narb-c7-9. Gutter 982-985.
 }
 
 KNOWN_TOTALS_BY_VOL = {
