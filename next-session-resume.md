@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVI CLOSED; 501–514 APPLIED; NEXT = OPUSC. XVII SCOUTING (515 unanswered)
+> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVII SCOUTED; DECISIONS 1–11 AWAIT WILSON
+>
+> Opusc. XVII *Sermo super Regulam* (pp. 438–448, PDF 570–580, +132 holds) scouted on Sonnet (515 "Go"); sheet `manual-review/sermo-regulae-pilot-scouting.md`; **no chunk built.** **ONE sermon, ¶¶ 1–41, 99 notes, ≈ 100 marginalia; theme Phil. 3:16 and a 4 × 4 scheme; printed `Explicit Sermo super Regulam Fratrum Minorum.` at p. 448; clean leaf to XVIII (p. 449).** Genuine per Prolegomena **C. II § 7, p. LXXIII** (editio princeps; one codex, XVI's G). Findings: **p. 438 n. 1 cites `Prolegomena c. I. § 17`, a printed slip for C. II § 7**; **p. 758 Corrigenda row `446 nota 4`: `V. 11` → `V. 22`**; **≈ 110 Rule quotations in guillemets (all 12 chapters + the Bull) bind ruling 494** (script concordance from `vol8/bon-exreg-*.md`). Proposed manifest: one chunk `bon-sermo` (book 38, slug `sermo-super-regulam`, `type: opusculum`); burn ≈ 1.05M (0.80–1.50M), ⭐ Sonnet. **Decisions 1–11 = rulings 517–527** (517 burn go; 518 one chunk, partial precedent `bon-qsc-q4`; 519 title/Explicit; 520 no attribution; 521 Rule quotations; 522 Corrigenda; 523 n. 1 slip; 524 cross-refs / J-list; 525 standing rulings; 526 new register rows; 527 one gate + plate deletion). **516 (push) still NOT approved; deploys held (488).** Plates p-438…p-449 on disk (keep p-449 for XVIII).
+>
+> ---
+>
+> **(superseded)** # NEW START HERE (2026-12-07) — OPUSC. XVI CLOSED; 501–514 APPLIED; NEXT = OPUSC. XVII SCOUTING (515 unanswered)
 >
 > **Wilson answered "approve all"**: items 501–512 and 514 of `manual-review/vol8-expositio-regulae-workclose-gate.md` APPLIED as their ⭐ (rulings section appended to `manual-review/vol8-pilot-setup.md`, applied-status table at the foot of the gate file). **501**: 110 worn-type non-words restored as printed in pp. 406–437 (c3 21, c4a 14, c4b 2, c5-6 7, c7-9 38, c10 22, c11-12 6), Notes rewritten, worn H read H, pixel-marginal sites listed sound, English unchanged, lemma check unchanged. 502 six `CROSSREF_SLIPS` (slips 64 / 0 stale), 503 `authorities.tsv` +175 committed, 504 c1 n. 3 + exceptions paragraphs, 505 register harmonised (no stray "Religion" / "Provincial Ministers" / "Minister General" outside the bulls), 506 divisions map + c10 `paragraphs`, 507 p. 432 n. 7 `n. 10` applied, 508–511 ratified / recorded (J-46), 512 `VOL8_WORKS` row complete, **514 Opusc. XVI CLOSED 2026-12-07**. Suite green (498 entries, census 89/89, `validate-chunk` 10/0, `check-live-flags` the one printed `[?]` of p. 419 n. 11, `build-content` 2,549, `tsc` 0, Tome VIII 432/676).
 >
