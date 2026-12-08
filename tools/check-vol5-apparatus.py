@@ -7687,7 +7687,11 @@ KNOWN_TOTALS_VOL8 = {
     454: 10, # narb-c4-6; no runover. Gutter 1148.
     455: 6,  # narb-c4-6; n.5 (Trier) runs over the gutter. Gutter 966-968.
     456: 10, # narb-c4-6; no runover. Gutter 1138-1142.
-    457: 6,  # narb-c4-6 nn.1-2 (suam, provinciali) / nn.3-6 PENDING for bon-narb-c7-9. Gutter 982-985.
+    457: 6,  # narb-c4-6 nn.1-2 (suam, provinciali) / narb-c7-9 nn.3-6 (iniungant, quia, autem, carcere; Rubr. VII). No runover. Gutter 984-985.
+    458: 5,  # narb-c7-9; no runover. Gutter 1135.
+    459: 2,  # narb-c7-9; no runover. Gutter 982.
+    460: 2,  # narb-c7-9; no runover. Gutter 1152.
+    461: 6,  # narb-c7-9 nn.1-5 (ex, provincialis, Fratrum, conventualem, commorari; Rubr. IX) / n.6 (noverint, Rubr. X) PENDING for bon-narb-c10-12. No runover. Gutter 955.
 }
 
 KNOWN_TOTALS_BY_VOL = {
