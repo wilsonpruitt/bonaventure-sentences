@@ -875,3 +875,24 @@ Scouting sheet: `manual-review/expositio-regulae-pilot-scouting.md` § Decisions
 498. Sigla A–G as printed.
 499. New register rows ratified provisionally until the gate.
 500. One work-close gate at p. 437 incl. the lemma = block word-for-word check; no shakedown.
+
+## Vol VIII rulings 501–516 — the *Expositio super Regulam* work-close gate (Wilson, 2026-12-07: "approve all")
+
+The docket of `manual-review/vol8-expositio-regulae-workclose-gate.md` § Docket, items 501–512 and 514, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 513 is approved, its deletion carried out separately by the coordinator. Items 515 and 516 are NOT approved.
+
+501. **D1 applied, the 478 rule uniform across the work:** pp. 406–437 (c3 … c11-12) re-read at <= 2x by four bounded Sonnet passes (pp. 406–413, 414–421, 422–429, 430–437); decisive worn-type non-words restored AS PRINTED in the Latin body, the Rule blocks and the La apparatus: **110 forms** (c3 21, c4-n1-11 14, c4-n12-22 2, c5-6 7, c7-9 38 including ten in the Cap. IX Rule block, c10 22 including twelve in the Cap. X Rule block, c11-12 6; c1, c2a, c2b already conformed). Each chunk's Notes: the stricter "arch AND independent OCR" sentence superseded, a "Restored as printed" list with the sound reading, and the pixel-marginal / moderate-confidence sites (agent readings marked moderate or medium, margins, small-face apparatus u/n/a) listed as read sound. The printer's regular worn capital H (`Il-` for *H-*) is read *H* (as c4's own Notes held). English unchanged; the lemma script (substring check of the italic English lemmas against the Rule-block English) gives the same result after the changes as before them.
+502. **Six `CROSSREF_SLIPS` added** (c2-n1-12 p. 401 nn. 1, 3 ×3; c11-12 p. 435 n. 9; c4-n12-22 p. 417 n. 3 `ibid`); ledger three-step re-run: printed slips 58 → 64 annotated, 0 stale.
+503. **`index/authorities.tsv` +175 `bon-exreg` rows committed** with `citations.tsv` and the QA report (ruling 282 effect; the gate counted +176 before 501 changed some Latin).
+504. **D4 applied:** c1 n. 3 English lemma *this is* → *is this, namely …*; a "ruling 494 exceptions" paragraph in c1, c2-n1-12, c3, c5-6, c7-9, c10 (now five exceptions, incl. n. 3), c11-12.
+505. **D5 applied:** *Religio* → "this religious order" / "the Order" / "the religious life" at the c7-9, c10 and c11-12 sites (c7-9 register row corrected); *Provincial Ministers* → *provincial Ministers* (c1, c2-n1-12); *Minister General* → *general Minister* (c1, c4-n12-22, c11-12); bulls and the Cap. II capitals unchanged.
+506. **D6 applied:** `divisions` map completed (Chapter I … IV, Chapters V–VI, VII–IX, Chapter X, Chapters XI–XII Conclusion Confirmation); c10 `paragraphs: "1-11"`. A full `site/out` build is checked before the Vol VIII close.
+507. **p. 432 n. 7 corrigendum, option (a):** `n. 11` → `n. 10` in the La and En of the note; `tr-corrigenda-p432` rewritten to the ruling 420 shape; the body keeps *Gregorius*.
+508. **Ratified:** *portare* conflict with Opusc. XV left (no retrofit).
+509. **J-46 recorded** in `vol8-apologia-pauperum-gate.md`; the printed `[?]` of p. 419 n. 11 ratified as printed, `check-live-flags` reports it (2 lines), no allowlist.
+510. **Register rows of 499 ratified** as built (Chapter of Pentecost etc.), binding on Opusc. XVII–XXIV.
+511. **Scouting corrections recorded** (the gate's Pass 10 table); no edit.
+512. **`VOL8_WORKS` row** `expositio-regulae`, pp. 391–437, `complete: true`, Classis II (Classis II stays incomplete).
+513. **Plate deletion pp. 391–437 (keep p-438): approved**; carried out separately by the coordinator after 501, not by this apply.
+514. **Opusc. XVI CLOSED** 2026-12-07.
+515. Opusc. XVII (*Sermo super Regulam*, pp. 438–448) model / go: **NOT approved, unanswered.**
+516. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).

@@ -242,3 +242,27 @@ None. The defects are listed, not fixed. The ledger trio moved `index/authoritie
 ## SUITE AT THE GATE (2026-12-07)
 
 Apparatus vol8 89 chunks / 4,489 entries (exreg 498) · census 89 / 89, 273 runovers (exreg 37), "Rosters agree" · `validate-chunk` 10 × 1 / 0 failed · live `[?]` 2 lines, both the printed `[?]` of p. 419 n. 11 · polish-style CLEAN (89) · `build-content` 37 books, 2,549 / 2,549 · `tsc` 0 · `build-progress` warns only for the absent row (Tome VIII 432 / 676) · ledger three-step: slips 58 / 0 stale, 12,110 backlinks, `authorities.tsv` +176 (restored) · lemma check 237 pass / 21 exceptions / 1 drift.
+
+
+## APPLIED STATUS (2026-12-07, after Wilson's "approve all" = items 501-512 and 514 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 501 D1 | APPLIED: pp. 406-437 re-read at <= 2x; 110 worn-type non-words restored as printed (c3 21, c4a 14, c4b 2, c5-6 7, c7-9 38, c10 22, c11-12 6); Notes in each chunk rewritten (stricter test superseded, restored list, marginal sites listed sound); the printer's worn H read H; English unchanged; lemma check unchanged |
+| 502 D2 | APPLIED: six `CROSSREF_SLIPS`; slips 58 -> 64 annotated, 0 stale |
+| 503 authorities | APPLIED: `index/authorities.tsv` +175 `bon-exreg` rows committed (gate counted +176; 501 changed some Latin) |
+| 504 D4 | APPLIED: c1 n. 3 lemma; exceptions paragraph per chunk; c10 count corrected |
+| 505 D5 | APPLIED: Religio / provincial Ministers / general Minister harmonised; grep of the ten chunks leaves no stray "Religion", "Provincial Ministers" or "Minister General" outside the bulls |
+| 506 D6 | APPLIED: `divisions` map; c10 `paragraphs: "1-11"` |
+| 507 D8 | APPLIED (a): `n. 10` in La and En of p. 432 n. 7; `tr-corrigenda-p432` in the 420 shape |
+| 508 | RATIFIED: portare vs Opusc. XV left |
+| 509 | RECORDED: J-46; the p. 419 `[?]` ratified as printed |
+| 510 | RATIFIED: register rows of 499 |
+| 511 | RECORDED: scouting corrections |
+| 512 D9 | APPLIED: `VOL8_WORKS` row, `complete: true` |
+| 513 plates | APPROVED; deletion carried out separately by the coordinator (after 501) |
+| 514 close | CLOSED 2026-12-07 |
+| 515 Opusc. XVII model / go | NOT approved, unanswered |
+| 516 push | NOT approved, unanswered (deploys held to the Vol VIII close, 488) |
+
+Suite after the apply: apparatus vol8 89 chunks / 4,489 entries (exreg 498) · census 89 / 89, 273 runovers, "Rosters agree" · `validate-chunk` 10 x 1 / 0 failed · `check-live-flags` 2 lines (the printed `[?]` of p. 419 n. 11) · polish-style CLEAN (89) · `build-content` 37 books, 2,549 / 2,549 · `tsc` 0 · `build-progress` Tome VIII 432 / 676, no warning · ledger: slips 64 / 0 stale, 12,104 backlinks.

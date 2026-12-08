@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XVI WORK-CLOSE GATE RUN; DOCKET 501–516 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVI CLOSED; 501–514 APPLIED; NEXT = OPUSC. XVII SCOUTING (515 unanswered)
+>
+> **Wilson answered "approve all"**: items 501–512 and 514 of `manual-review/vol8-expositio-regulae-workclose-gate.md` APPLIED as their ⭐ (rulings section appended to `manual-review/vol8-pilot-setup.md`, applied-status table at the foot of the gate file). **501**: 110 worn-type non-words restored as printed in pp. 406–437 (c3 21, c4a 14, c4b 2, c5-6 7, c7-9 38, c10 22, c11-12 6), Notes rewritten, worn H read H, pixel-marginal sites listed sound, English unchanged, lemma check unchanged. 502 six `CROSSREF_SLIPS` (slips 64 / 0 stale), 503 `authorities.tsv` +175 committed, 504 c1 n. 3 + exceptions paragraphs, 505 register harmonised (no stray "Religion" / "Provincial Ministers" / "Minister General" outside the bulls), 506 divisions map + c10 `paragraphs`, 507 p. 432 n. 7 `n. 10` applied, 508–511 ratified / recorded (J-46), 512 `VOL8_WORKS` row complete, **514 Opusc. XVI CLOSED 2026-12-07**. Suite green (498 entries, census 89/89, `validate-chunk` 10/0, `check-live-flags` the one printed `[?]` of p. 419 n. 11, `build-content` 2,549, `tsc` 0, Tome VIII 432/676).
+>
+> **513 (plate deletion pp. 391–437, keep p-438)** approved; the coordinator carries it out. **515 (Opusc. XVII *Sermo super Regulam*, pp. 438–448: model + go) and 516 (push, `git push origin master`) are NOT approved, unanswered.** Deploys held to the Vol VIII close (ruling 488). **Next = Opusc. XVII scouting once Wilson answers 515.** Binding on it: the 505 register, one-translation-one-home (link to the Opusc. XVI chunk, never re-translate a chapter), and the 501 worn-type rule from the first leaf.
+>
+> ---
+>
+> **(superseded)** # START HERE (2026-12-07) — OPUSC. XVI WORK-CLOSE GATE RUN; DOCKET 501–516 AWAITS WILSON
 >
 > **Gate file:** `manual-review/vol8-expositio-regulae-workclose-gate.md` (commit `6edbfcfa`, local only, not pushed, not deployed). Read-only: nothing applied. Suite green (498 entries, census 89/89, 37 runovers, `validate-chunk` 10/0, `tsc` 0). The three-step ledger WAS re-run and changes git: `index/authorities.tsv` +176 `bon-exreg` rows (restored to HEAD; committed only on item 503).
 >

@@ -2379,8 +2379,14 @@ const WORKS = {
     divisionLabel: "Chapters",
     countLabel: "twelve chapters",
     divisions: {
-      1: "Caput I",
-      2: "Caput II",
+      1: "Chapter I",
+      2: "Chapter II",
+      3: "Chapter III",
+      4: "Chapter IV",
+      5: "Chapters V–VI",
+      7: "Chapters VII–IX",
+      10: "Chapter X",
+      11: "Chapters XI–XII, Conclusion, Confirmation",
     },
   },
 };

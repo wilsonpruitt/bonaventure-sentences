@@ -1658,7 +1658,18 @@ CROSSREF_SLIPS = [
     ("bon-exreg-c7-9", "apparatus:p429-14", "pag. 312",
      "`Sbaralea, loc. cit. n. 13. pag. 312` is a page of the Bullarium Franciscanum, an outside work, not p. 312 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),
     ("bon-exreg-c7-9", "apparatus:p429-14", "pag. 347",
-     "`Sbaralea, loc. cit. n. 60. pag. 347` is a page of the Bullarium Franciscanum, an outside work, not p. 347 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),
+     "`Sbaralea, loc. cit. n. 60. pag. 347` is a page of the Bullarium Franciscanum, an outside work, not p. 347 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)"),    ('bon-exreg-c2-n1-12', 'apparatus:p401-1', 'pag. 198',
+     "cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)"),
+    ('bon-exreg-c2-n1-12', 'apparatus:p401-3', 'pag. 6',
+     "cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-proem-q1+bon-sent-I-proem`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)"),
+    ('bon-exreg-c2-n1-12', 'apparatus:p401-3', 'pag. 198',
+     "cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)"),
+    ('bon-exreg-c2-n1-12', 'apparatus:p401-3', 'pag. 312',
+     "cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d17-p2-a1-q2`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)"),
+    ('bon-exreg-c11-12', 'apparatus:p435-9', 'pag. 400',
+     "cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d22-dubia`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c11-12; item 502, J-44 class)"),
+    ('bon-exreg-c4-n12-22', 'apparatus:p417-3', 'ibid',
+     'the `ibid` is the word *ibidem* inside the Vat. variant (*et subinde D omittit ibidem*), not a back-reference; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n12-22; item 502)'),
 ]
 
 

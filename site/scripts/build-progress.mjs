@@ -226,6 +226,7 @@ const VOL8_WORKS = [
   { slug: "determinationes-quaestionum", title: "Determinations of Questions concerning the Rule of the Friars Minor", first: 337, last: 374, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 414-428; complete: true at the work-close gate (item 435, 2026-12-06)
   { slug: "quare-fratres-minores", title: "Why the Friars Minor Preach and Hear Confessions", first: 375, last: 385, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 441-452; complete: true at the work-close gate (item 460, 2026-12-06)
   { slug: "sandaliis-apostolorum", title: "Letter on the Sandals of the Apostles", first: 386, last: 390, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 468-476; complete: true at the work-close gate (item 483, 2026-12-07)
+  { slug: "expositio-regulae", title: "Exposition on the Rule of the Friars Minor", first: 391, last: 437, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 489-500; complete: true at the work-close gate (item 512, 2026-12-07)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

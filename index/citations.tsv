@@ -51627,7 +51627,7 @@ bon-exreg-c10	8	apparatus:p434-8	p434-8	scripture	apparatus-explicit	I. Cor. 4, 
 bon-exreg-c10	8	apparatus:p435-1	p435-1	scripture	apparatus-explicit	Matth. 5, 10	Matth 5:10	A	verse			
 bon-exreg-c11-12	8	latin_body	p436-5	scripture	body-ordinal	ad Hebraeos secundo	Hebr 2:1	B	verse			
 bon-exreg-c11-12	8	apparatus:p435-6	p435-6	scripture	apparatus-explicit	Matth. 5, 27	Matth 5:27	A	verse			
-bon-exreg-c11-12	8	apparatus:p435-9	p435-9	crossref	page	pag. 400	bon-sent-I-d22-dubia		chunk			
+bon-exreg-c11-12	8	apparatus:p435-9	p435-9	crossref	page	pag. 400			unresolvable			
 bon-exreg-c11-12	8	apparatus:p436-2	p436-2	scripture	apparatus-explicit	I. Cor. 13, 3	1Cor 13:3	A	verse			
 bon-exreg-c11-12	8	apparatus:p437-6	p437-6	crossref	page	pag. 391	bon-exreg-c1		chunk			
 bon-exreg-c11-12	8	apparatus:p437-8	p437-8	scripture	apparatus-explicit	Ps. 64, 12	Ps 64:12	A	verse			
@@ -51675,11 +51675,11 @@ bon-exreg-c2-n1-12	8	apparatus:p399-9	p399-9	scripture	apparatus-explicit	Isai. 
 bon-exreg-c2-n1-12	8	apparatus:p399-10	p399-10	crossref	page	supra pag. 278, nota 3	bon-apol-c7-a		chunk			fn-p278-3
 bon-exreg-c2-n1-12	8	apparatus:p400-1	p400-1	crossref	page	supra pag. 289, nota 10	bon-apol-c8		chunk			fn-p289-10
 bon-exreg-c2-n1-12	8	apparatus:p400-4	p400-4	crossref	relative-bare	ibid.			unresolvable			
-bon-exreg-c2-n1-12	8	apparatus:p401-1	p401-1	crossref	page	pag. 198	bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3		page-multi			
-bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 6	bon-sent-I-proem-q1+bon-sent-I-proem		page-multi			
+bon-exreg-c2-n1-12	8	apparatus:p401-1	p401-1	crossref	page	pag. 198			unresolvable			
+bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 6			unresolvable			
 bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	relative-bare	loc. cit.			unresolvable			
-bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 198	bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3		page-multi			
-bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 312	bon-sent-I-d17-p2-a1-q2		chunk			
+bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 198			unresolvable			
+bon-exreg-c2-n1-12	8	apparatus:p401-3	p401-3	crossref	page	pag. 312			unresolvable			
 bon-exreg-c2-n13-26	8	latin_body	p402-6	scripture	body-ordinal	Matthaei decimo	Matth 10:10	B	verse			
 bon-exreg-c2-n13-26	8	latin_body		scripture	body-ordinal	Matthaei decimo	Matth 10	C	chapter			
 bon-exreg-c2-n13-26	8	latin_body	p402-7	scripture	body-ordinal	Actuum duodecimo	Act 12:8	B	verse			
@@ -51866,7 +51866,7 @@ bon-exreg-c4-n12-22	8	apparatus:p417-3	p417-3	scripture	apparatus-explicit	Matth
 bon-exreg-c4-n12-22	8	apparatus:p417-3	p417-3	scripture	apparatus-explicit	Marc. 6, 8	Marc 6:8	A	verse			
 bon-exreg-c4-n12-22	8	apparatus:p417-3	p417-3	scripture	apparatus-explicit	Luc. 9, 3	Luc 9:3	A	verse			
 bon-exreg-c4-n12-22	8	apparatus:p417-3	p417-3	crossref	page	pag. 275, nota 6	bon-apol-c7-a		chunk			fn-p275-6
-bon-exreg-c4-n12-22	8	apparatus:p417-3	p417-3	crossref	anaphor->page	ibid	bon-apol-c7-a		chunk	yes	pag. 275, nota 6	
+bon-exreg-c4-n12-22	8	apparatus:p417-3	p417-3	crossref	anaphor->page	ibid			unresolvable	yes	pag. 275, nota 6	
 bon-exreg-c4-n12-22	8	apparatus:p417-13	p417-13	scripture	apparatus-explicit	Tit. 2	Tit 2	C	chapter			
 bon-exreg-c4-n12-22	8	apparatus:p417-13	p417-13	crossref	page	supra pag. 313, nota 5	bon-apol-c11		chunk			fn-p313-5
 bon-exreg-c4-n12-22	8	apparatus:p418-1	p418-1	crossref	page	supra pag. 314, nota 8	bon-apol-c11		chunk			fn-p314-8
