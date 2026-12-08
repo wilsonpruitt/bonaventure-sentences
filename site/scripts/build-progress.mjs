@@ -230,6 +230,7 @@ const VOL8_WORKS = [
   { slug: "sermo-super-regulam", title: "Sermon on the Rule of the Friars Minor", first: 438, last: 448, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 517-527; complete: true at the work-close gate (item 536, 2026-12-07)
   { slug: "constitutiones-narbonenses", title: "General Constitutions of Narbonne", first: 449, last: 467, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 542-554; complete: true at the work-close gate (item 565, 2026-12-08)
   { slug: "epistolae-officiales", title: "Official Letters", first: 468, last: 474, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 572-580; complete: true at the work-close gate (item 592, 2026-12-08)
+  { slug: "regula-novitiorum", title: "Rule for Novices", first: 475, last: 490, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 597-606; complete: true at the work-close gate (item 613, 2026-12-08)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

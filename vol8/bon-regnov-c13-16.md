@@ -19,7 +19,7 @@ format_version: 1
 # Regula novitiorum, Capp. XIII–XVI
 
 ## Latin
-<!-- page 487 (from the centred heading; Cap. XII's end is c7-12's) -->
+<!-- page 487 -->
 ### Capitulum XIII. *De non iudicando alios.*
 
 1. Cum nulli commissum sit occulta cordis iudicare, sicut dicit Apostolus[^p487-5]: *Nolite ante tempus iudicare, quoadusque veniat Dominus, qui et illuminabit abscondita tenebrarum et manifestabit consilia cordium;* idcirco nunquam te transferas ad aliorum iudicium vel contemptum, sed quandocumque videris, aliquid fieri, quod tibi displiceat, antequam iudices facientem, primo respicias temetipsum, utrum in te invenias aliquid reprehensibile; quodsi inveneris, tunc in illo, in quo alium iudicas, temetipsum condemna, dicendo cum Propheta[^p487-6]: *Ego sum qui peccavi, ego sum qui inique egi;* et non sis sicut hypocrita, quia nunquam respicit defectus suos, sed praesumens de se, omnes alios iudicat, detrahit et condemnat et vult videre festucam in oculis ceterorum, trabem autem, quae est in ocnlo suo, non considerat; quem Veritas reprehendit, dicens[^p487-7]: *Hypocrita, eiice primum trabem de oculo tuo, et tunc prospicies et videre poteris festucam in oculo fratris tui.* Unde versus:

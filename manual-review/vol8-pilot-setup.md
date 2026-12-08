@@ -1025,3 +1025,19 @@ Scouting sheet: `manual-review/regula-novitiorum-pilot-scouting.md` § Decisions
 604. Rule fragments via `tools/rule-concordance.py` (494/521); Corrigenda rows (p. 483 nn. 4, 9; p. 484 comma) applied per 420.
 605. Worn numerals (p. 483 n. 6 `⁰`, p. 489 n. 8 `⁶`), marginalia into Notes, ledger lines as the sheet.
 606. **Opusc. XX burn checkpoint (Wilson, 2026-12-08: "go").** Measured: `bon-regnov-c1-2` ≈ 0.53M (one builder stopped mid-chunk; a second finished from its draft, then was sent back for the p. 479 second pass and the 4× digit zoom); `bon-regnov-c3-6` first builder ≈ 0.23M, stopped after pp. 479–480 (draft in `manual-review/draft-bon-regnov-c3-6/`). Cause: dense, heavily worn leaves (u/n throughout) + the mandatory 4× digit zoom exceed one Sonnet session at ~4–5 pp. **Cap raised to ≈ 3.2M for Opusc. XX** (incl. gate + apply). **Manifest unchanged** (four chunks); each builder session now takes ≤ ~2½ pp, handing off via a draft directory + `STATE.md`; only the session that completes a chunk registers and commits it.
+
+## Vol VIII rulings 607–617 — the *Regula novitiorum* work-close gate (Wilson, 2026-12-08: "approve all")
+
+The docket of `manual-review/vol8-regula-novitiorum-workclose-gate.md` § Docket, items 607–613 and 615, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 614 is approved, carried out separately by the coordinator. Items 616 and 617 are NOT approved.
+
+607. **D1 applied (the 501 test uniform across the four chunks):** the builders' undecidable / "read sound" lists re-read once at <= 2x on the plate with the one-letter-swap screen; **10 forms restored as printed**, "(so printed)" in Notes with the sound reading, English unchanged: c1-2 3 (`nnmero`, `consnmmationem`, `hnmiliter`), c3-6 2 (`Matutinnm`, `priinus`), c7-12 2 (`fneris`, `hnmilis`), c13-16 3 (`Snperius`, `snbdidit`, `rebns`). Sites not restored read sound at 2x.
+608. **D2 applied:** c1-2 page markers 477 (La + En) and 478 (La); c13-16 p. 487 marker in the plain form.
+609. **D3 applied:** c1-2 Notes "FORTY APPARATUS ENTRIES"; forms count made true (20 + 3 restored).
+610. **Recorded:** c7-12 Cap. VIII ¶ 2 = NONRULE 0.54 (variant in substance); 52 fragments, 0 FAIL; no `LISTED_EXCEPTIONS` entry.
+611. **Recorded:** register as built (`tools/check-regnov-register.py` exit 0); binding on Opusc. XXI–XXIV.
+612. **Applied:** ledger three-step; `index/authorities.tsv` +74 `bon-regnov-*` rows committed.
+613. **`VOL8_WORKS` row** `regula-novitiorum`, pp. 475–490, `complete: true`, Classis II.
+614. **Plate deletion pp. 475–490 (keep p-491): approved**; carried out separately by the coordinator after this apply.
+615. **Opusc. XX CLOSED** 2026-12-08.
+616. Opusc. XXI (*Epistola continens viginti quinque memorialia*, pp. 491–498) model / go: **NOT approved, unanswered.**
+617. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).

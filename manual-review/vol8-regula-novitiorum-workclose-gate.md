@@ -161,3 +161,19 @@ None to chunks, registry, ledger or plates. Added: this file and `tools/check-re
 ## SUITE AT THE GATE (2026-12-08)
 
 Apparatus vol8 102 chunks / 4,913 entries · census 102 / 102, 308 runovers (272 gutter, 36 page), "Rosters agree" · `validate-chunk` 4 × 1 / 0 failed · live `[?]` only p. 419 n. 11 · polish-style CLEAN · `build-content` 41 books, 2,562 / 2,562 · `build-progress` Tome VIII 485 / 676, one warning (the absent row) · ledger three-step: slips 87 / 0 stale, 12,141 backlinks, **`authorities.tsv` +74 (restored)** · rule concordance 52 fragments: 1 PASS / 0 FAIL / 1 VARIANT / 50 NONRULE · register script exit 0.
+
+## APPLIED STATUS (2026-12-08, after Wilson's "approve all" = items 607-613 and 615 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 607 D1 | APPLIED: uniform 501 re-read at <= 2x of the undecidable / "read sound" lists, one pass (not repeated); **10 forms restored AS PRINTED**: c1-2 3 (`nnmero`, `consnmmationem` p. 478; `hnmiliter` p. 479), c3-6 2 (`Matutinnm` p. 481; `priinus` p. 482), c7-12 2 (`fneris` p. 486; `hnmilis` p. 487), c13-16 3 (`Snperius`, `snbdidit` p. 488; `rebns` p. 489); English unchanged; the c13-16 "remain a gate item" sentence and c7-12's "zero worn forms on pp. 486-487" superseded in the Notes. The re-read is by the builder's eye on 2x tiles plus the one-letter-swap screen: a mixed-confidence, 2x-only reading (sites not restored read sound at 2x) |
+| 608 D2 | APPLIED: `<!-- page 477 -->` (Latin and English), `<!-- page 478 -->` (Latin) in c1-2; c13-16 Latin p. 487 marker normalised |
+| 609 D3 | APPLIED: c1-2 Notes "FORTY APPARATUS ENTRIES"; lay-stack line 40; forms 20 (9 body, 9 apparatus, 2 marginalia) before 607's 3 |
+| 610 D4 | RECORDED: c7-12 Cap. VIII para 2 NONRULE 0.54 (variant in substance); no `LISTED_EXCEPTIONS` entry; 52 fragments, 0 FAIL |
+| 611 | RECORDED: register as built, `tools/check-regnov-register.py` exit 0 after the apply; binding on Opusc. XXI-XXIV |
+| 612 | APPLIED: three-step re-run; diff = `index/authorities.tsv` +74 `bon-regnov-*` rows only; committed |
+| 613 | APPLIED: `VOL8_WORKS` row `regula-novitiorum`, pp. 475-490, `complete: true`, Classis II; `build-progress` no warning |
+| 614 plates | APPROVED; carried out separately by the coordinator, after this apply (p-475...p-490 delete, keep p-491) |
+| 615 close | CLOSED 2026-12-08 |
+| 616 Opusc. XXI model / go | NOT approved, unanswered |
+| 617 push | NOT approved, unanswered (50 unpushed + this apply's commits) |

@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XX WORK-CLOSE GATE RUN; DOCKET 607–617 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XX CLOSED; 607–615 APPLIED; NEXT = OPUSC. XXI SCOUTING (616 unanswered)
+>
+> **Applied** (commits: 607 re-read, then the rest): 607 restored 10 worn forms as printed (c1-2 3, c3-6 2, c7-12 2, c13-16 3), 2x-only reading, mixed confidence; 608 page markers; 609 c1-2 Notes (FORTY, 20 forms); 610–611 recorded; 612 `index/authorities.tsv` +74 committed; 613 `VOL8_WORKS` `regula-novitiorum` `complete: true`; 615 Opusc. XX CLOSED. **614 (delete plates p-475…p-490, keep p-491) approved, coordinator's, NOT done by this apply.** Suite: apparatus vol8 102 / 4,913, census 102 / 102 Rosters agree, validate-chunk 4 x 1 / 0 failed, polish-style CLEAN, rule-concordance 52 fragments 0 FAIL, register exit 0, build-content 41 books 2,562 / 2,562, build-progress no warning, tsc clean.
+>
+> **NEXT = Opusc. XXI scouting (*Epistola continens viginti quinque memorialia*, pp. 491–498); 616 (model, go) is unanswered.** **617 push awaits Wilson** (`git push origin master`); deploys held to the Vol VIII close (488). **For future works: ruling 606's cap of <= ~2½ pp per builder session** (draft directory + `STATE.md`; only the completing session registers and commits).
+
+> # (superseded) NEW START HERE (2026-12-08) — OPUSC. XX WORK-CLOSE GATE RUN; DOCKET 607–617 AWAITS WILSON
 >
 > **Gate run (read-only, Sonnet):** `manual-review/vol8-regula-novitiorum-workclose-gate.md`. Nothing applied. 146 entries, titles/order/Preface/Explicit PASS, all seams and boundaries agree on the plate, register clean (one word per term; new `tools/check-regnov-register.py`), Corrigenda all applied and none further on p-758, Rule fragments 52 / 0 FAIL. **Defects:** D1 worn-type uniformity (3 of 14 sound sites read non-word at ≤2×: `primus` p. 482, `humiliter` p. 479, `humilis` p. 487; 22 kept forms all confirmed), D2 c1-2 lacks page-477 (both languages) and page-478 (Latin) markers, D3 c1-2 Notes "TWENTY-ONE" should be FORTY, D4 c7-12 Rule fragment is NONRULE 0.54 (record). Ledger three-step changes git (`index/authorities.tsv` +74 `bon-regnov` rows; restored to HEAD; commit = item 612).
 >
