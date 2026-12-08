@@ -1009,3 +1009,4 @@ The docket of `manual-review/vol8-epistolae-officiales-workclose-gate.md` § Doc
 594. **Opusc. XIX CLOSED** 2026-12-08.
 595. Opusc. XX (*Regula novitiorum*) model / go: **NOT approved, unanswered.**
 596. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
+595 (answered, Wilson 2026-12-08: "Scouting on sonnet go"). **Opusc. XX *Regula novitiorum* (pp. 475–490) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk. 596 (push) still unanswered.
