@@ -1037,7 +1037,7 @@ The docket of `manual-review/vol8-regula-novitiorum-workclose-gate.md` § Docket
 611. **Recorded:** register as built (`tools/check-regnov-register.py` exit 0); binding on Opusc. XXI–XXIV.
 612. **Applied:** ledger three-step; `index/authorities.tsv` +74 `bon-regnov-*` rows committed.
 613. **`VOL8_WORKS` row** `regula-novitiorum`, pp. 475–490, `complete: true`, Classis II.
-614. **Plate deletion pp. 475–490 (keep p-491): approved**; carried out separately by the coordinator after this apply.
+614. **Plate deletion pp. 475–490 (keep p-491): approved**; carried out separately by the coordinator after this apply. **DONE 2026-12-08**: p-475…p-490 deleted; p-491 kept.
 615. **Opusc. XX CLOSED** 2026-12-08.
 616. Opusc. XXI (*Epistola continens viginti quinque memorialia*, pp. 491–498) model / go: **NOT approved, unanswered.**
 617. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
