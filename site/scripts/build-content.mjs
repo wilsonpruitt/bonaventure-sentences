@@ -333,6 +333,7 @@ const WORK_FACTS = {
   "quare-fratres-minores": { titleEn: "Why the Friars Minor Preach and Hear Confessions", genre: "Treatise", unit: ["text", "texts"] }, // Vol VIII rulings 442-443 (the body and its Additamentum, two chunks)
   "sandaliis-apostolorum": { titleEn: "Letter on the Sandals of the Apostles", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 468-476 (one chunk)
   "expositio-regulae": { titleEn: "Exposition on the Rule of the Friars Minor", genre: "Commentary", unit: ["chapter", "chapters"] }, // Vol VIII rulings 489-500 (ten chunks; the citation unit is `c. N n. M`)
+  "sermo-super-regulam": { titleEn: "Sermon on the Rule of the Friars Minor", genre: "Sermon", unit: ["text", "texts"] }, // Vol VIII rulings 517-527 (two chunks, split at nn. 22 | 23; the citation unit is `n. N`)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2389,6 +2390,22 @@ const WORKS = {
       11: "Chapters XI–XII, Conclusion, Confirmation",
     },
   },
+  // Opusc. XVII, pp. 438-448 (rulings 517-527). TWO chunks, prefix `bon-sermo-`,
+  // `work: sermo-super-regulam`, `type: opusculum`, division 1, `paragraphs:` = the
+  // printed `n.` run in the chunk. Chunk 1 (bon-sermo-n1-22, pp. 438-443) holds the
+  // display stack, the theme and nn. 1-22; chunk 2 (bon-sermo-n23-41, pp. 443-448)
+  // nn. 23-41. No attribution label (ruling 520). Seventh work of Classis II.
+  "sermo-super-regulam": {
+    book: 38,
+    tome: 8,
+    title: "Sermo super Regulam Fratrum Minorum",
+    initial: "I",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Opusculum",
+    divisions: {
+      1: "Sermo super Regulam Fratrum Minorum",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2602,6 +2619,12 @@ function buildWorkChunkTitle(meta) {
     if (meta.chapters) return `Capp. ${meta.chapters[0]}–${meta.chapters[1]}`;
     const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
     return nn ? `Cap. ${meta.division}, nn. ${nn[1]}–${nn[2]}` : `Cap. ${meta.division}`;
+  }
+  // Sermo super Regulam (Vol VIII Opusc. XVII, rulings 517-527): ONE division,
+  // two chunks named by their id suffix (`-n1-22`, `-n23-41`) as "nn. 1-22".
+  if (meta.workSlug === "sermo-super-regulam") {
+    const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
+    return nn ? `nn. ${nn[1]}–${nn[2]}` : `Sermo`;
   }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.

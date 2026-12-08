@@ -52880,6 +52880,84 @@ bon-sand	8	apparatus:p390-6	p390-6	scripture	apparatus-explicit	Act. 1, 1	Act 1:
 bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
 bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	I. Cor. 4, 16	1Cor 4:16	A	verse			
 bon-sand	8	apparatus:p390-9	p390-9	scripture	apparatus-explicit	I. Ioan. 2, 27	1Ioan 2:27	A	verse			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Philippenses tertio	Phil 3	C	chapter			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Corinthios decimo	2Cor 10	C	chapter			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Timotheum primo	1Tim 1	C	chapter			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	Ecclesiastae decimo	Eccle 10	C	chapter			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Romanos primo	Rom 1	C	chapter			
+bon-sermo-n1-22	8	latin_body	p440-10	scripture	body-ordinal	ad Galatas quinto	Gal 5:22	B	verse			
+bon-sermo-n1-22	8	latin_body	p441-4	scripture	body-ordinal	Sapientiae septimo	Sap 7:22	B	verse			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	Threnorum primo	Thren 1	C	chapter			
+bon-sermo-n1-22	8	latin_body	p441-7	scripture	body-ordinal	Ecclesiastici trigesimo octavo	Eccli 38:27	B	verse			
+bon-sermo-n1-22	8	latin_body	p441-8	scripture	body-ordinal	Ecclesiastici septimo	Eccli 7	C	chapter			
+bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	Genesis decimo nono	Gen 19	C	chapter			
+bon-sermo-n1-22	8	latin_body	p441-11	scripture	body-ordinal	Iosue septimo	Ios 7:21	B	verse			
+bon-sermo-n1-22	8	latin_body	p442-4	scripture	body-ordinal	Ieremiae trigesimo quinto	Ierem 35:6	B	verse			
+bon-sermo-n1-22	8	latin_body	p442-11	scripture	body-ordinal	Lucae decimo	Luc 10:42	B	verse			
+bon-sermo-n1-22	8	latin_body		scripture	anaphor->body-ordinal	ibid	Luc 10:42	B	verse	yes	Lucae decimo	
+bon-sermo-n1-22	8	latin_body	p443-4	scripture	body-ordinal	Exodi primo	Exod 1:12	B	verse			
+bon-sermo-n1-22	8	latin_body	p443-6	scripture	body-ordinal	Apocalypsis ultimo	Apoc 22:17	B	verse			
+bon-sermo-n1-22	8	latin_body	p443-9	scripture	body-ordinal	Levitici decimo nono	Lev 19:35	B	verse			
+bon-sermo-n1-22	8	apparatus:p438-2	p438-2	scripture	apparatus-explicit	Phil. 3, 16	Phil 3:16	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-2	p438-2	crossref	page	supra pag. 391, nota 4	bon-exreg-c1		chunk			fn-p391-4
+bon-sermo-n1-22	8	apparatus:p438-2	p438-2	scripture	apparatus-explicit	II. Cor. 10, 16	2Cor 10:16	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-3	p438-3	scripture	apparatus-explicit	Isai. 38, 17	Isai 38:17	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-3	p438-3	scripture	apparatus-explicit	I. Petr. 2, 3	1Petr 2:3	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-4	p438-4	scripture	apparatus-explicit	I. Cor. 11, 7	1Cor 11:7	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-4	p438-4	scripture	apparatus-explicit	I. Cor. 11, 10	1Cor 11:10	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-4	p438-4	scripture	apparatus-explicit	Ps. 102, 5	Ps 102:5	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-4	p438-4	authority	authority:Bonav.	I. Sent. d. 3. p. II. a. 1. q. 1.			excluded			
+bon-sermo-n1-22	8	apparatus:p438-5	p438-5	scripture	apparatus-explicit	Exod. 31, 18	Exod 31:18	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-5	p438-5	crossref	page	supra pag. 391	bon-exreg-c1		chunk			
+bon-sermo-n1-22	8	apparatus:p438-6	p438-6	crossref	page	supra pag. 397	bon-exreg-c2-n1-12		chunk			
+bon-sermo-n1-22	8	apparatus:p438-6	p438-6	scripture	apparatus-explicit	II. Cor. 10, 13	2Cor 10:13	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-6	p438-6	crossref	page	supra pag. 391, nota 4	bon-exreg-c1		chunk			fn-p391-4
+bon-sermo-n1-22	8	apparatus:p438-7	p438-7	crossref	page	supra pag. 318	bon-apol-c12-a		chunk			
+bon-sermo-n1-22	8	apparatus:p438-7	p438-7	scripture	apparatus-explicit	Matth. 10, 22	Matth 10:22	A	verse			
+bon-sermo-n1-22	8	apparatus:p438-7	p438-7	crossref	page	supra pag. 284, nota 8	bon-apol-c7-b		chunk			fn-p284-8
+bon-sermo-n1-22	8	apparatus:p439-1	p439-1	crossref	page	supra pag. 393, nota 4	bon-exreg-c1		chunk			fn-p393-4
+bon-sermo-n1-22	8	apparatus:p439-3	p439-3	scripture	apparatus-explicit	I. Ioan. 1, 5	1Ioan 1:5	A	verse			
+bon-sermo-n1-22	8	apparatus:p439-3	p439-3	scripture	apparatus-explicit	II. Cor. 6, 14	2Cor 6:14	A	verse			
+bon-sermo-n1-22	8	apparatus:p439-4	p439-4	scripture	apparatus-explicit	Eccli. 10, 15	Eccli 10:15	A	verse			
+bon-sermo-n1-22	8	apparatus:p439-7	p439-7	scripture	apparatus-explicit	I. Tim. 6, 10	1Tim 6:10	A	verse			
+bon-sermo-n1-22	8	apparatus:p439-8	p439-8	crossref	page	tom. III. pag. 501, nota 3	bon-sent-III-d23-dubia		chunk			fn-p501-3
+bon-sermo-n1-22	8	apparatus:p439-9	p439-9	scripture	apparatus-explicit	I. Tim. 6, 10	1Tim 6:10	A	verse			
+bon-sermo-n1-22	8	apparatus:p439-10	p439-10	scripture	apparatus-explicit	Eccle. 10, 11	Eccle 10:11	A	verse			
+bon-sermo-n1-22	8	apparatus:p439-10	p439-10	scripture	apparatus-explicit	Rom. 1, 29	Rom 1:29	A	verse			
+bon-sermo-n1-22	8	apparatus:p440-3	p440-3	scripture	apparatus-explicit	II. Mach. 12, 46	2Mach 12:46	A	verse			
+bon-sermo-n1-22	8	apparatus:p440-5	p440-5	scripture	apparatus-explicit	Ps. 67, 29	Ps 67:29	A	verse			
+bon-sermo-n1-22	8	apparatus:p440-8	p440-8	scripture	apparatus-explicit	Matth. 5, 9	Matth 5:9	A	verse			
+bon-sermo-n1-22	8	apparatus:p440-12	p440-12	crossref	page	supra pag. 410, nota 8	bon-exreg-c3		chunk			fn-p410-8
+bon-sermo-n1-22	8	apparatus:p440-13	p440-13	scripture	apparatus-explicit	Psalm. 4, 6	Ps 4:6	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-2	p441-2	scripture	apparatus-explicit	Sap. 4, 13	Sap 4:13	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-5	p441-5	scripture	apparatus-explicit	Thren. 1, 8	Thren 1:8	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-6	p441-6	scripture	apparatus-explicit	Luc. 9, 62	Luc 9:62	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-7	p441-7	scripture	apparatus-explicit	Iob 31, 38	Iob 31:38	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-7	p441-7	scripture	apparatus-explicit	Eccli. 7, 3	Eccli 7:3	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-7	p441-7	scripture	apparatus-explicit	Isai. 11, 2	Isai 11:2	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-7	p441-7	scripture	apparatus-explicit	Luc. 11, 26	Luc 11:26	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-8	p441-8	scripture	apparatus-explicit	Luc. 9, 62	Luc 9:62	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-8	p441-8	scripture	apparatus-explicit	Gen. 19, 26	Gen 19:26	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-8	p441-8	scripture	apparatus-explicit	Gen. 13, 13	Gen 13:13	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-10	p441-10	scripture	apparatus-explicit	Phil. 3, 13	Phil 3:13	A	verse			
+bon-sermo-n1-22	8	apparatus:p441-11	p441-11	crossref	page	tom. IV. pag. 345, nota 1	bon-sent-IV-d14-p2-dubia+bon-sent-IV-d15-p1-littera		page-multi			
+bon-sermo-n1-22	8	apparatus:p442-1	p442-1	crossref	relative-bare	ibid.			unresolvable			
+bon-sermo-n1-22	8	apparatus:p442-2	p442-2	crossref	anaphor->page	ibid.	bon-sent-IV-d14-p2-dubia+bon-sent-IV-d15-p1-littera		page-multi	yes	tom. IV. pag. 345, nota 1	
+bon-sermo-n1-22	8	apparatus:p442-3	p442-3	crossref	page	supra pag. 332, nota 10	bon-trib		chunk			fn-p332-10
+bon-sermo-n1-22	8	apparatus:p442-5	p442-5	crossref	page	supra pag. 423, nota 2	bon-exreg-c5-6		chunk			fn-p423-2
+bon-sermo-n1-22	8	apparatus:p442-6	p442-6	scripture	apparatus-explicit	I. Tim. 6, 7	1Tim 6:7	A	verse			
+bon-sermo-n1-22	8	apparatus:p442-7	p442-7	scripture	apparatus-explicit	Ioan. 6, 15	Ioan 6:15	A	verse			
+bon-sermo-n1-22	8	apparatus:p442-8	p442-8	scripture	apparatus-explicit	II. Cor. 8, 2	2Cor 8:2	A	verse			
+bon-sermo-n1-22	8	apparatus:p442-9	p442-9	scripture	apparatus-explicit	Prov. 13, 7	Prov 13:7	A	verse			
+bon-sermo-n1-22	8	apparatus:p442-10	p442-10	scripture	apparatus-explicit	Tit. 1, 1	Tit 1:1	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-1	p443-1	scripture	apparatus-explicit	Rom. 14, 4	Rom 14:4	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-2	p443-2	scripture	apparatus-explicit	Matth. 7, 3	Matth 7:3	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-4	p443-4	crossref	page	supra pag. 316, nota 10	bon-apol-c12-a		chunk			fn-p316-10
+bon-sermo-n1-22	8	apparatus:p443-4	p443-4	scripture	apparatus-explicit	II. Cor 4, 17	2Cor 4:17	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-5	p443-5	scripture	apparatus-explicit	Rom. 8, 18	Rom 8:18	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-6	p443-6	scripture	apparatus-explicit	II. Petr. 1, 21	2Petr 1:21	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-8	p443-8	scripture	apparatus-explicit	I. Cor. 14, 9	1Cor 14:9	A	verse			
+bon-sermo-n1-22	8	apparatus:p443-9	p443-9	scripture	apparatus-explicit	II. Petr. 2, 20	2Petr 2:20	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p29-8	p29-8	scripture	anaphor->apparatus-explicit	ibid.	1Cor 15:28	A	verse	cross-chunk	bon-sol-prol: I. Cor. 15, 28	
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	Cant. 1, 3	Cant 1:3	A	verse			
 bon-sol-c1-n1-9	8	apparatus:p30-6	p30-6	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
