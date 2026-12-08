@@ -1,6 +1,22 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX SCOUTED; DECISIONS 1–9 AWAIT WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX TEXT COMPLETE (`bon-epoff`); NEXT = THE OPUSC. XIX WORK-CLOSE GATE
+>
+> **Done (Sonnet, rulings 572–580 as approved):** the whole of Opusc. XIX *Epistolae officiales*, pp. 468–474, Letters I–VII, one chunk `vol8/bon-epoff.md`: 64 apparatus entries (p. 468 = 9 · 469 = 11 · 470 = 12 · 471 = 9 · 472 = 6 · 473 = 8 · 474 = 9), four runovers verified on the plate (`p.468 n.2:gutter, p.470 n.5:gutter, p.472 n.6:page, p.473 n.3:gutter`), registry as `bon-sand` (book 40, `WORKS`/`WORK_FACTS`, `KNOWN_TOTALS_VOL8` 468–474, census comment, `index/works.tsv`, ledger, `CROSSREF_SLIPS`). Full second pass on every leaf; suite green. Rendered title "Opusculum" / *Epistolae officiales* / "Official Letters" (as `bon-sand`). **Not pushed, not deployed.**
+>
+> **NEXT = the Opusc. XIX work-close gate** (a short docket). It inherits, all written up in the chunk's `## Notes`:
+> 1. **The `VOL8_WORKS` row** (deliberately NOT added by the build; `complete: true` at the gate, as XV and XVIII).
+> 2. **Register check:** `python3 tools/check-epoff-register.py` (an adaptation of `check-narb-register.py`, saved under `tools/`) was run on the chunk; the Notes list the Narbonne rows honoured and the new rows tabled (*Occurrit* "There occurs", *mando … iniungo* "I charge … and enjoin", *mandamus* "we charge", *concedo* "I grant", Poor Ladies / Sisters, *Religio* by sense, *sumtuosa et curiosa* "sumptuous and curious"). Ratify.
+> 3. **Dates (578):** Roman calendar kept in both languages, modern equivalents in Notes (16 May 1272, 5 Oct 1264, 27 May 1266, 20 Mar 1273; Letter I St George 23 Apr 1257; Letter II after Pentecost 1266, computed 16 May Julian). Ratify.
+> 4. **Source slips (579):** p. 473 n. 2 *Opusculum XVII* (= XVIII; bound to `bon-narb-def`); the Prolegomena's *568-471* (Notes only); Letter I's supplied Datum (n. 11) and its `1277 (pro 1257)`; Letter IV's `(?)`; p. 474 n. 5 *prudentum*. Ratify.
+> 5. **Worn-type forms kept as printed "(so printed)"** (ruling 501 test; listed in the Notes): *ovide* (p. 468 n. 9), *qnam*, *snmtuosa*, *cnius*, *sumtnosa*, *cnrsuum*, *simulqne*, *Fratibus*, *inxta*, *Capitnli*, *Wesensis*, *atqne*, *perpetnam*; the u/n calls are 2× judgments, not measurements. Wilson may want to look at *snmtuosa* (p. 469) and *perpetnam* (p. 473), the two that the text layer reads sound.
+> 6. **The Rule fragment (580):** Letter VII's `« nihil aliud sub caelo in perpetuum habere velitis »` is a VARIANT of Rule c. 6 (not a substring; NONRULE in `rule-concordance.py check`); English lifts the `bon-exreg-c5-6` sub-runs. Ratify.
+> 7. **Index** and **plate cleanup pp. 468–474** (delete the plates for those leaves, **keep p-475, Opusc. XX's opening**; never delete anything else).
+> 8. Open from before, unchanged: the push (`git push origin master`) awaits Wilson's own OK; no deploys until Vol VIII closes (ruling 488).
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX SCOUTED; DECISIONS 1–9 AWAIT WILSON
 >
 > **Done:** Opusc. XIX *Epistolae officiales* scouted on Sonnet (ruling 570): `manual-review/epistolae-officiales-pilot-scouting.md`. **SEVEN letters** (I all provincial Ministers and Custodians, 468–469; II all provincial Ministers, 470–471; III Custodian and Guardian of Pisa, 471; IV Brother Laurence, 471–472; V all Friars, 472–473; VI Abbot of Blois, 473; VII Abbess and Sisters of St Clare, Assisi, 473–474), 64 notes, pp. 468–474; work ends p. 474 on an ornamental rule, p. 475 = Opusc. XX. Proposed ONE chunk `bon-epoff` (book 40); no attribution label; burn ≈ 0.85M (0.65–1.15M), Sonnet. **Open:** Decisions 1–9 = rulings 572–580 await Wilson (no chunk built); 571 push (`git push origin master`) still awaits Wilson; deploys held to the Vol VIII close (488). Plates p-469…p-476 on disk, kept.
 >
