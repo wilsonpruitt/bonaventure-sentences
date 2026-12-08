@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX WORK-CLOSE GATE RUN; DOCKET 581–596 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX CLOSED; 581–594 APPLIED; NEXT = OPUSC. XX SCOUTING (595 unanswered)
+>
+> **Done:** Wilson "approve all": 581–592 and 594 applied (`af5592ca`; rulings in `manual-review/vol8-pilot-setup.md` 581–596, applied-status table at the foot of the gate file): "salutary obedience" in Letters IV–V, 12 June 1299 in Notes, the Prolegomena "568-471" struck (plate prints 468-471), `[^` token removed, `index/works.tsv` row `bon-epoff` committed, `VOL8_WORKS` row `epistolae-officiales` `complete: true`. 593 (delete plates p-468…p-474, KEEP p-475, p-476) approved, carried out separately by the coordinator. Suite green (apparatus 98 / 4,767; census 98 / 98; `build-content` 40 books; tsc 0; Tome VIII 469 / 676; both register checks exit 0).
+>
+> **Awaiting Wilson:** **595** Opusc. XX *Regula novitiorum* (pp. 475–490) model + go (unanswered; scouting first). **596 ⛔ push** (`git push origin master`) unanswered; a push never deploys. Deploys held to the Vol VIII close (488).
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX WORK-CLOSE GATE RUN; DOCKET 581–596 AWAITS WILSON
 >
 > **Done:** the gate ran read-only (`manual-review/vol8-epistolae-officiales-workclose-gate.md`; scripts `tools/check-epoff-register.py`, `tools/check-narb-register.py`). Nothing applied. All seven leaves' footers read on the plate: Latin agrees on all 64 entries. **Defects: D1** the Prolegomena "568-471" is NOT a printed slip (plate prints 468-471; the djvu layer misreads) · **D2** *obedientiam salutarem* "saving" vs Narbonne def's "salutary" (Letters IV, V) · **D3** *pridie Idus Iunii* 1299 = 12 June has no equivalent in the Notes · **D4** the ledger three-step writes an `index/works.tsv` row `bon-epoff` the builder's commit lacks (restored to HEAD; commit it) · **D5** one literal `[^` in the Notes (style scan). Dates arithmetic all right; both worn-type sites (`snmtuosa`, `perpetnam`) confirmed as printed (`perpetnam` the weaker); 11 `CROSSREF_SLIPS` live, no false edge; Rule fragment confirmed.
 >
