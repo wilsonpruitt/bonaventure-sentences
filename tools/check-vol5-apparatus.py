@@ -7717,7 +7717,10 @@ KNOWN_TOTALS_VOL8 = {
     484: 8,  # regnov-c7-12 (Cap. VIII-IX); n.1 is Cap. VIII's title anchor; n.7 runs over the gutter (anchor Hieronymus, left col; tail ends addit: Et | Isidorus). Gutter 1183-1192.
     485: 9,  # regnov-c7-12 (Cap. X); n.5 runs over the gutter (anchor Ambrosius, left col; tail ends Ps. 38. | n. 3.). Gutter 939 body, 940 apparatus.
     486: 7,  # regnov-c7-12 (Cap. XI nn.1-6, Cap. XII n.7); blocks L nn.1-3 / R nn.4-7, no runover. Gutter 1183.
-    487: 9,  # SHARED. regnov-c7-12 nn.1-4 (Cap. XII: Propheta, Propheta, Augustinus, Salomone) / nn.5-9 PENDING for bon-regnov-c13-16 (Cap. XIII: Apostolus, Propheta, dicens, Bernardus, Propheta); n.4 runs over the gutter (anchor Salomone, right col; tail ends Femina decepit, quis bene tutus erit? | Codd. B C L addunt). Gutter 949 body, 955 apparatus.
+    487: 9,  # SHARED. regnov-c7-12 nn.1-4 (Cap. XII: Propheta, Propheta, Augustinus, Salomone) / regnov-c13-16 nn.5-9 (Cap. XIII: Apostolus, Propheta, dicens, Bernardus, Propheta; all filled); n.4 runs over the gutter (anchor Salomone, right col; tail ends Femina decepit, quis bene tutus erit? | Codd. B C L addunt). Gutter 949 body, 955 apparatus.
+    488: 12, # regnov-c13-16 (Cap. XIV); n.1 is Cap. XIV's title anchor (De humili obedientia); n.6 runs over the gutter (tail ends subdidit in hoc | solo gaudet, si quod).
+    489: 9,  # regnov-c13-16 (Cap. XV nn.1-6, Cap. XVI nn.7-9; n.7 is Cap. XVI's title anchor; n.8 prints the worn numeral 6, read 8 by anchor ibi and sequence 7, 6, 9, ruling 605); n.5 runs over the gutter (anchor Augustinus; tail ends inter opera Au- | gust.).
+    490: 6,  # regnov-c13-16 (Cap. XVI tail, the work's last leaf; ends at the printed Explicit); n.6 (Cod. B ending + the Vatican additamentum, ruling 601) runs over the gutter (tail ends bonae in- | dolis). Gutter 1166 body, 1172 apparatus.
 }
 
 KNOWN_TOTALS_BY_VOL = {

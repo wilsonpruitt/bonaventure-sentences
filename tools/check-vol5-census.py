@@ -39,7 +39,7 @@ VOLUMES = [
     ("vol5", "manual-review/vol5-runover-ledger.tsv", "bon-brev-"),
     ("vol6", "manual-review/vol6-runover-ledger.tsv", "bon-eccl-"),
     ("vol7", "manual-review/vol7-runover-ledger.tsv", "bon-luc-"),
-    # vol8 holds several works (bon-trip-, bon-sol-, bon-lv-, bon-fest-, bon-praep, bon-pvs-, bon-regim, bon-alis-, bon-offpass, bon-vit-, bon-apol-, bon-trib (suffix-less), bon-det- (Opusc. XIII), bon-exreg- (Opusc. XVI), bon-sermo- (Opusc. XVII, Sermo super Regulam), bon-narb- (Opusc. XVIII, Constitutiones Narbonenses), bon-quare (suffix-less body; Opusc. XIV), bon-quare-add, bon-sand (suffix-less; Opusc. XV), bon-epoff (suffix-less; Opusc. XIX, Epistolae officiales), bon-regnov- (Opusc. XX, Regula novitiorum), (prol is suffix-less-adjacent), ...); rows are
+    # vol8 holds several works (bon-trip-, bon-sol-, bon-lv-, bon-fest-, bon-praep, bon-pvs-, bon-regim, bon-alis-, bon-offpass, bon-vit-, bon-apol-, bon-trib (suffix-less), bon-det- (Opusc. XIII), bon-exreg- (Opusc. XVI), bon-sermo- (Opusc. XVII, Sermo super Regulam), bon-narb- (Opusc. XVIII, Constitutiones Narbonenses), bon-quare (suffix-less body; Opusc. XIV), bon-quare-add, bon-sand (suffix-less; Opusc. XV), bon-epoff (suffix-less; Opusc. XIX, Epistolae officiales), bon-regnov- (Opusc. XX, Regula novitiorum: c1-2, c3-6, c7-12, c13-16, all four built), (prol is suffix-less-adjacent), ...); rows are
     # written as full slugs, so the default prefix is only the first work's.
     ("vol8", "manual-review/vol8-runover-ledger.tsv", "bon-trip-"),  # + bon-sol-, bon-lv-, bon-fest-, bon-praep (suffix-less), bon-pvs-, bon-regim (suffix-less), bon-alis-, bon-offpass (suffix-less), bon-vit-
 ]
