@@ -45,7 +45,10 @@ export interface Question {
    *  work's principal sentences printed by the editors after it, its author
    *  not named (De sex alis Seraphim's Additamentum, ruling 222); "minus-certum"
    *  = Pars II of the Determinationes quaestionum, kept among the genuine
-   *  works but judged less certain by the editors (ruling 418). Distinct from the
+   *  works but judged less certain by the editors (ruling 418); "alius-capituli"
+   *  = the Additamentum of the Constitutiones Narbonenses, decrees the editors
+   *  hold to belong not to the Narbonne Chapter but, probably, to a later one
+   *  (Lyons 1274), so probably of another author (ruling 550). Distinct from the
    *  work-level `Book.attribution` ("dubium"). */
   attribution?: ChunkAttribution;
   /** The chunk has no printed subtitle and its titles are its incipit
@@ -53,7 +56,7 @@ export interface Question {
   titleIsIncipit?: boolean;
 }
 
-export type ChunkAttribution = "spurium" | "compilatio" | "adauctum" | "interpolatio" | "tabula" | "minus-certum";
+export type ChunkAttribution = "spurium" | "compilatio" | "adauctum" | "interpolatio" | "tabula" | "minus-certum" | "alius-capituli";
 
 export interface Distinction {
   id: number;

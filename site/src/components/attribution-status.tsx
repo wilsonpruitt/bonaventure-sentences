@@ -53,6 +53,14 @@ const CHUNK_STATUS: Record<ChunkAttribution, { line: string; tag: string }> = {
     line: "Part II of the work, which earlier editions printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure’s works (Prolegomena, c. II § 3 c).",
     tag: "less certain (minus certum)",
   },
+  // Vol VIII ruling 550 (Constitutiones Narbonenses' Additamentum; p. 467 n. 2,
+  // *attribuenda videntur non Narbonensi, sed posteriori alicui Capitulo ...
+  // utpote probabiliter alius auctoris*): the editors hedge, so neither
+  // spurious nor interpolation.
+  "alius-capituli": {
+    line: "An additamentum: the Quaracchi editors print this after the work; they hold these decrees to belong not to the Narbonne Chapter but, probably, to a later one (Lyons 1274), and so probably of another author (p. 467 n. 2).",
+    tag: "later chapter",
+  },
 };
 
 /** The status line on a chunk page, under the title. Renders nothing for a
@@ -86,6 +94,8 @@ export function chunkAttributionDescription(book: Book, question: Question): str
     return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: a table of the work’s principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
   if (question.attribution === "minus-certum")
     return `Part II of ${book.titleLa}, earlier printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure’s works (Prolegomena, c. II § 3 c).`;
+  if (question.attribution === "alius-capituli")
+    return `Printed by the Quaracchi editors after ${book.titleLa} as an additamentum: they hold these decrees to belong not to the Narbonne Chapter but, probably, to a later one (Lyons 1274), and so probably of another author (p. 467 n. 2).`;
   return null;
 }
 
@@ -97,5 +107,6 @@ export function chunkAttributionCite(question: Question): string | null {
   if (question.attribution === "interpolatio") return "a later interpolation into the text, per the editors";
   if (question.attribution === "tabula") return "a table of the work’s principal sentences; the editors do not name its author";
   if (question.attribution === "minus-certum") return "less certain (minus certum) as to the whole opusculum, per the editors";
+  if (question.attribution === "alius-capituli") return "decrees the editors attribute probably to a later chapter (Lyons 1274) and another author, not to Narbonne";
   return null;
 }

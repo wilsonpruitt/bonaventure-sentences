@@ -7697,7 +7697,7 @@ KNOWN_TOTALS_VOL8 = {
     464: 11, # narb-c10-12 nn.1-3 (et, in, Adventum; Rubr. XI-XII) / narb-def nn.4-11 (sint, ab, communitatem, verius, amovendas, exstirpetur, etiam, servitores; Definitiones). n.4 runs over the gutter. Gutter 1166-1168.
     465: 11, # narb-def nn.1-11 (anchors L 1-10, R 11 at est clementer; blocks L 1-7 head / R 7 tail-11). n.7 runs over the gutter. Gutter 966.
     466: 2,  # narb-def nn.1-2 (frigiatos; RUBRICAE BREVIARII heading). n.2 runs over the gutter. Gutter 1154.
-    467: 5,  # narb-def n.1 (positis, Rubricae Breviarii close) / nn.2-5 PENDING for bon-narb-add (n.2 on the ADDITAMENTUM heading, n.3 praeceptur etiam, n.4 faciant, n.5 ire). Gutter 979-981.
+    467: 5,  # narb-def n.1 (positis, Rubricae Breviarii close) / narb-add nn.2-5 (n.2 on the ADDITAMENTUM heading, n.3 Praecipitur etiam, n.4 faciant, n.5 ire); n.2 runs over the gutter. Gutter 979-981.
 }
 
 KNOWN_TOTALS_BY_VOL = {

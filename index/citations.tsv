@@ -52378,6 +52378,8 @@ bon-lv-prol	8	apparatus:p69-2	p69-2	scripture	apparatus-explicit	Sap. 16, 20	Sap
 bon-lv-prol	8	apparatus:p69-5	p69-5	scripture	apparatus-explicit	Gen. 2, 9	Gen 2:9	A	verse			
 bon-lv-prol	8	apparatus:p69-6	p69-6	crossref	work	Itinerar.	work:itinerarium		work			
 bon-lv-prol	8	apparatus:p70-1	p70-1	scripture	apparatus-explicit	Prov. 3, 18	Prov 3:18	A	verse			
+bon-narb-add	8	apparatus:p467-2	p467-2	crossref	page	pag. 86	bon-lv-add+bon-lv-m3		page-multi			
+bon-narb-add	8	apparatus:p467-2	p467-2	crossref	page	pag. 42	bon-sol-c1-n29-46		chunk			
 bon-narb-c1-3	8	latin_body		crossref	relative-bare	ibid			unresolvable			
 bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 405	bon-exreg-c2-n13-26		chunk			
 bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	anaphor->page	loc. cit.	bon-exreg-c2-n13-26		chunk	yes	pag. 405	

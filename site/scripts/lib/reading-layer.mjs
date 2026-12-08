@@ -32,6 +32,8 @@ function chunkAuthorNote(book, q) {
     return `Printed by the Quaracchi editors after ${work} as an additamentum: a table of the work's principal sentences, transmitted after the Prologus in the collated Munich codex and the first edition (Strasbourg 1495); the editors do not name its author.`;
   if (q.attribution === "minus-certum")
     return `Part II of ${work}, earlier printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure's works (Prolegomena, c. II § 3 c).`;
+  if (q.attribution === "alius-capituli")
+    return `Printed by the Quaracchi editors after ${work} as an additamentum: they hold these decrees to belong not to the Narbonne Chapter but, probably, to a later one (Lyons 1274), and so probably of another author (p. 467 n. 2).`;
   return null;
 }
 const LICENSE_SOURCE = "Public Domain Mark 1.0";

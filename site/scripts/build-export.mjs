@@ -96,9 +96,10 @@ work; a verdict on one piece inside a work (an additamentum the editors print
 after it, judged spurious, a later compilation, genuine verses reworked and
 expanded by later hands, a later interpolation cut out of the genuine text, or
 a table of the work's principal sentences whose author the editors do not name, or
-Part II of the *Determinationes quaestionum*, held less certain, *minus certum*)
+Part II of the *Determinationes quaestionum*, held less certain, *minus certum*,
+or the Additamentum of the *Constitutiones generales Narbonenses*, decrees the editors attribute probably to a later chapter and another author)
 is on the chunk: its record carries \`attribution\` (\`spurium\` /
-\`compilatio\` / \`adauctum\` / \`interpolatio\` / \`tabula\` / \`minus-certum\`),
+\`compilatio\` / \`adauctum\` / \`interpolatio\` / \`tabula\` / \`minus-certum\` / \`alius-capituli\`),
 \`author: null\` and an \`author_note\`.
 
 ## License

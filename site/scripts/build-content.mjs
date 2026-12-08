@@ -2486,13 +2486,18 @@ function parsePlateTranscription(notes, chunkId) {
 //                  *nos tamen hoc minus certum esse putamus, saltem quoad
 //                  integrum opusculum*); the single lost codex and the
 //                  editors' suspicion of added passages go in each chunk's Notes
-const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio", "tabula", "minus-certum"]);
+//   "alius-capituli" — the Additamentum of the Constitutiones generales
+//                  Narbonenses (ruling 550; p. 467 n. 2, *attribuenda videntur
+//                  non Narbonensi, sed posteriori alicui Capitulo ... utpote
+//                  probabiliter alius auctoris*): decrees the editors attribute,
+//                  probably, to a later chapter (Lyons 1274) and another author
+const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio", "tabula", "minus-certum", "alius-capituli"]);
 
 // Works whose single additamentum is printed with NO numeral
 // (`ADDITAMENTUM¹.`, Lignum vitae p. 86; De sex alis Seraphim p. 151, ruling
 // 221; Quare Fratres Minores p. 381, `ADDITAMENTUM.`, ruling 445's chunk): the chunk carries no `additamentum: N` and names itself
 // "Additamentum".
-const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae", "sex-alis-seraphim", "quare-fratres-minores"]);
+const UNNUMBERED_ADDITAMENTUM = new Set(["lignum-vitae", "sex-alis-seraphim", "quare-fratres-minores", "constitutiones-narbonenses"]);
 
 const ROMAN = [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
 function toRoman(n) {
