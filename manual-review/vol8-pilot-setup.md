@@ -969,7 +969,7 @@ The docket of `manual-review/vol8-constitutiones-narbonenses-workclose-gate.md` 
 565. **`VOL8_WORKS` row** `constitutiones-narbonenses`, pp. 449–467, `complete: true`, Classis II (stays incomplete); build-progress warning gone (Tome VIII 462 / 676).
 566. **Recorded:** Rule quotations 13 fragments, 0 FAIL; no `LISTED_EXCEPTIONS` entry.
 567. **Register table ratified** (as amended by 556–559, with *mandat* "charges", *iubet* "bids"); binding on Opusc. XIX–XXIV.
-568. **Plate deletion pp. 449–467 (keep p-468): approved**; carried out separately by the coordinator after 555, not by this apply.
+568. **Plate deletion pp. 449–467 (keep p-468): approved**; carried out separately by the coordinator after 555, not by this apply. **DONE 2026-12-08**: p-449…p-467 deleted; p-468 kept.
 569. **Opusc. XVIII CLOSED** 2026-12-08.
 570. Opusc. XIX (*Epistolae officiales*) model / go: **NOT approved, unanswered.**
 571. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
