@@ -2488,6 +2488,12 @@ function buildWorkChunkTitle(meta) {
   // The Collationes in Ioannem Appendix (division 22, the corpus's only
   // `type: appendix` chunk) names itself, not "Cap. 22" (ruling 137).
   if (meta.type === "appendix") return "Appendix";
+  // Sermo super Regulam (Vol VIII Opusc. XVII, rulings 517-527): ONE division,
+  // two `type: opusculum` chunks (so BEFORE the type-first opusculum line) named by their id suffix (`-n1-22`, `-n23-41`) as "nn. 1-22".
+  if (meta.workSlug === "sermo-super-regulam") {
+    const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
+    return nn ? `nn. ${nn[1]}–${nn[2]}` : `Sermo`;
+  }
   // An undivided work is one chunk and names itself (De reductione).
   if (meta.type === "opusculum") return "Opusculum";
   // The Sermones selecti's fifth division is an annexed tractatulus, not a
@@ -2619,12 +2625,6 @@ function buildWorkChunkTitle(meta) {
     if (meta.chapters) return `Capp. ${meta.chapters[0]}–${meta.chapters[1]}`;
     const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
     return nn ? `Cap. ${meta.division}, nn. ${nn[1]}–${nn[2]}` : `Cap. ${meta.division}`;
-  }
-  // Sermo super Regulam (Vol VIII Opusc. XVII, rulings 517-527): ONE division,
-  // two chunks named by their id suffix (`-n1-22`, `-n23-41`) as "nn. 1-22".
-  if (meta.workSlug === "sermo-super-regulam") {
-    const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
-    return nn ? `nn. ${nn[1]}–${nn[2]}` : `Sermo`;
   }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
