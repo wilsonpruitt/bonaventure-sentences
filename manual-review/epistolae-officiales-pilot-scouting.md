@@ -243,3 +243,7 @@ this** (ruling 488 holds Vol VIII deploys until the volume closes); push is its 
 7. **(578) Roman calendar dates rendered as printed ("the 17th Kalends of June, 1272"), one `## Notes` line giving the modern day (16 May 1272; 5 Oct 1264; 27 May 1266; 20 Mar 1273)?** ⭐ **yes**. ⚠ **No exact precedent** (a disclosed editor's equivalent). *Alt:* modern date in the body.
 8. **(579) Source slips: p. 473 n. 2 *Opusculum XVII* (= XVIII) transcribed as printed, ledger bound to `bon-narb-def`; Prolegomena *568-471* recorded in Notes only; Letter I's supplied Datum (n. 11) and Letter IV's `(?)` as printed?** ⭐ **yes** (the `bon-qsc-q2` p. 8 n. 7 precedent).
 9. **(580) Letter VII's Rule fragment (*nihil aliud sub caelo*, a VARIANT of Rule c. 6) reuses `bon-exreg-c5-6` Rule block 2's sub-runs, variant documented in Notes (rulings 494, 521)?** ⭐ **yes** (exact precedent).
+
+## Errata (work-close gate, 2026-12-08, ruling 581)
+
+- Line 120, line 226 and decision 8 (line 244): the Prolegomena's *pag. 568-471* is NOT a printed misprint. The plate (Prolegomena p. LXXIV, PDF p. 76) prints *pag. 468-471*; the `568` was the djvu text layer's misreading. There is no source slip (b); the Notes' slips paragraph now records (b) as struck.

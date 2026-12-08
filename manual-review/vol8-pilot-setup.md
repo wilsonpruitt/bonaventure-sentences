@@ -988,3 +988,24 @@ Scouting sheet: `manual-review/epistolae-officiales-pilot-scouting.md` § Decisi
 578. Roman calendar dates kept as printed; modern equivalent in Notes.
 579. Source slips transcribed as printed (e.g. p. 473 n. 2 "Opusc. XVII" for XVIII), recorded in Notes.
 580. Letter VII's Rule fragment reuses `bon-exreg-c5-6` English (494/521).
+
+## Vol VIII rulings 581–596 — the *Epistolae officiales* work-close gate (Wilson, 2026-12-08: "approve all")
+
+The docket of `manual-review/vol8-epistolae-officiales-workclose-gate.md` § Docket, items 581–592 and 594, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 593 is approved, carried out separately by the coordinator. Items 595 and 596 are NOT approved.
+
+581. **D1 applied:** the Prolegomena "568-471" struck as a source slip (plate prints 468-471; the text layer misread it); Notes slips paragraph (b) struck; Errata appended to the scouting sheet.
+582. **D2 applied:** *obedientiam salutarem* "salutary obedience" in Letters IV and V and the Notes register paragraph, matching `bon-narb-def`.
+583. **D3 applied:** *pridie Idus Iunii* 1299 = 12 June 1299 added to the Notes Dates paragraph.
+584. **D4 applied:** `index/works.tsv` row `bon-epoff` committed (three-step re-run: build-citations, build-authorities, build-index-json).
+585. **D5 applied:** the literal `[^` token removed from the Notes Headings paragraph; polish-style CLEAN.
+586. **Recorded / ratified:** `snmtuosa` and `perpetnam` kept as printed "(so printed)".
+587. **Register ratified** (as amended by 582): *Occurrit* "There occurs", *mando … iniungo* "I charge … and enjoin", *mandamus* "we charge", *concedo* "I grant", Poor Ladies / Sisters, *Religio* by sense, *sumtuosa et curiosa* "sumptuous and curious"; binding on Opusc. XX–XXIV.
+588. **Dates ratified** (with 583).
+589. **Source slips ratified** as (a), (c)–(g); (b) struck.
+590. **Rule fragment ratified:** a variant, NONRULE, 0 FAIL; no `LISTED_EXCEPTIONS` entry.
+591. **Recorded:** 11 `CROSSREF_SLIPS` rows live, 0 stale; the `p472-1` `pag. 369` page-multi left as is.
+592. **`VOL8_WORKS` row** `epistolae-officiales`, pp. 468–474, `complete: true`, Classis II.
+593. **Plate deletion pp. 468–474 (keep p-475, p-476): approved**; carried out separately by the coordinator, not by this apply.
+594. **Opusc. XIX CLOSED** 2026-12-08.
+595. Opusc. XX (*Regula novitiorum*) model / go: **NOT approved, unanswered.**
+596. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).

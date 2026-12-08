@@ -172,3 +172,19 @@ None to chunks, registry, tools, ledger or plates. Added: this file only. The le
 ## SUITE AT THE GATE (2026-12-08)
 
 Apparatus vol8 98 chunks / 4,767 entries · census 98 / 98, 295 runovers (260 gutter, 35 page), "Rosters agree" · `validate-chunk` 1 / 0 failed · live `[?]` 2 lines (p. 419 n. 11, not ours) · polish-style 1 V5NOTES issue (`bon-epoff` Notes; D5) · `build-content` 40 books, 2,558 / 2,558 · `tsc` 0 · `build-progress` Tome VIII 469 / 676, one warning (the absent row) · register checks exit 0 / 0 · rule concordance 0 FAIL (2 NONRULE) · ledger three-step: slips 87 / 0 stale, 12,128 backlinks, one tracked file moved (`index/works.tsv`, restored).
+
+## APPLIED STATUS (2026-12-08, after Wilson's "approve all" = items 581-592 and 594 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 581 D1 | APPLIED: Prolegomena "568-471" struck (plate prints 468-471); Notes (b) struck; Errata in the scouting sheet |
+| 582 D2 | APPLIED: "salutary obedience" in Letters IV and V and the Notes; `check-narb-register.py` and `check-epoff-register.py` exit 0 |
+| 583 D3 | APPLIED: *pridie Idus Iunii* 1299 = 12 June 1299 in the Notes |
+| 584 D4 | APPLIED: `index/works.tsv` row committed; three-step re-run, slips 87 / 0 stale |
+| 585 D5 | APPLIED: literal `[^` token removed; polish-style CLEAN |
+| 586-591 | RATIFIED / RECORDED (`pag. 369` page-multi left as is) |
+| 592 | APPLIED: `VOL8_WORKS` row `epistolae-officiales`, `complete: true`, Classis II |
+| 593 plates | APPROVED; deletion carried out separately by the coordinator |
+| 594 close | CLOSED 2026-12-08 |
+| 595 Opusc. XX model / go | NOT approved, unanswered |
+| 596 push | NOT approved, unanswered |
