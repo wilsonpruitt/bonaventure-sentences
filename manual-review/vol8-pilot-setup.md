@@ -1010,3 +1010,17 @@ The docket of `manual-review/vol8-epistolae-officiales-workclose-gate.md` § Doc
 595. Opusc. XX (*Regula novitiorum*) model / go: **NOT approved, unanswered.**
 596. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
 595 (answered, Wilson 2026-12-08: "Scouting on sonnet go"). **Opusc. XX *Regula novitiorum* (pp. 475–490) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk. 596 (push) still unanswered.
+
+## Vol VIII rulings 597–605 — Opusc. XX *Regula novitiorum* mini-pilot (Wilson, 2026-12-08: "Yes on all")
+
+Scouting sheet: `manual-review/regula-novitiorum-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 596 + decision number; full text in the sheet).
+
+597. **Burn approved:** build Opusc. XX (4 chunks + work-close gate + apply, ≈ 1.9M, range 1.45–2.4M), Sonnet, one agent per chunk, sequential, full manual second pass; the go covers running the gate straight after the last chunk (stop at its docket). Checkpoint: stop and ask if chunks 1–2 exceed ≈ 0.9M or the projection passes ≈ 2.4M. Push and deploy not covered (488).
+598. Four chunks: `bon-regnov-c1-2` (475–479), `-c3-6` (479–483), `-c7-12` (483–487), `-c13-16` (487–490).
+599. Prefix `bon-regnov-`, slug `regula-novitiorum`, book 41, English title "Rule for Novices".
+600. Praefatiuncula "Preface"; Cap. III's closing unnumbered ¶ left unnumbered; printed Explicit kept.
+601. No attribution label; the Vatican *additamentum* (p. 490 n. 6, *ab aliena manu*) rendered within the apparatus; one Notes line.
+602. One-home Notes line: not David of Augsburg's *De institutione novitiorum*; never title this "Institution" (*Speculum disciplinae* = Appendix I).
+603. Register: the sheet's seven new rows and chapter titles ratified; Narbonne register (551/567/577/582) binds.
+604. Rule fragments via `tools/rule-concordance.py` (494/521); Corrigenda rows (p. 483 nn. 4, 9; p. 484 comma) applied per 420.
+605. Worn numerals (p. 483 n. 6 `⁰`, p. 489 n. 8 `⁶`), marginalia into Notes, ledger lines as the sheet.
