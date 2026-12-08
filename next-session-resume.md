@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX CLOSED; 581–594 APPLIED; NEXT = OPUSC. XX SCOUTING (595 unanswered)
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XX SCOUTED; DECISIONS 1–9 AWAIT WILSON (rulings 597–605)
+>
+> **Done:** Opusc. XX *Regula novitiorum* (pp. 475–490) mini-pilot scouted on Sonnet (595 answered); sheet = `manual-review/regula-novitiorum-pilot-scouting.md`, commit `9f2e0432`. Findings: 16 leaves, Praefatiuncula + Cap. I–XVI (¶ numbers restart per chapter; Cap. III closes with one unnumbered ¶), printed `EXPLICIT REGULA NOVITIORUM.` p. 490, **146 notes**, 13 ledger lines (12 gutter, 1 page-crossing p. 477 n. 10 → p. 478), ≈ 75 marginalia; END fixed against Opusc. XXI's display leaf p. 491; +132 holds on pp. 476–490. **Authenticity: editors say *certissime genuinum* (37 of 40 codices, none against) → NO label**; the Vatican *additamentum* (p. 490 n. 6, ≈ 330 words) is rejected by the editors and printed in the apparatus. **One home:** nothing conflicts; David of Augsburg's *De institutione novitiorum* / *De profectu* are in no repo volume (separate tome promised), *Speculum disciplinae* = Appendix I. Three Rule fragments (1 HIT, 2 VARIANTS); Corrigenda rows p. 483 nn. 4, 9 and p. 484 (comma). Plates pp. 477–491 extracted and left in place.
+>
+> **Awaiting Wilson:** **597–605** (decision 1 = model + go, ⭐ Sonnet, **≈ 1.9M tokens, range 1.45–2.4M, four chunks** `bon-regnov-c1-2` · `c3-6` · `c7-12` · `c13-16`; decisions 3, 4, 7 have no exact precedent). **596 ⛔ push** (`git push origin master`) still unanswered; a push never deploys. Deploys held to the Vol VIII close (488). Nothing is built.
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX CLOSED; 581–594 APPLIED; NEXT = OPUSC. XX SCOUTING (595 unanswered)
 >
 > **Done:** Wilson "approve all": 581–592 and 594 applied (`af5592ca`; rulings in `manual-review/vol8-pilot-setup.md` 581–596, applied-status table at the foot of the gate file): "salutary obedience" in Letters IV–V, 12 June 1299 in Notes, the Prolegomena "568-471" struck (plate prints 468-471), `[^` token removed, `index/works.tsv` row `bon-epoff` committed, `VOL8_WORKS` row `epistolae-officiales` `complete: true`. 593 (delete plates p-468…p-474, KEEP p-475, p-476) approved, carried out separately by the coordinator. Suite green (apparatus 98 / 4,767; census 98 / 98; `build-content` 40 books; tsc 0; Tome VIII 469 / 676; both register checks exit 0).
 >
