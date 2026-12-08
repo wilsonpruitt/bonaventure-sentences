@@ -1,4 +1,4 @@
-# Vol VIII — Opusc. XVII *Sermo super Regulam Fratrum Minorum* WORK-CLOSE GATE (pp. 438–448; rulings 517–527) — DOCKET 528–541 AWAITS WILSON
+# Vol VIII — Opusc. XVII *Sermo super Regulam Fratrum Minorum* WORK-CLOSE GATE (pp. 438–448; rulings 517–527) — DOCKET 528–541 ANSWERED ("approve all": 528–537, 539 APPLIED; 538 coordinator; 540–541 NOT approved)
 
 **STATUS: RUN 2026-12-07 (Sonnet, read-only; rulings 517, 527).** Nothing was applied: no chunk, Notes, registry row, tool, ledger file, plate, `VOL8_WORKS` flag, push, deploy, stash, deletion or memory file. The three-step ledger WAS re-run and **it changes git**: `index/authorities.tsv` gains **+41 rows, all `bon-sermo-*` (20 chunk 1, 21 chunk 2), none removed, no other work moved** (the per-chunk pair never writes `authorities.tsv`; ruling 282). To keep the gate read-only the file was restored with `git checkout -- index/authorities.tsv` after the diff was saved (scratch copy `/private/tmp/claude-501/s/868124263538/scratchpad/authorities-sermo.patch`); committing it is item 533. `citations.tsv` (153 `bon-sermo` rows already committed), the QA report, `works.tsv` and the runover ledger did not move. **Scope:** `vol8/bon-sermo-n1-22` (pp. 438–443, 61 apparatus entries) and `vol8/bon-sermo-n23-41` (pp. 443–448, 38 entries + `tr-corrigenda-p446`); zero `[?]`.
 
@@ -187,3 +187,25 @@ No gate script was added to `tools/`. The checks are the existing tools: `python
 ## SUITE AT THE GATE (2026-12-07)
 
 Apparatus vol8 91 chunks / 4,588 entries (sermo 61 + 38) · census 91 / 91, 282 runovers, "Rosters agree" · `validate-chunk` 2 × 1 / 0 failed · live `[?]` 2 lines (the printed `[?]` of p. 419 n. 11) · polish-style CLEAN (91) · `build-content` 38 books, 2,551 / 2,551 · `tsc` 0 · `build-progress` warns only for the absent row (Tome VIII 443 / 676) · ledger three-step: slips 64 / 0 stale, 12,124 backlinks, `authorities.tsv` +41 (restored) · rule concordance 153 fragments: 91 PASS / 0 FAIL / 13 VARIANT / 48 NON-RULE / 1 SHORT.
+
+
+## APPLIED STATUS (2026-12-07, after Wilson's "approve all" = items 528-537 and 539 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 528 D1 | APPLIED: pp. 438-448 re-read at <= 2x; chunk 1 +11 and chunk 2 +15 body forms restored as printed (plus 5 marginal readings, p. 446 L); chunk 2's 3-5x test replaced by 501's; marginalia on one rule; worn-H sentence in chunk 1; marginal sites listed sound; English unchanged |
+| 529 D2 | APPLIED: c1 ¶ 11 "their own Ministers"; Notes line amended |
+| 530 D3 | APPLIED: c2 ¶ 34 "I admonish and exhort my Friars ..."; listed exception; `LISTED_EXCEPTIONS` in `tools/rule-concordance.py` |
+| 531 D4 | APPLIED: chunk 1 Notes list complete (¶¶ 2, 8, 16, 17; "ten" not "about seven"); concordance c1 72 = 33 PASS / 0 FAIL / 8 VARIANT / 31 NON-RULE, c2 81 = 57 / 0 / 6 / 17 / 1 SHORT |
+| 532 D5 | APPLIED: `divisions` 1 "Nn. 1-22", 2 "Nn. 23-41"; no "Opusculum 2" in the built tree |
+| 533 authorities | APPLIED: `index/authorities.tsv` +41 `bon-sermo` rows committed (`citations.tsv`, QA report unchanged) |
+| 534 | RATIFIED: corrigendum p. 446 n. 4 and slip p. 438 n. 1 |
+| 535 | RECORDED: the QA `ibid` row kept |
+| 536 | APPLIED: `VOL8_WORKS` row, `complete: true`; build-progress warning gone (Tome VIII 443 / 676) |
+| 537 | RATIFIED: register rows of 526 |
+| 538 plates | APPROVED; deletion carried out separately by the coordinator (after 528) |
+| 539 close | CLOSED 2026-12-07 |
+| 540 Opusc. XVIII model / go | NOT approved, unanswered |
+| 541 push | NOT approved, unanswered |
+
+Suite after the apply: apparatus vol8 91 chunks / 4,588 entries · census 91 / 91, 282 runovers, "Rosters agree" · `validate-chunk` 2 x 1 / 0 failed · `check-live-flags` 2 lines (the printed `[?]` of p. 419 n. 11) · polish-style CLEAN (91) · `build-content` 38 books, 2,551 / 2,551 · `tsc` 0 · `build-progress` Tome VIII 443 / 676, no warning · ledger: slips 64 / 0 stale, 12,124 backlinks.

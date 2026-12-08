@@ -913,3 +913,22 @@ Scouting sheet: `manual-review/sermo-regulae-pilot-scouting.md` § Decisions. Ea
 525. Standing rulings carry (430, 478/496/501 worn type as printed, 505 register).
 526. New register rows provisional until the gate.
 527. One work-close gate; then plates pp. 438–448 deleted, p-449 kept.
+
+## Vol VIII rulings 528–541 — the *Sermo super Regulam* work-close gate (Wilson, 2026-12-07: "approve all")
+
+The docket of `manual-review/vol8-sermo-regulae-workclose-gate.md` § Docket, items 528–537 and 539, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 538 is approved, its deletion carried out separately by the coordinator. Items 540 and 541 are NOT approved.
+
+528. **D1 applied, the 501 rule uniform across the work:** pp. 438–448 re-read at <= 2x (1.5–3.2x crops; an independent Latin OCR at four scales and a glyph-shape check proposed the sites, each confirmed by eye on a 2–3x crop). Decisive worn-type non-words restored AS PRINTED: **chunk 1 11 forms** in the Latin body (`quatnor`, `mittnntur`, `ocnlo`, `euim`, `mnltiplicem`, `debemns`, `opprimebantnr`, `ntilitatem`, `praeseus`, `poudere`, `nltimo`; `Attendaot`, `intelligentiac`, `nt cognoscant`, `convncet` already conformed), **chunk 2 15 forms** in the body (`quatnor`, `regnlatur`, `Teneautur`, `Domiui`, `beue`, `devotiouis`, `secnndae`, `snbdito`, `euim`, `Respectn`, `alicnius`, `virtntibus`, `snnt`, `Fratribns`, `ininngi`; the seven earlier ones stand) and **5 marginal readings** (p. 446 L: `doplex` ×2, `quatnor`, `tangnntur`, `Primnm`). Chunk 2's 3–5x sentence replaced by the 501 test; marginalia on one rule in both chunks; chunk 1's Notes gain the worn-H sentence; pixel-marginal sites and real words (`dens`, `indicet`, `Qnam`, `secundum`/`secundo`, `commendationibus`, `explicando`, p. 446 n. 1 `ntpote`) kept sound and listed. p. 448 n. 6 `cfr`: stop not visible at 0.7x, kept as built. English unchanged. The ledger reads the sound form of two anchor words (`nltimo`, `secnndae`) through `WORN_ANCHOR_FORMS` in `tools/build-citations.py`, so no citation edge is lost.
+529. **D2 applied:** c1 ¶ 11 English *their own provincial Ministers* → *their own Ministers*; the Notes line records that the sermon's Latin has no *provincialibus*.
+530. **D3 applied:** c2 ¶ 34 English → « I admonish and exhort my Friars in the Lord Jesus Christ », listed as a lifted-with-ellipsis exception; `tools/rule-concordance.py` carries it as `LISTED_EXCEPTIONS` (counted VARIANT, not FAIL).
+531. **D4 applied:** chunk 1's Notes list completed (¶ 2 *auctoritate apostolica confirmamus*, ¶ 8, ¶ 16, ¶ 17 *Sed vadant*; the "about seven" corrected to ten); chunk 2's ¶ 34 line per 530. Concordance after the apply: chunk 1 **72 fragments, 33 PASS, 0 FAIL, 8 VARIANT, 31 NON-RULE**; chunk 2 **81, 57 PASS, 0 FAIL, 6 VARIANT, 17 NON-RULE, 1 SHORT**.
+532. **D5 applied:** `divisions` for `sermo-super-regulam` = `1: "Nn. 1–22", 2: "Nn. 23–41"`; the built tree no longer shows "Opusculum 2". A full `site/out` build is checked before the Vol VIII close.
+533. **`index/authorities.tsv` +41 `bon-sermo` rows committed** (ledger three-step re-run after 528; `citations.tsv` and the QA report unchanged).
+534. **Ratified:** the p. 446 n. 4 corrigendum (`v. 11` → `v. 22`, `tr-corrigenda-p446`) and the p. 438 n. 1 slip (recorded, not emended).
+535. **The unresolved QA `ibid` row kept** (a standing unresolvable class; no `CROSSREF_SLIPS` entry).
+536. **`VOL8_WORKS` row** `sermo-super-regulam`, pp. 438–448, `complete: true`, Classis II (stays incomplete).
+537. **Register rows of 526 ratified** as built, binding on Opusc. XVIII–XXIV.
+538. **Plate deletion pp. 438–448 (keep p-449): approved**; carried out separately by the coordinator after 528, not by this apply.
+539. **Opusc. XVII CLOSED** 2026-12-07.
+540. Opusc. XVIII (*Constitutiones generales Narbonenses*, pp. 449–467) model / go: **NOT approved, unanswered.**
+541. Push (`git push origin master`): **NOT approved, unanswered** (supersedes 516). Deploys stay held to the Vol VIII close (488).

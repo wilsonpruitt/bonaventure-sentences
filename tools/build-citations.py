@@ -149,9 +149,18 @@ class Chunk:
             if cm:
                 self.capitulum = int(cm.group(1))
         body, schol, app = split_sections(raw)
+        # Ruling 528 (Vol VIII Opusc. XVII): worn-type non-words kept AS PRINTED in
+        # the Latin must not hide a citation anchor; the ledger reads the sound
+        # form of the few anchor words (the chunk text itself is never changed).
+        for worn, sound in WORN_ANCHOR_FORMS.items():
+            body = body.replace(worn, sound)
         self.latin_body = body
         self.scholion = schol
         self.apparatus = app  # label -> Latin text of the entry
+
+
+# Printed worn-type forms (as transcribed) -> sound form, for citation matching only.
+WORN_ANCHOR_FORMS = {"nltimo": "ultimo", "secnndae": "secundae"}
 
 
 def parse_frontmatter(raw: str) -> dict:

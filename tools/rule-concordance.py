@@ -186,6 +186,12 @@ def guillemets(sec):
     return out
 
 
+# Fragments whose English is a documented lifted-with-ellipsis exception (the
+# Latin is a Rule substring, the English adds the verbs' own subject): listed in
+# the chunk's Notes; counted VARIANT instead of FAIL.  Keys are nk()-normalised.
+LISTED_EXCEPTIONS = {nk('Moneo et exhortor fratres meos in Domino Iesu Christo')}
+
+
 def cmd_check(path, verbose=False):
     blocks = load_corpus()
     text = open(path, encoding='utf-8').read()
@@ -218,6 +224,12 @@ def cmd_check(path, verbose=False):
                 counts['PASS'] += 1
                 if verbose:
                     print(f'PASS   ¶{p}: {a[:70]}')
+            elif k in LISTED_EXCEPTIONS:
+                # ruling 530: a quotation that begins mid-clause keeps the Latin
+                # verbs' own subject; the lifted-with-ellipsis exception is
+                # listed in the chunk's Notes, so it is a VARIANT, not a FAIL
+                counts['VARIANT'] += 1
+                print(f'VARIANT ¶{p} [listed exception, ruling 530]: LA {a}\n          EN {b}')
             else:
                 counts['FAIL'] += 1
                 fail += 1

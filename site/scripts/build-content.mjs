@@ -2403,7 +2403,8 @@ const WORKS = {
     classis: VOL8_CLASSIS_II,
     divisionLabel: "Opusculum",
     divisions: {
-      1: "Sermo super Regulam Fratrum Minorum",
+      1: "Nn. 1–22",
+      2: "Nn. 23–41",
     },
   },
 };
