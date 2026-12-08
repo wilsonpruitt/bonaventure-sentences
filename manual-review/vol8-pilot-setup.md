@@ -897,3 +897,19 @@ The docket of `manual-review/vol8-expositio-regulae-workclose-gate.md` § Docket
 515. Opusc. XVII (*Sermo super Regulam*, pp. 438–448) model / go: **NOT approved, unanswered.**
 516. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
 515 (answered, Wilson 2026-12-07: "Go"). **Opusc. XVII *Sermo super Regulam* (pp. 438–448) mini-pilot scouting on Sonnet: go.** Scouting only; its decisions and build burn come to Wilson before any chunk. 516 (push) not explicitly answered → still NOT approved.
+
+## Vol VIII rulings 517–527 — Opusc. XVII *Sermo super Regulam* mini-pilot (Wilson, 2026-12-07: "Yes on all two chunks")
+
+Scouting sheet: `manual-review/sermo-regulae-pilot-scouting.md` § Decisions. Each decision as its ⭐ recommendation **except 518, ruled TWO chunks** (ruling = 516 + decision number).
+
+517. **Burn approved:** build Opusc. XVII (2 chunks + work-close gate + apply, ≈ 1.15M, range 0.9–1.6M), one Sonnet agent per chunk, sequential, each with the full manual second pass; the go covers running the gate straight after the last chunk (stop at its docket). Stop and ask if the projection passes ≈ 1.6M. Push and deploy not covered (488).
+518. **TWO chunks** (coordinator's recommendation over the sheet's one): split at the numbered-paragraph boundary nearest the work's midpoint (≈ ¶ 20/21, fixed on the plate by the first chunk's builder); ids `bon-sermo-n1-N` and `bon-sermo-nN+1-41`, titles "nn. a–b" (the expositio-regulae `-nA-B` id-suffix pattern).
+519. Title, initial `I`, Explicit wording as decision 3.
+520. No attribution label.
+521. Rule quotations reuse the Opusc. XVI Rule-block English word for word (ruling 494), by scripted concordance from `vol8/bon-exreg-*.md`; checked at the gate.
+522. Corrigendum p. 446 n. 4 `V. 11` → `V. 22` applied (ruling 420 / 507 shape).
+523. p. 438 n. 1 "c. I. § 17" printed slip recorded (Latin as printed).
+524. Cross-references as printed; resolver to the J-list.
+525. Standing rulings carry (430, 478/496/501 worn type as printed, 505 register).
+526. New register rows provisional until the gate.
+527. One work-close gate; then plates pp. 438–448 deleted, p-449 kept.
