@@ -7670,7 +7670,7 @@ KNOWN_TOTALS_VOL8 = {
     437: 10,  # exreg-c11-12 (the work's last leaf; ends Amen.); blocks L 1-8 (n.8 begins) / R 8 (continues), 9, 10; n.8 runs over the gutter. Anchors transgressio, similibus, ubi, particulari, convertatur, conclusiva, declarationem, Decembris, possidendum, commendetur. Gutter 972.
     438: 7,  # sermo-n1-22 (Opusc. XVII opens); n.4 runs over the gutter; n.7 crosses to p. 439 (page runover). Gutter 1135.
     439: 10, # sermo-n1-22; the footer OPENS with the tail of p. 438 n.7 (unnumbered, not counted here), then n.5 runs over the gutter. Gutter 972.
-    440: 13, # sermo-n1-22; n.11 runs over the gutter. Gutter 1139.
+    440: 13, # sermo-n1-22; no runover (left block nn.1-8, right nn.9-13). Gutter 1139.
     441: 11, # sermo-n1-22; no runover. Gutter 988.
     442: 11, # sermo-n1-22; blocks L 1-4 / R 5-11 (n.5 anchors in the LEFT body column, prints at the head of the right block); no runover. Gutter 1135.
     443: 10, # SHARED LEAF (¶ 22 ends, ¶ 23 opens): nn.1-9 are sermo-n1-22's by body anchor, n.10 (Cap. 11, 37, anchor Hebraeos in ¶ 23) is sermo-n23-41's: PENDING until that chunk lands. n.6 runs over the gutter. Gutter 987.

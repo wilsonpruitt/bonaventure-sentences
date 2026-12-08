@@ -2,7 +2,7 @@
 
 > # ⛔⛔⛔ NEW START HERE (2026-12-07) — `bon-sermo-n1-22` BUILT (pp. 438–443); NEXT = `bon-sermo-n23-41`
 >
-> **Built (rulings 517–527):** `vol8/bon-sermo-n1-22.md`, ¶¶ 1–22, pp. 438–443 (pdf 570–575), 61 apparatus entries (438=7 · 439=10 · 440=13 · 441=11 · 442=11 · 443=9), zero `[?]`; commits `bfbe18e9` + title fix `75bf98e2`. Suite green (apparatus vol8 90 chunks / 4550 entries with p. 443 PENDING n.10; census; 90/90 chunks valid; `npx tsc` clean; content.json differs only by the new chunk; rendered title "nn. 1–22").
+> **Built (rulings 517–527):** `vol8/bon-sermo-n1-22.md`, ¶¶ 1–22, pp. 438–443 (pdf 570–575), 61 apparatus entries (438=7 · 439=10 · 440=13 · 441=11 · 442=11 · 443=9), zero `[?]`; commits `bfbe18e9` + title fix `75bf98e2`. Runover ledger (`p.438 n.4:gutter, p.438 n.7:page, p.439 n.5:gutter, p.443 n.6:gutter`; p. 440 has none) and all marginalia pp. 438–443 re-verified on fresh plate crops. Suite green (apparatus vol8 90 chunks / 4550 entries with p. 443 PENDING n.10; census; 90/90 chunks valid; `npx tsc` clean; content.json differs only by the new chunk; rendered title "nn. 1–22").
 >
 > **NEXT = `bon-sermo-n23-41` (¶¶ 23–41, pp. 443–448, pdf 575–580; p. 449 = pdf 581 kept for Opusc. XVIII).** Registry already in place (WORKS `sermo-super-regulam`, WORK_FACTS, `works.tsv`, title branch; the id suffix `-n23-41` renders "nn. 23–41"); the next builder adds only its ledger line, `KNOWN_TOTALS_VOL8` pages 444–448 and the p. 443 line.
 >
