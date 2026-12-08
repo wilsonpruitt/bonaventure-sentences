@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVII TEXT COMPLETE; NEXT = THE OPUSC. XVII WORK-CLOSE GATE
+> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVII WORK-CLOSE GATE RUN; DOCKET 528–541 AWAITS WILSON
+>
+> **Gate:** `manual-review/vol8-sermo-regulae-workclose-gate.md` (read-only; nothing applied). **Defects:** **D1** worn u/n non-words left sound that read as non-words at ≤ 2× (c1 p. 440 `quatnor`; c2 p. 445 `secnndae`, `snbdito`, p. 447 `snnt`, `virtntibus`; marginalia ruled differently in the two chunks; c2 states a 3–5× test, not 501's) · **D2** c1 ¶ 11 *their own provincial Ministers* over-lifts (Latin has no *provincialibus*) · **D3** c2 ¶ 34 drops "I" (grammatical but the only such site; recommend "I admonish and exhort my Friars …") · **D4** four c1 Rule quotations missing from the Notes list (¶¶ 2, 8, 16, 17) · **D5** `divisions` has no entry 2 (group "Opusculum 2"). Rule concordance 153 fragments, 0 FAIL, 13 VARIANT. Corrigendum p. 446 and slip p. 438 PASS the 420/507/523 shapes. **Ledger three-step CHANGES GIT** (`index/authorities.tsv` +41 `bon-sermo` rows; restored to HEAD, committing it is item 533). `VOL8_WORKS` row absent (536). Unresolved QA `ibid` row: keep (535).
+>
+> **Docket 528–541** (⭐ = recommendation; "approve all" takes every ⭐): 528 D1 ≤ 2× re-read pp. 438–448 (≈ 0.12–0.17M) ⭐ · 529 ¶ 11 fix ⭐ · 530 ¶ 34 "I" ⭐ · 531 Notes lists ⭐ · 532 `divisions` ⭐ · 533 commit `authorities.tsv` ⭐ · 534 ratify corrigendum + slip ⭐ · 535 keep the QA row ⭐ · 536 `VOL8_WORKS` `complete: true` ⭐ · 537 ratify 526 register rows ⭐ · 538 plates pp. 438–448 (11 files, 23.6 MB) deleted after 528, keep p-449 ⭐ · 539 close Opusc. XVII ⭐ · **540 Opusc. XVIII (*Constitutiones generales Narbonenses*, pp. 449–467) model + go (≈ 1.7–2.1M, no ⭐)** · **541 push `git push origin master` (42 unpushed + this gate's 2; no ⭐)**. No deploy item (488).
+>
+> ---
+>
+> **(superseded)** # NEW START HERE (2026-12-07) — OPUSC. XVII TEXT COMPLETE; NEXT = THE OPUSC. XVII WORK-CLOSE GATE
 >
 > **Built:** `vol8/bon-sermo-n23-41.md`, ¶¶ 23–41 plus the unnumbered closing paragraph and the printed Explicit, pp. 443–448 (pdf 575–580), 38 apparatus entries (443 n.10 only · 444=11 · 445=5 · 446=9 · 447=6 · 448=6) plus `tr-corrigenda-p446`, zero `[?]`; commit `35032c23`. With `bon-sermo-n1-22` (`bfbe18e9` + `75bf98e2`) the whole of Opusc. XVII is on disk. Runover ledger line `p.444 n.7:gutter, p.445 n.3:gutter, p.446 n.4:gutter, p.447 n.5:gutter, p.448 n.4:gutter`; `KNOWN_TOTALS_VOL8` 443 is 10 with no PENDING left, 444–448 added; suite: apparatus checker vol8 91 chunks / 4588 entries all passed, census rosters agree (vol8 91 chunks on disk, 91 in ledger, 282 runovers), validate-chunk 1 checked 0 failed, tsc clean. Rendered title "nn. 23–41" confirmed in `content.json`. Rule concordance of this chunk: 81 fragments, 58 PASS, 0 FAIL, 5 VARIANT, 17 NON-RULE, 1 SHORT.
 >
