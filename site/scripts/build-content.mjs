@@ -336,6 +336,7 @@ const WORK_FACTS = {
   "sermo-super-regulam": { titleEn: "Sermon on the Rule of the Friars Minor", genre: "Sermon", unit: ["text", "texts"] }, // Vol VIII rulings 517-527 (two chunks, split at nn. 22 | 23; the citation unit is `n. N`)
   "constitutiones-narbonenses": { titleEn: "General Constitutions of Narbonne", genre: "Legislation", unit: ["rubric", "rubrics"] }, // Vol VIII rulings 542-553 (six chunks; Rubr. N is the cite unit, paragraphs unnumbered)
   "epistolae-officiales": { titleEn: "Official Letters", genre: "Letters", unit: ["letter", "letters"] }, // Vol VIII rulings 572-580 (one chunk, bon-epoff; seven letters, I-II paragraphs 1-5, III-VII unnumbered)
+  "regula-novitiorum": { titleEn: "Rule for Novices", genre: "Manual", unit: ["chapter", "chapters"] }, // Vol VIII rulings 597-605 (four chunks; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2446,6 +2447,25 @@ const WORKS = {
       1: "Epistolae officiales",
     },
   },
+  // Opusc. XX, pp. 475-490 (rulings 597-605). FOUR chunks, prefix `bon-regnov-`,
+  // `work: regula-novitiorum`, `type: capitulum`, division = the first chapter of
+  // the group; a grouped chunk carries `chapters: "1-2"` ("Cap. 1-2"). Division 1 =
+  // Preface + Chapters I-II. Tenth work of Classis II.
+  "regula-novitiorum": {
+    book: 41,
+    tome: 8,
+    title: "Regula novitiorum",
+    initial: "R",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Chapters",
+    countLabel: "a preface and 16 chapters",
+    divisions: {
+      1: "Preface and Chapters I–II",
+      3: "Chapters III–VI",
+      7: "Chapters VII–XII",
+      13: "Chapters XIII–XVI",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2678,6 +2698,15 @@ function buildWorkChunkTitle(meta) {
     if (Number(meta.division) === 13) return "Definitions and Rubrics of the Breviary";
     if (meta.rubrics) return `Rubr. ${meta.rubrics[0]}–${meta.rubrics[1]}`;
     return `Rubr. ${meta.division}`;
+  }
+  // Regula novitiorum (Vol VIII Opusc. XX, rulings 597-605): division is the first
+  // chapter; a chunk of whole chapters carries `chapters: "1-2"` ("Cap. 1-2").
+  if (meta.workSlug === "regula-novitiorum") {
+    if (meta.chapters)
+      return meta.chapters[0] === meta.chapters[1]
+        ? `Cap. ${meta.chapters[0]}`
+        : `Cap. ${meta.chapters[0]}–${meta.chapters[1]}`;
+    return `Cap. ${meta.division}`;
   }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.

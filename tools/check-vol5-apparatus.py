@@ -7705,6 +7705,11 @@ KNOWN_TOTALS_VOL8 = {
     472: 6,  # epoff; n.1 alone in the left block, nn.2-6 in the right; n.6 runs over the PAGE into the left block of p. 473 (Bonelli's Prodromus quotation completes there). Gutter 1148.
     473: 8,  # epoff nn.1-8 (n.6's tail heads the left block, not counted); n.3 runs over the gutter (the list of Ministers General); a printer's signature numeral 60 at the foot of the right block. Gutter 963.
     474: 9,  # epoff (the work's last leaf; ends at the Epistola VII Datum, ornamental rule below the footers); blocks L 1-5, R 6-9; no runover. Gutter 1165.
+    475: 5,  # regnov-c1-2 (Opusc. XX); n.4 runs over the gutter (saepe | dum oro). Gutter 953.
+    476: 10, # regnov-c1-2; n.5 runs over the gutter (ubi fuerint | immoderata). Gutter 1146.
+    477: 10, # regnov-c1-2; n.10 runs over the PAGE into the left block of p. 478 (its tail heads that block, not counted). Gutter 959.
+    478: 11, # regnov-c1-2; the tail of p. 477 n.10 heads the left block (not counted); nn.1-5 L / 6-11 R, no gutter runover. Gutter 1154.
+    479: 8,  # regnov-c1-2 nn.1-4 (Prophetam, Propheta, Psalmo, Paulo; Cap. II) / nn.5-8 PENDING for bon-regnov-c3-6 (n.5 at praecedentem, Cap. III); n.4 runs over the gutter (cfr. supra | Opusc. VI). Gutter 957.
 }
 
 KNOWN_TOTALS_BY_VOL = {
