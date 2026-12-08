@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII CLOSED; 555–569 APPLIED; NEXT = OPUSC. XIX SCOUTING (570 unanswered)
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX SCOUTED; DECISIONS 1–9 AWAIT WILSON
+>
+> **Done:** Opusc. XIX *Epistolae officiales* scouted on Sonnet (ruling 570): `manual-review/epistolae-officiales-pilot-scouting.md`. **SEVEN letters** (I all provincial Ministers and Custodians, 468–469; II all provincial Ministers, 470–471; III Custodian and Guardian of Pisa, 471; IV Brother Laurence, 471–472; V all Friars, 472–473; VI Abbot of Blois, 473; VII Abbess and Sisters of St Clare, Assisi, 473–474), 64 notes, pp. 468–474; work ends p. 474 on an ornamental rule, p. 475 = Opusc. XX. Proposed ONE chunk `bon-epoff` (book 40); no attribution label; burn ≈ 0.85M (0.65–1.15M), Sonnet. **Open:** Decisions 1–9 = rulings 572–580 await Wilson (no chunk built); 571 push (`git push origin master`) still awaits Wilson; deploys held to the Vol VIII close (488). Plates p-469…p-476 on disk, kept.
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII CLOSED; 555–569 APPLIED; NEXT = OPUSC. XIX SCOUTING (570 unanswered)
 >
 > **Done:** Wilson "approve all": 555–567 and 569 applied (see `manual-review/vol8-pilot-setup.md` rulings 555–571 and the applied-status table at the foot of the gate file); 568 (plate deletion pp. 449–467, keep p-468) approved, done by the coordinator. **Open:** 570 Opusc. XIX (*Epistolae officiales*, pp. 468–474) model / go unanswered; 571 push (`git push origin master`) awaits Wilson; deploys held to the Vol VIII close (488). Binding on Opusc. XIX: register table (567), 501 worn-type rule at <= 2x with its sentence in every chunk's Notes, outside-page trap in the ledger (D8).
 >
