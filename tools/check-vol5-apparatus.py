@@ -7691,7 +7691,10 @@ KNOWN_TOTALS_VOL8 = {
     458: 5,  # narb-c7-9; no runover. Gutter 1135.
     459: 2,  # narb-c7-9; no runover. Gutter 982.
     460: 2,  # narb-c7-9; no runover. Gutter 1152.
-    461: 6,  # narb-c7-9 nn.1-5 (ex, provincialis, Fratrum, conventualem, commorari; Rubr. IX) / n.6 (noverint, Rubr. X) PENDING for bon-narb-c10-12. No runover. Gutter 955.
+    461: 6,  # narb-c7-9 nn.1-5 (ex, provincialis, Fratrum, conventualem, commorari; Rubr. IX) / narb-c10-12 n.6 (noverunt, Rubr. X). No runover. Gutter 953-955.
+    462: 7,  # narb-c10-12 nn.1-7 (divisio, fuerunt, dicant, Qui, contingit, quandocumque, differatur; Rubr. X-XI). Block 4/3, anchors 4/3 (n.5 anchors in the right column; block-vs-anchor read separately). No runover. Gutter 1149.
+    463: 2,  # narb-c10-12 nn.1-2 (suae Custodiae, maioris partis; Rubr. XI). Block 1/1, anchors 1/1. No runover. Gutter 960.
+    464: 11, # narb-c10-12 nn.1-3 (et, in, Adventum; Rubr. XI-XII) / nn.4-11 PENDING for bon-narb-def (n.4 is long and runs over the gutter into the right block, def's). Gutter 1166.
 }
 
 KNOWN_TOTALS_BY_VOL = {
