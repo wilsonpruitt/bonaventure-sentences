@@ -950,3 +950,4 @@ Scouting sheet: `manual-review/constitutiones-narbonenses-pilot-scouting.md` § 
 551. New register rows as tabled (the Discreets; the legislative-verb ladder one English word per verb; offices; penalty formulae).
 552. The seven Trier question-and-answer notes rendered in full.
 553. One work-close gate; then plates pp. 449–467 deleted, p-468 kept.
+554. **Burn extension (Wilson, 2026-12-08: "Go"):** six chunks built, measured ≈ 1.84M (scouting 0.30; c1-3 0.17; c4-6 0.17; c7-9 0.36; c10-12 0.27; def 0.36; add 0.21); projection with gate + apply ≈ 2.3–2.4M, at ruling 542's top. Approved to run the work-close gate and apply its docket, up to ≈ 2.5M; the stop comes at the gate's docket.
