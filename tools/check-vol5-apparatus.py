@@ -7709,7 +7709,11 @@ KNOWN_TOTALS_VOL8 = {
     476: 10, # regnov-c1-2; n.5 runs over the gutter (ubi fuerint | immoderata). Gutter 1146.
     477: 10, # regnov-c1-2; n.10 runs over the PAGE into the left block of p. 478 (its tail heads that block, not counted). Gutter 959.
     478: 11, # regnov-c1-2; the tail of p. 477 n.10 heads the left block (not counted); nn.1-5 L / 6-11 R, no gutter runover. Gutter 1154.
-    479: 8,  # regnov-c1-2 nn.1-4 (Prophetam, Propheta, Psalmo, Paulo; Cap. II) / nn.5-8 PENDING for bon-regnov-c3-6 (n.5 at praecedentem, Cap. III); n.4 runs over the gutter (cfr. supra | Opusc. VI). Gutter 957.
+    479: 8,  # SHARED. regnov-c1-2 nn.1-4 (Prophetam, Propheta, Psalmo, Paulo; Cap. II) / regnov-c3-6 nn.5-8 (n.5 at praecedentem, Cap. III); n.4 runs over the gutter (cfr. supra | Opusc. VI). Gutter 957 (top block), 954 (lower).
+    480: 11, # regnov-c3-6 (Cap. III tail-IV); n.7 runs over the gutter (anchor annuatim, right col last line; tail ends declara- | tur ... pos- | sit). Gutter 1148.
+    481: 10, # regnov-c3-6 (Cap. IV tail-V); n.7 runs over the gutter (anchor Augustinus; tail ends ha- | bentem adhuc voluntatem). Split blocks L nn.1-6 + n.7 tail / R n.7 end + nn.8-10. Gutter 941.
+    482: 10, # regnov-c3-6 (Cap. V tail-VI); blocks L nn.1-5 / R nn.6-10, no runover. Gutter 1178.
+    483: 11, # SHARED. regnov-c3-6 nn.1-7 (Cap. VI ¶¶ 2-4; n.6 prints the worn numeral 0, read 6 by anchor Hieronymus and sequence) / nn.8-11 PENDING for bon-regnov-c7-12 (Cap. VII: occupet, Apostolo, meam, tibi); n.5 runs over the gutter (anchor calidis, right col; ci- | bis calida). Gutter 967 body, 958 apparatus.
 }
 
 KNOWN_TOTALS_BY_VOL = {

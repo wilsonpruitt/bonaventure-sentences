@@ -52921,6 +52921,35 @@ bon-regnov-c1-2	8	apparatus:p479-3	p479-3	scripture	apparatus-explicit	Psalm. 14
 bon-regnov-c1-2	8	apparatus:p479-4	p479-4	scripture	apparatus-explicit	Rom. 9, 16	Rom 9:16	A	verse			
 bon-regnov-c1-2	8	apparatus:p479-4	p479-4	scripture	apparatus-explicit	Phil. 4, 6	Phil 4:6	A	verse			
 bon-regnov-c1-2	8	apparatus:p479-4	p479-4	scripture	apparatus-explicit	Apoc. 1, 12	Apoc 1:12	A	verse			
+bon-regnov-c3-6	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-regnov-c3-6	8	apparatus:p479-6	p479-6	scripture	apparatus-explicit	Ps. 115, 16	Ps 115:16	A	verse			
+bon-regnov-c3-6	8	apparatus:p479-6	p479-6	scripture	apparatus-explicit	Ps. 69, 2	Ps 69:2	A	verse			
+bon-regnov-c3-6	8	apparatus:p480-2	p480-2	scripture	apparatus-explicit	Matth. 22, 37	Matth 22:37	A	verse			
+bon-regnov-c3-6	8	apparatus:p480-8	p480-8	scripture	apparatus-explicit	I. Cor. 11, 27	1Cor 11:27	A	verse			
+bon-regnov-c3-6	8	apparatus:p480-9	p480-9	scripture	apparatus-explicit	I. Cor. 11, 28	1Cor 11:28	A	verse			
+bon-regnov-c3-6	8	apparatus:p480-11	p480-11	scripture	apparatus-explicit	Gal. 6, 14	Gal 6:14	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-1	p481-1	scripture	apparatus-explicit	Levit. 16, 31	Lev 16:31	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-1	p481-1	scripture	anaphor->apparatus-explicit	ibid. 23, 32	Lev 23:32	A	verse	yes	Levit. 16, 31	
+bon-regnov-c3-6	8	apparatus:p481-2	p481-2	scripture	apparatus-explicit	Thren. 3, 26	Thren 3:26	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-3	p481-3	scripture	apparatus-explicit	Isai. 38, 15	Isai 38:15	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-4	p481-4	scripture	apparatus-explicit	Prov. 8, 17	Prov 8:17	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-5	p481-5	scripture	apparatus-explicit	Ioan. 6, 55	Ioan 6:55	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-6	p481-6	scripture	apparatus-explicit	I. Cor. 10, 20	1Cor 10:20	A	verse			
+bon-regnov-c3-6	8	apparatus:p481-9	p481-9	scripture	apparatus-explicit	Luc. 16, 2	Luc 16:2	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-1	p482-1	scripture	apparatus-explicit	Phil. 3, 19	Phil 3:19	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-2	p482-2	scripture	apparatus-explicit	Prov. 20, 1	Prov 20:1	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-2	p482-2	scripture	apparatus-explicit	Eph. 5, 18	Eph 5:18	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-2	p482-2	scripture	apparatus-explicit	I. Tim. 5, 23	1Tim 5:23	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-3	p482-3	scripture	apparatus-explicit	Ioan. 6, 12	Ioan 6:12	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-4	p482-4	scripture	apparatus-explicit	Luc. 21, 34	Luc 21:34	A	verse			
+bon-regnov-c3-6	8	apparatus:p482-4	p482-4	scripture	apparatus-explicit	Eccli. 37, 34	Eccli 37:34	A	verse			
+bon-regnov-c3-6	8	apparatus:p483-2	p483-2	scripture	apparatus-explicit	Rom. 14, 3	Rom 14:3	A	verse			
+bon-regnov-c3-6	8	apparatus:p483-3	p483-3	scripture	apparatus-explicit	Matth. 27, 34	Matth 27:34	A	verse			
+bon-regnov-c3-6	8	apparatus:p483-3	p483-3	scripture	apparatus-explicit	Marc. 15, 23	Marc 15:23	A	verse			
+bon-regnov-c3-6	8	apparatus:p483-4	p483-4	scripture	apparatus-explicit	Phil. 2, 6	Phil 2:6	A	verse			
+bon-regnov-c3-6	8	apparatus:p483-4	p483-4	scripture	apparatus-explicit	Ps. 68, 3	Ps 68:3	A	verse			
+bon-regnov-c3-6	8	apparatus:p483-4	p483-4	crossref	page	supra pag. 40, nota 10	bon-sol-c1-n29-46		chunk			fn-p40-10
+bon-regnov-c3-6	8	apparatus:p483-7	p483-7	scripture	apparatus-explicit	Matth. 5, 6	Matth 5:6	A	verse			
 bon-sand	8	latin_body	p386-7	scripture	body-ordinal	Actuum primo	Act 1:1	B	verse			
 bon-sand	8	latin_body		scripture	body-ordinal	Lucae vigesimo secundo	Luc 22	C	chapter			
 bon-sand	8	latin_body	p387-3	scripture	body-ordinal	Marci sexto	Marc 6:9	B	verse			
