@@ -933,3 +933,20 @@ The docket of `manual-review/vol8-sermo-regulae-workclose-gate.md` § Docket, it
 540. Opusc. XVIII (*Constitutiones generales Narbonenses*, pp. 449–467) model / go: **NOT approved, unanswered.**
 541. Push (`git push origin master`): **NOT approved, unanswered** (supersedes 516). Deploys stay held to the Vol VIII close (488).
 540 + 541 (answered, Wilson 2026-12-08: "Push and keep going"). **541: pushed** to `origin/master` (no deploy, 488). **540: Opusc. XVIII *Constitutiones generales Narbonenses* (pp. 449–467) mini-pilot scouting on Sonnet: go**; its decisions and build burn come to Wilson before any chunk.
+
+## Vol VIII rulings 542–553 — Opusc. XVIII *Constitutiones generales Narbonenses* mini-pilot (Wilson, 2026-12-08: "Yes on all")
+
+Scouting sheet: `manual-review/constitutiones-narbonenses-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 541 + decision number; full text in the sheet).
+
+542. **Burn approved:** build Opusc. XVIII (6 chunks + work-close gate + apply, ≈ 1.8M, range 1.4–2.3M), one Sonnet agent per chunk, sequential, each with the full manual second pass; the go covers running the gate straight after the last chunk (stop at its docket). **Checkpoint: stop and ask if chunks 1–2 together pass ≈ 0.8M, or the projection passes ≈ 2.3M.** Push and deploy not covered (488).
+543. Six chunks: `bon-narb-c1-3` (449–453) · `c4-6` (453–457) · `c7-9` (457–461) · `c10-12` (461–464) · `def` (464–467) · `add` (467).
+544. Frontmatter / registry as decision 3 (`work: constitutiones-narbonenses`, prefix `bon-narb-`, genre "Legislation").
+545. Citation unit `Rubr. N`; paragraphs unnumbered as printed.
+546. `### Rubric N. <English title>` with the printed Latin title beneath; marginalia in Notes only.
+547. Square-bracketed spans kept in brackets in Latin and English, listed in Notes.
+548. Body unlabelled; `author_note` (Bonaventure as compiler and promulgator under the Chapter).
+549. *Definitiones* and *Rubricae Breviarii* unlabelled; editors' words in Notes.
+550. Additamentum: NEW chunk-level attribution `alius-capituli`, status line quoting the editors (p. 467 n. 2).
+551. New register rows as tabled (the Discreets; the legislative-verb ladder one English word per verb; offices; penalty formulae).
+552. The seven Trier question-and-answer notes rendered in full.
+553. One work-close gate; then plates pp. 449–467 deleted, p-468 kept.
