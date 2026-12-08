@@ -52378,6 +52378,20 @@ bon-lv-prol	8	apparatus:p69-2	p69-2	scripture	apparatus-explicit	Sap. 16, 20	Sap
 bon-lv-prol	8	apparatus:p69-5	p69-5	scripture	apparatus-explicit	Gen. 2, 9	Gen 2:9	A	verse			
 bon-lv-prol	8	apparatus:p69-6	p69-6	crossref	work	Itinerar.	work:itinerarium		work			
 bon-lv-prol	8	apparatus:p70-1	p70-1	scripture	apparatus-explicit	Prov. 3, 18	Prov 3:18	A	verse			
+bon-narb-c1-3	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 405	bon-exreg-c2-n13-26		chunk			
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	anaphor->page	loc. cit.	bon-exreg-c2-n13-26		chunk	yes	pag. 405	
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 1			dangling			
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 87	bon-eccl-c10-v12-20+bon-eccl-c11-v1-10		page-multi			
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 84	bon-lv-m3		chunk			
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	anaphor->page	ibid	bon-lv-m3		chunk	yes	pag. 84	
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 72	bon-lv-m1		chunk			
+bon-narb-c1-3	8	apparatus:p449-1	p449-1	crossref	page	pag. 76	bon-lv-m2		chunk			
+bon-narb-c1-3	8	apparatus:p449-3	p449-3	scripture	apparatus-explicit	Eccli. 36, 27	Eccli 36:27	A	verse			
+bon-narb-c1-3	8	apparatus:p450-1	p450-1	scripture	apparatus-explicit	Iac. 1, 26	Iac 1:26	A	verse			
+bon-narb-c1-3	8	apparatus:p450-2	p450-2	scripture	apparatus-explicit	Eccle. 10, 8	Eccle 10:8	A	verse			
+bon-narb-c1-3	8	apparatus:p450-3	p450-3	scripture	apparatus-explicit	Hebr. 12, 11	Hebr 12:11	A	verse			
+bon-narb-c1-3	8	apparatus:p453-3	p453-3	crossref	page	pag. 95	bon-fest-add1+bon-fest-c1		page-multi			
 bon-offpass	8	latin_body		scripture	apparatus-explicit	Luc. 2. 29	Luc 2:29	A	verse			
 bon-offpass	8	apparatus:p152-2	p152-2	scripture	apparatus-explicit	Ps. 94	Ps 94	C	chapter			
 bon-offpass	8	apparatus:p152-7	p152-7	scripture	apparatus-explicit	Ps. 2	Ps 2	C	chapter			

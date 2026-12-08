@@ -334,6 +334,7 @@ const WORK_FACTS = {
   "sandaliis-apostolorum": { titleEn: "Letter on the Sandals of the Apostles", genre: "Letter", unit: ["text", "texts"] }, // Vol VIII rulings 468-476 (one chunk)
   "expositio-regulae": { titleEn: "Exposition on the Rule of the Friars Minor", genre: "Commentary", unit: ["chapter", "chapters"] }, // Vol VIII rulings 489-500 (ten chunks; the citation unit is `c. N n. M`)
   "sermo-super-regulam": { titleEn: "Sermon on the Rule of the Friars Minor", genre: "Sermon", unit: ["text", "texts"] }, // Vol VIII rulings 517-527 (two chunks, split at nn. 22 | 23; the citation unit is `n. N`)
+  "constitutiones-narbonenses": { titleEn: "General Constitutions of Narbonne", genre: "Legislation", unit: ["rubric", "rubrics"] }, // Vol VIII rulings 542-553 (six chunks; Rubr. N is the cite unit, paragraphs unnumbered)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2407,6 +2408,27 @@ const WORKS = {
       2: "Nn. 23–41",
     },
   },
+  // Opusc. XVIII, pp. 449-467 (rulings 542-553). SIX chunks, prefix `bon-narb-`,
+  // `work: constitutiones-narbonenses`, `type: capitulum`, division = the first
+  // rubric of the group; a grouped chunk carries `rubrics: "1-3"` ("Rubr. 1-3").
+  // Division 1 = Prologue + Rubrics I-III. Eighth work of Classis II.
+  "constitutiones-narbonenses": {
+    book: 39,
+    tome: 8,
+    title: "Constitutiones generales Narbonenses",
+    initial: "I",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Rubrics",
+    countLabel: "twelve rubrics, the Definitions and an additamentum",
+    divisions: {
+      1: "Prologue and Rubrics I–III",
+      4: "Rubrics IV–VI",
+      7: "Rubrics VII–IX",
+      10: "Rubrics X–XII",
+      13: "Definitions and Rubrics of the Breviary",
+      14: "Additamentum",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2627,6 +2649,12 @@ function buildWorkChunkTitle(meta) {
     const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
     return nn ? `Cap. ${meta.division}, nn. ${nn[1]}–${nn[2]}` : `Cap. ${meta.division}`;
   }
+  // Constitutiones Narbonenses (Vol VIII Opusc. XVIII, rulings 542-553): division
+  // is the first rubric; a chunk of whole rubrics carries `rubrics: "1-3"` ("Rubr. 1-3").
+  if (meta.workSlug === "constitutiones-narbonenses") {
+    if (meta.rubrics) return `Rubr. ${meta.rubrics[0]}–${meta.rubrics[1]}`;
+    return `Rubr. ${meta.division}`;
+  }
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;
@@ -2790,6 +2818,12 @@ for (const { file, dir } of latinFiles) {
     // chunk of whole consecutive chapters of the Expositio super Regulam. Title only.
     chapters: (() => {
       const m = String(meta.chapters ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
+      return m ? [Number(m[1]), Number(m[2])] : undefined;
+    })(),
+    // Rubrics range [first, last] (`rubrics: "1-3"`, Vol VIII ruling 546): a chunk of
+    // whole consecutive rubrics of the Constitutiones Narbonenses. Title only.
+    rubrics: (() => {
+      const m = String(meta.rubrics ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
       return m ? [Number(m[1]), Number(m[2])] : undefined;
     })(),
     title: meta.title || "",

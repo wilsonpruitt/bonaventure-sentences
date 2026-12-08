@@ -7679,6 +7679,11 @@ KNOWN_TOTALS_VOL8 = {
     446: 9,  # sermo-n23-41; blocks L 1-4 (n.4 begins) / R 4 (continues), 5-9; n.4 runs over the gutter (carries tr-corrigenda-p446, not counted). Gutter 1151.
     447: 6,  # sermo-n23-41; blocks L 1-5 (n.5 begins) / R 5 (continues), 6; n.5 runs over the gutter. Gutter 954.
     448: 6,  # sermo-n23-41 (the work's last leaf; ends at the Explicit, apparatus below it); blocks L 1-4 (n.4 begins) / R 4 (continues), 5-6; n.4 runs over the gutter. Gutter: body 1165, register about 1172.
+    449: 4,  # narb-c1-3 (Opusc. XVIII); n.1 runs over the gutter (L to R, new paragraph). Gutter 962-968.
+    450: 7,  # narb-c1-3; n.4 runs over the gutter (generali- | bus). Gutter 1147-1153.
+    451: 5,  # narb-c1-3; n.3 runs over the gutter (sine | consutura). Gutter 963-966.
+    452: 3,  # narb-c1-3; n.1 runs over the gutter (de proximo | non necessaria). Gutter 1156-1158.
+    453: 11, # narb-c1-3 nn.1-4 (amoveantur, aurifrigiatos, utantur in bracket, de illa; Rubr. III) / nn.5-11 PENDING for bon-narb-c4-6 (n.5 at hora sexta, Rubr. IV). Gutter 977-980.
 }
 
 KNOWN_TOTALS_BY_VOL = {
