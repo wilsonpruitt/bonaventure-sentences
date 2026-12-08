@@ -928,7 +928,7 @@ The docket of `manual-review/vol8-sermo-regulae-workclose-gate.md` § Docket, it
 535. **The unresolved QA `ibid` row kept** (a standing unresolvable class; no `CROSSREF_SLIPS` entry).
 536. **`VOL8_WORKS` row** `sermo-super-regulam`, pp. 438–448, `complete: true`, Classis II (stays incomplete).
 537. **Register rows of 526 ratified** as built, binding on Opusc. XVIII–XXIV.
-538. **Plate deletion pp. 438–448 (keep p-449): approved**; carried out separately by the coordinator after 528, not by this apply.
+538. **Plate deletion pp. 438–448 (keep p-449): approved**; carried out separately by the coordinator after 528, not by this apply. **DONE 2026-12-07**: p-438…p-448 deleted; p-449 kept.
 539. **Opusc. XVII CLOSED** 2026-12-07.
 540. Opusc. XVIII (*Constitutiones generales Narbonenses*, pp. 449–467) model / go: **NOT approved, unanswered.**
 541. Push (`git push origin master`): **NOT approved, unanswered** (supersedes 516). Deploys stay held to the Vol VIII close (488).
