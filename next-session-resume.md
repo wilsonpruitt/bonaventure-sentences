@@ -1,6 +1,15 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVII CLOSED; 528–539 APPLIED; NEXT = OPUSC. XVIII SCOUTING (540 unanswered)
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII SCOUTED; DECISIONS 1–12 AWAIT WILSON
+>
+> **Scouting sheet:** `manual-review/constitutiones-narbonenses-pilot-scouting.md` (Sonnet, ruling 540; scouting only, no chunk built). Opusc. XVIII = pp. 449–467, +132 verified on all 18 folio leaves, 115 notes, no corrigenda, no printed Explicit, p. 468 = XIX's clean opening. Legislation: paragraphs UNNUMBERED, cite = `Rubr. N`. Body *genuinae et authenticae* (Bonaventure compiler/promulgator for the Chapter of Narbonne 1260; one codex, Vat. 7339); Definitiones (Fir.-only tail), Rubricae Breviarii (Pisa 1263) unlabelled; **Additamentum** (editors: *probabiliter alius auctoris*, Lyons 1274) proposed NEW label `alius-capituli` (NO PRECEDENT; alt `spurium`). Six chunks (5,5,5,4,4,1 pp.), ≈ 1.8M (1.4–2.3M), ⭐ Sonnet.
+>
+> **Decisions (ruling = 541 + n, i.e. 542–553):** 1 burn/model go · 2 six-chunk manifest · 3 frontmatter/registry (genre "Legislation", NO PRECEDENT) · 4 cite unit `Rubr. N` (NO PRECEDENT) · 5 heading rendering + marginalia Notes-only · 6 square-bracket spans kept (NO PRECEDENT) · 7 body no label, `author_note` (NO PRECEDENT) · 8 Definitiones/Breviarii no label · 9 Additamentum label (NO PRECEDENT) · 10 new register rows (NO PRECEDENT) · 11 Trier Q&A notes in full · 12 one gate, delete plates 449–467 after, keep p-468. Plates p-450…p-468 extracted at 300 dpi, left in place. No push, no deploy (488).
+>
+> ---
+>
+
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-07) — OPUSC. XVII CLOSED; 528–539 APPLIED; NEXT = OPUSC. XVIII SCOUTING (540 unanswered)
 >
 > **Wilson "approve all" applied** (items 528–537, 539; applied-status table at the foot of `manual-review/vol8-sermo-regulae-workclose-gate.md`, rulings 528–541 in `manual-review/vol8-pilot-setup.md`). **528** pp. 438–448 re-read at ≤ 2×: chunk 1 +11 and chunk 2 +15 body forms restored as printed (+5 marginal readings, p. 446 L), the 501 test now uniform in both chunks, English unchanged · **529** c1 ¶ 11 "their own Ministers" · **530** c2 ¶ 34 "I admonish and exhort my Friars …" (listed exception; `LISTED_EXCEPTIONS` in `tools/rule-concordance.py`) · **531** Notes lists complete; concordance c1 72 = 33 PASS / 0 FAIL / 8 VARIANT / 31 NON-RULE, c2 81 = 57 / 0 / 6 / 17 / 1 SHORT · **532** `divisions` 1 "Nn. 1–22", 2 "Nn. 23–41" · **533** `index/authorities.tsv` +41 `bon-sermo` rows committed (ledger reads the sound form of `nltimo`/`secnndae` via `WORN_ANCHOR_FORMS` in `tools/build-citations.py`) · **534–535, 537** ratified/recorded · **536** `VOL8_WORKS` row, `complete: true` · **539 Opusc. XVII CLOSED 2026-12-07**. Suite: apparatus vol8 91 chunks / 4,588 entries · census 91/91, 282 runovers · validate-chunk 2 × 1/0 · live `[?]` 2 lines (p. 419 n. 11) · build-content 38 books / 2,551 · tsc 0 · build-progress Tome VIII 443 / 676, no warning.
 >
