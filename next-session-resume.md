@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX TEXT COMPLETE (`bon-epoff`); NEXT = THE OPUSC. XIX WORK-CLOSE GATE
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX WORK-CLOSE GATE RUN; DOCKET 581–596 AWAITS WILSON
+>
+> **Done:** the gate ran read-only (`manual-review/vol8-epistolae-officiales-workclose-gate.md`; scripts `tools/check-epoff-register.py`, `tools/check-narb-register.py`). Nothing applied. All seven leaves' footers read on the plate: Latin agrees on all 64 entries. **Defects: D1** the Prolegomena "568-471" is NOT a printed slip (plate prints 468-471; the djvu layer misreads) · **D2** *obedientiam salutarem* "saving" vs Narbonne def's "salutary" (Letters IV, V) · **D3** *pridie Idus Iunii* 1299 = 12 June has no equivalent in the Notes · **D4** the ledger three-step writes an `index/works.tsv` row `bon-epoff` the builder's commit lacks (restored to HEAD; commit it) · **D5** one literal `[^` in the Notes (style scan). Dates arithmetic all right; both worn-type sites (`snmtuosa`, `perpetnam`) confirmed as printed (`perpetnam` the weaker); 11 `CROSSREF_SLIPS` live, no false edge; Rule fragment confirmed.
+>
+> **Next: Wilson answers the docket (581–594 ⭐ = "approve all"; 595 Opusc. XX *Regula novitiorum* (pp. 475–490) model + go and 596 push each his own OK, unstarred; no deploy item, 488).** Then the apply (chunk Notes/English, `index/works.tsv`, `VOL8_WORKS` row `epistolae-officiales` 468–474 `complete: true`, Errata; plates: delete p-468…p-474 only, KEEP p-475 and p-476) and the suite. The site is NOT git-connected: a push never deploys.
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XIX TEXT COMPLETE (`bon-epoff`); NEXT = THE OPUSC. XIX WORK-CLOSE GATE
 >
 > **Done (Sonnet, rulings 572–580 as approved):** the whole of Opusc. XIX *Epistolae officiales*, pp. 468–474, Letters I–VII, one chunk `vol8/bon-epoff.md`: 64 apparatus entries (p. 468 = 9 · 469 = 11 · 470 = 12 · 471 = 9 · 472 = 6 · 473 = 8 · 474 = 9), four runovers verified on the plate (`p.468 n.2:gutter, p.470 n.5:gutter, p.472 n.6:page, p.473 n.3:gutter`), registry as `bon-sand` (book 40, `WORKS`/`WORK_FACTS`, `KNOWN_TOTALS_VOL8` 468–474, census comment, `index/works.tsv`, ledger, `CROSSREF_SLIPS`). Full second pass on every leaf; suite green. Rendered title "Opusculum" / *Epistolae officiales* / "Official Letters" (as `bon-sand`). **Not pushed, not deployed.**
 >
