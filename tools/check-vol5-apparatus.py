@@ -7673,7 +7673,12 @@ KNOWN_TOTALS_VOL8 = {
     440: 13, # sermo-n1-22; no runover (left block nn.1-8, right nn.9-13). Gutter 1139.
     441: 11, # sermo-n1-22; no runover. Gutter 988.
     442: 11, # sermo-n1-22; blocks L 1-4 / R 5-11 (n.5 anchors in the LEFT body column, prints at the head of the right block); no runover. Gutter 1135.
-    443: 10, # SHARED LEAF (¶ 22 ends, ¶ 23 opens): nn.1-9 are sermo-n1-22's by body anchor, n.10 (Cap. 11, 37, anchor Hebraeos in ¶ 23) is sermo-n23-41's: PENDING until that chunk lands. n.6 runs over the gutter. Gutter 987.
+    443: 10, # SHARED LEAF (¶ 22 ends, ¶ 23 opens): nn.1-9 are sermo-n1-22's by body anchor, n.10 (Cap. 11, 37, anchor Hebraeos in ¶ 23) is sermo-n23-41's (landed; nothing PENDING). n.6 runs over the gutter. Gutter 987.
+    444: 11, # sermo-n23-41; blocks L 1-7 (n.7 begins) / R 7 (continues), 8-11; n.7 runs over the gutter; nn.5-6 share a printed line. Gutter about 1124.
+    445: 5,  # sermo-n23-41; blocks L 1-3 (n.3 begins) / R 3 (continues), 4-5; n.3 runs over the gutter. Gutter 988.
+    446: 9,  # sermo-n23-41; blocks L 1-4 (n.4 begins) / R 4 (continues), 5-9; n.4 runs over the gutter (carries tr-corrigenda-p446, not counted). Gutter 1151.
+    447: 6,  # sermo-n23-41; blocks L 1-5 (n.5 begins) / R 5 (continues), 6; n.5 runs over the gutter. Gutter 954.
+    448: 6,  # sermo-n23-41 (the work's last leaf; ends at the Explicit, apparatus below it); blocks L 1-4 (n.4 begins) / R 4 (continues), 5-6; n.4 runs over the gutter. Gutter: body 1165, register about 1172.
 }
 
 KNOWN_TOTALS_BY_VOL = {
