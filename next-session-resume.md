@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c7-9` BUILT; NEXT = `bon-narb-c10-12`
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c10-12` BUILT; NEXT = `bon-narb-def`
+>
+> **Done:** `vol8/bon-narb-c10-12.md` (pp. 461-464, Rubrics X-XII, 13 apparatus entries: 461 n. 6 = 1, 462 nn. 1-7 = 7, 463 nn. 1-2 = 2, 464 nn. 1-3 = 3; no runover (ledger `-`); six worn forms kept as printed (*Cnstos*, *Cnstodis*, *usqnequo*, *Capitnlnm*, *Cnstodes*, *locnm*); zero `[?]`; no slips; one Rule fragment (Rubr. X), NONRULE/variant of Rule block 2 of `bon-exreg-c7-9`, documented; two bracket spans; second pass per page; title "Rubr. 10-12"; `KNOWN_TOTALS_VOL8` 461-464 set (464 = 11, nn. 4-11 PENDING for def); commit 29d12f7b). Its `## Notes` carries the marginalia, gutters, apparatus map and the not-fully-checked statement.
+>
+> **Next: `bon-narb-def`** (the *Definitiones* plus *Rubricae Breviarii*, pp. 464-467, unlabelled per 549). It opens in the RIGHT column of p. 464 at the full-measure `DEFINITIONES.` heading (about 0.31 of the leaf), after *... in officio decedente.* (c10-12's last words; NOTE: Rubr. XII ends in the right column, not the left as the earlier hand-off said). It inherits **p. 464 apparatus nn. 4-11** (`KNOWN_TOTALS_VOL8[464]` = 11 already set); **n. 4 (*Praeter promulgationem praecedentium Constitutionum...*) is long and runs over the gutter into the right block** (ledger `p.464 n.4:gutter` is def's). Left margin of p. 464 carries marginalia already assigned to c10-12; def's start at the heading. Fix the end of the chunk at the *Rubricae Breviarii* close on the plate (p. 467 expected). Follow the c1-3 / c4-6 / c7-9 / c10-12 Notes pattern; whole-leaf second pass with apparatus and marginalia. **Open at the work-close gate (unchanged):** `VOL8_WORKS` row, Rule concordance across chunks, `author_note` code wiring, *locis*/"houses" penalty wording, plate cleanup pp. 449-467 (keep p-468).
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08, earlier) — OPUSC. XVIII: `bon-narb-c7-9` BUILT; NEXT = `bon-narb-c10-12`
 >
 > **Done:** `vol8/bon-narb-c7-9.md` (pp. 457–461, Rubrics VII–IX, 18 apparatus entries: 457 nn. 3–6 = 4, 458 = 5, 459 = 2, 460 = 2, 461 nn. 1–5 = 5; no runover (ledger `-`); 17 worn forms kept as printed; zero `[?]`; no slips; one Rule fragment (Rubr. VIII), a variant; six bracket spans; second pass done per page, two changes (p. 457 `nt`; p. 459 `pnblico`, found in a follow-up lower-quarter pass of pp. 458–461); title "Rubr. 7–9"; `KNOWN_TOTALS_VOL8` 457–461 set (461 = 6 with n. 6 PENDING); commits 3b6b7d5c + follow-up). Its `## Notes` carries the register additions (Scrutators, Poor Ladies, legitimate act, light/grave person, workshops, transmontane/cismontane, the *providere de* pattern), marginalia and bracket list.
 >
