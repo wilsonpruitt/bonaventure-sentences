@@ -896,3 +896,4 @@ The docket of `manual-review/vol8-expositio-regulae-workclose-gate.md` § Docket
 514. **Opusc. XVI CLOSED** 2026-12-07.
 515. Opusc. XVII (*Sermo super Regulam*, pp. 438–448) model / go: **NOT approved, unanswered.**
 516. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
+515 (answered, Wilson 2026-12-07: "Go"). **Opusc. XVII *Sermo super Regulam* (pp. 438–448) mini-pilot scouting on Sonnet: go.** Scouting only; its decisions and build burn come to Wilson before any chunk. 516 (push) not explicitly answered → still NOT approved.
