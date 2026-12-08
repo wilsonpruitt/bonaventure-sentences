@@ -1679,6 +1679,8 @@ CROSSREF_SLIPS = [
      "cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d22-dubia`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c11-12; item 502, J-44 class)"),
     ('bon-exreg-c4-n12-22', 'apparatus:p417-3', 'ibid',
      'the `ibid` is the word *ibidem* inside the Vat. variant (*et subinde D omittit ibidem*), not a back-reference; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n12-22; item 502)'),
+    ("bon-narb-def", "apparatus:p466-2", "pag. 37",
+     "`cit. Archiv. VI. pag. 37. 38.` cites Ehrle's article in the *Archiv für Litteratur- und Kirchengeschichte des Mittelalters* VI (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sol-c1-n10-28`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVIII, bon-narb-def)"),
 ]
 
 

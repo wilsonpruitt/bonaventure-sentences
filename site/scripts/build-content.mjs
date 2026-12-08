@@ -2652,6 +2652,8 @@ function buildWorkChunkTitle(meta) {
   // Constitutiones Narbonenses (Vol VIII Opusc. XVIII, rulings 542-553): division
   // is the first rubric; a chunk of whole rubrics carries `rubrics: "1-3"` ("Rubr. 1-3").
   if (meta.workSlug === "constitutiones-narbonenses") {
+    // Definitions + Rubrics of the Breviary (division 13, no `rubrics:`; ruling 549) names itself.
+    if (Number(meta.division) === 13) return "Definitions and Rubrics of the Breviary";
     if (meta.rubrics) return `Rubr. ${meta.rubrics[0]}–${meta.rubrics[1]}`;
     return `Rubr. ${meta.division}`;
   }
