@@ -7713,7 +7713,11 @@ KNOWN_TOTALS_VOL8 = {
     480: 11, # regnov-c3-6 (Cap. III tail-IV); n.7 runs over the gutter (anchor annuatim, right col last line; tail ends declara- | tur ... pos- | sit). Gutter 1148.
     481: 10, # regnov-c3-6 (Cap. IV tail-V); n.7 runs over the gutter (anchor Augustinus; tail ends ha- | bentem adhuc voluntatem). Split blocks L nn.1-6 + n.7 tail / R n.7 end + nn.8-10. Gutter 941.
     482: 10, # regnov-c3-6 (Cap. V tail-VI); blocks L nn.1-5 / R nn.6-10, no runover. Gutter 1178.
-    483: 11, # SHARED. regnov-c3-6 nn.1-7 (Cap. VI ¶¶ 2-4; n.6 prints the worn numeral 0, read 6 by anchor Hieronymus and sequence) / nn.8-11 PENDING for bon-regnov-c7-12 (Cap. VII: occupet, Apostolo, meam, tibi); n.5 runs over the gutter (anchor calidis, right col; ci- | bis calida). Gutter 967 body, 958 apparatus.
+    483: 11, # SHARED. regnov-c3-6 nn.1-7 (Cap. VI ¶¶ 2-4; n.6 prints the worn numeral 0, read 6 by anchor Hieronymus and sequence) / regnov-c7-12 nn.8-11 (Cap. VII: occupet, Apostolo, meam, tibi); n.5 runs over the gutter (anchor calidis, right col; ci- | bis calida). Gutter 960 body, 957 apparatus (c3-6 measured 967/958 on other windows).
+    484: 8,  # regnov-c7-12 (Cap. VIII-IX); n.1 is Cap. VIII's title anchor; n.7 runs over the gutter (anchor Hieronymus, left col; tail ends addit: Et | Isidorus). Gutter 1183-1192.
+    485: 9,  # regnov-c7-12 (Cap. X); n.5 runs over the gutter (anchor Ambrosius, left col; tail ends Ps. 38. | n. 3.). Gutter 939 body, 940 apparatus.
+    486: 7,  # regnov-c7-12 (Cap. XI nn.1-6, Cap. XII n.7); blocks L nn.1-3 / R nn.4-7, no runover. Gutter 1183.
+    487: 9,  # SHARED. regnov-c7-12 nn.1-4 (Cap. XII: Propheta, Propheta, Augustinus, Salomone) / nn.5-9 PENDING for bon-regnov-c13-16 (Cap. XIII: Apostolus, Propheta, dicens, Bernardus, Propheta); n.4 runs over the gutter (anchor Salomone, right col; tail ends Femina decepit, quis bene tutus erit? | Codd. B C L addunt). Gutter 949 body, 955 apparatus.
 }
 
 KNOWN_TOTALS_BY_VOL = {
