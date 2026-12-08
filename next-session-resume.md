@@ -1,6 +1,16 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ START HERE (2026-12-07) — `bon-exreg-c11-12` BUILT: ALL TEN OPUSC. XVI CHUNKS ARE BUILT; NEXT = the Opusc. XVI WORK-CLOSE GATE (ruling 500)
+> # ⛔⛔⛔ START HERE (2026-12-07) — OPUSC. XVI WORK-CLOSE GATE RUN; DOCKET 501–516 AWAITS WILSON
+>
+> **Gate file:** `manual-review/vol8-expositio-regulae-workclose-gate.md` (commit `6edbfcfa`, local only, not pushed, not deployed). Read-only: nothing applied. Suite green (498 entries, census 89/89, 37 runovers, `validate-chunk` 10/0, `tsc` 0). The three-step ledger WAS re-run and changes git: `index/authorities.tsv` +176 `bon-exreg` rows (restored to HEAD; committed only on item 503).
+>
+> **Defects:** D1 worn-type rule not uniform (478/496 in c1–c2, stricter "arch AND OCR" test from c3, decisive non-words read sound on pp. 413, 425, 427, 435); D2 six false cross-ref edges (Sbaralea pages, one *ibidem*); D3 printed `[?]` at p. 419 n. 11 trips `check-live-flags`; D4 one lemma drift (c1 n. 3) plus 20 genuine Latin-variant exceptions (21 total of 258 segments); D5 *Religio* "religious order" vs "Religion", "Provincial"/"provincial", "Minister General"/"general Minister"; D6 site `divisions` map covers chapters 1–2 only, c10 `paragraphs`; D7 two authority misfiles; D8 p. 432 n. 7 corrigendum recorded not applied; D9 `VOL8_WORKS` row absent.
+>
+> **Docket 501–516:** 501 D1 re-read pp. 406–437 ⭐ · 502 six `CROSSREF_SLIPS` ⭐ · 503 commit `authorities.tsv` ⭐ · 504 lemma drift + Notes lists ⭐ · 505 register harmonisation ⭐ · 506 site config ⭐ · 507 p. 432 n. 7 corrigendum, option (a) ⭐ · 508 *portare* vs Opusc. XV, leave ⭐ · 509 J-46 recorded ⭐ · 510 ratify 499 rows ⭐ · 511 scouting corrections recorded ⭐ · 512 `VOL8_WORKS` row ⭐ · 513 plate deletion pp. 391–437, keep p-438 ⭐ · 514 close Opusc. XVI ⭐ · **515 Opusc. XVII model + go (no ⭐)** · **516 push (no ⭐; `git push origin master`)**. No deploy item (ruling 488).
+>
+> ---
+>
+> **(superseded)** # START HERE (2026-12-07) — `bon-exreg-c11-12` BUILT: ALL TEN OPUSC. XVI CHUNKS ARE BUILT; NEXT = the Opusc. XVI WORK-CLOSE GATE (ruling 500)
 >
 > **Built (commit `48908823`, local only, not pushed, not deployed):** `vol8/bon-exreg-c11-12.md` — Cap. XI and Cap. XII (Rule blocks + *Expositio*), the *Conclusio* nn. 1–3 and the *Confirmatio Regulae* (bull paragraph + *Expositio* nn. 1–2), pp. 435–437, ends at *Amen.*; **25 apparatus entries** (p. 435 = nn. 2–10, 9 · 436 = 6 · 437 = 10), zero `[?]`. Runovers ledgered: `p.435 n.9:gutter`, `p.435 n.10:page` (continues unnumbered at the head of p. 436's left footer), `p.436 n.2:gutter`, `p.437 n.8:gutter`. `division: 11`, `chapters: "11-12"`; built title `Capp. 11–12`. No `PENDING` remains in `KNOWN_TOTALS_VOL8` for this work. Second pass done on all three pages; changes: p. 437 n. 9 `Matth. 49, 28` read **19, 28** (heavy-flag 1), p. 437 n. 5 `Exiri` read **Exivi**. Suite: apparatus check vol8 89 chunks / 4,489 entries · census vol8 89 / 89 · `validate-chunk` 1/0 · build-index-json 2,025 chunks / 12,107 backlinks · `build-content` 2,549 / 2,549 · `tsc` clean.
 >
