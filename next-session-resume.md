@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XX TEXT COMPLETE; NEXT = OPUSC. XX WORK-CLOSE GATE
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XX WORK-CLOSE GATE RUN; DOCKET 607–617 AWAITS WILSON
+>
+> **Gate run (read-only, Sonnet):** `manual-review/vol8-regula-novitiorum-workclose-gate.md`. Nothing applied. 146 entries, titles/order/Preface/Explicit PASS, all seams and boundaries agree on the plate, register clean (one word per term; new `tools/check-regnov-register.py`), Corrigenda all applied and none further on p-758, Rule fragments 52 / 0 FAIL. **Defects:** D1 worn-type uniformity (3 of 14 sound sites read non-word at ≤2×: `primus` p. 482, `humiliter` p. 479, `humilis` p. 487; 22 kept forms all confirmed), D2 c1-2 lacks page-477 (both languages) and page-478 (Latin) markers, D3 c1-2 Notes "TWENTY-ONE" should be FORTY, D4 c7-12 Rule fragment is NONRULE 0.54 (record). Ledger three-step changes git (`index/authorities.tsv` +74 `bon-regnov` rows; restored to HEAD; commit = item 612).
+>
+> **DOCKET 607–617:** ⭐ 607 D1 bounded re-read · ⭐ 608 page markers · ⭐ 609 Notes wording · ⭐ 610 Rule record · ⭐ 611 register recorded · ⭐ 612 commit authorities.tsv · ⭐ 613 `VOL8_WORKS` `complete: true` · ⭐ 614 delete plates p-475…p-490 (16 files, 33,102,767 bytes), keep p-491, after 607 · ⭐ 615 close Opusc. XX · 616 Opusc. XXI (pp. 491–498) model + go (no ⭐) · 617 push, 48 unpushed + 2 (no ⭐). No deploy item (488).
+
+> # (superseded) NEW START HERE (2026-12-08) — OPUSC. XX TEXT COMPLETE; NEXT = OPUSC. XX WORK-CLOSE GATE
 >
 > **Built (commit 4f9e8fd7):** `bon-regnov-c13-16` (Caps. XIII–XVI, pp. 487–490, `chapters: "13-16"` rendering "Cap. 13–16"), the last chunk of Opusc. XX. 32 apparatus entries (p487 nn. 5–9 = 5, p488 12, p489 9, p490 6), runovers `p.488 n.6:gutter, p.489 n.5:gutter, p.490 n.6:gutter`, 13 worn forms kept "(so printed)" (all seven of session B's kept at 2x on the plate, none demoted; three new on p. 490: `devoie`, `maguo`, italic `conlemnere`), zero `[?]`. The Vatican *additamentum* (p. 490 n. 6) is rendered in full, Latin and English, in the apparatus (ruling 601); the printed Explicit is kept as `### Explicit Regula novitiorum.` (ruling 600). One Rule fragment (Cap. XVI ¶ 1), PASS, 0 FAIL. Every PENDING in the four chunk files cleared. `CROSSREF_SLIPS`: no entry needed. Suite green: apparatus check vol8 102 chunks / 4913 entries, census vol8 102 in ledger, validate-chunk 1 checked 0 failed, build-content 2562 translated, tsc clean, style scan clean for the chunk. Plates NOT deleted. Not pushed, not deployed.
 >
