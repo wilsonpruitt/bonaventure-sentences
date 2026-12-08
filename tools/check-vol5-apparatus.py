@@ -7698,6 +7698,13 @@ KNOWN_TOTALS_VOL8 = {
     465: 11, # narb-def nn.1-11 (anchors L 1-10, R 11 at est clementer; blocks L 1-7 head / R 7 tail-11). n.7 runs over the gutter. Gutter 966.
     466: 2,  # narb-def nn.1-2 (frigiatos; RUBRICAE BREVIARII heading). n.2 runs over the gutter. Gutter 1154.
     467: 5,  # narb-def n.1 (positis, Rubricae Breviarii close) / narb-add nn.2-5 (n.2 on the ADDITAMENTUM heading, n.3 Praecipitur etiam, n.4 faciant, n.5 ire); n.2 runs over the gutter. Gutter 979-981.
+    468: 9,  # epoff (Opusc. XIX, Epistolae officiales); blocks L 1-2 (n.2 begins) / R 2 (continues), 3-9; n.2 runs over the gutter. Gutter 1148 (footer rows).
+    469: 11, # epoff; no runover (blocks L 1-6, R 7-11). Gutter 978.
+    470: 12, # epoff; blocks L 1-5 (n.5 begins) / R 5 (continues), 6-12; n.5 runs over the gutter. Gutter 1152.
+    471: 9,  # epoff; blocks L 1-6, R 7-9; no runover. Gutter 979.
+    472: 6,  # epoff; n.1 alone in the left block, nn.2-6 in the right; n.6 runs over the PAGE into the left block of p. 473 (Bonelli's Prodromus quotation completes there). Gutter 1148.
+    473: 8,  # epoff nn.1-8 (n.6's tail heads the left block, not counted); n.3 runs over the gutter (the list of Ministers General); a printer's signature numeral 60 at the foot of the right block. Gutter 963.
+    474: 9,  # epoff (the work's last leaf; ends at the Epistola VII Datum, ornamental rule below the footers); blocks L 1-5, R 6-9; no runover. Gutter 1165.
 }
 
 KNOWN_TOTALS_BY_VOL = {

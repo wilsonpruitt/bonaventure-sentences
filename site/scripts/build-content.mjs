@@ -335,6 +335,7 @@ const WORK_FACTS = {
   "expositio-regulae": { titleEn: "Exposition on the Rule of the Friars Minor", genre: "Commentary", unit: ["chapter", "chapters"] }, // Vol VIII rulings 489-500 (ten chunks; the citation unit is `c. N n. M`)
   "sermo-super-regulam": { titleEn: "Sermon on the Rule of the Friars Minor", genre: "Sermon", unit: ["text", "texts"] }, // Vol VIII rulings 517-527 (two chunks, split at nn. 22 | 23; the citation unit is `n. N`)
   "constitutiones-narbonenses": { titleEn: "General Constitutions of Narbonne", genre: "Legislation", unit: ["rubric", "rubrics"] }, // Vol VIII rulings 542-553 (six chunks; Rubr. N is the cite unit, paragraphs unnumbered)
+  "epistolae-officiales": { titleEn: "Official Letters", genre: "Letters", unit: ["letter", "letters"] }, // Vol VIII rulings 572-580 (one chunk, bon-epoff; seven letters, I-II paragraphs 1-5, III-VII unnumbered)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2427,6 +2428,22 @@ const WORKS = {
       10: "Rubrics X–XII",
       13: "Definitions and Rubrics of the Breviary",
       14: "Additamentum",
+    },
+  },
+  // Opusc. XIX, pp. 468-474 (rulings 572-580). ONE chunk with a suffix-less id,
+  // bon-epoff: `type: opusculum`, division 1, no `paragraphs:` (Letters I-II carry
+  // the printed paragraphs 1-5, III-VII are unnumbered; each letter has its own
+  // `###` heading); no countLabel; no attribution label (ruling 576). Ninth work
+  // of Classis II.
+  "epistolae-officiales": {
+    book: 40,
+    tome: 8,
+    title: "Epistolae officiales",
+    initial: "E",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Opusculum",
+    divisions: {
+      1: "Epistolae officiales",
     },
   },
 };
