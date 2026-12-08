@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c1-3` BUILT; NEXT = `bon-narb-c4-6`
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII: `bon-narb-c4-6` BUILT; NEXT = `bon-narb-c7-9`
+>
+> **Done:** `vol8/bon-narb-c4-6.md` (pp. 453–457, Rubrics IV–VI, 35 apparatus entries: 453 nn. 5–11 = 7, 454 = 10, 455 = 6, 456 = 10, 457 nn. 1–2 = 2; one gutter runover `p.455 n.5` (Trier), no page runover; 17 worn forms kept as printed; zero `[?]`; no slips; 3 Rule fragments, all variants; six bracket spans; second pass done per page with the apparatus and marginalia re-read; title "Rubr. 4–6"; `KNOWN_TOTALS_VOL8` 453–457 set (457 = 6 with nn. 3–6 PENDING); ledger line added; commit 0eb9c683). Its `## Notes` carries the register additions, marginalia and bracket list.
+>
+> **Next: `bon-narb-c7-9`** (Rubrics VII–IX, `division: 7`, `rubrics: "7-9"`, pp. 457–461, 18 apparatus entries predicted by the scouting sheet incl. p. 457 nn. 3–6). Starts mid-leaf p. 457 L at `De correctionibus delinquentium.` / `Rubrica VII.` (*Cum secundum Regulam Fratrum delinquentium correctio pertineat ad Ministrum ...*), after *... fructum facere animarum.* (about 0.7 of the column). **p. 457 apparatus nn. 3–6 are THIS chunk's** (right-column block; `KNOWN_TOTALS_VOL8[457]` = 6 already set). The p. 457 Rubr. VII marginal glosses (`...ioque ... catis Pro- / ciali re- / vatis.`, `Excessus enormes.`) and the p. 457 L gloss `De libris ...` (c4-6's) are noted. End: p. 461 ≈ 0.55 L, Rubr. X opens at ≈ 0.60 L (nn. 1–5 here, n. 6 next); fix it on the plate. Follow the c1-3 / c4-6 Notes pattern (register, brackets, worn-type rule, Rule variants, second pass). **Open at the work-close gate (unchanged):** `VOL8_WORKS` row, Rule concordance across chunks, `author_note` code wiring, *locis*/"houses" penalty wording, plate cleanup pp. 449–467 (keep p-468).
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08, earlier) — OPUSC. XVIII: `bon-narb-c1-3` BUILT; NEXT = `bon-narb-c4-6`
 >
 > **Done:** `vol8/bon-narb-c1-3.md` (pp. 449–453, Prologue + Rubrics I–III, 23 apparatus entries: 449=4, 450=7, 451=5, 452=3, 453=4; 4 gutter runovers, no page runover; 15 worn forms kept as printed; zero `[?]`; apparatus second pass done (all 23 entries and the 4 gutter joins re-read on fresh crops, no change); title "Rubr. 1–3"; work registered as book 39; content.json diff = exactly one new chunk). **The PATTERN for the five later chunks is in that chunk's `## Notes`** (frontmatter incl. `rubrics:`, heading form, bracket convention, `author_note` text, register as applied, Rule-concordance variants, worn-type rule).
 >
