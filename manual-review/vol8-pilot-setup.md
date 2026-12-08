@@ -892,7 +892,7 @@ The docket of `manual-review/vol8-expositio-regulae-workclose-gate.md` § Docket
 510. **Register rows of 499 ratified** as built (Chapter of Pentecost etc.), binding on Opusc. XVII–XXIV.
 511. **Scouting corrections recorded** (the gate's Pass 10 table); no edit.
 512. **`VOL8_WORKS` row** `expositio-regulae`, pp. 391–437, `complete: true`, Classis II (Classis II stays incomplete).
-513. **Plate deletion pp. 391–437 (keep p-438): approved**; carried out separately by the coordinator after 501, not by this apply.
+513. **Plate deletion pp. 391–437 (keep p-438): approved**; carried out separately by the coordinator after 501, not by this apply. **DONE 2026-12-07**: p-391…p-437 deleted; p-438 kept.
 514. **Opusc. XVI CLOSED** 2026-12-07.
 515. Opusc. XVII (*Sermo super Regulam*, pp. 438–448) model / go: **NOT approved, unanswered.**
 516. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
