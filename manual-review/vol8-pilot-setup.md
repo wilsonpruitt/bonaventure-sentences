@@ -932,3 +932,4 @@ The docket of `manual-review/vol8-sermo-regulae-workclose-gate.md` § Docket, it
 539. **Opusc. XVII CLOSED** 2026-12-07.
 540. Opusc. XVIII (*Constitutiones generales Narbonenses*, pp. 449–467) model / go: **NOT approved, unanswered.**
 541. Push (`git push origin master`): **NOT approved, unanswered** (supersedes 516). Deploys stay held to the Vol VIII close (488).
+540 + 541 (answered, Wilson 2026-12-08: "Push and keep going"). **541: pushed** to `origin/master` (no deploy, 488). **540: Opusc. XVIII *Constitutiones generales Narbonenses* (pp. 449–467) mini-pilot scouting on Sonnet: go**; its decisions and build burn come to Wilson before any chunk.
