@@ -951,3 +951,25 @@ Scouting sheet: `manual-review/constitutiones-narbonenses-pilot-scouting.md` § 
 552. The seven Trier question-and-answer notes rendered in full.
 553. One work-close gate; then plates pp. 449–467 deleted, p-468 kept.
 554. **Burn extension (Wilson, 2026-12-08: "Go"):** six chunks built, measured ≈ 1.84M (scouting 0.30; c1-3 0.17; c4-6 0.17; c7-9 0.36; c10-12 0.27; def 0.36; add 0.21); projection with gate + apply ≈ 2.3–2.4M, at ruling 542's top. Approved to run the work-close gate and apply its docket, up to ≈ 2.5M; the stop comes at the gate's docket.
+
+## Vol VIII rulings 555–571 — the *Constitutiones Narbonenses* work-close gate (Wilson, 2026-12-08: "approve all")
+
+The docket of `manual-review/vol8-constitutiones-narbonenses-workclose-gate.md` § Docket, items 555–567 and 569, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 568 is approved, carried out separately by the coordinator. Items 570 and 571 are NOT approved.
+
+555. **D1 applied, the 501 rule uniform:** pp. 457–464 re-read at <= 2x (OCR one-letter-swap screen, each candidate confirmed on a 2x crop). c10-12 restores nine decisive non-words as printed (*Regnla*, *omnibns*, *examinentnr* p. 461; *absqne*, *dicimns*, *seorsnm*, *reputatnr* p. 462; *teneantnr*, *aliqnis* p. 463); c7-9 and def's part of p. 464 restore nothing further; the "2-3x" and "3-8x" sentences replaced by the 501 test; English unchanged. The 449–456 / 465–467 screen was not run (candidates only; the gate's own sample there found none decisive).
+556. **D2 applied:** c7-9 ¶ 9 *prohibemus* "we prohibit strictly".
+557. **D3 applied:** c4-6 ¶ 2 *nolumus*: "we will that guests going within their own province ... not be understood".
+558. **D4 applied:** *altaria quaestuaria* "altars of gain" (c1-3 text and Notes gloss), *cippi* "alms-boxes" (add text and Notes).
+559. **D5 applied:** add "Guardians"; c4-6 "Vicar"; "province(s)" lowercase at the eight sites in add (2) and def (6).
+560. **D6 applied:** Lyons 1274 given to Ehrle, not the editors, in status line, JSON-LD description, Cite (`attribution-status.tsx`), `chunkAuthorNote` (`reading-layer.mjs`) and the two code comments.
+561. **D7 / D7b applied:** c4-6 n. 5 "Discreets, consenting" (stray "approaching" removed); the two literal `[^` tokens in c1-3 / c4-6 Notes reworded; `polish-style-scan` CLEAN.
+562. **D8 applied:** 11 `CROSSREF_SLIPS` rows in `tools/build-citations.py` (c1-3 nine, add two); slips 65 -> 76 annotated, 0 stale; backlinks 12,136 -> 12,125; c1-3 and add Notes sentences corrected.
+563. **`author_note` wired (option a):** `WORK_AUTHOR_NOTES` in `reading-layer.mjs`; every `bon-narb-*` export record carries the work note with `author` kept; README clause in `build-export.mjs`.
+564. **Recorded as built:** the 1511-only tail boundary and p. 465 n. 11 *reputanda sunt csse*; Errata appended to the scouting sheet.
+565. **`VOL8_WORKS` row** `constitutiones-narbonenses`, pp. 449–467, `complete: true`, Classis II (stays incomplete); build-progress warning gone (Tome VIII 462 / 676).
+566. **Recorded:** Rule quotations 13 fragments, 0 FAIL; no `LISTED_EXCEPTIONS` entry.
+567. **Register table ratified** (as amended by 556–559, with *mandat* "charges", *iubet* "bids"); binding on Opusc. XIX–XXIV.
+568. **Plate deletion pp. 449–467 (keep p-468): approved**; carried out separately by the coordinator after 555, not by this apply.
+569. **Opusc. XVIII CLOSED** 2026-12-08.
+570. Opusc. XIX (*Epistolae officiales*) model / go: **NOT approved, unanswered.**
+571. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).

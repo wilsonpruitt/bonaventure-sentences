@@ -102,6 +102,8 @@ is on the chunk: its record carries \`attribution\` (\`spurium\` /
 \`compilatio\` / \`adauctum\` / \`interpolatio\` / \`tabula\` / \`minus-certum\` / \`alius-capituli\`),
 \`author: null\` and an \`author_note\`.
 
+A work-level \`author_note\` also appears, *with* an \`author\`, where the work itself carries a note on its authorship; today only the *Constitutiones generales Narbonenses* (compiled and promulgated by Bonaventure under the chapter of Narbonne; the Trier question-and-answer explanations in the apparatus are of doubtful attribution).
+
 ## License
 
 **The source text.** The Quaracchi Latin (Collegii S. Bonaventurae,

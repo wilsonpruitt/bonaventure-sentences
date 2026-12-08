@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII WORK-CLOSE GATE RUN; DOCKET 555–571 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII CLOSED; 555–569 APPLIED; NEXT = OPUSC. XIX SCOUTING (570 unanswered)
+>
+> **Done:** Wilson "approve all": 555–567 and 569 applied (see `manual-review/vol8-pilot-setup.md` rulings 555–571 and the applied-status table at the foot of the gate file); 568 (plate deletion pp. 449–467, keep p-468) approved, done by the coordinator. **Open:** 570 Opusc. XIX (*Epistolae officiales*, pp. 468–474) model / go unanswered; 571 push (`git push origin master`) awaits Wilson; deploys held to the Vol VIII close (488). Binding on Opusc. XIX: register table (567), 501 worn-type rule at <= 2x with its sentence in every chunk's Notes, outside-page trap in the ledger (D8).
+>
+> ---
+>
+> **(superseded)** # ⛔⛔⛔ NEW START HERE (2026-12-08) — OPUSC. XVIII WORK-CLOSE GATE RUN; DOCKET 555–571 AWAITS WILSON
 >
 > **Done:** the gate ran read-only (`manual-review/vol8-constitutiones-narbonenses-workclose-gate.md`; script `tools/check-narb-register.py`). Nothing applied; ledger three-step changes NO tracked file. **Defects:** D1 worn-type test non-uniform (c7-9 "2-3x", c10-12 "3-8x"; `dicimns`, `omnibns`, `teneantnr`, `examinentnr`, `seorsnm` read sound but are non-words at 2x; 555); D2 c7-9 ¶ 9 *prohibemus* "forbid" → "prohibit" (556); D3 *nolumus* two renderings (557); D4 *cippi* / *altaria quaestuaria* two renderings c1-3 vs add (558); D5 case of Guardians / Vicar / province (559); D6 `alius-capituli` wording gives Ehrle's Lyons 1274 to the editors (560); D7 c4-6 n. 5 "approaching" + D7b two `[^` tokens in c1-3 / c4-6 Notes (561); D8 eleven wrong ledger edges (Ehrle / Salimbene / Analecta page numbers, `CROSSREF_SLIPS`; 562). **Label `alius-capituli` renders** in status line, tag, JSON-LD, Cite and export (scratch `next build` exit 0). 1511-only tail and p. 465 n. 11 CONFIRMED on the plate (564). Rule quotations 13 fragments, 0 FAIL. Register table proposed (567; add's *mandat* "charges", *iubet* "bids" kept).
 >

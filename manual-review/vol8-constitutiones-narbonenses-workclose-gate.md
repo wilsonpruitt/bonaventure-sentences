@@ -222,3 +222,24 @@ None to chunks, registry, tools, ledger or plates. Added: this file and `tools/c
 ## SUITE AT THE GATE (2026-12-08)
 
 Apparatus vol8 97 chunks / 4,703 entries · census 97 / 97, 291 runovers (257 gutter, 34 page), "Rosters agree" · `validate-chunk` 6 × 1 / 0 failed · live `[?]` 2 lines (p. 419 n. 11, not ours) · polish-style 2 V5NOTES issues (c1-3, c4-6 Notes; D7b) · `build-content` 39 books, 2,557 / 2,557 · `tsc` 0 · `build-progress` Tome VIII 462 / 676, one warning (the absent row) · `build-export` 2,557 chunks · scratch `next build` exit 0 · ledger three-step: slips 65 / 0 stale, 12,136 backlinks, **no tracked file moved** · rule concordance 13 fragments: 1 PASS / 0 FAIL / 2 VARIANT / 10 NONRULE.
+
+## APPLIED STATUS (2026-12-08, after Wilson's "approve all" = items 555-567 and 569 as their star recommendations)
+
+| Item | Status |
+|---|---|
+| 555 D1 | APPLIED: pp. 457-464 re-read at <= 2x; c10-12 +9 forms as printed, c7-9 / def nothing further; "2-3x" / "3-8x" sentences replaced by 501's; English unchanged |
+| 556 D2 | APPLIED: c7-9 "we prohibit strictly" |
+| 557 D3 | APPLIED: c4-6 *nolumus* "we will that ... not be understood" |
+| 558 D4 | APPLIED: "altars of gain" / "alms-boxes" in c1-3 and add |
+| 559 D5 | APPLIED: Guardians, Vicar capitalised; province lowercase (8 sites); `check-narb-register.py` exit 0, prohibit x3 / alms-boxes x2 / gain x2 |
+| 560 D6 | APPLIED: Lyons 1274 given to Ehrle in 4 strings + 2 comments |
+| 561 D7/D7b | APPLIED: "approaching" removed; `[^` tokens reworded; polish-style CLEAN |
+| 562 D8 | APPLIED: 11 `CROSSREF_SLIPS` rows; slips 76 / 0 stale; `citations.tsv` and QA report only |
+| 563 | APPLIED: `WORK_AUTHOR_NOTES` wired; export records carry note + author; README clause |
+| 564 | RECORDED: Errata in the scouting sheet |
+| 565 | APPLIED: `VOL8_WORKS` row, `complete: true` |
+| 566-567 | RECORDED / RATIFIED |
+| 568 plates | APPROVED; deletion carried out separately by the coordinator (after 555) |
+| 569 close | CLOSED 2026-12-08 |
+| 570 Opusc. XIX model / go | NOT approved, unanswered |
+| 571 push | NOT approved, unanswered |

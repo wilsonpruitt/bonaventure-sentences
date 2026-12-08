@@ -228,6 +228,7 @@ const VOL8_WORKS = [
   { slug: "sandaliis-apostolorum", title: "Letter on the Sandals of the Apostles", first: 386, last: 390, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 468-476; complete: true at the work-close gate (item 483, 2026-12-07)
   { slug: "expositio-regulae", title: "Exposition on the Rule of the Friars Minor", first: 391, last: 437, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 489-500; complete: true at the work-close gate (item 512, 2026-12-07)
   { slug: "sermo-super-regulam", title: "Sermon on the Rule of the Friars Minor", first: 438, last: 448, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 517-527; complete: true at the work-close gate (item 536, 2026-12-07)
+  { slug: "constitutiones-narbonenses", title: "General Constitutions of Narbonne", first: 449, last: 467, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 542-554; complete: true at the work-close gate (item 565, 2026-12-08)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

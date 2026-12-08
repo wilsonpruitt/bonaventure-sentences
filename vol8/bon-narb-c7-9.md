@@ -136,7 +136,7 @@ If anyone by conspiracy or sworn conspiracy or malicious concord against any sup
 
 Let no appeal be made in our Order under threat of anathema, since we have not come to contend, but rather to amend faults. And whoever acts against this, let him be *ipso facto* suspended from every legitimate act; and unless within a natural day he comes to his senses, let him be separated from the communion of the Friars.
 
-In virtue of the Holy Spirit and of obedience we forbid strictly that anyone presume knowingly to publish outside the Order the cause of the deposition of a general Minister, a provincial Minister, a Custodian or a Guardian
+In virtue of the Holy Spirit and of obedience we prohibit strictly that anyone presume knowingly to publish outside the Order the cause of the deposition of a general Minister, a provincial Minister, a Custodian or a Guardian
 <!-- page 458 -->
 or their excess or correction, or the secret of the chapter, or the dissension of the Definitors or Friars, or anything else whence our Order can be disturbed or defamed. And if anyone of such has been caught, let him be deprived of every legitimate act and of the offices of the Order. And to whom this penalty is not applicable, let him be punished with the hood of probation, or even more gravely, according as it shall seem to the Minister with the counsel of the Discreets.
 

@@ -48,7 +48,7 @@ export interface Question {
    *  works but judged less certain by the editors (ruling 418); "alius-capituli"
    *  = the Additamentum of the Constitutiones Narbonenses, decrees the editors
    *  hold to belong not to the Narbonne Chapter but, probably, to a later one
-   *  (Lyons 1274), so probably of another author (ruling 550). Distinct from the
+   *  (Ehrle: Lyons 1274), so probably of another author (ruling 550). Distinct from the
    *  work-level `Book.attribution` ("dubium"). */
   attribution?: ChunkAttribution;
   /** The chunk has no printed subtitle and its titles are its incipit

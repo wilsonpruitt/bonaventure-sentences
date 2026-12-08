@@ -348,3 +348,7 @@ this: **ruling 488 holds Vol VIII deploys until the volume closes**; push is its
     (`quare-fratres` precedent: decisive authenticity evidence, rendered in full).
 12. **(553) One work-close gate at p. 467 (incl. the ruling-494 concordance check, the `Rubr. N` cites, the Additamentum label
     end to end); the plates pp. 449–467 deleted after it, p-468 kept; no push or deploy rides on it (488)?** ⭐ **yes**.
+
+## Errata (work-close gate, ruling 564, 2026-12-08)
+
+Superseded by the plate (pp. 465, confirmed at 1.9x): the 1511-only tail of the *Definitiones* begins at the paragraph *Item sollicite servetur constitutio generalis ...*, not at *Fiat officium duplex maius*; and p. 465 n. 11 prints *reputanda sunt csse Narbonenses* (neuter *reputanda*; *csse* the worn *esse*, kept as printed), not *reputandae*. The sheet otherwise stands as written.

@@ -2490,7 +2490,7 @@ function parsePlateTranscription(notes, chunkId) {
 //                  Narbonenses (ruling 550; p. 467 n. 2, *attribuenda videntur
 //                  non Narbonensi, sed posteriori alicui Capitulo ... utpote
 //                  probabiliter alius auctoris*): decrees the editors attribute,
-//                  probably, to a later chapter (Lyons 1274) and another author
+//                  probably, to a later chapter (Ehrle: Lyons 1274) and another author
 const CHUNK_ATTRIBUTIONS = new Set(["spurium", "compilatio", "adauctum", "interpolatio", "tabula", "minus-certum", "alius-capituli"]);
 
 // Works whose single additamentum is printed with NO numeral

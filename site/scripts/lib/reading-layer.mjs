@@ -18,6 +18,12 @@ const DUBIUM_NOTE =
 // Chunk-level verdicts (Vol VIII rulings 14, 19; "tabula", ruling 222): an additamentum printed
 // after a genuine work carries the editors' judgement on itself; the
 // export names no author for it and says why.
+// Work-level authorship notes (ruling 548/563): emitted on every chunk of the work while
+// `author` stays the work default (the note qualifies, it does not remove, the author).
+const WORK_AUTHOR_NOTES = {
+  "constitutiones-narbonenses":
+    "Compiled and promulgated by Bonaventure as general Minister under the authority of the general chapter of Narbonne (1260); the text rests on a single codex, Vat. 7339, and the Quaracchi editors hold it genuine and authentic (Prolegomena c. II \u00a7 8; p. 449 n. 1). The Trier question-and-answer explanations printed in the apparatus are of doubtful attribution to Bonaventure (p. 450 n. 4).",
+};
 function chunkAuthorNote(book, q) {
   const work = book.titleLa || book.title;
   if (q.attribution === "spurium")
@@ -33,7 +39,7 @@ function chunkAuthorNote(book, q) {
   if (q.attribution === "minus-certum")
     return `Part II of ${work}, earlier printed as a separate Liber apologeticus: the Quaracchi editors hold its authenticity less certain (minus certum), at least as to the opusculum as a whole, yet keep it among Bonaventure's works (Prolegomena, c. II § 3 c).`;
   if (q.attribution === "alius-capituli")
-    return `Printed by the Quaracchi editors after ${work} as an additamentum: they hold these decrees to belong not to the Narbonne Chapter but, probably, to a later one (Lyons 1274), and so probably of another author (p. 467 n. 2).`;
+    return `Printed by the Quaracchi editors after ${work} as an additamentum: they hold these decrees to belong not to the Narbonne Chapter but, probably, to a later one, and so probably of another author; Ehrle identifies it with the Chapter of Lyons, 1274 (p. 467 n. 2).`;
   return null;
 }
 const LICENSE_SOURCE = "Public Domain Mark 1.0";
@@ -90,6 +96,9 @@ export function buildRecord({ book, dist, q }) {
     ...(book.attribution === "dubium" ? { author_note: DUBIUM_NOTE, attribution: "dubium" } : {}),
     ...(book.attribution !== "dubium" && chunkAuthorNote(book, q)
       ? { author_note: chunkAuthorNote(book, q), attribution: q.attribution }
+      : {}),
+    ...(book.attribution !== "dubium" && !chunkAuthorNote(book, q) && WORK_AUTHOR_NOTES[book.slug]
+      ? { author_note: WORK_AUTHOR_NOTES[book.slug] }
       : {}),
     languages: ["en", "la"],
     source_edition: {
