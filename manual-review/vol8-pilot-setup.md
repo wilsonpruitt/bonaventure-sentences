@@ -1058,3 +1058,19 @@ Scouting sheet: `manual-review/epistola-memorialia-pilot-scouting.md` § Decisio
 625. No Rule fragment, no Corrigenda row; four cross-references resolved or exempted by the builder.
 626. Marginalia (≈ 30) per ruling 125; 501 test at ≤ 2× (as unified by 607); the 5-read-as-3 trap settled on the plate; ledger `p.491 n.4`, `p.493 n.7`, `p.494 n.5`, `p.497 n.5` (gutter); region gutter profiles pp. 493, 497, 498.
 627. Plates pp. 491–498 stay through the gate, deleted at its close; p-499 kept.
+
+## Vol VIII rulings 628–638 — the *Epistola viginti quinque memorialium* work-close gate (Wilson, 2026-12-09: "approve all")
+
+The docket of `manual-review/vol8-viginti-quinque-memorialia-workclose-gate.md` § Docket, items 628–636, each **as its ⭐ recommendation**; per-item applied-status table at the foot of that file. Item 635 (plates) is carried out by the coordinator after 628 is applied. Items 637 and 638 are NOT approved. Measured burn to the gate: scouting ≈ 0.27M, prol ≈ 0.23M, spec A ≈ 0.18M, spec B ≈ 0.10M (likely undercounted), gate ≈ 0.36M; ≈ 1.14M.
+
+628. D1: restore `coninnctae` (p. 497) and `Ponnntur` (p. 493) as printed, "(so printed)"; record the borderline band (7 sites, 4 doubtful over-kept, 1 margin) as recorded only.
+629. D2: English `<!-- page 497 -->` marker added.
+630. D3: footer readings p. 492 n. 12 `introibo`, p. 493 n. 7 `seq.` (En "f."), p. 497 n. 3 `August.`.
+631. D4: register row *servitus* "servitude"; *quies* "rest" / *quietus* "quiet" ratified as built.
+632. Recorded as built: marginalia, p. 496 n. 7 gloss, 622/623 lines, `tr-vacare`, cross-references, rubrics.
+633. Recorded: ledger three-step changed no tracked file.
+634. `VOL8_WORKS` row `viginti-quinque-memorialia`, pp. 491–498, `complete: true`, Classis II.
+635. Plate deletion pp. 491–498 (keep p-499): approved; coordinator, after 628.
+636. Opusc. XXI CLOSED 2026-12-09.
+637. Opusc. XXII (*Epistola de imitatione Christi*, pp. 499–503) model / go: **NOT approved, unanswered.**
+638. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
