@@ -1041,3 +1041,5 @@ The docket of `manual-review/vol8-regula-novitiorum-workclose-gate.md` § Docket
 615. **Opusc. XX CLOSED** 2026-12-08.
 616. Opusc. XXI (*Epistola continens viginti quinque memorialia*, pp. 491–498) model / go: **NOT approved, unanswered.**
 617. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
+616 (answered, Wilson 2026-12-08: "Sonnet go"). **Opusc. XXI *Epistola continens viginti quinque memorialia* (pp. 491–498) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk.
+617 (answered, Wilson 2026-12-08: "push yes"). **Pushed** `f6421872..75021b45`; 0 unpushed. Deploys stay held to the Vol VIII close (488).
