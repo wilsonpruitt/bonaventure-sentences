@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-09) — OPUSC. XXI TEXT COMPLETE; NEXT = THE OPUSC. XXI WORK-CLOSE GATE
+> # ⛔⛔⛔ NEW START HERE (2026-12-09) — OPUSC. XXI WORK-CLOSE GATE RUN; DOCKET 628–638 AWAITS WILSON
+>
+> **Done (Sonnet, read-only gate):** `manual-review/vol8-viginti-quinque-memorialia-workclose-gate.md` (pp. 491–498, 85 entries). Nothing applied; ledger three-step changed no tracked file. **Defects:** D1 worn type (2 clear sites to restore: `coniunctae` p. 497 → `coninnctae`, `Ponuntur` p. 493 → `Ponnntur`; 7 borderline + 4 doubtful over-kept recorded; 13 kept forms confirmed; p. 494–495 body re-read whole, clean) · D2 English lacks `<!-- page 497 -->` · D3 three footer Latin readings (p. 492 n. 12 `introibo`, p. 493 n. 7 `seq.`, p. 497 n. 3 `August.`) · D4 register rows (*servitus* "servitude"; *quies* "rest" / *quietus* "quiet" ratified). **Docket 628–638:** 628–631 defects, 632–633 records (no authorities.tsv commit), 634 `VOL8_WORKS` row (Classis II, 491–498), 635 plates (8 files, 15,479,764 bytes, keep p-499), 636 close, 637 Opusc. XXII model + go (pp. 499–503, one chunk, ≈ 0.5–0.7M, no ⭐), 638 push (11 unpushed after the gate commits, no ⭐). **NEXT = Wilson answers the docket** ("approve all" takes every ⭐); then the apply session. Nothing pushed, nothing deployed.
+
+> # (superseded) NEW START HERE (2026-12-09) — OPUSC. XXI TEXT COMPLETE; NEXT = THE OPUSC. XXI WORK-CLOSE GATE
 >
 > **Done (Sonnet, commit `271c4399`):** `vol8/bon-memor-spec.md`, chunk 2 of 2 (`memorials: "1-25"`, pp. 493–498): Memorialia specialia 1–25, Conclusio, unnumbered closing paragraph, printed Explicit. 57 apparatus entries (p493 nn. 5–13 = 9, p494 10, p495 11, p496 12, p497 10, p498 5) + English-only `tr-vacare` (now names memorials 17 and 21). Runover ledger `p.493 n.7, p.494 n.5, p.497 n.5` (all gutter). `WORKS` divisions `1: "Special Memorials"`; `KNOWN_TOTALS_VOL8` 494–498 set, 493 PENDING cleared; ledger three-step run; `tools/check-memor-register.py` written. Suite: apparatus vol8 / census / validate-chunk / build-content / tsc / style scan / rule-concordance all clean. Draft dir removed. `[?]` count 0.
 >
