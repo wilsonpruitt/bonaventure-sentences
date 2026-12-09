@@ -7721,6 +7721,9 @@ KNOWN_TOTALS_VOL8 = {
     488: 12, # regnov-c13-16 (Cap. XIV); n.1 is Cap. XIV's title anchor (De humili obedientia); n.6 runs over the gutter (tail ends subdidit in hoc | solo gaudet, si quod).
     489: 9,  # regnov-c13-16 (Cap. XV nn.1-6, Cap. XVI nn.7-9; n.7 is Cap. XVI's title anchor; n.8 prints the worn numeral 6, read 8 by anchor ibi and sequence 7, 6, 9, ruling 605); n.5 runs over the gutter (anchor Augustinus; tail ends inter opera Au- | gust.).
     490: 6,  # regnov-c13-16 (Cap. XVI tail, the work's last leaf; ends at the printed Explicit); n.6 (Cod. B ending + the Vatican additamentum, ruling 601) runs over the gutter (tail ends bonae in- | dolis). Gutter 1166 body, 1172 apparatus.
+    491: 10, # memor-prol (Opusc. XXI, the Epistola viginti quinque memorialia); n.4 runs over the gutter (stultum fieri | in parte ista). Gutter 953.
+    492: 14, # memor-prol; blocks L / R, no runover. Gutter 1178.
+    493: 13, # SHARED. memor-prol nn.1-4 (Prologus tail ¶ 7 + Memorialia generalia: fugienda, collium aeternorum, probatae, Filii sui) / memor-spec nn.5-13 (PENDING: Memorialia specialia 1-; n.7 runs over the gutter, chunk 2's). Gutter 953.
 }
 
 KNOWN_TOTALS_BY_VOL = {

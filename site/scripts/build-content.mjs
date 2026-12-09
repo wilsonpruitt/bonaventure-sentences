@@ -337,6 +337,7 @@ const WORK_FACTS = {
   "constitutiones-narbonenses": { titleEn: "General Constitutions of Narbonne", genre: "Legislation", unit: ["rubric", "rubrics"] }, // Vol VIII rulings 542-553 (six chunks; Rubr. N is the cite unit, paragraphs unnumbered)
   "epistolae-officiales": { titleEn: "Official Letters", genre: "Letters", unit: ["letter", "letters"] }, // Vol VIII rulings 572-580 (one chunk, bon-epoff; seven letters, I-II paragraphs 1-5, III-VII unnumbered)
   "regula-novitiorum": { titleEn: "Rule for Novices", genre: "Manual", unit: ["chapter", "chapters"] }, // Vol VIII rulings 597-605 (four chunks; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter)
+  "viginti-quinque-memorialia": { titleEn: "Epistle Containing Twenty-Five Memorials", genre: "Letter", unit: ["memorial", "memorials"] }, // Vol VIII rulings 618-627 (two chunks, bon-memor-prol and bon-memor-spec; Prologus + 25 memorials; the cite unit is the memorial number)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2466,6 +2467,22 @@ const WORKS = {
       13: "Chapters XIII–XVI",
     },
   },
+  // Opusc. XXI, pp. 491-499 (rulings 618-627). TWO chunks, prefix `bon-memor-`,
+  // `work: viginti-quinque-memorialia`. Division 0 = Prologus + Memorialia generalia
+  // (`bon-memor-prol`, type prologus); division 1 = the 25 special memorials.
+  // Eleventh work of Classis II.
+  "viginti-quinque-memorialia": {
+    book: 42,
+    tome: 8,
+    title: "Epistola continens viginti quinque memorialia",
+    initial: "E",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Parts",
+    countLabel: "a prologue and 25 memorials",
+    divisions: {
+      0: "Prologue and General Memorials",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2699,6 +2716,14 @@ function buildWorkChunkTitle(meta) {
     if (meta.rubrics) return `Rubr. ${meta.rubrics[0]}–${meta.rubrics[1]}`;
     return `Rubr. ${meta.division}`;
   }
+  // Epistola continens viginti quinque memorialia (Vol VIII Opusc. XXI, rulings
+  // 618-627): division 0 (the Prologus with the general memorials) is caught by the generic
+  // Prologus branch above; later chunks
+  // of the special memorials carry `memorials: "1-20"` ("Mem. 1-20").
+  if (meta.workSlug === "viginti-quinque-memorialia") {
+    if (meta.memorials) return `Mem. ${meta.memorials[0]}–${meta.memorials[1]}`;
+    return `Mem. ${meta.division}`;
+  }
   // Regula novitiorum (Vol VIII Opusc. XX, rulings 597-605): division is the first
   // chapter; a chunk of whole chapters carries `chapters: "1-2"` ("Cap. 1-2").
   if (meta.workSlug === "regula-novitiorum") {
@@ -2871,6 +2896,12 @@ for (const { file, dir } of latinFiles) {
     // chunk of whole consecutive chapters of the Expositio super Regulam. Title only.
     chapters: (() => {
       const m = String(meta.chapters ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
+      return m ? [Number(m[1]), Number(m[2])] : undefined;
+    })(),
+    // Memorials range [first, last] (`memorials: "1-20"`, Vol VIII ruling 618): a chunk
+    // of the special memorials of the Epistola viginti quinque memorialia. Title only.
+    memorials: (() => {
+      const m = String(meta.memorials ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
       return m ? [Number(m[1]), Number(m[2])] : undefined;
     })(),
     // Rubrics range [first, last] (`rubrics: "1-3"`, Vol VIII ruling 546): a chunk of
