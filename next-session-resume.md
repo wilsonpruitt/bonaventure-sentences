@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-09) — `bon-memor-prol` BUILT; NEXT = `bon-memor-spec` (rulings 618–627 approved)
+> # ⛔⛔⛔ NEW START HERE (2026-12-09) — OPUSC. XXI TEXT COMPLETE; NEXT = THE OPUSC. XXI WORK-CLOSE GATE
+>
+> **Done (Sonnet, commit `271c4399`):** `vol8/bon-memor-spec.md`, chunk 2 of 2 (`memorials: "1-25"`, pp. 493–498): Memorialia specialia 1–25, Conclusio, unnumbered closing paragraph, printed Explicit. 57 apparatus entries (p493 nn. 5–13 = 9, p494 10, p495 11, p496 12, p497 10, p498 5) + English-only `tr-vacare` (now names memorials 17 and 21). Runover ledger `p.493 n.7, p.494 n.5, p.497 n.5` (all gutter). `WORKS` divisions `1: "Special Memorials"`; `KNOWN_TOTALS_VOL8` 494–498 set, 493 PENDING cleared; ledger three-step run; `tools/check-memor-register.py` written. Suite: apparatus vol8 / census / validate-chunk / build-content / tsc / style scan / rule-concordance all clean. Draft dir removed. `[?]` count 0.
+>
+> **NEXT = the Opusc. XXI work-close gate** (read-only gate, stop at its docket). **Inherited hand-offs:** (1) the `VOL8_WORKS` row (deliberately NOT added); (2) the session seam at memorial 20/21 on p. 495; (3) worn-type uniformity across all three sessions (prol, spec A, spec B) because the criterion was applied per session: p. 493 re-read restored only *gandens*; pp. 494-495 body of session A was not re-read; (4) register across both chunks (`tools/check-memor-register.py`; prol ¶9 *servitude* is off-table, *quietus* rendered "rest" in prol ¶3 but "quiet" in spec); (5) unsettled marginalia (clipped ones recorded in bracket form on pp. 496-497); (6) plate cleanup pp. 491-498, keeping p-499 per ruling 627. Nothing pushed, nothing deployed.
+
+> # (superseded) NEW START HERE (2026-12-09) — `bon-memor-prol` BUILT; NEXT = `bon-memor-spec` (rulings 618–627 approved)
 >
 > **Done (Sonnet, commit `cef3cd90`):** `vol8/bon-memor-prol.md` — Opusc. XXI *Epistola continens viginti quinque memorialia*, chunk 1 of 2: display stack, Prologus (salutation + ¶¶ 1–7), printed `EXPLICIT PROLOGUS.`, Memorialia generalia; pp. 491–493 (p. 493 left column to *… certa memorialia subscribuntur.*), **28 apparatus entries** (491 = 10, 492 = 14, 493 nn. 1–4), 15 worn forms kept "(so printed)", zero `[?]`. The work is REGISTERED (book 42, `WORKS`/`WORK_FACTS`, `index/works.tsv`, `KNOWN_TOTALS_VOL8` 491–493, census, ledger `bon-memor-prol p.491 n.4:gutter`); **no `VOL8_WORKS` row** (work-close gate). ⚠ **The 5-read-as-3 trap (Prologus ¶ 5) is SETTLED: ¶ 5 prints a flat-topped `5`; the raw's `3.` is OCR.** Gutters: 491 = 953, 492 = 1178 (footers 1185), 493 = 953 (left column).
 >
