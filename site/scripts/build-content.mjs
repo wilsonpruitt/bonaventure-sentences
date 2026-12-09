@@ -2481,6 +2481,7 @@ const WORKS = {
     countLabel: "a prologue and 25 memorials",
     divisions: {
       0: "Prologue and General Memorials",
+      1: "Special Memorials",
     },
   },
 };

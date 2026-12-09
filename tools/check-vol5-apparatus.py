@@ -7723,7 +7723,12 @@ KNOWN_TOTALS_VOL8 = {
     490: 6,  # regnov-c13-16 (Cap. XVI tail, the work's last leaf; ends at the printed Explicit); n.6 (Cod. B ending + the Vatican additamentum, ruling 601) runs over the gutter (tail ends bonae in- | dolis). Gutter 1166 body, 1172 apparatus.
     491: 10, # memor-prol (Opusc. XXI, the Epistola viginti quinque memorialia); n.4 runs over the gutter (stultum fieri | in parte ista). Gutter 953.
     492: 14, # memor-prol; blocks L / R, no runover. Gutter 1178.
-    493: 13, # SHARED. memor-prol nn.1-4 (Prologus tail ¶ 7 + Memorialia generalia: fugienda, collium aeternorum, probatae, Filii sui) / memor-spec nn.5-13 (PENDING: Memorialia specialia 1-; n.7 runs over the gutter, chunk 2's). Gutter 953.
+    493: 13, # SHARED. memor-prol nn.1-4 (Prologus tail ¶ 7 + Memorialia generalia: fugienda, collium aeternorum, probatae, Filii sui) / memor-spec nn.5-13 (Memorialia specialia 1-6: rubric 1 title anchor, desperes, expurgato, colligari, Altissimi, renuensque, offendisse, haberi, requiras; n.7 runs over the gutter, chunk 2's). Gutter 953.
+    494: 10, # memor-spec (Memorialia specialia 6-14); n.5 runs over the gutter (anchor custodiam, left col; first part at the foot of the left block, perfecte restringens, | edd. diligentissime restringas). Gutter 1165.
+    495: 11, # memor-spec (memorials 14 tail-21): nn.1-10 memorials 15-20, n.11 anchors in memorial 21's first line (misericordia, Codd. E F G divina largitio.); blocks L nn.1-3 / R nn.4-11, no runover. Gutter 948.
+    496: 12, # memor-spec (memorials 21 tail-24); blocks L nn.1-7 / R nn.8-12, no runover. Gutter 1174.
+    497: 10, # memor-spec (memorial 24 tail, memorial 25, Conclusio); n.5 runs over the gutter (anchor iustis; first part ends quam sit mors certa | et hora eius incerta). Gutter 969.
+    498: 5,  # memor-spec (closing paragraph + printed Explicit, the work's last leaf); blocks L nn.1-3 / R nn.4-5, no runover; n.5 carries the Codd. C F addition (ruling 622). Gutter 1176.
 }
 
 KNOWN_TOTALS_BY_VOL = {
