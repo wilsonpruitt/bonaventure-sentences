@@ -1070,7 +1070,7 @@ The docket of `manual-review/vol8-viginti-quinque-memorialia-workclose-gate.md` 
 632. Recorded as built: marginalia, p. 496 n. 7 gloss, 622/623 lines, `tr-vacare`, cross-references, rubrics.
 633. Recorded: ledger three-step changed no tracked file.
 634. `VOL8_WORKS` row `viginti-quinque-memorialia`, pp. 491–498, `complete: true`, Classis II.
-635. Plate deletion pp. 491–498 (keep p-499): approved; coordinator, after 628.
+635. Plate deletion pp. 491–498 (keep p-499): approved; coordinator, after 628. **DONE 2026-12-09**: p-491…p-498 deleted; p-499 kept.
 636. Opusc. XXI CLOSED 2026-12-09.
 637. Opusc. XXII (*Epistola de imitatione Christi*, pp. 499–503) model / go: **NOT approved, unanswered.**
 638. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
