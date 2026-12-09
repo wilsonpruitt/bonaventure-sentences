@@ -231,6 +231,7 @@ const VOL8_WORKS = [
   { slug: "constitutiones-narbonenses", title: "General Constitutions of Narbonne", first: 449, last: 467, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 542-554; complete: true at the work-close gate (item 565, 2026-12-08)
   { slug: "epistolae-officiales", title: "Official Letters", first: 468, last: 474, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 572-580; complete: true at the work-close gate (item 592, 2026-12-08)
   { slug: "regula-novitiorum", title: "Rule for Novices", first: 475, last: 490, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 597-606; complete: true at the work-close gate (item 613, 2026-12-08)
+  { slug: "viginti-quinque-memorialia", title: "Epistle Containing Twenty-Five Memorials", first: 491, last: 498, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 618-627; complete: true at the work-close gate (item 634, 2026-12-09)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

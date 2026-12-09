@@ -1,6 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-09) — OPUSC. XXI WORK-CLOSE GATE RUN; DOCKET 628–638 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-09) — OPUSC. XXI CLOSED; 628–636 APPLIED; NEXT = OPUSC. XXII (637 model/go unanswered; 638 push unanswered)
+>
+> **Applied (Sonnet):** 628 restored `coninnctae` p. 497 and `Ponnntur` p. 493 AS PRINTED (plate-verified; borderline band recorded only, 607's residual sentence); 629 English `<!-- page 497 -->`; 630 footers `introibo`, `seq.` (En "f."), `August.`; 631 register row *servitus* "servitude" in `tools/check-memor-register.py` + *quies*/*quietus* ratified (binding on Opusc. XXII–XXIV); 632–633 recorded; 634 `VOL8_WORKS` `viginti-quinque-memorialia` 491–498 `complete: true` Classis II (build-progress warning gone); 636 Opusc. XXI CLOSED. Suite clean. **635 (delete plates p-491…p-498, keep p-499) is approved but is the coordinator's job, NOT done by this apply.** **NEXT = Opusc. XXII (*Epistola de imitatione Christi*, pp. 499–503); 637 (model, go) unanswered; 638 push (`git push origin master`) unanswered;** deploys held to the Vol VIII close (488).
+
+> # (superseded) NEW START HERE (2026-12-09) — OPUSC. XXI WORK-CLOSE GATE RUN; DOCKET 628–638 AWAITS WILSON
 >
 > **Done (Sonnet, read-only gate):** `manual-review/vol8-viginti-quinque-memorialia-workclose-gate.md` (pp. 491–498, 85 entries). Nothing applied; ledger three-step changed no tracked file. **Defects:** D1 worn type (2 clear sites to restore: `coniunctae` p. 497 → `coninnctae`, `Ponuntur` p. 493 → `Ponnntur`; 7 borderline + 4 doubtful over-kept recorded; 13 kept forms confirmed; p. 494–495 body re-read whole, clean) · D2 English lacks `<!-- page 497 -->` · D3 three footer Latin readings (p. 492 n. 12 `introibo`, p. 493 n. 7 `seq.`, p. 497 n. 3 `August.`) · D4 register rows (*servitus* "servitude"; *quies* "rest" / *quietus* "quiet" ratified). **Docket 628–638:** 628–631 defects, 632–633 records (no authorities.tsv commit), 634 `VOL8_WORKS` row (Classis II, 491–498), 635 plates (8 files, 15,479,764 bytes, keep p-499), 636 close, 637 Opusc. XXII model + go (pp. 499–503, one chunk, ≈ 0.5–0.7M, no ⭐), 638 push (11 unpushed after the gate commits, no ⭐). **NEXT = Wilson answers the docket** ("approve all" takes every ⭐); then the apply session. Nothing pushed, nothing deployed.
 

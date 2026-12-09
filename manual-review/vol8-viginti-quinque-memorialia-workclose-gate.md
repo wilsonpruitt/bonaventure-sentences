@@ -142,10 +142,18 @@ None to chunks, registry, ledger or plates. Added: this file. The ledger three-s
 - Scratch only (session scratchpad, not in the repo): tesseract `lat` TSV per leaf; a tile-sheet cutter (OCR word → 560 px line crop at 2×), a strip cutter (body strips at 1.4–1.5×, footer blocks at 1.5–1.7×), a zoom cutter (4.5–5×).
 - **Limits of this read.** Judgments are by eye on 2× tiles; p. 496–498 body was read only at the flagged sites and the rubrics and margins above (not whole); rubrics 5, 6, 25 and the p. 497 margins were not separately viewed. The 17 kept forms not tile-checked were seen as printed in the footer reads only.
 
-## APPLIED STATUS (awaiting Wilson)
+## APPLIED STATUS (2026-12-09, after Wilson's "approve all" = items 628-636 as their star recommendations)
 
 | Item | Status |
 |---|---|
-| 628–636 | NOT applied (docket) |
+| 628 D1 | APPLIED: `coninnctae` p. 497 and `Ponnntur` p. 493 restored AS PRINTED, "(so printed)", English unchanged, each verified on the plate; borderline band (7 + 4 doubtful + margin `snnt`) recorded only in the chunk-2 Notes (607 residual sentence replacing "the gate should run one uniform pass"); chunk-1 Notes list updated (16 forms) |
+| 629 D2 | APPLIED: English `<!-- page 497 -->` in `bon-memor-spec` (memorial 24, "considering and weighing <!-- page 497 --> most attentively"; the gate sheet's "examining" was a slip, the English reads "weighing") |
+| 630 D3 | APPLIED: p. 492 n. 12 `introibo`; p. 493 n. 7 `seq.` (English "5, 7 f."); p. 497 n. 3 `August.`, each verified on the plate |
+| 631 D4 | APPLIED: *servitus* "servitude" row in `tools/check-memor-register.py` (and *servitium* regex narrowed so *servitude* is no longer off-table there); *quies* "rest" / *quietus* "quiet" ratified; recorded in the chunk-2 Notes |
+| 632 | RECORDED as built |
+| 633 | RECORDED: the gate's three-step changed no tracked file; re-run after the apply it changed `index/authorities.tsv` by one line only (the p497-3 `August.` text from 630), committed with the apply |
+| 634 | APPLIED: `VOL8_WORKS` row, 491-498, `complete: true`, Classis II; `build-progress` warning gone |
+| 635 plates | APPROVED; carried out by the coordinator, NOT by this apply (p-491...p-498 delete, keep p-499) |
+| 636 close | CLOSED 2026-12-09 |
 | 637 Opusc. XXII model / go | unanswered |
-| 638 push | unanswered (9 unpushed + this gate's 2) |
+| 638 push | unanswered |

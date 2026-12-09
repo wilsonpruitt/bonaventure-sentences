@@ -35,11 +35,12 @@ TERMS = {
  "consortium (company)": (r"\bconsorti\w+", r"\b(company|companies)\b", r"\b(fellowship|association|society)\b"),
  "iuvenes imberbes (beardless youths)": (r"\bimberbes\b", r"\bbeardless youths\b", r"\b(young men|boys|lads)\b"),
  "servire (serve)": (r"\bservi(?:re|at|ant|as|endum|ens|et|ret)\b", r"\bserv(?:e|es|ed|ing)\b", r"\b(minister\w*|wait\w*|attend\w*)\b"),
- "servitium (service)": (r"\bservit\w+", r"\bservices?\b", r"\b(servitude|duties|chores|tasks|offices?)\b"),
+ "servitium (service)": (r"\bservitiu\w*|\bservitia\b", r"\bservices?\b", r"\b(duties|chores|tasks|offices?)\b"),
+ "servitus (servitude)": (r"\bservitut\w+", r"\bservitude\b", r"\b(slavery|bondage|service)\b"),  # ruling 631 (work-close gate): a different Latin word from servitium
  "obedientia/obedire": (r"\bobedi\w+|\bobedien\w+", r"\b(obey\w*|obedien\w+|obedient)\b", r"\b(compl\w+|submi\w+)\b"),
  "praelatus (prelate)": (r"\bpraelat\w+", r"\b(prelates?)\b", r"\b(superiors?|rulers?|prefects?)\b"),
  "maiores (superiors)": (r"\bmaioribus\b", r"\b(superiors?)\b", r"\b(elders?|greater)\b"),
- "quietus (quiet)": (r"\bquiet\w+", r"\b(quiet|rest)\b", r"\b(calm\w*|still\w*)\b"),
+ "quietus (quiet)": (r"\bquiet\w+", r"\b(quiet|rest)\b", r"\b(calm\w*|still\w*)\b"),  # ruling 631: quies/quietem "rest" (noun), quietus "quiet" (adjective), ratified as built
  "vacare (be free for)": (r"\bvacare\b", r"\bfree for\b", r"\b(rest\w*|leisure|devote\w*|have time)\b"),
  "accusatio (accusation)": (r"\baccusation\w*", r"\baccusation\b", r"\b(charge|denunciation|self-reproach)\b"),
  "defectus (defects)": (r"\bdefectus\b", r"\bdefects?\b", r"\b(failings?|faults?|shortcomings?)\b"),
