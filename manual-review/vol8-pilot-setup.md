@@ -1043,3 +1043,18 @@ The docket of `manual-review/vol8-regula-novitiorum-workclose-gate.md` § Docket
 617. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
 616 (answered, Wilson 2026-12-08: "Sonnet go"). **Opusc. XXI *Epistola continens viginti quinque memorialia* (pp. 491–498) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk.
 617 (answered, Wilson 2026-12-08: "push yes"). **Pushed** `f6421872..75021b45`; 0 unpushed. Deploys stay held to the Vol VIII close (488).
+
+## Vol VIII rulings 618–627 — Opusc. XXI *Epistola continens viginti quinque memorialia* mini-pilot (Wilson, 2026-12-09: "Approve all")
+
+Scouting sheet: `manual-review/epistola-memorialia-pilot-scouting.md` § Decisions. Each decision **as its ⭐ recommendation** (ruling = 617 + decision number; full text in the sheet). Scouting measured ≈ 0.27M (Sonnet).
+
+618. **Burn approved:** build Opusc. XXI (2 chunks, 3 builder sessions + work-close gate + apply, ≈ 1.1M, range 0.8–1.5M), Sonnet, one agent per step, sequential, full manual second pass; the go covers running the gate straight after the last chunk (stop at its docket). Checkpoint: stop and ask if chunk 1 exceeds ≈ 0.45M or the projection passes ≈ 1.5M. Push and deploy not covered (488).
+619. Two chunks: `bon-memor-prol` (491–493, Prologus + Memorialia generalia, one session) · `bon-memor-spec` (493–498, Memorialia specialia 1–25 + Conclusio + closing + Explicit; two sessions at the p. 495 seam, A = memorials 1–20, B = 21–25 and the rest); p. 493 shared, split by anchor.
+620. Prefix `bon-memor-`, slug `viginti-quinque-memorialia`, book 42, English title "Epistle Containing Twenty-Five Memorials", initial E, genre "Letter", unit memorial(s), countLabel "a prologue and 25 memorials".
+621. Structure as the sheet: "Prologue" (unnumbered salutation, ¶¶ 1–7), printed `EXPLICIT PROLOGUS.` kept, "General Memorials" one unnumbered ¶, "Special Memorials" 1–25 with rubrics as headings and ordinal openers kept, "Conclusion", closing ¶ unnumbered and unheaded, printed Explicit kept.
+622. No attribution label; one Notes line quoting the editors' decisive sentence; Codd. C F addition (p. 498 n. 5) rendered as an apparatus variant.
+623. One home: nothing duplicates; no link; one Notes line on the title.
+624. Register: new rows (*memorialia* "memorials", *colligationes* "bonds", *despectus sui* "self-contempt", *sacratissimam paupertatem* "most sacred poverty", *custodia* "guarding", *singulares amicitiae* "particular friendships", *accidia* "accidie", *vacare* per 318(a)) and the 25 rubrics ratified; 603/611 register binds.
+625. No Rule fragment, no Corrigenda row; four cross-references resolved or exempted by the builder.
+626. Marginalia (≈ 30) per ruling 125; 501 test at ≤ 2× (as unified by 607); the 5-read-as-3 trap settled on the plate; ledger `p.491 n.4`, `p.493 n.7`, `p.494 n.5`, `p.497 n.5` (gutter); region gutter profiles pp. 493, 497, 498.
+627. Plates pp. 491–498 stay through the gate, deleted at its close; p-499 kept.
