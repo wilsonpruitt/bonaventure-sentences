@@ -338,6 +338,7 @@ const WORK_FACTS = {
   "epistolae-officiales": { titleEn: "Official Letters", genre: "Letters", unit: ["letter", "letters"] }, // Vol VIII rulings 572-580 (one chunk, bon-epoff; seven letters, I-II paragraphs 1-5, III-VII unnumbered)
   "regula-novitiorum": { titleEn: "Rule for Novices", genre: "Manual", unit: ["chapter", "chapters"] }, // Vol VIII rulings 597-605 (four chunks; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter)
   "viginti-quinque-memorialia": { titleEn: "Epistle Containing Twenty-Five Memorials", genre: "Letter", unit: ["memorial", "memorials"] }, // Vol VIII rulings 618-627 (two chunks, bon-memor-prol and bon-memor-spec; Prologus + 25 memorials; the cite unit is the memorial number)
+  "imitatione-christi": { titleEn: "Epistle on the Imitation of Christ", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII rulings 639-648 (one chunk, bon-imit; sixteen numbered paragraphs + three unnumbered paragraphs and a closing paragraph; the cite unit is the paragraph number; attribution minus-certum, ruling 643)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2484,6 +2485,22 @@ const WORKS = {
       1: "Special Memorials",
     },
   },
+  // Opusc. XXII, pp. 499-503 (rulings 639-648). ONE chunk, `bon-imit` (suffix-less),
+  // `work: imitatione-christi`, `type: opusculum`, division 1, chunk-level
+  // `attribution: "minus-certum"` (ruling 643); no `paragraphs:` (ruling 575 precedent
+  // for a one-chunk letter work). Twelfth work of Classis II. Not Thomas a Kempis.
+  "imitatione-christi": {
+    book: 43,
+    tome: 8,
+    title: "Epistle on the Imitation of Christ",
+    initial: "F",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Opusculum",
+    countLabel: "a letter in 16 paragraphs",
+    divisions: {
+      1: "Epistle on the Imitation of Christ",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2541,6 +2558,11 @@ function parsePlateTranscription(notes, chunkId) {
 //                  *nos tamen hoc minus certum esse putamus, saltem quoad
 //                  integrum opusculum*); the single lost codex and the
 //                  editors' suspicion of added passages go in each chunk's Notes
+//                  Opusc. XXII, *Epistola de imitatione Christi* (ruling 643, one whole
+//                  chunk `bon-imit`): the editors keep it but with a stated reserve
+//                  (Prolegomena p. LXXXV, *ausi non sumus ... expungere*; *ab aliena
+//                  manu ... mutata et transformata*); the four codices, Bonelli and
+//                  the Kempis non-connection go in the Notes
 //   "alius-capituli" — the Additamentum of the Constitutiones generales
 //                  Narbonenses (ruling 550; p. 467 n. 2, *attribuenda videntur
 //                  non Narbonensi, sed posteriori alicui Capitulo ... utpote

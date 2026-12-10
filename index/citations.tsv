@@ -52131,6 +52131,30 @@ bon-fest-c1	8	apparatus:p95-3	p95-3	scripture	apparatus-explicit	Matth. 11, 28	M
 bon-fest-c1	8	apparatus:p95-5	p95-5	scripture	apparatus-explicit	Isai. 26, 12	Isai 26:12	A	verse			
 bon-fest-c1	8	apparatus:p95-6	p95-6	scripture	apparatus-explicit	II. Cor. 1, 3	2Cor 1:3	A	verse			
 bon-fest-c1	8	apparatus:p95-7	p95-7	scripture	apparatus-explicit	Hebr. 1, 3	Hebr 1:3	A	verse			
+bon-imit	8	apparatus:p499-2	p499-2	crossref	page	supra pag. 118, nota 6	bon-pvs-c5-6		chunk			fn-p118-6
+bon-imit	8	apparatus:p499-7	p499-7	scripture	apparatus-explicit	Ioan. 15, 16	Ioan 15:16	A	verse			
+bon-imit	8	apparatus:p499-7	p499-7	scripture	apparatus-explicit	Ps. 106, 7	Ps 106:7	A	verse			
+bon-imit	8	apparatus:p499-7	p499-7	scripture	apparatus-explicit	Sap. 10, 10	Sap 10:10	A	verse			
+bon-imit	8	apparatus:p499-8	p499-8	scripture	apparatus-explicit	Luc. 22, 29	Luc 22:29	A	verse			
+bon-imit	8	apparatus:p499-9	p499-9	scripture	apparatus-explicit	Sap. 7, 26	Sap 7:26	A	verse			
+bon-imit	8	apparatus:p500-2	p500-2	scripture	apparatus-explicit	Ioan. 13, 4	Ioan 13:4	A	verse			
+bon-imit	8	apparatus:p500-3	p500-3	scripture	apparatus-explicit	Eccli. 3, 20	Eccli 3:20	A	verse			
+bon-imit	8	apparatus:p500-3	p500-3	scripture	apparatus-explicit	Matth. 23, 12	Matth 23:12	A	verse			
+bon-imit	8	apparatus:p500-9	p500-9	authority	authority:Bonav.	IV. Sent. d. 45. a. 3. q. 1.			excluded			
+bon-imit	8	apparatus:p500-11	p500-11	scripture	apparatus-explicit	Thren. 3, 28	Thren 3:28	A	verse			
+bon-imit	8	apparatus:p501-2	p501-2	crossref	page	supra pag. 113, nota 4	bon-pvs-c3-4		chunk			fn-p113-4
+bon-imit	8	apparatus:p501-4	p501-4	scripture	apparatus-explicit	Ioan. 13, 35	Ioan 13:35	A	verse			
+bon-imit	8	apparatus:p501-5	p501-5	scripture	apparatus-explicit	Matth. 24, 12	Matth 24:12	A	verse			
+bon-imit	8	apparatus:p501-5	p501-5	scripture	apparatus-explicit	I. Ioan. 5, 19	1Ioan 5:19	A	verse			
+bon-imit	8	apparatus:p501-5	p501-5	scripture	anaphor->apparatus-explicit	ibid.	1Ioan 5:19	A	verse	yes	I. Ioan. 5, 19	
+bon-imit	8	apparatus:p501-9	p501-9	scripture	apparatus-explicit	I. Petr. 2, 23	1Petr 2:23	A	verse			
+bon-imit	8	apparatus:p501-9	p501-9	scripture	apparatus-explicit	Isai. 53, 7	Isai 53:7	A	verse			
+bon-imit	8	apparatus:p501-9	p501-9	scripture	apparatus-explicit	Ier. 11, 19	Ierem 11:19	A	verse			
+bon-imit	8	apparatus:p502-1	p502-1	scripture	apparatus-explicit	Phil. 2, 8	Phil 2:8	A	verse			
+bon-imit	8	apparatus:p502-2	p502-2	scripture	apparatus-explicit	Phil. 2, 9	Phil 2:9	A	verse			
+bon-imit	8	apparatus:p502-4	p502-4	crossref	page	supra pag. 394, nota 7	bon-exreg-c1		chunk			fn-p394-7
+bon-imit	8	apparatus:p502-7	p502-7	crossref	page	supra pag. 117, nota 3	bon-pvs-c3-4		chunk			fn-p117-3
+bon-imit	8	apparatus:p503-1	p503-1	crossref	anaphor->page	loc. cit.	bon-pvs-c3-4		chunk	yes	supra pag. 117, nota 3	
 bon-lv-add	8	apparatus:p86a-1	p86a-1	crossref	anaphor->page	loc. cit.	bon-lv-prol		chunk	cross-chunk	bon-lv-m3: pag. 69	
 bon-lv-m1	8	apparatus:p71-2	p71-2	scripture	apparatus-explicit	Hebr. 1, 2	Hebr 1:2	A	verse			
 bon-lv-m1	8	apparatus:p71-6	p71-6	scripture	apparatus-explicit	Gal. 4, 4	Gal 4:4	A	verse			

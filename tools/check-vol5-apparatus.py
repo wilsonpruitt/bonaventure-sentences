@@ -7729,6 +7729,11 @@ KNOWN_TOTALS_VOL8 = {
     496: 12, # memor-spec (memorials 21 tail-24); blocks L nn.1-7 / R nn.8-12, no runover. Gutter 1174.
     497: 10, # memor-spec (memorial 24 tail, memorial 25, Conclusio); n.5 runs over the gutter (anchor iustis; first part ends quam sit mors certa | et hora eius incerta). Gutter 969.
     498: 5,  # memor-spec (closing paragraph + printed Explicit, the work's last leaf); blocks L nn.1-3 / R nn.4-5, no runover; n.5 carries the Codd. C F addition (ruling 622). Gutter 1176.
+    499: 9,  # imit (Opusc. XXII, the Epistola de imitatione Christi; display leaf: title anchor n.1, ¶¶ 1-3); n.6 splits block from anchor (anchor eum in the LEFT body column, entry at the head of the RIGHT block). Gutter 954 body / 953 footers.
+    500: 12, # imit (¶¶ 4-6 to "quod ad"); nn.1-5 L, 6-12 R; n.12 runs over the PAGE (completes unnumbered at the head of p. 501's left block). Gutter 1167 / 1173.
+    501: 10, # imit (¶ 6 end-¶ 11 to "scilicet quando tu"); nn.1-4 L, 5-10 R; n.10 runs over the PAGE (completes unnumbered at the head of p. 502's left block, postu- | labat). Gutter 961 / 957.
+    502: 9,  # imit (¶ 11 end, ¶¶ 12-15); nn.1-4 L, 5-9 R; n.4 runs over the GUTTER (anchor sacrificium, left column; first part ends propriam voluntatem, et | hoc est quod magis placet Deo). Gutter 1158 / 1166.
+    503: 5,  # imit (the Arsenius quotation's end, ¶ 16, the unnumbered closing paragraph, the printed Explicit = the work's last leaf); nn.1-3 L, 4-5 R, no runover; n.3 splits block from anchor (anchor oratione in the RIGHT column, entry in the LEFT block). Gutter 955 / 953.
 }
 
 KNOWN_TOTALS_BY_VOL = {
