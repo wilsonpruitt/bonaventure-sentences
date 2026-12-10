@@ -1094,3 +1094,4 @@ Scouting sheet `manual-review/imitatione-christi-pilot-scouting.md`, decisions 1
 646. No Rule fragment, no Corrigenda row: recorded.
 647. Worn type, marginalia, ledger lines (`p.500 n.12:page`, `p.501 n.10:page`, `p.502 n.4:gutter`), gutter profiles, block/anchor splits as the sheet.
 648. Plates pp. 499–503 stay through the gate, deleted at the gate's close; p-504 kept.
+639 checkpoint (2026-12-10): build crossed 0.4M (scouting ≈0.23M; session A ≈0.33M; session B ≈0.30M; build ≈0.63M); projection ≈0.85–1.0M reported to Wilson; Wilson: "keep going" → work-close gate on Sonnet, go.
