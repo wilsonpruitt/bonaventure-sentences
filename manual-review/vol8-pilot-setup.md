@@ -1074,6 +1074,8 @@ The docket of `manual-review/vol8-viginti-quinque-memorialia-workclose-gate.md` 
 636. Opusc. XXI CLOSED 2026-12-09.
 637. Opusc. XXII (*Epistola de imitatione Christi*, pp. 499–503) model / go: **NOT approved, unanswered.**
 638. Push (`git push origin master`): **NOT approved, unanswered.** Deploys stay held to the Vol VIII close (488).
+637 (answered, Wilson 2026-12-10: "Continue", taken as go on the recommended model). **Opusc. XXII *Epistola de imitatione Christi* (pp. 499–503) mini-pilot scouting on Sonnet: go.** Scouting only; decisions and build burn come to Wilson before any chunk.
+638 still unanswered ("Continue" not taken as a push OK).
 
 ## Vol VIII rulings 628–636 — applied (2026-12-09)
 
