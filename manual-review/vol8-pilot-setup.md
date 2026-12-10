@@ -1080,3 +1080,17 @@ The docket of `manual-review/vol8-viginti-quinque-memorialia-workclose-gate.md` 
 ## Vol VIII rulings 628–636 — applied (2026-12-09)
 
 628 applied (p. 497 `coninnctae`, p. 493 `Ponnntur`, each verified on the plate; borderline band recorded in the chunk-2 Notes as 607's residual); 629 applied (English `<!-- page 497 -->`); 630 applied (`introibo`, `seq.` with English "f.", `August.`, each verified on the plate); 631 applied (*servitus* "servitude" row in `tools/check-memor-register.py`; *quies* "rest" / *quietus* "quiet" ratified; binding on Opusc. XXII–XXIV); 632–633 recorded; 634 applied (`VOL8_WORKS` `viginti-quinque-memorialia`, 491–498, `complete: true`, Classis II); 635 approved, plate deletion (p-491…p-498, keep p-499) carried out by the coordinator, not this apply; **636 Opusc. XXI CLOSED 2026-12-09.** 637 and 638 remain unanswered.
+
+## Vol VIII rulings 639–648 — Opusc. XXII decisions (Wilson, 2026-12-10: "yes. approve all.")
+
+Scouting sheet `manual-review/imitatione-christi-pilot-scouting.md`, decisions 1–10, every ⭐ taken as recommended there.
+639. Build Opusc. XXII on Sonnet, ≈ 0.6M (0.45–0.85M), one Sonnet agent per step, sequential; the go covers the work-close gate straight after the chunk (stop at its docket); checkpoint at 0.4M on the build or a projection over 0.85M.
+640. ONE chunk `bon-imit`, two builder sessions (A = pp. 499–501 through ¶ 11; B = ¶ 12 to the Explicit) via `manual-review/draft-bon-imit/` + `STATE.md`; B registers and commits.
+641. Identity as the sheet: `bon-imit`, slug `imitatione-christi`, book 43, "Epistle on the Imitation of Christ", genre Letter, countLabel "a letter in 16 paragraphs".
+642. Structure as printed (sheet decision 4); `Conclusio.` a marginale in bracket form, not a heading.
+643. Label `minus-certum` (ruling 418), status line and Notes lines as the sheet.
+644. One home + cross-references as the sheet; three forward refs to Opusc. XXIII exempted until XXIII is built; p. 499 n. 2 `Serm. 41`/`51` read at 5x, transcribed as printed, logged.
+645. New register rows ratified as the sheet.
+646. No Rule fragment, no Corrigenda row: recorded.
+647. Worn type, marginalia, ledger lines (`p.500 n.12:page`, `p.501 n.10:page`, `p.502 n.4:gutter`), gutter profiles, block/anchor splits as the sheet.
+648. Plates pp. 499–503 stay through the gate, deleted at the gate's close; p-504 kept.
