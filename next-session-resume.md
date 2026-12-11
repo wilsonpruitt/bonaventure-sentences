@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 8 BUILT (`bon-leg-c14-15`, commit a6748402); NEXT = `bon-leg-m1-3` (the first Miracula chunk)
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 9 BUILT (`bon-leg-m1-3`); NEXT = `bon-leg-m4-8`
+>
+> **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-m1-3.md`, the Miracula heading and Sections I-III, pp. 549-555 to the end of § III ¶ 12 (`...gratias egit.`), **56 apparatus entries** (549 nn. 7-11 = 5, 550 = 12, 551 = 7, 552 = 8, 553 = 7, 554 = 10, 555 nn. 1-7 = 7), zero `[?]`, two gutter runovers (p. 553 n. 4, p. 554 n. 5), two full visual passes. New `sections: "I-III"` parser in `site/scripts/build-content.mjs` (title "Miracles, Sections I–III"; division 9 line); chunks 1-8 titles unchanged. Suite clean.
+>
+> **NEXT = `bon-leg-m4-8` (Miracula §§ IV-VIII), `sections: "IV-VIII"`.** It opens MID-LEAF on **p. 555** (right column, about y 0.59) at the full-measure `§ IV. De naufragis liberatis.`⁸. **p. 555 prints ELEVEN notes: nn. 1-7 are chunk 9's, nn. 8-11 are yours** and are PENDING in `KNOWN_TOTALS_VOL8` (555: 11): n. 8 answers the `§ IV.` subtitle (`Edd. De liberatis a naufragio. Codd. D E F hanc rubricam omittunt.`), n. 9 `Barulitano`, n. 10 `Hic desinit cod. A.`, n. 11 `Vat. cum ed. 1 emergat...`. Restart that leaf at n. 8. Extend the `sections` title branch (Roman range, already parsed) and add the division 10 `divisions` line (the next ordinal; verify).
+>
+> **For the gate / Wilson:** p. 550 right marginale stays clipped (`ner.`); `Raho`, `Pophis`/"Pofi", `Thamarit`, `Vico Albo` flagged as printed; `Suessa` / *Terra Laboris* "Land of Labor" as in chunk 8; p. 555 n. 1 Augustine *In Ioan.* tr. 25 n. 12 settled by sense. Named-author `loc. cit.` slips (Wadding) are unresolvable by design, QA +3.
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 8 BUILT (`bon-leg-c14-15`, commit a6748402); NEXT = `bon-leg-m1-3` (the first Miracula chunk)
 >
 > **Done (Sonnet, one session):** `vol8/bon-leg-c14-15.md`, Capp. XIV-XV to the printed `EXPLICIT VITA BEATI FRANCISCI.`, pp. 545-549, **32 apparatus entries** (545 nn. 8-10 = 3, 546 = 7, 547 = 5, 548 = 11, 549 nn. 1-6 = 6), zero `[?]`, two gutter runovers (p. 547 n. 4, p. 548 n. 5), two full visual passes. Suite clean (apparatus 113 chunks / 5,482 entries, census "Rosters agree", validate, polish, live flags only the not-ours p. 419 n. 11, rule-concordance, check-leg-register + --titles, build-content, tsc). Registry: `KNOWN_TOTALS_VOL8` 545-549, ledger line, division 8 "Chapters XIV and XV", ibid slip, register rows for canonizare and transitus.
 >
