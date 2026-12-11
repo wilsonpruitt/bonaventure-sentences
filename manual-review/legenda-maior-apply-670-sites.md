@@ -450,3 +450,56 @@ Total Part 2: 285 sites (284 in chunks 6-11 plus 1 at the end of chunk 5, c8-9).
 
 ### Borderline band (Part 2)
 About 38 words read sound or too faint at 4-6x, recorded in each chunk's Notes and not restored; 4 marginal single-word lines (p. 533 Nonnm., Octavom. etc.) recorded in the c10-11 Notes only. Method: tesseract `lat` on 300 dpi pages plus a 2x-upscaled pass, candidates = non-words within a u/n, h/b swap of a vocabulary word, three passes (stricter vocabulary on the third), tiles at 4x and decisive zooms at 6-7x.
+
+
+## Part 1b (wider net over chunks 1-5, ruling 670 completion, 2026-12-11)
+Method as Part 2 (session 2's net): tesseract `lat` on the 300 dpi plates plus a 2x-upscaled pass over pp. 504-533; candidates = OCR words not in the corpus vocabulary (the Legenda chunks excluded) that become a vocabulary word by a u/n, n/u, h/b or b/h swap (single, double or triple), with a stricter-vocabulary third criterion for once-attested forms; kept only where the chunk still carried the sound word in the same context. 390 OCR candidates, 179 of them still sound in the chunks (the rest were already restored as printed or matched nothing). Each read on the plate at 4-5x (zooms to 6x), same criterion as session 2 (a glyph unmistakably the other letter and the word then a non-word; English unchanged). **36 new sites restored; 143 candidates read sound, cupped or too faint and are not restored** (the new borderline band; many are the same forms already in each chunk's Notes band, the rest OCR noise such as `nou`, `hauc`, `Fraucisco`).
+
+### bon-leg-prol-c1
+- p. 504: Deus -> Dens
+- p. 505: affectu -> affectn
+- p. 505: habitu -> habitn
+- p. 506: Domini -> Domiui
+- p. 506: ignarus -> ignarns
+- p. 506: quendam -> qnendam
+- p. 506: tunc -> tnnc
+- p. 506: publicae -> pnblicae
+- p. 507: sumat -> snmat
+- p. 507: quasi -> qnasi
+- p. 507: consortium -> consortinm
+- p. 507: verum -> vernm
+
+### bon-leg-c2-3
+- p. 510: aperuit -> apernit
+- p. 511: huius -> huins
+- p. 511: auditu -> auditn
+- p. 511: reversus -> reversns
+- p. 511: desiderium -> desiderinm
+- p. 511: Bibliotheca -> Bibliotbeca
+
+### bon-leg-c4-5
+- p. 514: qui -> qni
+- p. 514: supplex -> snpplex
+- p. 515: attrahebat -> attrabebat
+- p. 515: spiritu -> spiritn
+- p. 515: Christi -> Cbristi
+- p. 518: hora -> bora
+
+### bon-leg-c6-7
+- p. 519: Christo -> Cbristo
+- p. 521: Christi -> Cbristi
+- p. 521: honorem -> bonorem
+
+### bon-leg-c8-9
+- p. 529: honorem -> bonorem
+- p. 529: gravaretur -> gravaretnr
+- p. 529: homines -> bomines
+- p. 530: excitabatur -> excitabatnr
+- p. 531: Christi -> Cbristi
+- p. 531: christianam -> cbristianam
+- p. 531: apud -> apnd
+- p. 531: Subinde -> Suhinde
+- p. 532: contrahendam -> contrabendam
+
+### Borderline band (Part 1b)
+143 wider-net candidates across pp. 504-533 read sound or too faint at 4-6x and are not restored (about 40 are forms already named in each chunk's Notes band). Whole-work ruling 670 total: 114 (session 1) + 36 (Part 1b) + 285 (session 2) = 435 restored sites.
