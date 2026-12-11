@@ -1744,7 +1744,16 @@ CROSSREF_SLIPS = [
     ("bon-leg-c2-3", "apparatus:p512-8", "tom. III. pag. 6, nota 4",
      "`Analecta Franciscana, tom. III. pag. 6, nota 4` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to two Sentences chunks; NOT a printed slip, a wrong `page-multi` edge retired; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
     ("bon-leg-c2-3", "latin_body", "ibid",
-     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. II ¶ 8 *pedem fixit ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. II ¶ 8 *pedem fixit ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),    ("bon-leg-c4-5", "apparatus:p513-3", "tom. III. pag. 713",
+     "`Analecta Franciscana, tom. III. pag. 713` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to two Sentences chunks; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
+    ("bon-leg-c4-5", "apparatus:p515-2", "tom. III. pag. 7",
+     "`Analecta Franciscana, tom. III. pag. 7` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to two Sentences chunks; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
+    ("bon-leg-c4-5", "apparatus:p515-7", "tom. III. pag. 23",
+     "`Analecta Franciscana, tom. III. pag. 23` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to a Sentences chunk; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
+    ("bon-leg-c4-5", "apparatus:p516-1", "tom. III. pag. 29",
+     "`Analecta Franciscana, tom. III. pag. 29` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to a Sentences chunk; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
+    ("bon-leg-c4-5", "latin_body", "ibid",
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. IV ¶ 1 *Vacabant enim ibidem*, ¶ 6 *primus ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
 ]
 
 

@@ -7743,6 +7743,13 @@ KNOWN_TOTALS_VOL8 = {
     510: 12, # leg-c2-3 (n.1 Cap. II end, anchored triformiter at the head of the RIGHT column; n.2 the Cap. III title; nn.3-12 Cap. III ¶¶ 1-4 and the opening of ¶ 5); blocks L nn.1-6 / R nn.7-12, no runover; anchors n.1 right, n.2 title (full measure), nn.3-9 left, nn.10-12 right (n.1 anchors right and prints left; nn.7-9 anchor left, print right). Gutter 1154 head / 1153 body / 1153 footers.
     511: 10, # leg-c2-3 (Cap. III ¶ 5 end-¶ 8 to "iuxta quam stabat arbor"); blocks L nn.1-5 + head of n.6 / R n.6 tail-10; n.6 runs over the GUTTER (left ends "ubi de Ioanne dicitur,", right opens "quod « fuit praedicans"); anchors nn.1-4 left / 5-10 right (n.5 anchors right, prints left). Gutter 963 body / 963 footers.
     512: 8,  # leg-c2-3 (Cap. III ¶ 8 end-¶ 10 and the close of Cap. III; Cap. IV opens p. 513, so nothing PENDING); blocks L nn.1-2 head / R n.2 tail-8; n.2 (the Hieronymus addition) runs over the GUTTER (left ends "quando beatum Franci-", right opens "scum tanquam ignotum"); anchors nn.1-4 left / 5-8 right (nn.3-4 anchor left, print right). Gutter 1190 head / 1186 / 1183 / 1181 body, 1182 footers.
+    513: 7,  # leg-c4-5 (Cap. IV title n.1 and ¶¶ 1-4); no runover.
+    514: 12, # leg-c4-5 (Cap. IV ¶ 4 end-¶ 8).
+    515: 9,  # leg-c4-5 (Cap. IV ¶ 8 end-¶ 11); n.6 runs over the GUTTER.
+    516: 10, # leg-c4-5 (nn.1-4 Cap. IV end; nn.5-10 Cap. V title and ¶¶ 1-2).
+    517: 7,  # leg-c4-5 (Cap. V ¶ 2-¶ 6); blocks L nn.1-4 / R nn.5-7, no runover.
+    518: 10, # leg-c4-5 (Cap. V ¶ 6-¶ 9); n.6 runs over the GUTTER.
+    519: 11, # SHARED. leg-c4-5 nn.1-8 (Cap. V ¶ 9 end-¶ 12; n.5 over the GUTTER) / leg-c6-7 nn.9-11 PENDING (Cap. VI title n.9, ¶ 1 nn.10-11).
 }
 
 KNOWN_TOTALS_BY_VOL = {
