@@ -7749,7 +7749,14 @@ KNOWN_TOTALS_VOL8 = {
     516: 10, # leg-c4-5 (nn.1-4 Cap. IV end; nn.5-10 Cap. V title and ¶¶ 1-2).
     517: 7,  # leg-c4-5 (Cap. V ¶ 2-¶ 6); blocks L nn.1-4 / R nn.5-7, no runover.
     518: 10, # leg-c4-5 (Cap. V ¶ 6-¶ 9); n.6 runs over the GUTTER.
-    519: 11, # SHARED. leg-c4-5 nn.1-8 (Cap. V ¶ 9 end-¶ 12; n.5 over the GUTTER) / leg-c6-7 nn.9-11 PENDING (Cap. VI title n.9, ¶ 1 nn.10-11).
+    519: 11, # SHARED. leg-c4-5 nn.1-8 (Cap. V ¶ 9 end-¶ 12; n.5 over the GUTTER) / leg-c6-7 nn.9-11 (Cap. VI title n.9, ¶ 1 nn.10-11; landed at bon-leg-c6-7).
+    520: 9,  # leg-c6-7 (Cap. VI ¶ 1 end-¶ 4 to "Quod"); blocks L nn.1-5 / R nn.6-9, no runover; anchors nn.1-5 left / 6-9 right. Gutter 1168 body / 1171 footers.
+    521: 10, # leg-c6-7 (Cap. VI ¶ 4 end-¶ 7); blocks L nn.1-5 / R nn.6-10, no runover; anchors agree. Gutter 971 / 964.
+    522: 11, # leg-c6-7 (Cap. VI ¶¶ 8-11, end of Cap. VI); blocks L nn.1-5 / R nn.6-11; n.6 anchors at the left column foot and prints first in the right block. Gutter 1167 / 1170.
+    523: 12, # leg-c6-7 (Cap. VII title n.1 and ¶¶ 1-4 to "quod non"); blocks L nn.1-6 / R nn.7-12, no runover; anchors nn.1-7 left / 8-12 right (n.7 anchors at the left column foot, prints first in the right block). Gutter 954 body / 955 footers.
+    524: 10, # leg-c6-7 (Cap. VII ¶ 4 end-¶ 7); blocks L nn.1-6 / R nn.7-10, no runover; anchors nn.1-6 left / 7-10 right (agree). Gutter 1168 body / 1171 footers.
+    525: 12, # leg-c6-7 (Cap. VII ¶¶ 8-12 to "misericorditer"); blocks L nn.1-6 / R nn.7-12; n.6 (Sathianum, Corrigenda row) runs over the GUTTER (left ends "edd. Sa-", right opens "thianum"); anchors nn.1-7 left / 8-12 right (n.7 anchors left, prints right). Gutter 972 body / 970 footers.
+    526: 10, # SHARED. leg-c6-7 nn.1-4 (Cap. VII ¶ 12 end-¶ 13: saxo durissimo, inferius, Moysi, tam) / leg-c8-9 nn.5-10 PENDING (n.5 anchors on the Cap. VIII title; n.6 Apostolum, whose entry runs over the GUTTER into the right block; nn.7-10 Cap. VIII ¶¶ 1-3). Blocks L nn.1-6 / R n.6 tail-10; anchors nn.1-2 left, nn.3-4 right (nn.3-4 anchor right, print left). Gutter 1155 body / 1158 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {

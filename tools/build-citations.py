@@ -1753,7 +1753,8 @@ CROSSREF_SLIPS = [
     ("bon-leg-c4-5", "apparatus:p516-1", "tom. III. pag. 29",
      "`Analecta Franciscana, tom. III. pag. 29` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to a Sentences chunk; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
     ("bon-leg-c4-5", "latin_body", "ibid",
-     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. IV ¶ 1 *Vacabant enim ibidem*, ¶ 6 *primus ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. IV ¶ 1 *Vacabant enim ibidem*, ¶ 6 *primus ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c4-5)"),    ("bon-leg-c6-7", "latin_body", "ibid",
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. VI ¶ 7 *sacras ibidem remansisse reliquias*, Cap. VII ¶ 12 *Aquae decursus ibidem ante non fuit*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c6-7)"),
 ]
 
 
