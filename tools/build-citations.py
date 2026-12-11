@@ -1731,6 +1731,20 @@ CROSSREF_SLIPS = [
      "`Analecta Franciscana, tom. III. pag. 328` cites the Analecta (an outside work), but the scanner read `tom. III. pag. 328` as Vol III of this edition and filed it to bon-sent-III-d15-littera; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XXIII, bon-leg-prol-c1)"),
     ("bon-leg-prol-c1", "apparatus:p506-8", "loc. cit.",
      "`Wadding., loc. cit. n. 6` refers back to Wadding, *Apparatus ad Annales Minorum* (n. 7 of the same page), an outside work with no page of this edition to resolve to; a back-reference to an outside work, not a printed slip (Vol VIII Opusc. XXIII, bon-leg-prol-c1)"),
+    ("bon-leg-c2-3", "apparatus:p507-8", "tom. III. pag. 2, nota 3",
+     "`Analecta Franciscana, tom. III. pag. 2, nota 3` cites the Analecta (an outside work), but the scanner read `tom. III. pag. 2, nota 3` as Vol III of this edition and filed it to bon-sent-III-proem; NOT a printed slip, a wrong `chunk` edge retired; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+    ("bon-leg-c2-3", "apparatus:p510-6", "pag. 2",
+     "`Chronica XXIV Generalium pag. 2` is the Analecta Franciscana III, p. 2, an outside work, but the scanner read the page as a page of this edition and filed it as a `forward` edge; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+    ("bon-leg-c2-3", "apparatus:p512-2", "tom. III. pag. 365",
+     "`Analecta Franciscana, tom. III. pag. 365` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to two Sentences chunks; NOT a printed slip, a wrong `page-multi` edge retired; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+    ("bon-leg-c2-3", "apparatus:p512-2", "pag. 358",
+     "`praenotata Chronica pag. 358` is the Analecta Franciscana III, p. 358, an outside work, but the scanner read the page as a page of this edition and filed it to bon-det-p2-q1-3; NOT a printed slip, a wrong edge retired; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+    ("bon-leg-c2-3", "apparatus:p512-7", "loc. cit.",
+     "`Wadding., loc. cit. ad an. 1210, n. 13. seq.` refers back to Wadding, *Annales Minorum* (n. 2 of the same page), an outside work with no page of this edition to resolve to; a back-reference to an outside work, not a printed slip; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+    ("bon-leg-c2-3", "apparatus:p512-8", "tom. III. pag. 6, nota 4",
+     "`Analecta Franciscana, tom. III. pag. 6, nota 4` cites the Analecta (an outside work), but the scanner read it as Vol III of this edition and filed it to two Sentences chunks; NOT a printed slip, a wrong `page-multi` edge retired; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
+    ("bon-leg-c2-3", "latin_body", "ibid",
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. II ¶ 8 *pedem fixit ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c2-3)"),
 ]
 
 

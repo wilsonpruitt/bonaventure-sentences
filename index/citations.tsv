@@ -52155,6 +52155,43 @@ bon-imit	8	apparatus:p502-2	p502-2	scripture	apparatus-explicit	Phil. 2, 9	Phil 
 bon-imit	8	apparatus:p502-4	p502-4	crossref	page	supra pag. 394, nota 7	bon-exreg-c1		chunk			fn-p394-7
 bon-imit	8	apparatus:p502-7	p502-7	crossref	page	supra pag. 117, nota 3	bon-pvs-c3-4		chunk			fn-p117-3
 bon-imit	8	apparatus:p503-1	p503-1	crossref	anaphor->page	loc. cit.			unresolvable	yes	supra pag. 117, nota 3	
+bon-leg-c2-3	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-leg-c2-3	8	apparatus:p507-8	p507-8	crossref	page	tom. III. pag. 2, nota 3			unresolvable			
+bon-leg-c2-3	8	apparatus:p508-2	p508-2	scripture	apparatus-explicit	Act. 20, 28	Act 20:28	A	verse			
+bon-leg-c2-3	8	apparatus:p508-5	p508-5	scripture	apparatus-explicit	Rom. 12, 19	Rom 12:19	A	verse			
+bon-leg-c2-3	8	apparatus:p508-5	p508-5	scripture	apparatus-explicit	Ps. 141, 7	Ps 141:7	A	verse			
+bon-leg-c2-3	8	apparatus:p508-5	p508-5	scripture	apparatus-explicit	Ps. 108, 31	Ps 108:31	A	verse			
+bon-leg-c2-3	8	apparatus:p508-8	p508-8	scripture	apparatus-explicit	Matth. 5, 10	Matth 5:10	A	verse			
+bon-leg-c2-3	8	apparatus:p508-9	p508-9	scripture	apparatus-explicit	Act. 5, 41	Act 5:41	A	verse			
+bon-leg-c2-3	8	apparatus:p508-11	p508-11	scripture	apparatus-explicit	Matth. 6, 9	Matth 6:9	A	verse			
+bon-leg-c2-3	8	apparatus:p509-2	p509-2	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-leg-c2-3	8	apparatus:p509-2	p509-2	crossref	page	supra pag. 114, nota 7	bon-pvs-c3-4		chunk			fn-p114-7
+bon-leg-c2-3	8	apparatus:p509-2	p509-2	crossref	page	pag. 277, nota 2	bon-apol-c7-a		chunk			fn-p277-2
+bon-leg-c2-3	8	apparatus:p509-2	p509-2	scripture	apparatus-explicit	Sap. 14, 5	Sap 14:5	A	verse			
+bon-leg-c2-3	8	apparatus:p510-3	p510-3	scripture	apparatus-explicit	Ioan. 1, 14	Ioan 1:14	A	verse			
+bon-leg-c2-3	8	apparatus:p510-4	p510-4	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-leg-c2-3	8	apparatus:p510-6	p510-6	crossref	page	pag. 2			unresolvable			
+bon-leg-c2-3	8	apparatus:p510-9	p510-9	scripture	apparatus-explicit	Isai. 52, 7	Isai 52:7	A	verse			
+bon-leg-c2-3	8	apparatus:p510-10	p510-10	scripture	apparatus-explicit	Matth. 19, 21	Matth 19:21	A	verse			
+bon-leg-c2-3	8	apparatus:p510-10	p510-10	scripture	apparatus-explicit	Luc. 9, 3	Luc 9:3	A	verse			
+bon-leg-c2-3	8	apparatus:p510-10	p510-10	scripture	apparatus-explicit	Matth. 16, 24	Matth 16:24	A	verse			
+bon-leg-c2-3	8	apparatus:p511-2	p511-2	scripture	apparatus-explicit	Isai. 38, 15	Isai 38:15	A	verse			
+bon-leg-c2-3	8	apparatus:p511-3	p511-3	scripture	apparatus-explicit	Isai. 35, 4	Isai 35:4	A	verse			
+bon-leg-c2-3	8	apparatus:p511-3	p511-3	scripture	apparatus-explicit	Phil. 4, 4	Phil 4:4	A	verse			
+bon-leg-c2-3	8	apparatus:p511-3	p511-3	scripture	apparatus-explicit	Gen. 48, 15	Gen 48:15	A	verse			
+bon-leg-c2-3	8	apparatus:p511-3	p511-3	scripture	anaphor->apparatus-explicit	ibid. 41, 52	Gen 41:52	A	verse	yes	Gen. 48, 15	
+bon-leg-c2-3	8	apparatus:p511-5	p511-5	scripture	apparatus-explicit	I. Reg. 2, 5	1Reg 2:5	A	verse			
+bon-leg-c2-3	8	apparatus:p511-6	p511-6	scripture	apparatus-explicit	Marc. 3, 14	Marc 3:14	A	verse			
+bon-leg-c2-3	8	apparatus:p511-6	p511-6	scripture	apparatus-explicit	Luc. 3, 3	Luc 3:3	A	verse			
+bon-leg-c2-3	8	apparatus:p511-6	p511-6	scripture	apparatus-explicit	Luc. 24, 47	Luc 24:47	A	verse			
+bon-leg-c2-3	8	apparatus:p511-7	p511-7	scripture	apparatus-explicit	Psalm. 54, 23	Ps 54:23	A	verse			
+bon-leg-c2-3	8	apparatus:p511-8	p511-8	scripture	apparatus-explicit	Act. 1, 1	Act 1:1	A	verse			
+bon-leg-c2-3	8	apparatus:p511-9	p511-9	scripture	apparatus-explicit	Psalm. 146, 2	Ps 146:2	A	verse			
+bon-leg-c2-3	8	apparatus:p512-2	p512-2	crossref	page	tom. III. pag. 365			unresolvable			
+bon-leg-c2-3	8	apparatus:p512-2	p512-2	crossref	page	pag. 358			unresolvable			
+bon-leg-c2-3	8	apparatus:p512-6	p512-6	scripture	apparatus-explicit	Matth. 19, 28	Matth 19:28	A	verse			
+bon-leg-c2-3	8	apparatus:p512-7	p512-7	crossref	relative-bare	loc. cit.			unresolvable			
+bon-leg-c2-3	8	apparatus:p512-8	p512-8	crossref	page	tom. III. pag. 6, nota 4			unresolvable			
 bon-leg-prol-c1	8	apparatus:p504-2	p504-2	scripture	apparatus-explicit	Tit. 2, 11	Tit 2:11	A	verse			
 bon-leg-prol-c1	8	apparatus:p504-3	p504-3	scripture	apparatus-explicit	Isai. 66, 2	Isai 66:2	A	verse			
 bon-leg-prol-c1	8	apparatus:p504-3	p504-3	scripture	apparatus-explicit	Ps. 112, 7	Ps 112:7	A	verse			

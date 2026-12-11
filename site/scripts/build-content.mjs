@@ -2517,6 +2517,7 @@ const WORKS = {
     countLabel: "a life in 15 chapters, with ten sections of miracles",
     divisions: {
       1: "Prologue and Chapter I",
+      2: "Chapters II and III",
     },
   },
 };
