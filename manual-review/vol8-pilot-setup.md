@@ -1129,3 +1129,20 @@ Scouting sheet `manual-review/legenda-maior-pilot-scouting.md`, decisions 1–11
 668. One work-close gate in two sessions; narrowed digit re-zoom (reversed at the first mismatch).
 669. Plates 504–564 stay through the gate; delete at the gate's close; keep p-565.
 659 checkpoint (2026-12-11): chunks 1–2 measured — `bon-leg-prol-c1` ≈ 0.25M (3.65 pp, incl. first-chunk registry), `bon-leg-c2-3` ≈ 0.44M (A 0.25 + B 0.19, 5.35 pp); ≈ 0.68M for 9.0 pp = **0.076M/pp**, matching the sheet's 0.075M. Projection: 52 pp × 0.076 ≈ 3.95M + gate 0.9 + apply 0.3 → ≈ 5.8M all-in (inside 6.2M). The 4-pp cap (660) held: no worn-type failure. Reported to Wilson; Wilson: "Keep going" → chunks 3–11 go. Open for the gate: chunk 1 kept the Prologus ¶ 5 capitula list as separate paragraphs (as printed) against 662's "one paragraph".
+
+## Vol VIII rulings 670–681 — Opusc. XXIII work-close gate (Wilson, 2026-12-11: "Yes on all three": approve all ⭐ with 670 exhaustive; XXIV scouting go; push)
+
+Gate sheet `manual-review/vol8-legenda-maior-workclose-gate.md` (PART 1 `a3afce87`, PART 2 `774767d7`); every ⭐ as recommended there, except 670 widened.
+670. D1 worn-type uniformity: restore AS PRINTED **every** clear worn non-word across the whole work under one criterion (501/607/628) — the ≈ 30 named in PART 1 (chunks 1–5) and the ≈ 150 found in chunks 6–11 — not a sample of the clearest; each verified on the plate; record the borderline band.
+671. M1 p. 525 page marker moved above the ¶ 8 number; D3 p. 533 n. 9 `1` → Roman `I` (re-confirmed at 5× before the change). M2 (c12-13 English markers 543–545) already applied by the gate.
+672. Recorded as built.
+673. Prologus ¶ 5 capitula list kept as 16 paragraphs as printed (amends 662).
+674. *Terra Laboris* → "Terra di Lavoro" in the English (Latin unchanged).
+675. Commit `index/authorities.tsv` (+16 `bon-leg` rows) with the apply.
+676. p. 515 n. 6 printed slip logged.
+677. *pium obsequium* "devoted service": recorded.
+678. `VOL8_WORKS` row `legenda-maior`, 504–564, `complete: true`, Classis II; Opusc. XXIII CLOSED after the apply.
+679. Delete plates p-504…p-564 (61 files, 131,684,551 bytes) after 670–671 (coordinator); keep p-565.
+680. Opusc. XXIV *Legenda minor* (pp. 565–579): **scouting only, on Sonnet: go.** Build not approved.
+681. Pushed (2026-12-11) through `774767d7`. Deploys held to the Vol VIII close (488).
+Burn to the docket: scouting ≈ 0.27M, build ≈ 4.45M, gate ≈ 1.4M (session 1 ≈ 1.2M with self-spawned forks; session 2 ≈ 0.22M).
