@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 9 BUILT (`bon-leg-m1-3`); NEXT = `bon-leg-m4-8`
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 10 BUILT (`bon-leg-m4-8`, commit ee3c5157); NEXT = `bon-leg-m9-10` (the LAST chunk)
+>
+> **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-m4-8.md`, Miracula Sections IV-VIII, pp. 555 (from `§ IV.`) to 561 (to `...per ordinem narravit.`), **59 apparatus entries** (555 nn. 8-11 = 4, 556 = 11, 557 = 11, 558 = 7, 559 = 8, 560 = 9, 561 nn. 1-9 = 9), zero `[?]`, five gutter runovers (pp. 556 n. 6, 557 n. 6, 558 n. 4, 559 n. 3, 560 n. 4), none page-crossing, two visual passes. Division 10 line added; `KNOWN_TOTALS_VOL8` 555-561 set (561 = 11 with nn. 10-11 PENDING); ledger line; register rows (sailor, boat, shipwreck, anchor, bond, prison, fetters, rack, magistrate, blind, eye, childbirth, castle, leprosy). `Ilic` kept as printed (p. 555 n. 10) and `Baroli` restored as printed `Daroli` (n. 9). No "1276 letter" exists at p. 560 n. 1 (only the `Zanchanto` variants). Suite clean; `index/authorities.tsv` restored to HEAD.
+>
+> **NEXT = `bon-leg-m9-10`** (Miracula §§ IX-X, to the printed `EXPLICIUNT MIRACULA...` on p. 564; p. 565 = Opusc. XXIV display leaf). It opens MID-LEAF on **p. 561** (right column, about y 0.67) at `§ IX. De non observantibus festum et inhonorantibus Sanctum`¹⁰ then ¶ 1 (anchor n. 11 on `Symo`, the Picardy / Reginald miracle) with its marginale `[Mi]raculum / [pr]imum.`. **p. 561 prints ELEVEN notes: nn. 1-9 are chunk 10's, nn. 10-11 are yours** and PENDING in `KNOWN_TOTALS_VOL8` (561: 11): n. 10 `Edd. et non honorantibus Sanctum. Cod. F hanc rubricam omittit.`, n. 11 `Ita codd., qui tamen ante villa omittunt in; edd. Simo.` (read at 1.75x only; settle `Simo.` at 4x). Restart that leaf at n. 10. Extend nothing in the title branch (the `sections` parser is generic; add the division 11 line). The brief's chunk numbering calls this chunk 11.
+>
+> **For the gate / Wilson:** worn u/n class not census-complete (recorded in the chunk Notes); `Ilic`/`Daroli` as printed; *pietas* by object and *signaculum* "seal" applied; Castle of Great Weight, Sucanus, "Maritime country", Thebes in Romania unidentified.
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 9 BUILT (`bon-leg-m1-3`); NEXT = `bon-leg-m4-8`
 >
 > **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-m1-3.md`, the Miracula heading and Sections I-III, pp. 549-555 to the end of § III ¶ 12 (`...gratias egit.`), **56 apparatus entries** (549 nn. 7-11 = 5, 550 = 12, 551 = 7, 552 = 8, 553 = 7, 554 = 10, 555 nn. 1-7 = 7), zero `[?]`, two gutter runovers (p. 553 n. 4, p. 554 n. 5), two full visual passes. New `sections: "I-III"` parser in `site/scripts/build-content.mjs` (title "Miracles, Sections I–III"; division 9 line); chunks 1-8 titles unchanged. Suite clean.
 >
