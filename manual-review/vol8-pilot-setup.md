@@ -1142,7 +1142,7 @@ Gate sheet `manual-review/vol8-legenda-maior-workclose-gate.md` (PART 1 `a3afce8
 676. p. 515 n. 6 printed slip logged.
 677. *pium obsequium* "devoted service": recorded.
 678. `VOL8_WORKS` row `legenda-maior`, 504–564, `complete: true`, Classis II; Opusc. XXIII CLOSED after the apply.
-679. Delete plates p-504…p-564 (61 files, 131,684,551 bytes) after 670–671 (coordinator); keep p-565.
+679. Delete plates p-504…p-564 (61 files, 131,684,551 bytes) after 670–671 (coordinator); keep p-565. **DONE 2026-12-11** after the 670 wider-net completion (`fe30d9b6`, +36 sites; whole-work total 435); p-565 kept.
 680. Opusc. XXIV *Legenda minor* (pp. 565–579): **scouting only, on Sonnet: go.** Build not approved.
 681. Pushed (2026-12-11) through `774767d7`. Deploys held to the Vol VIII close (488).
 Burn to the docket: scouting ≈ 0.27M, build ≈ 4.45M, gate ≈ 1.4M (session 1 ≈ 1.2M with self-spawned forks; session 2 ≈ 0.22M).
