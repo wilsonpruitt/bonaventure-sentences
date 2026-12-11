@@ -1,6 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII TEXT COMPLETE (11 chunks); NEXT = the Opusc. XXIII work-close gate (ruling 668: two sessions, pp. 504–534 and 535–564)
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII WORK-CLOSE GATE SESSION 1 OF 2 DONE (pp. 504–534); NEXT = GATE SESSION 2 (pp. 535–564)
+>
+> **Done (read-only):** `manual-review/vol8-legenda-maior-workclose-gate.md` PART 1: suite clean; footers pp. 504–533 all agree (narrowed digit rule never reversed); Cap. V, Cap. VII, pp. 526–528 re-read at 2.2×, body text agrees; defects: **D1 worn-type uniformity** (three thresholds; session 8/9 kept none), **M1** p. 525 page marker, **D3** p. 533 n. 9 `1` is Roman `I` (in chunk 6, `bon-leg-c10-11`); provisional docket **670–677**. `index/authorities.tsv` +16 rows restored to HEAD (item 675). Nothing applied, not pushed.
+> **NEXT = gate session 2:** open the sheet at "SESSION 2 START HERE" (pp. 535–564, chunks 6–11; Cap. XIV–XV and Miracula §§ VI–VIII at ≥ 2×; Terra Laboris sites; VOL8_WORKS row; plates 504–564 delete / keep p-565; next work Opusc. XXIV; push).
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII TEXT COMPLETE (11 chunks); NEXT = the Opusc. XXIII work-close gate (ruling 668: two sessions, pp. 504–534 and 535–564)
 >
 > **Done:** chunk 11, `vol8/bon-leg-m9-10.md` (commit c9bd2799), Miracula §§ IX–X, pp. 561 (from `§ IX.`) to 564 (to the printed Explicit), **33 entries** (561 nn. 10–11 = 2, 562 = 10, 563 = 12, 564 = 9), zero `[?]`, two gutter runovers (p. 563 n. 6, p. 564 n. 1; ledgered), two visual passes. KNOWN_TOTALS_VOL8 561–564 set, no PENDING remains for pp. 504–564. Suite clean (apparatus check, census, validate, live flags, polish, rule-concordance, check-leg-register + --titles, build-content, tsc, citations rebuilt; `index/authorities.tsv` restored to HEAD). **The "1276 letter" (ruling 663) is NOT in pp. 561–564** (nor at p. 560 n. 1); the p. 564 long note is Wadding an. 1228 n. 73 (Ubertinus of Riparolio).
 >
