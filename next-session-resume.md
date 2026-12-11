@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 6 BUILT (`bon-leg-c10-11`, commit 90eeb0ea); NEXT = `bon-leg-c12-13`
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 7 BUILT (`bon-leg-c12-13`, commit ac2db195); NEXT = `bon-leg-c14-15`
+>
+> **Done (Sonnet, sessions A+B):** `vol8/bon-leg-c12-13.md`, Capp. XII-XIII, pp. 539-545, **71 apparatus entries** (539 = 10, 540 = 9, 541 = 14, 542 = 10, 543 = 9, 544 = 12, 545 nn. 1-7 = 7), zero `[?]`, one runover (p. 541 n. 8 gutter). Suite clean (apparatus 112 chunks / 5450, census, validate, live flags, polish, rule-concordance, `check-leg-register.py` and `--titles`, build-content, tsc). Registry: KNOWN_TOTALS 539-545, division 7, ledger, one `ibid` slip, citations regenerated; register rows added for stigmata, signifer, seraphicus/Seraph.
+>
+> **NEXT = `bon-leg-c14-15` (Capp. XIV-XV).** Cap. XIV opens MID-LEAF on p. 545 at the full-measure `CAPITULUM XIV.` (about y 0.51 of the leaf), subtitle `De patientia ipsius et transitu mortis` carrying anchor n. 8 (chunk 8's). Chunk 8 owns p. 545 footer nn. 8-10 (Celano / Legenda trium Sociorum; Gal. 2, 19 with Wadding 1224 n. 30; the `circumvehi` codex variant), marked PENDING in `KNOWN_TOTALS_VOL8` (p. 545 = 10). p. 545's running head already reads CAP. XIV although the upper two thirds is Cap. XIII (the printing). The body gutter of the lower region must be profiled separately (chunk 7's 985 is for the Cap. XIII region). Cap. XIII's last line is `...condigna[^p545-7].`; the Notes in `vol8/bon-leg-c12-13.md` carry the hand-off.
+>
+> **For the gate / Wilson:** place names (Mount Alverna, province of Rieti) flagged; p. 545 n. 3 reads `c. 1. n. 3` on the glyph and sense (raw has `c. 4`); marginalia clipped at the binding left bracketed; `Seraph`/`seraphicus` etc. rows now in the checker.
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 6 BUILT (`bon-leg-c10-11`, commit 90eeb0ea); NEXT = `bon-leg-c12-13`
 >
 > **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-c10-11.md`, Capp. X-XI, pp. 533-538, **53 apparatus entries** (p. 533 nn. 4-9 = 6, p. 534 = 7, p. 535 = 8, p. 536 = 12, p. 537 = 12, p. 538 = 8), zero `[?]`. Suite clean (apparatus 111 chunks / 5,379 entries; census 111/111, "Rosters agree", 330 runovers; validate OK; polish CLEAN; live flags only p. 419; `build-content` 2571/2571; tsc clean; register checker one false positive, *virtuosus*). Ledger line `bon-leg-c10-11 p.533 n.5:gutter,p.535 n.3:gutter,p.537 n.12:page`. Draft dir removed. Both of A's open points settled in the chunk's Notes (p. 533 n. 9 lone `1` = `ed. 1`; "supernal compassion" and "tender piety" kept).
 >
