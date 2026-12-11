@@ -1,6 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII WORK-CLOSE GATE SESSION 1 OF 2 DONE (pp. 504–534); NEXT = GATE SESSION 2 (pp. 535–564)
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII WORK-CLOSE GATE RUN (both sessions); DOCKET 670–681 AWAITS WILSON
+>
+> **Done (read-only except M2):** `manual-review/vol8-legenda-maior-workclose-gate.md`, PART 1 + PART 2. Footers pp. 504–564 all agree (digit rule never reversed); Cap. XIV–XV and §§ VI–VIII re-read, body agrees; structure PASS. Findings: **D1 worn-type uniformity** (chunks 6–11 are the strictest threshold: ~150 clear non-words unrestored, ~35 proposed); **D3** p. 533 n. 9 `1` → `I` (not independently re-confirmed in session 2); **M1** p. 525 marker; **M2** English page markers 543–545 missing in `c12-13`, **already applied**. 1276 letter is NOT in pp. 560–564.
+> **Awaiting Wilson:** 670 D1 ⭐ · 671 M1/D3 ⭐ · 672–677 records ⭐ · 674 *Terra Laboris* → "Terra di Lavoro" (10 Latin / 8 English sites listed) ⭐ · 675 commit `authorities.tsv` ⭐ · 678 `VOL8_WORKS` row 504–564 + close ⭐ · 679 delete plates p-504…p-564 (61 files, 131.7 MB; keep p-565) ⭐ · 680 Opusc. XXIV *Legenda minor* pp. 565–579, scouting only, model + go (≈ 1.6M all told) · 681 `git push origin master` (41 unpushed; never deploys; deploys held to the Vol VIII close).
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII WORK-CLOSE GATE SESSION 1 OF 2 DONE (pp. 504–534); NEXT = GATE SESSION 2 (pp. 535–564)
 >
 > **Done (read-only):** `manual-review/vol8-legenda-maior-workclose-gate.md` PART 1: suite clean; footers pp. 504–533 all agree (narrowed digit rule never reversed); Cap. V, Cap. VII, pp. 526–528 re-read at 2.2×, body text agrees; defects: **D1 worn-type uniformity** (three thresholds; session 8/9 kept none), **M1** p. 525 page marker, **D3** p. 533 n. 9 `1` is Roman `I` (in chunk 6, `bon-leg-c10-11`); provisional docket **670–677**. `index/authorities.tsv` +16 rows restored to HEAD (item 675). Nothing applied, not pushed.
 > **NEXT = gate session 2:** open the sheet at "SESSION 2 START HERE" (pp. 535–564, chunks 6–11; Cap. XIV–XV and Miracula §§ VI–VIII at ≥ 2×; Terra Laboris sites; VOL8_WORKS row; plates 504–564 delete / keep p-565; next work Opusc. XXIV; push).
