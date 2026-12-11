@@ -7791,7 +7791,10 @@ KNOWN_TOTALS_VOL8 = {
     558: 7,  # bon-leg-m4-8 § VI ¶¶ 1-5 to 'faciem'; n.4 RUNS OVER THE GUTTER (left ends 'In fine propo-', right opens 'sitionis L legit:'). Gutter 1151 body / 1160 footers.
     559: 8,  # bon-leg-m4-8 § VI ¶ 5 end, § VII ¶¶ 1-6 to 'Illuminatus vocatus'; n.3 RUNS OVER THE GUTTER (left ends 'In provincia sancti Angeli', right opens 'requiescit Fogiae'); nn.6-7 share one printed line. Gutter 965 body / 968 footers.
     560: 9,  # bon-leg-m4-8 § VII ¶¶ 6 end-7, § VIII ¶¶ 1-2; n.4 RUNS OVER THE GUTTER (left ends '[Wadding. et', right opens 'ed. Sedul. Guillermus]'). Gutter 1166 body / 1161 footers.
-    561: 11, # SHARED. bon-leg-m4-8 nn.1-9 (§ VIII ¶¶ 3-7; nn.6-7 share one printed line; no runover) / bon-leg-m9-10 nn.10-11 PENDING (n.10 on the `§ IX.` subtitle, n.11 on *Symo*; chunk 11). Gutter 966 body / 961 footers.
+    561: 11, # SHARED. bon-leg-m4-8 nn.1-9 (§ VIII ¶¶ 3-7; nn.6-7 share one printed line; no runover) / bon-leg-m9-10 nn.10-11 (n.10 on the `§ IX.` subtitle, n.11 on *Symo*). Gutter 966 body / 961 footers.
+    562: 10, # bon-leg-m9-10 § IX ¶ 1 end-¶ 4, § X ¶ 1 to 'non modicum'; nn.1-5 L / nn.6-10 R; no runover. Gutter 1158-1163 body / 1164 footers.
+    563: 12, # bon-leg-m9-10 § X ¶ 1 end-¶ 5 to 'ad sua loca'; n.6 RUNS OVER THE GUTTER (left ends '...Brucus pro bru-', right opens 'chus, Gr. βροῦχος'). Gutter 963-964 body / 965 footers.
+    564: 9,  # bon-leg-m9-10 § X ¶ 5 end-¶ 9, Explicit; n.1 RUNS OVER THE GUTTER (left ends '...saecularium admira-', right opens 'tione, qui tunc aderant'). Gutter 1158-1164 body / 1168 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {

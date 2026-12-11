@@ -2526,6 +2526,7 @@ const WORKS = {
       8: "Chapters XIV and XV",
       9: "Miracles, Sections I–III",
       10: "Miracles, Sections IV–VIII",
+      11: "Miracles, Sections IX–X",
     },
   },
 };
