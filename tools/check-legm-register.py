@@ -37,6 +37,7 @@ TERMS = {
  "seraphicus / Seraph (seraphic / Seraph)": (r"\bseraphic\w*|\bSeraph\b", r"\b(seraphic|Seraph)\b", r"\b(seraphical|seraphim)\b"),
  "canonizare / canonizatio (canonize / canonization)": (r"\bcanoniz\w+", r"\bcanoniz\w+", r"\b(sainthood|beatif\w+)\b"),
  "transitus mortis / transitus (passing)": (r"\btransitu\w*", r"\bpassing\b", r"\b(transit|decease)\b"),
+ "speciosus (beautiful / comely; ruling 692)": (r"\bspeciosu\w*|\bspeciosa\w*", r"\b(beautiful|comely)\b", r"\b(spacious|spatious)\b"),
  "officium (by sense)": (r"\bofficium\b|\bofficio\b|\boffici\w+", r"\b(office|service|duty)\b", r"\b(function)\b"),
  "saeculum (world / secular)": (r"\bsaecular\w+|\bsaecul\w+", r"\b(secular|world)\b", r"\b(worldly|lay)\b"),
  "religio (Religion)": (r"\bReligio\w*", r"\bReligion\b", r"\b(religious life)\b"),
