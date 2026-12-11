@@ -1,6 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CLOSED; RULINGS 670–678 APPLIED; NEXT = OPUSC. XXIV *LEGENDA MINOR* SCOUTING ONLY
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIV *LEGENDA MINOR* SCOUTED; DECISIONS 682–691 AWAIT WILSON (BUILD NOT APPROVED)
+>
+> **Done (read-only):** `manual-review/legenda-minor-pilot-scouting.md` (pp. 565–579). **7 sections × 9 lessons = 63, each lesson one paragraph, heading-anchored; ≈ 140 notes (PRED), ≈ 80 marginalia; genuine; plates light-wear; p. 580 blank, p. 581 = Appendix half-title.** XXIV is a *recomposed* epitome: only ≈ 20–30 % of body words sit in runs shared with XXIII (123 runs of 6+ words), so the XXIII English is reused at clause level, enforced by a proposed ledger + `check-legm-reuse.py` (cost-neutral, buys consistency). The apparatus's own `Ibid. c. N. n. M.` pointers (≈ 60) are the links to XXIII.
+> **Awaiting Wilson (ruling = 681 + n):** 682 burn/model/go (Sonnet, ≈ 1.54M, range 1.1–2.2M; 4 chunks `bon-legm-t1-2/t3-4/t5-6/t7`) · 683 manifest · 684 identity (`bon-legm-`, `legenda-minor`, book 45) · 685 structure · 686 authenticity · 687 one home + reuse ledger/checker (NO PRECEDENT) · 688 register · 689 worn-type net at BUILD time · 690 one-session gate, 0.40M hard stop, no forks · 691 plates (delete 565–580, keep 581). Nothing pushed or deployed; deploys held to the Vol VIII close (488).
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CLOSED; RULINGS 670–678 APPLIED; NEXT = OPUSC. XXIV *LEGENDA MINOR* SCOUTING ONLY
 >
 > **Done:** rulings 670–678 applied in two sessions (399 worn-form restorations, 674 "Terra di Lavoro", 675 `authorities.tsv` +16, 676/677/672/673 recorded, 678 `VOL8_WORKS` row 504–564). Opusc. XXIII is CLOSED. See `manual-review/vol8-pilot-setup.md` (foot) and `manual-review/vol8-legenda-maior-workclose-gate.md` (applied-status table).
 > **679 plates (p-504…p-564) are the coordinator's, not applied here.** **NEXT = Opusc. XXIV *Legenda minor* (pp. 565–579): scouting only (680 approved; build NOT approved).** 681: push done through `774767d7`. Deploys held to the Vol VIII close (488).
