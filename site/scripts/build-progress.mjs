@@ -233,6 +233,7 @@ const VOL8_WORKS = [
   { slug: "regula-novitiorum", title: "Rule for Novices", first: 475, last: 490, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 597-606; complete: true at the work-close gate (item 613, 2026-12-08)
   { slug: "viginti-quinque-memorialia", title: "Epistle Containing Twenty-Five Memorials", first: 491, last: 498, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 618-627; complete: true at the work-close gate (item 634, 2026-12-09)
   { slug: "imitatione-christi", title: "Epistle on the Imitation of Christ", first: 499, last: 503, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 639-648; complete: true at the work-close gate (ruling 654, 2026-12-11)
+  { slug: "legenda-maior", title: "The Major Life of Saint Francis", first: 504, last: 564, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 659-669; complete: true at the work-close gate (rulings 670-678 applied, 2026-12-11)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

@@ -67,6 +67,7 @@ TERMS = {
  "partus (childbirth)": (r"\bpartu\w*|\bparturi\w+", r"\b(childbirth|birth)\b", r"\b(travail)\b"),
  "castrum (castle)": (r"\bcastr\w+", r"\bcastles?\b", r"\b(stronghold)\b"),
  "lepra (leprosy)": (r"\blepr\w+", r"\blepro\w+|\blepers?\b", r"\b(leprosarium)\b"),
+ "Terra Laboris (Terra di Lavoro, ruling 674)": (r"\bTerra Laboris\b", r"\bTerra di Lavoro\b", r"\b(Land of Labou?r|Labor)\b"),
 }
 def run(ctx=None, show_paras=False):
     tot = collections.defaultdict(collections.Counter); off = collections.defaultdict(list)

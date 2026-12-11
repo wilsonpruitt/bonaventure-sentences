@@ -172,3 +172,18 @@ Items 670–677 stand as listed in the provisional docket above, as amended ther
 
 - Existing tools used: the suite above, `check-leg-register.py`, `build-citations/authorities/index-json`, `rule-concordance.py`. Scratch only (session scratchpad, not in the repo): `crop.py`, `strips.py` (half-column strips at 2.2×), `pagetext.py` (per-page Latin/English/apparatus from the chunks), Tesseract `lat` TSV per leaf, a tile-sheet cutter.
 - **Limits.** The u/n read cannot be made objective from the pixels; the OCR screen finds only candidates, and each leaf has well over a hundred u/n sites, so further arched forms beyond the named ones may remain (recorded as the band, 670). Footer English was checked for numbers, sigla, years and quoted Latin only, not for style. The Cap. V, Cap. VII and pp. 526–528 marginalia were re-read letter by letter only where listed; the clipped left margins of pp. 523, 525, 527, 528 and the p. 524/526 margins were not. Place-name identifications were not re-resolved. Pass 5's *pietas* row was computed by paragraph; a single-sentence mismatch cannot be excluded.
+
+## Applied status (2026-12-11)
+| Item | Status |
+|---|---|
+| 670 | Applied: 114 sites (chunks 1–5, `171bae0e`) + 285 (chunks 5–11, session 2) = 399; borderline band recorded in each chunk's Notes |
+| 671 | M1, D3 applied (session 1) |
+| 672, 673 | Recorded as built (`bon-leg-prol-c1` Notes) |
+| 674 | Applied: English "Terra di Lavoro" (4 body lines + Notes); Latin unchanged; register row added |
+| 675 | `index/authorities.tsv` +16 `bon-leg` rows committed after the three-step re-run |
+| 676 | Logged (`bon-leg-c4-5`: "so printed" + Notes line) |
+| 677 | Recorded (`bon-leg-c6-7` Notes) |
+| 678 | `VOL8_WORKS` row `legenda-maior` 504–564 complete; Opusc. XXIII CLOSED |
+| 679 | Not applied here: plate deletion is the coordinator's |
+| 680, 681 | 680 scouting approved, build not approved; 681 push done through `774767d7` |
+
