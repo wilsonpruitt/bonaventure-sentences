@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 1 BUILT (`bon-leg-prol-c1`, commit 433252cb); NEXT = `bon-leg-c2-3`
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 2 BUILT (`bon-leg-c2-3`, commit 4f880b49); NEXT = THE 659 CHECKPOINT, THEN `bon-leg-c4-5`
+>
+> **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-c2-3.md`, Capp. II-III, pp. 507-512, 49 apparatus entries (p.507 n.8 + 11/7/12/10/8), zero `[?]`, suite clean (apparatus 107 chunks / 5,124 entries, census "Rosters agree", validate, polish, rule-concordance, `check-leg-register.py` + `--titles`, build-content, tsc). Registry: `KNOWN_TOTALS_VOL8` 508-512, ledger `p.508 n.5` / `p.511 n.6` / `p.512 n.2` gutter, division 2 "Chapters II and III" (renders "Capp. 2-3"), seven citation slips (Analecta/Wadding outside-work edges), `index/works.tsv` +bon-leg row. `VOL8_WORKS` and `authorities.tsv` untouched. Draft dir removed. Worn forms kept: `omnl` (p.510), `lace`, `fngato` (A), marginalia `Regola/gola/golae`, `Ioannee`. Printer's slip logged: p.511 n.6 `Marc. 3, 14` (as printed). p.509 n.2 targets resolve (`bon-pvs-c3-4` p.114 n.7; `bon-apol-c7-a` p.277 n.2).
+>
+> **NEXT = the 659 checkpoint: the coordinator reports the burn to Wilson**, then `bon-leg-c4-5` (Capp. IV-V). **Cap. IV opens at the HEAD of p. 513** (`CAPITULUM IV.` ~0.11, title *De profectu Ordinis sub manu ipsius et confirmatione Regulae prius approbatae* carries p.513 n.1; ¶ 1 *Fretus exinde Franciscus...*). **No p. 512 notes are owed to chunk 3** (all eight are Cap. III's; nothing crosses). p. 512 gutters 1190/1186/1183/1181 body, 1182 footers; p. 513 gutter NOT measured (profile the region below the heading). Foot-of-leaf gathering signature is not text. Bold marginal forms for the gate to re-read: `eiosdem`, `tionculam`, `gola`, `golae`, `Ioannee`, `tuntur`. Plates p-507..p-513 remain in `raw/vision/vol8/` (not deleted).
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 1 BUILT (`bon-leg-prol-c1`, commit 433252cb); NEXT = `bon-leg-c2-3`
 >
 > **Done (Sonnet builder, rulings 659-669 as approved):** `vol8/bon-leg-prol-c1.md`, pp. 504-507, 32 apparatus entries (10 + 6 + 9 + 7), zero `[?]`. Book 44 registered (`WORKS`/`WORK_FACTS`, `index/works.tsv`, `buildWorkChunkTitle` legenda-maior branch reading the new `chaptersLabel`, "Prologus, 1" renders "Prologus, Cap. 1"), `KNOWN_TOTALS_VOL8` 504-507 (507 = 8, SHARED), ledger line `bon-leg-prol-c1 p.504 n.1:gutter`, two `CROSSREF_SLIPS` rows, `tools/check-leg-register.py`. Suite clean. NOT `VOL8_WORKS`, NOT `authorities.tsv` (gate). Plates 504-564 stay through the gate.
 >
