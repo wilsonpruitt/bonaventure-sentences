@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXII CLOSED; RULINGS 649–656 APPLIED; NEXT = OPUSC. XXIII SCOUTING
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII SCOUTED; DECISIONS 659-669 AWAIT WILSON
+>
+> **Done (Sonnet scouting, ruling 657; sheet `manual-review/legenda-maior-pilot-scouting.md`):** Opusc. XXIII *Legenda maior*, pp. 504-564 (61 leaves, 53,376 words TEXT LAYER; END p. 564 fixed from the printed `EXPLICIUNT MIRACULA ...`, p. 565 = XXIV's display leaf; p. 549 is shared: Cap. XV Explicit + Miracula § I). Prologus + Capp. I-XV + Miracula §§ I-X, ¶ numbers restart in every chapter and section. About 620 notes (PRED), about 400 marginalia (heavily clipped both edges), type light. Genuine (no label). No copy of the text in the repo; about 12 inbound citation sites; XXIV links, never re-hosts. Three Corrigenda rows (509, 525 n. 6, 526 n. 2); no Rule block. Plan: 11 chunks `bon-leg-*`, build about 6.2M (range 4.2-9.0M), Sonnet, checkpoint after chunks 1-2. **Nothing built, registered, pushed or deployed; plates left in place (p-505..507, 520, 530, 549, 550, 562, 564, 565 extracted).**
+>
+> **Awaiting Wilson: decisions 659-669** (659 = the burn go, hard stop 6, no build before it; 660 manifest + session cap; 661 identity/title; 662 structure; 663 authenticity; 664 one home; 665 register, first hagiography; 666 Rule/Corrigenda; 667 worn type/ledger; 668 gate shape; 669 plates). "Approve all" takes every recommendation. Deploys held to the Vol VIII close (488).
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXII CLOSED; RULINGS 649–656 APPLIED; NEXT = OPUSC. XXIII SCOUTING
 >
 > **Done (Sonnet apply, Wilson approved all 2026-12-11):** **Opusc. XXII CLOSED (656).** 649: `qniesce` and `loqnor` restored as printed on p. 503 (both verified on the plate at 6x), Notes now 13 kept sites and the residual band (~20 read-sound sites + two italics) recorded. 650: *confrater* scoped row in `tools/check-imit-register.py` ("fellow-brother" monk/recluse, "fellow-friar" Friar Minor; binding on XXIII–XXIV). 651: `CROSSREF_SLIPS` row `("bon-imit", "apparatus:p503-1", "loc. cit.")` (spurious edge to `bon-pvs-c3-4` retired). 652 recorded. 653: ledger three-step, `index/authorities.tsv` +8 `bon-imit` rows committed. 654: `VOL8_WORKS` row `imitatione-christi`, 499–503, `complete: true`, Classis II (build-progress warning gone). Full suite clean.
 >
