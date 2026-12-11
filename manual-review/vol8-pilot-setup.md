@@ -1095,3 +1095,17 @@ Scouting sheet `manual-review/imitatione-christi-pilot-scouting.md`, decisions 1
 647. Worn type, marginalia, ledger lines (`p.500 n.12:page`, `p.501 n.10:page`, `p.502 n.4:gutter`), gutter profiles, block/anchor splits as the sheet.
 648. Plates pp. 499–503 stay through the gate, deleted at the gate's close; p-504 kept.
 639 checkpoint (2026-12-10): build crossed 0.4M (scouting ≈0.23M; session A ≈0.33M; session B ≈0.30M; build ≈0.63M); projection ≈0.85–1.0M reported to Wilson; Wilson: "keep going" → work-close gate on Sonnet, go.
+
+## Vol VIII rulings 649–658 — Opusc. XXII work-close gate (Wilson, 2026-12-11: "Approve all three": approve all ⭐, XXIII scouting, push)
+
+Gate sheet `manual-review/vol8-imitatione-christi-workclose-gate.md`; every ⭐ as recommended there.
+649. Restore `qniesce` and `loqnor` (p. 503) as printed; record the band; nothing else changes.
+650. *confrater*: "fellow-brother" for a monk or recluse, "fellow-friar" for a Friar Minor; scoped register row.
+651. `CROSSREF_SLIPS` row for the false `loc. cit.` edge at p. 503 n. 1 (→ `bon-pvs-c3-4`).
+652. Recorded as built; the three Opusc. XXIII forward references re-checked when XXIII is built.
+653. Commit `index/authorities.tsv` once with the apply, after 649 and 651.
+654. `VOL8_WORKS` row `imitatione-christi`, 499–503, `complete: true`, Classis II.
+655. Delete plates p-499…p-503 after 649 (coordinator); keep p-504.
+656. Opusc. XXII CLOSED after the apply.
+657. Opusc. XXIII (pp. 504–564): **scouting only, on Sonnet, ≈ 0.4M: go.** The build (≈ 7M, range 6.3–8.8M) is NOT approved; it comes back to Wilson with the scouting sheet.
+658. Pushed `bf60d278..68db0e11` (2026-12-11); 0 unpushed at that point. Deploys held to the Vol VIII close (488).
