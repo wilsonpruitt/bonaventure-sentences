@@ -1759,6 +1759,8 @@ CROSSREF_SLIPS = [
      "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. VIII ¶ 11 *terminabatur ibidem*, Cap. IX ¶ 5 *moram ... ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c8-9)"),
     ("bon-leg-c10-11", "latin_body", "ibid",
      "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. XI ¶ 5 *dormiret ibidem*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c10-11)"),
+    ("bon-leg-c12-13", "latin_body", "ibid",
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Cap. XIII ¶ 1 *Quadragesimam ibidem*, ¶ 6 *morabatur ibidem*, ¶ 10 *stigmatum ibidem impressorum*), not a back-reference; Vol VIII Opusc. XXIII, bon-leg-c12-13)"),
 ]
 
 

@@ -7769,6 +7769,13 @@ KNOWN_TOTALS_VOL8 = {
     536: 12, # leg-c10-11 (Cap. XI ¶¶ 2-5); blocks L nn.1-6 / R nn.7-12, no runover; anchors nn.1-6 left / 7-12 right. Gutter 1164 body / 1163 footers.
     537: 12, # leg-c10-11 (Cap. XI ¶ 5 end-¶ 9 to 'Accipe'); blocks L nn.1-8 / R nn.9-12; n.12 runs onto the NEXT LEAF (page runover, unnumbered tail at the head of p.538 left block); anchors nn.1-6 left / 7-12 right (nn.7-8 anchor right, print left). Gutter 973 body / 962 footers.
     538: 8,  # leg-c10-11 (Cap. XI ¶ 9 end-¶ 14, end of Cap. XI; Cap. XII is on p.539); register opens with the unnumbered p.537 n.12 tail; blocks L tail + nn.1-4 / R nn.5-8, no runover; anchors nn.1-3 left / 4-8 right (n.4 anchors right, prints left). Gutter 1163 body / 1169 footers.
+    539: 10, # leg-c12-13 (Cap. XII; the heading carries n.1); anchors and blocks as in the chunk Notes. Gutter 965-969 body.
+    540: 9,  # leg-c12-13 (Cap. XII); nn.4-6 anchor right, print left. Gutter 1171-1172 body.
+    541: 14, # leg-c12-13 (Cap. XII); n.8 runs over the GUTTER (left ends 'Codd. C D G H et Acta SS.', right opens '*Mevanii*'); n.9 anchors left, prints right. Gutter 972-974 body.
+    542: 10, # SHARED. leg-c12-13 n.1 (Cap. XII ¶ 12, anchored on *confirmata*) + nn.2-10 (Cap. XIII; n.2 anchors on the Cap. XIII title). Blocks L nn.1-4 / R nn.5-10, no runover; anchors nn.3-6 left / 7-10 right (nn.5-6 anchor left, print right). Gutter 1159 body / 1160 footers.
+    543: 9,  # leg-c12-13 (Cap. XIII ¶ 3 end-¶ 7 to 'fructus'); blocks L nn.1-6 / R nn.7-9, no runover; anchors nn.1-5 left / 6-9 right (n.6 anchors right, prints left). Gutter 970 body / 967 footers.
+    544: 12, # leg-c12-13 (Cap. XIII ¶ 7 end-¶ 9 to 'sigillum'); blocks L nn.1-6 / R nn.7-12, no runover; anchors nn.1-5 left / 6-12 right (n.6 anchors right, prints left). Gutter 1163 body / 1162 footers.
+    545: 10, # SHARED. leg-c12-13 nn.1-7 (Cap. XIII ¶ 9 end-¶ 10, end of Cap. XIII; blocks L nn.1-4 / R nn.5-7, no runover) / leg-c14-15 nn.8-10 PENDING (chunk 8: Cap. XIV opens mid-leaf at y ~0.51; n.8 anchors on the Cap. XIV subtitle, nn.9-10 in ¶ 1). Gutter 985 body (Cap. XIII region) / 987 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {
