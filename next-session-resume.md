@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 5 BUILT (`bon-leg-c8-9`, commit 69ab5415); NEXT = `bon-leg-c10-11`
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 6 BUILT (`bon-leg-c10-11`, commit 90eeb0ea); NEXT = `bon-leg-c12-13`
+>
+> **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-c10-11.md`, Capp. X-XI, pp. 533-538, **53 apparatus entries** (p. 533 nn. 4-9 = 6, p. 534 = 7, p. 535 = 8, p. 536 = 12, p. 537 = 12, p. 538 = 8), zero `[?]`. Suite clean (apparatus 111 chunks / 5,379 entries; census 111/111, "Rosters agree", 330 runovers; validate OK; polish CLEAN; live flags only p. 419; `build-content` 2571/2571; tsc clean; register checker one false positive, *virtuosus*). Ledger line `bon-leg-c10-11 p.533 n.5:gutter,p.535 n.3:gutter,p.537 n.12:page`. Draft dir removed. Both of A's open points settled in the chunk's Notes (p. 533 n. 9 lone `1` = `ed. 1`; "supernal compassion" and "tender piety" kept).
+>
+> **NEXT = `bon-leg-c12-13` (Capp. XII-XIII), opening on p. 539.** Cap. XII (*De efficacia praedicandi et gratia sanitatum*) does NOT begin on p. 538: Cap. XI ends at about 0.55 down p. 538's right column with `omnibus propter Christum.`, followed only by the footer register, so **no p. 538 note is pending** and chunk 7 owns p. 539 whole. `KNOWN_TOTALS_VOL8` has no 539 row yet. Run `python3 tools/check-vol5-apparatus.py --volume vol8`, the census and the register checker as for chunk 6; register 665 binds (*pietas* by object).
+>
+> **For the gate:** p. 537 n. 12 is a page runover (unnumbered tail at the head of p. 538 left block); the `pietas` calls (Cap. X ¶ 1, ¶ 7; Cap. XI ¶ 6, ¶ 9 *Pater pius*) are recorded in the Notes; *Terra Laboris* is rendered "Land of Labor".
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 5 BUILT (`bon-leg-c8-9`, commit 69ab5415); NEXT = `bon-leg-c10-11`
 >
 > **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-c8-9.md`, Capp. VIII-IX, pp. 526-533, **68 apparatus entries** (p. 526 nn. 5-10 + 9/9/8/12/9/12 + p. 533 nn. 1-3), zero `[?]`, 48 marginalia, suite clean (apparatus 110 chunks / 5,326 entries, census "Rosters agree", validate, polish, live flags, rule-concordance, register incl. `--titles`, build-content 2570/2570, tsc). Registered: `KNOWN_TOTALS_VOL8` 526-533 (533 = 9, **nn. 4-9 PENDING for chunk 6**), ledger line `bon-leg-c8-9 p.526 n.6:gutter,p.528 n.5:gutter,p.530 n.10:gutter,p.530 n.12:page`, division 5 line, one `ibid` slip. *pietas* settled by object (Notes). Pp. 526-528 spot-read visually at 2x (one band of one column per leaf), no difference from A. Worn forms kept: `Ilaec` (p. 531), `Ilis` (p. 531 head), marginal `Coutra`.
 >
