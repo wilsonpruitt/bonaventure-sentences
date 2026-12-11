@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 7 BUILT (`bon-leg-c12-13`, commit ac2db195); NEXT = `bon-leg-c14-15`
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 8 BUILT (`bon-leg-c14-15`, commit a6748402); NEXT = `bon-leg-m1-3` (the first Miracula chunk)
+>
+> **Done (Sonnet, one session):** `vol8/bon-leg-c14-15.md`, Capp. XIV-XV to the printed `EXPLICIT VITA BEATI FRANCISCI.`, pp. 545-549, **32 apparatus entries** (545 nn. 8-10 = 3, 546 = 7, 547 = 5, 548 = 11, 549 nn. 1-6 = 6), zero `[?]`, two gutter runovers (p. 547 n. 4, p. 548 n. 5), two full visual passes. Suite clean (apparatus 113 chunks / 5,482 entries, census "Rosters agree", validate, polish, live flags only the not-ours p. 419 n. 11, rule-concordance, check-leg-register + --titles, build-content, tsc). Registry: `KNOWN_TOTALS_VOL8` 545-549, ledger line, division 8 "Chapters XIV and XV", ibid slip, register rows for canonizare and transitus.
+>
+> **NEXT = `bon-leg-m1-3` (Miracula §§ I-III, pp. 549-555), `sections:` frontmatter per ruling 662, "Section I" headings.** It opens MID-LEAF on **p. 549** at the full-measure `INCIPIUNT QUAEDAM DE MIRACULIS IPSIUS POST MORTEM OSTENSIS.` (about y 0.43), then `§ I. Et primo de virtutibus sacrorum stigmatum` with **anchor n. 7 on the subtitle**. p. 549 prints **11** notes: nn. 1-6 are chunk 8's (left block); **nn. 7-11 are yours (right block)** and are PENDING in `KNOWN_TOTALS_VOL8` (549: 11): n. 7 Wadding 1228 n. 12 seqq. + Edd. *De virtute sacrorum stigmatum*; n. 8 *Edd., interpunctione variata, legunt: Ad omnipotentis ...*; n. 9 Rom. 7, 24 / Phil. 3, 21 and the *configuratus* variant; n. 10 Thom. a Celano Vita I. p. I. c. 9 in fine; n. 11 `supra c. 13. n. 10` and *praefulsere*/*perfulsere*. Read the anchors on the plate (they sit in the lower region, which has its own gutter: p. 549 rows 0.58-0.72 = **972**, footers **974**, upper body **968**). Ledger: add your own line (chunk 8's has p.547 n.4 and p.548 n.5). Do NOT restart p. 549's register at 1.
+>
+> **For the gate / Wilson:** p. 545 n. 10 variant is `conaretur` (plate), not *circumvehi* as the old hand-off said; `supra pag. 525, nota 8` on p. 548 n. 4 (the raw read 523); the Explicit is a `###` heading with its anchor n. 6; *Terra Laboris* "Land of Labor" and *Monte Gargano* flagged; clipped marginalia bracketed (548 right, 549 left); the 549 left marginalia are barely legible and recorded as clipped.
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 7 BUILT (`bon-leg-c12-13`, commit ac2db195); NEXT = `bon-leg-c14-15`
 >
 > **Done (Sonnet, sessions A+B):** `vol8/bon-leg-c12-13.md`, Capp. XII-XIII, pp. 539-545, **71 apparatus entries** (539 = 10, 540 = 9, 541 = 14, 542 = 10, 543 = 9, 544 = 12, 545 nn. 1-7 = 7), zero `[?]`, one runover (p. 541 n. 8 gutter). Suite clean (apparatus 112 chunks / 5450, census, validate, live flags, polish, rule-concordance, `check-leg-register.py` and `--titles`, build-content, tsc). Registry: KNOWN_TOTALS 539-545, division 7, ledger, one `ibid` slip, citations regenerated; register rows added for stigmata, signifer, seraphicus/Seraph.
 >
