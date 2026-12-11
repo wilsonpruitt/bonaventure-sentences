@@ -1113,3 +1113,18 @@ Gate sheet `manual-review/vol8-imitatione-christi-workclose-gate.md`; every ⭐ 
 ## Vol VIII rulings 649–656 — applied (2026-12-11)
 
 649 applied (p. 503 `qniesce` and `loqnor` restored as printed, each verified on the plate at 6x; chunk Notes: 13 kept sites, the two moved out of "read sound", and the residual band of about twenty sites plus the two italics recorded as 607's residual); 650 applied (*confrater* scoped row in `tools/check-imit-register.py`, "fellow-brother" for a monk or recluse of the *Vitis Patrum*, "fellow-friar" for a Friar Minor, binding on Opusc. XXIII–XXIV; the `quiesce` row also matches the printed `qniesce`; the chunk Notes' open point is now the ruling); 651 applied (`CROSSREF_SLIPS` row `("bon-imit", "apparatus:p503-1", "loc. cit.")`, edge to `bon-pvs-c3-4` retired to `unresolvable`, record kept); 652 recorded; 653 applied (ledger three-step, `index/authorities.tsv` +8 `bon-imit` rows committed); 654 applied (`VOL8_WORKS` `imitatione-christi`, 499–503, `complete: true`, Classis II); 655 plate deletion (p-499…p-503, keep p-504) is the coordinator's, not this apply; **656 Opusc. XXII CLOSED 2026-12-11.** 657: Opusc. XXIII scouting only. 658: pushed through `68db0e11`; deploys held to the Vol VIII close (488).
+
+## Vol VIII rulings 659–669 — Opusc. XXIII *Legenda maior* decisions (Wilson, 2026-12-11: "Go", answering "start the build on Sonnet under 659–669, stopping after chunks 1–2 (≈ 0.9M) to report the real burn")
+
+Scouting sheet `manual-review/legenda-maior-pilot-scouting.md`, decisions 1–11; every ⭐ taken as recommended there.
+659. Build Opusc. XXIII on Sonnet, sequential, one agent per step. **Hard checkpoint after chunks 1–2** (≈ 0.9M planned): the coordinator stops and reports the measured per-leaf burn to Wilson before chunk 3. The coordinator's own projection (XXII build ≈ 0.13M/leaf) is 9–9.5M all-in against the sheet's 6.2M; the checkpoint settles it.
+660. Eleven chunks as the sheet's table; session cap raised provisionally to ≤ 4 pp (606's stop-at-the-draft the fallback), reviewed at the checkpoint.
+661. Identity as the sheet: `bon-leg-`, `legenda-maior`, book 44, "The Major Life of Saint Francis", initial A, genre "Life", countLabel "a life in 15 chapters, with ten sections of miracles", `type: capitulum`.
+662. Structure as the sheet (incl. `sections:` field, Prologus in `chapters:`, § rendered "Section").
+663. Genuine, no label; Notes lines as the sheet.
+664. One home and cross-references as the sheet; XXIV links to XXIII, never re-hosts.
+665. Register rows ratified as the sheet; `tools/check-leg-register.py`.
+666. No Rule block; Corrigenda 509, 525 n. 6, 526 n. 2 applied at the build.
+667. Worn type, margins, ledger as the sheet (125/501/607/628).
+668. One work-close gate in two sessions; narrowed digit re-zoom (reversed at the first mismatch).
+669. Plates 504–564 stay through the gate; delete at the gate's close; keep p-565.
