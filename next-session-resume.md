@@ -1,6 +1,23 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 10 BUILT (`bon-leg-m4-8`, commit ee3c5157); NEXT = `bon-leg-m9-10` (the LAST chunk)
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXIII TEXT COMPLETE (11 chunks); NEXT = the Opusc. XXIII work-close gate (ruling 668: two sessions, pp. 504–534 and 535–564)
+>
+> **Done:** chunk 11, `vol8/bon-leg-m9-10.md` (commit c9bd2799), Miracula §§ IX–X, pp. 561 (from `§ IX.`) to 564 (to the printed Explicit), **33 entries** (561 nn. 10–11 = 2, 562 = 10, 563 = 12, 564 = 9), zero `[?]`, two gutter runovers (p. 563 n. 6, p. 564 n. 1; ledgered), two visual passes. KNOWN_TOTALS_VOL8 561–564 set, no PENDING remains for pp. 504–564. Suite clean (apparatus check, census, validate, live flags, polish, rule-concordance, check-leg-register + --titles, build-content, tsc, citations rebuilt; `index/authorities.tsv` restored to HEAD). **The "1276 letter" (ruling 663) is NOT in pp. 561–564** (nor at p. 560 n. 1); the p. 564 long note is Wadding an. 1228 n. 73 (Ubertinus of Riparolio).
+>
+> **Inherited hand-offs for the gate / Wilson:**
+> - below-standard zoom stretches (Cap. V, VII, XIV–XV, Miracula §§ VI–VIII at 1.5–1.75x) — re-read at the gate;
+> - pp. 526–528 spot-read only;
+> - Prologus ¶ 5 capitula list kept as separate paragraphs against ruling 662;
+> - *Terra Laboris* rendered "Land of Labor";
+> - place-name flags (chunk 11's are listed in its Notes: Symo/Simo, Oletti, Pilei, Vilesios, Chore, Riparolio unidentified);
+> - digit re-reads flagged by builders;
+> - register check (`tools/check-leg-register.py`);
+> - the `VOL8_WORKS` row (not yet added);
+> - one Greek word, βροῦχος (p. 563 n. 6), the only Greek in the work; worn `Ilispania`/`Ilora` kept as printed;
+> - plates 504–564 to delete at close, KEEP p-565 (Opusc. XXIV display leaf).
+> - Not pushed, not deployed.
+
+> # (superseded) NEW START HERE (2026-12-11) — OPUSC. XXIII CHUNK 10 BUILT (`bon-leg-m4-8`, commit ee3c5157); NEXT = `bon-leg-m9-10` (the LAST chunk)
 >
 > **Done (Sonnet, two sessions A+B):** `vol8/bon-leg-m4-8.md`, Miracula Sections IV-VIII, pp. 555 (from `§ IV.`) to 561 (to `...per ordinem narravit.`), **59 apparatus entries** (555 nn. 8-11 = 4, 556 = 11, 557 = 11, 558 = 7, 559 = 8, 560 = 9, 561 nn. 1-9 = 9), zero `[?]`, five gutter runovers (pp. 556 n. 6, 557 n. 6, 558 n. 4, 559 n. 3, 560 n. 4), none page-crossing, two visual passes. Division 10 line added; `KNOWN_TOTALS_VOL8` 555-561 set (561 = 11 with nn. 10-11 PENDING); ledger line; register rows (sailor, boat, shipwreck, anchor, bond, prison, fetters, rack, magistrate, blind, eye, childbirth, castle, leprosy). `Ilic` kept as printed (p. 555 n. 10) and `Baroli` restored as printed `Daroli` (n. 9). No "1276 letter" exists at p. 560 n. 1 (only the `Zanchanto` variants). Suite clean; `index/authorities.tsv` restored to HEAD.
 >
