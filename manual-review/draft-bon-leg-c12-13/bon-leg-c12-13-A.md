@@ -180,9 +180,9 @@ A certain religious man of the Castle of Pieve[^p541-14], fearing God, had by hi
 
      **En.** The editions with some codices have *particeps* (a partaker).
 
-[^p540-6]: **La.** Edd. *recederet.* Inferius Vat. cum ed. 1 omittit *iam,* et subinde pro *quod* Vat. substituit *qui,* Acta SS. *ut.*
+[^p540-6]: **La.** Edd. *recederet.* Inferius Vat. cum ed. 1 omittit *tam,* et subinde pro *quod* Vat. substituit *qui,* Acta SS. *ut.*
 
-     **En.** The editions have *recederet* (should withdraw). Below, the Vatican edition with ed. 1 omits *iam* (now), and then for *quod* (that) the Vatican has *qui* (who), the Acta SS. *ut* (that).
+     **En.** The editions have *recederet* (should withdraw). Below, the Vatican edition with ed. 1 omits *tam* (so), and then for *quod* (that) the Vatican has *qui* (who), the Acta SS. *ut* (that).
 
 [^p540-7]: **La.** Isai. 61, 1: Spiritus Domini super me, eo quod unxerit Dominus me, ad annuntiandum mansuetis misit me etc.; cfr. Luc. 4, 18. — Subinde allegatur I. Cor. 1, 24: Christum Dei virtutem et Dei sapientiam.
 
