@@ -1164,3 +1164,5 @@ Scouting sheet `manual-review/legenda-minor-pilot-scouting.md` (`a548cfe6`), dec
 689. Worn-type net (670's wider tesseract method + plate decision) run at BUILD time per chunk.
 690. One-session gate, hard stop 0.40M, no forks.
 691. Plates p-565…p-580 deleted at the gate's close; keep p-581.
+682 checkpoint (2026-12-11): chunk 1 session 1 stopped at the p. 565 lesson boundary (`a77138a6`) after the reuse tools + p. 565 at full method, ≈ 0.33M measured; full method ≈ 0.09–0.11M/leaf. Revised projection ≈ 2.2–2.3M all-in (sheet 1.54M). Wilson: "A" — continue at the full standard, sessions split at lesson boundaries as the budget allows (≈ 0.35M each).
+692. (Wilson, 2026-12-11, with "A") Fix XXIII's *speciosum* "spacious" → "beautiful" (or "comely" where the context is a person's form) at every XXIII site, and the reused XXIV site; record in Notes; register row added to both checkers.
