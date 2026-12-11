@@ -7734,6 +7734,10 @@ KNOWN_TOTALS_VOL8 = {
     501: 10, # imit (¶ 6 end-¶ 11 to "scilicet quando tu"); nn.1-4 L, 5-10 R; n.10 runs over the PAGE (completes unnumbered at the head of p. 502's left block, postu- | labat). Gutter 961 / 957.
     502: 9,  # imit (¶ 11 end, ¶¶ 12-15); nn.1-4 L, 5-9 R; n.4 runs over the GUTTER (anchor sacrificium, left column; first part ends propriam voluntatem, et | hoc est quod magis placet Deo). Gutter 1158 / 1166.
     503: 5,  # imit (the Arsenius quotation's end, ¶ 16, the unnumbered closing paragraph, the printed Explicit = the work's last leaf); nn.1-3 L, 4-5 R, no runover; n.3 splits block from anchor (anchor oratione in the RIGHT column, entry in the LEFT block). Gutter 955 / 953.
+    504: 10, # leg-prol-c1 (Opusc. XXIII, the Legenda maior; display leaf: title anchor n.1, Prologus ¶¶ 1-2); n.1 runs over the GUTTER (left block holds only its opening, ending punctio- | nes et litteram exemplaris); blocks L n.1 / R nn.2-10, anchors nn.2-6 left / 7-10 right (nn.2-6 anchor left, print right). Gutter 1181 body.
+    505: 6,  # leg-prol-c1 (Prologus ¶¶ 2 end-5 with the capitula list, EXPLICIT PROLOGUS, INCIPIT VITA, Cap. I title n.5 and ¶ 1 n.6); blocks L nn.1-2 / R nn.3-6, no runover; anchors nn.1-4 left, n.5 on the title heading, n.6 left. Gutter 963 body / 960 footers.
+    506: 9,  # leg-prol-c1 (Cap. I ¶ 1 end-¶ 4 to "despiceret"); blocks L nn.1-3 / R nn.4-9, no runover; anchors nn.1-5 left / 6-9 right (nn.4-5 anchor left, print right). Gutter 1177 / 1175 / 1174.
+    507: 8,  # SHARED. leg-prol-c1 nn.1-7 (Cap. I ¶ 4 end-¶ 6: comparare, deportavit, inenarrabilibus, eius, evangelicum, propheticum, ora) / leg-c2-3 n.8 (anchored on the Cap. II title; PENDING, entry Thom. a Celano ... Quaracchi 1897) ; blocks L nn.1-5 / R nn.6-8, no runover; anchors nn.1-4 left / 5-7 right (n.5 anchors right at gelicum, prints left). Gutter 956 upper body / 953 below the Cap. II heading / 951 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {

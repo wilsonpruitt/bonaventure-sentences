@@ -339,6 +339,7 @@ const WORK_FACTS = {
   "regula-novitiorum": { titleEn: "Rule for Novices", genre: "Manual", unit: ["chapter", "chapters"] }, // Vol VIII rulings 597-605 (four chunks; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter)
   "viginti-quinque-memorialia": { titleEn: "Epistle Containing Twenty-Five Memorials", genre: "Letter", unit: ["memorial", "memorials"] }, // Vol VIII rulings 618-627 (two chunks, bon-memor-prol and bon-memor-spec; Prologus + 25 memorials; the cite unit is the memorial number)
   "imitatione-christi": { titleEn: "Epistle on the Imitation of Christ", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII rulings 639-648 (one chunk, bon-imit; sixteen numbered paragraphs + three unnumbered paragraphs and a closing paragraph; the cite unit is the paragraph number; attribution minus-certum, ruling 643)
+  "legenda-maior": { titleEn: "The Major Life of Saint Francis", genre: "Life", unit: ["chapter", "chapters"] }, // Vol VIII rulings 659-669 (eleven chunks, bon-leg-*; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter; the Miracula by section; "Major Life", never "Legend", ruling 661)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2501,6 +2502,23 @@ const WORKS = {
       1: "Epistle on the Imitation of Christ",
     },
   },
+  // Opusc. XXIII, pp. 504-564 (rulings 659-669). ELEVEN chunks, prefix `bon-leg-`,
+  // `work: legenda-maior`, `type: capitulum`, division = the chunk's ordinal (1-11);
+  // a chunk carries `chapters:` ("Prologus, 1", "2-3", ...). Division 1 = Prologus +
+  // Cap. I (`bon-leg-prol-c1`, pp. 504-507). Thirteenth work of Classis II. The
+  // Legenda MAIOR (the Minor one is Opusc. XXIV, prefix `bon-legm-`).
+  "legenda-maior": {
+    book: 44,
+    tome: 8,
+    title: "Legenda sancti Francisci",
+    initial: "A",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Parts",
+    countLabel: "a life in 15 chapters, with ten sections of miracles",
+    divisions: {
+      1: "Prologue and Chapter I",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2747,6 +2765,19 @@ function buildWorkChunkTitle(meta) {
     if (meta.memorials) return `Mem. ${meta.memorials[0]}–${meta.memorials[1]}`;
     return `Mem. ${meta.division}`;
   }
+  // Legenda maior (Vol VIII Opusc. XXIII, rulings 659-669): a chunk carries
+  // `chapters:` as "N-M" (whole chapters: "Cap. N" / "Capp. N-M"), or "Prologus, N"
+  // for the opening chunk (Prologus + Cap. N: "Prologus, Cap. N"). The Miracula
+  // chunks are named by their `sections:` when they land.
+  if (meta.workSlug === "legenda-maior") {
+    const pm = String(meta.chaptersLabel ?? "").match(/^Prologus,\s*(\d+)/);
+    if (pm) return `Prologus, Cap. ${pm[1]}`;
+    if (meta.chapters)
+      return meta.chapters[0] === meta.chapters[1]
+        ? `Cap. ${meta.chapters[0]}`
+        : `Capp. ${meta.chapters[0]}–${meta.chapters[1]}`;
+    return `Cap. ${meta.division}`;
+  }
   // Regula novitiorum (Vol VIII Opusc. XX, rulings 597-605): division is the first
   // chapter; a chunk of whole chapters carries `chapters: "1-2"` ("Cap. 1-2").
   if (meta.workSlug === "regula-novitiorum") {
@@ -2921,6 +2952,9 @@ for (const { file, dir } of latinFiles) {
       const m = String(meta.chapters ?? "").match(/^\s*"?(\d+)\s*-\s*(\d+)/);
       return m ? [Number(m[1]), Number(m[2])] : undefined;
     })(),
+    // The raw `chapters:` string, for the one value the range parser above cannot
+    // hold: Legenda maior chunk 1 is "Prologus, 1" (Vol VIII ruling 662). Title only.
+    chaptersLabel: meta.chapters ? String(meta.chapters).replace(/^"|"$/g, "") : undefined,
     // Memorials range [first, last] (`memorials: "1-20"`, Vol VIII ruling 618): a chunk
     // of the special memorials of the Epistola viginti quinque memorialia. Title only.
     memorials: (() => {

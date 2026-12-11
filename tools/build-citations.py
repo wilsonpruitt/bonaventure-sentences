@@ -1727,6 +1727,10 @@ CROSSREF_SLIPS = [
      "`loc. cit. n. 4. et 5.` is Wadding, *Annales* at the year 1264 (the work cited in n. 2), an outside work with no page of this edition to resolve to; a back-reference to an outside work, not a printed slip (Vol VIII Opusc. XIX, bon-epoff, rulings 572-580)"),
     ("bon-epoff", "latin_body", "ibid",
      "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body (Letter II *ibidem examinata*, Letter III *ibidem praefatis temporibus* and *ibidem ad necessarium subsidium*), not a back-reference (Vol VIII Opusc. XIX, bon-epoff, rulings 572-580)"),
+    ("bon-leg-prol-c1", "apparatus:p505-2", "tom. III. pag. 328",
+     "`Analecta Franciscana, tom. III. pag. 328` cites the Analecta (an outside work), but the scanner read `tom. III. pag. 328` as Vol III of this edition and filed it to bon-sent-III-d15-littera; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XXIII, bon-leg-prol-c1)"),
+    ("bon-leg-prol-c1", "apparatus:p506-8", "loc. cit.",
+     "`Wadding., loc. cit. n. 6` refers back to Wadding, *Apparatus ad Annales Minorum* (n. 7 of the same page), an outside work with no page of this edition to resolve to; a back-reference to an outside work, not a printed slip (Vol VIII Opusc. XXIII, bon-leg-prol-c1)"),
 ]
 
 

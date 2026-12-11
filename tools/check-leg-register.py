@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Opusc. XXIII (Legenda maior sancti Francisci) register check, READ-ONLY.
+Adapted from tools/check-imit-register.py. Pairs Latin / English body paragraphs in vol8/bon-leg-*.md and, for each
+governed term, lists the English words found in the aligned paragraph. Binding register: ruling 665 and the rows of the
+scouting sheet manual-review/legenda-maior-pilot-scouting.md; earlier Vol VIII rulings (603/611/624/631/645/650) carry.
+Usage: python3 tools/check-leg-register.py [--titles] [--ctx LABEL] [--paras]"""
+import re, sys, collections, os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import glob
+CH = sorted(glob.glob(os.path.join(ROOT, "vol8", "bon-leg-*.md")))
+def sections(t):
+    m, cur = {}, None
+    for ln in t.split("\n"):
+        if ln.startswith("## "): cur = ln[3:].strip(); m[cur] = []; continue
+        if cur: m[cur].append(ln)
+    return m
+def paras(lines):
+    out, buf = [], []
+    for ln in lines:
+        if ln.startswith("<!--"): continue
+        if ln.startswith(("[^", "    ", "#", ">")) or not ln.strip():
+            if buf: out.append(" ".join(buf)); buf = []
+            continue
+        buf.append(ln.strip())
+    if buf: out.append(" ".join(buf))
+    return out
+# label: (Latin regex, English regex of the ruled rendering, English regex of known OFF-table renderings)
+TERMS = {
+ "conversatio (manner of life)": (r"\bconversation\w*|\bconversatione\b", r"\bmanner of life\b", r"\b(conversation|behaviou?r|way of life)\b"),
+ "conversio (conversion)": (r"\bconversio\w*|\bconversion\w*", r"\bconver(?:sion|ted|t)\b", r"\b(turning|change of life)\b"),
+ "pietas (compassion / piety, by object)": (r"\bpieta\w+|\bpie\b|\bpio\b", r"\b(compassion\w*|piety|piously)\b", r"\b(pity|devotion)\b"),
+ "miseratio / miserari (compassion)": (r"\bmiserat\w+|\bmiseri\w+", r"\b(compassion\w*|mercy|mercifully|taking pity|pity)\b", r"\b(pitying)\b"),
+ "signaculum (seal)": (r"\bsignacul\w+", r"\bseal\b", r"\b(sign|signet)\b"),
+ "thau (Tau)": (r"\bthau\b|\btau\b", r"\bTau\b", r"\b(tau|T-shaped)\b"),
+ "officium (by sense)": (r"\bofficium\b|\bofficio\b|\boffici\w+", r"\b(office|service|duty)\b", r"\b(function)\b"),
+ "saeculum (world / secular)": (r"\bsaecular\w+|\bsaecul\w+", r"\b(secular|world)\b", r"\b(worldly|lay)\b"),
+ "religio (Religion)": (r"\bReligio\w*", r"\bReligion\b", r"\b(religious life)\b"),
+ "beatus (blessed)": (r"\bbeat[oia]\w*", r"\b(blessed)\b", r"\b(holy|saint)\b"),
+ "frater (Brother / friar)": (r"\bFratr\w+|\bFrater\b", r"\b(Brothers?|friars?)\b", r"\b(brethren|monks?)\b"),
+ "virtus (power / virtue)": (r"\bvirt\w+", r"\b(power|virtues?)\b", r"\b(strength|miracles?)\b"),
+ "miraculum / prodigium (miracle / wonder)": (r"\bmirac\w+|\bprodig\w+|\bmirabil\w+", r"\b(miracles?|wonders?|marvellous)\b", r"\b(marvels?)\b"),
+ "intelligentia / intellectus": (r"\bintelligenti\w+|\bintellect\w+", r"\b(intelligence|understanding)\b", r"\b(intellect)\b"),
+ "quies / quietus": (r"\bqui[eé]\w+", r"\b(rest|quiet|peace)\b", r"\b(tranquil\w*)\b"),
+ "Legenda (Major Life, never Legend)": (r"\bLegenda\b|\bLegendae\b", r"\bLife\b", r"\b(Legend)\b"),
+}
+def run(ctx=None, show_paras=False):
+    tot = collections.defaultdict(collections.Counter); off = collections.defaultdict(list)
+    for f in CH:
+        s = sections(open(f, encoding="utf-8").read())
+        lat = paras(s.get("Latin", [])); en = paras(s.get("English", []))
+        name = os.path.basename(f)[4:-3]
+        if show_paras or len(lat) != len(en): print(f"{name}: Latin paras {len(lat)} English paras {len(en)}" + ("" if len(lat)==len(en) else "  <-- MISALIGNED"))
+        for i in range(min(len(lat), len(en))):
+            for lab, (lr, ok, bad) in TERMS.items():
+                n = len(re.findall(lr, lat[i]))
+                if not n: continue
+                okh = [m.group(0).lower() for m in re.finditer(ok, en[i])] or [m.group(0).lower() for m in re.finditer(ok, en[i], re.I)]
+                badh = [m.group(0) for m in re.finditer(bad, en[i], re.I)]
+                key = ",".join(sorted(set(okh))) or "(none of the ruled word in aligned para)"
+                tot[lab][key] += n
+                if badh and not okh: off[lab].append((name, i + 1, badh))
+                if ctx == lab:
+                    for m in re.finditer(lr, lat[i]): print(f"[{name} ¶{i+1}] LA …{lat[i][max(0,m.start()-50):m.end()+40]}…")
+                    for m in re.finditer(ok + "|" + bad, en[i], re.I): print(f"      EN …{en[i][max(0,m.start()-50):m.end()+40]}…")
+    if not ctx:
+        for lab in TERMS:
+            if tot[lab]:
+                print(f"\n{lab}"); [print(f"   {c:3d}  {k}") for k, c in tot[lab].most_common(8)]
+                if off[lab]: print("   OFF-TABLE only:", off[lab][:8])
+def titles():
+    for f in CH:
+        t = open(f, encoding="utf-8").read(); s = sections(t)
+        la = [l for l in s.get("Latin", []) if l.startswith("### ")]; en = [l for l in s.get("English", []) if l.startswith("### ")]
+        print(os.path.basename(f), "| frontmatter title_en:", re.search(r'title_en: "(.*)"', t).group(1))
+        for a, b in zip(la, en): print("   ", re.sub(r"\[\^[^\]]+\]", "", a[4:]), "  ==>  ", re.sub(r"\[\^[^\]]+\]", "", b[4:]))
+        if len(la) != len(en): print("    HEADING COUNT MISMATCH", len(la), len(en))
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if "--titles" in a: titles()
+    else: run(ctx=a[a.index("--ctx")+1] if "--ctx" in a else None, show_paras="--paras" in a)
