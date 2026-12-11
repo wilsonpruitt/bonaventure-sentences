@@ -7779,7 +7779,13 @@ KNOWN_TOTALS_VOL8 = {
     546: 7,  # leg-c14-15 (Cap. XIV ¶ 2 end-¶ 5 to 'admonitione'); blocks L nn.1-4 / R nn.5-7, no runover; anchors nn.1-6 left / n.7 right (nn.5-6 anchor left, print right). Gutter 1160 body / 1158 footers.
     547: 5,  # leg-c14-15 (Cap. XIV ¶ 5 end-¶ 6, Cap. XV ¶¶ 1-2 to 'candore'); n.4 RUNS OVER THE GUTTER (left block ends 'tanquam speciale opusculum', right opens 'edidit (Supplement.'); n.5 anchors left, prints right. Gutter 967 body (upper) / 964 (Cap. XV region) / 965 footers.
     548: 11, # leg-c14-15 (Cap. XV ¶ 2 end-¶ 7 to 'et omnium'); blocks L nn.1-5 / R nn.6-11; n.5 RUNS OVER THE GUTTER (left ends 'qui diu dubitavit. Ille', right opens 'etenim dubitando'); anchors nn.1-7 left / 8-11 right (nn.6-7 anchor left, print right). Gutter 1144 body / 1141 footers.
-    549: 11, # SHARED. leg-c14-15 nn.1-6 (Cap. XV ¶ 7 end-¶ 9 and the printed Explicit, anchor n.6) / bon-leg-m1-3 nn.7-11 PENDING (anchor 7 on the § I subtitle; entries 7-11 print R). Blocks L nn.1-6 / R nn.7-11; anchors nn.1-3 left / nn.4-6 right. Gutter 968 body (upper) / 972 (lower) / 974 footers.
+    549: 11, # SHARED. leg-c14-15 nn.1-6 (Cap. XV ¶ 7 end-¶ 9 and the printed Explicit, anchor n.6) / bon-leg-m1-3 nn.7-11 (anchor 7 on the § I subtitle; entries 7-11 print R). Blocks L nn.1-6 / R nn.7-11; anchors nn.1-3 left / nn.4-6 right. Gutter 968 body (upper) / 972 (lower) / 974 footers.
+    550: 12, # bon-leg-m1-3 (§ I ¶¶ 2-5); no runover. Gutter 1160 body / 1164 footers.
+    551: 7,  # bon-leg-m1-3 nn.1-5 § I ¶ 6 / epilogue, nn.6-7 § II (n.6 anchors on the `§ II.` subtitle, n.7 on *vocavit* ¶ 1). Gutter 966 body (upper) / 964 (lower) / 958 footers.
+    552: 8,  # bon-leg-m1-3 § II ¶¶ 2-6 to 'dolorosis'; nn.1-8 anchored in order, no runover. Gutter 1180 body / 1184 lower / 1186 footers.
+    553: 7,  # bon-leg-m1-3 § II ¶¶ 6 end-8, § III ¶¶ 1-2 to 'Quo abiit'; n.4 RUNS OVER THE GUTTER (left block ends '...ad basilicam', right opens 'in honorem S. Francisci aedificatam (an. 1230); cfr. supra c. 15, n. 8.'). Gutter 981 body / 979 lower / 977 footers.
+    554: 10, # bon-leg-m1-3 § III ¶¶ 2 end-8 to 'fuit graviter'; n.5 RUNS OVER THE GUTTER (left block ends 'Inferius pro exenium', right opens '(munus) edd. eadem notione xenium'). Gutter 1156 body / 1156 lower / 1152 footers.
+    555: 11, # SHARED. bon-leg-m1-3 nn.1-7 (§ II/§ III ¶¶ 8 end-12, all in the LEFT footer block region; n.1 anchors *verbum* ¶ 8, n.7 *Albo* ¶ 12) / bon-leg-m4-8 nn.8-11 PENDING (n.8 on the full-measure `§ IV.` subtitle, n.9 on *Barulitano* ¶ 1 of § IV; chunk 10). Gutter 969 body / 970 lower / 973 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {

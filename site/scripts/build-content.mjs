@@ -2524,6 +2524,7 @@ const WORKS = {
       6: "Chapters X and XI",
       7: "Chapters XII and XIII",
       8: "Chapters XIV and XV",
+      9: "Miracles, Sections I–III",
     },
   },
 };
@@ -2779,6 +2780,14 @@ function buildWorkChunkTitle(meta) {
   if (meta.workSlug === "legenda-maior") {
     const pm = String(meta.chaptersLabel ?? "").match(/^Prologus,\s*(\d+)/);
     if (pm) return `Prologus, Cap. ${pm[1]}`;
+    // The Miracula chunks carry `sections: "I-III"` (Roman numerals, a section range):
+    // "Miracles, Sections I–III", or "Miracles, Section I" for a single section.
+    if (meta.sectionsLabel) {
+      const sm = String(meta.sectionsLabel).split(/\s*-\s*/);
+      return sm.length > 1 && sm[0] !== sm[1]
+        ? `Miracles, Sections ${sm[0]}–${sm[1]}`
+        : `Miracles, Section ${sm[0]}`;
+    }
     if (meta.chapters)
       return meta.chapters[0] === meta.chapters[1]
         ? `Cap. ${meta.chapters[0]}`
@@ -2962,6 +2971,9 @@ for (const { file, dir } of latinFiles) {
     // The raw `chapters:` string, for the one value the range parser above cannot
     // hold: Legenda maior chunk 1 is "Prologus, 1" (Vol VIII ruling 662). Title only.
     chaptersLabel: meta.chapters ? String(meta.chapters).replace(/^"|"$/g, "") : undefined,
+    // The raw `sections:` string of a Legenda maior Miracula chunk, Roman numerals
+    // ("I-III", Vol VIII ruling 662). Title only.
+    sectionsLabel: meta.sections ? String(meta.sections).replace(/^"|"$/g, "") : undefined,
     // Memorials range [first, last] (`memorials: "1-20"`, Vol VIII ruling 618): a chunk
     // of the special memorials of the Epistola viginti quinque memorialia. Title only.
     memorials: (() => {

@@ -47,6 +47,12 @@ TERMS = {
  "intelligentia / intellectus": (r"\bintelligenti\w+|\bintellect\w+", r"\b(intelligence|understanding)\b", r"\b(intellect)\b"),
  "quies / quietus": (r"\bqui[eé]\w+", r"\b(rest|quiet|peace)\b", r"\b(tranquil\w*)\b"),
  "Legenda (Major Life, never Legend)": (r"\bLegenda\b|\bLegendae\b", r"\bLife\b", r"\b(Legend)\b"),
+ "phiala (phial)": (r"\bphial\w+", r"\bphials?\b", r"\b(vial|flask|cruet)\b"),
+ "chirotheca (glove)": (r"\bchirothec\w+", r"\bgloves?\b", r"\b(gauntlet|mitten)\b"),
+ "percussura / percussio (blow)": (r"\bpercussur\w+|\bpercussion\w*", r"\b(blow|blows)\b", r"\b(stroke|strike|percussion)\b"),
+ "lutulentus (muddy)": (r"\blutulent\w+", r"\bmuddy\b", r"\b(miry|filthy)\b"),
+ "suscitare (raise)": (r"\bsuscit\w+", r"\brais(?:e|ed|es|ing)\b", r"\b(roused|awakened|resurrected)\b"),
+ "sepulcrum (sepulchre)": (r"\bsepulcr\w+", r"\bsepulchres?\b", r"\b(tomb|grave)\b"),
 }
 def run(ctx=None, show_paras=False):
     tot = collections.defaultdict(collections.Counter); off = collections.defaultdict(list)
