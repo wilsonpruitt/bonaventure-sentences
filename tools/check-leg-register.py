@@ -53,6 +53,20 @@ TERMS = {
  "lutulentus (muddy)": (r"\blutulent\w+", r"\bmuddy\b", r"\b(miry|filthy)\b"),
  "suscitare (raise)": (r"\bsuscit\w+", r"\brais(?:e|ed|es|ing)\b", r"\b(roused|awakened|resurrected)\b"),
  "sepulcrum (sepulchre)": (r"\bsepulcr\w+", r"\bsepulchres?\b", r"\b(tomb|grave)\b"),
+ "nauta (sailor)": (r"\bnaut\w+", r"\bsailors?\b", r"\b(mariner|seaman|seamen)\b"),
+ "navicula (boat)": (r"\bnavicul\w+", r"\b(little boat|boat)\b", r"\b(skiff|barque)\b"),
+ "naufragium (shipwreck)": (r"\bnaufrag\w+", r"\bshipwrecks?(ed)?\b", r"\b(wreck)\b"),
+ "ancora (anchor)": (r"\banchor\w+|\bancor\w+", r"\banchors?\b", r"\b(grapnel)\b"),
+ "vinculum (bond)": (r"\bvincul\w+", r"\b(bonds?|chains?)\b", r"\b(shackles?)\b"),
+ "carcer (prison)": (r"\bcarcer\w*", r"\bprisons?\b", r"\b(jail|dungeon)\b"),
+ "compes (fetters)": (r"\bcompe[sd]\w*", r"\bfetters?\b", r"\b(shackles?|manacles?)\b"),
+ "equuleus (rack)": (r"\bequule\w+", r"\brack\b", r"\b(gibbet)\b"),
+ "potestas (magistrate)": (r"\bpotestat\w+", r"\b(magistrates?|power|authority)\b", r"\b(podest\w+)\b"),
+ "caecus (blind)": (r"\bcaec\w+", r"\bblind\w*\b", r"\b(sightless)\b"),
+ "oculus (eye)": (r"\boculi\w*|\boculo\w*", r"\beyes?\b", r"\b(orbs?)\b"),
+ "partus (childbirth)": (r"\bpartu\w*|\bparturi\w+", r"\b(childbirth|birth)\b", r"\b(travail)\b"),
+ "castrum (castle)": (r"\bcastr\w+", r"\bcastles?\b", r"\b(stronghold)\b"),
+ "lepra (leprosy)": (r"\blepr\w+", r"\blepro\w+|\blepers?\b", r"\b(leprosarium)\b"),
 }
 def run(ctx=None, show_paras=False):
     tot = collections.defaultdict(collections.Counter); off = collections.defaultdict(list)

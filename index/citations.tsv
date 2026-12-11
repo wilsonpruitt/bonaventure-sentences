@@ -52531,6 +52531,30 @@ bon-leg-m1-3	8	apparatus:p554-1	p554-1	crossref	page	supra pag. 536, nota 7	bon-
 bon-leg-m1-3	8	apparatus:p554-2	p554-2	scripture	apparatus-explicit	Gen. 37, 30	Gen 37:30	A	verse			
 bon-leg-m1-3	8	apparatus:p554-5	p554-5	crossref	page	tom. III. pag. 201	bon-sent-III-d9-a1-q1		chunk			
 bon-leg-m1-3	8	apparatus:p554-10	p554-10	crossref	page	supra pag. 540, nota 4	bon-leg-c12-13		chunk			fn-p540-4
+bon-leg-m4-8	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-leg-m4-8	8	apparatus:p556-1	p556-1	scripture	apparatus-explicit	Matth. 8, 24	Matth 8:24	A	verse			
+bon-leg-m4-8	8	apparatus:p556-2	p556-2	scripture	apparatus-explicit	Matth. 8, 26	Matth 8:26	A	verse			
+bon-leg-m4-8	8	apparatus:p556-5	p556-5	scripture	apparatus-explicit	Psalm. 39, 3	Ps 39:3	A	verse			
+bon-leg-m4-8	8	apparatus:p556-6	p556-6	crossref	page	tom. III. pag. 352	bon-sent-III-d16-a1-q3+bon-sent-III-d16-a2-q1		page-multi			
+bon-leg-m4-8	8	apparatus:p556-8	p556-8	scripture	apparatus-explicit	Matth. 8, 26	Matth 8:26	A	verse			
+bon-leg-m4-8	8	apparatus:p557-1	p557-1	crossref	page	supra pag. 525, nota 8	bon-leg-c6-7		chunk			fn-p525-8
+bon-leg-m4-8	8	apparatus:p557-5	p557-5	scripture	apparatus-explicit	Act. 12, 7	Act 12:7	A	verse			
+bon-leg-m4-8	8	apparatus:p557-6	p557-6	crossref	relative-bare	loc. cit.			unresolvable			
+bon-leg-m4-8	8	apparatus:p557-7	p557-7	scripture	apparatus-explicit	Ezech. 4, 16	Ezech 4:16	A	verse			
+bon-leg-m4-8	8	apparatus:p558-2	p558-2	scripture	apparatus-explicit	Gen. 3, 16	Gen 3:16	A	verse			
+bon-leg-m4-8	8	apparatus:p558-4	p558-4	scripture	apparatus-explicit	Luc. 1, 57	Luc 1:57	A	verse			
+bon-leg-m4-8	8	apparatus:p559-1	p559-1	crossref	page	tom. I. pag. 97	bon-sent-I-d4-a1-q1		chunk			
+bon-leg-m4-8	8	apparatus:p559-3	p559-3	crossref	page	tom. III. pag. 226	bon-sent-III-d10-a1-q1		chunk			
+bon-leg-m4-8	8	apparatus:p559-3	p559-3	crossref	page	ibid. pag. 498	bon-sent-III-d23-a2-q5		chunk			
+bon-leg-m4-8	8	apparatus:p559-4	p559-4	crossref	page	supra pag. 556, nota 10	bon-leg-m4-8		chunk			fn-p556-10
+bon-leg-m4-8	8	apparatus:p559-5	p559-5	scripture	apparatus-explicit	Ps. 41, 5	Ps 41:5	A	verse			
+bon-leg-m4-8	8	apparatus:p560-4	p560-4	scripture	anaphor->apparatus-explicit	loc. cit.	Ps 41:5	A	verse	yes	Ps. 41, 5	
+bon-leg-m4-8	8	apparatus:p560-4	p560-4	crossref	page	supra pag. 512, nota 2	bon-leg-c2-3		chunk			fn-p512-2
+bon-leg-m4-8	8	apparatus:p560-4	p560-4	crossref	page	tom. III. pag. 358, nota 1	bon-sent-III-d16-a2-q3		chunk			fn-p358-1
+bon-leg-m4-8	8	apparatus:p560-6	p560-6	crossref	page	supra pag. 541	bon-leg-c12-13		chunk			
+bon-leg-m4-8	8	apparatus:p560-8	p560-8	crossref	page	supra pag. 553, nota 4	bon-leg-m1-3		chunk			fn-p553-4
+bon-leg-m4-8	8	apparatus:p561-4	p561-4	crossref	page	supra pag. 515, nota 3	bon-leg-c4-5		chunk			fn-p515-3
+bon-leg-m4-8	8	apparatus:p561-9	p561-9	scripture	apparatus-explicit	Act. 12, 9	Act 12:9	A	verse			
 bon-leg-prol-c1	8	apparatus:p504-2	p504-2	scripture	apparatus-explicit	Tit. 2, 11	Tit 2:11	A	verse			
 bon-leg-prol-c1	8	apparatus:p504-3	p504-3	scripture	apparatus-explicit	Isai. 66, 2	Isai 66:2	A	verse			
 bon-leg-prol-c1	8	apparatus:p504-3	p504-3	scripture	apparatus-explicit	Ps. 112, 7	Ps 112:7	A	verse			

@@ -7785,7 +7785,13 @@ KNOWN_TOTALS_VOL8 = {
     552: 8,  # bon-leg-m1-3 § II ¶¶ 2-6 to 'dolorosis'; nn.1-8 anchored in order, no runover. Gutter 1180 body / 1184 lower / 1186 footers.
     553: 7,  # bon-leg-m1-3 § II ¶¶ 6 end-8, § III ¶¶ 1-2 to 'Quo abiit'; n.4 RUNS OVER THE GUTTER (left block ends '...ad basilicam', right opens 'in honorem S. Francisci aedificatam (an. 1230); cfr. supra c. 15, n. 8.'). Gutter 981 body / 979 lower / 977 footers.
     554: 10, # bon-leg-m1-3 § III ¶¶ 2 end-8 to 'fuit graviter'; n.5 RUNS OVER THE GUTTER (left block ends 'Inferius pro exenium', right opens '(munus) edd. eadem notione xenium'). Gutter 1156 body / 1156 lower / 1152 footers.
-    555: 11, # SHARED. bon-leg-m1-3 nn.1-7 (§ II/§ III ¶¶ 8 end-12, all in the LEFT footer block region; n.1 anchors *verbum* ¶ 8, n.7 *Albo* ¶ 12) / bon-leg-m4-8 nn.8-11 PENDING (n.8 on the full-measure `§ IV.` subtitle, n.9 on *Barulitano* ¶ 1 of § IV; chunk 10). Gutter 969 body / 970 lower / 973 footers.
+    555: 11, # SHARED. bon-leg-m1-3 nn.1-7 (§ II/§ III ¶¶ 8 end-12, all in the LEFT footer block region; n.1 anchors *verbum* ¶ 8, n.7 *Albo* ¶ 12) / bon-leg-m4-8 nn.8-11 (n.8 on the full-measure `§ IV.` subtitle, n.9 on *Barulitano* ¶ 1 of § IV; Gutter 969 body / 970 lower / 973 footers.
+    556: 11, # bon-leg-m4-8 § IV ¶¶ 1 end-5, unanchored `§ V.` heading and ¶ 1; n.6 RUNS OVER THE GUTTER (left block ends '...fuisse de Esculo', right opens '(Asculo in Piceno)'). Gutter 1150 body / 1143 footers.
+    557: 11, # bon-leg-m4-8 § V ¶¶ 2-5; n.6 RUNS OVER THE GUTTER (left ends '...Burgundiae est. Codd.', right opens 'B I bene substituunt Alifia'); nn.4-5 share one printed line. Gutter 986 body / 983 footers.
+    558: 7,  # bon-leg-m4-8 § VI ¶¶ 1-5 to 'faciem'; n.4 RUNS OVER THE GUTTER (left ends 'In fine propo-', right opens 'sitionis L legit:'). Gutter 1151 body / 1160 footers.
+    559: 8,  # bon-leg-m4-8 § VI ¶ 5 end, § VII ¶¶ 1-6 to 'Illuminatus vocatus'; n.3 RUNS OVER THE GUTTER (left ends 'In provincia sancti Angeli', right opens 'requiescit Fogiae'); nn.6-7 share one printed line. Gutter 965 body / 968 footers.
+    560: 9,  # bon-leg-m4-8 § VII ¶¶ 6 end-7, § VIII ¶¶ 1-2; n.4 RUNS OVER THE GUTTER (left ends '[Wadding. et', right opens 'ed. Sedul. Guillermus]'). Gutter 1166 body / 1161 footers.
+    561: 11, # SHARED. bon-leg-m4-8 nn.1-9 (§ VIII ¶¶ 3-7; nn.6-7 share one printed line; no runover) / bon-leg-m9-10 nn.10-11 PENDING (n.10 on the `§ IX.` subtitle, n.11 on *Symo*; chunk 11). Gutter 966 body / 961 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {
