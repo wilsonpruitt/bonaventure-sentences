@@ -1128,3 +1128,4 @@ Scouting sheet `manual-review/legenda-maior-pilot-scouting.md`, decisions 1–11
 667. Worn type, margins, ledger as the sheet (125/501/607/628).
 668. One work-close gate in two sessions; narrowed digit re-zoom (reversed at the first mismatch).
 669. Plates 504–564 stay through the gate; delete at the gate's close; keep p-565.
+659 checkpoint (2026-12-11): chunks 1–2 measured — `bon-leg-prol-c1` ≈ 0.25M (3.65 pp, incl. first-chunk registry), `bon-leg-c2-3` ≈ 0.44M (A 0.25 + B 0.19, 5.35 pp); ≈ 0.68M for 9.0 pp = **0.076M/pp**, matching the sheet's 0.075M. Projection: 52 pp × 0.076 ≈ 3.95M + gate 0.9 + apply 0.3 → ≈ 5.8M all-in (inside 6.2M). The 4-pp cap (660) held: no worn-type failure. Reported to Wilson; Wilson: "Keep going" → chunks 3–11 go. Open for the gate: chunk 1 kept the Prologus ¶ 5 capitula list as separate paragraphs (as printed) against 662's "one paragraph".
