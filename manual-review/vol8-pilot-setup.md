@@ -1105,7 +1105,7 @@ Gate sheet `manual-review/vol8-imitatione-christi-workclose-gate.md`; every ⭐ 
 652. Recorded as built; the three Opusc. XXIII forward references re-checked when XXIII is built.
 653. Commit `index/authorities.tsv` once with the apply, after 649 and 651.
 654. `VOL8_WORKS` row `imitatione-christi`, 499–503, `complete: true`, Classis II.
-655. Delete plates p-499…p-503 after 649 (coordinator); keep p-504.
+655. Delete plates p-499…p-503 after 649 (coordinator); keep p-504. **DONE 2026-12-11**: 5 files, 9,673,907 bytes deleted; p-504 kept.
 656. Opusc. XXII CLOSED after the apply.
 657. Opusc. XXIII (pp. 504–564): **scouting only, on Sonnet, ≈ 0.4M: go.** The build (≈ 7M, range 6.3–8.8M) is NOT approved; it comes back to Wilson with the scouting sheet.
 658. Pushed `bf60d278..68db0e11` (2026-12-11); 0 unpushed at that point. Deploys held to the Vol VIII close (488).
