@@ -7775,7 +7775,11 @@ KNOWN_TOTALS_VOL8 = {
     542: 10, # SHARED. leg-c12-13 n.1 (Cap. XII ¶ 12, anchored on *confirmata*) + nn.2-10 (Cap. XIII; n.2 anchors on the Cap. XIII title). Blocks L nn.1-4 / R nn.5-10, no runover; anchors nn.3-6 left / 7-10 right (nn.5-6 anchor left, print right). Gutter 1159 body / 1160 footers.
     543: 9,  # leg-c12-13 (Cap. XIII ¶ 3 end-¶ 7 to 'fructus'); blocks L nn.1-6 / R nn.7-9, no runover; anchors nn.1-5 left / 6-9 right (n.6 anchors right, prints left). Gutter 970 body / 967 footers.
     544: 12, # leg-c12-13 (Cap. XIII ¶ 7 end-¶ 9 to 'sigillum'); blocks L nn.1-6 / R nn.7-12, no runover; anchors nn.1-5 left / 6-12 right (n.6 anchors right, prints left). Gutter 1163 body / 1162 footers.
-    545: 10, # SHARED. leg-c12-13 nn.1-7 (Cap. XIII ¶ 9 end-¶ 10, end of Cap. XIII; blocks L nn.1-4 / R nn.5-7, no runover) / leg-c14-15 nn.8-10 PENDING (chunk 8: Cap. XIV opens mid-leaf at y ~0.51; n.8 anchors on the Cap. XIV subtitle, nn.9-10 in ¶ 1). Gutter 985 body (Cap. XIII region) / 987 footers.
+    545: 10, # SHARED. leg-c12-13 nn.1-7 (Cap. XIII ¶ 9 end-¶ 10, end of Cap. XIII; blocks L nn.1-4 / R nn.5-7, no runover) / leg-c14-15 nn.8-10 (Cap. XIV heading anchors n.8 on the subtitle, n.9 on *cruci confixus*, n.10 on *niteretur*; blocks: nn.8-10 print R). Gutter 985 body (lower region) / 987 footers.
+    546: 7,  # leg-c14-15 (Cap. XIV ¶ 2 end-¶ 5 to 'admonitione'); blocks L nn.1-4 / R nn.5-7, no runover; anchors nn.1-6 left / n.7 right (nn.5-6 anchor left, print right). Gutter 1160 body / 1158 footers.
+    547: 5,  # leg-c14-15 (Cap. XIV ¶ 5 end-¶ 6, Cap. XV ¶¶ 1-2 to 'candore'); n.4 RUNS OVER THE GUTTER (left block ends 'tanquam speciale opusculum', right opens 'edidit (Supplement.'); n.5 anchors left, prints right. Gutter 967 body (upper) / 964 (Cap. XV region) / 965 footers.
+    548: 11, # leg-c14-15 (Cap. XV ¶ 2 end-¶ 7 to 'et omnium'); blocks L nn.1-5 / R nn.6-11; n.5 RUNS OVER THE GUTTER (left ends 'qui diu dubitavit. Ille', right opens 'etenim dubitando'); anchors nn.1-7 left / 8-11 right (nn.6-7 anchor left, print right). Gutter 1144 body / 1141 footers.
+    549: 11, # SHARED. leg-c14-15 nn.1-6 (Cap. XV ¶ 7 end-¶ 9 and the printed Explicit, anchor n.6) / bon-leg-m1-3 nn.7-11 PENDING (anchor 7 on the § I subtitle; entries 7-11 print R). Blocks L nn.1-6 / R nn.7-11; anchors nn.1-3 left / nn.4-6 right. Gutter 968 body (upper) / 972 (lower) / 974 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {
