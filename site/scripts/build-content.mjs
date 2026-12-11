@@ -2521,6 +2521,7 @@ const WORKS = {
       3: "Chapters IV and V",
       4: "Chapters VI and VII",
       5: "Chapters VIII and IX",
+      6: "Chapters X and XI",
     },
   },
 };

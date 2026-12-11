@@ -7763,7 +7763,12 @@ KNOWN_TOTALS_VOL8 = {
     530: 12, # leg-c8-9 (Cap. IX title n.1, ¶¶ 1-3 to 'pauper'); blocks L nn.1-9 + head of 10 / R rest of 10, 11-12; n.10 runs over the GUTTER ('(29.' / 'Sept.)'); n.12 runs onto the NEXT LEAF (page runover, unnumbered tail at the head of p.531 left block); anchors n.1 title, nn.2-6 left, nn.7-12 right. Gutter 1162 body / 1161 footers.
     531: 9,  # leg-c8-9 (Cap. IX ¶ 3 end-¶ 6 to 'Sed cum'); register opens with the unnumbered p.530 n.12 tail; blocks L tail + nn.1-4 / R nn.5-9, no runover; anchors nn.1-4 left / 5-9 right. Gutter 973 body / 976 footers.
     532: 12, # leg-c8-9 (Cap. IX ¶ 6 end-¶ 8 to 'ecclesiis'); blocks L nn.1-4 / R nn.5-12, no runover; anchors nn.1-8 left / 9-12 right (nn.5-8 anchor left, print right). Gutter 1157 body / 1158 footers.
-    533: 9,  # SHARED. leg-c8-9 nn.1-3 (Cap. IX ¶ 8 end-¶ 9: propositum, singulari, amisit; all print in the left block, no runover) / leg-c10-11 nn.4-9 PENDING (n.4 anchors on the Cap. X title; n.5 left block, likely GUTTER runover). Gutter 963 body / 960 footers.
+    533: 9,  # SHARED. leg-c8-9 nn.1-3 (Cap. IX ¶ 8 end-¶ 9; all print in the left block, no runover) / leg-c10-11 nn.4-9 (n.4 anchors on the Cap. X title; n.5 left block, GUTTER runover into the right; n.9 right). Gutter 963 body / 960 footers.
+    534: 7,  # leg-c10-11 (Cap. X ¶¶ 3-4 ...); anchors L nn.1-4 / R nn.5-7, blocks the same. Gutter 1153-1159 body / 1161-1162 footers.
+    535: 8,  # leg-c10-11: nn.1-5 Cap. X (A), nn.6-8 Cap. XI (B; n.6 anchors on the Cap. XI heading, nn.7-8 in ¶ 1); n.3 runs over the GUTTER; blocks L nn.1-3 / R nn.4-8. Gutter 965-970 body / 972 footers.
+    536: 12, # leg-c10-11 (Cap. XI ¶¶ 2-5); blocks L nn.1-6 / R nn.7-12, no runover; anchors nn.1-6 left / 7-12 right. Gutter 1164 body / 1163 footers.
+    537: 12, # leg-c10-11 (Cap. XI ¶ 5 end-¶ 9 to 'Accipe'); blocks L nn.1-8 / R nn.9-12; n.12 runs onto the NEXT LEAF (page runover, unnumbered tail at the head of p.538 left block); anchors nn.1-6 left / 7-12 right (nn.7-8 anchor right, print left). Gutter 973 body / 962 footers.
+    538: 8,  # leg-c10-11 (Cap. XI ¶ 9 end-¶ 14, end of Cap. XI; Cap. XII is on p.539); register opens with the unnumbered p.537 n.12 tail; blocks L tail + nn.1-4 / R nn.5-8, no runover; anchors nn.1-3 left / 4-8 right (n.4 anchors right, prints left). Gutter 1163 body / 1169 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {
