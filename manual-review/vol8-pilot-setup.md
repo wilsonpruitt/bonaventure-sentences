@@ -1150,3 +1150,17 @@ Burn to the docket: scouting ≈ 0.27M, build ≈ 4.45M, gate ≈ 1.4M (session 
 ## Vol VIII rulings 670–678 — applied (2026-12-11)
 Applied in two Sonnet sessions. **670:** 114 Latin sites restored as printed in chunks 1–5 (session 1, commit `171bae0e`) and 285 in chunks 5–11 (session 2: c8-9 tail 1, c10-11 43, c12-13 58, c14-15 19, m1-3 82, m4-8 48, m9-10 34), **399 in all**, each judged on the plate at 4–6× (tesseract candidates in three passes, 515 candidates, restore only where the glyph is unmistakably another letter and the word is then a non-word); about 39 borderline words and 4 marginal lines recorded, not restored; English unchanged; per-site lists in `manual-review/legenda-maior-apply-670-sites.md` (parts 1 and 2), Notes paragraphs in each chunk. **671:** M1 and D3 done (session 1). **672/673:** recorded as built (`bon-leg-prol-c1` Notes). **674:** *Terra Laboris* → "Terra di Lavoro" in the English at 4 body lines and the matching Notes (Latin unchanged), register row added to `tools/check-leg-register.py`. **675:** ledger three-step re-run, `index/authorities.tsv` +16 `bon-leg` rows committed. **676:** p. 515 n. 6 `Psalm. 77, 54` logged, English "(so printed)" (`bon-leg-c4-5`). **677:** *pium obsequium* "devoted service" recorded (`bon-leg-c6-7`). **678:** `VOL8_WORKS` row `legenda-maior` 504–564 complete, Opusc. XXIII CLOSED. **679** (plates) is the coordinator's, not applied. Suite clean: 116 chunks / 5,630 entries, census agrees, validate-chunk 0 failed, live flags only p. 419 n. 11, style scan clean, build-content 44 / 2,576 / 2,576, tsc clean, slips 107 / 0 stale, 12,186 backlinks.
 
+
+## Vol VIII rulings 682–691 — Opusc. XXIV *Legenda minor* decisions (Wilson, 2026-12-11: "Approve all")
+
+Scouting sheet `manual-review/legenda-minor-pilot-scouting.md` (`a548cfe6`), decisions 1–10; every ⭐ taken as recommended there.
+682. Build Opusc. XXIV on Sonnet, ≈ 1.54M (1.1–2.2M), sequential, one agent per step, no subagents/forks; checkpoint after chunk 1 (stop if it passes 0.6M or the projection passes 2.2M); the go covers the gate straight after the last chunk (stop at its docket).
+683. Four chunks `bon-legm-t1-2`, `t3-4`, `t5-6`, `t7`, one session each (≤ 4 pp cap, 660).
+684. Identity as the sheet: `bon-legm-`, `legenda-minor`, book 45, "The Minor Life of Saint Francis".
+685. Structure as the sheet; lessons "First Lesson." etc. per ruling 260; heading-anchored lessons.
+686. Genuine, no label; Notes lines as the sheet.
+687. One home: XXIV links to XXIII; reuse proposer `tools/legm-reuse-map.py`, ledger `manual-review/legm-reuse-ledger.tsv`, checker `tools/check-legm-reuse.py` (read-only); shared Latin gets XXIII's English.
+688. Register ratified as the sheet.
+689. Worn-type net (670's wider tesseract method + plate decision) run at BUILD time per chunk.
+690. One-session gate, hard stop 0.40M, no forks.
+691. Plates p-565…p-580 deleted at the gate's close; keep p-581.
