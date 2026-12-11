@@ -1600,6 +1600,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-imit", "apparatus:p503-1", "loc. cit.",
+     "`(loc. cit. III. n. 190.)` refers back to the Vitis Patrum, Libr. III n. 190 (p. 502 n. 9), but the anaphor resolver filed it to the previous crossref in the chunk, bon-pvs-c3-4; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XXII work-close gate, ruling 651)"),
     ("bon-luc-c1-v67-80", "apparatus:p38-7", "supra pag. 1, nota 5",
      "T3 — `supra pag. 1, nota 5`: Vol VII's first printed page is p. 3, so there is no p. 1 note to "
      "point at; a Quaracchi slip (vol7 p. 88 gate sheet § 11), not a forward reference"),

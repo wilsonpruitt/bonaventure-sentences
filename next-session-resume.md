@@ -1,6 +1,14 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-10) — OPUSC. XXII WORK-CLOSE GATE RUN; DOCKET 649–658 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-11) — OPUSC. XXII CLOSED; RULINGS 649–656 APPLIED; NEXT = OPUSC. XXIII SCOUTING
+>
+> **Done (Sonnet apply, Wilson approved all 2026-12-11):** **Opusc. XXII CLOSED (656).** 649: `qniesce` and `loqnor` restored as printed on p. 503 (both verified on the plate at 6x), Notes now 13 kept sites and the residual band (~20 read-sound sites + two italics) recorded. 650: *confrater* scoped row in `tools/check-imit-register.py` ("fellow-brother" monk/recluse, "fellow-friar" Friar Minor; binding on XXIII–XXIV). 651: `CROSSREF_SLIPS` row `("bon-imit", "apparatus:p503-1", "loc. cit.")` (spurious edge to `bon-pvs-c3-4` retired). 652 recorded. 653: ledger three-step, `index/authorities.tsv` +8 `bon-imit` rows committed. 654: `VOL8_WORKS` row `imitatione-christi`, 499–503, `complete: true`, Classis II (build-progress warning gone). Full suite clean.
+>
+> **For the coordinator: 655 plates** (delete `raw/vision/vol8/p-{499..503}.png`, 5 files, 9,673,907 bytes; KEEP p-504). Not done by the apply.
+>
+> **NEXT = Opusc. XXIII *Legenda sancti Francisci* (pp. 504–564): SCOUTING ONLY** (657: Sonnet, ≈ 0.4M, approved; the build ≈ 7M is NOT approved and returns to Wilson with the scouting sheet). Binding on it: the 603/611/631/645/650 register and the 501 worn-type rule as unified by 607/649 (state the residual band up front); re-check the three forward references from XXII (c. 6, c. 7, c. 10). **658 push done through `68db0e11`** (the apply's own commits are unpushed). **Deploys held to the Vol VIII close (488).**
+
+> # (superseded) NEW START HERE (2026-12-10) — OPUSC. XXII WORK-CLOSE GATE RUN; DOCKET 649–658 AWAITS WILSON
 >
 > **Done (Sonnet, read-only, ruling 639's go; sheet `manual-review/vol8-imitatione-christi-workclose-gate.md`):** the gate on `vol8/bon-imit` (pp. 499–503, 45 entries). **Suite all clean** (apparatus 105 chunks / 5,043 entries, census "Rosters agree", validate 0 failed, polish CLEAN, rule-concordance 0 FAIL, build 43 books, tsc clean; build-progress warns only that the `imitatione-christi` slug has no `VOL8_WORKS` row). **All 45 footers agree digit for digit; `n. 19` (p. 502 n. 3) confirmed 19; `Serm. 41` (p. 499 n. 2) confirmed as printed.** Seams, page crossings, structure, 23 marginalia and `minus-certum` PASS. **Defects:** D1 worn type (restore `qniesce`, `loqnor` p. 503 as printed; record a band of ~20 read-sound sites that look as n-like at 4x as the kept forms; the 11 kept forms are all real non-words), D2 *confrater* row ("fellow-brother" for the monk/recluse, ratify), D3 spurious `loc. cit.` edge at p. 503 n. 1 (`CROSSREF_SLIPS` row). Ledger three-step changed `index/authorities.tsv` (+8 `bon-imit` rows): **restored to HEAD, committing it is item 653.** Nothing applied, pushed, deployed or deleted.
 >

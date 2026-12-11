@@ -32,13 +32,13 @@ TERMS = {
  "officium (office / service / tasks)": (r"\boffici\w+", r"\b(office|lowliest service|menial tasks)\b", r"\b(duty|duties|function)\b"),
  "humiliare (humble)": (r"\bhumili[ao]\w*", r"\bhumbl\w+|\bhumbling\b|\bhumility\b", r"\b(abase\w*|lowl\w+)\b"),
  "consolatio / utilitas": (r"\bconsolation\w*|\butilitat\w+", r"\b(consolation|advantage)\b", r"\b(comfort|profit|usefulness)\b"),
- "quiesce (be at rest)": (r"\bquiesce\b", r"\bbe at rest\b", r"\b(be quiet|rest)\b"),
+ "quiesce (be at rest)": (r"\bquiesce\b|\bqniesce\b", r"\bbe at rest\b", r"\b(be quiet|rest)\b"),
  "otium (idleness)": (r"\botiosus\b|\botium\b", r"\b(idle|idleness)\b", r"\b(leisure|ease)\b"),
  "speculum sine macula (spotless mirror)": (r"\bspeculum sine macula\b", r"\bspotless mirror\b", r"\b(unspotted|stainless|immaculate)\b"),
  "Vitis Patrum (Lives of the Fathers)": (r"\bVitis (?:sanctorum )?Patrum\b", r"\bLives of the (?:holy )?Fathers\b", r"\b(Vitae Patrum|Sayings of the Fathers|Lives of the Saints)\b"),
  "sanctus Pater (holy Father)": (r"\bsanct[oa]s? Patre\b|\bPater sanctus\b|\bPatre sancto\b", r"\bholy Father\b", r"\b(saintly|blessed Father)\b"),
  "Frater Minor (Friar Minor)": (r"\bFrater Minor\b", r"\bFriar Minor\b", r"\b(Minorite|Lesser Brother)\b"),
- "confrater (fellow-friar / fellow-brother)": (r"\bconfratr\w+", r"\bfellow-(?:friar|brother)\b", r"\b(confrere|colleague)\b"),  # register question for the gate
+ "confrater (fellow-brother / fellow-friar)": (r"\bconfratr\w+", r"\bfellow-(?:friar|brother)\b", r"\b(confrere|colleague)\b"),  # ruling 650: SCOPED row. "fellow-brother" where the confrater is a monk or recluse of the Vitis Patrum (imit. para 5, p. 500 n. 6); "fellow-friar" where speaker and confrater are Friars Minor (bon-memor-prol, 4 sites). Binding on Opusc. XXIII-XXIV.
  "obedientia/obedire": (r"\bobedi\w+|\bobedien\w+", r"\b(obey\w*|obedien\w+|obedient)\b", r"\b(compl\w+|submi\w+)\b"),
  "servire (serve)": (r"\bservi(?:re|at|ant|as|endum|ens|et|ret)\b", r"\bserv(?:e|es|ed|ing)\b", r"\b(minister\w*|wait\w*|attend\w*)\b"),
  "servitium (service)": (r"\bservitiu\w*|\bservitia\b|\bservitio\b|\bservitiorum\b|\bservitiorun\b", r"\bservices?\b", r"\b(duties|chores|tasks)\b"),

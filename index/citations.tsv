@@ -52154,7 +52154,7 @@ bon-imit	8	apparatus:p502-1	p502-1	scripture	apparatus-explicit	Phil. 2, 8	Phil 
 bon-imit	8	apparatus:p502-2	p502-2	scripture	apparatus-explicit	Phil. 2, 9	Phil 2:9	A	verse			
 bon-imit	8	apparatus:p502-4	p502-4	crossref	page	supra pag. 394, nota 7	bon-exreg-c1		chunk			fn-p394-7
 bon-imit	8	apparatus:p502-7	p502-7	crossref	page	supra pag. 117, nota 3	bon-pvs-c3-4		chunk			fn-p117-3
-bon-imit	8	apparatus:p503-1	p503-1	crossref	anaphor->page	loc. cit.	bon-pvs-c3-4		chunk	yes	supra pag. 117, nota 3	
+bon-imit	8	apparatus:p503-1	p503-1	crossref	anaphor->page	loc. cit.			unresolvable	yes	supra pag. 117, nota 3	
 bon-lv-add	8	apparatus:p86a-1	p86a-1	crossref	anaphor->page	loc. cit.	bon-lv-prol		chunk	cross-chunk	bon-lv-m3: pag. 69	
 bon-lv-m1	8	apparatus:p71-2	p71-2	scripture	apparatus-explicit	Hebr. 1, 2	Hebr 1:2	A	verse			
 bon-lv-m1	8	apparatus:p71-6	p71-6	scripture	apparatus-explicit	Gal. 4, 4	Gal 4:4	A	verse			

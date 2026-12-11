@@ -135,3 +135,22 @@ None to chunks, registry, ledger or plates. Added: this file. The ledger three-s
 - Existing tools used: `check-vol5-apparatus.py --volume vol8`, `check-vol5-census.py`, `validate-chunk.py`, `check-live-flags.py vol8`, `polish-style-scan.py --volume 8`, `rule-concordance.py check`, `check-imit-register.py`, `check-memor-register.py`, `check-regnov-register.py`, the three-step ledger, `node site/scripts/build-content.mjs`, `build-progress.mjs`, `tsc --noEmit`.
 - Scratch only (session scratchpad, not in the repo): a column cropper (footer blocks at 1.4–1.5×), tile cutters (4–8×), tesseract `lat` TSV per leaf as the u/n screen, and a tile sheet of the kept forms.
 - **Limits of this read.** Footers were read for every digit and sigla and the kept forms, not diffed word by word against the chunk Latin (the three XXI-D3 species, a lower-case initial, `seq.`/`seqq.` and an abbreviation silently expanded, were looked for and not found; they cannot be excluded for every entry). The body was read whole at 0.55–0.62× on pp. 499–501 and 503 (p. 502 at 0.5×) for structure and seams and at 4–5× only at the OCR-flagged and kept sites; worn-type judgements are by eye and, as at XXI, cannot be made objective from the pixels. The Prolegomena authenticity quotations were not re-read at the gate (the builders read them on the plate, PDF 91 and 92).
+
+---
+
+## APPLIED STATUS (2026-12-11, Wilson: approve all)
+
+| item | status |
+|---|---|
+| 649 D1 | APPLIED: `qniesce`, `loqnor` (p. 503) restored as printed after plate check; band recorded in Notes |
+| 650 D2 | APPLIED: scoped *confrater* row in `tools/check-imit-register.py`; Notes point ruled |
+| 651 D3 | APPLIED: `CROSSREF_SLIPS` row for p503-1 `loc. cit.` |
+| 652 | RECORDED |
+| 653 | APPLIED: `index/authorities.tsv` +8 `bon-imit` rows committed |
+| 654 | APPLIED: `VOL8_WORKS` row, `complete: true`, Classis II |
+| 655 | COORDINATOR: plates not deleted by the apply |
+| 656 | **Opusc. XXII CLOSED** |
+| 657 | Opusc. XXIII scouting only approved; build not approved |
+| 658 | pushed through `68db0e11` |
+
+Suite after the apply: apparatus 105 / 5,043 all passed; census Rosters agree; validate-chunk 0 failed; live flags only p. 419 `[?]`; polish CLEAN; rule-concordance 0 FAIL; build-content 43 books; tsc clean; build-progress no warning; the three register scripts exit 0.
