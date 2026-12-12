@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV (LEGENDA MINOR) FULLY BUILT; NEXT = THE XXIV WORK-CLOSE GATE
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV WORK-CLOSE GATE RUN; DOCKET 695–707 AWAITS WILSON
+>
+> **Done (read-only except the gate-only registry rows):** `manual-review/vol8-legenda-minor-workclose-gate.md`. **Second footer read (694): all 158 notes, pp. 565–579, at 2.6–8x: 0 discrepancies** (the worn `1`/`4` pointers decided by glyph weight + the XXIII paragraph). Suite all clean (apparatus 120 chunks / 5,788 entries, census, validate, live flags only p. 419, style scan, reuse 0 flags with pointers, register, build-content 45 / 2,580, tsc); anchor parity 158 = 158. Registry rows APPLIED: `VOL8_WORKS` `legenda-minor` 565–579 (Tome VIII 574 / 676 pp.) and `authorities.tsv` +1 row.
+> **Findings (nothing applied to chunk text):** `derolionis` p. 571 n. 5 prints as `derolionis` (restore, item 696); p. 577 `Cumque` prints `Cumqne` (restore, 697); p. 573 `cum` is printed `cum` (keep, 698); `ille` p. 572 = the saint himself per XXIII (Notes line, 699); p. 576 count = 3; p. 577 marginale unrecoverable; 4 English normalisations (`Isaiah`, `Ezekiel`, "Respicitur" renderings, `Exod.`/`Ps.`) in 702; ten borderline words re-tiled sound, ≈ 180 not re-tiled (701).
+> **NEXT:** Wilson answers 695–707 ("approve all" = ⭐ 695–705; 706 model + go and 707 push need their own word; 704 plate deletion needs an explicit OK). Then the small apply session (≤ 0.15M, Sonnet), then Appendix I–VII (p. 581 on). Nothing pushed or deployed.
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-12) — OPUSC. XXIV (LEGENDA MINOR) FULLY BUILT; NEXT = THE XXIV WORK-CLOSE GATE
 >
 > **Built:** `vol8/bon-legm-t7.md` (§ 7, 9 lessons + Explicit, pp. 577-579, 24 notes = 6+11+7, 10 worn forms restored as printed, 28 reuse rows, `[?]` 0, second pass: no discrepancies), registered (`KNOWN_TOTALS_VOL8` 577 reworded, 578 = 11, 579 = 7; runover ledger `p.578 n.5:gutter`; `build-content.mjs` division 4 "Section 7"; 4 new `CROSSREF_SLIPS` rows in `build-citations.py` for chunk 3's and chunk 4's `ibidem` and chunk 3's three `loc. cit.`). **The work ends p. 579 with `EXPLICIT MINOR VITA SANCTI FRANCISCI.`; p. 580 blank; p. 581 = Appendix half-title** (scouting claim confirmed).
 > **NEXT:** the XXIV work-close gate: ONE session, hard stop 0.40M tokens, no forks; read EVERY XXIV footer pp. 565-579 at 4x (ruling 694), worn-form lists and borderlines of all four chunks, clipped marginalia, free renderings; then the apply; then Appendix I-VII (p. 581 on). The chunk-4 Notes list the points owed.
