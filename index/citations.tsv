@@ -52650,6 +52650,28 @@ bon-legm-t3-4	8	apparatus:p572-9	p572-9	scripture	apparatus-explicit	Sap. 7, 24	
 bon-legm-t3-4	8	apparatus:p572-11	p572-11	scripture	apparatus-explicit	Deut. 5, 5	Deut 5:5	A	verse			
 bon-legm-t3-4	8	apparatus:p573-3	p573-3	scripture	apparatus-explicit	Num. 28, 8	Num 28:8	A	verse			
 bon-legm-t3-4	8	apparatus:p573-8	p573-8	scripture	apparatus-explicit	Isai. 38, 1	Isai 38:1	A	verse			
+bon-legm-t5-6	8	latin_body	p574-9	crossref	relative-bare	ibid			unresolvable			
+bon-legm-t5-6	8	apparatus:p573-10	p573-10	scripture	apparatus-explicit	I. Cor. 1, 24	1Cor 1:24	A	verse			
+bon-legm-t5-6	8	apparatus:p574-6	p574-6	scripture	apparatus-explicit	Sap. 16, 24	Sap 16:24	A	verse			
+bon-legm-t5-6	8	apparatus:p575-5	p575-5	crossref	page	supra pag. 519, nota 7	bon-leg-c4-5		chunk			fn-p519-7
+bon-legm-t5-6	8	apparatus:p575-6	p575-6	crossref	relative-bare	loc. cit.			unresolvable			
+bon-legm-t5-6	8	apparatus:p575-9	p575-9	scripture	apparatus-explicit	Isai. 6, 2	Isai 6:2	A	verse			
+bon-legm-t5-6	8	apparatus:p576-5	p576-5	scripture	apparatus-explicit	II. Cor. 3, 18	2Cor 3:18	A	verse			
+bon-legm-t5-6	8	apparatus:p576-6	p576-6	scripture	apparatus-explicit	Exod. 31, 18	Exod 31:18	A	verse			
+bon-legm-t5-6	8	apparatus:p577-1	p577-1	scripture	anaphor->apparatus-explicit	loc. cit.	Exod 31:18	A	verse	yes	Exod. 31, 18	
+bon-legm-t5-6	8	apparatus:p577-3	p577-3	crossref	relative-bare	loc. cit.			unresolvable			
+bon-legm-t5-6	8	apparatus:p577-6	p577-6	scripture	apparatus-explicit	Luc. 4, 18	Luc 4:18	A	verse			
+bon-legm-t5-6	8	apparatus:p577-7	p577-7	crossref	relative-bare	loc. cit.			unresolvable			
+bon-legm-t7	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-legm-t7	8	apparatus:p577-9	p577-9	scripture	apparatus-explicit	Apoc. 7, 2	Apoc 7:2	A	verse			
+bon-legm-t7	8	apparatus:p577-12	p577-12	scripture	apparatus-explicit	Iac. 1, 4	Iac 1:4	A	verse			
+bon-legm-t7	8	apparatus:p578-3	p578-3	crossref	page	supra pag. 546, nota 6	bon-leg-c14-15		chunk			fn-p546-6
+bon-legm-t7	8	apparatus:p578-5	p578-5	scripture	apparatus-explicit	Gen. 48, 10	Gen 48:10	A	verse			
+bon-legm-t7	8	apparatus:p578-8	p578-8	crossref	page	pag. 547, nota 2	bon-leg-c14-15		chunk			fn-p547-2
+bon-legm-t7	8	apparatus:p579-5	p579-5	scripture	apparatus-explicit	Apoc. 7, 2	Apoc 7:2	A	verse			
+bon-legm-t7	8	apparatus:p579-6	p579-6	scripture	apparatus-explicit	Exod. 14, 22	Exod 14:22	A	verse			
+bon-legm-t7	8	apparatus:p579-6	p579-6	scripture	apparatus-explicit	Ps. 141, 6	Ps 141:6	A	verse			
+bon-legm-t7	8	apparatus:p579-7	p579-7	crossref	page	supra pag. 547, nota 4	bon-leg-c14-15		chunk			fn-p547-4
 bon-lv-add	8	apparatus:p86a-1	p86a-1	crossref	anaphor->page	loc. cit.	bon-lv-prol		chunk	cross-chunk	bon-lv-m3: pag. 69	
 bon-lv-m1	8	apparatus:p71-2	p71-2	scripture	apparatus-explicit	Hebr. 1, 2	Hebr 1:2	A	verse			
 bon-lv-m1	8	apparatus:p71-6	p71-6	scripture	apparatus-explicit	Gal. 4, 4	Gal 4:4	A	verse			

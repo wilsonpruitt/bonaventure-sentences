@@ -1767,6 +1767,16 @@ CROSSREF_SLIPS = [
      "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body of section 2, Lesson 9 (`primus ibidem ministerii gessit officium`), not a back-reference (Vol VIII Opusc. XXIV, bon-legm-t1-2, rulings 680-693)"),
     ("bon-legm-t3-4", "latin_body", "ibid",
      "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body of section 4, Lesson 9 (`ibidem tectum domus super omnes subito corruit`), not a back-reference (Vol VIII Opusc. XXIV, bon-legm-t3-4, rulings 680-694)"),
+    ("bon-legm-t5-6", "latin_body", "ibid",
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body of section 5, Lesson 5 (`terminabatnr ibidem`) and section 6, Lesson 5 (`ibidem moram traxisset`, `stigmatum ibidem impressorum`), not a back-reference (Vol VIII Opusc. XXIV, bon-legm-t5-6, rulings 680-694)"),
+    ("bon-legm-t5-6", "apparatus:p575-6", "loc. cit.",
+     "`Ibid., loc. cit.` points to the Legenda maior paragraph named by the note's own pointer in the same lesson (XXIII), not to a locus stored earlier in this chunk (Vol VIII Opusc. XXIV, bon-legm-t5-6)"),
+    ("bon-legm-t5-6", "apparatus:p577-3", "loc. cit.",
+     "`Ibid., loc. cit. n. 6.` points to the Legenda maior chapter cited by the preceding note (XXIII c. 13), not to a locus stored earlier in this chunk (Vol VIII Opusc. XXIV, bon-legm-t5-6)"),
+    ("bon-legm-t5-6", "apparatus:p577-7", "loc. cit.",
+     "`Ibid., loc. cit. n. 1. et c. 13. n. 3. 8. 10.` points to the Legenda maior chapter cited by the earlier notes of the lesson (XXIII c. 13), not to a locus stored earlier in this chunk (Vol VIII Opusc. XXIV, bon-legm-t5-6)"),
+    ("bon-legm-t7", "latin_body", "ibid",
+     "the `ibid` is the adverb *ibidem* (\"there\") in the Latin body of section 7, Lesson 3 (`ibidem mortis soluto debito`), not a back-reference (Vol VIII Opusc. XXIV, bon-legm-t7, rulings 680-694)"),
 ]
 
 

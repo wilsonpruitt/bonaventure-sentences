@@ -1,6 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV CHUNK 3 (`bon-legm-t5-6`) BUILT; NEXT = CHUNK 4 `bon-legm-t7` (§ 7, pp. 577–579)
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV (LEGENDA MINOR) FULLY BUILT; NEXT = THE XXIV WORK-CLOSE GATE
+>
+> **Built:** `vol8/bon-legm-t7.md` (§ 7, 9 lessons + Explicit, pp. 577-579, 24 notes = 6+11+7, 10 worn forms restored as printed, 28 reuse rows, `[?]` 0, second pass: no discrepancies), registered (`KNOWN_TOTALS_VOL8` 577 reworded, 578 = 11, 579 = 7; runover ledger `p.578 n.5:gutter`; `build-content.mjs` division 4 "Section 7"; 4 new `CROSSREF_SLIPS` rows in `build-citations.py` for chunk 3's and chunk 4's `ibidem` and chunk 3's three `loc. cit.`). **The work ends p. 579 with `EXPLICIT MINOR VITA SANCTI FRANCISCI.`; p. 580 blank; p. 581 = Appendix half-title** (scouting claim confirmed).
+> **NEXT:** the XXIV work-close gate: ONE session, hard stop 0.40M tokens, no forks; read EVERY XXIV footer pp. 565-579 at 4x (ruling 694), worn-form lists and borderlines of all four chunks, clipped marginalia, free renderings; then the apply; then Appendix I-VII (p. 581 on). The chunk-4 Notes list the points owed.
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-12) — OPUSC. XXIV CHUNK 3 (`bon-legm-t5-6`) BUILT; NEXT = CHUNK 4 `bon-legm-t7` (§ 7, pp. 577–579)
 >
 > **Built:** `vol8/bon-legm-t5-6.md` (§§ 5–6, 18 lessons, pp. 573–577, 42 notes = 2+11+10+12+7, 40 body + 1 apparatus worn forms restored as printed, 49 reuse rows, `[?]` 0), registered (`KNOWN_TOTALS_VOL8` 574–577 and 573's PENDING cleared, runover ledger `-`, `build-content.mjs` division 3 "Sections 5 and 6"), draft dir removed. Suite clean (reuse 0 flags with the pointer check on; apparatus, census, validate-chunk, live flags (only the old p. 419 one), style scan, build-content 45 books / 2579, tsc). `VOL8_WORKS`, `index/authorities.tsv` and the citations rebuild (`tools/build-citations.py`, which chunk 2 ran for its *ibidem* slip) NOT touched; run the citations step with chunk 4 if wanted. Not pushed or deployed.
 > **Owed at the gate (693/694):** second footer read of pp. 573–577 (every digit, 4x); worn-form lists and borderlines (incl. p. 573 `cum`/`eum`); p. 576 worn-count recount (three, not four); clipped marginalia p. 577 `[...]ecientia / [...]natum.`; free renderings p. 575 n. 7, p. 577 L9.

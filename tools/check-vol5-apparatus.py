@@ -7807,7 +7807,9 @@ KNOWN_TOTALS_VOL8 = {
     574: 11, # legm-t5-6 (section 5 Lesson 1 end-Lesson 6, the break 574 | 575 paragraph-clean); blocks L nn.1-6 / R nn.7-11 (n.6 Sap. 16, 24 flush right on n.5's line), no runover.
     575: 10, # legm-t5-6 (section 5 Lessons 7-9, section 6 title unanchored, Lessons 1-2 begun to 'ideo'); blocks L nn.1-5 / R nn.6-10, no runover. Footers read once (rulings 693/694).
     576: 12, # legm-t5-6 (section 6 Lesson 2 end-Lesson 6, Lesson 7 begun to 'et quod'); leaf shifted right (L 285-1185 / R 1205-2090); blocks L nn.1-5 / R nn.6-12, no runover. Footers read once (rulings 693/694).
-    577: 13, # SHARED. legm-t5-6 nn.1-7 (section 6 Lesson 7 end, Lessons 8-9 to 'firmaverunt.'; L nn.1-6 / R n.7 = anchor 'Lectio nona') / legm-t7 nn.8-13 (section 7 title unanchored, Lesson 1 n.8, ...; PENDING). Gutter about 960. Footers nn.1-7 read once (rulings 693/694).
+    577: 13, # SHARED. legm-t5-6 nn.1-7 (section 6 Lesson 7 end, Lessons 8-9 to 'firmaverunt.'; L nn.1-6 / R n.7 = anchor 'Lectio nona') / legm-t7 nn.8-13 (section 7 title unanchored, Lesson 1 n.8 on the heading, n.9 'ascendens', n.10 'corpusque', Lesson 2 n.11 on the heading, nn.12-13; right column; the nn.8-13 are the right-hand block, one line each, no runover). Gutter about 960. Footers read once (rulings 693/694).
+    578: 11, # legm-t7 (section 7 Lessons 3-7 to 'leprosos'); blocks L nn.1-5 / R nn.6-11 (n.3 four lines; n.5 Gen. 48, 10 runs over the GUTTER, its last words `senectute. Ibid. v. 14 ... crucis.` are the first two lines of the right block, no page-crossing); leaf shifted right (L about 255-1140 / R about 1150-2040, right marginalia clipped). Footers read once (rulings 693/694).
+    579: 7, # legm-t7 (section 7 Lesson 7 end, Lessons 8-9, Amen, the EXPLICIT; the work ends here); blocks L nn.1-5 / R nn.6-7 (n.6 two lines, n.7 three lines), no runover. Footers read once (rulings 693/694).
 }
 
 KNOWN_TOTALS_BY_VOL = {
