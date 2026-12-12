@@ -1,6 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV WORK-CLOSE GATE RUN; DOCKET 695–707 AWAITS WILSON
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV (LEGENDA MINOR) IS CLOSED; NEXT = APPENDIX I–VII (p. 581 on)
+>
+> **Done:** the apply session ran rulings 695–705 (`manual-review/legenda-minor-apply-gate.md`): `derolionis` (p. 571 n. 5) and `Cumqne` (p. 577) restored as printed after plate re-cuts, Notes lines for 698–701/703, four English normalisations (702), suite clean, plates p-565…p-580 deleted (p-581 kept). Nothing pushed or deployed; push (707) awaits Wilson's own word.
+> **NEXT:** Appendix I–VII, p. 581 on: start with a scouting pass and a decision docket (no building before Wilson rules).
+
+> # ⛔⛔⛔ (superseded) 2026-12-12 — OPUSC. XXIV WORK-CLOSE GATE RUN
 >
 > **Done (read-only except the gate-only registry rows):** `manual-review/vol8-legenda-minor-workclose-gate.md`. **Second footer read (694): all 158 notes, pp. 565–579, at 2.6–8x: 0 discrepancies** (the worn `1`/`4` pointers decided by glyph weight + the XXIII paragraph). Suite all clean (apparatus 120 chunks / 5,788 entries, census, validate, live flags only p. 419, style scan, reuse 0 flags with pointers, register, build-content 45 / 2,580, tsc); anchor parity 158 = 158. Registry rows APPLIED: `VOL8_WORKS` `legenda-minor` 565–579 (Tome VIII 574 / 676 pp.) and `authorities.tsv` +1 row.
 > **Findings (nothing applied to chunk text):** `derolionis` p. 571 n. 5 prints as `derolionis` (restore, item 696); p. 577 `Cumque` prints `Cumqne` (restore, 697); p. 573 `cum` is printed `cum` (keep, 698); `ille` p. 572 = the saint himself per XXIII (Notes line, 699); p. 576 count = 3; p. 577 marginale unrecoverable; 4 English normalisations (`Isaiah`, `Ezekiel`, "Respicitur" renderings, `Exod.`/`Ps.`) in 702; ten borderline words re-tiled sound, ≈ 180 not re-tiled (701).

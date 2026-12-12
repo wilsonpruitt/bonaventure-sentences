@@ -364,7 +364,7 @@ A certain friar, Pacificus by name, when, still living secularly, he had found t
 
 [^p569-5]: **La.** Ezech. 9, 4. — Bonelli in hac lectione ex Ubertino etc. monet, non *Pacificum*, ut dicit Wadding. (cfr. supra pag. 521, nota 6.), sed *Massaeum* fuisse, qui viderit sedem in caelis S. Francisco reservatam.
 
-     **En.** Ezekiel 9, 4. — Bonelli in this lesson, from Ubertino, etc., notes that it was not *Pacificus*, as Wadding says (cf. above p. 521, note 6), but *Massaeus*, who saw the seat in heaven reserved for Saint Francis.
+     **En.** Ezechiel 9, 4. — Bonelli in this lesson, from Ubertino, etc., notes that it was not *Pacificus*, as Wadding says (cf. above p. 521, note 6), but *Massaeus*, who saw the seat in heaven reserved for Saint Francis.
 
 ## Notes
 
