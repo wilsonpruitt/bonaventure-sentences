@@ -10,7 +10,7 @@ breaks (`<!-- page N -->`) become small bracketed page numbers. Our English
 editorial blockquotes (the "Quaracchi restarts its footnote numbering…" notes)
 are dropped. `[?]` flags are kept as printed in the chunk.
 
-    python3 tools/build-latin-pdf.py            # tomes 1-5
+    python3 tools/build-latin-pdf.py            # tomes 1-7
     python3 tools/build-latin-pdf.py 3          # one tome
 """
 
@@ -23,7 +23,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 CONTENT = REPO / "site" / "src" / "data" / "content.json"
 OUT_DIR = REPO / "export" / "pdf"
-COMPLETED_TOMES = [1, 2, 3, 4, 5]
+COMPLETED_TOMES = [1, 2, 3, 4, 5, 6, 7]
 
 TOME_TITLES = {
     1: ("Commentaria in quatuor libros Sententiarum", "In primum librum Sententiarum"),
@@ -31,6 +31,8 @@ TOME_TITLES = {
     3: ("Commentaria in quatuor libros Sententiarum", "In tertium librum Sententiarum"),
     4: ("Commentaria in quatuor libros Sententiarum", "In quartum librum Sententiarum"),
     5: ("Opuscula varia theologica", None),
+    6: ("Commentarii in Sacram Scripturam", "In Ecclesiasten, in librum Sapientiae, in Evangelium S. Ioannis"),
+    7: ("Commentarius in Evangelium S. Lucae", None),
 }
 ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 
@@ -71,6 +73,28 @@ def drop_editorial_quotes(text):
 _last_page = [None]  # last printed page marked, carried across chunks
 
 
+_INLINE_PAGE = re.compile(r"(-?)\n?[ \t]*<!--\s*page\s+([0-9]+[a-z]?)\s*-->[ \t]*\n?(\S*)", re.I)
+
+
+def _inline_pages(block):
+    """Mark page breaks that fall inside a paragraph (the comment on its own
+    line mid-paragraph). A word hyphenated across the break is rejoined and
+    the mark set after it. Blocks that are only a comment are left alone."""
+    if PAGE_COMMENT.match(block) or "<!--" not in block:
+        return block
+
+    def repl(m):
+        hy, n, nxt = m.groups()
+        if n == _last_page[0]:
+            return (nxt if hy else " " + nxt) if nxt else ""
+        _last_page[0] = n
+        mark = f'`#pg("{n}")`{{=typst}}'
+        if hy and nxt:
+            return f"{nxt} {mark}"
+        return f"{hy} {mark} {nxt}".rstrip() if nxt else f"{hy} {mark}"
+    return _INLINE_PAGE.sub(repl, block)
+
+
 def page_markers(text):
     """Turn `<!-- page N -->` comments into inline typst page marks.
 
@@ -79,7 +103,7 @@ def page_markers(text):
     mark after the rejoined word. A chunk re-announcing the page the previous
     chunk ended on gets no second mark.
     """
-    blocks = re.split(r"\n\s*\n", text)
+    blocks = (_inline_pages(b) for b in re.split(r"\n\s*\n", text))
     out, pending = [], None
     for block in blocks:
         m = PAGE_COMMENT.match(block)
@@ -274,7 +298,7 @@ def build(tome, data):
     ]
     if sub2:
         args += ["-V", f"subtitle2={sub2}"]
-    if tome == 5:
+    if tome >= 5:
         args += ["-V", "outline2=true"]
     subprocess.run(args, check=True)
     pdf = OUT_DIR / f"bonaventure-tomus-{tome}-latin.pdf"
