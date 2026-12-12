@@ -1,0 +1,8 @@
+**p. 569 (chunk 2's share: nn. 6-12; the section title `De praerogativa virtutum.` (unanchored) and Lessons 1-2 of section 3 to the foot of the right column; BOTH visual passes done).**
+Scope: right column from the title (y 700) to `coepit in` (y 2570), notes block right nn. 6-12 (y 2722-2983), right-margin marginalia. Chunk 1 ended at `conversorum.` and owns nn. 1-5. The signature line `S. Bonav. - Tom. VIII.` + `72` below (y 3042+) is not transcribed.
+Zoom: body 2.0x (strips 790 px + 200 px line-end strips, pass 1 bands from y 690, pass 2 from y 840), worn-type tiles 5x, footers 3.6x, marginalia 2.6x.
+Blocks: left block nn. 1-5 (chunk 1), right block nn. 6-12 (n. 11 wraps to `tit suae.` on a second line which it shares with n. 12 `Cod. M subiiceret.`, no runover into another note). Anchors in order: n. 6 `Lectio prima`; n. 7 `superinfusione`; n. 8 `tentandum`; n. 9 `Lectio secunda`; n. 10 `vigilabat`; n. 11 `vase`; n. 12 `subigeret`. No gutter runover; no page-crossing runover.
+Marginalia (125): right `Vita Fraoci-sci austerissima.` (L1; printed `Fraoci`, n as o, kept as printed; whole), `Custodia ca-stitatis.` (L2; whole).
+Worn forms restored AS PRINTED (12 sites): `Iesn`, `motnsque` (`tnsque`), `snperinfusione`, `nt` (liquoris nt plurimum), `liqnido`, `cnm`, `hnmns`, `nt` (nt saepins), `saepins`, `fortins`, `stndebat`. Borderline kept sound: `aestuabat`, `praecipuam`, `integerrimam`, `tudinis`, `huiusmodi` (printed `luiusmodi`), `modestiae`, `crucifixi`, `commixtione`.
+Digit calibrations (3.6x): n. 6 `c. 5. n. 1. 2.` (the 1 prints as a thin bar); n. 9 `c. 5. n. 3. 4. 5.`; n. 10 `21, 8` and `2, 1`; n. 11 `4, 7` and `4, 4`.
+Second pass: no difference from pass 1 in the body.

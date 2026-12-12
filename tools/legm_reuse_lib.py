@@ -28,12 +28,21 @@ def split_blocks(text):
 def paras(block):
     return [p.strip() for p in re.split(r"\n\s*\n", block) if p.strip() and p.strip() != "---"]
 
+def _units(block):
+    """Paragraph units of a block: page-only comment paragraphs dropped, a glued `### heading` line split into its own unit."""
+    out = []
+    for p in paras(block):
+        for part in re.split(r"\n(?=###? )", p):
+            q = re.sub(r"^(?:<!--.*?-->\s*)+", "", part).strip()
+            if q and q != "---": out.append(q)
+    return out
+
 def load_xxiii():
-    """Return list of dicts: chunk, chap (0 = Prologus, 1-15, 'M9' = Miracula section), num, la, en (paired by index within a chunk)."""
+    """Return list of dicts: chunk, chap (0 = Prologus, 1-15, 'M9' = Miracula section), num, la, en (paired by index of units within a chunk)."""
     out = []
     for f in sorted(glob.glob(os.path.join(ROOT, "vol8", "bon-leg-*.md"))):
         t = open(f, encoding="utf-8").read(); b = split_blocks(t)
-        la, en = paras(b.get("Latin", "")), paras(b.get("English", ""))
+        la, en = _units(b.get("Latin", "")), _units(b.get("English", ""))
         chunk = os.path.basename(f)[:-3]
         chap = 0 if "prol" in chunk else None
         for i, p in enumerate(la):
