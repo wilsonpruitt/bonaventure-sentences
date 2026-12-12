@@ -7799,7 +7799,11 @@ KNOWN_TOTALS_VOL8 = {
     566: 10, # legm-t1-2 (section 1 Lessons 4-7 and the head of Lesson 8); blocks L nn.1-6 / R nn.7-10, no runover. Gutter 1134 body / footers.
     567: 11, # legm-t1-2 (tail of Lesson 8, Lesson 9, the section 2 title n.3, section 2 Lessons 1-3); blocks L nn.1-6 / R nn.7-11, n.9 wraps inside its block, no runover. Gutter 975-979 body / 984 footers.
     568: 10, # legm-t1-2 (section 2 Lesson 3 end-Lesson 7 to 'adeo vigorem'); blocks L nn.1-4 / R nn.5-10, no runover. Gutter 1161 body / 1158 footers.
-    569: 12, # SHARED. legm-t1-2 nn.1-5 (section 2 Lesson 7 end, Lessons 8-9: obtinuit ... conversorum; n.5 four lines) / legm-t3-4 nn.6-12 (right block: n.6 Ibid. c. 5. n. 1. 2. -- Cod. A praemittit Tertia die ... n.12 Cod. M subiiceret; n.11 wraps to a second line shared with n.12; PENDING); blocks L nn.1-5 / R nn.6-12. Gutter 976-977 body / 976 footers.
+    569: 12, # SHARED. legm-t1-2 nn.1-5 (section 2 Lesson 7 end, Lessons 8-9: obtinuit ... conversorum; n.5 four lines) / legm-t3-4 nn.6-12 (section 3 title, Lessons 1-2: n.6 Ibid. c. 5. n. 1. 2. -- Cod. A praemittit Tertia die ... n.12 Cod. M subiiceret; n.11 wraps to a second line shared with n.12); blocks L nn.1-5 / R nn.6-12. Gutter 976-977 body / 976 footers.
+    570: 10, # legm-t3-4 (section 3 Lesson 2 end-Lesson 6 to 'ac si idem vir sanctus ut'); blocks L nn.1-4 / R nn.5-10, n.4 three lines, no runover. n.7 Ibid. c. 9. n. 1. et c. 8. n. 6.
+    571: 12, # legm-t3-4 (section 3 Lesson 6 end-Lesson 9, section 4 title unanchored, Lessons 1-2 to 'nitebantur ipsum'); blocks L nn.1-5 / R nn.6-12, nn.8-9 share a line, no runover. Gutter 970.
+    572: 12, # legm-t3-4 (section 4 Lesson 2 end-Lesson 6); blocks L nn.1-6 / R nn.7-12, nn.8-9 share a line, no runover. Gutter 1151. Footers read once (rulings 693/694).
+    573: 10, # SHARED. legm-t3-4 nn.1-8 (section 4 Lessons 7-9 to 'introiret.'; L nn.1-5 / R nn.6-8) / legm-t5-6 nn.9-10 (section 5 title, Lesson 1: n.9 on Lectio prima, n.10 on Christus; PENDING). Gutter 965. Footers read once (rulings 693/694).
 }
 
 KNOWN_TOTALS_BY_VOL = {

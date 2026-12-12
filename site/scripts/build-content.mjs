@@ -2546,6 +2546,7 @@ const WORKS = {
     countLabel: "a life in seven sections of nine lessons",
     divisions: {
       1: "Sections 1 and 2",
+      2: "Sections 3 and 4",
     },
   },
 };

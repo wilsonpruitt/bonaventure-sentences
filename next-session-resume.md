@@ -1,6 +1,12 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV CHUNK 1 (`bon-legm-t1-2`) BUILT; NEXT = `bon-legm-t3-4` (§§ 3–4, pp. 569–573)
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV CHUNK 2 (`bon-legm-t3-4`) BUILT; NEXT = CHUNK 3 `bon-legm-t5-6` (§§ 5–6, pp. 573–577)
+>
+> **Built:** `vol8/bon-legm-t3-4.md` (§§ 3–4, 18 lessons, pp. 569–573, 49 notes = 7+10+12+12+8, 46 worn forms restored as printed, 75 reuse rows), registered (`KNOWN_TOTALS_VOL8` 569–573, runover ledger `-`, citations + 1 slip for *ibidem* in S4 L9, `build-content.mjs` division 2 "Sections 3 and 4"), draft dir removed. Suite clean (live flag only the old p. 419 one in `bon-exreg-c5-6`; reuse 0 flags; build and tsc pass). Not pushed or deployed. `VOL8_WORKS` and `index/authorities.tsv` untouched (gate's).
+> **Owed at the gate (693/694):** second footer read of p. 572 (nn. 1-12) and p. 573 (nn. 1-8); worn-form lists (46 here, 32 in chunk 1); `derolionis` (p. 571 n. 5); p. 572 L6 `ille` antecedent; p. 570 n. 7 `n. 6.` fix already made.
+> **Hand-offs to chunk 3 (`bon-legm-t5-6`, pp. 573-577):** opens at the **§5 title** in the right column of p. 573 directly after `introiret.` (section 5 title unanchored; check). p. 573 prints 10 notes: **nn. 9-10 are chunk 3's** (n. 9 on `Lectio prima`, n. 10 on `Christus`; PENDING in `KNOWN_TOTALS_VOL8` 573: 10), and the margin note `Ignis violentiam non sensit.` is chunk 3's. Gutter p. 573 965 (L 95-938 / R 993-1838). Footers at 4x once per ruling 694; join pages inline at mid-sentence breaks; `check-legm-reuse.py` runs on assembled files.
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-12) — OPUSC. XXIV CHUNK 1 (`bon-legm-t1-2`) BUILT; NEXT = `bon-legm-t3-4` (§§ 3–4, pp. 569–573)
 >
 > **Built:** `vol8/bon-legm-t1-2.md` (§§ 1–2, 18 lessons, pp. 565–569, 43 notes, 32 worn forms restored, 82 reuse rows), second visual pass done (6 body fixes), registered (book 45 `legenda-minor`, title "Sections 1–2", `works.tsv`, `KNOWN_TOTALS_VOL8` 565–569, ledger `-`, citations + 1 slip), draft dir removed, suite clean. Nothing pushed or deployed.
 > **Hand-offs to chunk 2:** §3 opens on p. 569 with the title `De praerogativa virtutum.` after `conversorum.` at the top of the right column (y ≈ 700+), then `Lectio prima` (anchor n. 6). p. 569 prints 12 notes; nn. 6–12 are chunk 2's (PENDING in `KNOWN_TOTALS_VOL8`; n. 11 wraps onto n. 12's line; n. 6 `Ibid. c. 5. n. 1. 2.` + `Cod. A praemittit Tertia die`). Gutters p. 569 body 976–977 / footers 976; for pp. 570–573 measure with `tools/gutter-profile.py`. `ed.` = Bonelli. Reuse checker pointer check runs on assembled files; `tools/legm_reuse_lib.py` now folds `Iloc/Ilic` and the two p. 568 `o`-for-n forms.
