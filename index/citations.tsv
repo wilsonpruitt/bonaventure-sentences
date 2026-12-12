@@ -52606,6 +52606,29 @@ bon-leg-prol-c1	8	apparatus:p507-3	p507-3	scripture	apparatus-explicit	Rom. 8, 2
 bon-leg-prol-c1	8	apparatus:p507-4	p507-4	scripture	apparatus-explicit	Cant. 5, 6	Cant 5:6	A	verse			
 bon-leg-prol-c1	8	apparatus:p507-5	p507-5	scripture	apparatus-explicit	Matth. 16, 24	Matth 16:24	A	verse			
 bon-leg-prol-c1	8	apparatus:p507-6	p507-6	scripture	apparatus-explicit	Isai. 53, 3	Isai 53:3	A	verse			
+bon-legm-t1-2	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-legm-t1-2	8	apparatus:p565-1	p565-1	crossref	page	supra pag. 504	bon-leg-prol-c1		chunk			
+bon-legm-t1-2	8	apparatus:p565-1	p565-1	crossref	page	pag. 505	bon-leg-prol-c1		chunk			
+bon-legm-t1-2	8	apparatus:p565-3	p565-3	scripture	apparatus-explicit	Tit. 2, 11	Tit 2:11	A	verse			
+bon-legm-t1-2	8	apparatus:p565-3	p565-3	scripture	apparatus-explicit	II. Cor. 1, 3	2Cor 1:3	A	verse			
+bon-legm-t1-2	8	apparatus:p565-3	p565-3	scripture	apparatus-explicit	Iac. 1, 17	Iac 1:17	A	verse			
+bon-legm-t1-2	8	apparatus:p565-5	p565-5	scripture	apparatus-explicit	Eccli. 31, 8	Eccli 31:8	A	verse			
+bon-legm-t1-2	8	apparatus:p566-2	p566-2	scripture	apparatus-explicit	Matth. 16, 24	Matth 16:24	A	verse			
+bon-legm-t1-2	8	apparatus:p566-3	p566-3	scripture	apparatus-explicit	Cant. 8, 7	Cant 8:7	A	verse			
+bon-legm-t1-2	8	apparatus:p566-3	p566-3	scripture	apparatus-explicit	Matth. 13, 44-46	Matth 13:44-46	A	verse			
+bon-legm-t1-2	8	apparatus:p566-7	p566-7	scripture	apparatus-explicit	Luc. 24, 49	Luc 24:49	A	verse			
+bon-legm-t1-2	8	apparatus:p566-10	p566-10	scripture	apparatus-explicit	Act. 5, 41	Act 5:41	A	verse			
+bon-legm-t1-2	8	apparatus:p567-1	p567-1	scripture	apparatus-explicit	Thren. 3, 30	Thren 3:30	A	verse			
+bon-legm-t1-2	8	apparatus:p567-1	p567-1	scripture	apparatus-explicit	Rom. 8, 2	Rom 8:2	A	verse			
+bon-legm-t1-2	8	apparatus:p567-5	p567-5	scripture	apparatus-explicit	Matth. 10, 9	Matth 10:9	A	verse			
+bon-legm-t1-2	8	apparatus:p567-9	p567-9	crossref	lucam	Comment. in Luc. c. 17. n. 3	bon-luc-c17-v1-4		chunk			
+bon-legm-t1-2	8	apparatus:p567-11	p567-11	scripture	apparatus-explicit	Matth. 5, 26	Matth 5:26	A	verse			
+bon-legm-t1-2	8	apparatus:p568-5	p568-5	scripture	apparatus-explicit	Cor. 2, 13	1Cor 2:13	A	verse			
+bon-legm-t1-2	8	apparatus:p568-5	p568-5	scripture	apparatus-explicit	Marc. 16, 20	Marc 16:20	A	verse			
+bon-legm-t1-2	8	apparatus:p568-8	p568-8	scripture	apparatus-explicit	Luc. 1, 17	Luc 1:17	A	verse			
+bon-legm-t1-2	8	apparatus:p568-8	p568-8	scripture	apparatus-explicit	IV. Reg. 2, 12	4Reg 2:12	A	verse			
+bon-legm-t1-2	8	apparatus:p569-5	p569-5	scripture	apparatus-explicit	Ezech. 9, 4	Ezech 9:4	A	verse			
+bon-legm-t1-2	8	apparatus:p569-5	p569-5	crossref	page	supra pag. 521, nota 6	bon-leg-c6-7		chunk			fn-p521-6
 bon-lv-add	8	apparatus:p86a-1	p86a-1	crossref	anaphor->page	loc. cit.	bon-lv-prol		chunk	cross-chunk	bon-lv-m3: pag. 69	
 bon-lv-m1	8	apparatus:p71-2	p71-2	scripture	apparatus-explicit	Hebr. 1, 2	Hebr 1:2	A	verse			
 bon-lv-m1	8	apparatus:p71-6	p71-6	scripture	apparatus-explicit	Gal. 4, 4	Gal 4:4	A	verse			

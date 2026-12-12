@@ -7795,6 +7795,11 @@ KNOWN_TOTALS_VOL8 = {
     562: 10, # bon-leg-m9-10 § IX ¶ 1 end-¶ 4, § X ¶ 1 to 'non modicum'; nn.1-5 L / nn.6-10 R; no runover. Gutter 1158-1163 body / 1164 footers.
     563: 12, # bon-leg-m9-10 § X ¶ 1 end-¶ 5 to 'ad sua loca'; n.6 RUNS OVER THE GUTTER (left ends '...Brucus pro bru-', right opens 'chus, Gr. βροῦχος'). Gutter 963-964 body / 965 footers.
     564: 9,  # bon-leg-m9-10 § X ¶ 5 end-¶ 9, Explicit; n.1 RUNS OVER THE GUTTER (left ends '...saecularium admira-', right opens 'tione, qui tunc aderant'). Gutter 1158-1164 body / 1168 footers.
+    565: 7,  # legm-t1-2 (Opusc. XXIV, the Legenda minor; display leaf: INCIPIT anchor n.1, section 1 Lessons 1-3); blocks L nn.1-2 / R nn.3-7, no runover; anchors nn.1-5 left (n.1 INCIPIT, n.2 Lectio prima), n.6 left, n.7 right. Gutter 986 body / 957-1074 footers (rule 983-986).
+    566: 10, # legm-t1-2 (section 1 Lessons 4-7 and the head of Lesson 8); blocks L nn.1-6 / R nn.7-10, no runover. Gutter 1134 body / footers.
+    567: 11, # legm-t1-2 (tail of Lesson 8, Lesson 9, the section 2 title n.3, section 2 Lessons 1-3); blocks L nn.1-6 / R nn.7-11, n.9 wraps inside its block, no runover. Gutter 975-979 body / 984 footers.
+    568: 10, # legm-t1-2 (section 2 Lesson 3 end-Lesson 7 to 'adeo vigorem'); blocks L nn.1-4 / R nn.5-10, no runover. Gutter 1161 body / 1158 footers.
+    569: 12, # SHARED. legm-t1-2 nn.1-5 (section 2 Lesson 7 end, Lessons 8-9: obtinuit ... conversorum; n.5 four lines) / legm-t3-4 nn.6-12 (right block: n.6 Ibid. c. 5. n. 1. 2. -- Cod. A praemittit Tertia die ... n.12 Cod. M subiiceret; n.11 wraps to a second line shared with n.12; PENDING); blocks L nn.1-5 / R nn.6-12. Gutter 976-977 body / 976 footers.
 }
 
 KNOWN_TOTALS_BY_VOL = {

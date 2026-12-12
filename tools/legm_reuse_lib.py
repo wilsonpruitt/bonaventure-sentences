@@ -8,6 +8,8 @@ def norm_words(s):
     s = s.lower().replace("æ", "ae").replace("œ", "oe")
     s = re.sub(r"[^a-z\s]", " ", s.replace("j", "i").replace("v", "u"))
     # worn-type tolerance: a restored printed non-word (nt, enm, cnm, fnit ...) must still match the sound XXIII word, so n is folded to u on both sides
+    # H printed without its crossbar (Iloc, Ilic) and the two n-printed-as-o forms of p. 568 (chunk 1)
+    s = re.sub(r"\bil(?=[io]c\b)", "h", s).replace("annuntiaos", "annuntians").replace("digoatione", "dignatione")
     return s.replace("n", "u").split()
 
 def norm_en(s):

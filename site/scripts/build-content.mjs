@@ -340,6 +340,7 @@ const WORK_FACTS = {
   "viginti-quinque-memorialia": { titleEn: "Epistle Containing Twenty-Five Memorials", genre: "Letter", unit: ["memorial", "memorials"] }, // Vol VIII rulings 618-627 (two chunks, bon-memor-prol and bon-memor-spec; Prologus + 25 memorials; the cite unit is the memorial number)
   "imitatione-christi": { titleEn: "Epistle on the Imitation of Christ", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII rulings 639-648 (one chunk, bon-imit; sixteen numbered paragraphs + three unnumbered paragraphs and a closing paragraph; the cite unit is the paragraph number; attribution minus-certum, ruling 643)
   "legenda-maior": { titleEn: "The Major Life of Saint Francis", genre: "Life", unit: ["chapter", "chapters"] }, // Vol VIII rulings 659-669 (eleven chunks, bon-leg-*; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter; the Miracula by section; "Major Life", never "Legend", ruling 661)
+  "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2529,6 +2530,24 @@ const WORKS = {
       11: "Miracles, Sections IX–X",
     },
   },
+  // Opusc. XXIV, pp. 565-579 (rulings 680-693). FOUR chunks, prefix `bon-legm-`
+  // (NOT a prefix match of `bon-leg-`), `work: legenda-minor`, `type: capitulum`,
+  // division = the chunk's ordinal (1-4); a chunk carries `sections: "1-2"` etc. (the
+  // sections are unnumbered in print; the pair stands where XXIII has `chapters:`).
+  // Division 1 = sections 1-2 (`bon-legm-t1-2`, pp. 565-569). Fourteenth work of
+  // Classis II; the Minor Life of Saint Francis, excerpted from the Major (XXIII).
+  "legenda-minor": {
+    book: 45,
+    tome: 8,
+    title: "Legenda minor S. Francisci",
+    initial: "A",
+    classis: VOL8_CLASSIS_II,
+    divisionLabel: "Parts",
+    countLabel: "a life in seven sections of nine lessons",
+    divisions: {
+      1: "Sections 1 and 2",
+    },
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -2795,6 +2814,16 @@ function buildWorkChunkTitle(meta) {
         ? `Cap. ${meta.chapters[0]}`
         : `Capp. ${meta.chapters[0]}–${meta.chapters[1]}`;
     return `Cap. ${meta.division}`;
+  }
+  // Legenda minor (Vol VIII Opusc. XXIV, rulings 680-693): the seven titled sections are
+  // unnumbered in print; a chunk carries `sections: "1-2"` (a range of section ordinals):
+  // "Sections 1–2", or "Section 7" for a single section.
+  if (meta.workSlug === "legenda-minor") {
+    if (meta.sectionsLabel) {
+      const sm = String(meta.sectionsLabel).split(/\s*-\s*/);
+      return sm.length > 1 && sm[0] !== sm[1] ? `Sections ${sm[0]}–${sm[1]}` : `Section ${sm[0]}`;
+    }
+    return `Section ${meta.division}`;
   }
   // Regula novitiorum (Vol VIII Opusc. XX, rulings 597-605): division is the first
   // chapter; a chunk of whole chapters carries `chapters: "1-2"` ("Cap. 1-2").
