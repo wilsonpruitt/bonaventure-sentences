@@ -1,0 +1,25 @@
+<!-- page 571 -->
+
+as one simple and upright, were already restored to the state of innocence.
+
+#### Seventh Lesson.[^p571-1]
+
+The sweetness of compassion also had flowed from the fountain of mercy into the servant of the Lord in such fullness and abundance that, for relieving the miseries of wretched persons, he seemed to bear maternal bowels, since he had also an inborn clemency, which the compassion of Christ, poured in from above, doubled. And so his soul melted toward the infirm and the poor, and to those to whom he could not offer a hand he offered his affection; for whatever want, whatever lack he saw in anyone, he would refer it back[^p571-2] to Christ with the sweetness of a pious heart. And since he beheld in all the poor the image of Christ, if any necessaries of life had even been conferred on him, he not only gave them liberally to those who met him, but even, as though they were theirs, declared that they ought to be given back. He spared absolutely nothing, neither cloaks nor tunics nor books nor even altar hangings, but, as far as he could, bestowed all these on the needy, desiring, that he might fulfill the office of perfect compassion, even *to spend himself over and above*[^p571-3].
+
+#### Eighth Lesson.[^p571-4]
+
+The zeal of fraternal salvation, proceeding from the furnace of charity, so pierced the inmost parts of Francis, like a sharp and flaming sword, that this man seemed wholly a zealot, kindled with the ardor of emulation and wounded with the grief of compassion. For when he saw souls redeemed by the precious blood of Christ Jesus defiled by some stain of sin, pierced with a wondrous sting of sorrow, he bewailed them with such tenderness of compassion[^p571-5] that he daily brought them forth in Christ, like a mother. Hence in prayer he had wrestling, in preaching running to and fro, in giving examples excess, since he did not reckon himself a friend of Christ unless he cherished the souls which Christ redeemed. Wherefore, although his innocent flesh, which now willingly submitted itself to the spirit, needed no scourge for offences, yet for the sake of example he renewed for it pains and burdens, *keeping* for the sake of others *hard ways*[^p571-6], that he might perfectly follow the footsteps of him who for the salvation of others *delivered up his soul unto death*.
+
+#### Ninth Lesson.[^p571-7]
+
+Moreover, the fervor of perfect charity, by which the friend of the Bridegroom was borne toward God, one may chiefly perceive from this, that through the flame of martyrdom he most earnestly desired to offer himself to the Lord as *a living sacrifice*[^p571-8]. For having set out three times on this account toward the parts of the unbelievers, but twice forbidden by divine disposition, at length the third time, after many reproaches, chains, scourgings and labors without number, led, the Lord guiding him, into the presence of the Sultan of Babylon, in so effective a *showing of the spirit and of power*[^p571-9] he preached Jesus that the Sultan himself marveled and, turned by the divine will toward gentleness, gave him a kindly hearing. Perceiving, indeed, in him the fervor of spirit, the constancy of mind, the contempt of present life and the efficacy of his divine discourse, he conceived so great a devotion toward him that he held him worthy of great honor, offered precious gifts, and urgently invited him to a lengthened stay with him. But the true despiser of the world and of himself, spurning all that was offered as mire, and seeing that he could not attain his purpose, after he had done without feigning what he could to obtain it, returned to the parts of the faithful, forewarned by a revelation. And so it came about that the friend of Christ sought death for him with all his strength and yet found it by no means, so that he might both not lack the merit of the desired martyrdom and be kept for the future, to be distinguished by a singular privilege.
+
+### On the study of prayer and the spirit of prophecy.
+
+#### First Lesson.[^p571-10]
+
+The servant of Christ, feeling that in the body he was *a pilgrim from the Lord*[^p571-11], since by the love of Christ he had become wholly insensible outwardly to earthly desires, lest he be without the consolation of the Beloved, praying without ceasing, strove to keep his spirit present to God. For walking and sitting, within and without, laboring and at leisure, he was so intent upon prayer with the force of his mind that it seemed to him he had dedicated to it not only whatever there was in him of heart and body, but also of work and time. He was many times suspended in such an excess of devotion that, rapt above himself and perceiving something beyond human sense, he utterly knew not what was being done around him outwardly.
+
+#### Second Lesson.[^p571-12]
+
+But that he might the more quietly receive the infusions of spiritual consolations, he used to go by night to solitudes and abandoned churches to pray; although there too he experienced horrible battles of demons, who, wrestling with him as it were hand to hand, strove

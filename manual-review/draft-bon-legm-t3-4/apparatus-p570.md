@@ -23,9 +23,9 @@
 
      **En.** Cod. A *huius impretiabilis* (of this priceless).
 
-[^p570-7]: **La.** Ibid. c. 9. n. 1. et c. 8.
+[^p570-7]: **La.** Ibid. c. 9. n. 1. et c. 8. n. 6.
 
-     **En.** Ibid. c. 9, n. 1, and c. 8.
+     **En.** Ibid. c. 9, n. 1, and c. 8, n. 6.
 
 [^p570-8]: **La.** Cod. A *Excrevit praeterea*.
 
