@@ -53872,6 +53872,22 @@ bon-sand	8	apparatus:p390-6	p390-6	scripture	apparatus-explicit	Act. 1, 1	Act 1:
 bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
 bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	I. Cor. 4, 16	1Cor 4:16	A	verse			
 bon-sand	8	apparatus:p390-9	p390-9	scripture	apparatus-explicit	I. Ioan. 2, 27	1Ioan 2:27	A	verse			
+bon-scon-prooem	8	latin_body	p623-2	scripture	body-ordinal	Matthaei septimo	Matth 7:17	B	verse			
+bon-scon-prooem	8	latin_body		scripture	anaphor->body-ordinal	ibid	Matth 7:17	B	verse	yes	Matthaei septimo	
+bon-scon-prooem	8	latin_body	p624-3	scripture	body-ordinal	Lucae decimo tertio	Luc 13:8	B	verse			
+bon-scon-prooem	8	apparatus:p623-1	p623-1	scripture	anaphor->body-ordinal	loc. cit.	Luc 13:8	B	verse	yes	Lucae decimo tertio	
+bon-scon-prooem	8	apparatus:p623-2	p623-2	scripture	anaphor->body-ordinal	ibid.	Luc 13:8	B	verse	yes	Lucae decimo tertio	
+bon-scon-prooem	8	apparatus:p623-3	p623-3	scripture	apparatus-explicit	Psalm. 1, 3	Ps 1:3	A	verse			
+bon-scon-prooem	8	apparatus:p623-6	p623-6	scripture	apparatus-explicit	Tim. 6, 10	1Tim 6:10	A	verse			
+bon-scon-prooem	8	apparatus:p623-9	p623-9	authority	authority:Bonav.	II. Sent. d. 41. a. 2			excluded			
+bon-scon-prooem	8	apparatus:p624-2	p624-2	authority	authority:Bonav.	II. Sent. d. 40. a. 1.			excluded			
+bon-scon-prooem	8	apparatus:p624-2	p624-2	authority	authority:Bonav.	d. 38.			excluded			
+bon-scon-prooem	8	apparatus:p624-4	p624-4	crossref	page	tom. IV. pag. 400, nota 1	bon-sent-IV-d16-p1-dubia		chunk			
+bon-scon-prooem	8	apparatus:p624-6	p624-6	scripture	apparatus-explicit	Rom. 11, 16	Rom 11:16	A	verse			
+bon-scon-prooem	8	apparatus:p624-6	p624-6	crossref	page	supra pag. 23, nota 4	bon-trip-add3		chunk			fn-p23-4
+bon-scon-prooem	8	apparatus:p624-9	p624-9	scripture	apparatus-explicit	Gen. 3, 6	Gen 3:6	A	verse			
+bon-scon-prooem	8	apparatus:p624-11	p624-11	scripture	apparatus-explicit	I. Tim. 6, 10	1Tim 6:10	A	verse			
+bon-scon-prooem	8	apparatus:p625-1	p625-1	scripture	apparatus-explicit	I. Ioan. 2, 16	1Ioan 2:16	A	verse			
 bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Philippenses tertio	Phil 3	C	chapter			
 bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Corinthios decimo	2Cor 10	C	chapter			
 bon-sermo-n1-22	8	latin_body		scripture	body-ordinal	ad Timotheum primo	1Tim 1	C	chapter			

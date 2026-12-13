@@ -1,3 +1,5 @@
+**TOP (2026-12-13, App. II *Speculum conscientiae*, chunk 1 of 6 BUILT):** `vol8/bon-scon-prooem.md` (Prooemium, pp. 623-624 + head of 625, 22 notes: 10/11/1, zero `[?]`), registered (book 47). **NEXT = the Cap. I chunk, pp. 625-631**, which opens at the `Capitulum I. / De superbia.` heading on p. 625 and INHERITS p. 625 nn. 2-10 (n. 1 is the Prooemium's). Pass 2 on pp. 623-625 was tesseract + plate adjudication, not a second visual read (disclosed in the chunk Notes); gate to re-read footers. Draft files: `manual-review/draft-bon-scon/` (STATE.md). Work not pushed.
+
 **TOP (2026-12-13, App. III *Summa de gradibus virtutum*):** BUILT (3 chunks, 90 notes) and the WORK-CLOSE GATE RUN (`manual-review/vol8-appendix-iii-workclose-gate.md`; docket 769-777). Footer read 90/90: D1 `lucos` (p. 647 n. 2), N1 a Notes wording fix in chunk 2; registry rows written. NEXT = coordinator applies 769-776 (then plate deletion, keep list in 776), push 777 held; then App. II and I.
 
 # Bonaventure Sentences — Next Session Resume

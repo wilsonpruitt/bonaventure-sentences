@@ -7810,6 +7810,9 @@ KNOWN_TOTALS_VOL8 = {
     577: 13, # SHARED. legm-t5-6 nn.1-7 (section 6 Lesson 7 end, Lessons 8-9 to 'firmaverunt.'; L nn.1-6 / R n.7 = anchor 'Lectio nona') / legm-t7 nn.8-13 (section 7 title unanchored, Lesson 1 n.8 on the heading, n.9 'ascendens', n.10 'corpusque', Lesson 2 n.11 on the heading, nn.12-13; right column; the nn.8-13 are the right-hand block, one line each, no runover). Gutter about 960. Footers read once (rulings 693/694).
     578: 11, # legm-t7 (section 7 Lessons 3-7 to 'leprosos'); blocks L nn.1-5 / R nn.6-11 (n.3 four lines; n.5 Gen. 48, 10 runs over the GUTTER, its last words `senectute. Ibid. v. 14 ... crucis.` are the first two lines of the right block, no page-crossing); leaf shifted right (L about 255-1140 / R about 1150-2040, right marginalia clipped). Footers read once (rulings 693/694).
     579: 7, # legm-t7 (section 7 Lesson 7 end, Lessons 8-9, Amen, the EXPLICIT; the work ends here); blocks L nn.1-5 / R nn.6-7 (n.6 two lines, n.7 three lines), no runover. Footers read once (rulings 693/694).
+    623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
+    624: 11, # bon-scon-prooem (Prooemium paras 3-7).
+    625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1 (Cap. I on). Total counted 10 on the plate.
     646: 10, # bon-sgv-prol-c1-8 (App. Opusc. III opens; Prologus heading anchor n.1, Cap. I). Plate-counted at the build (2026-12-13).
     647: 17, # bon-sgv-prol-c1-8 (Cap. I end, Cap. II-IV begun). Plate-counted at the build (2026-12-13).
     648: 14, # bon-sgv-prol-c1-8 (Cap. IV end-VIII). Plate-counted at the build (2026-12-13).
