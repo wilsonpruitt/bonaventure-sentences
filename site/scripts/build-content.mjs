@@ -344,6 +344,7 @@ const WORK_FACTS = {
   "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
   "compendium-virtute-humilitatis": { titleEn: "Compendium on the Virtue of Humility", genre: "Compendium", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. V, one chunk, bon-cvh; Divisio + three chapters (paragraph numbers restart per chapter); dubium
   "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
+  "rhythmica": { titleEn: "Rhythmica", genre: "Hymn", unit: ["strophe", "strophes"] }, // Vol VIII Appendix Opusc. VII, piece I, bon-rhy-laudismus; 39 strophes (Laudismus de sancta cruce), pp. 667-669; later pieces are further divisions
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2611,6 +2612,20 @@ const WORKS = {
     appendix: true,
     divisions: {
       1: "Epistola ad quendam novitium insolentem et instabilem",
+    },
+  },
+  // TOME VIII APPENDIX, Opusculum VII, Rhythmica, pp. 667-678 (five pieces). Piece I,
+  // the Laudismus de sancta cruce (pp. 667-669), is `bon-rhy-laudismus`, division 1.
+  "rhythmica": {
+    book: 52,
+    tome: 8,
+    title: "Rhythmica",
+    initial: "R",
+    divisionLabel: "Opusculum",
+    attribution: "dubium",
+    appendix: true,
+    divisions: {
+      1: "Laudismus de sancta cruce",
     },
   },
 };

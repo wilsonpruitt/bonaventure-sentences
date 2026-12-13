@@ -7822,6 +7822,9 @@ KNOWN_TOTALS_VOL8 = {
     664: 14, # bon-enov (paragraphs 4 end-11 begun; n.8 runs over the gutter). Plate-counted at the build (2026-12-13).
     665: 13, # bon-enov (paragraph 11 end-16 begun). Plate-counted at the build (2026-12-13).
     666: 8, # bon-enov (paragraph 16 end-18, closing paragraph, the Explicit; the work ends mid-leaf). Plate-counted at the build (2026-12-13).
+    667: 6, # bon-rhy-laudismus (App. Opusc. VII opens; display heading anchors n.1-2, strophes 1-9). Plate-counted at the build (2026-12-13).
+    668: 10, # bon-rhy-laudismus (strophes 10-28, full leaf). Plate-counted at the build (2026-12-13).
+    669: 2, # bon-rhy-laudismus (strophes 29-39 and the Explicit; the page's nn. 3-7 belong to Philomena, the next chunk, and are not counted here). Plate-counted at the build (2026-12-13).
 }
 
 KNOWN_TOTALS_BY_VOL = {

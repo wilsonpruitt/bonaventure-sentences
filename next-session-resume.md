@@ -1,8 +1,9 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE I (`bon-rhy-laudismus`) STOPPED AT THE TOKEN CEILING; NEXT = RESUME FROM `manual-review/draft-bon-rhy-laudismus/STATE.md`
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE I (`bon-rhy-laudismus`, pp. 667-669) BUILT; NEXT = ITS GATE, THEN PIECE II (*PHILOMENA*)
 >
-> **Done:** p. 667 body pass 1 only (strophes 1-9, worn forms found, p-668 plate extracted). Nothing assembled or registered; no chunk, no suite run. **Cost finding:** this face separates n/u/m only at 6-8x, so the worn net is ~3x App. VI's per page; remaining piece I ~0.5-0.6M. Nothing pushed.
+> **Done:** `vol8/bon-rhy-laudismus.md` complete (39 strophes, Explicit, 18 apparatus entries 6/10/2, 14 worn forms restored as printed, borderlines per ruling 755 per site, pass 2 done, `[?]` 0). Registered (works.tsv row is generated, prefix `bon-rhy`; WORKS + WORK_FACTS `rhythmica` book 52; KNOWN_TOTALS_VOL8 667:6 668:10 669:2; ledger `-`). Suite: apparatus, census (124/124), validate-chunk, polish-style, build-content, tsc all clean; check-live-flags shows only older flags in other files. Draft dir removed. Not pushed. **Gate owed:** second 4x footer read, p. 669 body/Explicit recheck, the editors' verdict phrase *remanet igitur Bonaventura* is in Prolegomena § 7 Num. 1 (not in p. 667 n. 1; both are in the chunk's Notes).
+> **HAND-OFF to Philomena chunk:** p. 669 footer nn. 3-7 are Philomena's (n. 3 on the heading, runs over the gutter; nn. 4-7 anchored demulces / amicum / pia / elegi); read them at 4x there. Philomena begins mid-leaf p. 669 (~0.55), marginale `Poeta ad avem.`; add division 2 to `rhythmica` in WORKS and `bon-rhy-philomena` to the apparatus totals (669 total becomes 7).
 
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 743-751 UNDER RULING 732
 >
