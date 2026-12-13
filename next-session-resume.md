@@ -1,5 +1,9 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`, pp. 663–666) STARTED, HANDED OFF AT p. 663
+>
+> **Done:** `manual-review/draft-bon-enov/` (STATE.md is the score): p. 663 Latin (both body passes), worn-form net, footers at 4x (11 notes), marginalia. **Not done:** pp. 664–666, all English, assembly, registry, suite. Plates p-664/p-665 extracted. Nothing pushed. Needs ~0.5M more.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. V (`bon-cvh`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 733-741 UNDER RULING 732
 >
 > **Done (read-only except gate-only rows):** `manual-review/vol8-appendix-v-workclose-gate.md`. **Second footer read COMPLETE: 59 of 59 notes, 0 discrepancies** (the three corrected digits stand). p. 660 body pass 2: no wrong sound word, but 2 worn non-words the builder missed (`uuo` for *uno*, `laetitiau`); spot-check 23 restorations all confirmed; p. 661 `scde` to restore, `Icsu` keep. English: missing "of" in II.10 ("gate [of] wisdom"), *vilificatio* "lowering" breaks the corpus "make vile" family, two small edits. PASS 1 clean. CROSSREF_SLIPS label fixed in `tools/build-citations.py` (NOT-a-printed-slip class), `VOL8_WORKS` row + authorities +18 applied.

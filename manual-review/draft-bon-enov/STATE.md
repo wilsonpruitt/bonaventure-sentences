@@ -1,0 +1,9 @@
+# STATE: bon-enov (Vol VIII App. VI, pp. 663-666), HAND-OFF, 2026-12-13
+Session stopped at budget. DONE: p. 663 only (Latin pass 1 + 2 body, worn-form net, footers 4x, marginalia, no English). NOT DONE: pp. 664, 665, 666 entirely (plates p-664, p-665 extracted at 300 dpi into raw/vision/vol8; p-666 exists), English for all pages, chunk assembly, registry, suite, commit of vol8/bon-enov.md.
+Files here: latin-p663.md (anchors [^p663-N]; ends mid-sentence "Oculos habent et non" -> continues p. 664), apparatus-p663.md (La. only), notes-p663.md (worn list, margins, geometry).
+Latin to restore in latin-p663.md (not yet applied): cnrat, Icsu, cius, Dcum, decorcm, autcm, habcnt ct, deposuissc, supcrbia, tcpore, Supcrbus (see notes-p663.md); verify cst/cranti at 5x first.
+Plan from here: p. 664 starts "videbunt, aures habent..." ¶4 end, ¶¶5-11 begin (footer nn.1-14 per djvu); p. 665 ¶11 end-¶16; p. 666 ¶16 end-¶18 + `EXPLICIT EPISTOLA AD QUENDAM NOVITIUM INSOLENTEM ET INSTABILEM.` (djvu L120921; anchor to check) + footnotes; p. 667 = App. VII. djvu prediction: /private scratchpad ocr.txt (L120340-120940 of raw/doctorisseraphic08bona_djvu.txt).
+Tools (scratchpad, may be gone): strips.py (page x0 x1 y0 y1 n scale tag), foot.py (4x half-column footer cuts), sheet.py (5x contact sheets from tesseract word boxes), net2.py (tesseract tokens not in vocab.pkl). Gutter p. 664-665 not yet measured; leaves shift (p. 663 left-shifted, p. 666 bbox starts x=130).
+Method notes: this scan prints many o as a bar-o (theta) and italic e without bar; footers: flag-1 reads as 4, worn 3/5/6/8.
+Budget: p. 663 alone cost roughly 0.15M; the whole work at full standard A is likely 0.6-0.7M, i.e. one more session of ~0.5M.
+Registry (to do at assembly, as App. V commit 0edf60dc): WORKS book 51 `dubium` appendix, title branch, WORK_FACTS row (Letter, paragraph), KNOWN_TOTALS_VOL8 663-666, runover ledger, works.tsv; run build-citations + build-index-json; suite.
