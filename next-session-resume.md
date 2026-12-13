@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE II (*PHILOMENA*) CHUNK `-a` BUILT (pp. 669-671, strophes 1-47); NEXT = CHUNK `-b` (pp. 672-674), THEN THE GATE
+>
+> **Done:** `vol8/bon-rhy-philomena-a.md` (47 strophes, 42 notes 5/18/19, heading anchored n. 3 with the editors' verdict translated in Notes, 19 worn non-words restored as printed, borderlines listed, marginalia in Notes, `[?]` 0). Cut on the p. 671/672 page+strophe boundary. Registered (KNOWN_TOTALS_VOL8 669:7 670:18 671:19, WORKS division 2, ledger two gutter runovers). Suite clean. Not pushed.
+> **Debts:** no true second visual body pass (tesseract differential + 6-7x on flagged words only); footers read once. **NEXT:** `-b` per `manual-review/draft-bon-rhy-philomena/STATE.md` (tools and layout lessons there).
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE I (`bon-rhy-laudismus`, pp. 667-669) BUILT; NEXT = ITS GATE, THEN PIECE II (*PHILOMENA*)
 >
 > **Done:** `vol8/bon-rhy-laudismus.md` complete (39 strophes, Explicit, 18 apparatus entries 6/10/2, 14 worn forms restored as printed, borderlines per ruling 755 per site, pass 2 done, `[?]` 0). Registered (works.tsv row is generated, prefix `bon-rhy`; WORKS + WORK_FACTS `rhythmica` book 52; KNOWN_TOTALS_VOL8 667:6 668:10 669:2; ledger `-`). Suite: apparatus, census (124/124), validate-chunk, polish-style, build-content, tsc all clean; check-live-flags shows only older flags in other files. Draft dir removed. Not pushed. **Gate owed:** second 4x footer read, p. 669 body/Explicit recheck, the editors' verdict phrase *remanet igitur Bonaventura* is in Prolegomena § 7 Num. 1 (not in p. 667 n. 1; both are in the chunk's Notes).

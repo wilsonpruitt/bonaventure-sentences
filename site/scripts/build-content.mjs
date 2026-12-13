@@ -2626,6 +2626,7 @@ const WORKS = {
     appendix: true,
     divisions: {
       1: "Laudismus de sancta cruce",
+      2: "Philomena",
     },
   },
 };
