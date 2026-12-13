@@ -1,3 +1,5 @@
+**TOP (2026-12-13, App. III *Summa de gradibus virtutum*):** chunk 1 `bon-sgv-prol-c1-8` (pp. 646-648, 41 notes) built + registered (book 48), gate pending. Chunks 2 (649-651) and 3 (652-654) not started; plates extracted; state in `manual-review/draft-bon-sgv/STATE.md`.
+
 # Bonaventure Sentences — Next Session Resume
 
 > # ⛔⛔⛔ NEW START HERE (2026-12-13, latest) — APP. VII (*RHYTHMICA*) CLOSED; NEXT = APP. III *SUMMA DE GRADIBUS VIRTUTUM* (pp. 646-654)

@@ -343,6 +343,7 @@ const WORK_FACTS = {
   "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
   "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
   "compendium-virtute-humilitatis": { titleEn: "Compendium on the Virtue of Humility", genre: "Compendium", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. V, one chunk, bon-cvh; Divisio + three chapters (paragraph numbers restart per chapter); dubium
+  "summa-gradibus-virtutum": { titleEn: "Summa of the Degrees of Virtues", genre: "Summa", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum III, pp. 646-654 (chunk 1 of 3)
   "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
   "rhythmica": { titleEn: "Rhythmica", genre: "Hymn", unit: ["strophe", "strophes"] }, // Vol VIII Appendix Opusc. VII, piece I, bon-rhy-laudismus; 39 strophes (Laudismus de sancta cruce), pp. 667-669; later pieces are further divisions
 };
@@ -2553,6 +2554,21 @@ const WORKS = {
       2: "Sections 3 and 4",
       3: "Sections 5 and 6",
       4: "Section 7",
+    },
+  },
+  // TOME VIII APPENDIX, Opusculum III, pp. 646-654 (three chunks, `bon-sgv-*`, book 48),
+  // `attribution: "dubium"`, `appendix: true`. The editors reject it among the doubtful
+  // works (Prolegomena c. III, art. 1, § 3; p. 646 n. 1). Chunk 1 = pp. 646-648.
+  "summa-gradibus-virtutum": {
+    book: 48,
+    tome: 8,
+    title: "Summa de gradibus virtutum",
+    initial: "S",
+    divisionLabel: "Opusculum",
+    attribution: "dubium",
+    appendix: true,
+    divisions: {
+      1: "Summa de gradibus virtutum",
     },
   },
   // TOME VIII APPENDIX, Opusculum IV, pp. 655-657 (Vol VIII Appendix pilot, rulings
