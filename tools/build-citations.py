@@ -1802,7 +1802,9 @@ def apply_crossref_slips(rows, qa):
         was = f"{r['resolution']} `{r['normalized_target']}`"
         r["normalized_target"], r["confidence"], r["resolution"] = "", "", "unresolvable"
         qa[:] = [q for q in qa if not (q[0] == cid and q[1] == sec and q[2] == raw)]
-        notes.append((cid, sec, raw, f"printed slip, kept as printed; was {was}, now `unresolvable` ({why})"))
+        label = ("unresolvable cross-reference, NOT a printed slip" if "NOT a printed slip" in why
+                 else "printed slip, kept as printed")
+        notes.append((cid, sec, raw, f"{label}; was {was}, now `unresolvable` ({why})"))
     return notes
 
 

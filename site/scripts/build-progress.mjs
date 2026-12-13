@@ -236,6 +236,7 @@ const VOL8_WORKS = [
   { slug: "legenda-maior", title: "The Major Life of Saint Francis", first: 504, last: 564, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 659-669; complete: true at the work-close gate (rulings 670-678 applied, 2026-12-11)
   { slug: "legenda-minor", title: "The Minor Life of Saint Francis", first: 565, last: 579, complete: true, classis: CLASSIS_II }, // Vol VIII rulings 680-694; complete: true at the work-close gate (2026-12-12; docket 695-709 open)
   { slug: "collatio-contemptu-saeculi", title: "Collation on Contempt of the World", first: 655, last: 657, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix IV (rulings 708-720, standard A); complete: true at the work-close gate (2026-12-12; docket 722-)
+  { slug: "compendium-virtute-humilitatis", title: "Compendium on the Virtue of Humility", first: 658, last: 662, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix V (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 733-)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

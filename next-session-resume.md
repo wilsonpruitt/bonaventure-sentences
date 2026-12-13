@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. V (`bon-cvh`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 733-741 UNDER RULING 732
+>
+> **Done (read-only except gate-only rows):** `manual-review/vol8-appendix-v-workclose-gate.md`. **Second footer read COMPLETE: 59 of 59 notes, 0 discrepancies** (the three corrected digits stand). p. 660 body pass 2: no wrong sound word, but 2 worn non-words the builder missed (`uuo` for *uno*, `laetitiau`); spot-check 23 restorations all confirmed; p. 661 `scde` to restore, `Icsu` keep. English: missing "of" in II.10 ("gate [of] wisdom"), *vilificatio* "lowering" breaks the corpus "make vile" family, two small edits. PASS 1 clean. CROSSREF_SLIPS label fixed in `tools/build-citations.py` (NOT-a-printed-slip class), `VOL8_WORKS` row + authorities +18 applied.
+> **NEXT:** coordinator applies the starred items 733-741 (741 = plate deletion p-658..662, needs explicit OK; 742 push has no star). Nothing pushed. Then App. VI.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. V (`bon-cvh`, pp. 658–662) BUILT; NEXT = ITS WORK-CLOSE GATE
 >
 > **Built:** `vol8/bon-cvh.md` (Compendium de virtute humilitatis, Divisio + Cap. I-III, 59 notes = 10+10+15+15+9, heading anchored n. 1, Explicit anchored n. 9, `[?]` 0, 62 worn non-words restored, borderlines recorded in its Notes), registered (WORKS book 50 `dubium` `appendix: true`, KNOWN_TOTALS_VOL8, run-over ledger, works.tsv; NOT VOL8_WORKS/authorities). Citations rebuilt, 4 CROSSREF_SLIPS entries (p659-1 `pag. 7` = Henry of Hesse, p658-4 `ibid.`, p662-8 `loc. cit.`/`ibid.`). Suite green (apparatus, census, validate, style, tsc, build). Draft dir removed. **Not pushed.**

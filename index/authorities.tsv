@@ -20752,6 +20752,24 @@ bon-ccs	8	p657-1	bernard	epistolae		cited		111. n. 3	111.3	title	Bernard. Epist.
 bon-ccs	8	p657-1	augustine	soliloquia		cited				title	Augustini … Soliloq.
 bon-ccs	8	p657-8	jerome	de-nominibus-hebraicis		cited				title	Hieron. … de Nominib. Hebraic.
 bon-ccs	8	p657-9	bernard	sermones		cited		62	62	title	Bernard. … Serm. 62
+bon-cvh	8	p658-3	bernard	sermones		cited		26.	26	title	Bernard. Serm. 26.
+bon-cvh	8	p658-9	bernard	sermones		cited		14.	14	title	Bernard. Serm. 14.
+bon-cvh	8	p658-9	bernard	sermones		cited		50.	50	title	Bernard. … Serm. 50.
+bon-cvh	8	p659-3	augustine	in-ioannis-evangelium		cited		tr. 25. n. 16	25.16	title	August. in Ioan. Evang. tr. 25. n. 16
+bon-cvh	8	p659-3	augustine	enarrationes-in-psalmos		cited		18. enarrat. 2. n. 15	18.2.15	title	August. … Enarrat. in Ps. 18. enarrat. 2. n. 15
+bon-cvh	8	p659-3	gregory-the-great	moralia		cited	31	c. 45. n. 87. (cfr. supra pag. 439, nota 4.)	31.45.87.439.4	title	Gregor. XXXI. Moral. c. 45. n. 87. (cfr. supra pag. 439, nota 4.)
+bon-cvh	8	p659-3	isidore	sententiae		cited	2	c. 38. n. 7.	2.38.7	title	Isidor. II. Sent. c. 38. n. 7.
+bon-cvh	8	p659-3	aristotle	ethica-nicomachea		cited	2	c. 3	2.3	title	Aristot. II. Ethic. c. 3
+bon-cvh	8	p659-3	gregory-the-great	moralia		cited	24	c. 2. n. 2.	24.2.2	title	Gregor. XXIV. Moral. c. 2. n. 2.
+bon-cvh	8	p659-3	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 32. n. 1.	2.32.1	title	Gregor. … II. Homil. in Evang. homil. 32. n. 1.
+bon-cvh	8	p660-15	john-chrysostom	in-matthaeum		cited		n. 3	3	title	Chrysost. … in Matth. n. 3
+bon-cvh	8	p661-14	augustine	in-ioannis-evangelium		cited		tr. 1. n. 13	1.13	title	August. in Ioan. Evang. tr. 1. n. 13
+bon-cvh	8	p662-1	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-cvh	8	p662-1	augustine	de-diversis-quaestionibus-83		cited		q. 71. n. 5.	71.5	title	August. 83 Qq. q. 71. n. 5.
+bon-cvh	8	p662-3	gregory-the-great	moralia		cited	9	c. 25. n. 37	9.25.37	title	Gregor. IX. Moral. c. 25. n. 37
+bon-cvh	8	p662-7	gregory-the-great	moralia		cited	20	Cap. 8. n. 19	20.8.19	body-join+title	Gregorium … Cap. 8. n. 19, ubi explicat Iob 34, 24. Pro aeterni iudicis, quod bis occurrit, codd. divini iudicii, et pro q
+bon-cvh	8	p662-8	gregory-the-great	moralia		cited		n. 20. in fine	20	anaphor	Gregor., loc. cit. n. 20. in fine; ibid. n. 21. illud I. Cor. 10, 12: Qui se existimat stare etc., cui
+bon-cvh	8	p662-9	anselm	de-similitudinibus	true	cited				title	Anselmus … de Similitudinibus
 bon-det-p1-q1-6	8	p339-8	jerome	epistolae		cited		53. (alias 103.)	53.103	title	Hieron. Epist. 53. (alias 103.)
 bon-det-p1-q1-6	8	p339-8	augustine	de-doctrina-christiana		cited	2	c. 9. n. 14	2.9.14	title	August. II. de Doctrina christiana c. 9. n. 14
 bon-det-p1-q1-6	8	p339-8	augustine	epistolae		cited		137. (alias 3.) c. 1. n. 3	137.3.1.3	title	August. … Epist. 137. (alias 3.) c. 1. n. 3
