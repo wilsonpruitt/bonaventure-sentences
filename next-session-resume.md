@@ -1,4 +1,4 @@
-**TOP (2026-12-13, App. III *Summa de gradibus virtutum*):** chunk 1 `bon-sgv-prol-c1-8` (pp. 646-649 head, ends at end of Cap. VIII, 44 notes) and chunk 2 `bon-sgv-c9-19` (Cap. IX-XIX, pp. 649-651, 28 notes) built + registered, gates pending. NEXT = chunk 3 `bon-sgv-c20-30` (Cap. XX-XXX, p. 651 from the Cap. XX heading to p. 654; no p. 651 note hand-off; drafts in `manual-review/draft-bon-sgv/*-p651-cap20.md`; STATE.md).
+**TOP (2026-12-13, App. III *Summa de gradibus virtutum*):** BUILT, all three chunks: `bon-sgv-prol-c1-8` (44 notes), `bon-sgv-c9-19` (28), `bon-sgv-c20-30` (Cap. XX-XXX, pp. 651-654, 18 notes: 652=4, 653=8, 654=6; Explicit on p. 654 fixed on the plate). NEXT = the App. III work-close gate, over all three chunks, pp. 646-654. Then App. II and I.
 
 # Bonaventure Sentences — Next Session Resume
 

@@ -54025,6 +54025,32 @@ bon-sermo-n23-41	8	apparatus:p448-4	p448-4	scripture	apparatus-explicit	I. Tim. 
 bon-sermo-n23-41	8	apparatus:p448-6	p448-6	scripture	apparatus-explicit	Gal. 6, 16	Gal 6:16	A	verse			
 bon-sermo-n23-41	8	apparatus:p448-6	p448-6	scripture	apparatus-explicit	Isai. 32, 18	Isai 32:18	A	verse			
 bon-sermo-n23-41	8	apparatus:p448-6	p448-6	crossref	page	supra pag. 441, nota 1	bon-sermo-n1-22		chunk			fn-p441-1
+bon-sgv-c20-30	8	latin_body	p652-1	scripture	body-ordinal	Ecclesiastici decimo nono	Eccli 19	C	chapter			
+bon-sgv-c20-30	8	latin_body	p653-2	scripture	body-ordinal	Ioannis decimo septimo	Ioan 17:24	B	verse			
+bon-sgv-c20-30	8	latin_body		scripture	body-ordinal	Lucae primo	Luc 1	C	chapter			
+bon-sgv-c20-30	8	latin_body		scripture	body-ordinal	Ecclesiastici vigesimo quinto	Eccli 25	C	chapter			
+bon-sgv-c20-30	8	latin_body	p654-5	scripture	body-ordinal	Proverbiorum decimo quinto	Prov 15:15	B	verse			
+bon-sgv-c20-30	8	apparatus:p652-3	p652-3	scripture	apparatus-explicit	Psalm. 18, 13	Ps 18:13	A	verse			
+bon-sgv-c20-30	8	apparatus:p652-3	p652-3	scripture	apparatus-explicit	I. Cor. 4, 4	1Cor 4:4	A	verse			
+bon-sgv-c20-30	8	apparatus:p652-4	p652-4	scripture	apparatus-explicit	Prov. 24, 16	Prov 24:16	A	verse			
+bon-sgv-c20-30	8	apparatus:p652-4	p652-4	crossref	page	supra pag. 646, nota 1	bon-sgv-prol-c1-8		chunk			fn-p646-1
+bon-sgv-c20-30	8	apparatus:p652-4	p652-4	scripture	apparatus-explicit	Matth. 8. 4	Matth 8:4	A	verse			
+bon-sgv-c20-30	8	apparatus:p652-4	p652-4	scripture	apparatus-explicit	Luc. 14, 17	Luc 14:17	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-1	p653-1	crossref	page	supra pag. 651, nota 3	bon-sgv-c9-19		chunk			fn-p651-3
+bon-sgv-c20-30	8	apparatus:p653-2	p653-2	scripture	anaphor->body-ordinal	ibid. v. 5	Ioan 17:5	B	verse	yes	body: Ioannis decimo septimo	
+bon-sgv-c20-30	8	apparatus:p653-4	p653-4	scripture	apparatus-explicit	Eph. 1, 13	Eph 1:13	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-4	p653-4	scripture	apparatus-explicit	Luc. 1, 73	Luc 1:73	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-4	p653-4	scripture	apparatus-explicit	Isai. 33, 17	Isai 33:17	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-5	p653-5	scripture	apparatus-explicit	I. Cor. 9, 9	1Cor 9:9	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-6	p653-6	scripture	apparatus-explicit	Matth. 10, 28	Matth 10:28	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-6	p653-6	scripture	apparatus-explicit	Luc. 12, 5	Luc 12:5	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-7	p653-7	scripture	apparatus-explicit	Eccli. 2, 19	Eccli 2:19	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-7	p653-7	scripture	apparatus-explicit	Eccli. 15, 1	Eccli 15:1	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-7	p653-7	scripture	apparatus-explicit	Eccli. 25, 14	Eccli 25:14	A	verse			
+bon-sgv-c20-30	8	apparatus:p653-8	p653-8	scripture	apparatus-explicit	Rom. 6, 3	Rom 6:3	A	verse			
+bon-sgv-c20-30	8	apparatus:p654-2	p654-2	scripture	apparatus-explicit	Rom. 7, 14	Rom 7:14	A	verse			
+bon-sgv-c20-30	8	apparatus:p654-4	p654-4	scripture	apparatus-explicit	Ioan. 3, 34	Ioan 3:34	A	verse			
+bon-sgv-c20-30	8	apparatus:p654-6	p654-6	crossref	page	supra pag. 39	bon-sol-c1-n29-46		chunk			
 bon-sgv-c9-19	8	latin_body	p649-4	scripture	body-ordinal	ad Romanos primo	Rom 1:20	B	verse			
 bon-sgv-c9-19	8	latin_body		scripture	body-ordinal	Machabaeorum septimo	2Mach 7	C	chapter			
 bon-sgv-c9-19	8	latin_body		scripture	body-ordinal	Ioannis decimo sexto	Ioan 16	C	chapter			
