@@ -1,5 +1,9 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE I (`bon-rhy-laudismus`) STOPPED AT THE TOKEN CEILING; NEXT = RESUME FROM `manual-review/draft-bon-rhy-laudismus/STATE.md`
+>
+> **Done:** p. 667 body pass 1 only (strophes 1-9, worn forms found, p-668 plate extracted). Nothing assembled or registered; no chunk, no suite run. **Cost finding:** this face separates n/u/m only at 6-8x, so the worn net is ~3x App. VI's per page; remaining piece I ~0.5-0.6M. Nothing pushed.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 743-751 UNDER RULING 732
 >
 > **Done (read-only except gate-only rows):** `manual-review/vol8-appendix-vi-workclose-gate.md`. **Second footer read COMPLETE: 46 of 46 notes at 4x, 0 discrepancies** (the four corrected digits stand). Borderlines: `qna` restore as printed (744), `congaudebimus` and `praesertim` keep sound, p. 665 `in ea`/`in eo` reversal confirmed. Spot-check 19 restorations (16 on p. 664) 0 failures; bar-o class confirmed on 3 new p. 663 sites. English faithful, one minor (*sciolus*, 748). PASS 1 clean. `VOL8_WORKS` row + authorities +3 applied.
