@@ -230,9 +230,9 @@ EXPLICIT COLLATIO DE CONTEMPTU SAECULI.
 
      **En.** Ps. 115:15 (or 6). — The two following passages are Ps. 33:22 and 1 John 2:15.
 
-[^p657-8]: **La.** Ier. 51, 6. De Ur Chaldaeorum cfr. Gen. 11, 31. et 15, 7. Secundum Hieron., Hebraic. Qq. in Gen. II, 28, Ur interpretatur ignis sive incendium; Chaldaei secundum ipsum (de Nominib. Hebraic. vel test. de Gen.) quasi daemonia, vel quasi ubera, aut feroces. — Subinde allegatur Ier. 48, 6, et respicitur Num. 35, 11. seqq., ubi de civitatibus refugii.
+[^p657-8]: **La.** Ier. 51, 6. De Ur Chaldaeorum cfr. Gen. 11, 31. et 15, 7. Secundum Hieron., Hebraic. Qq. in Gen. 11, 28, Ur interpretatur ignis sive incendium; Chaldaei secundum ipsum (de Nominib. Hebraic. vel test. de Gen.) quasi daemonia, vel quasi ubera, aut feroces. — Subinde allegatur Ier. 48, 6, et respicitur Num. 35, 11. seqq., ubi de civitatibus refugii.
 
-     **En.** Jer. 51:6. On Ur of the Chaldees cf. Gen. 11:31 and 15:7. According to Jerome, *Hebraicae Quaestiones in Genesim* II, 28, *Ur* is interpreted fire or conflagration; the Chaldees, according to him (*de Nominibus Hebraicis*, or the testimony on Genesis), as if demons, or as if breasts, or fierce ones. — Next Jer. 48:6 is alleged, and Num. 35:11 ff. is had in view, where it treats of the cities of refuge.
+     **En.** Jer. 51:6. On Ur of the Chaldees cf. Gen. 11:31 and 15:7. According to Jerome, *Hebraicae Quaestiones in Genesim* 11:28, *Ur* is interpreted fire or conflagration; the Chaldees, according to him (*de Nominibus Hebraicis*, or the testimony on Genesis), as if demons, or as if breasts, or fierce ones. — Next Jer. 48:6 is alleged, and Num. 35:11 ff. is had in view, where it treats of the cities of refuge.
 
 [^p657-9]: **La.** Bernard., Serm. de conversione ad clericos, c. 21. n. 37; vide supra pag. 46, notam 1. Cfr. Petr. Blesens., Serm. 62, ubi Religiosos alloquens dicit: Semel existis de Iericho, fratres mei, ascendistis de Iericho in Ierusalem, de Babylone in Sion, de Aegypto in terram promissionis, de tenebris ad lucem, de loco dissimilitudinis, de loco horroris ad domum laetitiae et salutis. Venistis de terra salsuginis ad terram habitabilem, de Ur Chaldaeorum ad refrigerium, de fame spirituali ad refectionem, de praevaricatione ad gratiam, de mundanis anxietatibus ad quietem etc.
 
@@ -265,3 +265,5 @@ EXPLICIT COLLATIO DE CONTEMPTU SAECULI.
 **Gate items.** (1) Second footer read at 4x of pp. 655-657, every digit, especially the worn `1`/`4` forms listed above. (2) The clipped marginalia fragments (p. 655 `Septem sunt considerand-da`, `De secundo`; p. 656 `De septimo`; p. 657 `[Conc]lusio`). (3) The low-quote Agatha sentence. (4) PASS 1 of the work close.
 
 **Registry.** `WORKS` entry `collatio-contemptu-saeculi` (book 49, tome 8, `appendix: true`, `landing` block), `WORK_FACTS` title branch, `KNOWN_TOTALS_VOL8` (655=12, 656=14, 657=9), the run-over ledger and census rows, `index/works.tsv`. No `VOL8_WORKS` and no `authorities.tsv` rows (gate-only).
+
+**Ruling 731 (2026-12-12).** p. 657 n. 8 `Gen. II, 28` corrected to `Gen. 11, 28` (La.) / `11:28` (En.): the plate prints arabic `11`, the same thin pair as `Gen. 11, 31` beside it; Genesis 11:28 is Ur of the Chaldees. Found at the second footer read (724).
