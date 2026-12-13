@@ -2628,6 +2628,7 @@ const WORKS = {
       1: "Laudismus de sancta cruce",
       2: "Philomena",
       3: "De septem verbis Domini in cruce",
+      4: "Meditatio de passione Iesu Christi",
     },
   },
 };

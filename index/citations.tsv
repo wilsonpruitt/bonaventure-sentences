@@ -53757,6 +53757,8 @@ bon-regnov-c7-12	8	apparatus:p486-7	p486-7	scripture	apparatus-explicit	Deut. 32
 bon-regnov-c7-12	8	apparatus:p487-1	p487-1	scripture	apparatus-explicit	Psalm. 16, 4	Ps 16:4	A	verse			
 bon-regnov-c7-12	8	apparatus:p487-1	p487-1	scripture	apparatus-explicit	Matth. 5, 16	Matth 5:16	A	verse			
 bon-regnov-c7-12	8	apparatus:p487-2	p487-2	scripture	apparatus-explicit	Psalm. 54, 22	Ps 54:22	A	verse			
+bon-rhy-meditatio	8	apparatus:p676-4	p676-4	scripture	apparatus-explicit	Col. 41	Col 41	C	chapter-out-of-range			
+bon-rhy-meditatio	8	apparatus:p676-4	p676-4	crossref	page	tom. II. pag. 318	bon-sent-II-d13-a2-q1		chunk			
 bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	page	tom. VI. pag. 273	bon-ioan-c2-v1-11+bon-ioan-c2-v12-17		page-multi			
 bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	page	tom. II. pag. 314	bon-sent-II-d13-a1-q1+bon-sent-II-d13-a1-q2		page-multi			
 bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	anaphor->page	loc. cit.	bon-sent-II-d13-a1-q1+bon-sent-II-d13-a1-q2		page-multi	yes	tom. II. pag. 314	
