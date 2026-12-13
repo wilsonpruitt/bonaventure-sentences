@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII (*RHYTHMICA*) FULLY BUILT; NEXT = THE APP. VII WORK-CLOSE GATE OVER ALL SIX CHUNKS
+>
+> **Done:** `vol8/bon-rhy-meditatio.md` (piece IV, pp. 676-677, 32 strophes, Explicit `EXPLICIT MEDITATIO DE PASSIONE IESU CHRISTI.`, 10 notes 5/5, 3 worn non-words restored, Prolegomena name *Planctus* in Notes, ledger `p.676 n.4:gutter`) and `vol8/bon-rhy-corona.md` (piece V, pp. 677-678, five Gaude stanzas + antiphons + Orationes, Explicit `EXPLICIT CORONA B. MARIAE VIRGINIS.`, 9 notes 3/6, 5 worn non-words restored, ledger `p.677 n.6:gutter, p.678 n.6:gutter`; p. 678 confirmed the last body page, p. 679 = Index alphabeticus). KNOWN_TOTALS_VOL8 676:8, 677:8, 678:6; WORKS `rhythmica` divisions 1-5. Suite clean. Not pushed.
+> **Gate over the six chunks** (`bon-rhy-laudismus`, `-philomena-a`, `-philomena-b`, `-septem-verbis`, `-meditatio`, `-corona`, pp. 667-678): second 4x footer read of every note; borderline n/u lists in each chunk's Notes; the scouting sheet mis-assigned *Deficientibus antiquioribus testimoniis* to Num. IV (it is Num. III's; Num. IV's verdict is *Non est indignus, qui Bonaventurae tribuatur*, recorded in `-meditatio` Notes); Repertorium number on p. 676 n. 4 prints 14954 (text layer 14934); p. 677 n. 6 / p. 678 n. 6 running text read against the half-scale plate and the djvu layer (digits at 5x).
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE III (*DE SEPTEM VERBIS DOMINI IN CRUCE*) COMPLETE (pp. 674-676); NEXT = PIECE IV (*MEDITATIO DE PASSIONE IESU CHRISTI*), THEN V (*CORONA*), THEN THE WORK GATE
 >
 > **Done:** `vol8/bon-rhy-septem-verbis.md` (seven Verba + seven Orationes, Explicit `EXPLICIT HYMNUS DE SEPTEM VERBIS DOMINI IN CRUCE.` on p. 676, 22 notes 9/10/3, 17 worn non-words restored as printed, borderlines in Notes, passes 1 and 2 on every leaf, footers at true 4x, `[?]` 0). Registered (KNOWN_TOTALS_VOL8 674:11 675:10 676:3, WORKS division 3, ledger `p.674 n.3:gutter, p.675 n.5:gutter`). Suite clean. Draft dir removed. Not pushed.

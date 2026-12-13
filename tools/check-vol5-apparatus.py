@@ -7832,7 +7832,8 @@ KNOWN_TOTALS_VOL8 = {
     674: 11, # nn.1-2 bon-rhy-philomena-b, nn.3-11 bon-rhy-septem-verbis (piece III, from the heading; n.3 on the heading runs over the gutter). Plate-counted at the build (2026-12-13).
     675: 10, # bon-rhy-septem-verbis (nn.1-10; L block nn.1-5, n.5 runs over the gutter, R nn.5-10). Plate-counted at the build (2026-12-13).
     676: 8, # nn.1-3 bon-rhy-septem-verbis, nn.4-8 bon-rhy-meditatio (piece IV; n.4 on its heading runs over the gutter). Plate-counted at the build (2026-12-13).
-    677: 5, # nn.1-5 bon-rhy-meditatio; the leaf prints 8 notes: nn.6-8 belong to piece V, Corona B. Mariae Virginis (n.6 on its heading, runs over the gutter), the next chunk, not counted here; set to 8 when it is built. Plate-counted at the build (2026-12-13).
+    677: 8, # nn.1-5 bon-rhy-meditatio, nn.6-8 bon-rhy-corona (piece V; n.6 on its heading runs over the gutter). Plate-counted at the build (2026-12-13).
+    678: 6, # bon-rhy-corona (nn.1-6; L block nn.1-5 with nn.4-5 side by side on one line, n.6 begins L and runs over the gutter into R). Plate-counted at the build (2026-12-13).
 }
 
 KNOWN_TOTALS_BY_VOL = {

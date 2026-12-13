@@ -2629,6 +2629,7 @@ const WORKS = {
       2: "Philomena",
       3: "De septem verbis Domini in cruce",
       4: "Meditatio de passione Iesu Christi",
+      5: "Corona B. Mariae Virginis",
     },
   },
 };

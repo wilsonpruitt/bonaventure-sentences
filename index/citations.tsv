@@ -53757,6 +53757,17 @@ bon-regnov-c7-12	8	apparatus:p486-7	p486-7	scripture	apparatus-explicit	Deut. 32
 bon-regnov-c7-12	8	apparatus:p487-1	p487-1	scripture	apparatus-explicit	Psalm. 16, 4	Ps 16:4	A	verse			
 bon-regnov-c7-12	8	apparatus:p487-1	p487-1	scripture	apparatus-explicit	Matth. 5, 16	Matth 5:16	A	verse			
 bon-regnov-c7-12	8	apparatus:p487-2	p487-2	scripture	apparatus-explicit	Psalm. 54, 22	Ps 54:22	A	verse			
+bon-rhy-corona	8	apparatus:p677-6	p677-6	crossref	page	tom. I. pag. 98	bon-sent-I-d4-a1-q1		chunk			
+bon-rhy-corona	8	apparatus:p677-6	p677-6	crossref	page	pag. 149	bon-alis-c7		chunk			
+bon-rhy-corona	8	apparatus:p677-6	p677-6	crossref	anaphor->page	loc. cit.	bon-alis-c7		chunk	yes	pag. 149	
+bon-rhy-corona	8	apparatus:p677-7	p677-7	crossref	page	pag. 164	bon-vit-c3-4		chunk			
+bon-rhy-corona	8	apparatus:p677-8	p677-8	scripture	apparatus-explicit	Luc. 1, 46	Luc 1:46	A	verse			
+bon-rhy-corona	8	apparatus:p678-1	p678-1	scripture	apparatus-explicit	Psalm. 119	Ps 119	C	chapter			
+bon-rhy-corona	8	apparatus:p678-1	p678-1	scripture	apparatus-explicit	Ps. 119, 6	Ps 119:6	A	verse			
+bon-rhy-corona	8	apparatus:p678-2	p678-2	scripture	apparatus-explicit	Psalm. 118, 17	Ps 118:17	A	verse			
+bon-rhy-corona	8	apparatus:p678-4	p678-4	scripture	apparatus-explicit	Psalm. 125	Ps 125	C	chapter			
+bon-rhy-corona	8	apparatus:p678-5	p678-5	scripture	apparatus-explicit	Psalm. 122	Ps 122	C	chapter			
+bon-rhy-corona	8	apparatus:p678-6	p678-6	crossref	page	tom. II. pag. 162	bon-sent-II-d6-a1-q1		chunk			
 bon-rhy-meditatio	8	apparatus:p676-4	p676-4	scripture	apparatus-explicit	Col. 41	Col 41	C	chapter-out-of-range			
 bon-rhy-meditatio	8	apparatus:p676-4	p676-4	crossref	page	tom. II. pag. 318	bon-sent-II-d13-a2-q1		chunk			
 bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	page	tom. VI. pag. 273	bon-ioan-c2-v1-11+bon-ioan-c2-v12-17		page-multi			
