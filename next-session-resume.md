@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE III (*DE SEPTEM VERBIS DOMINI IN CRUCE*) COMPLETE (pp. 674-676); NEXT = PIECE IV (*MEDITATIO DE PASSIONE IESU CHRISTI*), THEN V (*CORONA*), THEN THE WORK GATE
+>
+> **Done:** `vol8/bon-rhy-septem-verbis.md` (seven Verba + seven Orationes, Explicit `EXPLICIT HYMNUS DE SEPTEM VERBIS DOMINI IN CRUCE.` on p. 676, 22 notes 9/10/3, 17 worn non-words restored as printed, borderlines in Notes, passes 1 and 2 on every leaf, footers at true 4x, `[?]` 0). Registered (KNOWN_TOTALS_VOL8 674:11 675:10 676:3, WORKS division 3, ledger `p.674 n.3:gutter, p.675 n.5:gutter`). Suite clean. Draft dir removed. Not pushed.
+> **Piece IV starts mid-p. 676** (about 0.30 down, below the Explicit): heading `IV. MEDITATIO DE PASSIONE IESU CHRISTI ⁴.` then strophe `1. Plange, fidelis anima,` (strophes 1-9 left, 10-18 right on p. 676; continues to p. 677). **Hand-off: p. 676 footers nn. 4-8** (n. 4 on the heading, `Hic hymnus in praecedentibus ... desideratur`, runs over the gutter at `manus cod. Collegii S. Isidori`: add ledger row `p.676 n.4:gutter`; nn. 5 `considera`, 6 `non` (set on the line of n. 5, at the right), 7 `fundens`, 8 `humilem`); set KNOWN_TOTALS_VOL8 676 to 8. Gate debts for III: borderline u/n list in the chunk Notes; footers read once at 4x (the gate's is the second read). Title note: the Prolegomena calls piece IV *Planctus de Passione Domini* (ruling 714).
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE II (*PHILOMENA*) COMPLETE (`-a` pp. 669-671, `-b` pp. 672-674); NEXT = PIECE III (*DE SEPTEM VERBIS DOMINI IN CRUCE*), THEN THE WORK GATE
 >
 > **Done:** `vol8/bon-rhy-philomena-b.md` (strophes 48-90, `EXPLICIT PHILOMENA.`, 35 notes 16/17/2, 17 worn non-words restored as printed, p. 673 recounted to 17 (n. 16's numeral prints like `18`), pass 2 no discrepancies, `[?]` 0). Registered (KNOWN_TOTALS_VOL8 672:16 673:17 674:2, ledger `-`). Suite clean. Draft dir removed. Not pushed.

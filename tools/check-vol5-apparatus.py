@@ -7829,7 +7829,9 @@ KNOWN_TOTALS_VOL8 = {
     671: 19, # bon-rhy-philomena-a (strophes 27-47; L block nn.1-10 / R nn.10-19, n.10 runs over the gutter, dolo-|res). Plate-counted at the build (2026-12-13).
     672: 16, # bon-rhy-philomena-b (strophes 48-68; L block nn.1-8 / R nn.9-16). Plate-counted at the build (2026-12-13).
     673: 17, # bon-rhy-philomena-b (strophes 69-86; L block nn.1-9 / R nn.10-17; the numeral of n.16 prints like 18, the body anchor is 16). Plate-counted at the build (2026-12-13).
-    674: 2, # nn.1-2 bon-rhy-philomena-b (strophes 87-90 and the Explicit; the leaf prints 11 notes: nn.3-11 belong to piece III, De septem verbis Domini in cruce, the next chunk, and are not counted here; set to 11 when it is built). Plate-counted at the build (2026-12-13).
+    674: 11, # nn.1-2 bon-rhy-philomena-b, nn.3-11 bon-rhy-septem-verbis (piece III, from the heading; n.3 on the heading runs over the gutter). Plate-counted at the build (2026-12-13).
+    675: 10, # bon-rhy-septem-verbis (nn.1-10; L block nn.1-5, n.5 runs over the gutter, R nn.5-10). Plate-counted at the build (2026-12-13).
+    676: 3, # nn.1-3 bon-rhy-septem-verbis; the leaf prints 8 notes: nn.4-8 belong to piece IV, Meditatio de passione Iesu Christi (n.4 on its heading, runs over the gutter), the next chunk, and are not counted here; set to 8 when it is built. Plate-counted at the build (2026-12-13).
 }
 
 KNOWN_TOTALS_BY_VOL = {

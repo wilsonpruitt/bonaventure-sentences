@@ -2627,6 +2627,7 @@ const WORKS = {
     divisions: {
       1: "Laudismus de sancta cruce",
       2: "Philomena",
+      3: "De septem verbis Domini in cruce",
     },
   },
 };

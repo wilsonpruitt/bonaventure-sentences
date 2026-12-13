@@ -53761,6 +53761,28 @@ bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	page	tom. VI. pag. 273	bo
 bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	page	tom. II. pag. 314	bon-sent-II-d13-a1-q1+bon-sent-II-d13-a1-q2		page-multi			
 bon-rhy-philomena-a	8	apparatus:p669-3	p669-3	crossref	anaphor->page	loc. cit.	bon-sent-II-d13-a1-q1+bon-sent-II-d13-a1-q2		page-multi	yes	tom. II. pag. 314	
 bon-rhy-philomena-b	8	apparatus:p672-10	p672-10	scripture	apparatus-explicit	Iob 13, 14	Iob 13:14	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p674-3	p674-3	crossref	page	pag. 149	bon-alis-c7		chunk			
+bon-rhy-septem-verbis	8	apparatus:p674-3	p674-3	crossref	page	tom. I. pag. 585	bon-sent-I-d34-a1-q1+bon-sent-I-d34-divisio		page-multi			
+bon-rhy-septem-verbis	8	apparatus:p674-3	p674-3	crossref	anaphor->page	loc. cit.	bon-sent-I-d34-a1-q1+bon-sent-I-d34-divisio		page-multi	yes	tom. I. pag. 585	
+bon-rhy-septem-verbis	8	apparatus:p674-5	p674-5	scripture	apparatus-explicit	Luc. 23, 34	Luc 23:34	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p674-6	p674-6	scripture	apparatus-explicit	Isai. 53, 4	Isai 53:4	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p674-7	p674-7	scripture	apparatus-explicit	Luc. 23, 35	Luc 23:35	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p674-7	p674-7	scripture	apparatus-explicit	Matth. 27, 40	Matth 27:40	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p674-8	p674-8	scripture	apparatus-explicit	Luc. 23, 42	Luc 23:42	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p674-8	p674-8	scripture	anaphor->apparatus-explicit	ibid. v. 43	Luc 23:43	A	verse	yes	Luc. 23, 42	
+bon-rhy-septem-verbis	8	apparatus:p675-1	p675-1	scripture	apparatus-explicit	Ioan. 19, 26	Ioan 19:26	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-3	p675-3	scripture	apparatus-explicit	Marc. 15, 34	Marc 15:34	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-3	p675-3	scripture	apparatus-explicit	Matth. 27, 46	Matth 27:46	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-5	p675-5	scripture	apparatus-explicit	Matth. 26, 56	Matth 26:56	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-6	p675-6	scripture	apparatus-explicit	Ioan. 19, 28	Ioan 19:28	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-8	p675-8	scripture	apparatus-explicit	Psalm. 38, 7	Ps 38:7	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-9	p675-9	scripture	apparatus-explicit	Ioan. 19, 30	Ioan 19:30	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-9	p675-9	scripture	apparatus-explicit	Col. 2, 14	Col 2:14	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p675-10	p675-10	scripture	apparatus-explicit	I. Cor. 1, 30	1Cor 1:30	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p676-1	p676-1	scripture	apparatus-explicit	Luc. 23, 46	Luc 23:46	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p676-1	p676-1	scripture	apparatus-explicit	Ioan. 19, 30	Ioan 19:30	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p676-2	p676-2	scripture	apparatus-explicit	Marc. 15, 33	Marc 15:33	A	verse			
+bon-rhy-septem-verbis	8	apparatus:p676-2	p676-2	scripture	apparatus-explicit	Luc. 23, 44	Luc 23:44	A	verse			
 bon-sand	8	latin_body	p386-7	scripture	body-ordinal	Actuum primo	Act 1:1	B	verse			
 bon-sand	8	latin_body		scripture	body-ordinal	Lucae vigesimo secundo	Luc 22	C	chapter			
 bon-sand	8	latin_body	p387-3	scripture	body-ordinal	Marci sexto	Marc 6:9	B	verse			
