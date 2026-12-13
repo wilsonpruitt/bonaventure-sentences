@@ -7812,7 +7812,13 @@ KNOWN_TOTALS_VOL8 = {
     579: 7, # legm-t7 (section 7 Lesson 7 end, Lessons 8-9, Amen, the EXPLICIT; the work ends here); blocks L nn.1-5 / R nn.6-7 (n.6 two lines, n.7 three lines), no runover. Footers read once (rulings 693/694).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
-    625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1 (Cap. I on). Total counted 10 on the plate.
+    625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.
+    626: 12, # bon-scon-c1-a (Cap. I paras 6-14); no runover. Plate-counted at the build (2026-12-13).
+    627: 12, # bon-scon-c1-a (Cap. I paras 14-19, ends at *ita et de invidia est dicendum.*); no runover. Plate-counted at the build (2026-12-13).
+    628: 13, # bon-scon-c1-b (Cap. I paras 20-25 begun; ¶20 opens the leaf, the clean cut from c1-a). Plate-counted at the build (2026-12-13).
+    629: 9, # bon-scon-c1-b (Cap. I paras 25-30). Plate-counted at the build (2026-12-13).
+    630: 14, # bon-scon-c1-b (Cap. I paras 30-38). Plate-counted at the build (2026-12-13).
+    631: 10, # SHARED by body anchor: nn.1-3 bon-scon-c1-b (Cap. I end, paras 38 cont.-40: n.1 *Speculo*, n.2 *Matthaei quinto*, n.3 *dictum est*) / nn.4-10 bon-scon-c2 (Cap. II on; L block nn.1-5 / R nn.6-10, no runover). Plate-counted at the build (2026-12-13).
     646: 10, # bon-sgv-prol-c1-8 (App. Opusc. III opens; Prologus heading anchor n.1, Cap. I). Plate-counted at the build (2026-12-13).
     647: 17, # bon-sgv-prol-c1-8 (Cap. I end, Cap. II-IV begun). Plate-counted at the build (2026-12-13).
     648: 14, # bon-sgv-prol-c1-8 (Cap. IV end-VIII). Plate-counted at the build (2026-12-13).

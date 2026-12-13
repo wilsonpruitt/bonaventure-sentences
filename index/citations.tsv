@@ -53872,6 +53872,34 @@ bon-sand	8	apparatus:p390-6	p390-6	scripture	apparatus-explicit	Act. 1, 1	Act 1:
 bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	Matth. 10, 24	Matth 10:24	A	verse			
 bon-sand	8	apparatus:p390-7	p390-7	scripture	apparatus-explicit	I. Cor. 4, 16	1Cor 4:16	A	verse			
 bon-sand	8	apparatus:p390-9	p390-9	scripture	apparatus-explicit	I. Ioan. 2, 27	1Ioan 2:27	A	verse			
+bon-scon-c1-a	8	latin_body	p625-5	scripture	body-ordinal	Deuteronomii sexto	Deut 6:16	B	verse			
+bon-scon-c1-a	8	latin_body		scripture	anaphor->body-ordinal	ibid	Deut 6:16	B	verse	yes	Deuteronomii sexto	
+bon-scon-c1-a	8	apparatus:p625-4	p625-4	crossref	lucam	Comment. in Luc. c. 4. n. 21.	bon-luc-c4-v1-13		chunk			
+bon-scon-c1-a	8	apparatus:p625-7	p625-7	crossref	anaphor->lucam	ibid.	bon-luc-c4-v1-13		chunk	yes	Comment. in Luc. c. 4. n. 21.	
+bon-scon-c1-a	8	apparatus:p626-1	p626-1	authority	authority:Bonav.	II. Sent. d. 5. dub. 1			excluded			
+bon-scon-c1-a	8	apparatus:p626-1	p626-1	crossref	page	supra pag. 433, nota 10	bon-exreg-c10		chunk			fn-p433-10
+bon-scon-c1-a	8	apparatus:p626-4	p626-4	crossref	logical	IV. Sent. d. 13. dub. 4.	bon-sent-IV-d13-dubia		chunk			dub-4
+bon-scon-c1-a	8	apparatus:p626-8	p626-8	scripture	apparatus-explicit	Psalm. 99, 3	Ps 99:3	A	verse			
+bon-scon-c1-a	8	apparatus:p627-7	p627-7	scripture	apparatus-explicit	Luc. 18, 11	Luc 18:11	A	verse			
+bon-scon-c1-b	8	latin_body		scripture	body-ordinal	ad Corinthios quarto	Cor* 4	C	chapter			
+bon-scon-c1-b	8	latin_body	p628-6	scripture	body-ordinal	Proverbiorum sexto	Prov 6:16	B	verse			
+bon-scon-c1-b	8	latin_body	p628-9	scripture	body-ordinal	Ecclesiastae decimo	Eccle 10	C	chapter			
+bon-scon-c1-b	8	latin_body	p628-12	scripture	body-ordinal	ad Romanos primo	Rom 1	C	chapter			
+bon-scon-c1-b	8	latin_body	p629-1	scripture	body-ordinal	Matthaei decimo octavo	Matth 18:15	B	verse			
+bon-scon-c1-b	8	latin_body		scripture	anaphor->body-ordinal	ibid	Matth 18:15	B	verse	yes	Matthaei decimo octavo	
+bon-scon-c1-b	8	latin_body	p630-5	scripture	body-ordinal	ad Galatas quinto	Gal 5:19	B	verse			
+bon-scon-c1-b	8	latin_body	p630-7	scripture	body-ordinal	Genesis trigesimo septimo	Gen 37:4	B	verse			
+bon-scon-c1-b	8	latin_body	p630-8	scripture	body-ordinal	Ecclesiastici vigesimo	Eccli 20:30	B	verse			
+bon-scon-c1-b	8	latin_body	p630-9	scripture	body-ordinal	Ecclesiastici vigesimo	Eccli 20:15	B	verse			
+bon-scon-c1-b	8	latin_body	p630-12	scripture	body-ordinal	Matthaei quinto	Matth 5:22	B	verse			
+bon-scon-c1-b	8	latin_body	p630-14	scripture	body-ordinal	ad Corinthios sexto	1Cor 6:10	B	verse			
+bon-scon-c1-b	8	latin_body	p631-2	scripture	body-ordinal	Matthaei quinto	Matth 5:23	B	verse			
+bon-scon-c1-b	8	apparatus:p628-4	p628-4	scripture	apparatus-explicit	Cor. 4, 3	1Cor 4:3	A	verse			
+bon-scon-c1-b	8	apparatus:p628-9	p628-9	scripture	apparatus-explicit	Prov. 22, 1	Prov 22:1	A	verse			
+bon-scon-c1-b	8	apparatus:p628-11	p628-11	scripture	apparatus-explicit	Eccli. 11, 33	Eccli 11:33	A	verse			
+bon-scon-c1-b	8	apparatus:p629-1	p629-1	crossref	page	tom. VII. pag. 428, nota 5	bon-luc-c17-v1-4		chunk			fn-p428-5
+bon-scon-c1-b	8	apparatus:p630-14	p630-14	crossref	page	supra pag. 626	bon-scon-c1-a		chunk			
+bon-scon-c1-b	8	apparatus:p631-1	p631-1	crossref	page	supra pag. 629, nota 3	bon-scon-c1-b		chunk			fn-p629-3
 bon-scon-prooem	8	latin_body	p623-2	scripture	body-ordinal	Matthaei septimo	Matth 7:17	B	verse			
 bon-scon-prooem	8	latin_body		scripture	anaphor->body-ordinal	ibid	Matth 7:17	B	verse	yes	Matthaei septimo	
 bon-scon-prooem	8	latin_body	p624-3	scripture	body-ordinal	Lucae decimo tertio	Luc 13:8	B	verse			

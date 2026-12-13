@@ -69,3 +69,11 @@ p625 pass 2: 0 discrepancies against pass 1.
 - Pass 2: independent re-cut (260 px strips at 2.3x), every strip of both columns, 0 discrepancies against pass 1. Tesseract net (lat, 3x): 149 tokens flagged vs my reading, ~30 zoomed at 6-9x.
 - [?]: none.
 - Whole Cap. I so far: ¶1-¶38 (pp. 625-630); next = p. 631 to the Cap. II heading, then chunking and assembly.
+
+### p631 (Cap. I part, six steps DONE, 2026-12-13) and ASSEMBLY
+- Files: latin-p631.md (marginalia as trailing comment), english-p631.md, apparatus-p631.md (nn.1-3 only, anchors [^p631-1..3]). Opens flush with a further sentence of ¶38 (`Contingit tamen`); ¶39 De clamore; ¶40 Item, ad discordiam (irreconciliatio); Cap. I ends `iam dictum est[^3].`, then `CAPITULUM II. / De radice concupiscentiae.` (left column, lower).
+- Worn restored AS PRINTED: veuiale, eniu, babuerit (3). Real words kept as printed: indicaretur (n clear), iudicat. Borderline sound: Specr'o (damaged), intelligi (first letter lost), fecisse, et, pacificare, secundum, munus, offerentis, odii.
+- Footers at true 4x (gate row 631:(88,1030,1870) ADDED): all ten notes read; nn.1-3 this chunk; **nn.4-10 hand-off to Cap. II (c2)** with anchors, readings and Cap. II margins are in the Notes of `vol8/bon-scon-c1-b.md` (last paragraph).
+- Pass 2: independent re-cut (6 strips, 270 px at 2.3x), 0 discrepancies.
+- **ASSEMBLED**: `vol8/bon-scon-c1-a.md` (pp.625-627, ¶1-19, 33 notes) + `vol8/bon-scon-c1-b.md` (pp.628-631, ¶20-40, 39 notes) via a script that joined the page drafts (marginalia moved into Notes, English `[...]` page-join markers removed, English quotation marks as « »). Cut at ¶20 = head of p.628 (no shared leaf). Ledger: c1-a `p.625 n.7:gutter`, c1-b `-` (right-block heads of pp.626-631 checked: all open on a numeral).
+- NEXT: Cap. II (`bon-scon-c2`): p.631 right column + lower left (nn.4-10) to the Cap. III heading on p.635. Plate extract p-632.. as needed (printed + 132; p-631 is on disk).
