@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 743-751 UNDER RULING 732
+>
+> **Done (read-only except gate-only rows):** `manual-review/vol8-appendix-vi-workclose-gate.md`. **Second footer read COMPLETE: 46 of 46 notes at 4x, 0 discrepancies** (the four corrected digits stand). Borderlines: `qna` restore as printed (744), `congaudebimus` and `praesertim` keep sound, p. 665 `in ea`/`in eo` reversal confirmed. Spot-check 19 restorations (16 on p. 664) 0 failures; bar-o class confirmed on 3 new p. 663 sites. English faithful, one minor (*sciolus*, 748). PASS 1 clean. `VOL8_WORKS` row + authorities +3 applied.
+> **NEXT:** coordinator applies the starred items 743-751 (751 = plate deletion p-663..666, keep p-667/669; 752 push has no star). Nothing pushed. Then App. III.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`, pp. 663–666) BUILT; NEXT = ITS WORK-CLOSE GATE
 >
 > **Built:** `vol8/bon-enov.md` (Epistola ad quendam novitium insolentem et instabilem; 18 numbered paragraphs + closing paragraph; 46 notes = 11+14+13+8; heading anchored n. 1, salutation n. 2; Explicit `EXPLICIT EPISTOLA AD QUENDAM NOVITIUM INSOLENTEM ET INSTABILEM.` unanchored; App. VII opens on p. 667, confirmed; live flags 0; 81 worn non-words restored, borderlines + the bar-o class (~45 sites, kept SOUND, 7x evidence) in its Notes). Registered (WORKS book 51 `dubium` `appendix: true`, WORK_FACTS, KNOWN_TOTALS_VOL8 663-666, run-over ledger `p.664 n.8:gutter`, works.tsv; NOT VOL8_WORKS/authorities). Citations + index rebuilt, no new slips. Suite green. Draft dir removed. Nothing pushed.
