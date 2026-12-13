@@ -1,9 +1,9 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. V (`bon-cvh`, pp. 658–662) NOT BUILT: PARTIAL DRAFT ONLY
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. V (`bon-cvh`, pp. 658–662): PAGES 658, 659, 660 DRAFTED; 661, 662 NOT STARTED
 >
-> **State:** `manual-review/draft-bon-cvh/` (`STATE.md` is the score): span and structure fixed, chunking proposal = ONE chunk, Latin of pp. 658–659 drafted (pass 1 only), crop script saved. NOT done: pp. 660–662 body, all footers, pass 2, English, apparatus, registry, suite. Nothing in `vol8/` or the registry; nothing pushed.
-> **NEXT:** a fresh builder session finishes App. V from `STATE.md` (then its gate).
+> **State:** `manual-review/draft-bon-cvh/` (`STATE.md` is the score): per-page `latin-/english-/notes-pNNN.md` for pp. 658-660 (35 notes = 10+10+15; worn forms restored 10+14+2; borderlines listed; marginalia and digit rulings recorded; geometry of 658/659/660 corrected). Pass 2 done for 658/659; **p. 660 had one full reading plus targeted 3.7x re-looks only — the gate owes it a true second pass.** NOT done: pp. 661-662 (body, footers, English, notes), assembly into `vol8/bon-cvh.md`, registry, suite. Nothing in `vol8/`, nothing pushed.
+> **NEXT:** a fresh builder session does pp. 661 then 662 page by page from `STATE.md`, then assembles and registers; then the work-close gate.
 
 > # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. IV (`bon-ccs`) APPLIED AND CLOSED (pending ONE footer discrepancy for Wilson); NEXT = RULING 718 CHECKPOINT, THEN APP. V
 >
