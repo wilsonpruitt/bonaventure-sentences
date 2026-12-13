@@ -12,7 +12,7 @@ pdf_pages: [801, 802, 803]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 669–671"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece II, Philomena, first half (standard A, rulings 708-755): strophes 1-47, pp. 669 (from the heading) to 671; 42 apparatus entries (5/18/19); body pass 1 at 2.5-3x plus tesseract differential and 6-7x plate reads of every flagged word (no second full visual pass: see Notes); footers read at 2.8-3x; gate pending"
+transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece II, Philomena, first half (standard A, rulings 708-755): strophes 1-47, pp. 669 (from the heading) to 671; 42 apparatus entries (5/18/19); body pass 1 at 2.5-3x plus tesseract differential and 6-7x plate reads of every flagged word; catch-up pass 2 done at 2x in strips with per-site 6-12x reads (see Notes); footers read at 2.8-3x, 4x re-read PARTIAL (see Notes); gate pending"
 format_version: 1
 ---
 
@@ -24,7 +24,7 @@ format_version: 1
 
 > 1. Philomena, praevia temporis amoeni,  
 > Quae recessum nuntias imbris atque coeni,  
-> Dum demulces[^p669-4] animos tuo cantu leni,  
+> Dum demulces[^p669-4] auimos tuo cantu leni,  
 > Avis praedulcissima, ad me, quaeso veni.  
 
 > 2. Veni, veni, mittam te, quo non possum ire,  
@@ -68,7 +68,7 @@ format_version: 1
 > *Oci, oci* clamitans illo suo more,  
 > Sic, quod sensim deficit cantus prae labore.  
 
-> 10. Sic qnassatis organis[^p670-6] huius philomenae,  
+> 10. Sic qnassatis organis[^p670-6] huins philomenae,  
 > Rostro tantum palpitans fit exsanguis pene.  
 > Sed ad nonam veniens moritur iam plene,  
 > Cum totius corporis dirumpuntur venae.  
@@ -79,7 +79,7 @@ format_version: 1
 > Mystice conveniunt legi Iesu Christi.  
 
 > 12. Restat, ut intelligas[^p670-8], esse philomenam  
-> Auimam virtutibus et amore plenam,  
+> Auimam virtutibns et amore plenam,  
 > Quae, dum mente peragrat patriam amoenam,  
 > Satis favorabilem texit cantilenam.  
 
@@ -139,18 +139,18 @@ format_version: 1
 > Denique depositum meum[^p670-16] tibi credo.  
 
 > 24. Oci, cantat tale cor gaudens in pressura,  
-> Dicens, quia dignum est, ut a creatura  
+> Dicens, quia dignnm est, ut a creatura  
 > Diligatur opifex talis mente pura,  
 > Ei cum exstiterit de se tanta cura[^p670-17].  
 
 > 25. Sic mens hoc diluculum transit meditando,  
 > Se ad Primam transferens vocem exaltando,  
 > Tempus acceptabile pie ruminando,  
-> In quo venit Dominus, carne se velando.  
+> Iu quo venit Dominus, carne se velando.  
 
 > 26. Tunc liquescit anima tota per amorem,  
 > Pavida considerans omnium auctorem,  
-> Vagientem parvulum[^p670-18] iuxta nostrum morem,  
+> Vagientem parvulum[^p670-18] inxta nostrum morem,  
 > Ut curaret veterem suorum languorem.  
 
 <!-- page 671 -->
@@ -161,7 +161,7 @@ format_version: 1
 
 > 28. Digne zelus vehemens est hic ardor dictus,  
 > Per quem sponte Dominus est caelorum victus[^p671-2],  
-> Cuius sanctis vinculis captus et constrictus,  
+> Cuins sanctis vinculis captus et constrictus,  
 > Pauperis infantuli pannis est amictus.  
 
 > 29. O praednlcis parvule, puer sine pari,  
@@ -170,11 +170,11 @@ format_version: 1
 > Tuis in obsequiis iugiter morari.  
 
 > 30. Heu me! cur non licuit mihi demulcere  
-> Vagientem parvulum et cum flente flere[^p671-4],  
+> Vagientem parvulnm et cum flente flere[^p671-4],  
 > Illos artus teneros sinu refovere  
 > Eiusque cunabulis semper assidere?  
 
-> 31. Puto, pius parvulus haec non abhorreret  
+> 31. Puto, pius parvulns haec non abhorreret  
 > Nec se a panperculo tangi prohiberet[^p671-5];  
 > Immo more parvuli forsan arrideret  
 > Et petenti veniam facile praeberet.  
@@ -187,7 +187,7 @@ format_version: 1
 > 33. O quam libens balneum ei praeparassem!  
 > O quam libens humeris aquam apportassem,  
 > In hoc libens Virgini semper ministrassem,  
-> Pauperisque parvuli pannulos lavassem[^p671-7]!  
+> Panperisque parvuli pannulos lavassem[^p671-7]!  
 
 > 34. Sic affecta, pia mens sitit paupertatem,  
 > Cibi parsimoniam, vestis vilitatem,  
@@ -239,7 +239,7 @@ format_version: 1
 > Magdalena sensit hoc, ei cum offensa  
 > Est dimissa, gratia multiplex impensa.  
 
-> 44. Et quid multa referam? Quotquot sunt secuti[^p671-16]  
+> 44. Et quid multa referam? Quotqnot sunt secuti[^p671-16]  
 > Tuum magisterium, a suis abluti  
 > Vitiis, sunt moribus optimis imbuti,  
 > Et ab hostis invidi fraude facti tuti.  
@@ -684,11 +684,13 @@ format_version: 1
 
 **Marginalia (carried here, not in the body; clipped in brackets, ruling 125).** p. 669 L: `Poeta ad avem.` (at strophe 1). p. 670 L: `Ad amicum de hac ave.` (str. 5), `Cantus avis ad matuti- / num.` (6-7), `Ad primam. / horam.` (7), `Tertiam.` (8), `Sextam.` (9), `Nonam.` (10), `Applicatio / horum my- / stica.` (11), `Generaliter / quoad singu- / las Horas.` (14); R (clipped at the scan edge): `Medita[tio] / specialis / Matutin[ae]` (printed `Matutioo`, at str. 17-18) and `Ad Prim[am].` (at str. 25). p. 671 L: `Tertiam.` (at str. 35). The two clipped heads on p. 670 R are recorded as visible, the supplied letters bracketed.
 
-**Worn forms restored as printed (rulings 670, 755; a clear non-word, closed-top glyph = n, open-top = u, read at 6-7x; decided per site).** p. 669 (1): `denuuties` (3.3). p. 670 (12): `secutns` (5.3), `mnsicum` (5.4), `qnod` (6.1), `dilnculo` (6.3), `anroram` (7.1), `cnm` (7.2), `qnassatis` (10.1), `Auimam` (12.2), `istnm` (17.1), `gratnite` (19.4), `ingiter` (21.2), `coadnnare` (22.1). p. 671 (6): `praednlcis` (29.1), `cni` (29.2), `panperculo` (31.2), `oscnlari` (32.3), `parvnli` (32.4), `iucolatu` (47.2). Total **19**. The English renders the sound word.
+**Worn forms restored as printed (rulings 670, 755; a clear non-word, closed-top glyph = n, open-top = u, read at 6-7x; decided per site).** p. 669 (1): `denuuties` (3.3). p. 670 (12): `secutns` (5.3), `mnsicum` (5.4), `qnod` (6.1), `dilnculo` (6.3), `anroram` (7.1), `cnm` (7.2), `qnassatis` (10.1), `Auimam` (12.2), `istnm` (17.1), `gratnite` (19.4), `ingiter` (21.2), `coadnnare` (22.1). p. 671 (6): `praednlcis` (29.1), `cni` (29.2), `panperculo` (31.2), `oscnlari` (32.3), `parvnli` (32.4), `iucolatu` (47.2). Total **19**, plus **11** added by the catch-up pass 2 (see the catch-up paragraph): **30**. The English renders the sound word.
 
 **Worn forms, borderline, kept sound (for the gate).** p. 669 `animos` (1.3), `unicum`, `nuntium`, `iugiter` (3.4). p. 670 `sensim` (9.4, `seusim`?), `rumpitur` (8.3, `ruumpitur`?), `mirificus` (18.4, initial m), `diluculo` (18.2, 25.1), `Cordium`, `considerans`, `dignum`. p. 671 `parvulus` (31.1), `iucunditatem` (34.3), `cui` (42.1), `Pauperis` (28.4), `iugiter` (29.4, 45.2), `Transitum`. The h/b class (`Cbristi` etc.) and the closed-e class are read as h and e as in piece I and not restored.
 
-**What was NOT done at this build (be honest at the gate).** (1) There was no second full visual pass of the body: pass 2 was a tesseract lat/eng differential over every body column plus 6-7x plate reads of about 70 flagged words, so unflagged worn forms (especially the n/u pairs in short words) may remain; the next session should run a true second pass at 2x in narrow strips on pp. 669-671 before the gate closes. (2) Footers were read once at 2.8-3x (digits of ed. 1 `1`, p. 669 n. 3's `85`, `273`, `314`, `14898`, `1887`, `1544` at 3-4x); the second 4x footer read is the gate's. (3) p. 669 n. 3 runs from the left footer block into the right block (the text passes at `... *vindicare S. Bonaventurae.* Vide Prolegomena c. III. a. 1. § 7.` / `Usi sumus lectionibus ...`), recorded in the run-over ledger; the right block's first lines were read in the second crop.
+**What was NOT done at this build (be honest at the gate; items (1) is now discharged and (2) partly, see the catch-up paragraph below).** (1) There was no second full visual pass of the body: pass 2 was a tesseract lat/eng differential over every body column plus 6-7x plate reads of about 70 flagged words, so unflagged worn forms (especially the n/u pairs in short words) may remain; the next session should run a true second pass at 2x in narrow strips on pp. 669-671 before the gate closes. (2) Footers were read once at 2.8-3x (digits of ed. 1 `1`, p. 669 n. 3's `85`, `273`, `314`, `14898`, `1887`, `1544` at 3-4x); the second 4x footer read is the gate's. (3) p. 669 n. 3 runs from the left footer block into the right block (the text passes at `... *vindicare S. Bonaventurae.* Vide Prolegomena c. III. a. 1. § 7.` / `Usi sumus lectionibus ...`), recorded in the run-over ledger; the right block's first lines were read in the second crop.
+
+**Catch-up session (2026-12-13, owed by the builder under rulings 709/732/754; not the gate).** (1) **Independent pass 2 of the body**, pp. 669-671, done at 2x in column strips (about 8 lines each) by reading word by word against the Latin, with no reliance on the tesseract flags; every worn-type candidate then decided per site at 6-12x (rulings 670/755), judged by contrast against the other n/u glyphs of the same word (closed flat top bar = n; open top, rounded base = u). **Eleven further sites restored as printed:** p. 669 `auimos` (1.3, was borderline `animos`); p. 670 `huins` (10.1), `virtutibns` (12.2), `dignnm` (24.2, was borderline `dignum`), `Iu quo` (25.4), `inxta` (26.3); p. 671 `Cuins` (28.3), `parvulnm` (30.2), `parvulns` (31.1, reversed from borderline), `Panperisque` (33.4), `Quotqnot` (44.1). No sound word was found wrongly restored; the 19 earlier restorations were all re-confirmed on the plate. English unchanged (every site is a non-word print of a sound word). **Borderlines now (kept sound):** p. 669 `unicum` (3.2); p. 670 `quasi` (8.1, `qnasi`?), `sensim` (`seusim`?), `rumpitur` (`ruumpitur`?), `mirificus` (initial m), `Cordium`, `considerans`; p. 671 `zelus` (28.1), `cunabulis` (30.4), `sinu` (30.3), `fletu` (36.1), `sitim` (36.2, final m worn), `Immo` (31.3, second m worn), `Tuum` (44.2), `iucunditatem` (34.3), `paupertatem` (34.1), `inflammatur` (46.3), the final `u` of `statu`/`conatu`/`reatu` (47.1/47.3/47.4), `cui` (42.1), `Pauperis` (28.4). Also noted: `diluculo`/`sursum`/`pausam`/`Deum`/`meum`/`Caputque` have open-topped u on the plate (sound). Mechanical glyph-shape screening was tried and abandoned (no discrimination at this print size); the decisions rest on the visual reads. (2) **Footers at 4x: PARTIAL, honest account.** The 4x re-read covered, on p. 669, the left footer block of n. 3 (lines 1-9) and, by a digit-focused 4x pass over every numeral-bearing token of all three footer blocks of p. 669 (`85`, `273`, `660`, `314`, `14898`, `26`, `1887`, `12`, `1544`, `§ 7` and every `ed. 1`; the `1893` and the Roman numerals `IV`, `VI`, `II`, `XIV`, `XV` were not separately re-read), confirmed every digit read as transcribed; no footer transcription error was found and no footer text changed. The full word-by-word 4x read of the remaining footers (p. 669 right block; p. 670 nn. 1-18; p. 671 nn. 1-19) was NOT completed in this session for lack of budget and remains owed: the work-close gate's 4x read must cover all of them as a first full 4x read, not only a second one.
 
 **Register (English).** *philomena* "nightingale" in the body of the poem and in the Greek gloss; *Oci, oci* is the bird's cry, left untranslated. *Horae* "Hours" capitalised for the canonical hours (Prime, Terce); *diluculum* "dawn"; *zabulus* "devil"; *demulcere* "soothe"; *coadunare* "unite"; *incolatus* "sojourn". Peccham is spelt *Peckham*, Hoveden "Hoveden", Hauréau as printed in French.
 
