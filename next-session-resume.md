@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. V (`bon-cvh`, pp. 658–662) NOT BUILT: PARTIAL DRAFT ONLY
+>
+> **State:** `manual-review/draft-bon-cvh/` (`STATE.md` is the score): span and structure fixed, chunking proposal = ONE chunk, Latin of pp. 658–659 drafted (pass 1 only), crop script saved. NOT done: pp. 660–662 body, all footers, pass 2, English, apparatus, registry, suite. Nothing in `vol8/` or the registry; nothing pushed.
+> **NEXT:** a fresh builder session finishes App. V from `STATE.md` (then its gate).
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. IV (`bon-ccs`) APPLIED AND CLOSED (pending ONE footer discrepancy for Wilson); NEXT = RULING 718 CHECKPOINT, THEN APP. V
 >
 > **Done:** `manual-review/appendix-iv-apply.md`. 722 (8 sites) + 723 (net: 32 more) = 40 worn non-words restored as printed in `vol8/bon-ccs.md`, borderline band recorded in its Notes; 725 English (*deificum* "deifying", ¶ 9 "whom"); 724 second footer read complete (18 notes, 4x): **1 discrepancy, NOT fixed, for Wilson:** p. 657 n. 8 `Gen. II, 28` (chunk Roman II) vs plate arabic `11, 28` (same thin pair as `Gen. 11, 31` beside it). Suite clean. Footer text unchanged, so no citations rebuild. Plates p-655...p-657 NOT deleted. Nothing pushed or deployed.
