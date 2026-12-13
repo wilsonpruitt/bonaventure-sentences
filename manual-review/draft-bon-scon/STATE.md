@@ -77,3 +77,13 @@ p625 pass 2: 0 discrepancies against pass 1.
 - Pass 2: independent re-cut (6 strips, 270 px at 2.3x), 0 discrepancies.
 - **ASSEMBLED**: `vol8/bon-scon-c1-a.md` (pp.625-627, ¶1-19, 33 notes) + `vol8/bon-scon-c1-b.md` (pp.628-631, ¶20-40, 39 notes) via a script that joined the page drafts (marginalia moved into Notes, English `[...]` page-join markers removed, English quotation marks as « »). Cut at ¶20 = head of p.628 (no shared leaf). Ledger: c1-a `p.625 n.7:gutter`, c1-b `-` (right-block heads of pp.626-631 checked: all open on a numeral).
 - NEXT: Cap. II (`bon-scon-c2`): p.631 right column + lower left (nn.4-10) to the Cap. III heading on p.635. Plate extract p-632.. as needed (printed + 132; p-631 is on disk).
+
+## Cap. II chunk (`bon-scon-c2`; session 2026-12-13, pp. 631 (Cap. II part), 632, 633 this session)
+Files: `latin-p631-capII.md`, `english-p631-capII.md`, `apparatus-p631-capII.md` (anchors [^p631-4..10]; nn.4-10 only).
+### p631 Cap. II part (six steps DONE, 2026-12-13)
+- Cap. II heading in the lower left (`CAPITULUM II.` / `De radice concupiscentiae.`, second line worn: `D?` `radi?e` `concupiscentic .`, kept sound, borderline). ¶1 Secundus ramus (left col to right col `...de ipsis.`); ¶2 Item, ex primo ramo; ¶3 Praecipue etiam festum (ends the page at `mortale peccatum.`; ¶4 opens p.632 or the page continues; see p632). Clean cut: none needed (the chunk spans pp. 631-635).
+- Worn AS PRINTED (6-9x plate; c for e kept as printed): pracfert (it.), ot (for et, `dolor amissi; ot`), rationcm (¶2), opcre (it.), dicm (it., `ut dicm Sabbati`), pcccati (it.), ncomeniis, mcchanicis (it.), scrvilia (it.), lcgislatoris, Romauos (n/u, clear u), Indaeus (clear n). Count: 12. Margin `sollicitudino` (o for e, as printed).
+- Borderline sound (kept): inordinate (it., last glyph z-like), adverterdum -> `advertendum` (printed `adverterdum`: r with a gap, a worn n; read as n, borderline), habere (`bere`, r worn to a bare stem), sanctifices (c lost), positivum (it., v worn, 2nd), qui (it., i lost), Continuatur (margin), non (n/u), hoc (`lioc`), occupatur, praeveniunt, De radice concupiscentiae (heading).
+- Footers nn.4-10 reused from the 4x read in c1-b's Notes (no new reading; digits there: Vers. 29. seqq.; Vers. 8.; Ioan. 8, 34; Serm. 9. c. 3. n. 3).
+- Pass 2: independent re-cut (260 px strips at 2.2-2.3x, different stride and offset, every strip of both columns), 0 discrepancies. Tesseract (lat, 3x): ~94 tokens flagged (most hyphen fragments), 25 zoomed at 4-8x.
+- [?]: none.
