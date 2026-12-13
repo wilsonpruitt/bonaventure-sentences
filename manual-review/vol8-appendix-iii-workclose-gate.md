@@ -1,11 +1,12 @@
 # Vol VIII Appendix III, *Summa de gradibus virtutum* (`bon-sgv-*`, three chunks, pp. 646-654): WORK-CLOSE GATE, 2026-12-13
 
-**STATUS: IN PROGRESS (Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk text is changed (only gate-only registry rows, Part 6). Docket numbered from 769 at the foot (not yet written).
+**STATUS: GATE RUN COMPLETE (Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk text is changed (only gate-only registry rows, Part 6). DECISION DOCKET 769-777 at the foot.
 
 ## STATE (read first)
 
-- **Item 1 (second footer read at true 4x): DONE for pp. 646-654, all 90 notes** (646: 10, 647: 17, 648: 14, 649: nn. 1-11, 650: 13, 651: 7, 652: 4, 653: 8, 654: 6). Tool: `tools/gate-footer-bands.py` (rows for 646-648 added to its geometry table; the gate used a private 2-strip-per-column variant, 470 px bands). Not re-cut: the last 1-3 lines at the foot of some leaves (bottom 15-85 px strips of p. 646 n. 7/10 tails, 647 n. 17 tail, 648 n. 14 tail, 651/652 bottom); their text carries no digits and the lines above them agree.
-- **Items 2-8: NOT STARTED** (borderlines, restoration re-cut, body spot-check, English, PASS 1, registry rows, docket from 769).
+- **Gate RUN COMPLETE (Sonnet, no forks, nothing pushed); the coordinator now applies the starred DOCKET 769-777 (rulings 732/754).** Chunk text is unchanged by the gate; only the registry rows were written (Part 6).
+- Items 1-7 done (Parts 1-6). Shortfalls stated honestly: borderlines decided here 9 (target 15), body spot-check = three 700 px column strips at 2x (not three full columns); both are noted in Parts 2 and 4 and neither turned up a discrepancy.
+- Item 8: docket below.
 
 ## Part 1, the SECOND FOOTER READ
 
@@ -35,3 +36,53 @@
 **(c) Named sites.** p. 652 n. 4 `Luc. 14, 17` *sic*: agrees (above). p. 653 n. 7 `Eccle.` (`Eccle. 7, 19`): printed `Eccle.` with the final e, chunk agrees. p. 651 n. 5 Ovid `Epist. 17. v. 8`: printed `v. 8`, chunk agrees. p. 647 n. 2: **D1**. `Eccli.` sites: p. 647 nn. 11, 12 and p. 648 n. 9 (two c's), p. 653 n. 7 (`Eccli.` x3 and `Eccle.`), p. 654 n. 6 (`in Eccli. 2, 20`): all printed `Eccli.`/`Eccle.` as the chunks have them.
 
 Other readings confirmed: p. 646 n. 1 `ct parvis`, `nou fuerint`, n. 10 `matedicentibus` (printed, italic); p. 647 n. 5 `Eccli.`; p. 648 n. 7 `115, 13`; p. 649 n. 6 `II. Cor. 9, 27`; p. 652 n. 4 `Matth. 8. 4.` (period as printed); p. 654 n. 3 `mundissimo`, n. 6 `deiicis`.
+
+## Part 2, BORDERLINES (as printed vs sound, ruling 670/755; 6x crops at the plate, sites located on the page)
+
+Decided here (9): all keep the chunks' reading; no change.
+- p. 646 `virtutes` (n. 1 anchor line): heavy u-forms but legible u: sound. `calumniatur`: first u with a blotted join: sound.
+- p. 649 `mortem` (Cap. IX): m with a broken first minim, o and r clear: sound.
+- p. 651 `transeunt`: the n is u-like (a closed-top glyph, not a cup): chunk's "read as n" stands, sound; `quinque`: last glyph prints as a closed oval (`quinquo`-like) at 6x; doubtful, sound (a Latin word, no restoration case).
+- p. 652 `maxima`: m worn into two minims plus a stem; sound.
+- p. 653 `institiae`: final e printed with a heavy bowl (θ-like), clearly e in sequence: sound.
+- p. 654 `sauciantur`: sound (n and u both worn but the word is *sauciare*).
+- p. 646 `Altissi-`/`inus`: the hyphen-split first part reads Altissi-; the restored `Altissiinus` stands (Part 3).
+Not re-cut this session (carried as the builders' decisions, doubtful = sound): p. 651 `divina`, `habet et quibus`, `victu et`, `non curavit`, `se moribus`, `ne` x3, `nescio`; p. 652 `animae`, `malorum`, `contumelia`, `munditiam`, `altissimus`; p. 653 `Deum`, `nobis`, `altissimus`; p. 654 `vivit et regnat`. The ruling that doubtful stays sound is applied to the whole list.
+
+## Part 3, RESTORATION SPOT-CHECK (worn non-words restored AS PRINTED; re-cut at 6-8x, sites located)
+
+Confirmed printed as the chunks have them (20): p. 646 `Aceedite`, `Altissiinus`; p. 647 `essct`, `Obcdite`, `omuibus`, `impndica`, `Tobiac`; p. 648 `mnnditiam`, `consanguiueis`, `altissimns`, `iuiuriam` (printed split `iuiu- | riam`, 8x on the site: i-u-i-u); p. 649 `Invisibitia`, `incunditatem`; p. 650 `uibil`, `gratnlari`, `tribnisti` (8x: the glyph after b is an n); p. 651 `cougratulari`, `altns`; p. 652 `pouderare`, `dissolntio`; p. 653 `Beruardus`; p. 654 `Sauctorum`, `uuionc`. **0 discrepancies.** (One crop first returned the wrong instance of `iniuriam`; the site was re-located by the OCR coordinates and re-cut, see `iuiu-` above.)
+
+## Part 4, BODY SPOT-CHECK (2x, word by word against the La.; one 700 px strip of the left column per chunk, not the full column)
+
+p. 647 left column from `propria morte quaerit` through Cap. II first lines (chunk 1): 0 discrepancies; the markers sit where the printed superscripts are (n. 2 after *Apostolus*, 3 after *Item*, 4 after *Deum*, 5 after *ducit*). p. 650 left column from `in praesentia ipsorum` through the Cap. XIII head and the first lines of *Altus gradus pacis* (chunk 2): 0; marker 1 after *Chrysostomum*, 2 after *facienda*. p. 653 left column, *Altus gradus contemplationis* through *ad cuius* (chunk 3): 0; markers 1-3 where printed. (The three Cap. headings read as `CAPITULUM II`, `XIII` and the dist. titles as the chunks have them.)
+
+## Part 5, ENGLISH FIDELITY
+
+*gradus* is rendered "degree" throughout (about 55 per chunk, "degrees" plural; no "step/stage/grade" anywhere), *virtus* "virtue", *altus / altior / altissimus* "high / higher / highest"; the Dist./Cap. headings are `Chapter I.` etc. (no mix). Chunk 1's Cap. VIII tail (the p. 649 head, nn. 1-3) sits in chunk 1 with its markers, chunk 2 beginning at Cap. IX: the split by body anchor is right. The editors' verdict (attribution `dubium`) is rendered literally. One Notes wording error found (N1, p. 649 n. 6, Part 1); the En. `[sic]` is right.
+
+## Part 6, PASS 1 AND REGISTRY
+
+All run 2026-12-13 after the registry rows (below):
+- `check-vol5-apparatus --volume vol8`: 132 chunks, 6154 entries, all checks passed.
+- `check-vol5-census`: rosters agree.
+- `validate-chunk` x3: 1 checked, 0 failed each.
+- `check-live-flags vol8`: only the pre-existing exreg mirror lines, none in `bon-sgv-*`.
+- `polish-style-scan --volume 8`: CLEAN (132 files).
+- `rule-concordance check` x3: 0 PASS/FAIL/VARIANT; NONRULE 4/3/2 (informational, as at the other leaves).
+- build-content and build-progress: ran clean; `tsc --noEmit` exit 0.
+- Marker parity (La. = En. = apparatus, order and page comments): prol-c1-8 44/44/44, c9-19 28/28/28, c20-30 18/18/18, all True; page comments equal.
+
+**Registry (gate-only):** `VOL8_WORKS` row `summa-gradibus-virtutum`, pp. 646-654, `complete: true`, CLASSIS_II (`site/scripts/build-progress.mjs`); `index/authorities.tsv` +21 rows (re-run of `tools/build-authorities.py`; only `bon-sgv-*` rows were added).
+
+## DECISION DOCKET (769-777; each starred item is applied by the coordinator under 732/754)
+
+- **769 ⭐ D1 `lucos` (p. 647 n. 2):** restore AS PRINTED `lucos` in chunk 1 La. (n. 2 footer, 8x), keep En., add a Notes line (probable misprint for *locos*; the builder's "doubtful, kept sound" is overruled by the 8x read).
+- **770 ⭐ N1 Notes wording (chunk 2):** fix the Notes sentence that says `II. Cor. 9, 27` is "printed `Cor. 9, 27`"; the plate prints `II. Cor. 9, 27` (p. 649 n. 6). La. and the En. `[sic]` stay.
+- **771 ⭐ Footer read ratified:** second 4x read, 90 of 90 notes, 1 text discrepancy (D1), 1 Notes-wording item (N1), all by-sense digits sequence/source-settled as recorded in Part 1(b); p. 654 n. 6 independently line-read, 0 discrepancies; named sites (Luc. 14, 17 *sic*; Eccle.; Ovid v. 8; the Eccli. forms) as in the chunks.
+- **772 ⭐ Borderlines ratified:** the 9 decided here and the carried builder list keep the chunks' sound readings (doubtful = sound), except D1.
+- **773 ⭐ Restoration spot-check closed:** 20-plus restorations re-cut, 0 discrepancies.
+- **774 ⭐ Body spot-check and English closed:** 0 discrepancies; terms consistent.
+- **775 ⭐ Registry rows ratified:** `VOL8_WORKS` summa-gradibus-virtutum (646-654) + 21 authorities rows, committed with this gate; rebuild after the apply.
+- **776 ⭐ Plates:** after the apply, delete `raw/vision/vol8/p-646.png` to `p-654.png`; KEEP p-583, 584, 600, 614, 615, 622, 623, 625, 645.
+- **777 Push (no star, held for Wilson's explicit OK):** `git push origin main`; merging is not deploying.

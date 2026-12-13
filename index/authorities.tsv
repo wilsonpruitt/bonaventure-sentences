@@ -21297,6 +21297,27 @@ bon-sermo-n23-41	8	p446-1	aristotle	de-anima		cited	1	text. 35. (c. 2. in fine)	
 bon-sermo-n23-41	8	p446-1	aristotle	ethica-nicomachea		cited	1	c. 13.	1.13	title	Aristot. … I. Ethic. c. 13.
 bon-sermo-n23-41	8	p446-4	glossa	interlinearis		cited				title	Glossa … interlinearis
 bon-sermo-n23-41	8	p446-7	augustine	sermones		cited		315. (alias 93. de Diversis) c. 6. n. 9	315.93.6.9	title	August. Serm. 315. (alias 93. de Diversis) c. 6. n. 9
+bon-sgv-c20-30	8	p652-4	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 38. c. 12.).
+bon-sgv-c20-30	8	p653-5	augustine	de-agone-christiano		cited		c. 8. n. 9	8.9	body-join+note-title	Augustinus … De Agone christiano, c. 8. n. 9: Sed quoniam mundus animas rationales per se ipse Deus curat, sive in optimis 
+bon-sgv-c20-30	8	p654-6	augustine			cited		c. 3. seq.	3	no-title	August., c. 3. seq. et Tract. de caritate, inter opera
+bon-sgv-c20-30	8	p654-6	bernard	epistolae		cited		55.	55	title	Bernardi … Epist. 55.
+bon-sgv-c20-30	8	p654-6	bernard	epistolae		cited		140.	140	title	Bernardi … Epist. 140.
+bon-sgv-c20-30	8	p654-6	augustine	confessiones		cited	9	c. 1. n. 1.	9.1.1	title	August. … IX. Confess. c. 1. n. 1.
+bon-sgv-c20-30	8	p654-6	gregory-the-great	moralia		cited	18	c. 9. n. 16.	18.9.16	title	Gregorius XVIII. Moral. c. 9. n. 16.
+bon-sgv-c20-30	8	p654-6	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sgv-c20-30	8	p654-6	augustine			cited		c. 5.	5	no-title	August., c. 5.]: «Magna Dei pietas et ineffabilis bonitas, qui hominem ad vitam aeternam praedestinatum, mori non permittit, nisi in eo stat
+bon-sgv-c9-19	8	p651-1	augustine	enarrationes-in-psalmos		cited		101. serm. 1. n. 4.	101.1.4	title	August. Enarrat. in Ps. 101. serm. 1. n. 4.
+bon-sgv-prol-c1-8	8	p646-7	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sgv-prol-c1-8	8	p646-7	rabanus-maurus	in-matthaeum		cited	1	7, 11	1.7.11	title	Raban. I. in Matth. 7, 11
+bon-sgv-prol-c1-8	8	p646-7	bede	in-lucam		cited	2	7, 31	2.7.31	title	Bedam II. in Luc. 7, 31
+bon-sgv-prol-c1-8	8	p646-7	hilary	in-matthaeum		cited		c. 4. n. 27	4.27	title	Hilar. in Matth. c. 4. n. 27
+bon-sgv-prol-c1-8	8	p646-7	ambrose	in-lucam		cited	5	n. 75.	5.75	title	Ambros. V. in Luc. n. 75.
+bon-sgv-prol-c1-8	8	p646-9	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-sgv-prol-c1-8	8	p646-9	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sgv-prol-c1-8	8	p647-10	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sgv-prol-c1-8	8	p647-11	rabanus-maurus	in-ecclesiasticum		cited	4	19, 23	4.19.23	title	Raban. IV. in Eccli. 19, 23
+bon-sgv-prol-c1-8	8	p648-1	jerome	epistolae		cited		52. (alias 2.) n. 5	52.2.5	body-join+note-title	Hieronymum … Epist. 52. (alias 2.) n. 5: Crebra munuscula... et oblatos ac degustatos cibos blandasque et dulces litterulas
+bon-sgv-prol-c1-8	8	p648-2	augustine	sermones		cited		162. (alias Fragmentum 3.)	162.3	title	August. Serm. 162. (alias Fragmentum 3.)
 bon-sol-c1-n1-9	8	p29-8	ambrose	sermones		cited		4.	4	body-join+note-title	Ambrosium … Serm. 4. in Ps. 118, 27. n. 12: « Ordinis ignorantia conturbat negotiorum naturam formamque meritorum »; ibid.
 bon-sol-c1-n1-9	8	p29-8	ambrose	in-psalmos		cited		118, 27. n. 12	118.27.12	body-join+continued	… in Ps. 118, 27. n. 12
 bon-sol-c1-n1-9	8	p30-1	bernard	meditationes-piissimae	true	cited		c. 1. n. 1	1.1	inter-opera	Meditationibus piissimis de cognitione humanae conditionis (inter opera Bernardi), c. 1. n. 1, ubi pr

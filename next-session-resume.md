@@ -1,4 +1,4 @@
-**TOP (2026-12-13, App. III *Summa de gradibus virtutum*):** BUILT, all three chunks: `bon-sgv-prol-c1-8` (44 notes), `bon-sgv-c9-19` (28), `bon-sgv-c20-30` (Cap. XX-XXX, pp. 651-654, 18 notes: 652=4, 653=8, 654=6; Explicit on p. 654 fixed on the plate). NEXT = the App. III work-close gate, over all three chunks, pp. 646-654. Then App. II and I.
+**TOP (2026-12-13, App. III *Summa de gradibus virtutum*):** BUILT (3 chunks, 90 notes) and the WORK-CLOSE GATE RUN (`manual-review/vol8-appendix-iii-workclose-gate.md`; docket 769-777). Footer read 90/90: D1 `lucos` (p. 647 n. 2), N1 a Notes wording fix in chunk 2; registry rows written. NEXT = coordinator applies 769-776 (then plate deletion, keep list in 776), push 777 held; then App. II and I.
 
 # Bonaventure Sentences — Next Session Resume
 
