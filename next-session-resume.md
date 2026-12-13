@@ -1,5 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — VOL VIII APPENDIX I–VII SCOUTED; NEXT = WILSON RULES 708–721
+>
+> **Done (scouting only):** `manual-review/vol8-appendix-pilot-scouting.md`. The Appendix body is **pp. 583–678 (96 leaves)**, not 581–688: p. 581 half-title (*dubia*), 582 blank, **p. 678 = last body page** (`EXPLICIT CORONA B. MARIAE VIRGINIS`); **p. 679 = Index alphabeticus** (to 750), Index generalis 751–757, Corrigenda 758 (three of them touch App. I). Seven works open on fresh leaves: I *Speculum disciplinae* 583–622 (40 pp) · II *Speculum conscientiae* 623–645 (23) · III *Summa de gradibus virtutum* 646–654 (9, 30 capitula) · IV *Collatio de contemptu saeculi* 655–657 (3) · V *Compendium de virtute humilitatis* 658–662 (5) · VI *Epistola ad quendam novitium* 663–666 (4) · VII *Rhythmica* 667–678 (12; FIVE verse pieces sharing leaves). No text overlap with the corpus. All seven *dubium*; I, II, V, VI by another hand (Bernard of Bessa for I and VI).
+> **Burn (PRED):** full XXIV standard ≈ **22M** (I 9.2 · II 5.3 · III 2.1 · IV 0.9 · V 1.2 · VI 1.0 · VII 2.4), reduced standards ≈ 14.6M / 9.6M. Scope was already ruled in principle (setup ruling 5; Vol VII Appendix precedent), unpriced.
+> **NEXT:** Wilson answers docket **708–721** ("approve all" = the ⭐ items; **720 model + go and 721 push carry no ⭐**). Then, if go, pilot on App. IV. 24 sample plates were extracted into `raw/vision/vol8/` (item 719). Push 707 and 721 still await Wilson's word; nothing pushed or deployed.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-12) — OPUSC. XXIV (LEGENDA MINOR) IS CLOSED; NEXT = APPENDIX I–VII (p. 581 on)
 >
 > **Done:** the apply session ran rulings 695–705 (`manual-review/legenda-minor-apply-gate.md`): `derolionis` (p. 571 n. 5) and `Cumqne` (p. 577) restored as printed after plate re-cuts, Notes lines for 698–701/703, four English normalisations (702), suite clean, plates p-565…p-580 deleted (p-581 kept). Nothing pushed or deployed; push (707) awaits Wilson's own word.
