@@ -13,3 +13,9 @@ Layout lessons: body y 285-2170, two columns (left x 130-910, right x 1010-1900 
 Anchors: footnote ids `pNNN-k`, `-b` continues p. 672 n. 1 (p. 671 note 19 is the last of -a). Front matter id `bon-rhy-philomena-b`, division 2; register -b: KNOWN_TOTALS_VOL8 672-674, ledger row, and the piece's end (where piece III *Meditatio* begins, check on p. 674 or 675: the Index says the next piece heading page).
 
 ## UPDATE 2026-12-13: -a catch-up done (pass 2 at 2x + per-site reads, 11 restorations; footers 4x PARTIAL, digit pass only, rest owed to the gate; see the chunk's Notes).
+
+## HANDOFF 2026-12-13 (budget stop, between steps of p673)
+Done: p672 fully (body, pass 2, net partial, footers 4x, apparatus: p/672_app.md, text p/672_final.txt). p673 body + pass 2 (p/673_final.txt). p673 footers: left block read at 4x, right block nn.10-14 read; see p/673_app_partial.md (contains re-read flags).
+Owed: p673 footers right block end (nn.15-17/18, recount; strips halves.py 673 1015 1990 y2150-2330 not yet viewed), clean wording of nn.9 and 14; -us/-um net sweep pp.672-673 at 5x; ALL of p674 (body pass 1+2, net, Explicit, piece III start, footers split by body anchor); English; chunk assembly; registry; suite; git rm this dir; resume.md top block. Nothing in vol8/ or registry has been touched; no commit.
+Marginalia: p672 left "Ad Sextam." at str.48; p673 right "Ad Nonam." at str.78; p674 margins not yet looked at.
+Tools (python3.11) in this dir: strips.py halves.py px.py wb.py show.py mcrop.py diffocr.py (nu.py abandoned).
