@@ -7827,6 +7827,9 @@ KNOWN_TOTALS_VOL8 = {
     669: 7, # nn.1-2 bon-rhy-laudismus (strophes 29-39 and the Explicit), nn.3-7 bon-rhy-philomena-a (heading anchor n.3, which runs over the gutter, then demulces, amicum, pia, elegi). Plate-counted at the builds (2026-12-13).
     670: 18, # bon-rhy-philomena-a (strophes 5-26; L block nn.1-8 / R nn.9-18). Plate-counted at the build (2026-12-13).
     671: 19, # bon-rhy-philomena-a (strophes 27-47; L block nn.1-10 / R nn.10-19, n.10 runs over the gutter, dolo-|res). Plate-counted at the build (2026-12-13).
+    672: 16, # bon-rhy-philomena-b (strophes 48-68; L block nn.1-8 / R nn.9-16). Plate-counted at the build (2026-12-13).
+    673: 17, # bon-rhy-philomena-b (strophes 69-86; L block nn.1-9 / R nn.10-17; the numeral of n.16 prints like 18, the body anchor is 16). Plate-counted at the build (2026-12-13).
+    674: 2, # nn.1-2 bon-rhy-philomena-b (strophes 87-90 and the Explicit; the leaf prints 11 notes: nn.3-11 belong to piece III, De septem verbis Domini in cruce, the next chunk, and are not counted here; set to 11 when it is built). Plate-counted at the build (2026-12-13).
 }
 
 KNOWN_TOTALS_BY_VOL = {

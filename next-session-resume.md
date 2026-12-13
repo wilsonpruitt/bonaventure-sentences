@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE II (*PHILOMENA*) COMPLETE (`-a` pp. 669-671, `-b` pp. 672-674); NEXT = PIECE III (*DE SEPTEM VERBIS DOMINI IN CRUCE*), THEN THE WORK GATE
+>
+> **Done:** `vol8/bon-rhy-philomena-b.md` (strophes 48-90, `EXPLICIT PHILOMENA.`, 35 notes 16/17/2, 17 worn non-words restored as printed, p. 673 recounted to 17 (n. 16's numeral prints like `18`), pass 2 no discrepancies, `[?]` 0). Registered (KNOWN_TOTALS_VOL8 672:16 673:17 674:2, ledger `-`). Suite clean. Draft dir removed. Not pushed.
+> **Piece III starts mid-p. 674** (about 0.27 down, below the Explicit): heading `III. DE SEPTEM VERBIS DOMINI IN CRUCE` anchor n. 3, then `Primum Verbum.` **Hand-off: p. 674 footers nn. 3-11** (n. 3 on the heading, runs over the gutter at `Paucas tan- | tum`; nn. 4 `nostrum`, 5 `Dicens`, 6 `mitissima`, 7 `diceret`, 8 `diceret`, 9 `laetus`, 10 `tota`, 11 `neque`); set KNOWN_TOTALS_VOL8 674 to 11 and add the ledger row `p.674 n.3:gutter` there. Gate debts for Philomena: borderline u/n list in `-b` Notes; `-a` footers first full 4x read was done, second read is the gate's.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII PIECE II (*PHILOMENA*) CHUNK `-a` BUILT (pp. 669-671, strophes 1-47); NEXT = CHUNK `-b` (pp. 672-674), THEN THE GATE
 >
 > **Done:** `vol8/bon-rhy-philomena-a.md` (47 strophes, 42 notes 5/18/19, heading anchored n. 3 with the editors' verdict translated in Notes, 19 worn non-words restored as printed, borderlines listed, marginalia in Notes, `[?]` 0). Cut on the p. 671/672 page+strophe boundary. Registered (KNOWN_TOTALS_VOL8 669:7 670:18 671:19, WORKS division 2, ledger two gutter runovers). Suite clean. Not pushed.
