@@ -7813,6 +7813,9 @@ KNOWN_TOTALS_VOL8 = {
     646: 10, # bon-sgv-prol-c1-8 (App. Opusc. III opens; Prologus heading anchor n.1, Cap. I). Plate-counted at the build (2026-12-13).
     647: 17, # bon-sgv-prol-c1-8 (Cap. I end, Cap. II-IV begun). Plate-counted at the build (2026-12-13).
     648: 14, # bon-sgv-prol-c1-8 (Cap. IV end-VIII). Plate-counted at the build (2026-12-13).
+    649: 11, # SHARED by body anchor: nn.1-3 bon-sgv-prol-c1-8 (Cap. VIII tail) / nn.4-11 bon-sgv-c9-19 (Cap. IX on).
+    650: 13, # bon-sgv-c9-19 (Cap. XII end-XV).
+    651: 7, # bon-sgv-c9-19 (Cap. XVI-XIX); Cap. XX heading opens with no anchored note (chunk 3 bon-sgv-c20-30).
     655: 12, # bon-ccs (App. Opusc. IV opens; display heading anchor n.1 + paragraphs 1-4 to *providerent*). Plate-counted at the build (2026-12-12).
     656: 14, # bon-ccs (paragraph 4 end-9 head). Plate-counted at the build (2026-12-12).
     657: 9, # bon-ccs (paragraph 9 tail-11, the Explicit; the work ends mid-leaf). Plate-counted at the build (2026-12-12).

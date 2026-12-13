@@ -7,12 +7,12 @@ type: opusculum
 attribution: "dubium"
 title_la: "Summa de gradibus virtutum"
 title_en: "Summa of the Degrees of Virtues"
-printed_pages: [646, 647, 648]
-pdf_pages: [778, 779, 780]
-source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 646–648"
+printed_pages: [646, 647, 648, 649]
+pdf_pages: [778, 779, 780, 781]
+source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 646–649"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum III, chunk 1 of 3 (Prologus + Cap. I-VIII), draft; catch-up pass complete except the plate-wide 6-8x net (see Notes); 41 apparatus entries (10/17/14); gate pending"
+transcription_status: "Vol VIII Appendix Opusculum III, chunk 1 of 3 (Prologus + Cap. I-VIII, pp. 646-648 and the head of p. 649), draft; catch-up pass complete except the plate-wide 6-8x net on pp. 646-648 (see Notes); 44 apparatus entries (10/17/14/3); gate pending"
 format_version: 1
 ---
 
@@ -122,6 +122,16 @@ Item, altus, propter veritatem res temporales in periculo ponere; altior, res et
 
 Altus gradus paupertatis est relinquere res temporales; altior, relinquere amicos saeculares et spirituales; altissimus, relinquere se ipsum, quia talis amore proprio et voluntate propria se privat. In omnibus his fuit Christus.
 
+<!-- page 649 -->
+
+Item, altus est pro transitoriis non sollicitari; altior, ea non appetere; altissimus, oblata respuere. In secundo gradu fuit Apostolus, qui nullius *aurum ct argentum aut vestcm concupivit*[^p649-1]. In tertio fuit Daniel, qui dixit regi Baltassar: *Munera tua sint tibi* etc.
+
+Item, altus, nolle habere certum hospitium, sicut Christus *non habebat, ubi caput suum reclinaret*[^p649-2]; altior, nolle habere certum locum nec vestimentum nec victum tempore sanitatis; altissimus, nolle habere certum victum et vestitum tempore infirmitatis vel mortis. In ultimo gradu fuit Christus in hora mortis.
+
+Item, in alto gradu est qui propter hoc eligit paupertatem, ut a transitoriis sollicitudinibus exuatur; in altiori est, qui propter hoc eligit paupertatem, ut virtutibus et donis spiritualibus ditetur; in altissimo, qui eligit paupertatem, ut in sessione sua caput suum, scilicet Christus, in iudicio glorificetur[^p649-3].
+
+Item, in alto est qui nihil proprii habet in speciali; in altiori, qui nihil proprii habet in communi ad annum, vel ad longum tempus; in altissimo est, qui nihil proprii habet in communi nec ad unum diem.
+
 ## English
 <!-- page 646 -->
 
@@ -225,6 +235,16 @@ Likewise, a high degree, to put temporal goods in danger for the sake of the tru
 #### *The degrees of poverty.*
 
 The high degree of poverty is to leave temporal goods; higher, to leave friends, worldly and spiritual; highest, to leave oneself, because such a one deprives himself of self-love and of his own will. In all these Christ stood.
+
+<!-- page 649 -->
+
+Likewise, a high degree is not to be anxious about transitory things; higher, not to desire them; highest, to refuse what is offered. In the second degree stood the Apostle, who *coveted no man's silver, or gold, or apparel*[^p649-1]. In the third stood Daniel, who said to king Baltassar: *Thy rewards be to thyself,* etc.
+
+Likewise, a high degree is to be unwilling to have a fixed lodging, as Christ *had not where to lay his head*[^p649-2]; higher, to be unwilling to have a fixed place, or garment, or food in time of health; highest, to be unwilling to have fixed food and clothing in time of sickness or of death. In the last degree stood Christ in the hour of death.
+
+Likewise, he is in a high degree who chooses poverty for this reason, that he may be freed from anxieties about transitory things; in a higher, he who chooses poverty that he may be enriched with virtues and spiritual gifts; in the highest, he who chooses poverty that in his session his head, namely Christ, may be glorified in the judgment[^p649-3].
+
+Likewise, he is in a high degree who has nothing of his own in particular; in a higher, he who has nothing of his own in common for a year, or for a long time; in the highest, he who has nothing of his own in common, not even for one day.
 
 ## Apparatus
 
@@ -392,15 +412,30 @@ The high degree of poverty is to leave temporal goods; higher, to leave friends,
 
      **En.** 2 Cor. 12:15: But I most gladly will spend and be spent myself for your souls, although loving you more, I be loved less.
 
+[^p649-1]: **La.** Act. 20, 33. — Subinde allegatur Dan. 5, 17.
+
+     **En.** Acts 20:33. — Next Dan. 5:17 is alleged.
+
+
+[^p649-2]: **La.** Matth. 8, 20. et Luc. 9, 58.
+
+     **En.** Matt. 8:20 and Luke 9:58.
+
+
+[^p649-3]: **La.** Cfr. Matth. 19, 28.
+
+     **En.** Cf. Matt. 19:28.
+
+
 ## Notes
 
-**APPENDIX OPUSCULUM III, *SUMMA DE GRADIBUS VIRTUTUM*, CHUNK 1 OF 3 (Prologus and Cap. I-VIII, pp. 646-648; PDF 778-780).** `type: opusculum`, `attribution: "dubium"`. Chunks 2 (pp. 649-651, Cap. IX-XVIII proposed) and 3 (pp. 652-654, Cap. XIX-XXX proposed) are NOT yet built; the plates p-649 to p-653 are extracted in `raw/vision/vol8/`. The cut at p. 648 falls on a capitulum boundary (Cap. VIII ends "In omnibus his fuit Christus.").
+**APPENDIX OPUSCULUM III, *SUMMA DE GRADIBUS VIRTUTUM*, CHUNK 1 OF 3 (Prologus and Cap. I-VIII, pp. 646-648 and the head of p. 649; PDF 778-781).** `type: opusculum`, `attribution: "dubium"`. Chunk 2 is `bon-sgv-c9-19` (Cap. IX-XIX, pp. 649-651) and chunk 3 will be `bon-sgv-c20-30` (Cap. XX-XXX, p. 651 from the Cap. XX heading to p. 654). **The chunk ends at the end of Cap. VIII, which is NOT at the foot of p. 648:** the session-1 builder cut at the p. 648 page foot, but the capitulum is Quaracchi's citation unit and Cap. VIII's last four paragraphs (*Item, altus est pro transitoriis non sollicitari* ... *nec ad unum diem*) stand at the head of p. 649, above the Cap. IX heading. They were moved here from the p. 649 draft by the coordinator's chunking decision (2026-12-13), with their three footers (p. 649 nn. 1-3) and marginalia. **Page 649 is therefore split between chunks 1 and 2 by BODY ANCHOR:** nn. 1-3 (anchors on *aurum et argentum aut vestem*, *non habebat, ubi caput suum reclinaret*, *caput suum, scilicet Christus, in iudicio glorificetur*) are Cap. VIII's and stand here; nn. 4-11 (Cap. IX onward) belong to `bon-sgv-c9-19`.
 
 **Verdict of the editors (Prolegomena c. III art. 1 § 3; p. 646 n. 1).** The editors judge the work to be among the doubtful writings and to be rejected ("nihilominus eam inter dubia opera reiiciendam censemus"), found in codices A-E and corrupted by insertions ("insertionibus corruptum"). See the p. 646 apparatus n. 1 for the text.
 
-**Counts.** Apparatus entries: p. 646 = 10, p. 647 = 17, p. 648 = 14; total **41**, all anchored. On p. 646 the display block "OPUSCULUM III / SUMMA DE GRADIBUS VIRTUTUM" is unanchored; n. 1 sits on the Prologus heading, n. 5 on the Cap. I heading. Cap. II-VIII headings carry no anchors. Page breaks inside paragraphs carry `<!-- page NNN -->` inline.
+**Counts.** Apparatus entries: p. 646 = 10, p. 647 = 17, p. 648 = 14, p. 649 nn. 1-3 = 3; total **44**, all anchored. On p. 646 the display block "OPUSCULUM III / SUMMA DE GRADIBUS VIRTUTUM" is unanchored; n. 1 sits on the Prologus heading, n. 5 on the Cap. I heading. Cap. II-VIII headings carry no anchors. Page breaks inside paragraphs carry `<!-- page NNN -->` inline.
 
-**Marginalia (carried here; right-margin forms clipped at the scan edge, ruling 125).** The margins carry `Dist. I.` to `Dist. VI.` marks, one per "Item" paragraph (Cap. V runs to Dist. VI), plus `Notandum.` on p. 646. On p. 648: left `Dist. V.` (last paragraph of Cap. IV), Cap. V `Dist. I.` to `Dist. VI.`, Cap. VI `Dist. I.`; right `[Dist. II.]`, `[Dist. III.]`, `[Dist. IV.]`, `[Dist. V.]` (Cap. VI), then Cap. VII `[Dist. I.]`, `[Dist. II.]`, `[Dist. III.]`, `[Dist. IV.]`, and `[Dist. I.]` for Cap. VIII; the right-hand forms are cut by the gutter shadow and are bracketed.
+**Marginalia (carried here; right-margin forms clipped at the scan edge, ruling 125).** The margins carry `Dist. I.` to `Dist. VI.` marks, one per "Item" paragraph (Cap. V runs to Dist. VI), plus `Notandum.` on p. 646. On p. 648: left `Dist. V.` (last paragraph of Cap. IV), Cap. V `Dist. I.` to `Dist. VI.`, Cap. VI `Dist. I.`; right `[Dist. II.]`, `[Dist. III.]`, `[Dist. IV.]`, `[Dist. V.]` (Cap. VI), then Cap. VII `[Dist. I.]`, `[Dist. II.]`, `[Dist. III.]`, `[Dist. IV.]`, and `[Dist. I.]` for Cap. VIII; the right-hand forms are cut by the gutter shadow and are bracketed. On the head of p. 649 (left margin, the four moved paragraphs of Cap. VIII): `Dist. II.`, `Dist. III.`, `Dist. IV.`, `Dist. V.`.
 
 **Worn forms restored as printed (ruling 755; clear non-words, zoom-checked at 5-8x).** p. 646: `Aceedite`, `ct facies` (italic), `Altissiinus`; in the footer (n. 1 La.) `ct parvis` and `nou fuerint` (restored at the catch-up read, plate zoom 8x: `nou` plainly n-o-u). p. 647: `essct`, `dilcctioncm` (italic), `ct ipsum`, `Obcdite`, `ctiam`, `Iteu`, `quac` (italic), `omuibus`, `impndica`, `Tobiac`, and the italics `vcrbis`, `sc`, `cius`, `plcna`, `cordc`. p. 648: `mnnditiam` (catch-up zoom 7x confirms as printed), `iuiuriam` (zoomed 8x at the second catch-up: printed `iuiu-` / `riam`, both glyphs clear u), `consanguiueis` (8x: the glyph in the n place is a clear u, no arch), and `altissimns` x2 (Cap. VI, `altissimns, misereri inimicis`; Cap. VII, `altissimns, libenter vivere`; 8x: the u place is a clear n with arch; the other eight `altissimus` of p. 648 read sound).
 
@@ -413,3 +448,5 @@ The high degree of poverty is to leave temporal goods; higher, to leave friends,
 **Verification (two catch-up sessions, 2026-12-13; honest, for the gate).** Done: p. 646 body pass 2 at 2x, 0 discrepancies; p. 646 footers n. 1-10 at true 4x, 0 beyond the two restorations; p. 647 body pass 2 at 2x, whole body and margins, 0 discrepancies; computational worn-form net on pp. 646-648 (see the earlier list: `corporis`, `neutrum`, `hunc`, `detestari` reversed, `mnnditiam`, `in purgatorio`). Second catch-up: p. 647 footers n. 1-17 at true 4x (400 px source bands, x4, both columns, every digit and word): 2 corrections, `Ecli.` to `Eccli.` in n. 11 and n. 12 (printed with two c, zoom 8x); all digits as read (worn 1 like 4 in `Ps. 115, 16`, `Mich. 6, 14`, `Ioan. 13, 15`, `13, 23`, `c. 14`, `Dan. 13, 8`). p. 648 independent body pass 2 at 3x (520 px source strips, both columns plus the left-column line ends to x 1135 and the right margin to the scan edge), word by word: 0 discrepancies against the Latin; marginalia as recorded; worn sites decided at 8x (see above), 0 new non-words. p. 648 footers n. 1-14 at true 4x: 1 correction, `Ecli.` to `Eccli.` in n. 9 (`Eccli. 30, 24`); digits as read (`6, 18`, `1, 21`, `2, 20`, `68, 21`, `11, 17`, `115, 13`, `31, 16`, `29, 15`, `19, 21`, `18, 3`, `24, 11`, `12, 15`). Still NOT done: the plate-wide 6-8x net over every page body (only the computational net and the sites above). `[?]`: none.
 
 **Outbound links (ruling 715).** Footers cross-refer to Opusc. I, *De triplici via*, and to p. 196 n. 3 (see p. 646 apparatus); no re-hosting. English follows the register: *gradus* "degree", Scripture in Douay-style English.
+
+**Head of p. 649 (Cap. VIII tail, moved here 2026-12-13).** Drafted in the chunk-2 session at the full standard (body pass 1 and an independent pass 2 at 2x and more, offset bands, 0 discrepancies; footers p. 649 nn. 1-3 at true 4x; net with plate decisions at 6-9x). Worn forms restored as printed in these four paragraphs: `aurum ct argentum aut vestcm` (italic, c for e twice, n. 1's anchor sits on the same phrase). The p. 649 footer corrections against the text layer that belong here: n. 1 `Act. 20, 33` (layer `2(1, 33`) and `Dan. 5, 17` (layer `.-j, 17`), n. 2 `Matth. 8, 20` (layer `R, 20`) and `Luc. 9, 58` (layer `38`), n. 3 `Matth. 19, 28` (layer `2S`).
