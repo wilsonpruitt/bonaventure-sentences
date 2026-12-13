@@ -1,5 +1,9 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13, later) — APP. VII (*RHYTHMICA*) WORK-CLOSE GATE: SESSION 1 OF 2 DONE (PARTIAL); NEXT = GATE SESSION 2
+>
+> **Sheet:** `manual-review/vol8-appendix-vii-workclose-gate.md` (its **STATE** section says exactly what is left). **Done:** item 1 second 4x footer read on pp. 667-672 and 677-678 (111 notes, incl. both long Corona notes line by line): one text discrepancy **D3** (p. 670 n. 11 footer prints `zubulus`, chunk `zabulus`; body side to check in item 2); `zelus` p. 671 n. 1 confirmed; italics-only D1/D2; numeral glyphs D4. **Left:** footer read pp. 673-676 (46 notes; p. 673 "18" = mis-set 16, p. 674 n. 3 `pag. 585`, p. 676 n. 4 `14954`), then items 2-7 (borderlines, 20+ spot-check, English, PASS 1, registry rows, docket from 756). Tool: `tools/gate-footer-bands.py`. Nothing pushed.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VII (*RHYTHMICA*) FULLY BUILT; NEXT = THE APP. VII WORK-CLOSE GATE OVER ALL SIX CHUNKS
 >
 > **Done:** `vol8/bon-rhy-meditatio.md` (piece IV, pp. 676-677, 32 strophes, Explicit `EXPLICIT MEDITATIO DE PASSIONE IESU CHRISTI.`, 10 notes 5/5, 3 worn non-words restored, Prolegomena name *Planctus* in Notes, ledger `p.676 n.4:gutter`) and `vol8/bon-rhy-corona.md` (piece V, pp. 677-678, five Gaude stanzas + antiphons + Orationes, Explicit `EXPLICIT CORONA B. MARIAE VIRGINIS.`, 9 notes 3/6, 5 worn non-words restored, ledger `p.677 n.6:gutter, p.678 n.6:gutter`; p. 678 confirmed the last body page, p. 679 = Index alphabeticus). KNOWN_TOTALS_VOL8 676:8, 677:8, 678:6; WORKS `rhythmica` divisions 1-5. Suite clean. Not pushed.

@@ -1,3 +1,4 @@
+# Gate helper (App. VII): python3 tools/gate-footer-bands.py <page> <y0> <y1> [H] -> /tmp/colcrop/<page>-{L1,L2,R1,R2}-<row>.png at true 4x.
 import sys
 from PIL import Image, ImageOps
 p=int(sys.argv[1]); y0=int(sys.argv[2]); y1=int(sys.argv[3]); H=int(sys.argv[4]) if len(sys.argv)>4 else 300

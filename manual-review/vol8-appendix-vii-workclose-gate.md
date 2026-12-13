@@ -8,6 +8,8 @@
 - **Item 2 (borderline worn forms):** NOT STARTED. Includes the p. 670 n. 11 `zabulus`/`zubulus` body-side check (the footer prints `zubulus`, see D3), the -us/-um class of `-b` (`suum`, `optimum`, `solatium`, `Decretum`, `huius`) and the au-class of the *Laudismus* (`plaude`, `gaude`, `fraude`, `stude`).
 - **Item 3 (spot-check 20+ restorations), item 4 (English), item 5 (PASS 1 + marker parity), item 6 (registry rows `VOL8_WORKS` `rhythmica` 667-678 and `index/authorities.tsv`), item 7 (docket from 756):** NOT STARTED.
 
+**Tool:** `tools/gate-footer-bands.py <page> <y0> <y1> [H]` writes the four 4x strips per row to `/tmp/colcrop/` (page extents in its table). Chunk `**La.**` apparatus lines were printed per page and compared word for word and digit for digit.
+
 **Method.** One band-crop script (page, box, scale 4, autocontrast, Lanczos): every footer cut per column as two overlapping strips of ~460 px source width (true 4x, ~1840 px wide), 300-380 px tall, 8x re-cut on doubtful glyphs. Column edges measured per leaf (odd pages text x 95-1870, divider ~965-1010; even pages 250-2125, divider ~1130-1160). Each note's chunk `**La.**` text compared word for word and digit for digit with the strips.
 
 ## Part 1, the SECOND FOOTER READ (ruling 709), progress
