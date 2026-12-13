@@ -12,7 +12,7 @@ pdf_pages: [778, 779, 780]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 646–648"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum III, chunk 1 of 3 (Prologus + Cap. I-VIII), draft; catch-up pass partly complete (see Notes); 41 apparatus entries (10/17/14); gate pending"
+transcription_status: "Vol VIII Appendix Opusculum III, chunk 1 of 3 (Prologus + Cap. I-VIII), draft; catch-up pass complete except the plate-wide 6-8x net (see Notes); 41 apparatus entries (10/17/14); gate pending"
 format_version: 1
 ---
 
@@ -96,7 +96,7 @@ Item, altus gradus est de iniuria nunquam querimoniam facere; altior, nulli iniu
 
 Misericordiae altus gradus est misereri proximi, iuxta illud[^p648-9]: *Estote misericordes;* et Iob: *Si negavi quod volebant pauperes;* et iterum: *Oculus fui caeco et pes claudo;* altior, misereri sui, secundum illud: *Miserere animae tuae, placens Deo;* altissimus, misereri Dei per compassionem passionis suae; Iob: *Miseremini mei, miseremini mei, saltem vos* etc.
 
-Item, altus est misereri consanguineis afflictis; altior, misereri alienis afflictis; altissimus, misereri inimicis afflictis, quod Christus fecit, dicens[^p648-10]: *Misereor super turbam,* et iterum: *Pater, ignosce illis* etc.
+Item, altus est misereri consanguiueis afflictis; altior, misereri alienis afflictis; altissimns, misereri inimicis afflictis, quod Christus fecit, dicens[^p648-10]: *Misereor super turbam,* et iterum: *Pater, ignosce illis* etc.
 
 Item, altus, misereri vivis in afflictione corporis; altior, misereri eis in afflictione spiritus; altissimus, misereri mortuis in purgatorio.
 
@@ -109,7 +109,7 @@ In alto gradu est, quem inducit ad miserandum natura[^p648-13]; in altiori, quem
 #### Capitulum VII.
 #### *Gradus veritatis.*
 
-Veritatis altus gradus est libenter cogitare veritatem et de veritate; altior, loqui eam et de ea; altissimus, libenter vivere secundum eam et alios ad hoc inducere.
+Veritatis altus gradus est libenter cogitare veritatem et de veritate; altior, loqui eam et de ea; altissimns, libenter vivere secundum eam et alios ad hoc inducere.
 
 Item, altus gradus, cognoscere veritatem; altior, amare eam; altissimus, se et alios iudicare secundum eam.
 
@@ -308,11 +308,11 @@ The high degree of poverty is to leave temporal goods; higher, to leave friends,
 
      **En.** Matt. 3:15, where Christ answered John, who refused to baptize him: *Suffer it to be so now, for so it becometh us to fulfil all justice.* This threefold degree is hinted at by the Gloss *ordinaria* in Lyra on Matt. 3:15; cf. vol. VII, p. 82, note 3.
 
-[^p647-11]: **La.** Vers. 23. — Sequitur Matth. 11, 29. Cfr. Raban., IV. in Ecli. 19, 23, ubi verbis Christi *Discite a me* etc. adductis subiungit: Si ergo volumus Veritatis esse discipuli, a cordis radice verae humilitatis bonum primum sumendum est, et sic per ipsum bonorum operum exempla forinsecus praeparanda.
+[^p647-11]: **La.** Vers. 23. — Sequitur Matth. 11, 29. Cfr. Raban., IV. in Eccli. 19, 23, ubi verbis Christi *Discite a me* etc. adductis subiungit: Si ergo volumus Veritatis esse discipuli, a cordis radice verae humilitatis bonum primum sumendum est, et sic per ipsum bonorum operum exempla forinsecus praeparanda.
 
      **En.** Verse 23. — Matt. 11:29 follows. Cf. Rabanus, bk. 4 on Ecclus. 19:23, where, having adduced the words of Christ *Learn of me* etc., he adds: If then we wish to be disciples of the Truth, the good of true humility is to be taken first from the root of the heart, and thus, through it, the examples of good works are to be prepared outwardly.
 
-[^p647-12]: **La.** Cod. B *peccatorum,* edd. cum A *defectuum,* quae etiam pro hoc gradu allegant Mich. 6, 14: *Humiliatio tua in medio tui,* et pro secundo gradu Ecli. 3, 20: *Quanto maior es, humilia te in omnibus.*
+[^p647-12]: **La.** Cod. B *peccatorum,* edd. cum A *defectuum,* quae etiam pro hoc gradu allegant Mich. 6, 14: *Humiliatio tua in medio tui,* et pro secundo gradu Eccli. 3, 20: *Quanto maior es, humilia te in omnibus.*
 
      **En.** Cod. B has *peccatorum* ("of sins"); the editions, with A, *defectuum* ("of defects"), and they also allege for this degree Mich. 6:14: *Thy humiliation shall be in the midst of thee,* and for the second degree Ecclus. 3:20: *The greater thou art, humble thyself in all things.*
 
@@ -368,7 +368,7 @@ The high degree of poverty is to leave temporal goods; higher, to leave friends,
 
      **En.** The editions, having substituted above *nunquam iniuriam propriam excusare* ("never to excuse an injury done to oneself") for *nulli iniuriam significare* ("to make known the injury to no one"), here put for *excusare* the words *nunquam alicui ad vindicandum significare* ("never to make it known to anyone for vengeance").
 
-[^p648-9]: **La.** Luc. 6, 36. — Subinde allegantur Iob 31, 16. (ubi pro *pauperes* Vulgata *pauperibus*) et 29, 15; Ecli. 30, 24. et Iob 19, 21. — Edd. omittunt *per compassionem passionis suae* (scil. Christi).
+[^p648-9]: **La.** Luc. 6, 36. — Subinde allegantur Iob 31, 16. (ubi pro *pauperes* Vulgata *pauperibus*) et 29, 15; Eccli. 30, 24. et Iob 19, 21. — Edd. omittunt *per compassionem passionis suae* (scil. Christi).
 
      **En.** Luke 6:36. — Next are alleged Job 31:16 (where for *pauperes* the Vulgate has *pauperibus*) and 29:15; Ecclus. 30:24 and Job 19:21. — The editions omit *per compassionem passionis suae* ("through compassion with his passion," namely Christ's).
 
@@ -402,14 +402,14 @@ The high degree of poverty is to leave temporal goods; higher, to leave friends,
 
 **Marginalia (carried here; right-margin forms clipped at the scan edge, ruling 125).** The margins carry `Dist. I.` to `Dist. VI.` marks, one per "Item" paragraph (Cap. V runs to Dist. VI), plus `Notandum.` on p. 646. On p. 648: left `Dist. V.` (last paragraph of Cap. IV), Cap. V `Dist. I.` to `Dist. VI.`, Cap. VI `Dist. I.`; right `[Dist. II.]`, `[Dist. III.]`, `[Dist. IV.]`, `[Dist. V.]` (Cap. VI), then Cap. VII `[Dist. I.]`, `[Dist. II.]`, `[Dist. III.]`, `[Dist. IV.]`, and `[Dist. I.]` for Cap. VIII; the right-hand forms are cut by the gutter shadow and are bracketed.
 
-**Worn forms restored as printed (ruling 755; clear non-words, zoom-checked at 5-8x).** p. 646: `Aceedite`, `ct facies` (italic), `Altissiinus`; in the footer (n. 1 La.) `ct parvis` and `nou fuerint` (restored at the catch-up read, plate zoom 8x: `nou` plainly n-o-u). p. 647: `essct`, `dilcctioncm` (italic), `ct ipsum`, `Obcdite`, `ctiam`, `Iteu`, `quac` (italic), `omuibus`, `impndica`, `Tobiac`, and the italics `vcrbis`, `sc`, `cius`, `plcna`, `cordc`. p. 648: `mnnditiam` (catch-up zoom 7x confirms as printed), `iuiuriam` (pass 1 only; for the gate to zoom).
+**Worn forms restored as printed (ruling 755; clear non-words, zoom-checked at 5-8x).** p. 646: `Aceedite`, `ct facies` (italic), `Altissiinus`; in the footer (n. 1 La.) `ct parvis` and `nou fuerint` (restored at the catch-up read, plate zoom 8x: `nou` plainly n-o-u). p. 647: `essct`, `dilcctioncm` (italic), `ct ipsum`, `Obcdite`, `ctiam`, `Iteu`, `quac` (italic), `omuibus`, `impndica`, `Tobiac`, and the italics `vcrbis`, `sc`, `cius`, `plcna`, `cordc`. p. 648: `mnnditiam` (catch-up zoom 7x confirms as printed), `iuiuriam` (zoomed 8x at the second catch-up: printed `iuiu-` / `riam`, both glyphs clear u), `consanguiueis` (8x: the glyph in the n place is a clear u, no arch), and `altissimns` x2 (Cap. VI, `altissimns, misereri inimicis`; Cap. VII, `altissimns, libenter vivere`; 8x: the u place is a clear n with arch; the other eight `altissimus` of p. 648 read sound).
 
-**Worn forms, borderline, kept sound (for the gate).** p. 646: `ut dicit` (printed `nt`), `virtutes` (`virntes`), `calumniatur` (`calnmniatur`), `morte` (printed `morto`, bar-o class), `neutrum`, `Itcm`, the damaged S of `Summa`, footer n. 8 italic `ud` for `ad`, footer n. 7 italic `taborare` / n. 8 `graliae` (t/l wear). p. 648: `consanguineis` (read `consanguiueis`), `altissimus` x2 (read `altissimns`), `in purgatorio` (read `iu`; catch-up zoom 7x: `in` is sound, so sound, no longer borderline). `consanguineis` and the `altissimus` pair were not re-zoomed; the gate should decide them at 6-8x.
+**Worn forms, borderline, kept sound (for the gate).** p. 646: `ut dicit` (printed `nt`), `virtutes` (`virntes`), `calumniatur` (`calnmniatur`), `morte` (printed `morto`, bar-o class), `neutrum`, `Itcm`, the damaged S of `Summa`, footer n. 8 italic `ud` for `ad`, footer n. 7 italic `taborare` / n. 8 `graliae` (t/l wear). p. 648: none left (`in purgatorio` sound at 7x; `consanguineis` and `altissimus` x2 decided at 8x at the second catch-up: clear, restored as printed, see above). Footer sites p. 647 n. 2 `locos` (printed `lucos`, open-topped o at 8x, doubtful) and italic l/t wear (`alio` as `atio`, `aliter` as `atiter`, `sumto` as `sumtu`): kept sound.
 
 **Reversal at the catch-up read.** p. 647 `detostari` (restored at build) is read sound `detestari`: at 14x both the second and fourth glyphs are the same barred, worn `e`; the build-time restoration is withdrawn (Latin and Notes). p. 646 n. 1 `ct parvis` and `nou fuerint` are applied (see above).
 
 **Digit glyphs.** A worn printed `1` reads like `4`: p. 646 n. 3 `Ioan. 1, 9`, n. 5 `edd. 1, 2`; p. 648 n. 2 `6, 18`, n. 3 `1, 21`, n. 4 `2, 20`, `68, 21`, `3, 14`, n. 6 `11, 17`, n. 7 `11`, `115, 13` (read 113 by OCR; the plate shows 115 with a worn 1), n. 9 `31, 16`, `29, 15`, `19, 21`, n. 12 `18, 3`, `24, 11`, n. 14 `12, 15`. p. 647 body anchor n. 8 prints like 6; fixed by sequence and Phil. 2:8. p. 648 n. 7 `Ps. 115, 13` is the plate reading (OCR 113); the gate should re-read it at 6x.
 
-**Verification done and not done (catch-up session, 2026-12-13; honest, for the gate).** Done: p. 646 body pass 2 at 2x (strips 780 px wide) over the whole body, margins included, word by word: 0 discrepancies; p. 646 footers (n. 1-10) read at true 4x (450 px bands) in full: 0 word or digit discrepancies beyond the two restorations; p. 647 body pass 2 at 2x, whole body and margins: 0 discrepancies; computational worn-form net on pp. 646-648 (tesseract Latin at 3x over every column, body and footers, each token not in the chunk and one letter from a chunk word in the u/n, c/e, o/e, a/u, o/c, b/h classes zoomed at 7-14x): sites zoomed `corporis`, `neutrum` (e blotted, kept sound), `hunc`, `detestari` (reversed), `mnnditiam`, `in purgatorio`. NOT done (shortfalls left standing for the work-close gate): p. 648 independent body pass 2 at 2x; pp. 647 and 648 footers at true 4x (they stand at the builder's 3.5-4x single read); the page-by-page 6-8x net over the whole body of every page (only the computational net above was run; no plate-wide 6-8x tiling), so p. 648's three pass-1 borderline sites (`consanguineis`, `altissimus` x2) were not re-zoomed. Pass-2 discrepancies recorded: none. `[?]`: none.
+**Verification (two catch-up sessions, 2026-12-13; honest, for the gate).** Done: p. 646 body pass 2 at 2x, 0 discrepancies; p. 646 footers n. 1-10 at true 4x, 0 beyond the two restorations; p. 647 body pass 2 at 2x, whole body and margins, 0 discrepancies; computational worn-form net on pp. 646-648 (see the earlier list: `corporis`, `neutrum`, `hunc`, `detestari` reversed, `mnnditiam`, `in purgatorio`). Second catch-up: p. 647 footers n. 1-17 at true 4x (400 px source bands, x4, both columns, every digit and word): 2 corrections, `Ecli.` to `Eccli.` in n. 11 and n. 12 (printed with two c, zoom 8x); all digits as read (worn 1 like 4 in `Ps. 115, 16`, `Mich. 6, 14`, `Ioan. 13, 15`, `13, 23`, `c. 14`, `Dan. 13, 8`). p. 648 independent body pass 2 at 3x (520 px source strips, both columns plus the left-column line ends to x 1135 and the right margin to the scan edge), word by word: 0 discrepancies against the Latin; marginalia as recorded; worn sites decided at 8x (see above), 0 new non-words. p. 648 footers n. 1-14 at true 4x: 1 correction, `Ecli.` to `Eccli.` in n. 9 (`Eccli. 30, 24`); digits as read (`6, 18`, `1, 21`, `2, 20`, `68, 21`, `11, 17`, `115, 13`, `31, 16`, `29, 15`, `19, 21`, `18, 3`, `24, 11`, `12, 15`). Still NOT done: the plate-wide 6-8x net over every page body (only the computational net and the sites above). `[?]`: none.
 
 **Outbound links (ruling 715).** Footers cross-refer to Opusc. I, *De triplici via*, and to p. 196 n. 3 (see p. 646 apparatus); no re-hosting. English follows the register: *gradus* "degree", Scripture in Douay-style English.
