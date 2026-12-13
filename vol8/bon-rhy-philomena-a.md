@@ -12,7 +12,7 @@ pdf_pages: [801, 802, 803]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 669–671"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece II, Philomena, first half (standard A, rulings 708-755): strophes 1-47, pp. 669 (from the heading) to 671; 42 apparatus entries (5/18/19); body pass 1 at 2.5-3x plus tesseract differential and 6-7x plate reads of every flagged word; catch-up pass 2 done at 2x in strips with per-site 6-12x reads (see Notes); footers read at 2.8-3x, first 4x footer read complete 2026-12-13, no corrections (see Notes); gate pending"
+transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece II, Philomena, first half (standard A, rulings 708-755): strophes 1-47, pp. 669 (from the heading) to 671; 42 apparatus entries (5/18/19); body pass 1 at 2.5-3x plus tesseract differential and 6-7x plate reads of every flagged word; catch-up pass 2 done at 2x in strips with per-site 6-12x reads (see Notes); footers read at 2.8-3x, first 4x footer read complete 2026-12-13, no corrections (see Notes); gate closed 2026-12-13 (rulings 756-768 applied)"
 format_version: 1
 ---
 
@@ -564,9 +564,9 @@ format_version: 1
 
      **En.** This line ed. 1 reads thus: *Flagellari, conspui, spinis coronari*, which also after *terebrari* continues *Atque cum latronibus stans felle potari. Est nona, cum* etc.
 
-[^p670-11]: **La.** Pro *zabulus, et hinc conturbatus* ed. 1 substituit *satanas, et hinc effugatus.*
+[^p670-11]: **La.** Pro *zubulus, et hinc conturbatus* ed. 1 substituit *satanas, et hinc effugatus.*
 
-     **En.** For *zabulus, et hinc conturbatus* ed. 1 substitutes *satanas, et hinc effugatus.*
+     **En.** For *zubulus, et hinc conturbatus* ed. 1 substitutes *satanas, et hinc effugatus.*
 
 [^p670-12]: **La.** Ed. 1 *commorans*, quae etiam in seq. stropha ponit *Sicque cordis organum* pro *Statim cordis organa*, et deinde *Ei, quam* pro *Sibi quam.*
 
@@ -695,5 +695,7 @@ format_version: 1
 **First footer read at true 4x completed (2026-12-13).** Every footnote of pp. 669-671 (p. 669 n. 3 continuation over the gutter and nn. 4-7; p. 670 nn. 1-18; p. 671 nn. 1-19, 42 notes with the left-block n. 3 lines 1-9 already done) was read once in narrow bands (crops under 640 px of page width, about 2.6x scaling of 300 dpi halves) against the `La.` lines, including every digit of `ed. 1`, the sigla, `1887`, `XIV`, `12`, `1544`, and the Greek `φιλομήλα` (printed with eta and acute). Corrections: none; every footer line agrees with the print. Borderline for the gate: p. 670 n. 11 `zabulus` (the print's first vowel is worn and may be `zubulus`; kept as the body's `zabulus`), p. 671 n. 1 `zelus` (worn l).
 
 **Register (English).** *philomena* "nightingale" in the body of the poem and in the Greek gloss; *Oci, oci* is the bird's cry, left untranslated. *Horae* "Hours" capitalised for the canonical hours (Prime, Terce); *diluculum* "dawn"; *zabulus* "devil"; *demulcere* "soothe"; *coadunare* "unite"; *incolatus* "sojourn". Peccham is spelt *Peckham*, Hoveden "Hoveden", Hauréau as printed in French.
+
+**Gate closed (2026-12-13; docket 756-768, rulings 732/754).** The work-close gate's second footer read at true 4x covered every note of this chunk's leaves (136 of 136 across the work, ratified, 756); the lines above marked *for the gate* or *owed* are discharged. **p. 670 n. 11 (758):** the footer lemma prints `zubulus` (no bowl on the second letter, 8x), while the body line `Est omnino zabulus` prints a clear *a* (10x); the print itself differs between body and footer, so the body keeps `zabulus` and the footer lemma is set `zubulus` as printed, in La. and in the En. echo; the sound word is *zabulus*/*zabolus*, *diabolus*. Restoration spot-check, this chunk's share: `secutns`, `qnod`, `anroram`, `ingiter`, `huins`, `inxta` (p. 670; `inxta` confirmed at 10x), `Panperisque`, `parvnli` (p. 671; `Panperisque` at 10x), 0 failures (764). Right-edge re-read of p. 670 (the rightmost 120 px of the right footer column, nn. 9-18): every line-end agrees with the La. (see `manual-review/appendix-vii-apply.md`). English: no edit (765).
 
 **Outbound links (ruling 715, link not re-host).** Piece I is `bon-rhy-laudismus`; the Prolegomena c. III art. 1 § 7 is cited by n. 3; the Vatican edition (Vol. VII) and Bonelli's *Supplementum*, *Prodromus* are outside works. Hand-off: `bon-rhy-philomena-b` (strophes 48 to the end, pp. 672-674).

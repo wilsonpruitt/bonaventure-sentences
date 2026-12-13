@@ -12,7 +12,7 @@ pdf_pages: [799, 800, 801]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 667–669"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece I (standard A, rulings 708-755): the Laudismus de sancta cruce in one chunk, 39 strophes, the printed Explicit, 18 apparatus entries (6/10/2); pp. 667-669 read on the plates; pass 2 done; gate pending"
+transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece I (standard A, rulings 708-755): the Laudismus de sancta cruce in one chunk, 39 strophes, the printed Explicit, 18 apparatus entries (6/10/2); pp. 667-669 read on the plates; pass 2 done; gate closed 2026-12-13 (rulings 756-768 applied)"
 format_version: 1
 ---
 
@@ -683,5 +683,7 @@ EXPLICIT LAUDISMUS DE SANCTA CRUCE.
 **Pass-2 discrepancies (pass 1 -> independent pass 2).** p. 667: pass 2 reversed four block restorations (`plande`, `gande`, `frande`, `stnde` to sound), corrected `haue` to `hauc`, added `auorem`, and corrected the n. 2 footer `curilis` to `cordis`. p. 668: none (full staggered re-read at 2.5x). p. 669: none. The footers were read at 3-4x.
 
 **Register (English).** *Laudismus* is left as the printed title ("Praise-Song" in the English title only). *crux* "cross", *perfectam vitam ducis* "you who lead a perfect life", *Crucifixus* "the Crucified One", *Rex caelorum* "King of heaven". The verse is rendered line for line, the rhyme not carried.
+
+**Gate closed (2026-12-13; docket 756-768, rulings 732/754).** The work-close gate's second footer read at true 4x covered every note of this chunk's leaves (136 of 136 across the work, ratified, 756); the lines above marked *for the gate* or *owed* are discharged. The 18 notes agree with the plates word for word and digit for digit. p. 668 nn. 3-4: the numerals print `6` and `4` (worn 3, damaged 4), fixed by sequence and by the body anchors, no change (761). Borderlines `plaude`, `gaude`, `fraude`, `stude` (p. 667) re-cut at 7x per site and kept sound under 628/755 (762; `stude` the weakest, flatter base). Restoration spot-check, this chunk's share: `gandio`, `mauus`, `lande` (p. 667), `omuis`, `Qnando`, `crnce` (p. 669) re-cut at 6-10x, 0 failures (764). English: no edit (765).
 
 **Outbound links (ruling 715, link not re-host).** Footnote 1 of p. 667 refers to the genuine opuscula III and IX (*Lignum vitae*, `bon-lv-*`; *Officium de passione Domini*, `bon-offpass`), to vol. VII of the Vatican edition and to Bonelli's *Supplementum* vol. III (not hosted), and to the Prolegomena c. III art. 1 § 7. Piece II onward (*Philomena* etc.) are the next chunks of this work.

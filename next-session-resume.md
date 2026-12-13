@@ -1,6 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-13, latest) — APP. VII (*RHYTHMICA*) WORK-CLOSE GATE RUN (SESSION 2 DONE); NEXT = COORDINATOR APPLIES DOCKET 756-768
+> # ⛔⛔⛔ NEW START HERE (2026-12-13, latest) — APP. VII (*RHYTHMICA*) CLOSED; NEXT = APP. III *SUMMA DE GRADIBUS VIRTUTUM* (pp. 646-654)
+>
+> **Done:** gate docket 756-768 applied (`manual-review/appendix-vii-apply.md`): 757 `mittit` restored (p. 673 n. 17), 758 footer lemma `zubulus` as printed (p. 670 n. 11), 759/760 roman quotations (p. 677 n. 7, p. 678 n. 1), 761-765 Notes lines; the right-edge re-read of pp. 668/670/672/678 found 0 discrepancies; `tools/gate-footer-bands.py` now tiles the whole right column. Suite green.
+> **Coordinator still owes:** 767 plate deletion (p-667..678, p-581, p-582; keep the list in the docket) and 769 push (held). **Next work:** App. III, *Summa de gradibus virtutum*, pp. 646-654, 710 order (VII, III, II, I), Sonnet, standard A, per 753/754.
+
+> # ⛔⛔⛔ (superseded) NEW START HERE (2026-12-13) — APP. VII (*RHYTHMICA*) WORK-CLOSE GATE RUN (SESSION 2 DONE); NEXT = COORDINATOR APPLIES DOCKET 756-768
 >
 > **Sheet:** `manual-review/vol8-appendix-vii-workclose-gate.md` (Parts 1b-6 + DECISION DOCKET 756-769, each ⭐ item with a recommendation). **Result:** second 4x footer read COMPLETE, **136 of 136 notes** (session 1's "111/157" was a tally error; true leaf total 136), two text discrepancies: **D3** (p. 670: body `zabulus` as printed, footer lemma n. 11 prints `zubulus`) and **D5** (p. 673 n. 17 La. drops `mittit`; En. lacks the verb), plus roman-not-italic D1/D2. Borderlines (`suum`/`optimum`/`solatium`/`Decretum`/`huius`; `plaude`/`gaude`/`fraude`/`stude`) kept sound; 27-site restoration spot-check 0 failures; English clean (line parity on all 226 blocks). PASS 1 all green; registry rows applied (`VOL8_WORKS` `rhythmica` 667-678, authorities +2; build-content 49 books / 2,589 q, tsc clean). **Tool note:** `gate-footer-bands.py` leaves a ~55 px gap in the right column of even leaves (pp. 674, 676 re-cut by hand).
 > **NEXT:** coordinator applies ⭐ 756-768 (757 `mittit`, 758 `zubulus` footer lemma, 759-760 roman quotations, 767 plate deletion p-667..678 + p-581/582, keep the list in the docket); 769 push has no ⭐. Then App. III.

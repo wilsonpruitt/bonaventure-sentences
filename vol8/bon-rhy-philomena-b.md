@@ -12,7 +12,7 @@ pdf_pages: [804, 805, 806]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 672–674"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece II, Philomena, second half (standard A, rulings 708-755): strophes 48-90 and the printed Explicit, pp. 672 to 674 (to the Explicit, about 0.27 of p. 674); 35 apparatus entries (16/17/2); body pass 1 and an independent pass 2 on every leaf, worn-form net at 5x on every -us/-um word, footers read at 4x (p. 674 nn. 1-2 at true 4x); gate pending"
+transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece II, Philomena, second half (standard A, rulings 708-755): strophes 48-90 and the printed Explicit, pp. 672 to 674 (to the Explicit, about 0.27 of p. 674); 35 apparatus entries (16/17/2); body pass 1 and an independent pass 2 on every leaf, worn-form net at 5x on every -us/-um word, footers read at 4x (p. 674 nn. 1-2 at true 4x); gate closed 2026-12-13 (rulings 756-768 applied)"
 format_version: 1
 ---
 
@@ -592,9 +592,9 @@ EXPLICIT PHILOMENA.
 
      **En.** This strophe is recast in ed. 1 in this way: In such silence why would you weep further? In so great a solace how would you mourn? For is it not salvation, to whom you now cling? Would that you had this solace long! Afterwards it adds two following strophes: Scarcely half an hour do you rejoice here so. Soon, alas, you are driven by bitter waves; Separated from the eyes, rare to the traveller, By world, flesh, and devil you are often disturbed. Suppliant, call to mind the sweet Son of God, Ruminating his acts and relating your own Acts; take pains over words, and to cleanse the mind, And so more anxiously keep yourself clean.
 
-[^p673-17]: **La.** Strophae 86. ed. 1 praemittit stropham 89, ad calcem strophas 88. et 90.
+[^p673-17]: **La.** Strophae 86. ed. 1 praemittit stropham 89, ad calcem mittit strophas 88. et 90.
 
-     **En.** Before strophe 86 ed. 1 places strophe 89, and at the end strophes 88 and 90.
+     **En.** Before strophe 86 ed. 1 places strophe 89, and at the end sends strophes 88 and 90.
 
 [^p674-1]: **La.** Ita correximus ex ed. 1, Vat. legit *Istum novum.* Primum versum ed. 1 ita exhibet: *Ergo, quicquid alii dicant, frater care*, finiens post *libens imitare* hoc modo: *Atque supplex Dominum mecum deprecare, Ut nos huius martiris cantum sit cantare, Det, quod secum iugiter possimus regnare. Amen.*
 
@@ -625,5 +625,7 @@ EXPLICIT PHILOMENA.
 **Footer read.** p. 672 (16 notes) read at 4x in session 1; p. 673 (17 notes) read at 4x in two sessions (left block nn. 1-9 with the `et moriens` of n. 2 confirmed after a first crop cut the line start; right block nn. 10-17 in the closing session, nn. 14-16 at 4x halves); p. 674 nn. 1-2 at true 4x in bands under 640 px of page width. Corrections to session 1's draft: p. 673 n. 14 reads `cesset` (not `cessent`) after *ed. 1*; n. 12 reads `exstitit voluptas exosa`; n. 2 reads `et moriens`. Footer glyph class (read as the sound word, not restored; for the gate): p. 673 n. 9 `deflendo` prints `dellendo` (crossbar of the f absent) and `astare` prints `astarc` (c-like e); n. 16 `adheres` prints `adhercs`, `letaris` prints `lctaris`, `est` prints `cst` (n. 16); `solicicius` (n. 16) is the print's own form (kept); p. 674 n. 1 `martiris` is the print's own spelling (kept, not `martyris`). The `1` of *ed. 1* prints as a bare vertical stroke and is read as `1`.
 
 **Register (English).** *Oci, oci* left untranslated as in `-a`; *Ad Sextam / Ad Nonam* only in the margins above; *Consummatum est* given as "It is finished" (79.1); *reclinatorium* "resting-place"; *stropha* "strophe"; *Decretum* (81.4) "the Decree" with n. 11 identifying the Decretals of Gregory IX; *martyrizet*, *organizet*, *citharizet* "be a martyr", "make music", "play the cithara"; *trausies* "will pass" (the sound word, `transies`). The 86th strophe's closing *mendosus* "lying".
+
+**Gate closed (2026-12-13; docket 756-768, rulings 732/754).** The work-close gate's second footer read at true 4x covered every note of this chunk's leaves (136 of 136 across the work, ratified, 756); the lines above marked *for the gate* or *owed* are discharged. **p. 673 n. 17 (757):** the plate prints `Strophae 86. ed. 1 praemittit stropham 89, ad calcem / mittit strophas 88. et 90.`; the second *mittit* fell at the line break in the first transcription and is restored, the English supplying its verb ("sends"). Numerals (761): p. 672 n. 8 prints like `6` and n. 15 with a worn 5, p. 673 n. 16 prints `18`, all fixed by sequence and body anchors, the text as numbered. Borderlines kept sound per site under 628/755 (762): `suum`, `optimum`, `solatium`, `Decretum`, `positum` (7x: the u before the final m is heavy and flat-topped but not unmistakably an n). Footer worn forms `dellendo` (f without crossbar, 8x), `astarc`, `adhercs`, `lctaris`, `cst` stay read as the sound words (763). Restoration spot-check, this chunk's share: `tnae`, `nnllus` (p. 672), `aspectns` (p. 673), `trausies`, `refuginm`, `Fitius`, `satva` (p. 674), 0 failures (764). Right-edge re-read of p. 672 (nn. 9-16): every line-end agrees. English: no edit beyond n. 17; Laudismus st. 2 "Now, without doubt" recorded, kept (765).
 
 **Outbound links (ruling 715, link not re-host).** `bon-rhy-philomena-a` (strophes 1-47); the Vatican edition (Vol. VII) and Bonelli's *Supplementum* are outside works. Hand-off: piece III, *De septem verbis Domini in cruce*, from the middle of p. 674, with its footnotes nn. 3-11 of p. 674.

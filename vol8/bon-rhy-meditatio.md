@@ -12,7 +12,7 @@ pdf_pages: [808, 809]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 676–677"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece IV, Meditatio de passione Iesu Christi, pp. 676 (from the heading, about 0.30 of the leaf) to 677 (to the Explicit, followed by piece V); 32 strophes, 10 apparatus entries (5/5); body pass 1 and an independent pass 2 on every leaf, worn-form net at 6-8x on flagged words, footers read at true 4x; gate pending"
+transcription_status: "Vol VIII Appendix Opusculum VII, Rhythmica, piece IV, Meditatio de passione Iesu Christi, pp. 676 (from the heading, about 0.30 of the leaf) to 677 (to the Explicit, followed by piece V); 32 strophes, 10 apparatus entries (5/5); body pass 1 and an independent pass 2 on every leaf, worn-form net at 6-8x on flagged words, footers read at true 4x; gate closed 2026-12-13 (rulings 756-768 applied)"
 format_version: 1
 ---
 
@@ -417,5 +417,7 @@ EXPLICIT MEDITATIO DE PASSIONE IESU CHRISTI.
 **Footer read.** p. 676 nn. 4-8 and p. 677 nn. 1-5 read at true 4x in bands under 640 px of page width (two half-width bands per row), every digit, the digits again at 7-9x: p. 676 n. 4 `sign. Col. 41. E. 28`, `fol. 114. v.` (the first stroke of `114` is damaged; read `114`), `cod. 1/88`, `fol. 104. r.` (first stroke damaged; read `104`), `tom. II. pag. 318 n. 14954` (the `1` of `318` has a scratch; the first `1` of `14954` is a heavy stem); p. 677 nn. 1-5 carry no digits. Glyph class kept as printed: `Ioan.`-type italic *I* in n. 2 (`Iesus`) prints like an *l*, read as *I*; `praeallegato` is printed (a *praeallegato* with the *ae* ligature, not *praecallegato*).
 
 **Register (English).** *Meditatio* "Meditation"; *Plange* "Weep" (imperative, 'weep for'); *Crucifixus* "the Crucified"; *plaga* "wound"; *fixurae* "fastenings"; *Proles Virginis* "Offspring of the Virgin"; *Oriens* "Orient" (as the title of Christ, Luke 1:78, Vulg. *Oriens ex alto*); *ebrietas* "drunkenness"; *pietas* "loving-kindness"; *magnalia* "great works"; *penetralia* "inmost parts"; *Fossos* (strophe 10) "Pierced" (the participle of *fodio*, 'dug through').
+
+**Gate closed (2026-12-13; docket 756-768, rulings 732/754).** The work-close gate's second footer read at true 4x covered every note of this chunk's leaves (136 of 136 across the work, ratified, 756); the lines above marked *for the gate* or *owed* are discharged. Footer numerals and digits (p. 676 nn. 4-8, p. 677 nn. 1-5) confirmed at 4x: `pag. 318 n. 14954`, `cod. 1/88`, `fol. 104`, `fol. 114`; p. 676 n. 8 `humilem` has a true l (10x). Restoration spot-check, this chunk's share: `bracbia`, `Cbristum` (p. 676), `iuirabile` (p. 677) not re-found by tesseract and left as the builder's passes decided (764 records the 27 re-cuts, 0 failures, on the other leaves). English: no edit (765).
 
 **Outbound links (ruling 715, link not re-host).** `bon-rhy-septem-verbis` (piece III, ending on p. 676); `bon-rhy-corona` (piece V, the same leaf, p. 677, once built); the *Repertorium hymnologicum* and the codices are outside works. Hand-off: piece V, *Corona B. Mariae Virginis*, from the middle of p. 677 with its footnotes nn. 6-8 of p. 677 (n. 6 runs over the gutter), to the end of the work on p. 678.
