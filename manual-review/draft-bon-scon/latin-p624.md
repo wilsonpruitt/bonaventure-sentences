@@ -6,7 +6,7 @@ Hoc igitur circa istam materiam est sciendum, quod secundum Ambrosium[^p624-2] Â
 
 4. Hoc etiam circa istam arborem est sciendum, quod *truncus* istius arboris, *rami* et *fructus* cum *foliis* ex quibusdam *circumstantiis* quantitatem assumunt, sicut materialis arbor ex sterquilinii et corruptionis intensione in fructibus et aliis recipit incrementum, secundum quod dicit colonus ille Lucae decimo tertio[^p624-3]. Hae autem circumstantiae in isto versiculo continentur:
 
-Quo, quis, ubi, cum quo, quoties, cur, quomodo, quando.
+Quo, quis, ubi, cum quo, quotics, cur, quomodo, quando.
 
 *Quo, motivo*[^p624-4] supple, utrum ex tentatione gravi, vel levi, vel nulla, si malitia, infirmitate, vel ignorantia. *Quis,* in *persona* praelatus, clericus, vel aliis in exemplum positus, Religiosus, vel huiusmodi, in quibus peccatum aggravari potest ratione personae. *Ubi,* scilicet in *loco* sacro, vel communi, ita quod malum possit aliis esse in exemplum. *Cum quo,* scilicet si multos ad simile malum traxit. *Quoties,* si habuit consuetudinem. *Cur,* scilicet quo fine vel intentione; licet enim malum facere *bona* intentione non excuset a *toto,* tamen excusat a *tanto;* similiter etiam et *perversa* intentione, aggravat peccatum. *Quomodo,* scilicet si forte modum novum vel[^p624-5] effrenatum peccati invenit. *Quando,* nt si forte tempus sacrum vel orationi deputatum in peccato expendit. Sunt autem aliae circumstantiae, quae specialem speciem dant peccato, ut cognoscere uxorem alterius et similia, quae nullatenus a confitente omitti debent et plenius in arboris prosecutione patebunt.
 
