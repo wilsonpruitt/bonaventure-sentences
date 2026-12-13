@@ -238,6 +238,7 @@ const VOL8_WORKS = [
   { slug: "collatio-contemptu-saeculi", title: "Collation on Contempt of the World", first: 655, last: 657, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix IV (rulings 708-720, standard A); complete: true at the work-close gate (2026-12-12; docket 722-)
   { slug: "compendium-virtute-humilitatis", title: "Compendium on the Virtue of Humility", first: 658, last: 662, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix V (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 733-)
   { slug: "epistola-novitium", title: "Letter to a Certain Novice, Insolent and Unstable", first: 663, last: 666, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix VI (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 743-)
+  { slug: "rhythmica", title: "Rhythmica", first: 667, last: 678, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix VII (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 756-)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

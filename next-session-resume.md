@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-13, latest) — APP. VII (*RHYTHMICA*) WORK-CLOSE GATE RUN (SESSION 2 DONE); NEXT = COORDINATOR APPLIES DOCKET 756-768
+>
+> **Sheet:** `manual-review/vol8-appendix-vii-workclose-gate.md` (Parts 1b-6 + DECISION DOCKET 756-769, each ⭐ item with a recommendation). **Result:** second 4x footer read COMPLETE, **136 of 136 notes** (session 1's "111/157" was a tally error; true leaf total 136), two text discrepancies: **D3** (p. 670: body `zabulus` as printed, footer lemma n. 11 prints `zubulus`) and **D5** (p. 673 n. 17 La. drops `mittit`; En. lacks the verb), plus roman-not-italic D1/D2. Borderlines (`suum`/`optimum`/`solatium`/`Decretum`/`huius`; `plaude`/`gaude`/`fraude`/`stude`) kept sound; 27-site restoration spot-check 0 failures; English clean (line parity on all 226 blocks). PASS 1 all green; registry rows applied (`VOL8_WORKS` `rhythmica` 667-678, authorities +2; build-content 49 books / 2,589 q, tsc clean). **Tool note:** `gate-footer-bands.py` leaves a ~55 px gap in the right column of even leaves (pp. 674, 676 re-cut by hand).
+> **NEXT:** coordinator applies ⭐ 756-768 (757 `mittit`, 758 `zubulus` footer lemma, 759-760 roman quotations, 767 plate deletion p-667..678 + p-581/582, keep the list in the docket); 769 push has no ⭐. Then App. III.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-13, later) — APP. VII (*RHYTHMICA*) WORK-CLOSE GATE: SESSION 1 OF 2 DONE (PARTIAL); NEXT = GATE SESSION 2
 >
 > **Sheet:** `manual-review/vol8-appendix-vii-workclose-gate.md` (its **STATE** section says exactly what is left). **Done:** item 1 second 4x footer read on pp. 667-672 and 677-678 (111 notes, incl. both long Corona notes line by line): one text discrepancy **D3** (p. 670 n. 11 footer prints `zubulus`, chunk `zabulus`; body side to check in item 2); `zelus` p. 671 n. 1 confirmed; italics-only D1/D2; numeral glyphs D4. **Left:** footer read pp. 673-676 (46 notes; p. 673 "18" = mis-set 16, p. 674 n. 3 `pag. 585`, p. 676 n. 4 `14954`), then items 2-7 (borderlines, 20+ spot-check, English, PASS 1, registry rows, docket from 756). Tool: `tools/gate-footer-bands.py`. Nothing pushed.
