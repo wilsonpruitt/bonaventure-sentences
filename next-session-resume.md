@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. IV (`bon-ccs`) WORK-CLOSE GATE RUN; NEXT = WILSON ANSWERS 722-730
+>
+> **Done:** `manual-review/vol8-appendix-iv-workclose-gate.md`. Body pass 2: no wrong word, but 8 worn non-word sites to restore as printed (`Iloc`, `sinc`, `sicnt` x2, `nt`, `dnlcedinis`, `qnod`, `vernm`) plus an unmeasured 25-40 more (worn net owed). Footers: 17 of 35 re-read at 4x with 0 discrepancies; **p. 656 nn. 6-14 and p. 657 nn. 1-9 still owed**. PASS 1 clean. Registry rows applied (`VOL8_WORKS`, authorities +26). Calibration ~0.145M/leaf; remaining Appendix ~13.8M (band 10-19M).
+> **NEXT:** Wilson answers 722-730 (728 apply model+go, 729 ruling 718 checkpoint for App. V, 730 push carry no star). Then the apply session. Nothing pushed.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-12) — APPENDIX IV (`bon-ccs`, pp. 655–657) BUILT; NEXT = APP. IV WORK-CLOSE GATE, THEN THE RULING 718 CHECKPOINT
 >
 > **Built:** `vol8/bon-ccs.md` (Collatio de contemptu saeculi, 11 paragraphs, 35 notes = 12+14+9, heading anchored n. 1, p. 657 NOT full, 5 outbound links resolved, `[?]` 0, 0 citation slips), registered (book 49, `dubium`, `appendix: true`, minimal Vol VIII Appendix half-title added to the `landing`, `KNOWN_TOTALS_VOL8` 655/656/657, ledger row, `works.tsv`). Suite green (live-flag old p. 419 only).

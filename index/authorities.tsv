@@ -20726,6 +20726,32 @@ bon-apol-c9	8	p303-5	jerome	epistolae		cited		130. (alias 8.) n. 17.	130.8.17	bo
 bon-apol-c9	8	p303-7	jerome	epistolae		cited		108.	108	body-join+note-title	Hieronymus … Epist. 108. (alias 27; cfr. supra pag. 280, nota 3.) n. 3. Voci parvipendere A B C praefigunt pro Christo, tex
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summo
 bon-apol-prol	8	p233-1	thomas-aquinas	summa-theologiae		cited				title	S. Thomas … Summi
+bon-ccs	8	p655-3	bernard	sermones		cited		42.	42	title	Bernard. Serm. 42.
+bon-ccs	8	p655-4	gregory-the-great	moralia		cited	15	c. 23. n. 28.	15.23.28	title	Gregor. XV. Moral. c. 23. n. 28.
+bon-ccs	8	p655-5	augustine	confessiones		cited	5	c. 4. n. 7	5.4.7	title	August. V. Confess. c. 4. n. 7
+bon-ccs	8	p655-6	gregory-the-great	moralia		cited	20	c. 14. n. 37.	20.14.37	title	Gregor. XX. Moral. c. 14. n. 37.
+bon-ccs	8	p655-7	gregory-the-great	moralia		cited	4	c. 30. n. 58.	4.30.58	title	Gregor. IV. Moral. c. 30. n. 58.
+bon-ccs	8	p655-8	cassiodorus	in-psalmos		cited		99, 2	99.2	title	Cassiodor. in Ps. 99, 2
+bon-ccs	8	p655-9	augustine	in-ioannis-evangelium		cited		tr. 7. n. 1	7.1	title	August. in Ioan. Evang. tr. 7. n. 1
+bon-ccs	8	p655-10	augustine	in-epistolam-ioannis		same-passage		tr. 2. n. 10.	2.10	here+verse	August. in hunc loc. tr. 2. n. 10.
+bon-ccs	8	p655-11	gregory-the-great	moralia		cited	7	c. 30. n. 45.	7.30.45	title	Gregor. VII. Moral. c. 30. n. 45.
+bon-ccs	8	p655-12	gregory-the-great	moralia		cited	8	c. 27. n. 46.	8.27.46	title	Gregor. VIII. Moral. c. 27. n. 46.
+bon-ccs	8	p656-1	bernard	epistolae		cited		292. n. 2.	292.2	title	Bernard. Epist. 292. n. 2.
+bon-ccs	8	p656-1	bernard	sermones		cited		2.	2	title	Bernard. … Serm. 2.
+bon-ccs	8	p656-3	augustine	confessiones		cited	6	c. 11. n. 19	6.11.19	body-join+note-title	Augustinus … Libr. VI. Confess. c. 11. n. 19: Pereant omnia, et dimittamus haec vana et inania; conferamus nos ad solam inq
+bon-ccs	8	p656-4	augustine	confessiones		cited	4	c. 11. n. 18.	4.11.18	title	August. IV. Confess. c. 11. n. 18.
+bon-ccs	8	p656-5	bernard	sermones		cited		28.	28	title	Bernard. Serm. 28.
+bon-ccs	8	p656-7	augustine	epistolae		cited		130. (alias 121.) c. 2. n. 3.	130.121.2.3	title	August. Epist. 130. (alias 121.) c. 2. n. 3.
+bon-ccs	8	p656-8	gregory-the-great	moralia		cited	5	c. 38. n. 69.	5.38.69	title	Gregor. V. Moral. c. 38. n. 69.
+bon-ccs	8	p656-11	augustine	de-civitate-dei		cited	13	c. 10	13.10	title	August. XIII. de Civ. Dei c. 10
+bon-ccs	8	p656-11	augustine	sermones		cited		108.	108	title	August. … Serm. 108.
+bon-ccs	8	p656-11	augustine	sermones		cited		84.	84	title	August. … Serm. 84.
+bon-ccs	8	p656-11	gregory-the-great	moralia		cited	11	c. 49. n. 66.	11.49.66	title	Gregor. XI. Moral. c. 49. n. 66.
+bon-ccs	8	p656-12	augustine	sermones		cited		19. (alias 4. ex Sirmond.) n. 5. in fine	19.4.5	title	August. Serm. 19. (alias 4. ex Sirmond.) n. 5. in fine
+bon-ccs	8	p657-1	bernard	epistolae		cited		111. n. 3	111.3	title	Bernard. Epist. 111. n. 3
+bon-ccs	8	p657-1	augustine	soliloquia		cited				title	Augustini … Soliloq.
+bon-ccs	8	p657-8	jerome	de-nominibus-hebraicis		cited				title	Hieron. … de Nominib. Hebraic.
+bon-ccs	8	p657-9	bernard	sermones		cited		62	62	title	Bernard. … Serm. 62
 bon-det-p1-q1-6	8	p339-8	jerome	epistolae		cited		53. (alias 103.)	53.103	title	Hieron. Epist. 53. (alias 103.)
 bon-det-p1-q1-6	8	p339-8	augustine	de-doctrina-christiana		cited	2	c. 9. n. 14	2.9.14	title	August. II. de Doctrina christiana c. 9. n. 14
 bon-det-p1-q1-6	8	p339-8	augustine	epistolae		cited		137. (alias 3.) c. 1. n. 3	137.3.1.3	title	August. … Epist. 137. (alias 3.) c. 1. n. 3
