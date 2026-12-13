@@ -1,5 +1,10 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. IV (`bon-ccs`) APPLIED AND CLOSED (pending ONE footer discrepancy for Wilson); NEXT = RULING 718 CHECKPOINT, THEN APP. V
+>
+> **Done:** `manual-review/appendix-iv-apply.md`. 722 (8 sites) + 723 (net: 32 more) = 40 worn non-words restored as printed in `vol8/bon-ccs.md`, borderline band recorded in its Notes; 725 English (*deificum* "deifying", ¶ 9 "whom"); 724 second footer read complete (18 notes, 4x): **1 discrepancy, NOT fixed, for Wilson:** p. 657 n. 8 `Gen. II, 28` (chunk Roman II) vs plate arabic `11, 28` (same thin pair as `Gen. 11, 31` beside it). Suite clean. Footer text unchanged, so no citations rebuild. Plates p-655...p-657 NOT deleted. Nothing pushed or deployed.
+> **NEXT:** (1) Wilson rules on `Gen. II, 28` -> `11, 28` (one-character fix); (2) the ruling 718 checkpoint to Wilson with the apply measured (727 calibration held); (3) App. V (pp. 658-662) only if he gives the go (729); push (730) awaits his word.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-12) — APP. IV (`bon-ccs`) WORK-CLOSE GATE RUN; NEXT = WILSON ANSWERS 722-730
 >
 > **Done:** `manual-review/vol8-appendix-iv-workclose-gate.md`. Body pass 2: no wrong word, but 8 worn non-word sites to restore as printed (`Iloc`, `sinc`, `sicnt` x2, `nt`, `dnlcedinis`, `qnod`, `vernm`) plus an unmeasured 25-40 more (worn net owed). Footers: 17 of 35 re-read at 4x with 0 discrepancies; **p. 656 nn. 6-14 and p. 657 nn. 1-9 still owed**. PASS 1 clean. Registry rows applied (`VOL8_WORKS`, authorities +26). Calibration ~0.145M/leaf; remaining Appendix ~13.8M (band 10-19M).
