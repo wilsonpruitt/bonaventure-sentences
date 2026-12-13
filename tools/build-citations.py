@@ -1600,6 +1600,14 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-cvh", "apparatus:p659-1", "pag. 7",
+     "`apud Henr. de Hassia in Spec. animae, pag. 7` is a page of Henry of Hesse's *Speculum animae* (the edition the editors quote for Du Cange's *nihileitas*), not a page of this volume; the resolver filed it to bon-trip-c1 (Vol VIII p. 7). NOT a printed slip; no corpus target."),
+    ("bon-cvh", "apparatus:p658-4", "ibid.",
+     "`ibid. n. 4. de seq. numero` continues `Opusc. VI. de Perfectione vitae ad Sorores, c. 2. n. 2` (Vol VIII Opusc. VI, not yet built); there is no earlier resolvable crossref in the note, so it is left unresolved. NOT a printed slip."),
+    ("bon-cvh", "apparatus:p662-8", "loc. cit.",
+     "`apud Gregor., loc. cit. n. 20` refers back to p. 662 n. 3 (Gregory, *Moral.* IX c. 25), a patristic work outside this corpus's chunks; left unresolved. NOT a printed slip."),
+    ("bon-cvh", "apparatus:p662-8", "ibid.",
+     "`ibid. n. 21` continues the same Gregory, *Moral.* IX c. 25 locus; left unresolved. NOT a printed slip."),
     ("bon-imit", "apparatus:p503-1", "loc. cit.",
      "`(loc. cit. III. n. 190.)` refers back to the Vitis Patrum, Libr. III n. 190 (p. 502 n. 9), but the anaphor resolver filed it to the previous crossref in the chunk, bon-pvs-c3-4; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XXII work-close gate, ruling 651)"),
     ("bon-luc-c1-v67-80", "apparatus:p38-7", "supra pag. 1, nota 5",

@@ -342,6 +342,7 @@ const WORK_FACTS = {
   "legenda-maior": { titleEn: "The Major Life of Saint Francis", genre: "Life", unit: ["chapter", "chapters"] }, // Vol VIII rulings 659-669 (eleven chunks, bon-leg-*; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter; the Miracula by section; "Major Life", never "Legend", ruling 661)
   "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
   "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
+  "compendium-virtute-humilitatis": { titleEn: "Compendium on the Virtue of Humility", genre: "Compendium", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. V, one chunk, bon-cvh; Divisio + three chapters (paragraph numbers restart per chapter); dubium
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2577,6 +2578,22 @@ const WORKS = {
     },
     divisions: {
       1: "Collatio de contemptu saeculi",
+    },
+  },
+  // TOME VIII APPENDIX, Opusculum V, pp. 658-662. ONE chunk, `bon-cvh`, book 50,
+  // `attribution: "dubium"` (ruling 711), `appendix: true`. The editors judge it
+  // very probably a sermon of the Doctor recast by another author (Prolegomena
+  // c. III, art. 1, § 5). The Appendix landing is carried by `bon-ccs`.
+  "compendium-virtute-humilitatis": {
+    book: 50,
+    tome: 8,
+    title: "Compendium de virtute humilitatis",
+    initial: "C",
+    divisionLabel: "Opusculum",
+    attribution: "dubium",
+    appendix: true,
+    divisions: {
+      1: "Compendium de virtute humilitatis",
     },
   },
 };

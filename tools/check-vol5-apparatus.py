@@ -7813,6 +7813,11 @@ KNOWN_TOTALS_VOL8 = {
     655: 12, # bon-ccs (App. Opusc. IV opens; display heading anchor n.1 + paragraphs 1-4 to *providerent*). Plate-counted at the build (2026-12-12).
     656: 14, # bon-ccs (paragraph 4 end-9 head). Plate-counted at the build (2026-12-12).
     657: 9, # bon-ccs (paragraph 9 tail-11, the Explicit; the work ends mid-leaf). Plate-counted at the build (2026-12-12).
+    658: 10, # bon-cvh (App. Opusc. V opens; display heading anchor n.1, Divisio, Cap. I paragraphs 1-8). Plate-counted at the build (2026-12-13).
+    659: 10, # bon-cvh (Cap. I paragraph 9, Cap. II paragraphs 1-4). Plate-counted at the build (2026-12-13).
+    660: 15, # bon-cvh (Cap. II paragraphs 5-10 begun). Plate-counted at the build (2026-12-13).
+    661: 15, # bon-cvh (Cap. II paragraph 10 end, Cap. III paragraphs 1-4 begun). Plate-counted at the build (2026-12-13).
+    662: 9, # bon-cvh (Cap. III paragraph 4 end-7, the Explicit anchor n.9; the work ends mid-leaf). Plate-counted at the build (2026-12-13).
 }
 
 KNOWN_TOTALS_BY_VOL = {
