@@ -1,8 +1,8 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`, pp. 663–666) STARTED, HANDED OFF AT p. 663
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`, pp. 663–666) SESSION 2: pp. 663-665 LATIN DRAFTED, p. 666 + ENGLISH OWED
 >
-> **Done:** `manual-review/draft-bon-enov/` (STATE.md is the score): p. 663 Latin (both body passes), worn-form net, footers at 4x (11 notes), marginalia. **Not done:** pp. 664–666, all English, assembly, registry, suite. Plates p-664/p-665 extracted. Nothing pushed. Needs ~0.5M more.
+> **Done:** `manual-review/draft-bon-enov/` (STATE.md is the score): p. 663 worn forms applied; p. 664 Latin complete with independent pass 2, 14 apparatus entries La.+En.; p. 665 Latin pass 1 + footers (13 entries La.+En.). Bar-o class recorded (keep sound). **Not done:** p. 666 (incl. the Explicit on the plate), p. 665 pass 2, English body for all pages, assembly, registry, suite. Nothing pushed. Needs ~0.3M more.
 
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. V (`bon-cvh`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 733-741 UNDER RULING 732
 >
