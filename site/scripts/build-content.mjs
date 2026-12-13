@@ -341,6 +341,7 @@ const WORK_FACTS = {
   "imitatione-christi": { titleEn: "Epistle on the Imitation of Christ", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII rulings 639-648 (one chunk, bon-imit; sixteen numbered paragraphs + three unnumbered paragraphs and a closing paragraph; the cite unit is the paragraph number; attribution minus-certum, ruling 643)
   "legenda-maior": { titleEn: "The Major Life of Saint Francis", genre: "Life", unit: ["chapter", "chapters"] }, // Vol VIII rulings 659-669 (eleven chunks, bon-leg-*; Cap. N, ¶ M is the cite unit, paragraphs restart in each chapter; the Miracula by section; "Major Life", never "Legend", ruling 661)
   "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
+  "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2549,6 +2550,33 @@ const WORKS = {
       2: "Sections 3 and 4",
       3: "Sections 5 and 6",
       4: "Section 7",
+    },
+  },
+  // TOME VIII APPENDIX, Opusculum IV, pp. 655-657 (Vol VIII Appendix pilot, rulings
+  // 708-720). ONE chunk, `bon-ccs`, book 49 (ruling 713), `attribution: "dubium"`
+  // (ruling 711) and `appendix: true`, as the Vol VII Appendix works. The editors
+  // decline to judge the author (Prolegomena c. III, art. 1, § 4; p. 655 n. 1).
+  // The Appendix half-title is p. 581 (`APPENDIX / PLURIUM OPUSCULORUM QUAE SUNT
+  // DUBIA`); Vol VIII had no Appendix landing before this chunk, so the minimal
+  // half-title pair is added here.
+  "collatio-contemptu-saeculi": {
+    book: 49,
+    tome: 8,
+    title: "Collatio de contemptu saeculi",
+    initial: "C",
+    divisionLabel: "Opusculum",
+    attribution: "dubium",
+    appendix: true,
+    landing: {
+      halfTitleLa: "Appendix plurium opusculorum quae sunt dubia",
+      halfTitleEn: "Appendix of several little works that are doubtful",
+      verdictLa: "nihil certi de auctore opusculi iudicari posse censemus",
+      verdictEn: "we judge that nothing certain can be decided about the author of the little work",
+      verdictSource: "Prolegomena, c. III, art. 1, § 4",
+      note: "The Quaracchi editors print it in the Appendix and decline to judge its author: the codices that name Bonaventure are of the sixteenth century, after the Strasbourg print of 1495, and the text is woven almost wholly from passages of other authors (Gregory, Augustine, Bernard, Peter of Blois), a mere fragment of a collation.",
+    },
+    divisions: {
+      1: "Collatio de contemptu saeculi",
     },
   },
 };

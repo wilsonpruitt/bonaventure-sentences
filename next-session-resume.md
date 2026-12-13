@@ -1,5 +1,11 @@
 # Bonaventure Sentences — Next Session Resume
 
+> # ⛔⛔⛔ NEW START HERE (2026-12-12) — APPENDIX IV (`bon-ccs`, pp. 655–657) BUILT; NEXT = APP. IV WORK-CLOSE GATE, THEN THE RULING 718 CHECKPOINT
+>
+> **Built:** `vol8/bon-ccs.md` (Collatio de contemptu saeculi, 11 paragraphs, 35 notes = 12+14+9, heading anchored n. 1, p. 657 NOT full, 5 outbound links resolved, `[?]` 0, 0 citation slips), registered (book 49, `dubium`, `appendix: true`, minimal Vol VIII Appendix half-title added to the `landing`, `KNOWN_TOTALS_VOL8` 655/656/657, ledger row, `works.tsv`). Suite green (live-flag old p. 419 only).
+> **Not done at the build (be honest at the gate):** the full second visual pass of the BODY (tesseract wide-net only: every non-matching word was a real Latin word in my text); the worn-form borderlines (`Hoc`, `sine`, `sicut`, `ut`, `dulcedinis`, `quod`, `verum`) and the p. 655 verse need a 5-7x re-cut.
+> **NEXT:** App. IV work-close gate: second footer read at 4x of pp. 655–657 + PASS 1 + the body pass 2; then the ruling 718 checkpoint to Wilson. Nothing pushed.
+
 > # ⛔⛔⛔ NEW START HERE (2026-12-12) — VOL VIII APPENDIX I–VII SCOUTED; NEXT = WILSON RULES 708–721
 >
 > **Done (scouting only):** `manual-review/vol8-appendix-pilot-scouting.md`. The Appendix body is **pp. 583–678 (96 leaves)**, not 581–688: p. 581 half-title (*dubia*), 582 blank, **p. 678 = last body page** (`EXPLICIT CORONA B. MARIAE VIRGINIS`); **p. 679 = Index alphabeticus** (to 750), Index generalis 751–757, Corrigenda 758 (three of them touch App. I). Seven works open on fresh leaves: I *Speculum disciplinae* 583–622 (40 pp) · II *Speculum conscientiae* 623–645 (23) · III *Summa de gradibus virtutum* 646–654 (9, 30 capitula) · IV *Collatio de contemptu saeculi* 655–657 (3) · V *Compendium de virtute humilitatis* 658–662 (5) · VI *Epistola ad quendam novitium* 663–666 (4) · VII *Rhythmica* 667–678 (12; FIVE verse pieces sharing leaves). No text overlap with the corpus. All seven *dubium*; I, II, V, VI by another hand (Bernard of Bessa for I and VI).
