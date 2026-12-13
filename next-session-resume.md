@@ -1,8 +1,9 @@
 # Bonaventure Sentences — Next Session Resume
 
-> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`, pp. 663–666) SESSION 2: pp. 663-665 LATIN DRAFTED, p. 666 + ENGLISH OWED
+> # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. VI (`bon-enov`, pp. 663–666) BUILT; NEXT = ITS WORK-CLOSE GATE
 >
-> **Done:** `manual-review/draft-bon-enov/` (STATE.md is the score): p. 663 worn forms applied; p. 664 Latin complete with independent pass 2, 14 apparatus entries La.+En.; p. 665 Latin pass 1 + footers (13 entries La.+En.). Bar-o class recorded (keep sound). **Not done:** p. 666 (incl. the Explicit on the plate), p. 665 pass 2, English body for all pages, assembly, registry, suite. Nothing pushed. Needs ~0.3M more.
+> **Built:** `vol8/bon-enov.md` (Epistola ad quendam novitium insolentem et instabilem; 18 numbered paragraphs + closing paragraph; 46 notes = 11+14+13+8; heading anchored n. 1, salutation n. 2; Explicit `EXPLICIT EPISTOLA AD QUENDAM NOVITIUM INSOLENTEM ET INSTABILEM.` unanchored; App. VII opens on p. 667, confirmed; live flags 0; 81 worn non-words restored, borderlines + the bar-o class (~45 sites, kept SOUND, 7x evidence) in its Notes). Registered (WORKS book 51 `dubium` `appendix: true`, WORK_FACTS, KNOWN_TOTALS_VOL8 663-666, run-over ledger `p.664 n.8:gutter`, works.tsv; NOT VOL8_WORKS/authorities). Citations + index rebuilt, no new slips. Suite green. Draft dir removed. Nothing pushed.
+> **Gate owes:** the standard-A second 4x read of EVERY footer (the 5 corrected digits: p. 664 n. 9 `15, 19`, p. 665 n. 10 `pag. 511`, p. 666 n. 1 `2, 5`, n. 4 `23, 6`); the `qna` / `congaudebimus` / `praesertim` borderlines; the p. 665 `in ea` / `in eo` reversals; the English (literal; ¶ 9 "salvation of the Saviour himself"); p. 663 pass 2 left col strip 0 seen once.
 
 > # ⛔⛔⛔ NEW START HERE (2026-12-13) — APP. V (`bon-cvh`) WORK-CLOSE GATE RUN; NEXT = APPLY DOCKET 733-741 UNDER RULING 732
 >

@@ -7818,6 +7818,10 @@ KNOWN_TOTALS_VOL8 = {
     660: 15, # bon-cvh (Cap. II paragraphs 5-10 begun). Plate-counted at the build (2026-12-13).
     661: 15, # bon-cvh (Cap. II paragraph 10 end, Cap. III paragraphs 1-4 begun). Plate-counted at the build (2026-12-13).
     662: 9, # bon-cvh (Cap. III paragraph 4 end-7, the Explicit anchor n.9; the work ends mid-leaf). Plate-counted at the build (2026-12-13).
+    663: 11, # bon-enov (App. Opusc. VI opens; display heading anchor n.1, salutation n.2, paragraphs 1-4 to *Oculos habent et non*). Plate-counted at the build (2026-12-13).
+    664: 14, # bon-enov (paragraphs 4 end-11 begun; n.8 runs over the gutter). Plate-counted at the build (2026-12-13).
+    665: 13, # bon-enov (paragraph 11 end-16 begun). Plate-counted at the build (2026-12-13).
+    666: 8, # bon-enov (paragraph 16 end-18, closing paragraph, the Explicit; the work ends mid-leaf). Plate-counted at the build (2026-12-13).
 }
 
 KNOWN_TOTALS_BY_VOL = {

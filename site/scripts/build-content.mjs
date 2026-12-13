@@ -343,6 +343,7 @@ const WORK_FACTS = {
   "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
   "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
   "compendium-virtute-humilitatis": { titleEn: "Compendium on the Virtue of Humility", genre: "Compendium", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. V, one chunk, bon-cvh; Divisio + three chapters (paragraph numbers restart per chapter); dubium
+  "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2594,6 +2595,22 @@ const WORKS = {
     appendix: true,
     divisions: {
       1: "Compendium de virtute humilitatis",
+    },
+  },
+  // TOME VIII APPENDIX, Opusculum VI, pp. 663-666. ONE chunk, `bon-enov`, book 51,
+  // `attribution: "dubium"` (ruling 711), `appendix: true`. The editors suspect the
+  // same author as the *Speculum disciplinae*, the codices naming Fr. Bernardus de
+  // Bessa (Prolegomena c. III, art. 1, § 6). The Appendix landing is carried by `bon-ccs`.
+  "epistola-novitium": {
+    book: 51,
+    tome: 8,
+    title: "Epistola ad quendam novitium insolentem et instabilem",
+    initial: "E",
+    divisionLabel: "Opusculum",
+    attribution: "dubium",
+    appendix: true,
+    divisions: {
+      1: "Epistola ad quendam novitium insolentem et instabilem",
     },
   },
 };
