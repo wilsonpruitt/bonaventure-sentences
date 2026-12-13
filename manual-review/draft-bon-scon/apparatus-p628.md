@@ -1,0 +1,13 @@
+[^p628-1]: La.: Vat. *singulatim aliquid* pro *singulariter.* — En.: The Vatican edition has *singulatim aliquid* ("singly, something") for *singulariter*.
+[^p628-2]: La.: Verbotenus in Glossa *interlineari* in Matth. 18, 8. Cfr. August., Serm. 81. (alias 33. ex Sirmond.) n. 2. — En.: Word for word in the *interlinear* Gloss on Matthew 18:8. Compare Augustine, Sermon 81 (otherwise 33, from Sirmond), n. 2.
+[^p628-3]: La.: Libr. III. de Consolat. prosa 5. Locus seq. Tullii est II. Rhetor. c. 8. seqq.; cfr. II. ad Heren. c. 2. seqq. — En.: Book III of *On the Consolation*, prose 5. The following passage is Tullius's, *Rhetoric* II, ch. 8 and following; compare *To Herennius* II, ch. 2 and following.
+[^p628-4]: La.: Pro *aliquo* cod. inepte *ipso vel aliis.* — Seq. Glossa apud Lyranum est *ordinaria* super 1. Cor. 4, 3, sumta ex August., Tract. 90. in Ioan. n. 2. — En.: For *aliquo* the codex ineptly has *ipso vel aliis*. The following Gloss, in Lyra, is the *ordinary* Gloss on 1 Cor. 4:3, taken from Augustine, Tractate 90 on John, n. 2.
+[^p628-5]: La.: Vat. post *iudicium* ita prosequitur: *semper est nimis grave peccatum et procedit.* — En.: After *iudicium* the Vatican edition continues thus: *semper est nimis grave peccatum et procedit* ("it is always too grave a sin, and it proceeds").
+[^p628-6]: La.: Vers. 16. et 19. — De *foliis* ex ramo invidiae vide supra n. 20. — En.: Verses 16 and 19. On the *leaves* from the branch of envy see above n. 20.
+[^p628-7]: La.: Vat. *verti,* et infra pro *usque ad revelationem* habet *videlicet ad revelationem.* — En.: The Vatican edition has *verti*, and below, for *usque ad revelationem*, has *videlicet ad revelationem*.
+[^p628-8]: La.: Vat. *quatiter.* — En.: The Vatican edition has *quatiter*.
+[^p628-9]: La.: Cap. 10, 11. Seq. locus est Prov. 22, 1. — Infra ante *rem* Vat. omittit *alienam,* et in fine huius num. in cod. desiderantur verba: *sic etiam* usque *tenetur.* — En.: Chapter 10, verse 11. The following passage is Proverbs 22:1. Below, before *rem*, the Vatican edition omits *alienam*, and at the end of this number the words *sic etiam* up to *tenetur* are wanting in the codex.
+[^p628-10]: La.: Cod. omittit *vel.* Infra pro *pervertere* Vat. habet *convertere.* — En.: The codex omits *vel*. Below, for *pervertere* the Vatican edition has *convertere*.
+[^p628-11]: La.: Eccli. 11, 33. De *malo iudicio* vide n. 21. — En.: Ecclesiasticus 11:33. On *bad judgment* see n. 21.
+[^p628-12]: La.: Cap. 1, 30. 32. — En.: Chapter 1, verses 30 and 32.
+[^p628-13]: La.: Vat. *perperam* omittit *hoc dimittat;* et deinde pro *persona, quae* habet *persona, quod.* — En.: The Vatican edition wrongly omits *hoc dimittat*; and then, for *persona, quae*, has *persona, quod*.
