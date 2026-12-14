@@ -501,3 +501,10 @@ Method as in step 2 (tesseract word-box locate, 8x crop). Each form is the chunk
 | 24 | p2-c4-6 | 619 | `solatinm` | closed-arch n before the final m | confirmed |
 
 **Result: 24 checked, 24 confirmed, 0 wrong** (all 12 chunks covered; 1 side flag, Roverentia's 6th glyph, and the weakest flat-class site `incliuamus` noted). tesseract (`lat`) independently read the same misprint at 10 of the sites (hnius, commatibns, elatiouis, valemns, coufessionem, Roverentia, prndens, solatinm, Hngo, plus pericnlum), which is a second, non-human witness that these are printed forms, not restorations by sense.
+
+## SESSION 14, STEP 4: BODY COLUMN SPOT-CHECK (one full column per chunk, read at 2x, compared word by word incl. italics and para numerals)
+
+Method: column cropped in strips <= 550 px source wide x 760 px tall, 2x (<= 1100 px wide), read in full and compared with the chunk Latin for that column; italics (marked `*...*` in the chunk), para numerals, hyphenation (joined in the chunk), small caps/titles, footnote anchors.
+
+### 1. `bon-spd-prol-c1-2`, p. 583 L column (Prologus nn. 1-3 to `pro mo-`): **0 discrepancies**
+Read: ¶1 `Speculum disciplinae ... iucundam.`, ¶2 `Primus autem ... eius.`, ¶3 `Hic ergo ... congruis pro mo-`. All words match the chunk word for word (`rccedet` printed `rc-/cedet`, joined as the chunk has it); italics all match (`exercitium disciplinae`, `virtus`, `praemium virtutis`, `Adolescens` and the whole `iuxta viam suam ... ab ea.` run, `defectus cognitio`, `Spiritu Dei aguntur`, `superstitiones`, `caeremonias`, `nec` (italic) `enim` (roman) `stultus verba ... corde eius.`); numerals 1. 2. 3. and anchors 3-7 in the right places (anchors 3, 4, 5, 6, 7 on `Victore`, `namque`, `profectum`, `aguntur`, `superioris`). The restored `hnius`/`commatibns` lie in the R column (not this column; checked in step 3).
