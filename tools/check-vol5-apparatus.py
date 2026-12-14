@@ -7839,6 +7839,9 @@ KNOWN_TOTALS_VOL8 = {
     609: 13, # bon-spd-c25-29 (Cap. XXVI end, Cap. XXVII, Cap. XXVIII ¶1 and ¶2 head); blocks L nn.1-8 / R nn.9-13 = anchors; n.8 last word unresolved (`vet`|`atio.`). Plate-counted 13 at the build (2026-12-14).
     610: 14, # bon-spd-c25-29 (Cap. XXVIII ¶2 end, Cap. XXIX ¶¶1-3 head); blocks L nn.1-6 / R nn.7-14 = anchors; no runover. Plate-counted 14 at the build (2026-12-14).
     611: 11, # SHARED by body anchor: nn.1-2 bon-spd-c25-29 (Cap. XXIX end, L col above the `Capitulum XXX.` heading; anchors `uniformitatem`, `omnibus`); nn.3-11 the next chunk (n.3 the Cap. XXX title `hospitio`, n.4 `nimis`, n.5 `obviatur`, n.6 `Apostolus`, n.7 `quidam`, n.8 `meridiano`, n.9 `expediat`, n.10 `superstitiosum`, n.11 `dimitti`; L block nn.1-8 / R block nn.9-11). Plate-counted 11 at the build (2026-12-14).
+    612: 13, # bon-spd-c30-32 (Cap. XXX ¶4 end-¶7, Cap. XXXI ¶1 head); blocks nn.1-13 = anchors; no runover. Plate-counted 13 at the build (2026-12-14).
+    613: 18, # bon-spd-c30-32 (Cap. XXXI end, Cap. XXXII ¶¶1-2 head); nn.1-18 = anchors; no runover. Plate-counted 18 at the build (2026-12-14).
+    614: 15, # bon-spd-c30-32 (Cap. XXXII ¶2 end-¶7, Pars I Explicit, n.15); L block nn.1-9 / R block nn.10-15 = anchors; no runover. Plate-counted 15 at the build (2026-12-14).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
     625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.

@@ -1,3 +1,5 @@
+**bon-spd-c30-32 ASSEMBLED AND REGISTERED (2026-12-14, session 36): `vol8/bon-spd-c30-32.md` (pp. 611-614, 55 notes); next is `bon-spd-p2-c1-3` (Pars II; read the p615 top strip first). See draft-bon-spd/STATE.md SESSION 36.
+
 **Bon-spd c30-32 (session 35):** p612 closed; p613 drafted, 4x body sweep owed; next p614 to the Explicit. See draft-bon-spd/STATE.md SESSION 35.
 
 **bon-spd-c30-32 IN PROGRESS (2026-12-14, session 34, stopped at budget): p611 Cap. XXX DONE at all six steps (footers nn.3-11 re-read at true 3.6x, agree with the handoff; files `draft-bon-spd/*-p611b.md`, commit 79302a2a); p612 DRAFT only (pass 1 + L-col sweep to y~1475 + footers first read; owed: independent pass 2, rest of the sweep, 7-8x decisions, marginalia at >=2x, second footer read; commit 74d54dd9); p613, p614 (to the Explicit) not started. CORRIGENDUM p612 col. II l. 9 = row `612 col. II. lin. 9. sententia Impius est etc. invenitur apud Petr. Blesens., Epist. 11` (p-758.png): an ADDED SOURCE, Latin unchanged, `tr-corrigenda-p612` note in the English (written). STATE session 34 has chapter positions. NEXT: finish p612, then p613-614, assemble `vol8/bon-spd-c30-32.md`. Not pushed.**

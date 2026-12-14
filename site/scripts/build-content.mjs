@@ -2633,6 +2633,11 @@ const WORKS = {
       27: "Cap. XXVII: De disciplina inter extraneos, et primo de disciplina in villa",
       28: "Cap. XXVIII: De disciplina in itinere",
       29: "Cap. XXIX: De disciplina in ecclesiis",
+      // Chunk 10 `bon-spd-c30-32` is filed under 30. Read in place: p. 611 (left column, `Capitulum XXX.`; anchor n. 3), p. 612
+      // (`Capitulum XXXI.`; n. 12) and p. 613 (right column, `Capitulum XXXII.`; n. 14); all three titles print sound.
+      30: "Cap. XXX: De disciplina in hospitio",
+      31: "Cap. XXXI: De disciplina locutionis",
+      32: "Cap. XXXII: De disciplina in comestione",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),

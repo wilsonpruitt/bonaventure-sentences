@@ -247,3 +247,9 @@ OWED: p607 (plate p-607 = pdf 739) six steps from the top to the `Capitulum XXV.
 - p613 DRAFT: pass 1, pass 2 (0 discrepancies), footers nn.1-18 at true 4x, marginalia, Latin/English/apparatus written. OWED: full 4x tile sweep of the body (not done, budget). Worn forms restored: reqnirendum, nt per, qnia, comedcndi.
 - Cap. XXXI ends p613 R at "conversentur"; Cap. XXXII begins p613 R, continues p614. Pars I Explicit not yet located (p614).
 - NEXT: p613 4x sweep, then p614 (all six steps), then assemble vol8/bon-spd-c30-32.md.
+
+## SESSION 36 (2026-12-14)
+- p613 FULL 4x sweep done (0 new discrepancies; Rumores sound; flat-n class kept sound). Commit 9b4a6f90.
+- p614 DONE (pass 1, pass 2 = 0 word discrepancies, 4x sweep, footers true 4x, 15 notes). AS PRINTED: frcquenter, mano, ct x2, Spcctaculum, ditabilur, sobrietateu, babere, bominibus, frenauda, couvivio. Explicit transcribed as printed (n.15). OWED: p615 top strip (PARS SECUNDA?) not read; R-margin fragments clipped.
+- ASSEMBLED AND REGISTERED: vol8/bon-spd-c30-32.md (pp. 611-614, Cap. XXX-XXXII, 55 notes = 9/13/18/15; division 30, chapters "30-32"); KNOWN_TOTALS_VOL8 612:13, 613:18, 614:15; ledger `-`; WORKS divisions 30-32. Suite green. Not pushed.
+- NEXT: `bon-spd-p2-c1-3` (Pars II).
