@@ -1,0 +1,1 @@
+[^p644-1]: La.: Vat. pro *simpliciter ementis* loco *per simplicitatem ementis* (ita ed. 1). — En.: The Vatican edition has *simpliciter ementis* ("of buyers simply") in place of *per simplicitatem ementis* (so ed. 1).
