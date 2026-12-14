@@ -188,3 +188,7 @@ RIGHT column, row 0 (y 308-608, ¶ 2 lines 1-7) read at 4x: all sound; `tantnm` 
 ## TIER A STATUS (updated session 4)
 
 Done: p. 594, 595 R, 596 (L and R), 598 L. Findings so far in Tier A: p. 595 `inquieludinem` (AS PRINTED) and p. 595 n. 10 = `candit`. **Tier A is NOT complete.** Remaining Tier A: p. 598 R rows 1-6, 600b, 601, 606, 607, 608, 611b, 612, 615 R lower, 616, 617. After Tier A: the second true-4x footer read, the remaining owed items, borderline decisions, the restoration spot-check, the body column spot-check per chunk, the English, PASS 1, and the docket.
+
+### p. 598 RIGHT column rows 1-6 (chunk c15-17): DONE (session 5), 0 findings
+
+True 4x (tiles 286 px wide = 4x of 1144), `p-598.png` R x 1161-2018, rows y 608-2463, 6 rows x 3 tiles. 8x montage (9 crops <= 195 px): `munndissim`/`mundissima` (m, round u, flat n, d: sound), `nunquam`, `omnino` (worn m), `communi` (worn m), `mappis` (`uapp`: worn m, sound), `summa` (`sumina`: the second m splits into dotless stem + n, worn m, doubtful -> sound), `ut in` (`nt`: flat-footed u, doubtful -> sound). Markers in the text in sequence: n. 9 after `ordinata`, n. 10 after `modo`, n. 11 after `vel`, n. 12 after `sacculus`. **Findings: NONE.** p. 598 complete.
