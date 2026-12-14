@@ -219,3 +219,9 @@ OWED: p607 (plate p-607 = pdf 739) six steps from the top to the `Capitulum XXV.
 
 ## SESSION 32 (Sonnet 5.5 subagent, 2026-12-14) -- bon-spd-c25-29: owed items, p610, p611
 - OWED CLOSED: p609 n.8 last word read at 8x: italic `vet` (first letter v, not c) at the L-block line end, `atio.` opening the next line, no hyphen; join not a Latin word I can establish; recorded as printed, bracketed (ruling 125), ledger `p.609 n.8:word-unresolved`. p608 n.9 worn marker: confirmed by sequence (between n.8 Hanc and n.10 nimius) and by anchor (body anchor 9 `almutia`; the note's lemma is Du Cange `Almutium`). p608 n.7 cross-block run recorded for the ledger: `p.608 n.7:footer-runon` (starts L block, continues at the top of the R block; join as one note).
+
+### SESSION 32 (cont.): p610 + p611 drafted
+- p610 complete (bf6517ec): 14 notes; Cap. XXIX heading at R col y~520; Capitulum XXX NOT on p610. AS PRINTED: peccautes, cautare, nt, cos. Pass 2: 1 discrepancy (quoque/quoquo imus). Footer digits partly by sense (n.2, n.5, n.9, n.11, n.14), not 8x.
+- p611 L col to "observare." complete (steps: pass 1, pass 2 no discrepancy, 4x sweep, 11 sites at 8x). AS PRINTED: vultn, incliuamus, Verumtameu. Borderline kept sound: non, omnes, proprium, uniformitatem, habentes, Aliud. Notes in chunk: n.1 (Act. 4,32; unitatem read by sense), n.2. Others in handoff-p611-notes.md (overview reading only).
+- Cap. XXX heading: p611 L y~1720 (title note marker 3). p612 col. II l. 9 CORRIGENDUM not looked at.
+- Ledger ideas: p.607 n.8:gutter, p.608 n.7:footer-runon, p.609 n.8:word-unresolved.
