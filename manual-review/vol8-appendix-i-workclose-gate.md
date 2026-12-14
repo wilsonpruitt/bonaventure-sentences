@@ -158,3 +158,11 @@ True 4x, every body line of the right column (plate `p-595.png`, which is an odd
 **Owed item p. 595 n. 10 SETTLED:** the italic word in `Cod. B addit *...*` reads `candit` (c, a, n = two stems, d = bowl plus tall stem, i, t) at 12x on `p-595.png` (footer, x ~1260-1360, y ~2740-2765). It is NOT `cauda` (a misread at under 1x). The chunk's bracket `ca[...]t` (ca + 3 + t) fits `candit` exactly; proposed: print `ca[...]t` as `candit` (italic), i.e. close the bracket.
 
 Stop point after p. 595 R: next p. 596.
+
+### p. 596 (chunk c15-17): LEFT COLUMN DONE (session 3), 0 findings; RIGHT COLUMN NOT STARTED
+
+True 4x, every line of the left column (`p-596.png`, even leaf: gutter x 1160-1180, body y 303-2582; L tiles x 290/510/730, 6 rows cut at y 303 / 695 / 1084 / 1471 / 1862 / 2251 / 2582; the R tiles would be x 1210/1430/1650 with rows 303 / 694 / 1082 / 1470 / 1861 / 2250 / 2582). Sites at 8x: `ne` (`vitandum, ne, dum`: flat-footed worn n -> sound), `instar` (flat-footed n -> sound). Sound at 4x with no site needed: `omnino`, `cunctis`, `circumagendo` (worn m), `manuum`, `quievit` (theta-e), `decet` / `dcpositionem` / `sedilium` (epsilon-c, italic). Non-words already carried AS PRINTED in the chunk: none on this column. **Findings: NONE.**
+
+## TIER A STATUS (ruling 788: Tier A only; Tier B and Tier C skipped)
+
+Done in session 3: p. 594, p. 595 R, p. 596 left column. **STOP POINT: p. 596, RIGHT column (x 1210/1430/1650, body y 303-2582), then 598, 600b, 601, 606, 607, 608, 611b, 612, 615 R lower, 616, 617.** The Tier A re-sweep is NOT yet complete. Session 3 findings: p. 595 R `inquietudinem` -> `inquieludinem` (italic, AS PRINTED); p. 595 n. 10 italic word = `candit` (owed item settled). Borderlines kept sound this session: p. 594 `hymnorum`, `primo`; p. 595 `vetat` (`velat`), `metuit`.
