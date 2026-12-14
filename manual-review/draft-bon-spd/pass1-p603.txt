@@ -1,0 +1,103 @@
+p603 PASS 1 (2x halves, as read; worn e/o, n/u, c/e to be settled in the 4x sweep)
+LEFT
+1 quis ex vitio meliora de communi eligat portione, ut quod
+2 in pane sapidius vel in aliis viderit melius ipse sibi acci-
+3 piat; si a maioribus panis frustis incipiat, minoribus, si
+4 adsint, licet minus delicatis, sine rationabili causa dimis-
+5 sis, cum panis vel res alia quanto magis ad integritatem
+6 accedit, tanto ad mensam honestius valeat reportari; si
+7 ad maiorem saporis delectationem inveniendam in pane
+8 ipsum inordinate frangendo, circumcidendo vel micatenus
+9 excrnstando deformet; si vinum cum aqua temperare non
+10 curet; si longum et interpolatum faciat haustum; si sal-
+11 sam ¹ communem panis appositione consumat aut, eam in-
+12 congrue toto vase transverso vel circulari venatione vindi-
+13 cet, cum sit magis in medio intingendum. Sicut enim apud
+14 honestos quosdam in saeculo imputatur, si corrosionibus
+15 ossium curiosius insistas, aut carnes per magnos notabili-
+16 ter bolos praeter exigentiam scindas vel edas, aut, dum
+17 scindis, scissum immediate morsellum, antequam in com-
+18 muni loco posueris, praeripias ² — a meta communi, iuxta
+19 vulgare proverbium, non curando discrepas — aut tactu
+20 mere palponis electum post tactum relinquas, vel simile
+21 quippiam actites; sic Religiosis est indecens, si in his quae
+22 sibi pro tempore conveniunt cibis notam gulositatis non
+23 vitent. Si, quando eos ieiunii tempore vino confecto vel sim-
+24 plici ante comestionem, vel sive ante sive post herbis seu
+25 speciebus ³ infirmitas uti coegerit, occulte huiusmodi, si
+26 potuerint, sumant, ne simplices, idem sibi ipsis absque suf-
+27 ficienti necessitate licere putantes, ad solvendum ieiunium
+28 suo incitentur exemplo.
+29 ¶3. Est insuper *diversitas* respectu cibi et praeparatio-
+30 num vitanda. Nihil ad mensam speciale apportent vel in
+31 mensa requirant praeter sal et aquam, quae possunt sem-
+32 per cum honestate requiri. Privandus communibus est qui
+33 specialia in communitate usurpat. Communibus igitur di-
+34 scant esse contenti. Os suum ad omnia, quae alii come-
+35 dunt, assuescant, ut, si fieri potest, nullum omnino repu-
+36 dient seu abominentur cibum. Grande vitium, si potagium ⁴
+37 et communia respuas, ut in specialibus lautius procureris.
+38 Porro, modo mollia, modo dura, modo frigida, modo ca-
+39 lida, modo « frixa, modo elixa praegnantes solent appe-
+40 tere mulieres ⁵ »; « prudenter autem sobrieque conversanti
+41 satis est ad omne condimentum sal cum fame ».
+42 ¶4. Debent etiam *excessum* in cibis et maxime potus
+43 quantitate vitare, ut crapula vel satietas nimia non sub-
+44 repat. « Nihil sic contrarium omni Christiano, quomodo
+45 crapula », dicit sanctus Benedictus ⁶.
+46 ¶5. Amplius quoque *qualiter*, hoc est, quam *decenter,*
+47 *munde* ac *temperate* sit comedendum, attendant ⁷. *Decen-*
+48 *tiae* detrahit qui, cibum in ore habens vel scyphum in
+49 manu detinens, loquitur; qui manu armata, id est cultel-
+RIGHT (x0 of the 2x crops was 1020, which clips the first letter of line 1 `lum`; later crops from x 990)
+1 lum habente, cibum ori ministrat, vel ei uondum expedito
+2 a cibo potum nibilominus ingerit, aut dum bibit vel com-
+3 edit, caput tenet in caputio profundatum. — *Mundi-*
+4 *tiam* debent ad proprium et sociorum *cibum* et ad *men-*
+5 *sam* ipsam, super quam comeditur, observare. Munditiae
+6 simul ac decentiae gratia caveant, ne in paropside, scy-
+7 pho vel ovo praemersum ⁸ aliquid iterum comesturi repo-
+8 nant. Foede tuorum reliquias dentium alicui cibo immi-
+9 sces. Nunquam scyphum digitis potagio vel alio quolibet
+10 madidatis accipiant, aut pollicem poculo immergant, nec
+11 super potum in scypho vel super cibum quemlibet sufflent.
+12 Indecenter agitur, si digitos quis immittit potagio et offas
+13 vel olera nudis articulis cochlearis vice piscatur; si super-
+14 fluitates piscium et similia ⁹ ex ore proiicit super mensam,
+15 vel nuces alii quam sibi frangit cum dentibus; si quis tus-
+16 sit aut sternutat, non aversa facie a mensa; raro enim
+17 hoc fit sine qualicumque emissione reliquiarum oris; si nu-
+18 dam manum in mensa naribus emungendis vel carni nu-
+19 dae scalpendae apponit, vel manum ipsam ad vestimenta
+20 detergit. Cavendum quoque, ne quis ante faciem circum-
+21 stantium Fratrum pro sale et aliis necessariis, quae a Fra-
+22 tribus tradi possunt, manum super mensam extendat, et
+23 eorum cibum cum manicis seu habitu suo tangat. Scinden-
+24 dus etiam panis pectori seu vesti communi non est sine
+25 interpositione tobaliae ¹⁰ applicandus. — Munditia *mensae*
+26 requirit, ut mensale nequaquam frequenti vel superflua
+27 detersione cultelli vel manuum deturpetur, purgandis ma-
+28 xime dentibus nullatenus exponendum. Foedum enim et
+29 vile mappas et manutergia Fratrum communia dentium
+30 fricatione foedare. Qui conventualia dehonestat committit ¹¹
+31 utique in conventum.
+32 ¶6. « *Temperantiam* manducandi, ait Hugo ¹², intelligi-
+33 mus in eo, si homo tractim et non cum nimia festinatione com-
+34 edat ». — Festinatio in *inchoatione* et *prosecutione* come-
+35 stionis attenditur, quando videlicet in initio mensae statim
+36 absque orationis alicuius praeambulo ad cibum manus ex-
+37 tenditur, aut cum quadam voracitate comeditur; si prius
+38 ori cibum ministras, quam ab alio sumto fuerit expeditum ¹³.
+39 Ceterum per morosam comestionem congregationem deti-
+40 nere ad mensam, aut, si quando extra conventum bibitur,
+41 iuxta potum moram contrahere non est decens. Hinc per
+42 Sapientem ¹⁴ sobrio dicitur: *Cessa prior causa disciplinae.*
+43 — In comedendi et bibendi *frequentia* servanda est dili-
+44 genter temperantiae disciplina. Sane post refectionem ad
+45 potum redire, aut per diem in domo ex vitiosa consuetu-
+46 dine, aut quod turpius est, post Completorium bibere non
+47 mediocris vitii notam habet. Honestius ad mensam, quan-
+48 tum indiges, bibis, quam bibendo per diem meribibuli ¹⁵ mo-
+49 rem geris. Fructus vel aliud quodcumque extraordinarie
+(page ends mid-sentence; no Capitulum XXII heading on p603)
+MARGINALIA pass 1 (from the 1x view): R `De modo / mundo.` (at R ¶1 top), `Notandum.` (R l.25), `De modo / temperato / et de mora.` (R ¶6 l.32), `De frequen- / tia.` (R l.43); L margin clipped scraps at ¶3-5 (y~1100-1180 of 1x view).
