@@ -29,8 +29,8 @@ Full tile sweep, 7 rows x 6 tiles (both columns, sub-head and Cap. VII-VIII to t
 ### p. 592 — DONE, 0 forms added
 Twelve rows x 6 tiles, every body line of both columns at 4x. No new c/e or n/u site; the seven carried forms re-confirmed. Borderline kept sound: `assignandum`, `quaerant`, `pura`, `confiteantur`, `etiam` (m broken), `minima`. The page is crisp; the earlier 2.3x sweep missed nothing at 4x.
 
-### p. 593 upper (left column to the Capitulum XI heading) — NOT DONE (budget)
-REMAINING: p. 593, left column from the top to the `Capitulum XI.` heading (plate y ~270-1690, x ~90-960 on the odd leaf; recorded sweep was 3.3x). Footers are not in scope.
+### p. 593 upper (left column to the Capitulum XI heading) — DONE, 0 forms added
+Eight rows x 3 tiles (330x240 source px at 4x), every body line of the left column, doubtful sites at 7-8x. No c with no bar beside a barred e, no open-topped u for n. Every e is the epsilon-e (sound). Borderline kept sound: `omnino` (n broken), `nullum`, `fensa`, `arguuntur`, `sentiunt`, `abstinendum`, italic `stu`/`gestu`, `sustinet`, `immunes`. The earlier 3.3x record missed nothing at 4x.
 
 ## Summary
-Scope 591 lower, 592, 593 upper. Done 591 lower (+6), 592 (+0). Remaining 593 upper. Method note: glyph-level (12-14x) crops of the six 591 sites showed no bar in the c; the builders' 2.5x pass had called these faint-bar borderlines. Pixel check is the way to separate a barless c from an epsilon-c.
+Scope 591 lower, 592, 593 upper. Done 591 lower (+6), 592 (+0), 593 upper (+0). **REPASS COMPLETE.** Total six forms, all on p. 591. Method note: glyph-level (12-14x) crops of the six 591 sites showed no bar in the c; the builders' 2.5x pass had called these faint-bar borderlines. Pixel check is the way to separate a barless c from an epsilon-c.
