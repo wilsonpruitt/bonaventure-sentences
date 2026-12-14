@@ -2,7 +2,7 @@
 
 [continues from p. 584, Cap. II ¶ 3:] constituit. Beneficiis ingratus exhibitis inoptus efficitur exhibendis[^p585-1]. — « Valet quoque interdum conversis pro animae salute mutatio loci. Plerumque enim, dum mutatur locus, mutatur et mentis affectus[^p585-2] ». Valet pro mentis tentationibus impulsae praesidio, valet pro morum citius ac perfectius assequendo peculio extra cognationem et patriam vel ad tempus secedere.
 
-4. Verum, quia per se nullo modo sufficerent ad machinamenta diaboli repellenda, ad Christum, propter quem omnia contempserunt, qui est tentatorum refugium et debilium fortitudo, qui se fideliter invocantibus *facit cum tentatione proventum, ut possint sustinere*[^p585-3], crebris supplicationibus et devotis recurrant, ut, qui eos dignatus est de fornace Babylonis eripere, *bonum* in eis *perficiat, quod incepit.* Frequens et fervens oratio dissipat omne malum. Ollae ferventi muscae non insident[^p585-4].
+4. Verum, quia per se nullo modo sufficerent ad machinamenta diaboli repellenda, ad Christum, propter quem omnia contempserunt, qui est tentatorum refugium et debilium fortitudo, qui se fideliter invocantibus *facit cum tentationc proventum, ut possint sustincre*[^p585-3], crebris supplicationibus et devotis recurrant, ut, qui eos dignatus est de fornace Babylonis eripere, *bonum* in eis *pcrficiat, quod incepit.* Frequens et fervens oratio dissipat omne malum. Ollae ferventi muscae non insident[^p585-4].
 
 [Cap. III heading follows on the plate (centred, y ~1020): `Capitulum III.` — next chunk]
 
