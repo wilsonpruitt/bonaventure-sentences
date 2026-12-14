@@ -1,3 +1,5 @@
+**2026-12-14 (session 28):** bon-spd c22-24 p605 sites done, p606 DRAFTED; next = p607 to the Capitulum XXV heading, then assemble. See manual-review/draft-bon-spd/STATE.md SESSION 28.
+
 **2026-12-14 (session 27):** bon-spd c22-24 p605 done (commit 8281721f); next = 8x sites 7-12 on p605, then p606, p607, assemble. See manual-review/draft-bon-spd/STATE.md SESSION 27.
 
 **TOP (2026-12-14, App. I *Speculum disciplinae* chunk 6 `bon-spd-c15-17` BUILT):** `vol8/bon-spd-c15-17.md` (Cap. XV-XVII, pp. 595 from the `Capitulum XV.` heading to 600 down to the `Capitulum XVIII.` heading in the LEFT column, 62 notes = 10/10/10/12/14/6, division 15, zero `[?]`), registered (KNOWN_TOTALS_VOL8 596:10 597:10 598:12 599:14 600:15 shared, ledger `p.598 n.5:gutter`, WORKS divisions 15-17), suite green; not pushed. The owed full 4x tile sweeps of pp. 599 and 600 done (10 more as-printed forms). **NEXT = `bon-spd-c18-21`**: opens at the `Capitulum XVIII.` heading (p. 600 L col y~1885), owns p. 600 nn.7-15 (anchors fixed on the plate: `manual-review/draft-bon-spd/handoff-p600-notes.md`, SESSION 22 correction; n.9 = `secundo`). See `manual-review/draft-bon-spd/STATE.md` SESSION 22.
