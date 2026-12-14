@@ -1,3 +1,5 @@
+**Update 2026-12-13:** Cap. III drafted through p. 642 (p635-642 done). NEXT: p. 643 down to the Epilogus heading only; gate row for 643 in tools/gate-footer-bands.py is a guess (re-measure). New on p. 642: barred-o glyph class, sound o.
+
 # Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. II Speculum conscientiae, Cap. III chunk (`bon-scon-c3`)
 
 DONE (six steps each) in `manual-review/draft-bon-scon/`: p635 Cap. III part, p636-p641 (p641: nn.1-11, 34 worn forms). NEXT: p642 (continues mid-¶50 `haec ignorantia est`), then p643 to the Epilogus heading. Gate rows exist for 636-641 in `tools/gate-footer-bands.py`; add 642/643 (measure edges). Cut c3-a/c3-b at ¶31 (p639). State: `manual-review/draft-bon-scon/STATE.md`. Format model `vol8/bon-scon-c2.md`; rulings 709-776. Lesson: crop left column from the measured text edge; use half-column 3.4x strips for pass 2 and TSV-located 5x word tiles for worn-form settlement.

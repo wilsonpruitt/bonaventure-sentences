@@ -195,3 +195,7 @@ Gate row `641:(97,978,1856)`. Odd leaf, body L 92-956, R 998-1858, 53 lines per 
 
 ### PROPOSED c3-a / c3-b CUT
 Cut at the start of ¶30 (`30. Item, *procuratio peccati*`), the numbered ¶ nearest p639's head (p639 opens with the tail of ¶29, which belongs to c3-a). c3-a would end with ¶29 on p639 (shared leaf p639: `affectu` head run-over belongs to c3-a, ¶30 onward to c3-b). Alternative: cut at ¶31 (`Tertius ramus`), a new ramus. Recommend ¶30 cut? Better recommendation: ¶31, a structural boundary (third branch); decide at assembly.
+
+### p642 (six steps DONE, 2026-12-13)
+Files: latin-p642.md, english-p642.md, apparatus-p642.md (10 notes: L block 1-4, R block 5-10). Opens flush mid-¶50 (`mortalis, quia in potestate`), ¶51-56, ends complete at ¶56 `describenda.`; Epilogus heading is on p. 643. 6 worn forms restored as printed (`crror` x2, `dcsperatio`, `rcmittetur`, `veritateu`, `nt`). NEW GLYPH CLASS: barred-o (closed oval with bar) on dozens of o, looks like e at 3x; ruled sound o by 8x comparison, not restored. Pass 2: 0 textual discrepancies vs pass 1. Footers true 4x, worn 1/4 resolved as 1 (d. 17, ad 1. 2., tit. 13, n. 41, 12, 18, 13); 0 corrections. Marginalia right clipped, bracketed. `[?]` 0. tools/gate-footer-bands.py rows added for 642 and 643 (643 row is a guess, re-measure).
+NEXT: p643 (Epilogus heading only; divide footers by body anchor; list Epilogus notes as hand-off).
