@@ -34,6 +34,6 @@
 
      **En.** Cod. A and ed. 2 add "of certain (persons)". Further on the Vatican omits "to avoid confusion".
 
-[^p597-10]: **La.** Vat. *negligant*. Inferius pro *vana* fide C D E et edd. 1, 2 substituimus *va[..]a* (italic, worn; not read).
+[^p597-10]: **La.** Vat. *negligant*. Inferius pro *vana* fide C D E et edd. 1, 2 substituimus *vaga*.
 
      **En.** Vatican "they neglect". Further on, for "vain" (printed) on the authority of C D E and eds. 1, 2 we have substituted a worn italic word, not read.
