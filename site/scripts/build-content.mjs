@@ -2566,7 +2566,7 @@ const WORKS = {
   "speculum-disciplinae": {
     book: 46,
     tome: 8,
-    title: "Speculum disciplinae [ad novitios]",
+    title: "Speculum disciplinae",
     initial: "S",
     divisionLabel: "Opusculum",
     attribution: "dubium",
