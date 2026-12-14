@@ -54599,6 +54599,23 @@ bon-spd-c18-21	8	apparatus:p603-5	p603-5	crossref	page	supra pag. 482, nota 10	b
 bon-spd-c18-21	8	apparatus:p603-6	p603-6	crossref	relative-bare	loc. cit.			unresolvable			
 bon-spd-c18-21	8	apparatus:p603-7	p603-7	crossref	relative-bare	loc. cit.			unresolvable			
 bon-spd-c18-21	8	apparatus:p603-14	p603-14	scripture	apparatus-explicit	Eccli. 31, 20	Eccli 31:20	A	verse			
+bon-spd-c22-24	8	apparatus:p604-15	p604-15	crossref	relative-bare	loc. cit.			unresolvable			
+bon-spd-c22-24	8	apparatus:p605-3	p605-3	scripture	apparatus-explicit	Osee 10, 11	Osee 10:11	A	verse			
+bon-spd-c22-24	8	apparatus:p605-5	p605-5	scripture	apparatus-explicit	I. Reg. 10, 10	1Reg 10:10	A	verse			
+bon-spd-c22-24	8	apparatus:p605-5	p605-5	scripture	apparatus-explicit	Ioan. 20, 24	Ioan 20:24	A	verse			
+bon-spd-c22-24	8	apparatus:p605-5	p605-5	scripture	apparatus-explicit	Act. 2, 1	Act 2:1	A	verse			
+bon-spd-c22-24	8	apparatus:p605-8	p605-8	scripture	apparatus-explicit	Eccli. 3, 19	Eccli 3:19	A	verse			
+bon-spd-c22-24	8	apparatus:p605-9	p605-9	scripture	apparatus-explicit	Eccli. 31, 27	Eccli 31:27	A	verse			
+bon-spd-c22-24	8	apparatus:p605-10	p605-10	scripture	apparatus-explicit	Rom. 15, 30	Rom 15:30	A	verse			
+bon-spd-c22-24	8	apparatus:p605-11	p605-11	scripture	apparatus-explicit	Eph. 6, 6	Eph 6:6	A	verse			
+bon-spd-c22-24	8	apparatus:p605-18	p605-18	scripture	apparatus-explicit	II. Paral. 19, 7	2Par 19:7	A	verse			
+bon-spd-c22-24	8	apparatus:p606-3	p606-3	scripture	apparatus-explicit	Isai. 59, 8	Isai 59:8	A	verse			
+bon-spd-c22-24	8	apparatus:p606-7	p606-7	scripture	apparatus-explicit	Luc. 2, 44	Luc 2:44	A	verse			
+bon-spd-c22-24	8	apparatus:p606-13	p606-13	scripture	apparatus-explicit	Prov. 17, 24	Prov 17:24	A	verse			
+bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	apparatus-explicit	Ps. 120, 1	Ps 120:1	A	verse			
+bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	apparatus-explicit	Ioan. 6, 5	Ioan 6:5	A	verse			
+bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	apparatus-explicit	Gen. 34, 1	Gen 34:1	A	verse			
+bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	anaphor->apparatus-explicit	ibid. 3, 6	Gen 3:6	A	verse	yes	Gen. 34, 1	
 bon-spd-c3-4	8	apparatus:p585-9	p585-9	scripture	apparatus-explicit	I. Reg. 15, 22	1Reg 15:22	A	verse			
 bon-spd-c3-4	8	apparatus:p585-9	p585-9	crossref	page	supra pag. 394, nota 7	bon-exreg-c1		chunk			fn-p394-7
 bon-spd-c3-4	8	apparatus:p585-10	p585-10	crossref	page	supra pag. 488, nota 12	bon-regnov-c13-16		chunk			fn-p488-12

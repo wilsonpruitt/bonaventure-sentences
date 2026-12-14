@@ -2619,6 +2619,12 @@ const WORKS = {
       19: "Cap. XIX: De disciplina in gestu",
       20: "Cap. XX: De disciplina in locutione servanda",
       21: "Cap. XXI: De disciplina in comestione",
+      // Chunk 8 `bon-spd-c22-24` is filed under 22. Read in place: p. 604 (left column, `Capitulum XXII.`; anchor n. 7), p. 606
+      // (left column, `Capitulum XXIII.`; anchor n. 1) and p. 606 (right column, `Capitulum XXIV.`; anchor n. 12); all three
+      // titles print sound.
+      22: "Cap. XXII: De disciplina in opere manuali",
+      23: "Cap. XXIII: De disciplina in incessu",
+      24: "Cap. XXIV: De disciplina in gestu membrorum",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
