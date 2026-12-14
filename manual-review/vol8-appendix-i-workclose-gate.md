@@ -183,7 +183,7 @@ RIGHT column, row 0 (y 308-608, ¶ 2 lines 1-7) read at 4x: all sound; `tantnm` 
 
 **STOP POINT (session 4, token budget reached): p. 598, RIGHT column, row 1 (y 608-908, tiles x 1161 / 1446 / 1732), then rows 2-6, then 600b, 601, 606, 607, 608, 611b, 612, 615 R lower, 616, 617.** The R-column tiles are regenerable with the same cuts (a one-call crop script). No owed item has been reached yet: p. 601 n. 6/n. 8, p. 602 n. 16, p. 607/608 seam, p. 611 n. 9, p. 616 n. 13 are all still OPEN.
 
-**p. 595 n. 10 (`candit`) magnification recorded:** session 3 read it at 12x (source crop about 100 px wide = 12x true, i.e. well under the 195 px / 8x limit), so no re-read is needed; the settlement stands.
+**p. 595 n. 10 (`candit`) magnification recorded:** session 3 recorded 12x (a true 12x crop is at most ~130 px of source width, under the 195 px / 8x limit); the exact crop width was not recorded in session 3, so this rests on the recorded magnification. The settlement stands unless the coordinator wants a re-read.
 
 ## TIER A STATUS (updated session 4)
 
