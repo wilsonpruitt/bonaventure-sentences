@@ -2645,6 +2645,12 @@ const WORKS = {
       33: "Pars II, Cap. I: De ordinatione respectu Dei",
       34: "Pars II, Cap. II: De ordinatione respectu sui",
       35: "Pars II, Cap. III: De ordinatione respectu proximi",
+      // Chunk 12 `bon-spd-p2-c4-6` (the last; Pars II Cap. IV-VI to the Explicit) is filed under 36. Read in place: p. 619 (left
+      // column, `Capitulum IV.`; no anchor; the print has `eustodia`), p. 619 (right column, `Capitulum V.`; anchor n. 8; the italic
+      // title prints `convcrsorum`) and p. 620 (right column, `Capitulum VI.`; n. 12; sound); the registry carries the sound words.
+      36: "Pars II, Cap. IV: De custodia rerum",
+      37: "Pars II, Cap. V: De differentia conversorum",
+      38: "Pars II, Cap. VI: De novis professis",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
