@@ -1,0 +1,5 @@
+<!-- page 585 -->
+
+he establishes. One who is ungrateful for benefits shown becomes unfit for those yet to be shown[^p585-1]. — « A change of place also sometimes avails the converted for the health of the soul. For often, while the place is changed, the affection of the mind is changed too[^p585-2] ». It avails as a defence for the mind driven by temptations; it avails, for the more swift and perfect gaining of a private possession of good morals, to withdraw for a time from kindred and fatherland.
+
+4. But since by themselves they would in no way suffice to repel the devil's contrivances, let them have recourse to Christ, for whose sake they have despised all things, who is the refuge of the tempted and the strength of the weak, who to those who faithfully invoke him *makes with the temptation the outcome, that they may be able to bear it*[^p585-3], with frequent supplications and devout prayers, so that he who has deigned to snatch them from the furnace of Babylon may *perfect in them the good that he began.* Frequent and fervent prayer dissipates every evil. On a boiling pot flies do not settle[^p585-4].
