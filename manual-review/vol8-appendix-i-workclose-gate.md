@@ -444,3 +444,27 @@ Tools: `tools/gate-footer-bands2.py` geometry with taller strips (330 px source,
 ## FOOTER SECOND TRUE-4x READ: COMPLETE (session 14)
 
 All 40 pages (pp. 583-622), **562 of 562 notes** read at true 4x (digits at 8x). Session 14: p619 17 + p620 13 + p621 16 + p622 13 = **59 notes, 0 discrepancies**. Whole footer read: ONE markup finding (p617-A, n. 6, `bon-spd-p2-c1-3`) plus the pass-1/session-11 finds already logged; no builder `...` insertion found in pp. 611-622. Owed items settled: `cum A` (printed), `45, 12` and `70, 16` (printed as the chunk), `relinentes` (printed). `offendis` and `agendao` are body words, outside the footer read (they remain for the body column checks).
+
+## SESSION 14, STEP 2: BORDERLINE DECISIONS (15 sites over 9 chunks; each at true 8x, crops 190 px wide, 1520 px)
+
+Method: word located on the plate by a tesseract word-box search (`lat`, cache in /tmp/tsv) keyed on neighbour words, then cropped at 8x. Test used for the flat n/u/m class: GLYPH WIDTH (an m is ~170 px at 8x, an n or u ~115-120) and the feet/serifs; a worn glyph of the right width for the sense is a worn form (sound), a clear different letter is a printed letter (AS PRINTED).
+
+| # | Chunk | Page | Word (chunk reading) | At 8x | Decision |
+|---|---|---|---|---|---|
+| 1 | c11-14 | 595 | `magis` (post vero magis mo-) | first glyph is stem + u-shape, no arches, but m-width (175 px) | sound confirmed (worn m) |
+| 2 | c11-14 | 593 | `nequeat` | clear n, e, q, u, e, a, t | sound confirmed |
+| 3 | c15-17 | 595 | `pigredo` | e has a faint mid bar (grey), not an open c | sound confirmed |
+| 4 | c15-17 | 600 | `sumtionem` | t crossed, clear (not l) | sound confirmed |
+| 5 | c18-21 | 601 | `nimiam` | first glyph two bare stems, n-width (115 px), arch worn off | sound confirmed (worn n) |
+| 6 | c18-21 | 603 | `gulositatis` | o a clear ring | sound confirmed |
+| 7 | c22-24 | 604 | `dominicis` | the glyph after `domi` is n-shaped, serif top left | sound confirmed |
+| 8 | c22-24 | 606 | `magnum` | first glyph u+stem, m-width (175 px) | sound confirmed (worn m) |
+| 9 | c25-29 | 611 | `omnes` (ad omnes collectas) | n merged with a dark filled arch, n-width | sound confirmed |
+| 10 | c30-32 | 611 | `fructum` (`frnctum` look) | **the third glyph is an n, not a u**: top joined (flat arch), BOTH stems footed, unlike the clear u after `t` (curved bottom, tail on the right only), checked again at 8x nearest-neighbour | **CLEAR NON-WORD: `frnctum` (turned u) printed. AS PRINTED PROPOSED: `frnctum` (coordinator's call; the earlier note read the glyph as a u).** |
+| 11 | c5-6 | 588 | `clamant` (`claiuant`) | `m` printed as stem + u-shape, m-width (175 px) | sound confirmed (worn m) |
+| 12 | c7-10 | 591 | `postmodum` (`postmoduu`) | final glyph m-width, left stem + u-shape | sound confirmed (worn m) |
+| 13 | p2-c1-3 | 616 | `continue` (`con-/tinue`) | the n and the u after it are the same flat glyph | sound confirmed (flat n/u class; only reading that gives a word) |
+| 14 | p2-c4-6 | 619 | italic `irridet` | stray speck between i and r (the `i:ridet` look); r, r, i, d, e, t all present | sound confirmed |
+| 15 | prol-c1-2 | 583 | `contemnere` | n of `-mn-` flat n/u class, top-left serif | sound confirmed |
+
+**Result: 14 sound confirmed, 1 clear non-word (c30-32 p. 611 `fructum` -> printed `frnctum`) with AS PRINTED proposed.** No other site shows a clear different letter.
