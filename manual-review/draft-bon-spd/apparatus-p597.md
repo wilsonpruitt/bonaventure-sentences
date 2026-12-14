@@ -36,4 +36,4 @@
 
 [^p597-10]: **La.** Vat. *negligant*. Inferius pro *vana* fide C D E et edd. 1, 2 substituimus *vaga*.
 
-     **En.** Vatican "they neglect". Further on, for "vain" (printed) on the authority of C D E and eds. 1, 2 we have substituted a worn italic word, not read.
+     **En.** Vatican "they neglect". Further on, for "vain" (printed) on the authority of C D E and eds. 1, 2 we have substituted "wandering" (*vaga*).
