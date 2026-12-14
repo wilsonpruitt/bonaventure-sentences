@@ -515,3 +515,22 @@ Words compared line by line: ¶4 Bernard quotation (`Beruardus`, `boua tua`, `uo
 ## SESSION 14 STOP POINT
 
 Footer second true-4x read: **COMPLETE** (562/562; pp. 619-622 read this session, 59 notes, 0 discrepancies; `cum A`, `45, 12`, `70, 16`, `relinentes` settled as printed; `offendis` and `agendao` are body words). Step 2: 15 borderlines at 8x, 14 sound confirmed, 1 clear non-word (c30-32 p. 611 `fructum` prints `frnctum`) AS PRINTED PROPOSED. Step 3: 24 restorations over all 12 chunks, 24 confirmed, 0 wrong. Step 4: body columns done: `bon-spd-prol-c1-2` p. 583 L (0 discrepancies) and `bon-spd-c3-4` p. 586 L (0 word discrepancies, 2 tracked). **RESUME at the third chunk, `bon-spd-c5-6`: p. 588 L column** (body y 292-2274; build strips with a script that overlaps strips by >= 60 px; an earlier version that left a 23 px gap between strips cut one letter per line, so the first c3-4 pass was redone), then c7-10 (p. 592 L, y ~290-2700), c11-14 (p. 594 L, y 310-2076), c15-17 (p. 597 L, y 311-2190), c18-21 (p. 602 L), c22-24 (p. 605 L, y 299-2308), c25-29 (p. 609 L, y 282-2464), c30-32 (p. 613 L, y 287-2466), p2-c1-3 (p. 616 L, y 300-2279), p2-c4-6 (p. 620 L, y 310-2417). Owed still open at the end of this gate: the body `offendis` (p. 619, ¶7 end) and `agendao` (p. 621, ¶5) at the chunk-level (both settled earlier as AS PRINTED per the chunk Notes; not re-read in the body this session).
+
+## SESSION 15 (2026-12-14, Sonnet, no forks, nothing pushed), STEP 1: BODY COLUMN SPOT-CHECK, continued (columns 3-12 of the 12 chunks; read at 2x, strips <= 550 px, compared word by word incl. italics and para numerals)
+
+| # | Chunk, column | Result |
+|---|---|---|
+| 3 | `c5-6` p. 588 L | 0 discrepancies; anchors 1-9, ¶3/4/5 numerals, italics (`senior`, `aetas senectutis vita immaculata`, `in gestu`) match |
+| 4 | `c7-10` p. 592 L | 0 new; `coufessionem`, `uomiuatione`, `nou` as printed; `coufusionem` = known re-sweep form 1 |
+| 5 | `c11-14` p. 594 L | 0 word discrepancies; `crit` (barless c) matches. DOUBTFUL p594-A: ¶4 `hymnorum` first glyph prints b-shaped at 8x (`bymnorum`); default sound |
+| 6 | `c15-17` p. 597 L | **p597-L-1 clear at 8x:** `capitio` (¶12 `capitio caveatur`) prints `capntio` (4th glyph a clear n). Caution: the same face prints u n-like (`nniformitas`, `fnctus` in `fructus`), which WEAKENS the `frnctum` (p. 611) proposal |
+| 7 | `c18-21` p. 602 L | **p602-L-1 clear:** stray macron `mulierculārum` (U+0101, the only ā in the 12 chunks); plate prints `muliercula-`/`rum`, no macron. **p602-L-2/3/4 clear barless c at 6-8x:** `antequam` -> `antcquam`, `expedierit` -> `expcdierit`, `confert` -> `confcrt`. p. 602 is not a Tier-A page: barless-e sites on Tier B/C pages were not swept (ruling 788) and more likely remain |
+| 8 | `c22-24` p. 605 L | 0 discrepancies; anchors 1-7; `persouales` matches; `adhaereant` prints b-like h, kept sound |
+| 9 | `c25-29` p. 609 L | 0 discrepancies; `privatis`, `diligenti`, `communibus` anchors 1-3, ¶2 numeral, `Capitulum XXVII` heading and subtitle italics, anchors 4-5 all match; `nuuquam`/`urinaudum`/`inbaerentes`/`bumilis` are flat n/u and h/b class, kept sound |
+| 10 | `c30-32` p. 613 L | 0 discrepancies; `reqnirendum`, `nt per eorum`, `qnia`, `scrii` as printed; anchors 1-10, italics (`statutum`, `praeceptum`, `consuetudinem`, `sermo obscurus...`, `rumorum`) match. DOUBTFUL p613-A: `frequentissime` prints `froquentissime` (e worn to an o-like glyph), default sound |
+| 11 | `p2-c1-3` p. 616 L | 0 discrepancies (¶6 to ¶7 `Reverentiam`; `cboro`, `ant summis`, `nt dicitur`, `sunm`, `souitu` as the chunk has them; anchors 1-4; italics `pure`, `strenue`) |
+| 12 | `p2-c4-6` p. 620 L | 0 discrepancies (`Compedcs in pcdibus`, `gandet`, `nonnunquam`; anchors 1-3; italics) |
+
+Owed body items settled at 7x (crops <= 220 px source): **`offendis`** (p. 619 ¶7 end) prints `offendis` with anchor 2, a clear word; **`agendao`** (p. 621 ¶5) prints `agendao`, last glyph a closed round o. Both match the chunk as printed; no change.
+
+Step 1 total over the 12 chunks: 2 prior-session columns + 10 this session. New La. findings: p597-L-1 `capntio`, p602-L-1 macron, p602-L-2/3/4 barless c; doubtful: p594-A `bymnorum`, p613-A `froquentissime`.
