@@ -7828,6 +7828,10 @@ KNOWN_TOTALS_VOL8 = {
     598: 12, # bon-spd-c15-17 (Cap. XVI ¶5 end-¶6, Cap. XVII ¶¶1-4 head); blocks L nn.1-5 / R nn.6-12, n.5 runs over the GUTTER (`praescribun-`/`tur.`). Plate-counted 12 at the build (2026-12-14).
     599: 14, # bon-spd-c15-17 (Cap. XVII ¶4 end-¶9); blocks L nn.1-6 / R nn.7-14 = anchors; no runover. Plate-counted 14 at the build (2026-12-14).
     600: 15, # SHARED by body anchor: nn.1-6 bon-spd-c15-17 (Cap. XVII ¶¶10-11, L col above the `Capitulum XVIII.` heading); nn.7-15 the next chunk (n.7 anchored on the Cap. XVIII title; n.9 `secundo`, n.10 `circa ea`, n.11 the Cap. XIX title, n.12 `dicitur`, n.13 `probemus`, n.14 `tibiarum`, n.15 `inepti`). L block nn.1-9 / R block nn.10-15. Plate-counted 15 at the build (2026-12-14).
+    601: 15, # bon-spd-c18-21 (Cap. XIX ¶2 end, Cap. XX ¶¶1-5 head); blocks L nn.1-8 / R nn.9-15 = anchors; no runover. Plate-counted 15 at the build (2026-12-14).
+    602: 16, # bon-spd-c18-21 (Cap. XX ¶5 end-¶7, Cap. XXI ¶¶1-2 head); blocks L nn.1-7 / R nn.8-16; n.16 (`Du Cange, Glos-`) runs on to the top of the L footer block of p.603 (page crossing). Plate-counted 16 at the build (2026-12-14).
+    603: 15, # bon-spd-c18-21 (Cap. XXI ¶2 end-¶6 head); blocks L (tail of p.602 n.16, nn.1-5) / R (rest of n.5, nn.6-15); n.5 runs over the GUTTER. Plate-counted 15 at the build (2026-12-14).
+    604: 15, # SHARED by body anchor: nn.1-6 bon-spd-c18-21 (Cap. XXI ¶6 end-¶7, L col above the `Capitulum XXII.` heading); nn.7-15 the next chunk (n.7 anchored on the Cap. XXII title; n.8 `quando`, n.9 `ambigit`, n.10 `etiam`, n.11 `virgis`, n.12 `Hugo`, n.13 `sed`, n.14 `Benedictus`, n.15 `decretum`). L block nn.1-9 / R block nn.10-15; no runover. Plate-counted 15 at the build (2026-12-14).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
     625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.

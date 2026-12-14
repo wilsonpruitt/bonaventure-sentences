@@ -2612,6 +2612,13 @@ const WORKS = {
       15: "Cap. XV: De disciplina circa divinum officium in choro",
       16: "Cap. XVI: De disciplina circa divinum officium extra chorum",
       17: "Cap. XVII: De disciplina circa altaris ministerium",
+      // Chunk 7 `bon-spd-c18-21` is filed under 18. Read in place: p. 600 (left column, `Capitulum XVIII.`; anchor n. 7), p. 600
+      // (right column, `Capitulum XIX.`; anchor n. 11), p. 601 (left column, `Capitulum XX.`; anchor n. 3) and p. 602 (right
+      // column, `Capitulum XXI.`; anchor n. 12); all four titles print sound.
+      18: "Cap. XVIII: De disciplina circa ea quae ad corpus sunt",
+      19: "Cap. XIX: De disciplina in gestu",
+      20: "Cap. XX: De disciplina in locutione servanda",
+      21: "Cap. XXI: De disciplina in comestione",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
