@@ -1,0 +1,11 @@
+[^p583-1]: **La.** Certum est, hoc notissimum opusculum non esse scriptum a S. Bonaventura, sed valde verisimile est, auctorem eiusdem esse Fr. Bernardum a Bessa, socium sive a secretis S. Doctoris. Aliquo tamen sensu vero libellus S. Bonaventurae tribui potest, cum ille Bernardus secundum doctrinam scriptis et ore a suo superiore traditam libri substantiam collegerit et stilo non ineleganti composuerit. Plura de hoc dicta sunt in Prolegomenis c. III. § 1.
+[^p583-2]: **La.** Codd. A B et ed. 2: In nomine sanctae et individuae Trinitatis beatissimaeque Virginis Mariae et omnium Sanctorum incipit liber, qui dicitur Speculum disciplinae editum a beato Bonaventura [B *editus a Fratre Bonaventura*] Ordinis Minorum; C: Speculum disciplinae novitiorum Bonaventurae; D: Incipit praefatio in Speculum disciplinae sancti Bonaventurae; ed. 1: Incipit prologus in Speculum disciplinae seu libellum de minimis ad novitios sancti Bonaventurae episcopi et cardinalis Ordinis Minorum.
+[^p583-3]: **La.** De Institutione novitiorum, Prolog., ubi voci *inchoatio* textus originalis praemittit *vestra,* Vat. cum ed. 1 contra A C D et ed. 2 *nostra.* — Superius pro *Speculum disciplinae ad honesta tendentes* ed. 1 et Vat. *Ad honestatem tendentes,* quae etiam subinde omittunt *cognitae* (ita A B et ed. 2).
+[^p583-4]: **La.** Ut dicitur Prov. 22, 6. — Superius pro *applicatur* D *applicabit.* Inferius pro *reddet* (ita C D E) Vat. cum ed. 1 *reddat,* ed. 2 *reddit.*
+[^p583-5]: **La.** Cod. D *perfectionem* et mox *defectum* pro *defectus.*
+[^p583-6]: **La.** Rom. 8, 14. — Subinde allegatur Prov. 18, 2.
+[^p583-7]: **La.** Vat. et ed. 1 *superiorum.*
+[^p583-8]: **La.** Prov. 9, 9.
+[^p583-9]: **La.** Ut insinuat Auctor libri de Quatuor Virtutibus (inter opera spuria Senecae, ed. Basil. 1529 pag. 684 seqq.), c. de Prudentia: Si prudentiam amplecteris, ubique idem eris, et prout rerum ac temporum varietas exigit, ita te accommodes tempori nec te in aliquibus mutes, sed potius aptes, sicut manus, quae eadem est, cum in palmam extenditur et cum in pugnum astringitur. — Inferius pro *promptior* (ita C E et ed. 2) Vat. cum ed. 1 *aptior.*
+[^p583-10]: **La.** Codd. A B et ed. 2 omittunt *id est brevibus et incompletis sententiis.*
+[^p583-11]: **La.** Vat. cum ed. 1 *incidentalem,* refragantibus A B C D E et ed. 2, qui tamen deinde *huius operis* omittunt.
