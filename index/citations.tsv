@@ -54548,6 +54548,17 @@ bon-sol-prol	8	apparatus:p29-1	p29-1	scripture	apparatus-explicit	IV. Reg. 2, 11
 bon-sol-prol	8	apparatus:p29-2	p29-2	scripture	apparatus-explicit	Cant. 3, 1	Cant 3:1	A	verse			
 bon-sol-prol	8	apparatus:p29-3	p29-3	scripture	apparatus-explicit	Exod. 15, 18	Exod 15:18	A	verse			
 bon-sol-prol	8	apparatus:p29-5	p29-5	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-spd-c11-14	8	apparatus:p593-9	p593-9	scripture	apparatus-explicit	Rom. 12, 12	Rom 12:12	A	verse			
+bon-spd-c11-14	8	apparatus:p593-9	p593-9	scripture	apparatus-explicit	Cor. 3, 16	1Cor 3:16	A	verse			
+bon-spd-c11-14	8	apparatus:p593-14	p593-14	crossref	relative-bare	loc. cit.			unresolvable			
+bon-spd-c11-14	8	apparatus:p593-15	p593-15	crossref	page	supra pag. 477, nota 2	bon-regnov-c1-2		chunk			fn-p477-2
+bon-spd-c11-14	8	apparatus:p594-1	p594-1	crossref	relative-bare	loc. cit.			unresolvable			
+bon-spd-c11-14	8	apparatus:p594-4	p594-4	scripture	apparatus-explicit	I. Tim. 2, 8	1Tim 2:8	A	verse			
+bon-spd-c11-14	8	apparatus:p594-4	p594-4	scripture	apparatus-explicit	Matth. 6, 21	Matth 6:21	A	verse			
+bon-spd-c11-14	8	apparatus:p594-7	p594-7	scripture	apparatus-explicit	Luc. 7, 38	Luc 7:38	A	verse			
+bon-spd-c11-14	8	apparatus:p594-7	p594-7	scripture	anaphor->apparatus-explicit	ibid. 18, 41	Luc 18:41	A	verse	yes	Luc. 7, 38	
+bon-spd-c11-14	8	apparatus:p594-14	p594-14	scripture	anaphor->apparatus-explicit	loc. cit.	Luc 7:38	A	verse	yes	Luc. 7, 38	
+bon-spd-c11-14	8	apparatus:p594-15	p594-15	scripture	anaphor->apparatus-explicit	loc. cit.	Luc 7:38	A	verse	yes	Luc. 7, 38	
 bon-spd-c3-4	8	apparatus:p585-9	p585-9	scripture	apparatus-explicit	I. Reg. 15, 22	1Reg 15:22	A	verse			
 bon-spd-c3-4	8	apparatus:p585-9	p585-9	crossref	page	supra pag. 394, nota 7	bon-exreg-c1		chunk			fn-p394-7
 bon-spd-c3-4	8	apparatus:p585-10	p585-10	crossref	page	supra pag. 488, nota 12	bon-regnov-c13-16		chunk			fn-p488-12

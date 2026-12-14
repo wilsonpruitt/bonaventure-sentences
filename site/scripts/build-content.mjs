@@ -2598,6 +2598,14 @@ const WORKS = {
       8: "Cap. VIII: De disciplina in speciali circa spiritualia inter Fratres et primo, respectu amotionis mali",
       9: "Cap. IX: De disciplina circa confessionem privatam",
       10: "Cap. X: De disciplina circa confessionem publicam",
+      // Read in place on p. 593 (left column, `Capitulum XI.`; the print has `diseiplina`; anchor n. 6), p. 593 (right
+      // column, `Capitulum XII.`; the print has `diseiplina eirea eordis informationcm ct`), p. 594 (`Capitulum XIII.`;
+      // the print has `diseiplina`) and p. 595 (`Capitulum XIV.`, sound); the registry carries the sound words. Chunk 5
+      // `bon-spd-c11-14` is filed under 11.
+      11: "Cap. XI: De disciplina quoad positionem boni",
+      12: "Cap. XII: De disciplina circa cordis informationem et primo de oratione",
+      13: "Cap. XIII: De disciplina in lectione",
+      14: "Cap. XIV: De disciplina circa divinum officium addiscendum",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
