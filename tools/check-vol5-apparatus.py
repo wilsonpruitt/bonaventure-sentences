@@ -7842,6 +7842,11 @@ KNOWN_TOTALS_VOL8 = {
     612: 13, # bon-spd-c30-32 (Cap. XXX ¶4 end-¶7, Cap. XXXI ¶1 head); blocks nn.1-13 = anchors; no runover. Plate-counted 13 at the build (2026-12-14).
     613: 18, # bon-spd-c30-32 (Cap. XXXI end, Cap. XXXII ¶¶1-2 head); nn.1-18 = anchors; no runover. Plate-counted 18 at the build (2026-12-14).
     614: 15, # bon-spd-c30-32 (Cap. XXXII ¶2 end-¶7, Pars I Explicit, n.15); L block nn.1-9 / R block nn.10-15 = anchors; no runover. Plate-counted 15 at the build (2026-12-14).
+    615: 13, # bon-spd-p2-c1-3 (Pars II head, intro, Cap. I ¶¶1-5; L block nn.1-8 / R block nn.9-13; n.8 runs over the GUTTER, ledgered). Plate-counted 13 at the build (2026-12-14).
+    616: 13, # bon-spd-p2-c1-3 (Cap. I end, Cap. II ¶¶1-2 head; L block nn.1-7 / R block nn.8-13); no runover. Plate-counted 13 at the build (2026-12-14).
+    617: 15, # bon-spd-p2-c1-3 (Cap. II ¶2 end-end, Cap. III ¶1 head); L block nn.1-6 / R block nn.7-15; n.6 runs over the GUTTER (ledgered). Plate-counted 15 at the build (2026-12-14).
+    618: 15, # bon-spd-p2-c1-3 (Cap. III ¶1 end-¶7 head); L block nn.1-8 / R block nn.9-15; n.8 runs over the GUTTER (ledgered). Plate-counted 15 at the build (2026-12-14).
+    619: 17, # SHARED by body anchor: nn.1-4 bon-spd-p2-c1-3 (Cap. III ¶7 end, ¶8; anchors `socialitate`, `offendis`, `pauca`, `Fratribus`) / nn.5-17 bon-spd-p2-c4-6 (n.5 `Firmacula`, n.6 `quidam`, n.7 `cupiunt`, n.8 Cap. V title, nn.9-17 Cap. V; L block nn.1-8 / R block nn.9-17; no runover). Plate-counted 17 at the build (2026-12-14).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
     625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.

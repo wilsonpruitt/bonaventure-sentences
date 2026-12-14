@@ -2638,6 +2638,13 @@ const WORKS = {
       30: "Cap. XXX: De disciplina in hospitio",
       31: "Cap. XXXI: De disciplina locutionis",
       32: "Cap. XXXII: De disciplina in comestione",
+      // Chunk 11 `bon-spd-p2-c1-3` (Pars II, whose chapters restart at I on the plate) is filed under 33; the registry
+      // continues the integer divisions and prefixes the label `Pars II, `. Read in place: p. 615 (left column,
+      // `Capitulum I.`; anchor n. 3; the print has `ordinationc respcctu`), p. 616 (right column, `Capitulum II.`; n. 10; sound)
+      // and p. 617 (right column, `Capitulum III.`; n. 14; the print has `Dc`); the registry carries the sound words.
+      33: "Pars II, Cap. I: De ordinatione respectu Dei",
+      34: "Pars II, Cap. II: De ordinatione respectu sui",
+      35: "Pars II, Cap. III: De ordinatione respectu proximi",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
