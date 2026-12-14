@@ -5,7 +5,7 @@
 ## STATE (read first, updated at the end of each session)
 
 - Part 1 (tile-width audit): DONE session 1.
-- Part 2 (true-4x re-sweep): IN PROGRESS. p. 591 lower DONE (0 findings); p. 592 L column rows 0-1 DONE. **RESUME POINT at the foot of Part 2.**
+- Part 2 (true-4x re-sweep): IN PROGRESS. p. 591 lower DONE (0 findings); p. 592 DONE session 2 (1 finding). **RESUME POINT at the foot of Part 2.**
 - Part 3 (owed items): none of the listed owed items lies on pp. 591-592; see Part 3 for the page each one falls on.
 - MAGNIFICATION RULE: the viewer downsamples images wider than 1568 px, so true 4x = source tile <= 390 px wide; true 8x = <= 195 px. Every tile width below is recorded.
 
@@ -92,6 +92,15 @@ Confirmed AS PRINTED, as already in the chunk (no change): `Dc` (x2, titles), `g
 Geometry (300 dpi plate `raw/vision/vol8/p-592.png`, 2130 x 3317): L column x 280-1150, R column x 1190-2060, body y ~300-2490 (about 48 lines a column). Tiles 390 px wide, three across with stride 240 (L: x 280 / 520 / 760; R: x 1190 / 1430 / 1670), rows cut in whitespace (L rows: y 300-692, 692-1076, 1076-1463, 1463-1852, 1852-2239, 2239-2490).
 
 Done at true 4x: L rows 0 and 1 (6 tiles: the opening three lines, Cap. IX heading and title, ¶ 1 and the first lines of ¶ 2 down to `quem superior vel instructor`). Every line read; the print is sharp on this leaf; `coufessionem` (¶ 2, chunk as printed) not yet reached. **Findings: none.** Sound at 4x without needing 8x: `Hugonem`, `bonitatem`, `honestatem`, `discipline`, `quotidianis`, `offensis`, `confessio`, `quibus`, `superiori`, `instructori`.
+
+### p. 592 (chunk c7-10): DONE (session 2), 1 finding
+
+Geometry correction: the body of p. 592 runs to y 2697 in both columns (L 301-2697, R 297-2701; footers y 2837-3052), NOT to 2490 as session 1 recorded. Session 2 read L rows y 1076-1463 / 1463-1852 / 1852-2239 / 2239-2490 plus the missed tail y 2470-2702, and the whole R column in seven 392 px rows (y 297-2702, stride 380) x three tiles (x 1190 / 1430 / 1670), plus the footer register at five 390 px tiles (y 2830-3060, x 280 / 640 / 1000 / 1360 / 1720). All tiles 390 px wide (true 4x); sites at 8x (195 px).
+
+**Findings (page / line / current / proposed):**
+1. **p. 592, L column, last body line (¶ 3, `quae conscientiam in erroris confusionem inducunt`), `confusionem` -> `coufusionem` AS PRINTED.** 8x: the glyph after `co` has the open top and rounded bottom of the u in `suo` / `cou`; it is not the flat-footed worn n of `ionem`. Clear non-word, same class as the already-restored `coufessionem` (¶ 2, same column).
+
+8x calibration recorded (so it need not be re-derived): in this scan a worn n is FLAT-FOOTED with a stump of shoulder (even the `in` of `in elatione` prints as `iu`), whereas a true u has a ROUNDED bottom (`suo`, `cou-`). Under that test `defereus` (R, ¶ 4 line 3), `elatioue` (R, ¶ 4), `Deponeudae`, `tauto`, `negligentiis`, `iniuncta`, `dulcedine`, `Confessionem` (worn final m, two minims + stump) are all flat-footed -> doubtful -> sound (the chunk reads `deferens`, `elatione`, `Deponendae`, `tanto`). Confirmed AS PRINTED, as already in the chunk: `coufessionem` (¶ 2), `uomiuatione` (¶ 3), `nou` (`nou contemnant`), `aliqno` (Cap. X ¶ 1), `praeveuiens`, `Matreu`, `comestionem`. Footers: nn. 1-9 all read at 4x and agree with the chunk (n. 4 `Eccli. 19, 1`, n. 8 `Prov. 16, 21`, n. 9 `Num. 2. et 3.`; the printed digit 1 carries the usual heavy flag and reads `4`/`!` in places, settled by sense/sequence as in `edd. 1, 2`).
 
 ### RESUME POINT (end of session 1)
 
