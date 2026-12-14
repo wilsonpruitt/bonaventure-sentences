@@ -26,8 +26,13 @@
 | p. 633 | nn. 1-13 (c2) | 0 |
 | p. 634 | nn. 1-13 (c2) | 0 |
 | p. 635 | nn. 1-2 (c2), nn. 3-11 (c3-a) | 0 |
+| p. 636 | nn. 1-10 (c3-a) | 0 |
+| p. 637 | nn. 1-11 (c3-a) | 0 |
+| p. 638 | nn. 1-13 (c3-a) | 0 |
+| p. 639 | nn. 1-3 (c3-a), nn. 4-11 (c3-b) | 0 |
+| p. 640 | nn. 1-12 (c3-b) | 0 |
 
-**Discrepancies (page, note, printed, chunk):** none so far (pp. 623-635: 0 in 194 notes).
+**Discrepancies (page, note, printed, chunk):** none so far (pp. 623-640: 0 in 251 notes). Right-block bands checked on each leaf (footnote numerals visible at the left of every right tile, none clipped).
 
 **Worn 1 read like 4, how settled (source-settled unless stated).**
 - p. 623: n. 1 `an. 1495` and `ed. 1` (worn 1 with flag, the edition of Brescia 1495 = "ed. 1", as the whole note uses it); n. 4 `Cap. 11, 16` (Rom. 11:16, "si radix sancta, et rami"); n. 5 `c. 19. n. 33` (first digit the worn 1), `Epist. 64` (the 4 is slashed; fixed by n. 7's `Epist. 64` and Gregory Reg. XI ep. 64), `n. 44` two plain 4s, `interrog. 11`; n. 8 `c. 14. n. 21`; n. 9 `c. 12. n. 17` (worn 1 on `17`; Aug. *De Trin.* XII, 12, 17), `d. 41`.
@@ -43,3 +48,8 @@
 - p. 633: n. 1 `ed. 1` (worn 1); n. 2 `d. 35. c. 1`; n. 5 `Vers. 36. 37.`, `Ps. 14, 5` (the 1 prints like a 4; Ps. 14:5, source-settled); n. 6 `Vers. 35`; n. 9 `n. 4`; n. 12 `Ps. 5, 7`, `III. Sent. d. 38.`, `q. 5`; n. 13 `Ierem. 4, 2`, `tom. III. pag. 857 col. II, notam 1` (the 5 of 857 is worn, 7 clear). The printed `S. Bonav. - Tom. VIII.` and quire signature `80` are not notes.
 - p. 634: n. 1 `Exod. 20, 7`, `d. 39. a. 1. q. 1`; n. 2 `n. 58`, `c. 31. n. 8`; n. 4 `Supra n. 15` (worn 1); n. 5 `Vers. 1`, `Matth. 10, 8` (worn 1, source-settled: *gratis accepistis*); n. 10 `Vide supra n. 1.`; n. 12 `Vers. 19`; n. 13 `cap. 25, 42`, `d. 86. C. Pasce (c. 21.)`.
 - p. 635: n. 1 `Epist. 153. (alias 54.) ... c. 8. n. 20` (worn 1 in 153, the 4 of 54 slashed; Aug. ep. 153 = alias 54, source-settled); n. 2 `n. 1`; n. 3 `Ioan. 2, 16`; n. 4 `Cap. 18. n. 59`; n. 7 `d. 1. C. Sotent (50)`; n. 8 `Vers. 21`; n. 9 `Supra n. 2`; n. 11 `Epist. 71. (alias 28.) n. 6` (Aug. ep. 71 = alias 28). The printed forms the chunk flags (`Cabitonense`, `guta`, `veniatia`, `substitucndum`) read as in the chunk. Ed. 1 (n. 10) is the worn 1.
+- p. 636: n. 5 `c. 21` (worn 1); n. 9 `c. 18` (Aristot. *Gen. anim.* I, 18), `pag. 479, nota 5`; n. 7 `pag. 630, nota 10` (worn 1, then 0). Printed `dcinde` (n. 2), `Gencrat.` (n. 9) are worn e/c, restored as the chunk has it.
+- p. 637: n. 2 `Eph. 5, 3`; n. 3 `Tract. 100`; n. 7 `Epist. 211. (alias 109.) n. 10` (1s worn, source-settled); n. 9 `n. 15`; n. 10 `Cap. 13, 14` (worn 1s: Rom. 13:14); n. 11 `1. Cor. 15, 50`. `Sotulares` (n. 6) printed so.
+- p. 638: n. 1 `Matth. 10, 37`; n. 2 `Cap. 11, 16` (Rom. 11:16); n. 4 `211 (alias 109.) n. 10`; n. 7 `Iac. 2, 1`, `167. (alias 29.) c. 5. n. 18`; n. 8 `20, 15`; n. 10 `c. 15`, `29. (c. 5. et 13.)`, `c. 14`; n. 11 `Deut. 16, 19`, `Exod. 23, 2`; n. 12 `q. 1.` (all worn 1s source-settled).
+- p. 639: n. 2 `Serm. 82. (alias 16.) c. 4. n. 7`; n. 3 `Cap. 1, 32`; n. 4 `n. 14`; n. 5 `c. 14`; n. 6 `pag. 637, nota 7`; n. 8 `n. 15`.
+- p. 640: n. 2 `n. 1`; n. 5 `c. 16. n. 3`; n. 6 `Matth. 25, 25-29`, `Luc. 19, 20-26`; n. 7 `Pars 1. c. 5`; n. 9 `Vers. 3, 15`; n. 11 `Cap. 19, 16`; n. 12 `n. 45`.
