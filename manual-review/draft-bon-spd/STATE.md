@@ -185,3 +185,8 @@ NEXT: p602 (six steps, anchors restart at 1, Cap. XXI starts R col), then p603/p
 - CHAPTER POSITIONS: Cap. XXII spans p604 L col y~2130 through all of p605 and p606 L col top (¶7). `Capitulum XXIII.` p606 L col y~670 (title y~750, n.1). `Capitulum XXIV.` p606 R col y~1710 (title y~1800, n.12). Page ends mid-¶1 of XXIV. `Capitulum XXV.` NOT on p606.
 - p605, p606 plates extracted at 300 dpi (pdf page = printed + 132). p605 has no chapter heading, 18 footnotes (L block 1-9, R block 10-18), L margin clipped marginalia. p606 footnotes 1-14.
 - NEXT: p605, p606, p607 (to the Cap. XXV heading), assemble.
+
+## SESSION 27 (Sonnet 5.5 subagent, 2026-12-14) `bon-spd-c22-24` p605 DONE; p606-607 not started
+- p605 DONE (files `latin|english|apparatus-p605.md`, `pass1-p605.txt`): all of Cap. XXII ¶3 end-¶6, 18 notes. Pass 1 2.0x; independent pass 2 2.1x offset bounds = 0 word discrepancies; FULL 4x tile sweep (42 tiles) + 20 sites chosen for 8x, but contact sheet 2 (sites 7-12: personales, conventu, conferuntur, circumspecte, esto/csto, italic omnibus) was NOT viewed at 8x (budget): kept sound/borderline, owed. AS PRINTED: `appouuntur`, italic `perfiee`, italic `sanetis`. Footers nn.1-18 at 4x. Marginalia R `Mansuete./Velociter./Acceptabili-ter./Integre./Circumspe-cte./Notandum.`, L clipped bracketed. Page ends mid-sentence `Cuncta cum`.
+- Anchors p605: 1 citiore, 2 Gregorio, 3 trituram, 4 saepe, 5 pervertitur, 6 quosque, 7 facienda, 8 Sapiens, 9 Sapiens, 10 Apostolus, 11 oculum, 12 et, 13 ministrorum, 14 praelatum, 15 vino, 16 Hugonem, 17 araneas, 18 enim.
+- NEXT: view the 8x sites 7-12 on p605 (crop coords in the NOTES comment list), then p606 (Cap. XXIII L y~670, XXIV R y~1710, nn.1-14), p607 to `Capitulum XXV.`, assemble.
