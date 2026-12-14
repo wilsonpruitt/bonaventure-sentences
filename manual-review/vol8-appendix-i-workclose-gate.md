@@ -192,3 +192,7 @@ Done: p. 594, 595 R, 596 (L and R), 598 L. Findings so far in Tier A: p. 595 `in
 ### p. 598 RIGHT column rows 1-6 (chunk c15-17): DONE (session 5), 0 findings
 
 True 4x (tiles 286 px wide = 4x of 1144), `p-598.png` R x 1161-2018, rows y 608-2463, 6 rows x 3 tiles. 8x montage (9 crops <= 195 px): `munndissim`/`mundissima` (m, round u, flat n, d: sound), `nunquam`, `omnino` (worn m), `communi` (worn m), `mappis` (`uapp`: worn m, sound), `summa` (`sumina`: the second m splits into dotless stem + n, worn m, doubtful -> sound), `ut in` (`nt`: flat-footed u, doubtful -> sound). Markers in the text in sequence: n. 9 after `ordinata`, n. 10 after `modo`, n. 11 after `vel`, n. 12 after `sacculus`. **Findings: NONE.** p. 598 complete.
+
+### p. 600b (chunk c18-21; L col Cap. XVIII from the title, R col whole): DONE (session 5), 0 findings
+
+True 4x (tiles 286 px wide), `p-600.png`: R col x 1160-2062, y 320-2170 (7 rows x 3), L col x 285-1144, y 1870-2170 (3 tiles). Every body line read. Sound at 4x: `manuum`, `partium`, `unum`, `omnino`, `ministerium`, `defixione` (fi ligature), `admixtione`, `alterutra`, `reprehensibilis`. Markers in the text, all in sequence: n. 7 after the title `corpus sunt`, n. 8 after `corporalia`, n. 9 after `secundo`, n. 10 after `ea`, n. 11 after the Cap. XIX title, n. 12 after `dicitur`, n. 13 after `probemus`, n. 14 after `tibiarum`, n. 15 after `inepti` (printed `16`, worn 5; no n. 16 footnote exists on the page, so 15 by sequence, as already anchored). **Findings: NONE.**
