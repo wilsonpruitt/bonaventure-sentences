@@ -1,0 +1,70 @@
+# p587 pass 1 (2.1x, y-blocks 270-930/910-1570/1550-2210). L col, 45 lines
+aliquid, illud *ex officio* possit dare; secundum vero, ut
+det non quidem secundum *propriam voluntatem*, sed
+prout sibi a superiore fuerit constitutum. Nec superflue
+dixerim *ad officium attendendum*; qui enim non habet
+officium administrationis nihil aliis debet dare, commu-
+tare 1 vel in fraudem horum dimittere potest. Rursus
+ipsorum officialium officia sunt distincta. Aliis namque ne-
+cessariarum rerum *procuratio*, non tamen procuratarum
+est *distributio* commissa; ab illis autem non est absque
+licentia recipiendum aliquid speciale. Aliis autem iuxta
+diversa rerum officia communis *distributio* rerum com-
+mittitur. Ab his communia ipsa, si *ordinarie*, quando
+scilicet et ubi vel quomodo iuxta sui limitationem officii
+distribuere debent, distribuunt, licite recipi possunt; qui
+vero *extraordinarie* postulat ad licentiam superioris re-
+currat.
+10. Praeter communia supradicta quicumque rem ali-
+quam occulte, sine superiorum 2 assensu, recipit, habet
+vel utitur, a Religionis delirat linea et quidquid habet
+taliter, male habet. Porro cum id *proprium* esse dicatur,
+de quo disponere licet iuxta propriam voluntatem, omni
+assensu alio circumscripto; non pauper, sed dominus re-
+putandus videtur qui rem quamcumque aliis distribuendo,
+ut libet, sine superiorum auctoritate dispensat. Res sunt
+quidem *communes*, sed usus dispositio pertinet ad prae-
+latos, ut per eorum curam singulis iuxta modum et re-
+gulam sibi a sanctis Apostolis constitutam 3, *prout uni-*
+*cuique opus fuerit, dividantur.* Usurpatus autem sine li-
+centia rerum usus culpabiliter temereque praesumitur et
+prorsus illicite vindicatur. Statum 4 quoque religiosae man-
+cipationis evadit qui ausu proprio rem sibi aliquam sive
+a parentibus, sive a quibusdam aliis recipit, aut, quod
+maioris est culpae, receptam occultans, superiorum iudi-
+cio non exponit. Qui rem sibi collatam celaverit, sanctus
+Augustinus 5 eum furti censet in iudicio condemnandum.
+Nulla enim res, quam superior non dederit aut permise-
+rit, est licita proprium abdicanti.
+11. Sunt, qui oblata sibi 6, sed praelato mox defe-
+renda recipere licitum aestimant, sed Regulari privato
+receptionem occultam non dixerim esse tutam. In commo-
+dandis pro cohabitantium indigentia rebus *non est lex*
+*posita* caritati 7. Possum rem Fratri petenti exponere con-
+cedendam, non tamen impendere vindicandam. — Proinde
+Fratres novitii nullatenus sine licentia neque a se invi-
+cem neque a Fratre neque a quocumque homine rem ali-
+# R col
+quam, sive tabulas, sive acum, sive aliquid quodlibet
+accipere, aut dare attentent aliqua ratione. Sic nec litte-
+ras ad se missas 8 recipiant, aut aliquo casu receptas ape-
+riant, quae a portitore, vel eo qui receperit eas, prius
+debent ad superiorem, vel si superior ordinaverit, ad eo-
+rum instructorem deferri.
+12. Sic nec 9 rem alterius Fratris usui deputatam
+praeter ipsius Fratris licentiam occupare licebit. Genus est
+furti et plerumque turbationis occasio rem Fratris usui
+deditam, eo, si adsit, inscio, detinere. — Potest fidelis
+servus et prudens nonnulla pro loco et tempore facere de
+tacito vel probabiliter praesumpto superiorum 10 assensu, ad
+ipsum denique finaliter acta quaeque per ausum huiusmodi
+relaturus. — De cetero, quidquid Religiosus boni facit aut
+dicit, quod suo non noverit displicere praelato, a verae
+obedientiae merito non fraudatur. Felix haec servitus,
+immo gloriosa libertas, qua quis, sponte in regiam vendi-
+tus servitutem, Deum et eius vicarios potius quam se
+ipsum super se regnare constituens, suae prorsus renun-
+tiat voluntati.
+[CAPITULUM V. centred, R col y~1200; title "De praesumtione tam in re quam in signo vitanda 11." italic; 1. Praesumtionem ... = Cap. V, next chunk]
+
+NET (6x, closed except noted): AS PRINTED proprium(ital, NOT propriam) uamque procuralio specialc ordinaric linca voluntatcm quidcm pcr tcmcreque Angustinus cst nequc co reu; quoque SOUND (8x); posila (ital) printed posila=AS PRINTED; pracsumpto borderline. Borderline sound: commu- voluntatem sunt dominus constitutam siue/sine praclato tamen distributio extraordinarie homine nec dicit. NR30-32 viewed: tail "ipsum super se regentiat voluntati." Cap. V heading centred in R col y~1200; chunk ends "...suae prorsus renuntiat voluntati." (R col, final line before heading: "...renun-" belongs to the line ending "voluntati"); Cap. V title italic De praesumtione tam in re quam in signo vitanda 11. NOTE: cedendam, non (R col) etc sound.
