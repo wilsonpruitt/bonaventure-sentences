@@ -11,7 +11,7 @@ pdf_pages: [775, 776, 777]
 source: "S. Bonaventurae, Opera Omnia, Tomus VIII (Quaracchi, 1898), pp. 643–645"
 has_scholion: false
 has_apparatus: true
-transcription_status: "Vol VIII Appendix Opusculum II, chunk 7 of 7 (Epilogus Praedictorum, pp. 643-645: from the heading on p. 643 to the Explicit on p. 645, 33 short unnumbered paragraphs), draft; each page at the six steps (pass 1 at 2x; pass 2 an independent second visual read in strips; the 670 net with 6-10x plate decisions; footers at true 4x, digits at 8x); 4 apparatus entries (2/1/1); gate pending"
+transcription_status: "Vol VIII Appendix Opusculum II, chunk 7 of 7 (Epilogus Praedictorum, pp. 643-645: from the heading on p. 643 to the Explicit on p. 645, 33 short unnumbered paragraphs), draft; each page at the six steps (pass 1 at 2x; pass 2 an independent second visual read in strips; the 670 net with 6-10x plate decisions; footers at true 4x, digits at 8x); 4 apparatus entries (2/1/1); gate closed 2026-12-13 (rulings 777-784 applied)"
 format_version: 1
 ---
 
@@ -379,9 +379,9 @@ In *touch,* in many ways: in kisses and lustful touches of oneself or of another
 
 Of *adultery,* moreover, six fruits are set down: fornication, adultery, defilement, rape, incest and sacrilege.
 
-The second principal branch of carnal concupiscence is *inordinate avoidance of pains,* from which arises the last capital vice, which is named *acedia.*
+The second principal branch of carnal concupiscence is *inordinate avoidance of pains,* from which arises the last capital vice, which is named *accidia.*
 
-From *acedia* these fruits proceed: pusillanimity, torpor, wandering of the mind, instability of the body, sadness of heart and despair.
+From *accidia* these fruits proceed: pusillanimity, torpor, wandering of the mind, instability of the body, sadness of heart and despair.
 
 From *pusillanimity* proceeds fear, servile, human, worldly.
 
@@ -444,3 +444,5 @@ EXPLICIT SPECULUM CONSCIENTIAE.
 **Class decisions (Epilogus).** (1) *c for e* and *n/u*: as in the preceding chapters (restored AS PRINTED per site on the plate at 5-14x). (2) **Barred closed-oval *o***: sound *o* by the App. VI bar-o ruling, kept as o. (3) Margin forms (u/n, a/o): kept sound where borderline, fragments in brackets where clipped. (4) The Epilogus's English `Epilogue of the Foregoing` renders the heading `Epilogus Praedictorum` ("of the things aforesaid").
 
 **Outbound links (ruling 715).** The single scriptural reference (1 Tim. 6, 10, p. 643 n. 1) resolves through the citation index, never re-hosted.
+
+**Gate closed (2026-12-13; docket 777-784, rulings 732/754).** The work-close gate's second footer read at true 4x covered every note of this chunk's leaves (238 of 238 across the work, 0 text discrepancies, ratified, 777); the lines above marked *for the gate* or *owed* are discharged. Borderlines (the gate's Part 2): p. 643 `Praesumtio` (italic; the a prints u-like) and `praemissa` (the m prints as `ui`, a real word), kept sound (778). Restoration spot-check, this chunk's share: `blasphcmiac`, `rebcl-`/`rebcllionis` (p. 643), 0 failures (780). Body spot-check (781): p. 644, right column, read word by word at 2.1x: 0 discrepancies; roman `incontiuentia` zoomed and confirmed as printed (n for u, a printed slip kept as printed); italic `acceptio` and `incontinentia` doubtful, kept sound. **English (779):** the vice name `acedia` -> `accidia` at both sites (the second-branch sentence "which is named *accidia*" and "From *accidia* these fruits"), matching the Latin and `bon-scon-c3-b`. The editors' footer (p. 645 n. 1, *Hic Epilogus non perfecte exhibet omnia membra divisionum...*) read against its English line by line: accurate and literal ("does not set out perfectly all the members of the divisions contained in the opusculum; it has seemed superfluous to supply this defect"); the Notes read against the Latin, no other change.

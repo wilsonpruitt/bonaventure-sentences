@@ -4,8 +4,8 @@
 
 ## STATE (read first)
 
-- **Item 1 DONE:** second footer read at true 4x, pp. 623-645, **238 of 238 notes, 0 text discrepancies** (session 1's tally "194 through p. 635" was a counting error: the true count through p. 635 is 156; 156 + 82 for pp. 636-645 = 238 = the chunks' 22/33/39/53/46/41/4 apparatus entries). Item 2 DONE (Part 2: 16 borderline sites, all kept sound). Item 3 restoration spot-check DONE (Part 3: 23 forms, 0 failures). **Item 4 (one FULL body column per chunk, 7, at >= 2x word by word) NOT DONE** (out of budget): it is the one open gate item. Item 5 English DONE (Part 5, mechanical term concordance plus the Explicit; one finding E1). Item 6 PASS 1 DONE (Part 6). Item 7 registry rows written and rebuilt (Part 6). Item 8 docket written (777-).
-- Nothing in any chunk was changed. Registry-only edits: `site/scripts/build-progress.mjs` (+1 `VOL8_WORKS` row), `index/authorities.tsv` (+63 `bon-scon-*` rows). `tools/gate-footer-bands2.py` is NOT yet committed (docket item).
+- **Item 1 DONE:** second footer read at true 4x, pp. 623-645, **238 of 238 notes, 0 text discrepancies** (session 1's tally "194 through p. 635" was a counting error: the true count through p. 635 is 156; 156 + 82 for pp. 636-645 = 238 = the chunks' 22/33/39/53/46/41/4 apparatus entries). Item 2 DONE (Part 2: 16 borderline sites, all kept sound). Item 3 restoration spot-check DONE (Part 3: 23 forms, 0 failures). **Item 4 DONE in the apply session (Part 4): 11 La. corrections in c1-a, c1-b, c2.** GATE CLOSED 2026-12-13; applied, see `manual-review/appendix-ii-apply.md`. Item 5 English DONE (Part 5, mechanical term concordance plus the Explicit; one finding E1). Item 6 PASS 1 DONE (Part 6). Item 7 registry rows written and rebuilt (Part 6). Item 8 docket written (777-).
+- (Superseded at the apply: the Part 4 fixes, E1 and the Notes lines were applied.) Nothing in any chunk was changed at the time of this sheet's first writing. Registry-only edits: `site/scripts/build-progress.mjs` (+1 `VOL8_WORKS` row), `index/authorities.tsv` (+63 `bon-scon-*` rows). `tools/gate-footer-bands2.py` is already tracked in git (784 satisfied).
 - Tool note: `gate-footer-bands2.py` found no footer band on p. 645 (the note sits at y 1405-1459 above the end ornament, below the Explicit; located by ink profile); on p. 643 the single band covers both notes; thin 3-strip right blocks on p. 642. Right-block strip start (dv+4) is left of the text edge on every leaf (numeral 1 of each right-block note visible).
 
 ## Part 1, the SECOND FOOTER READ
@@ -74,9 +74,17 @@
 
 **23 restored worn forms re-cut at 5-7x on the plate, across all 7 chunks; 0 failures (each prints as restored in the chunk).** prooem/c1-a: `Pracsumtio` (p. 625), `tcn-` (625), `paupcrtatis` (627), `vcritatis` (627, it.), `invidiac` (627), `impatientiac` (626, it.); c1-b: `confcssionis` (628), `rcvelatio` (628), `temporalihus` (628), `illnd` (628), `dotor` (628, l as t), `dilcctione` (629), `aggravautur` (630), `veuiale` (631); c2: `impctratio` (634), `secundnm` (635); c3-a: `actns` (635), `nccessarii` (635), `ficret` (639); c3-b: `instrumcntorum` (639, it.), `excnse-` (640, excnsetur); epilogus: `blasphcmiac` (643), `rebcl-` (rebcllionis, 643). Prooem proper: the p. 623-624 restored forms were re-cut under Part 2 (borderlines) only; no prooem restored form was re-cut separately (gap, 1 chunk of 7 covered by the c1-a head at p. 625 and by the Part 2 crops). Earlier text: The chunks' lists name p. 635 forms for c2 and c3-a, so both are covered; c3-b is covered by the Item 1 footer read (`substitnimus` p. 643 n. 2 prints n for u) and by the c3-b footers.
 
-## Part 4, BODY SPOT-CHECK (Item 4): NOT DONE
+## Part 4, BODY SPOT-CHECK (Item 4): DONE (2026-12-13, apply session)
 
-One full column per chunk at >= 2x, word by word, is still owed (prooem p. 623 L; c1-a p. 626 L; c1-b p. 629 R; c2 p. 632 L; c3-a p. 637 R; c3-b p. 641 L; epilogus p. 644 R are the suggested columns, none of them used in Parts 2-3 beyond single words). The Parts 2-3 re-cuts are word crops, not a column read, and are not counted as Item 4.
+One full column per chunk read word by word against the chunk La. at 2.1x (stacked half-width tiles on the plate, text, punctuation and italics), c-shaped e zoomed at 5-10x. Column chosen = the one with the most restored worn forms.
+- prooem, p. 624 L (7 tiles): 0 discrepancies.
+- c1-a, p. 626 L: **8 worn forms found and restored as printed** (`anhclat`, `scilicct`, `generc`, `ignorantcr`, `pcccat`, `potcro, scd`, `vidcre`, `pcr folia`); the earlier "not zoomed, kept sound" `vidcre`/`potcro` were bare c at zoom. Doubtful, kept sound: `interest`, `credenda`, `decet`, `idololatriae`, `esse`.
+- c1-b, p. 629 R: **1 discrepancy**, word order: La. `aut *infercndo malum;*`, plate `aut *malum infercndo;*`; La. fixed, En. "inflicting an evil" stands.
+- c2, p. 634 L: **2 fixes**: `*cmptoribus*` (italic worn e, as the restored `*cmptore*`) and `ct eo mode, quo` (a printed slip: the plate prints *mode*, a clear e at 10x; as printed, logged in Notes, En. unchanged).
+- c3-a, p. 637 R: 0 discrepancies (8 doubtful forms zoomed, all sound).
+- c3-b, p. 640 L: 0 discrepancies (`nxor` at 8x confirms the restoration).
+- epilogus, p. 644 R: 0 discrepancies (`incontiuentia` roman as printed; italic `acceptio`, `incontinentia` doubtful, sound).
+Count: 11 La. changes in 3 chunks, all Latin only, English unchanged. Item 4 CLOSED (781).
 
 ## Part 5, ENGLISH FIDELITY (Item 5, term concordance, mechanical)
 
