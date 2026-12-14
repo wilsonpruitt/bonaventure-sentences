@@ -6,17 +6,17 @@ G={583:(94,946,1830),584:(305,1164,2116),585:(113,965,1846),635:(105,985,1900),6
     637:(105,985,1850),638:(291,1167,2050),639:(97,963,1840),640:(275,1162,2045),641:(97,978,1856),642:(270,1160,2050),643:(165,985,1820),644:(266,1147,2027),645:(105,1070,1850),}
 xL,dv,xR=G[p]
 im=Image.open(f'/Users/wilsonpruitt/bonaventure-sentences/raw/vision/vol8/p-{p}.png').convert('L')
-# R strips tile the WHOLE right column (dv+4 .. xR+MARGIN) at 460 px source width, stride <=420: no unread gap on any leaf.
+# Viewer downsamples images wider than 1568 px, so true 4x needs source strips <= 390 px wide (W=385; 8x = <= 195 px). Whole L and R columns tiled with 15 px overlap.
+import math
+def split(a,b,W=385,ov=15):
+    n=max(1,math.ceil((b-a-ov)/(W-ov)))
+    w=(b-a+(n-1)*ov)/n
+    return [(int(a+i*(w-ov)),int(a+i*(w-ov)+w)) for i in range(n)]
 MARGIN=40
-rx1=min(im.width,xR+MARGIN)
-strips={'L1':(xL-8,xL+452),'L2':(dv-456,dv-4)}
-a=dv+4;k=1
-while True:
-    b=min(a+460,rx1)
-    if b-a<460: a=max(dv+4,b-460)
-    strips[f'R{k}']=(a,b)
-    if b>=rx1: break
-    a+=420;k+=1
+strips={}
+for cn,(a,b) in (('L',(xL-8,dv-4)),('R',(dv+4,min(im.width,xR+MARGIN)))):
+    for k,xs in enumerate(split(a,b)): strips[f'{cn}{k+1}']=xs
+for name,(x0,x1) in strips.items(): print(name,'source width',x1-x0,'x',x0,x1)
 out=[]
 for name,(x0,x1) in strips.items():
     y=y0;i=0

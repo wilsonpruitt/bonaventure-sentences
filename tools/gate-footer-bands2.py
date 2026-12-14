@@ -27,7 +27,8 @@ else:
     y0=[x for x in gaps if x[0]<3000][-1][1]-10
 xL,dv,xR=G[p]
 for f in glob.glob(f'/tmp/colcrop/{p}-*'): os.remove(f)
-def split(a,b,W=470,ov=15):
+# Viewer downsamples images wider than 1568 px, so true 4x needs source strips <= 390 px wide (W=385 here; 8x = <= 195 px).
+def split(a,b,W=385,ov=15):
     n=max(1,math.ceil((b-a-ov)/(W-ov)))
     w=(b-a+(n-1)*ov)/n
     return [(int(a+i*(w-ov)),int(a+i*(w-ov)+w)) for i in range(n)]
@@ -44,3 +45,5 @@ for cn,(a,b) in (('L',(xL-8,dv-4)),('R',(dv+4,min(im.width,xR+40)))):
                 c.save(f'/tmp/colcrop/{p}-{cn}{k}-{i}.png');out.append(f'{cn}{k}-{i}')
             i+=1;y+=H-15
 print(p,y0,y1,len(out),' '.join(out))
+for cn,(a,b) in (('L',(xL-8,dv-4)),('R',(dv+4,min(im.width,xR+40)))):
+    print(cn,'strip source widths',[x1-x0 for x0,x1 in split(a,b)],'x-ranges',split(a,b))
