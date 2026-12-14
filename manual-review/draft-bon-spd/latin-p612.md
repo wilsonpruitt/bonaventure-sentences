@@ -11,7 +11,7 @@ hospitum ad necessaria exeunt, simul quidem et cum lumine *ut filii lucis* eant.
 
 #### Capitulum XXXI. De disciplina locutionis[^p612-12].
 
-1. Disciplina in verbo est innioribus et novis praecipue inter extraneos observanda, ut *tarde, caute* ac *demissa voce* loqnantur. *Tarde,* ut usque ad interrogationem taceant, interrogati responsionem seniori relinquant, nisi forte in speciali super levibus, maxime ad propriam necessitatem spectantibus, ut de cibo et potu et consimilibus, requirantur. De talibus potest quisque pro se, non tamen pro socio sine ipsins assensu, respondere. Communem reqnirit assensum responsio, quae de commnni necessitate profertnr.
+1. Disciplina in verbo est innioribus et novis praecipue inter extraneos observanda, ut *tarde, caute* ac *demissa voce* loqnantur. *Tarde,* ut usque ad interrogationem taceant, interrogati responsionem seniori relinquant, nisi forte in speciali super levibus, maxime ad propriam necessitatem spectantibus, ut de cibo et potu et consimilibus, reqnirantur. De talibus potest quisque pro se, non tamen pro socio sine ipsins assensu, respondere. Communem reqnirit assensum responsio, quae de commnni necessitate profertnr.
 
 2. *Caute,* ut cum praemeditatione loqnantur, ut primo « bis ad limam quam semel ad linguam veniat sermo[^p612-13] », maxime si, seniore forte occupato, de Ordine, de personis absentibus, de rumoribus vel de notabilibus aliis requirantnr. De factis Ordinis, ut de modo ieinnandi, de silentio vel de aliis requisiti, se novos in Ordine dicant, seniorem
 
