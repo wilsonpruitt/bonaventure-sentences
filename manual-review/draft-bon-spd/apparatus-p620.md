@@ -1,4 +1,4 @@
-<!-- page 620: nn.1-13 (L block nn.1-5, R block nn.6-13); read at 1.7x full block, session 43; digits NOT yet re-read at 8x -->
+<!-- page 620: nn.1-13 (L block nn.1-5, R block nn.6-13); read at true 4x, digits at 8x, session 44: no corrections -->
 [^p620-1]: **La.** Ita Vat., in aliis *in conversatione.* Inferius pro *Si quod* ed. 2 *siquidem.*
 
      **En.** Thus the Vat.; in others *in conversatione.* Below, for *Si quod* ed. 2 [reads] *siquidem.*
