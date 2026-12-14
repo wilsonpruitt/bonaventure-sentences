@@ -294,3 +294,9 @@ True 4x (tile source 275-315 px L, 310 px R body, 395 px for the R marginal tile
 ## TIER A STATUS (session 8): **COMPLETE**
 
 Every Tier A page and part is now re-swept at true 4x: p. 616 rows 3-7 and all of p. 617 closed this session. Findings carried by Tier A overall in this gate: p. 612 `buiusmodi` (closed, stays sound, 670/755), p. 616 marker `13` at `datur` (n. 12, no change), p. 617 `gestunm` (doubtful; proposal `gestuum`), p. 617 marker `8` at `urbanitas` (n. 6, no change). Tier B and Tier C stay skipped per ruling 788.
+
+## FOOTER SECOND TRUE-4x READ (session 8; every footer, page order from p. 583)
+
+**Method.** `tools/gate-footer-bands.py` / `gate-footer-bands2.py` were inspected and NOT used: both cut 460 px-wide strips (4x = 1840 px, over the 1568 px viewer cap, so not true 4x). A one-off tile script (not committed; scratchpad) finds the footer rule from the ink profile, takes the footer's full ink x-range, and cuts strips of 385 px source width (25 px overlap, 4x = 1540 px) in bands 390 px tall; blank tiles skipped. Each tile is read once; every La. note is compared word for word and digit for digit against the chunk's `[^pNNN-n]:` La. lines for that page. Worn forms in footers: clear -> AS PRINTED, doubtful -> sound. Notes on the same line (short notes run on, e.g. p. 583 nn. 7-8) are separated by marker, not by line.
+
+- **p583: 11 notes, discrepancies: none.** (L block nn. 1-3, R block nn. 4-11; digits read at 4x without ambiguity: `c. III. § 1`, `Prov. 22, 6`, `Rom. 8, 14`, `Prov. 18, 2`, `Prov. 9, 9`, `ed. Basil. 1529 pag. 684 seqq.`; `ed. 1` and `ed. 2` throughout; sigla `A B C D E`.) n. 9's marker prints as a worn 9 (looks `8` at 4x), settled by sequence; no change.
