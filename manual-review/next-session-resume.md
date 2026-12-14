@@ -1,3 +1,9 @@
+# Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. I Speculum disciplinae c5-6 IN PROGRESS
+
+Done: p587 Cap. V portion (all 6 steps), p588 drafted (pass1+pass2, footers, apparatus, English, marginalia). Owed: p588 net on left tiles L51-L72 + all right tiles, 8x footer digits; p589-p591 (6 steps each); assembly + registration (ledger `p.588 n.9:gutter`). Read `manual-review/draft-bon-spd/STATE.md` SESSION 9.
+
+---
+
 # Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. I Speculum disciplinae c3-4 IN PROGRESS. p585 done; p586 drafted (latin/english-p586.md in draft-bon-spd/), owed: 6x tiles NR30-NR72, settle unsettled worn forms, p587 to the Cap. V heading, assembly, ledger row `p.585 n.8:gutter,p.586 n.9:gutter`. Read STATE.md SESSION 6.
 
 **Update 2026-12-13 (later):** Cap. III DONE and assembled: `vol8/bon-scon-c3-a.md` (¶1-30, pp. 635-639, 46 notes) and `bon-scon-c3-b.md` (¶31-56, pp. 639-642, 41 notes), registered, suite green. p. 643 has NO Cap. III text (the Epilogus heading opens the body). **NEXT = the Epilogus** (`bon-scon-epil`, chunk 7 of 7): p. 643 from the heading (nn.1-2 are its notes: `Apostolum¹` Epist. I ad Tim. 6, 10; `contumelia²` ed. 1 contumelia pro contumacia; gate row 643 re-measured) through p. 645 to the end. State: `manual-review/draft-bon-scon/STATE.md`.
