@@ -25,7 +25,20 @@ else:
     g=[x for x in gaps if x[0]>3000]
     if g: y1=g[0][0]+5
     y0=[x for x in gaps if x[0]<3000][-1][1]-10
-xL,dv,xR=G[p]
+if p in G: xL,dv,xR=G[p]
+else:
+    # no hand-measured geometry: estimate from the footer's column ink profile (ink x-range, widest zero-ink gap near the middle)
+    fb=im.crop((0,y0,im.width,y1)).point(lambda v:255 if v<120 else 0)
+    cp=list(fb.resize((im.width,1),Image.BOX).get_flattened_data())
+    ink=[x for x in range(im.width) if cp[x]>0.01]
+    xL,xR=ink[0],ink[-1]
+    mid=(xL+xR)//2; best=(0,mid)
+    for x0 in range(mid-250,mid+250):
+        if cp[x0]<=0.01:
+            x1=x0
+            while x1<im.width and cp[x1]<=0.01: x1+=1
+            if x1-x0>best[0]: best=(x1-x0,(x0+x1)//2)
+    dv=best[1]; print('auto geometry',xL,dv,xR,'gap',best[0])
 for f in glob.glob(f'/tmp/colcrop/{p}-*'): os.remove(f)
 # Viewer downsamples images wider than 1568 px, so true 4x needs source strips <= 390 px wide (W=385 here; 8x = <= 195 px).
 def split(a,b,W=385,ov=15):
