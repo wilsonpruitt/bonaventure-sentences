@@ -1,3 +1,5 @@
+**TOP (2026-12-14, session 30):** `bon-spd-c25-29` in progress, not assembled: p. 607 Cap. XXV part DONE (files `*-p607b.md`, nn.6-14); p. 608 pass 1 DONE (`pass1-p608.txt`), steps 2-6 owed; `Capitulum XXVI.` is p. 608 R col y~1612. NEXT = finish p608, then pp. 609-611 to the `Capitulum XXX.` heading, assemble. See `manual-review/draft-bon-spd/STATE.md` SESSION 30.
+
 **2026-12-14 (session 28):** bon-spd c22-24 p605 sites done, p606 DRAFTED; next = p607 to the Capitulum XXV heading, then assemble. See manual-review/draft-bon-spd/STATE.md SESSION 28.
 
 **2026-12-14 (session 27):** bon-spd c22-24 p605 done (commit 8281721f); next = 8x sites 7-12 on p605, then p606, p607, assemble. See manual-review/draft-bon-spd/STATE.md SESSION 27.
