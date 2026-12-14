@@ -1,0 +1,11 @@
+[^p641-1]: La.: Vat. *animi* pro *cum.* — En.: The Vatican edition has *animi* for *cum.*
+[^p641-2]: La.: Psalm. 75, 12. Glossa illa est Petri Lombardi in hunc locum sumta ex August., Epist. 127. (alias 45.) n. 8. Cfr. tom. IV. pag. 816, nota 5. — En.: Psalm 75, 12. That Gloss is Peter Lombard's on this place, taken from Augustine, Letter 127. (alias 45.) n. 8. Cf. vol. IV, page 816, note 5.
+[^p641-3]: La.: Libr. II. Synonymorum, n. 58. (cfr. supra pag. 634, nota 2. — En.: Book II of the Synonyms, n. 58. (cf. above page 634, note 2.
+[^p641-4]: La.: Epist. 153. (alias 54.) c. 3. n. 6. — En.: Letter 153. (alias 54.) c. 3. n. 6.
+[^p641-5]: La.: In Vat. additur: *id est, illi qui potest absolvere et semel in anno, scilicet,* et omittitur *et.* — En.: In the Vatican edition is added: *id est, illi qui potest absolvere et semel in anno, scilicet,* and *et* is omitted.
+[^p641-6]: La.: Vat. *id ius* pro *istud,* et deinde omittit *immediate supra dicta sunt, quae.* De diversis *iuribus* vide infra n. 50. — En.: The Vatican edition has *id ius* for *istud,* and then omits *immediate supra dicta sunt, quae.* On the diverse *laws* see below n. 50.
+[^p641-7]: La.: Vat. omittit *divinum,* et paulo post pro *In his autem* habet *Inde tamen.* — En.: The Vatican edition omits *divinum,* and a little after, for *In his autem* has *Inde tamen.*
+[^p641-8]: La.: Vat. perperam *cogitationem* pro *cognitionem.* — En.: The Vatican edition wrongly has *cogitationem* for *cognitionem.*
+[^p641-9]: La.: Supra n. 41. — Inferius pro *Illa enim ignorantia... quae* Vat. *Nulla ignorantia... nisi.* — En.: Above n. 41. — Below, for *Illa enim ignorantia... quae* the Vatican edition has *Nulla ignorantia... nisi.*
+[^p641-10]: La.: Cap. 67. n. 81, ubi cod. et ed. 1 pro *invitus ignoras* habent *invitus vadis ad culpam,* et deinde *salutem* pro *quod ignoras.* — En.: Chap. 67. n. 81, where the codex and ed. 1, for *invitus ignoras,* have *invitus vadis ad culpam,* and then *salutem* for *quod ignoras.*
+[^p641-11]: La.: Gen. 4, 23. Cfr. Glossa *ordinaria* apud Lyranum, quae refert illam Hebraeorum traditionem. — En.: Gen. 4, 23. Cf. the *ordinary* Gloss in Lyranus, which relates that tradition of the Hebrews.

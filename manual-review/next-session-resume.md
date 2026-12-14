@@ -1,6 +1,6 @@
 # Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. II Speculum conscientiae, Cap. III chunk (`bon-scon-c3`)
 
-DONE (six steps each) in `manual-review/draft-bon-scon/`: p635 Cap. III part (nn.3-11), p636 (nn.1-10), p637 (nn.1-11); p635 Cap. III right-column pass 2 done (0 discrepancies). NEXT: p638, which continues mid-¶21 (`quod esset peccatum mortale`), then through p643 (Epilogus heading). Check the gate row for each new page in `tools/gate-footer-bands.py` (637 added: 105,985,1850). Lesson: crop the left column from x=88, not 150 (line starts were cut once). State: `manual-review/draft-bon-scon/STATE.md`. Format model `vol8/bon-scon-c2.md`; rulings 709-776.
+DONE (six steps each) in `manual-review/draft-bon-scon/`: p635 Cap. III part, p636-p641 (p641: nn.1-11, 34 worn forms). NEXT: p642 (continues mid-¶50 `haec ignorantia est`), then p643 to the Epilogus heading. Gate rows exist for 636-641 in `tools/gate-footer-bands.py`; add 642/643 (measure edges). Cut c3-a/c3-b at ¶31 (p639). State: `manual-review/draft-bon-scon/STATE.md`. Format model `vol8/bon-scon-c2.md`; rulings 709-776. Lesson: crop left column from the measured text edge; use half-column 3.4x strips for pass 2 and TSV-located 5x word tiles for worn-form settlement.
 
 ---
 
