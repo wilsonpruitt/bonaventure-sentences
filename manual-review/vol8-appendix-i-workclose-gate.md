@@ -166,3 +166,9 @@ True 4x, every line of the left column (`p-596.png`, even leaf: gutter x 1160-11
 ## TIER A STATUS (ruling 788: Tier A only; Tier B and Tier C skipped)
 
 Done in session 3: p. 594, p. 595 R, p. 596 left column. **STOP POINT: p. 596, RIGHT column (x 1210/1430/1650, body y 303-2582), then 598, 600b, 601, 606, 607, 608, 611b, 612, 615 R lower, 616, 617.** The Tier A re-sweep is NOT yet complete. Session 3 findings: p. 595 R `inquietudinem` -> `inquieludinem` (italic, AS PRINTED); p. 595 n. 10 italic word = `candit` (owed item settled). Borderlines kept sound this session: p. 594 `hymnorum`, `primo`; p. 595 `vetat` (`velat`), `metuit`.
+
+### p. 596 RIGHT column (chunk c15-17): DONE (session 4), 0 findings
+
+True 4x, every body line: `p-596.png`, R column x 1210-2040, body y 303-2582; 8 rows x 3 tiles, tiles 390 px wide (4x = 1560 px), row cuts at y 303 / 603 / 903 / 1203 / 1504 / 1808 / 2111 / 2411 / 2582 (tile x 1210 / 1486 / 1763). Every line of Cap. XV ¶ 8 (tail) - ¶ 11 read. Sound at 4x (flat-footed worn n/u, epsilon-c, no site needed beyond the calibration already recorded): `negligunt`, `infigunt`, `gyrovagando`, `coastantium` (as printed in chunk), `tibiisque`, `immo`, `genas`, `genua`, `contiguum`, `surgunt`/`intendunt` (printed `surgnnt`/`intendnnt`, already AS PRINTED in the chunk and still confirmed), `psallentium`, `Fratrum`, `eaudem` (chunk AS PRINTED, confirmed), `prostrationc` (epsilon-c, chunk as printed), `Dei officio`. Footnote markers in the text (read at 4x): n. 4 after `inordinate`, n. 5 after `ita`, n. 7 after `Dei`, n. 8 after `Uniformitas`, n. 9 after `pigri`, n. 10 after `dicto`; the marker after `formae` (chunk n. 6) prints as a tiny glyph that reads `6`/`8` ambiguously at 4x; it stands as n. 6 by sequence (4, 5, 6, 7, 8) and is for the second footer read. Marginalia not in this scope. **Findings (page / line / current / proposed): NONE.**
+
+Stop point after p. 596: next p. 598.
