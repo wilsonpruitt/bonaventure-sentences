@@ -1,3 +1,9 @@
+# Next-session resume (TOP BLOCK, 2026-12-13, session 10): Vol VIII App. I Speculum disciplinae c5-6 IN PROGRESS
+
+Done: p587 Cap. V portion; p588 CLOSED (net all tiles at 5.4x, footer digits 8x); p589 DRAFTED (pass1+pass2, footers 4x, apparatus, English, marginalia; commit 45c078ae). Owed on p589: net beyond L00-L02 at >=4.5x, 8x digits (n.2 `n. 44`, n.7 `Epist. II`?), marginalia re-read. NOT started: p590 (starts mid-Cap. VI ¶4 at `ad quem`; n.12 printed CORRIGENDUM, check Vol VIII Corrigenda list in `raw/doctorisseraphic08bona_djvu.txt` and `grep Corrigend vol8/*.md` first), p591 to the `Capitulum VII.` heading; then assemble/register `bon-spd-c5-6` (ledger `p.588 n.9:gutter`). Read `manual-review/draft-bon-spd/STATE.md` SESSION 10.
+
+---
+
 # Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. I Speculum disciplinae c5-6 IN PROGRESS
 
 Done: p587 Cap. V portion (all 6 steps), p588 drafted (pass1+pass2, footers, apparatus, English, marginalia). Owed: p588 net on left tiles L51-L72 + all right tiles, 8x footer digits; p589-p591 (6 steps each); assembly + registration (ledger `p.588 n.9:gutter`). Read `manual-review/draft-bon-spd/STATE.md` SESSION 9.
