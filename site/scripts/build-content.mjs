@@ -2606,6 +2606,12 @@ const WORKS = {
       12: "Cap. XII: De disciplina circa cordis informationem et primo de oratione",
       13: "Cap. XIII: De disciplina in lectione",
       14: "Cap. XIV: De disciplina circa divinum officium addiscendum",
+      // Read in place on p. 595 (left column, `Capitulum XV.`; the print has `diseiplina`; anchor n. 4), p. 597 (left
+      // column, `Capitulum XVI.`; anchor n. 3) and p. 598 (left column, `Capitulum XVII.`; anchor n. 3); the registry
+      // carries the sound words. Chunk 6 `bon-spd-c15-17` is filed under 15.
+      15: "Cap. XV: De disciplina circa divinum officium in choro",
+      16: "Cap. XVI: De disciplina circa divinum officium extra chorum",
+      17: "Cap. XVII: De disciplina circa altaris ministerium",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),

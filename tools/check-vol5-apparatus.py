@@ -7822,7 +7822,12 @@ KNOWN_TOTALS_VOL8 = {
     592: 9,  # bon-spd-c7-10 (Cap. VIII ¶1 end, Cap. IX ¶¶1-4, Cap. X ¶¶1-3 head); blocks L nn.1-4 / R nn.5-9 = anchors; no runover. Plate-counted 9 at the build (2026-12-13).
     593: 15, # SHARED by body anchor: nn.1-5 bon-spd-c7-10 (Cap. X ¶3 end, above the `Capitulum XI.` heading; L register nn.1-8 / R register nn.9-15); nn.6-15 bon-spd-c11-14 (n.6 anchored on the Cap. XI title). No runover. Plate-counted 15 at the build (2026-12-13).
     594: 15, # bon-spd-c11-14 (Cap. XII ¶3 end, Cap. XIII ¶¶1-2); blocks L nn.1-9 / R nn.9(cont.)-15, n.9 runs over the GUTTER. Plate-counted 15 at the build (2026-12-13).
-    595: 13, # SHARED by body anchor: nn.1-3 bon-spd-c11-14 (Cap. XIV, above the `Capitulum XV.` heading; L block nn.1-6 / R block nn.7-13); nn.4-13 the next chunk (n.4 anchored on the Cap. XV title). No runover. Plate-counted 13 at the build (2026-12-14).
+    595: 13, # SHARED by body anchor: nn.1-3 bon-spd-c11-14 (Cap. XIV, above the `Capitulum XV.` heading; L block nn.1-6 / R block nn.7-13); nn.4-13 bon-spd-c15-17 (n.4 anchored on the Cap. XV title). No runover. Plate-counted 13 at the build (2026-12-14).
+    596: 10, # bon-spd-c15-17 (Cap. XV ¶¶5-12); blocks L nn.1-5 / R nn.6-10 = anchors; no runover. Plate-counted 10 at the build (2026-12-14).
+    597: 10, # bon-spd-c15-17 (Cap. XV end, Cap. XVI ¶¶1-5 head); blocks L / R = anchors; no runover. Plate-counted 10 at the build (2026-12-14).
+    598: 12, # bon-spd-c15-17 (Cap. XVI ¶5 end-¶6, Cap. XVII ¶¶1-4 head); blocks L nn.1-5 / R nn.6-12, n.5 runs over the GUTTER (`praescribun-`/`tur.`). Plate-counted 12 at the build (2026-12-14).
+    599: 14, # bon-spd-c15-17 (Cap. XVII ¶4 end-¶9); blocks L nn.1-6 / R nn.7-14 = anchors; no runover. Plate-counted 14 at the build (2026-12-14).
+    600: 15, # SHARED by body anchor: nn.1-6 bon-spd-c15-17 (Cap. XVII ¶¶10-11, L col above the `Capitulum XVIII.` heading); nn.7-15 the next chunk (n.7 anchored on the Cap. XVIII title; n.9 `secundo`, n.10 `circa ea`, n.11 the Cap. XIX title, n.12 `dicitur`, n.13 `probemus`, n.14 `tibiarum`, n.15 `inepti`). L block nn.1-9 / R block nn.10-15. Plate-counted 15 at the build (2026-12-14).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
     625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.
