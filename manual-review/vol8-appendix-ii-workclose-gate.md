@@ -1,6 +1,6 @@
 # Vol VIII Appendix II, *Speculum conscientiae* (`bon-scon-*`, seven chunks, pp. 623-645): WORK-CLOSE GATE, 2026-12-13
 
-**STATUS: GATE IN PROGRESS (session 1 of 2+; Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk text is changed (only gate-only registry rows, later). Docket (from 777) not yet written.
+**STATUS: GATE IN PROGRESS (session 2; Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk text is changed (only gate-only registry rows, later). Docket (from 777) not yet written.
 
 ## STATE (read first)
 
@@ -31,8 +31,13 @@
 | p. 638 | nn. 1-13 (c3-a) | 0 |
 | p. 639 | nn. 1-3 (c3-a), nn. 4-11 (c3-b) | 0 |
 | p. 640 | nn. 1-12 (c3-b) | 0 |
+| p. 641 | nn. 1-11 (c3-b) | 0 |
+| p. 642 | nn. 1-10 (c3-b) | 0 |
+| p. 643 | nn. 1-2 (epilogus) | 0 |
+| p. 644 | n. 1 (epilogus) | 0 |
+| p. 645 | n. 1 (epilogus) | 0 |
 
-**Discrepancies (page, note, printed, chunk):** none so far (pp. 623-640: 0 in 251 notes). Right-block bands checked on each leaf (footnote numerals visible at the left of every right tile, none clipped).
+**Discrepancies (page, note, printed, chunk):** **NONE: pp. 623-645, 276 notes, 0 text discrepancies.** Right-block bands checked on each leaf (footnote numerals visible at the left of every right tile, none clipped).
 
 **Worn 1 read like 4, how settled (source-settled unless stated).**
 - p. 623: n. 1 `an. 1495` and `ed. 1` (worn 1 with flag, the edition of Brescia 1495 = "ed. 1", as the whole note uses it); n. 4 `Cap. 11, 16` (Rom. 11:16, "si radix sancta, et rami"); n. 5 `c. 19. n. 33` (first digit the worn 1), `Epist. 64` (the 4 is slashed; fixed by n. 7's `Epist. 64` and Gregory Reg. XI ep. 64), `n. 44` two plain 4s, `interrog. 11`; n. 8 `c. 14. n. 21`; n. 9 `c. 12. n. 17` (worn 1 on `17`; Aug. *De Trin.* XII, 12, 17), `d. 41`.
@@ -53,3 +58,6 @@
 - p. 638: n. 1 `Matth. 10, 37`; n. 2 `Cap. 11, 16` (Rom. 11:16); n. 4 `211 (alias 109.) n. 10`; n. 7 `Iac. 2, 1`, `167. (alias 29.) c. 5. n. 18`; n. 8 `20, 15`; n. 10 `c. 15`, `29. (c. 5. et 13.)`, `c. 14`; n. 11 `Deut. 16, 19`, `Exod. 23, 2`; n. 12 `q. 1.` (all worn 1s source-settled).
 - p. 639: n. 2 `Serm. 82. (alias 16.) c. 4. n. 7`; n. 3 `Cap. 1, 32`; n. 4 `n. 14`; n. 5 `c. 14`; n. 6 `pag. 637, nota 7`; n. 8 `n. 15`.
 - p. 640: n. 2 `n. 1`; n. 5 `c. 16. n. 3`; n. 6 `Matth. 25, 25-29`, `Luc. 19, 20-26`; n. 7 `Pars 1. c. 5`; n. 9 `Vers. 3, 15`; n. 11 `Cap. 19, 16`; n. 12 `n. 45`.
+- p. 641: n. 2 `Psalm. 75, 12`, `127. (alias 45.)`, `pag. 816, nota 5`; n. 3 `pag. 634, nota 2.` (the 4 worn; the opening `(cfr.` is printed WITHOUT a closing paren, as the chunk has it); n. 4 `Epist. 153. (alias 54.)`; n. 9 `n. 41`; n. 10 `ed. 1`, `n. 81`. Printed `S. Bonav. - Tom. VIII.` and quire signature `81` are not notes.
+- p. 642: n. 1 `Num. 46`; n. 2 `d. 17`, `ad 1. 2.`; n. 3 `tit. 13`; n. 4 `ed. 1`; n. 5 `n. 41`; n. 7 `Matth. 12, 32`; n. 10 `Psalm. 18, 13` (the 1 of 18 worn like 4; Ps. 18:13 *delicta quis intelligit*, source-settled). The footer here runs across three right-block strips (R0-R2); the right block starts left of the text edge, numeral 5 visible.
+- p. 643: n. 1 `Tim. 6, 10`; n. 2 `ed. 1`, printed `substitnimus` (the chunk gives the same; see Item 2). p. 644: n. 1 one line, `ed. 1`. p. 645: n. 1 is NOT at the tool's auto band (the tool found only the end ornament, y 2170-2193; rows below 1459 are blank or bleed-through); located by ink profile at y 1405-1459 (rule at 1312), cut by hand at 4x in four strips, text as the chunk.
