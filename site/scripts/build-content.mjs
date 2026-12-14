@@ -343,6 +343,7 @@ const WORK_FACTS = {
   "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
   "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
   "compendium-virtute-humilitatis": { titleEn: "Compendium on the Virtue of Humility", genre: "Compendium", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. V, one chunk, bon-cvh; Divisio + three chapters (paragraph numbers restart per chapter); dubium
+  "speculum-disciplinae": { titleEn: "The Mirror of Discipline", genre: "Speculum", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum I, pp. 583-622 (chunk 1 = Prologus + Pars I Cap. I-II, `bon-spd-prol-c1-2`; eleven more chunks to follow)
   "speculum-conscientiae": { titleEn: "The Mirror of Conscience (or of the Soul)", genre: "Speculum", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum II, pp. 623-645 (chunk 1 = Prooemium; chunks 2-3 = Cap. I, `-c1-a`/`-c1-b`; chunk 4 = Cap. II, `-c2`; chunks 5-6 = Cap. III, `-c3-a`/`-c3-b`; chunk 7 = Epilogus, `-epilogus`)
   "summa-gradibus-virtutum": { titleEn: "Summa of the Degrees of Virtues", genre: "Summa", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum III, pp. 646-654 (chunks 1-3 of 3)
   "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
@@ -2555,6 +2556,30 @@ const WORKS = {
       2: "Sections 3 and 4",
       3: "Sections 5 and 6",
       4: "Section 7",
+    },
+  },
+  // TOME VIII APPENDIX, Opusculum I, pp. 583-622 (chunk 1 = Prologus + Pars I Cap. I-II, `bon-spd-prol-c1-2`,
+  // book 46), `attribution: "dubium"`, `appendix: true`. The editors say it was certainly not written by
+  // Bonaventure but very probably by Fr. Bernard of Bessa, his companion and secretary (Prolegomena c. III,
+  // art. 1, § 1; p. 583 n. 1). Twelve chunks planned (scouting sheet); the divisions go in one at a time as each
+  // printed title is verified in place on the plate. The chunk is filed under division 0 (a file takes one division).
+  "speculum-disciplinae": {
+    book: 46,
+    tome: 8,
+    title: "Speculum disciplinae [ad novitios]",
+    initial: "S",
+    divisionLabel: "Opusculum",
+    attribution: "dubium",
+    appendix: true,
+    divisions: {
+      // Read in place on p. 583: `PROLOGUS` (with anchor 2).
+      0: "Prologus",
+      // Read in place on p. 584: `Capitulum I.` / `De vetustatis depositione.` (the printed sub-head
+      // `Primo de praeparatoriis ad disciplinam` above it is a sub-head line, not a chapter).
+      1: "Cap. I: De vetustatis depositione",
+      // Read in place on p. 584 (foot of the left column): `Capitulum II.` / `De constantia mentis et
+      // cautela contra tentationes diabolicas.` (anchor 8 after *mentis*).
+      2: "Cap. II: De constantia mentis et cautela contra tentationes diabolicas",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),

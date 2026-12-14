@@ -16,7 +16,7 @@
 
 [^p585-3]: **La.** Epist. I. Cor. 10, 13. Pro *ut possint* (ita A et ed. 2) Vat. cum ed. 1 *ut vateant.* — Subinde allegatur Phil. 1, 6.
 
-     **En.** 1 Cor. 10, 13. For *ut possint* (so A and ed. 2) the Vatican edition with ed. 1 has *ut vateant* [sic, as printed]. Passage recalled further on: Phil. 1, 6.
+     **En.** 1 Cor. 10, 13. For *ut possint* (so A and ed. 2) the Vatican edition with ed. 1 has *ut vateant* [sic]. Passage recalled further on: Phil. 1, 6.
 
 [^p585-4]: **La.** Ita C D E et edd. 1, 2; Vat. *incident.*
 

@@ -12,7 +12,7 @@
 
 [^p584-4]: **La.** Cant. 1, 3: Curremus in odorem unguentorum tuorum. — Inferius pro *non sit* (ita A et ed. 2) in aliis *non sint.*
 
-     **En.** Cant. 1, 3 : « We will run after thee to the odor of thy ointments » (Vulgate sense; the plate reads *Curremus in odorem unguentorum tuorum*). Further on, for *non sit* (so A and ed. 2) the others have *non sint.*
+     **En.** Cant. 1, 3: « We will run to the odor of thy ointments ». Further on, for *non sit* (so A and ed. 2) the others have *non sint.*
 
 [^p584-5]: **La.** Ita codd. et ed. 2; ed. 1 *assumit*, Vat. *suggerit.*
 
@@ -24,7 +24,7 @@
 
 [^p584-7]: **La.** August., in Ioan. Evang. tr. 12. n. 13: Initium operum bonorum confessio est operum malorum. — Superius fide A B et ed. 2 supplevimus *et integre.*
 
-     **En.** Augustine, on the Gospel of John, tr. 12, n. 13: « The beginning of good works is the confession of evil works ». Earlier, on the authority of A B and ed. 2, we have supplied fide [sic, as printed] and *et integre.*
+     **En.** Augustine, on the Gospel of John, tr. 12, n. 13: « The beginning of good works is the confession of evil works ». Earlier, on the faith of A B and ed. 2 (*fide*), we have supplied *et integre.*
 
 [^p584-8]: **La.** Cod. D *De stabilitate mentis.*
 
