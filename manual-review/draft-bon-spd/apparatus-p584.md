@@ -22,9 +22,9 @@
 
      **En.** Letter 53 (formerly 103), n. 10 (cf. above p. 399, note 5). The original text inserts several things here and there.
 
-[^p584-7]: **La.** August., in Ioan. Evang. tr. 12. n. 13: Initium operum bonorum confessio est operum malorum. — Superius *fide* A B et ed. 2 supplevimus *et integre.*
+[^p584-7]: **La.** August., in Ioan. Evang. tr. 12. n. 13: Initium operum bonorum confessio est operum malorum. — Superius fide A B et ed. 2 supplevimus *et integre.*
 
-     **En.** Augustine, on the Gospel of John, tr. 12, n. 13: « The beginning of good works is the confession of evil works ». Earlier, on the authority of A B and ed. 2, we have supplied *fide* [sic, as printed] and *et integre.*
+     **En.** Augustine, on the Gospel of John, tr. 12, n. 13: « The beginning of good works is the confession of evil works ». Earlier, on the authority of A B and ed. 2, we have supplied fide [sic, as printed] and *et integre.*
 
 [^p584-8]: **La.** Cod. D *De stabilitate mentis.*
 
