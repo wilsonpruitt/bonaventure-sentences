@@ -2580,6 +2580,11 @@ const WORKS = {
       // Read in place on p. 584 (foot of the left column): `Capitulum II.` / `De constantia mentis et
       // cautela contra tentationes diabolicas.` (anchor 8 after *mentis*).
       2: "Cap. II: De constantia mentis et cautela contra tentationes diabolicas",
+      // Read in place on p. 585 (left column): `Capitulum III.` / `Quomodo necessaria sit ad disciplinae
+      // susceptionem humilitas.` (the print has `susceptioncm`; the registry carries the sound word) and
+      // `Capitulum IV.` / `De captivatione propriae voluntatis.`; chunk 2 `bon-spd-c3-4` is filed under 3.
+      3: "Cap. III: Quomodo necessaria sit ad disciplinae susceptionem humilitas",
+      4: "Cap. IV: De captivatione propriae voluntatis",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
