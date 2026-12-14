@@ -73,3 +73,17 @@ Source: the `latin-p*.md` NOTES comments, `notes-p*.md`, `handoff-*`, `sweep-p60
 
 **Order of the re-sweep (decided session 1).** The brief says "starting at p. 583"; the audit shows pp. 583-590 are already true 4x or better (320, 290, 300, 288 px), so a re-sweep there would only repeat a true-4x read. The re-sweep therefore runs in PAGE ORDER over Tier A first (the pages known to have been read under 4x), then Tier B, then Tier C. First page of the list: p. 591 lower.
 
+## Part 2, TRUE-4x RE-SWEEP (ruling 787; tiles <= 390 px source = 4.0x, sites at 8x with crops <= 195 px)
+
+Method: every body line, both columns, tiles 390 px wide (overlap 150-160, three across a column), 372-392 px tall with row cuts in the whitespace between lines; each tile enlarged 4x to 1560 px (inside the 1568 px limit, so the magnification is real). Sites decided on 195 x 42 crops enlarged 8x (1560 px). Each finding recorded as page / line / current / proposed. Rule: clear non-word -> AS PRINTED; doubtful, bar-o, epsilon-c -> sound.
+
+### p. 591 lower (sub-head `Secundo, de ipsa disciplina` to the end of the page; chunk c7-10): DONE, 0 new findings
+
+Tiles: sub-head 2 crops (390 px); L column 12 tiles (x 80-470 / 320-710 / 540-930, y 1270-2560); R column 12 tiles (x 970-1360 / 1210-1600 / 1450-1840, y 1100-2560). 24 body tiles + 2 sub-head crops, all 390 px wide (true 4x).
+
+8x site decisions (crops 195 x 42): L `intrinsecus` (¶1, first n blotted, open-topped: doubtful -> sound), `exteriori` (first glyph epsilon-c -> sound), `fluere` (final e has its bar -> sound), `honeste` (first e epsilon-c; final e clear -> sound), `oportet` (second e a thin c, faint bar -> sound), `pertinet` (bar visible -> sound); R `et` in `cumspectus et providus` (faint bar -> sound), `examinet` (bar present -> sound), `eorum` (bar present -> sound), `agendo` (e epsilon-c -> sound), `ot magis` (bar-o -> sound), `consorvanda` (5th glyph a full oval with no visible bar, the same shape as the o of `con-`: bar-o by the standing rule -> sound; flagged as the weakest of the sound calls on this leaf), `etiam` (epsilon-c -> sound), `deserere` (sound), `positionem` / `amotionem` / italic `mali` (final m / initial m worn but three-minim -> sound), `conantes` (5th glyph n with a notch -> sound).
+
+Confirmed AS PRINTED, as already in the chunk (no change): `Dc` (x2, titles), `gcnerali`, `pervcniatur`, `ct` (`utilis ct neccssaria`), `neccssaria`, italic `orc`, `cxterci`..., `intcrmitti` (2nd), `cxerceri`, `occnlto`, `valemns`, `iuter`, `Fratrcs` (title and ¶ line 1), `respcctu`, `amotioncm` (last word of the page).
+
+**Findings (page / line / current / proposed): NONE new.** The three conditions the sweep was meant to test (2.5x tiles had missed sites) did not produce a miss on this portion: p. 591 lower was OWED nothing by the true-4x pass.
+
