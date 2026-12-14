@@ -1,3 +1,5 @@
+**TOP (session 18, 2026-12-14): `bon-spd-c15-17` IN PROGRESS - p595b done (a0e33a08); p596 pass1+pass2 done, net half done, footers/English/apparatus owed; p597 not started; Cap. XVIII heading not yet fixed. See `manual-review/draft-bon-spd/STATE.md` SESSION 18.**
+
 **TOP (session 16): `bon-spd-c11-14` IN PROGRESS - p593b and p594 done (commits c7175b58, 863b16c3), p595 not started; see `manual-review/draft-bon-spd/STATE.md` SESSION 16 for the exact owed list.**
 
 ## TOP (2026-12-13, bon-spd c7-10 session)
