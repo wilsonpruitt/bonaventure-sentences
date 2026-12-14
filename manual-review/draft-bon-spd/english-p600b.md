@@ -1,0 +1,14 @@
+<!-- page 600 -->
+#### Chapter XVIII. On discipline concerning those things that pertain to the body[^p600-7].
+
+1. Discipline concerning spiritual things having been dealt with, there follows that concerning *corporal things* themselves[^p600-8]: and first, concerning those things that are *in us*; second, concerning those things that are *outside us*.
+
+2. In respect of those things that are in us, it is first to be considered how discipline stands in respect of the *whole body*, as to *bearing*, second[^p600-9] in respect of the *parts of the body*, as to *action*; and first, in respect of the *tongue*, as to the two works of nature in which the office of the tongue is fitting, namely as to *speech* and *taste*; second, in respect of the *hands*, as in manual exercise; third, in respect of the *feet*, as in walking; fourth, in respect of *all the members*, as to some of their offices.
+
+3. Next, concerning those things[^p600-10] that are *outside us*: first, as to those that are *near at hand*, such as clothing and habit; second, as to those that are *far off*, such as workshops.
+
+#### Chapter XIX. On discipline in bearing[^p600-11].
+
+1. Concerning discipline in *bearing*, which is called « the mode and figure of the members of the body »[^p600-12], a twofold custody is to be applied. « The first is that one member not usurp *the office of another*, or confound its ministry by the admixture of itself ». If the mouth speaks, let the head not be shaken, let the hand not be moved, and so of the others, so that, while one member works, the other may remain wholly quiet; or, if the works of it are known to be necessary to that one, let it be moved in an orderly way for working.
+
+2. « The second custody of discipline in bearing is that any member, in what it does, keep *due measure* and not exceed the limit of temperance or the form of honesty; that is, that we may show in a few examples[^p600-13]: *to laugh* without opening the teeth; *to see* without fixing the eyes; *to speak* without stretching out the hands, without contorting the lips, without tossing the head, without raising the eyebrows; *to walk* without modulating the steps, without fanning the arms, without gesticulating with the shoulder-blades; *to lie down* without throwing the limbs down; *to sit* without throwing one foot over the other and without reclining first on one side and then on the other, without spreading apart or stretching out the legs, without extending or shaking the shins[^p600-14] »; it does not become an honest and humble Brother to lay the calf upon the thigh or openly to cross the feet. Inept gestures are to be warded off, as in public, so also in secret[^p600-15]; the bearing, finally, of a Religious ought to be humble, severe and grave. For a bearing is reprehensible if it shows pride, if
