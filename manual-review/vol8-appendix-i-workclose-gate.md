@@ -240,3 +240,11 @@ Geometry (measured): verso, L col x 294-1150, R col x 1203-2056, L marginal note
 ### TIER A STATUS (session 6 stop point)
 
 Re-swept clean: p. 607, p. 608 (0 findings each). Owed items settled: 607/608 seam, p. 611 n. 9 `Considerat.`, p. 616 n. 13 Corrigendum (strike closing `et 2`; applied reading stands). p. 611 geometry measured (col rule x 939-990, R col x ~990-1839, body y 292-2515, footer rule y 2587); R column tiled and 24 tiles partly read with no discrepancy seen so far, but NOT finished or entered as swept. **Tier A is NOT complete.** Next session: restart p. 611b (R col full read), then 612, 615 R lower, 616, 617; p. 602 n. 16 printed `18` still open. After Tier A: second true-4x footer read, borderlines, restoration spot-check, body column spot-check per chunk, English fidelity incl. verb sense (incl. `emortui corporis`), PASS 1, docket.
+
+## SESSION 7 (2026-12-14, Sonnet, no forks, nothing pushed)
+
+**Coordinator decision (recorded):** the p. 616 n. 13 Corrigendum stays APPLIED AS BUILT (La. corrected to `... cum C D E et ed. 1 conscendant.`; `tr-corrigenda-p616` records the printed words `et ed. 1 et 2 conscendant`). This follows the p. 590 n. 12 precedent. No alternative is carried; the "leave the Latin as printed" option in the session-6 verdict is withdrawn.
+
+### p. 611b (chunk c30-32; Cap. XXX, R column from the top incl. R marginalia): DONE (session 7), 0 findings
+
+True 4x (tile source 345-360 px wide = 4x of 1380-1440): `p-611.png` R x 985-1975 in 3 tiles x 9 rows (y 292-2540, 300-px rows at a 260 step), 27 tiles, every body line and all four marginal notes read. Sound or already carried AS PRINTED by the chunk: `prndens` (chunk carries `prndens`, matches), `semctipsos` (italic, chunk AS PRINTED), marginals `Item, pru-/deutiam.`, `Exemplum.`, `Prudeotia/qooad qua-/tuor.`, `Circa perso-/nas.` (all four match the chunk's MARGINALIA line), `vaniloquus` (real word), `fructum`, `diiudicat` (chunk notes printed so), `liccat` (italic c-for-e, doubtful -> sound, chunk `liceat`/as built). Markers in sequence: n. 5 after `viatur`, n. 6 after `Apostolus`, n. 7 after `quidam`, n. 8 after `meridiano`, n. 9 after `expediat`, n. 10 after `superstitiosum` (printed `persti-/tiosum`), n. 11 after `dimitti`. **Findings: NONE.**
