@@ -21256,6 +21256,69 @@ bon-sand	8	p390-2	glossa	ordinaria		cited				title	Glossa ordinaria
 bon-sand	8	p390-3	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-sand	8	p390-3	augustine	de-consensu-evangelistarum		cited	2	c. 12. n. 29.	2.12.29	title	August. II. de Consensu Evangelist. c. 12. n. 29.
 bon-sand	8	p390-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 3	1.7.3	title	Gregor. I. Homil. in Evang. homil. 7. n. 3
+bon-scon-c1-a	8	p625-2	gregory-the-great	moralia		cited	30	Cap. 23. n. 56.	30.23.56	body-join+title	Gregorius … Cap. 23. n. 56.
+bon-scon-c1-a	8	p625-3	gregory-the-great	moralia		cited	23	c. 6. n. 13.	23.6.13	body-join+title	Gregorium … Libr. XXIII. c. 6. n. 13. Vide etiam de hoc Libr. XXXI. c. 45. n. 87 seqq. — Infra post Ex hoc autem cod. omit
+bon-scon-c1-a	8	p625-5	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-scon-c1-a	8	p625-5	augustine	contra-faustum		cited	22	c. 36.	22.36	title	August. XXII. contra Faust. c. 36.
+bon-scon-c1-a	8	p625-7	isidore	etymologiae		cited	1	c. 37. n. 23	1.37.23	title	Isidor. I. Etymolog. c. 37. n. 23
+bon-scon-c1-a	8	p626-4	augustine	de-trinitate		cited		c. 3. n. 5.	3.5	title	August. de Trin. c. 3. n. 5.
+bon-scon-c1-a	8	p626-5	augustine	contra-faustum		cited	20	c. 3.	20.3	body-join+title	Augustinum … Libr. XX. c. 3.
+bon-scon-c1-a	8	p626-9	augustine	de-civitate-dei		cited	5	c. 14.	5.14	body-join+title	Augustinus … Libr. V. c. 14.
+bon-scon-c1-a	8	p626-11	augustine	sermones		cited		104	104	body-join+note-title	Augustinus … Serm. 104 in Append. (alias 41. de Sanctis) n. 3.
+bon-scon-c1-a	8	p627-4	isidore	sententiae		cited	3	c. 24. n. 2. 3.	3.24.2.3	body-join+note-title	Isidorum … Libr. III. Sent. c. 24. n. 2. 3. secundum sensum.
+bon-scon-c1-a	8	p627-10	john-damascene	de-fide-orthodoxa		cited	2	c. 14.	2.14	body-join+note-title	Damascenum … Libr. II. de Fide orthod. c. 14.
+bon-scon-c1-b	8	p628-2	glossa	interlinearis		cited				title	Glossa interlineari
+bon-scon-c1-b	8	p628-2	augustine	sermones		cited		81. (alias 33. ex Sirmond.) n. 2.	81.33.2	title	August. Serm. 81. (alias 33. ex Sirmond.) n. 2.
+bon-scon-c1-b	8	p628-3	boethius	de-consolatione		cited	3	prosa 5.	3.5	body-join+note-title	Boethius … Libr. III. de Consolat. prosa 5. Locus seq. Tullii est II. Rhetor. c. 8. seqq.; cfr. II. ad Heren. c. 2. seqq.
+bon-scon-c1-b	8	p628-4	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-scon-c1-b	8	p629-4	gregory-the-great	moralia		cited	5	c. 45. n. 82.	5.45.82	body-join+note-title	Gregorium … Libr. V. Moral. c. 45. n. 82.
+bon-scon-c1-b	8	p629-8	augustine	de-civitate-dei		cited	1	Cap. 9. n. 2.	1.9.2	body-join+title	Augustinus … Cap. 9. n. 2.
+bon-scon-c1-b	8	p629-9	seneca	de-clementia		cited	2	c. 4.	2.4	body-join+note-title	Senecam … Libr. II. de Clementia, c. 4.
+bon-scon-c1-b	8	p630-2	augustine	contra-faustum		cited	22	c. 75.	22.75	body-join+title	Augustinus … Libr. XXII. c. 75. — Seq. locus est August., Quaest. in Iosue, q. 10. Tertius locus ex August. refertur a Grat
+bon-scon-c1-b	8	p630-10	aristotle	de-interpretatione		cited		c. 1.	1	title	Aristot. Periherm. c. 1.
+bon-scon-c1-b	8	p630-14	augustine	sermones	true	cited		104.	104	title	August. … Serm. 104.
+bon-scon-c1-b	8	p631-2	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-scon-c1-b	8	p631-2	augustine	sermones		cited				title	August. … Serm.
+bon-scon-c1-b	8	p631-2	jerome	in-matthaeum		cited		5, 23.	5.23	title	Hieron. in Matth. 5, 23.
+bon-scon-c2	8	p631-9	augustine	sermones		cited		9. c. 3. n. 3.	9.3.3	title	August. … Serm. 9. c. 3. n. 3.
+bon-scon-c2	8	p632-5	augustine	sermones		cited		178.	178	title	August. … Serm. 178.
+bon-scon-c2	8	p632-5	augustine	sermones		cited		serm. 19.	19	title	August. … de Verbis Apost. serm. 19.
+bon-scon-c2	8	p633-2	gratian			cited		d. 35. c. 1	35.1	no-title	Gratian., d. 35. c. 1: Episcopus, cum
+bon-scon-c2	8	p633-12	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-scon-c2	8	p633-13	jerome	in-ieremiam		cited	1	4, 2.	1.4.2	body-join+note-title	Hieronymum … Libr. I. Comment. in Ierem. 4, 2. Vide tom. III. pag. 857 col. II, notam 1.
+bon-scon-c2	8	p634-2	isidore	synonyma		cited	2	n. 58	2.58	body-join+note-title	Isidorus … Libr. II. Synonym. n. 58; postea alter locus est II. Sent. c. 31. n. 8, in quo textu fide originalis, cod. et 
+bon-scon-c2	8	p634-2	isidore	sententiae		cited	2	c. 31. n. 8	2.31.8	body-join+continued	… II. Sent. c. 31. n. 8
+bon-scon-c2	8	p635-1	augustine	epistolae		cited		153. (alias 54.)	153.54	body-join+note-title	Augustinus … Epist. 153. (alias 54.) ad Maced. c. 8. n. 20. — Supra post furto in Vat. deest usura.
+bon-scon-c3-a	8	p635-4	gregory-the-great	moralia		cited	30	Cap. 18. n. 59.	30.18.59	body-join+title	Gregorius … Cap. 18. n. 59.
+bon-scon-c3-a	8	p635-11	jerome	epistolae		cited		71. (alias 28.) n. 6.	71.28.6	body-join+note-title	Hieronymus … Epist. 71. (alias 28.) n. 6.
+bon-scon-c3-a	8	p636-4	ambrose			cited		Cap. 6. n. 57.	6.57	body-join	Ambrosius … Cap. 6. n. 57. Pro discimus ed. 1 dicimus.
+bon-scon-c3-a	8	p636-6	augustine	contra-faustum		cited	22	c. 44.	22.44	body-join+title	Augustinus … Libr. XXII. c. 44. Ibid. est etiam seq. locus eiusdem.
+bon-scon-c3-a	8	p636-9	aristotle	de-generatione-animalium		cited	1	c. 18	1.18	title	Aristot. I. de Generat. animal. c. 18
+bon-scon-c3-a	8	p637-3	augustine	in-ioannis-evangelium		cited		Tract. 100. n. 2.	100.2	body-join+title	Augustinus … Tract. 100. n. 2. — Sententia illa est in Aristot., Ethic. II. c. 7. et IV. c. 8. — Vat. ante eutrapelia omitt
+bon-scon-c3-a	8	p637-3	aristotle	ethica-nicomachea		cited		II. c. 7.	2.7	title	Aristot. Ethic. II. c. 7.
+bon-scon-c3-a	8	p637-9	augustine	confessiones		cited	3	Cap. 8. n. 15.	3.8.15	body-join+title	Augustinus … Cap. 8. n. 15. — Infra Vat. pro alius habitus ponit aliud, et post ecclesiasticas prosequitur vel praelatum et
+bon-scon-c3-a	8	p638-4	augustine	epistolae		cited		211. (alias 109.) n. 10.	211.109.10	title	August. … Epist. 211. (alias 109.) n. 10.
+bon-scon-c3-a	8	p638-7	augustine	epistolae		cited		167. (alias 29.) c. 5. n. 18.	167.29.5.18	title	August. … Epist. 167. (alias 29.) c. 5. n. 18.
+bon-scon-c3-a	8	p638-9	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-scon-c3-a	8	p638-10	aristotle	rhetorica		cited	1	c. 15. et 29. (c. 5. et 13.)	1.15.29.5.13	title	Aristot. I. Rhetor. c. 15. et 29. (c. 5. et 13.)
+bon-scon-c3-a	8	p638-10	aristotle	ethica-nicomachea		cited	4	c. 3.	4.3	title	Aristot. … IV. Ethic. c. 3.
+bon-scon-c3-a	8	p639-2	augustine	sermones		cited		82. (alias 16. de Verbis Dom.) c. 4. n. 7.	82.16.4.7	title	August. Serm. 82. (alias 16. de Verbis Dom.) c. 4. n. 7.
+bon-scon-c3-b	8	p639-5	augustine	de-genesi-contra-manichaeos		cited		l. II. c. 14.	2.14	body-join+note-title	Augustinus … De Genes. contra Manich. l. II. c. 14. secundum sensum.
+bon-scon-c3-b	8	p639-9	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-scon-c3-b	8	p640-4	gregory-the-great	moralia		cited	30	Cap. 45. n. 87.	30.45.87	body-join+title	Gregorio … Cap. 45. n. 87.
+bon-scon-c3-b	8	p641-2	augustine	epistolae		cited		127. (alias 45.) n. 8.	127.45.8	title	August. Epist. 127. (alias 45.) n. 8.
+bon-scon-c3-b	8	p641-3	isidore	synonyma		cited	2	n. 58.	2.58	body-join+note-title	Isidorus … Libr. II. Synonymorum, n. 58. (cfr. supra pag. 634, nota 2.
+bon-scon-c3-b	8	p641-4	augustine	epistolae		cited		153. (alias 54.) c. 3. n. 6.	153.54.3.6	body-join+note-title	Augustinus … Epist. 153. (alias 54.) c. 3. n. 6.
+bon-scon-c3-b	8	p641-10	augustine	de-natura-et-gratia		cited		Cap. 67. n. 81	67.81	body-join+title	Augustinus … Cap. 67. n. 81, ubi cod. et ed. 1 pro invitus ignoras habent invitus vadis ad culpam, et deinde salutem pro qu
+bon-scon-c3-b	8	p641-11	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-scon-c3-b	8	p642-6	bernard	sermones		cited		27.	27	body-join+note-title	Bernardus … Serm. 27. de Diversis contra ingratitudinem, n. 5.
+bon-scon-prooem	8	p623-2	glossa	ordinaria		cited		ibid. V	5	title	Glossa … ordinaria ibid. V
+bon-scon-prooem	8	p623-3	glossa	interlinearis		cited				title	Glossa … interlinearis
+bon-scon-prooem	8	p623-5	gregory-the-great	moralia		cited	4	c. 27. n. 44.	4.27.44	body-join+note-title	Gregorium … Libr. IV. Moral. c. 27. n. 44. et XXXII. c. 19. n. 33, et in Regest. XI. Epist. 64. interrog. 11.
+bon-scon-prooem	8	p623-5	gregory-the-great	registrum		cited				body-join+continued	… Regest.
+bon-scon-prooem	8	p623-6	gregory-the-great	registrum		cited				body-join+note-title	Gregorium … Epist. I. ad Tim. 6, 10, qui locus hic in Vat. omittitur.
+bon-scon-prooem	8	p623-8	augustine	de-genesi-contra-manichaeos		cited	2	c. 14. n. 21.	2.14.21	body-join+note-title	Augustinum … Libr. II. de Genes. contra Manich. c. 14. n. 21. — Supra Vat. pro ramum emittit vitii habet emittit virus.
+bon-scon-prooem	8	p624-2	ambrose	de-officiis		cited	1	c. 30. n. 147.	1.30.147	body-join+note-title	Ambrosium … Lib. I. de Officiis, c. 30. n. 147. De intentione cfr. Bonav., II. Sent. d. 40. a. 1. et d. 38. — Infra post s
 bon-sermo-n1-22	8	p438-4	augustine	de-trinitate		cited	12	Cap. 7. n. 10	12.7.10	body-join+title	Augustinus … Cap. 7. n. 10: Sicut de natura humanae mentis diximus, quia, et si tota contempletur veritatem, imago Dei est,
 bon-sermo-n1-22	8	p438-4	bernard	sermones		cited		11.	11	title	Bernard. Serm. 11.
 bon-sermo-n1-22	8	p439-1	augustine	enarrationes-in-psalmos		cited		93. n. 18	93.18	title	August. Enarrat. in Ps. 93. n. 18

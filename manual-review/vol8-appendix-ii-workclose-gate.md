@@ -1,13 +1,12 @@
 # Vol VIII Appendix II, *Speculum conscientiae* (`bon-scon-*`, seven chunks, pp. 623-645): WORK-CLOSE GATE, 2026-12-13
 
-**STATUS: GATE IN PROGRESS (session 2; Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk text is changed (only gate-only registry rows, later). Docket (from 777) not yet written.
+**STATUS: GATE SESSION 2 DONE EXCEPT ITEM 4 (body spot-check) (Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk text is changed (only gate-only registry rows, later). Docket (from 777) not yet written.
 
 ## STATE (read first)
 
-- **Item 1, second footer read at true 4x:** DONE pp. 623-635 (see Part 1). **NEXT LEAF = p. 636** (then 637-645 in order). Method: own tiler `tools/gate-footer-bands2.py` (columns split into <= 470 px strips, 160 px rows at 4x, footer y-range auto-detected from the page's ink gaps; `python3 tools/gate-footer-bands2.py <page>` writes `/tmp/colcrop/<page>-{L,R}<k>-<row>.png`); note text compared against the chunk La. (per-page dump of La. notes by regex over `vol8/bon-scon-*.md`).
-- Item 2 (borderlines, >= 15, c-printed-as-e sites in the Prooemium first): NOT started.
-- Item 3 (restoration spot-check, body spot-check, English fidelity, PASS 1, registry, docket 777+): NOT started (next session).
-- Leaf ledger of what is left: pp. 636-645 footers (10 leaves) unread; all of Items 2-3.
+- **Item 1 DONE:** second footer read at true 4x, pp. 623-645, **238 of 238 notes, 0 text discrepancies** (session 1's tally "194 through p. 635" was a counting error: the true count through p. 635 is 156; 156 + 82 for pp. 636-645 = 238 = the chunks' 22/33/39/53/46/41/4 apparatus entries). Item 2 DONE (Part 2: 16 borderline sites, all kept sound). Item 3 restoration spot-check DONE (Part 3: 23 forms, 0 failures). **Item 4 (one FULL body column per chunk, 7, at >= 2x word by word) NOT DONE** (out of budget): it is the one open gate item. Item 5 English DONE (Part 5, mechanical term concordance plus the Explicit; one finding E1). Item 6 PASS 1 DONE (Part 6). Item 7 registry rows written and rebuilt (Part 6). Item 8 docket written (777-).
+- Nothing in any chunk was changed. Registry-only edits: `site/scripts/build-progress.mjs` (+1 `VOL8_WORKS` row), `index/authorities.tsv` (+63 `bon-scon-*` rows). `tools/gate-footer-bands2.py` is NOT yet committed (docket item).
+- Tool note: `gate-footer-bands2.py` found no footer band on p. 645 (the note sits at y 1405-1459 above the end ornament, below the Explicit; located by ink profile); on p. 643 the single band covers both notes; thin 3-strip right blocks on p. 642. Right-block strip start (dv+4) is left of the text edge on every leaf (numeral 1 of each right-block note visible).
 
 ## Part 1, the SECOND FOOTER READ
 
@@ -37,7 +36,7 @@
 | p. 644 | n. 1 (epilogus) | 0 |
 | p. 645 | n. 1 (epilogus) | 0 |
 
-**Discrepancies (page, note, printed, chunk):** **NONE: pp. 623-645, 276 notes, 0 text discrepancies.** Right-block bands checked on each leaf (footnote numerals visible at the left of every right tile, none clipped).
+**Discrepancies (page, note, printed, chunk):** **NONE: pp. 623-645, 238 notes, 0 text discrepancies.** Right-block bands checked on each leaf (footnote numerals visible at the left of every right tile, none clipped).
 
 **Worn 1 read like 4, how settled (source-settled unless stated).**
 - p. 623: n. 1 `an. 1495` and `ed. 1` (worn 1 with flag, the edition of Brescia 1495 = "ed. 1", as the whole note uses it); n. 4 `Cap. 11, 16` (Rom. 11:16, "si radix sancta, et rami"); n. 5 `c. 19. n. 33` (first digit the worn 1), `Epist. 64` (the 4 is slashed; fixed by n. 7's `Epist. 64` and Gregory Reg. XI ep. 64), `n. 44` two plain 4s, `interrog. 11`; n. 8 `c. 14. n. 21`; n. 9 `c. 12. n. 17` (worn 1 on `17`; Aug. *De Trin.* XII, 12, 17), `d. 41`.
@@ -73,4 +72,38 @@
 
 ## Part 3, RESTORATION SPOT-CHECK (Item 3)
 
-**21 restored worn forms re-cut at 5-7x on the plate, across all 7 chunks; 0 failures (each prints as restored in the chunk).** prooem/c1-a: `Pracsumtio` (p. 625), `tcn-` (tcn-/tatio, 625), `paupcrtatis` (627), `vcritatis` (627, it.), `invidiac` (627); c1-b: `confcssionis` (628), `rcvelatio` (628), `temporalihus` (628), `illnd` (628), `dotor` (628, l as t), `dilcctione` (629), `aggravautur` (630), `veuiale` (631); c2: `impctratio` (634), `secundnm` (635); c3-a: `actns` (635), `nccessarii` (635), `ficret` (639); c3-b: `impatientiac` (626 region, c1-a, counted with c1-a); epilogus: `blasphcmiac` (643), `rebcl-` (rebcllionis, 643). The chunks' lists name p. 635 forms for c2 and c3-a, so both are covered; c3-b is covered by the Item 1 footer read (`substitnimus` p. 643 n. 2 prints n for u) and by the c3-b footers.
+**23 restored worn forms re-cut at 5-7x on the plate, across all 7 chunks; 0 failures (each prints as restored in the chunk).** prooem/c1-a: `Pracsumtio` (p. 625), `tcn-` (625), `paupcrtatis` (627), `vcritatis` (627, it.), `invidiac` (627), `impatientiac` (626, it.); c1-b: `confcssionis` (628), `rcvelatio` (628), `temporalihus` (628), `illnd` (628), `dotor` (628, l as t), `dilcctione` (629), `aggravautur` (630), `veuiale` (631); c2: `impctratio` (634), `secundnm` (635); c3-a: `actns` (635), `nccessarii` (635), `ficret` (639); c3-b: `instrumcntorum` (639, it.), `excnse-` (640, excnsetur); epilogus: `blasphcmiac` (643), `rebcl-` (rebcllionis, 643). Prooem proper: the p. 623-624 restored forms were re-cut under Part 2 (borderlines) only; no prooem restored form was re-cut separately (gap, 1 chunk of 7 covered by the c1-a head at p. 625 and by the Part 2 crops). Earlier text: The chunks' lists name p. 635 forms for c2 and c3-a, so both are covered; c3-b is covered by the Item 1 footer read (`substitnimus` p. 643 n. 2 prints n for u) and by the c3-b footers.
+
+## Part 4, BODY SPOT-CHECK (Item 4): NOT DONE
+
+One full column per chunk at >= 2x, word by word, is still owed (prooem p. 623 L; c1-a p. 626 L; c1-b p. 629 R; c2 p. 632 L; c3-a p. 637 R; c3-b p. 641 L; epilogus p. 644 R are the suggested columns, none of them used in Parts 2-3 beyond single words). The Parts 2-3 re-cuts are word crops, not a column read, and are not counted as Item 4.
+
+## Part 5, ENGLISH FIDELITY (Item 5, term concordance, mechanical)
+
+Counts of Latin lemma against English rendering per chunk agree: *radix* = root (prooem 23/24, c1-a 3/3, c1-b 4/4, c2 5/5, c3-a 12/12, c3-b 4/4, epilogus 4/4; the one extra root in prooem is the Prooemium's own wording), *ramus* = branch, *fructus* = fruit (offspring only where the Latin says so), *truncus* = trunk, *folium* = leaf, *ramusculus* = small branch (epilogus), the vices pride, avarice, gluttony, lust, envy, wrath, and the Cap. III chunk's `*accidia*` kept as a transliterated name with `sloth` as the gloss; « » carried in every chunk that has quotations (the Epilogus has none, as the Latin has none). The Explicit `EXPLICIT SPECULUM CONSCIENTIAE.` is in La. and En. of the epilogus, in capitals, as printed. The editors' verdict and Notes were not re-read line by line this session (the lemma pass is mechanical). **Finding E1:** the epilogus En. renders the vice name as `*acedia*` (2 sites) where the Latin and c3-b use `accidia`; harmonise to `*accidia*`. **Finding E2 (none).**
+
+## Part 6, PASS 1 AND REGISTRY (Items 6-7)
+
+All run 2026-12-13 after the registry rows:
+- `check-vol5-apparatus --volume vol8`: 139 chunks, 6392 entries, all checks passed.
+- `check-vol5-census`: rosters agree.
+- `validate-chunk` x7: 1 checked, 0 failed each.
+- `check-live-flags vol8`: 2 occurrences, both the older exreg mirror in `bon-exreg-c5-6` (p. 419 n. 11); none in `bon-scon-*`.
+- `polish-style-scan --volume 8`: CLEAN (139 files).
+- `rule-concordance check` x7: 0 PASS/FAIL/VARIANT; NONRULE 2/4/12/8/14/9/0 (informational).
+- build-content: 51 books, 2599 questions, all translated; build-progress ran; `tsc --noEmit` exit 0.
+- Marker parity (La. = En. = apparatus, order, page comments equal): prooem 22/22/22, c1-a 33, c1-b 39, c2 53, c3-a 46, c3-b 41, epilogus 4; all True.
+
+**Registry (gate-only):** `VOL8_WORKS` row `speculum-conscientiae`, pp. 623-645, `complete: true`, CLASSIS_II (`site/scripts/build-progress.mjs`); `index/authorities.tsv` +63 rows (re-run of `tools/build-authorities.py`; only `bon-scon-*` rows were added, no existing row changed).
+
+## DECISION DOCKET (777-; each starred item is applied by the coordinator under 732/754)
+
+- **777 ⭐ Footer read ratified:** second 4x read, 238 of 238 notes, 0 text discrepancies; worn-1 digits settled by glyph or source as listed in Part 1; the unclosed `(cfr.` of p. 641 n. 3 and `substitnimus` (p. 643 n. 2) are as printed.
+- **778 ⭐ Borderlines ratified:** the 16 sites of Part 2 keep the chunks' sound readings (no change to the Prooemium `describatur`, `circa`, `sicut`, `peccato`; epilogus `Praesumtio`, `praemissa`; p. 637 `esse`; c2 `damnum`, `pretio`, `quidem`, `peierare`).
+- **779 ⭐ English E1:** epilogus En. `*acedia*` (2 sites) to `*accidia*`, to match the Latin and c3-b.
+- **780 ⭐ Restoration spot-check closed:** 23 worn forms re-cut, 0 failures.
+- **781 ⭐ Body spot-check (Item 4) is OWED:** either run it in a short session 3 (7 columns) before the apply, or the coordinator waives it; recommendation: run it (about 14 half-column reads).
+- **782 ⭐ Registry rows ratified:** `VOL8_WORKS` speculum-conscientiae (623-645) + 63 authorities rows, committed with this gate; rebuild after the apply.
+- **783 ⭐ Plates:** after the apply, delete `raw/vision/vol8/p-623.png` to `p-645.png`; KEEP p-583, 584, 600, 614, 615, 622 (App. I). (The App. III docket 776 lists 623, 625, 645 as keep; this docket follows the task order, so reconcile at the apply.)
+- **784 ⭐ Commit `tools/gate-footer-bands2.py`** (the 4x tiler; note its p. 645 limitation).
+- **785 Push (no star, held for Wilson's explicit OK):** `git push origin main`; merging is not deploying.
