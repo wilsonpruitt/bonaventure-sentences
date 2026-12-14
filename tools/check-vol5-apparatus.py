@@ -7815,6 +7815,10 @@ KNOWN_TOTALS_VOL8 = {
     585: 14, # SHARED by body anchor: nn.1-4 bon-spd-prol-c1-2 (Cap. II end) / nn.5-14 bon-spd-c3-4 (Cap. III-IV on; L block nn.1-8 / R block nn.9-14; n.8 runs over the GUTTER). Plate-counted 14 at the build (2026-12-13).
     586: 15, # bon-spd-c3-4 (Cap. IV ¶4 end-¶9 to *ut qui dat*); blocks L / R, n.9 runs over the GUTTER. Plate-counted at the build (2026-12-13).
     587: 14, # SHARED by body anchor: nn.1-10 bon-spd-c3-4 (Cap. IV ¶9 end-¶12, ends at *renuntiat voluntati.*; L block nn.1-6 / R block to n.14; n.6 runs over the GUTTER) / nn.11-14 bon-spd-c5-6 (Cap. V on; n.11 anchored in the Cap. V title *vitanda*). Plate-counted 14 at the build (2026-12-13).
+    588: 16, # bon-spd-c5-6 (Cap. V ¶2 end-¶7 to *intemperantiae et praesumtionis est*); blocks L / R, n.9 runs over the GUTTER (left block ends `subli-`, right block `miores`). Plate-counted 16 at the build (2026-12-13).
+    589: 15, # bon-spd-c5-6 (Cap. V ¶7 end-¶8, Cap. VI ¶¶1-4 head); blocks L nn.1-9 / R nn.10-15 = anchors; no runover. Plate-counted 15 at the build (2026-12-13).
+    590: 15, # bon-spd-c5-6 (Cap. VI ¶4 end-¶8); blocks L nn.1-7 / R nn.8-15 = anchors; no runover; n.12 carries the Corrigendum (590 nota 12, ed. 1 -> ed. 2). Plate-counted 15 at the build (2026-12-13).
+    591: 15, # SHARED by body anchor: nn.1-6 bon-spd-c5-6 (Cap. VI ¶¶9-10, ends at *agetur.*; L block nn.1-7) / nn.7-15 bon-spd-c7-10 (n.7 anchored on the sub-head *Secundo, de ipsa disciplina*; R block nn.8-15). Plate-counted 15 at the build (2026-12-13).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
     625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.

@@ -2585,6 +2585,12 @@ const WORKS = {
       // `Capitulum IV.` / `De captivatione propriae voluntatis.`; chunk 2 `bon-spd-c3-4` is filed under 3.
       3: "Cap. III: Quomodo necessaria sit ad disciplinae susceptionem humilitas",
       4: "Cap. IV: De captivatione propriae voluntatis",
+      // Read in place on p. 587 (right column): `Capitulum V.` / `De praesumtione tam in re quam in signo
+      // vitanda` (the print has `pracsumtione`, the registry carries the sound word; anchor n. 11 on the title)
+      // and on p. 589: `Capitulum VI.` / `De vitio irreverentiae fugiendo` (the print has `irrevcrentiae`); chunk 3
+      // `bon-spd-c5-6` is filed under 5.
+      5: "Cap. V: De praesumtione tam in re quam in signo vitanda",
+      6: "Cap. VI: De vitio irreverentiae fugiendo",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
