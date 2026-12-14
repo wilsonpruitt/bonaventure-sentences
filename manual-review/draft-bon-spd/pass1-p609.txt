@@ -1,0 +1,2 @@
+p609 pass 1 (1.8x bands) + pass 2 independent (1.7x, bands x72-945 L / 985-1850 R, 6x480): 0 word discrepancies.
+Text = latin-p609.md (without anchors/markup). See NOTES there.
