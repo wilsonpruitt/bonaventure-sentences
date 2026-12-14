@@ -306,3 +306,10 @@ Every Tier A page and part is now re-swept at true 4x: p. 616 rows 3-7 and all o
 ## TIER A / FOOTER STATUS (session 8 stop point)
 
 Tier A: **COMPLETE** (p. 616 rows 3-7 and p. 617 closed; flags: p616-B marker `13` at `datur`, p617-A `gestunm` doubtful -> proposed `gestuum`, p617-B marker `8` at `urbanitas`; p612 `buiusmodi` closed as sound). Footer second true-4x read: p. 583 done, **p. 584 onward NOT READ.**
+
+## SESSION 9 (2026-12-14, Sonnet, no forks, nothing pushed)
+
+**Tool fix (committed 3798399c).** `tools/gate-footer-bands.py` and `tools/gate-footer-bands2.py` now tile each column in strips of <= 385 px source width (15 px overlap) and print every strip's source width (e.g. p. 584: L 297-298 px, R 330-331 px; p. 585: L 295-296, R 315-316); comment in both files states the viewer's 1568 px cap. Bands2 also fixed the even-leaf rule problem (finds the footer by ink gaps; pass `<page>` alone). **Footer second true-4x read, continued (strips <= 331 px source, 4x = <= 1324 px; digit sites inside the same strips, no ambiguity needing more).**
+
+- **p584: 14 notes, discrepancies: none.** (L block nn. 1-7, R block nn. 8-14. Worn digits settled by sequence/sense, no change: n. 4 `Cant. 1, 3` (1 printed like a worn 4), n. 10 `Hebr. 13, 9` and `Matth. 11, 7`, n. 11 `Thess. 5, 24` / `Isai. 40, 31`; `an. 498`, `c. 16. n. 2. seq.`, `pag. 399, nota 5`, `tr. 12. n. 13` all read clear.)
+- **p585: 14 notes, discrepancies: none.** (L block nn. 1-8, n. 8 runs over the gutter into the R block, anchor/print as chunk; R block nn. 8 end-14. Clear: `Serm. 4.`, `Dominica 6.`, `Serm. 27.`, `c. 10. n. 7`, `c. 6. n. 16`, `10, 13`, `Phil. 1, 6`, `c. 7`, `c. 17. n. 2`, `c. 9. n. 21`, `15, 22`, `c. 14. n. 28`, `c. 2. n. 22`, `pag. 394, nota 7`, `Serm. 41`, `pag. 488, nota 12`, `c. 7. n. 16`, `125. (alias 4.) n. 15`, `c. 68`, `Phil. 2, 8`, `Luc. 22, 42`, `c. 72`, `Luc. 6, 30`, `I. Cor. 9, 19`, `Eph. 5, 21`. Worn italics `molliatur`, `humitictur`/`humitiatur` (printed l/t worn) carried as the chunk has them, doubtful -> sound.)
