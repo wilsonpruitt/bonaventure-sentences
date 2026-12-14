@@ -1,0 +1,46 @@
+import sys,math,os,glob
+sys.path.insert(0,'tools')
+from PIL import Image, ImageOps
+import re
+src=open('tools/gate-footer-bands.py').read()
+G=eval(re.search(r'G=(\{.*?\})\n',src+'\n',re.S).group(1).replace('\n','')+'') if False else None
+# parse G manually
+txt=src.replace('\n','')
+G={int(a):(int(b),int(c),int(d)) for a,b,c,d in re.findall(r'(\d{3}):\((\d+),(\d+),(\d+)\)',txt)}
+p=int(sys.argv[1]); H=160
+im=Image.open(f'raw/vision/vol8/p-{p}.png').convert('L')
+bw=im.crop((200,0,1950,3317)).point(lambda v:255 if v<120 else 0)
+prof=list(bw.resize((1,3317),Image.BOX).get_flattened_data())
+gaps=[];s=None
+for y in range(1600,3317):
+    if prof[y]<0.5:
+        if s is None:s=y
+    else:
+        if s is not None and y-s>=35:gaps.append((s,y))
+        s=None
+last=max(i for i in range(3317) if prof[i]>=0.5)
+if len(sys.argv)>3: y0,y1=int(sys.argv[2]),int(sys.argv[3])
+else:
+    y1=last+15
+    g=[x for x in gaps if x[0]>3000]
+    if g: y1=g[0][0]+5
+    y0=[x for x in gaps if x[0]<3000][-1][1]-10
+xL,dv,xR=G[p]
+for f in glob.glob(f'/tmp/colcrop/{p}-*'): os.remove(f)
+def split(a,b,W=470,ov=15):
+    n=max(1,math.ceil((b-a-ov)/(W-ov)))
+    w=(b-a+(n-1)*ov)/n
+    return [(int(a+i*(w-ov)),int(a+i*(w-ov)+w)) for i in range(n)]
+out=[]
+for cn,(a,b) in (('L',(xL-8,dv-4)),('R',(dv+4,min(im.width,xR+40)))):
+    for k,(x0,x1) in enumerate(split(a,b)):
+        y=y0;i=0
+        while y<y1:
+            yy=min(y+H,y1)
+            c=im.crop((x0,y,x1,yy))
+            dark=sum(1 for v in c.get_flattened_data() if v<120)/(c.width*c.height)
+            if dark>0.004:
+                c=ImageOps.autocontrast(c,cutoff=1).resize((c.width*4,c.height*4),Image.LANCZOS)
+                c.save(f'/tmp/colcrop/{p}-{cn}{k}-{i}.png');out.append(f'{cn}{k}-{i}')
+            i+=1;y+=H-15
+print(p,y0,y1,len(out),' '.join(out))
