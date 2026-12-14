@@ -145,3 +145,16 @@ Confirmed AS PRINTED, as already in the chunk (no change): `Dco`, `oratie`, `nen
 
 ## Coordinator note (ruling 788, 2026-12-14)
 The re-sweep is TRIMMED to Tier A only. Tier B and Tier C are not re-swept; they stand on the builders' sweeps. After Tier A is finished, continue with the rest of the gate: the second true-4× read of every footer, the owed items, borderline decisions, the restoration spot-check, the body column spot-check per chunk, English fidelity incl. verb sense, PASS 1, and the docket.
+
+### p. 595 R column (595b; chunks c11-14 / c15-17): DONE (session 3), 1 finding + n. 10 settled
+
+Scope note (ruling 788, `0a871d1a`): this re-sweep is Tier A ONLY; Tier B and Tier C are skipped.
+
+True 4x, every body line of the right column (plate `p-595.png`, which is an odd leaf: column x 1100-1830, body y 300-2354; tiles x 1100/1270/1440, 6 rows; the centred verse `Intenta supplicatio / Dormire cor mundum vetat.` falls in this column). 8x sites: `unus` (sound), `vetat` (printed `velat`: both t's lack a crossbar and read as l in this small face; `velat` is a real word but makes no sense; doubtful -> sound; kept `vetat`), `impntatur` (chunk already AS PRINTED, stands), `nimium` / `cum` / `lampadibus` (worn m, u-shaped first two minims plus a stem: sound), `metuit` (worn m, sound), `alicui` (sound).
+
+**Findings (page / line / current / proposed):**
+1. **p. 595, R column, last body lines (Cap. XV ¶5), italic `inquietudinem` -> `inquieludinem` AS PRINTED.** At 12x the sixth glyph is a full-height l (ascender as tall as the d beside it, no crossbar); in the next line `Inquietudo` the t is short with a crossbar. Clear non-word, same class as the other restored italic forms.
+
+**Owed item p. 595 n. 10 SETTLED:** the italic word in `Cod. B addit *...*` reads `candit` (c, a, n = two stems, d = bowl plus tall stem, i, t) at 12x on `p-595.png` (footer, x ~1260-1360, y ~2740-2765). It is NOT `cauda` (a misread at under 1x). The chunk's bracket `ca[...]t` (ca + 3 + t) fits `candit` exactly; proposed: print `ca[...]t` as `candit` (italic), i.e. close the bracket.
+
+Stop point after p. 595 R: next p. 596.
