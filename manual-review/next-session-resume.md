@@ -1,3 +1,5 @@
+**TOP (session 16): `bon-spd-c11-14` IN PROGRESS - p593b and p594 done (commits c7175b58, 863b16c3), p595 not started; see `manual-review/draft-bon-spd/STATE.md` SESSION 16 for the exact owed list.**
+
 ## TOP (2026-12-13, bon-spd c7-10 session)
 `bon-spd-c7-10` IN PROGRESS: p. 591 lower (sub-head n.7, Cap. VII, Cap. VIII start) and p. 592 (Cap. IX, Cap. X to mid-¶3) are DONE at the six steps (La.+En. in `manual-review/draft-bon-spd/{latin,english}-p591b.md`, `-p592.md`); p. 593 to the `Capitulum XI.` heading NOT started; then assemble/register/suite. Exact state: end of `manual-review/draft-bon-spd/STATE.md` (SESSION 14).
 
