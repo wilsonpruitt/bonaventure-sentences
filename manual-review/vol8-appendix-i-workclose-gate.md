@@ -546,3 +546,15 @@ Tools: `python3 tools/polish-style-scan.py --volume 8` returns **CLEAN** (vol8, 
 5. **Spelling split `honorable` / `honourable`** (the volume's English is British: `honour`, `neighbour`, `favour`; `honourable` occurs at 12 sites in 5 chunks): `honorable` -> `honourable` at 8 sites: c15-17 En. line 159 (1), c25-29 En. lines 120, 122, 126, 134, 149 (x2) (6), prol-c1-2 En. line 72 (1).
 
 Noted, no change: `honestas` is rendered by several English words (`honorable bearing`, `decorous`, `respectability`, `honesty`) according to context; the corpus has no fixed rule for it. p. 606 ¶4 `instructeri`: re-read at 6x, the plate prints an e-like glyph before the last i; the La. carries it as printed and the En. renders `instructor` (kept).
+
+## SESSION 15, STEP 3: PASS 1 (run 2026-12-14 on HEAD 2a399262, no chunk edited)
+
+| Check | Result |
+|---|---|
+| `check-vol5-apparatus.py --volume vol8` | **PASS**; 151 chunks, 6954 apparatus entries; all 12 `bon-spd-*` rows `La = En` (c3-4 35 · c5-6 56 · c7-10 23 · c11-14 28 · c15-17 62 · c18-21 61 · c22-24 46 · c25-29 52 · c30-32 55 · p2-c1-3 60 · p2-c4-6 and prol-c1-2 also ok; 562 in all) |
+| `check-vol5-census.py` | **PASS** ("All checks passed"; runovers 366 across 151 chunks, 324 gutter-crossing, 42 page-crossing; "Rosters agree") |
+| `validate-chunk.py` x 12 `bon-spd-*` | **12 / 12: 1 checked, 0 failed** |
+| `check-live-flags.py vol8` | **0 live `[?]` in `bon-spd-*`**; the only 2 occurrences in vol8 are `bon-exreg-c5-6.md:265, 267` (another work, one flag mirrored La./En.) |
+| `node site/scripts/build-content.mjs` | **PASS**: 52 books, 2611 questions, 2611 translated |
+| `cd site && npx tsc --noEmit` | **PASS** (exit 0, no output) |
+| Registry check | `VOL8_WORKS` in `site/scripts/build-progress.mjs` has NO `speculum-disciplinae` row (App. II's row is the last); `index/authorities.tsv` has NO `bon-spd-*` rows. `index/works.tsv` line 47 already has `bon-spd speculum-disciplinae`. Regenerating with `python3 tools/build-authorities.py` into a scratch file gives a **pure addition of 91 `bon-spd` rows** (0 other rows changed): prol-c1-2 6 · c3-4 5 · c5-6 7 · c7-10 4 · c11-14 9 · c18-21 14 · c22-24 4 · c25-29 7 · c30-32 9 · p2-c1-3 11 · p2-c4-6 15; c15-17 contributes none). See docket 811-812. |
