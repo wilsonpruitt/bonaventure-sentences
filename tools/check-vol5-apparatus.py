@@ -7819,6 +7819,10 @@ KNOWN_TOTALS_VOL8 = {
     629: 9, # bon-scon-c1-b (Cap. I paras 25-30). Plate-counted at the build (2026-12-13).
     630: 14, # bon-scon-c1-b (Cap. I paras 30-38). Plate-counted at the build (2026-12-13).
     631: 10, # SHARED by body anchor: nn.1-3 bon-scon-c1-b (Cap. I end, paras 38 cont.-40: n.1 *Speculo*, n.2 *Matthaei quinto*, n.3 *dictum est*) / nn.4-10 bon-scon-c2 (Cap. II on; L block nn.1-5 / R nn.6-10, no runover). Plate-counted at the build (2026-12-13).
+    632: 18, # bon-scon-c2 (Cap. II paras 4-12 begun; L block nn.1-8 / R nn.9-18); no runover. Plate-counted at the build (2026-12-13).
+    633: 13, # bon-scon-c2 (Cap. II paras 12-18 begun; L nn.1-6 / R nn.7-13); no runover. Plate-counted at the build (2026-12-13).
+    634: 13, # bon-scon-c2 (Cap. II paras 18-28 begun; L nn.1-5 / R nn.6-13); no runover. Plate-counted at the build (2026-12-13).
+    635: 11, # SHARED by body anchor: nn.1-2 bon-scon-c2 (Cap. II end, ¶28 cont.-30: n.1 *Augustinus dicit*, n.2 *rationem*) / nn.3-11 bon-scon-c3 (Cap. III on, from *Canonica sua*). Total counted 11 on the plate (L nn.1-5 / R nn.6-11).
     646: 10, # bon-sgv-prol-c1-8 (App. Opusc. III opens; Prologus heading anchor n.1, Cap. I). Plate-counted at the build (2026-12-13).
     647: 17, # bon-sgv-prol-c1-8 (Cap. I end, Cap. II-IV begun). Plate-counted at the build (2026-12-13).
     648: 14, # bon-sgv-prol-c1-8 (Cap. IV end-VIII). Plate-counted at the build (2026-12-13).

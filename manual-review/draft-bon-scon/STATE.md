@@ -132,3 +132,8 @@ Files: `latin-p631-capII.md`, `english-p631-capII.md`, `apparatus-p631-capII.md`
 - Pass 1: 3x half-width strips (8 images, 4 per half). Pass 2: independent 1.8x full-width re-cut (3 strips), 0 discrepancies. Net: ~20 words zoomed on 2 contact sheets at 5.5x (tesseract not run on this page; candidates from the two reads).
 - [?]: none.
 - NEXT: assemble `vol8/bon-scon-c2.md` (pp. 631 Cap. II part, 632, 633, 634, 635 Cap. II part), then Cap. III chunk from p.635 heading.
+
+### ASSEMBLY of Cap. II (2026-12-13)
+- **`vol8/bon-scon-c2.md` ASSEMBLED** (pp. 631 Cap. II part, 632, 633, 634, 635 Cap. II part; ¶¶ 1-30; 53 notes = 7/18/13/13/2), WORKS division 2; registered: KNOWN_TOTALS_VOL8 632:18, 633:13, 634:13, 635:11 (shared: nn.1-2 c2, nn.3-11 c3), ledger `bon-scon-c2 -`, division-2 title in build-content.mjs. Suite green.
+- **Footer-band clipping check, pp. 623-632:** true right-block text start measured on the footer zone (thin column rule at x~971-976 on odd leaves, text from ~1002; even leaves rule ~1162-1165, text ~1192). Rows right of the edge: 631 (dv 1030 vs text 1002, ~28 px clipped; FIXED to 995) and 629 (dv 1010 vs 1008, a few px; FIXED to 1000). 623-628, 630, 632 left of the edge (no clipping). First ~130 px of every right-block footer line re-read at true 4x on 631 (nn.6-10) and 629 (nn.6-9): 0 discrepancies vs the chunk La.; no chunk text changed. 633's row (995) is correct (text ~1004).
+- NEXT: Cap. III chunk (`bon-scon-c3`): p. 635 from the `CAPITULUM III.` heading to p. 643 (the Epilogus heading). p. 635 nn. 3-11 digits still owed an 8x check by the Cap. III builder.

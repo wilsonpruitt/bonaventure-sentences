@@ -53900,6 +53900,27 @@ bon-scon-c1-b	8	apparatus:p628-11	p628-11	scripture	apparatus-explicit	Eccli. 11
 bon-scon-c1-b	8	apparatus:p629-1	p629-1	crossref	page	tom. VII. pag. 428, nota 5	bon-luc-c17-v1-4		chunk			fn-p428-5
 bon-scon-c1-b	8	apparatus:p630-14	p630-14	crossref	page	supra pag. 626	bon-scon-c1-a		chunk			
 bon-scon-c1-b	8	apparatus:p631-1	p631-1	crossref	page	supra pag. 629, nota 3	bon-scon-c1-b		chunk			fn-p629-3
+bon-scon-c2	8	latin_body	p631-7	scripture	body-ordinal	Exodi vigesimo	Exod 20:8	B	verse			
+bon-scon-c2	8	latin_body	p632-11	scripture	body-ordinal	Isaiae sexagesimo primo	Isai 61:8	B	verse			
+bon-scon-c2	8	latin_body	p632-15	scripture	body-ordinal	Exodi vigesimo secundo	Exod 22:25	B	verse			
+bon-scon-c2	8	latin_body		scripture	body-ordinal	Levitici sexto	Lev 6	C	chapter			
+bon-scon-c2	8	latin_body	p633-5	scripture	body-ordinal	Levitici vigesimo quinto	Lev 25:36	B	verse			
+bon-scon-c2	8	latin_body	p633-6	scripture	body-ordinal	Lucae sexto	Luc 6:35	B	verse			
+bon-scon-c2	8	latin_body		scripture	anaphor->body-ordinal	ibid	Luc 6:35	B	verse	yes	Lucae sexto	
+bon-scon-c2	8	latin_body	p634-5	scripture	body-ordinal	ad Corinthios quarto	1Cor 4:1	B	verse			
+bon-scon-c2	8	latin_body		scripture	body-ordinal	Matthaei vigesimo quinto	Matth 25	C	chapter			
+bon-scon-c2	8	apparatus:p631-9	p631-9	scripture	apparatus-explicit	Ioan. 8, 34	Ioan 8:34	A	verse			
+bon-scon-c2	8	apparatus:p632-2	p632-2	scripture	apparatus-explicit	Exod. 20, 15	Exod 20:15	A	verse			
+bon-scon-c2	8	apparatus:p632-5	p632-5	scripture	apparatus-explicit	Matth. 13, 44	Matth 13:44	A	verse			
+bon-scon-c2	8	apparatus:p632-8	p632-8	crossref	page	supra pag. 627, nota 1	bon-scon-c1-a		chunk			fn-p627-1
+bon-scon-c2	8	apparatus:p632-16	p632-16	scripture	apparatus-explicit	Levit. 6, 2	Lev 6:2	A	verse			
+bon-scon-c2	8	apparatus:p633-5	p633-5	scripture	apparatus-explicit	Ps. 14, 5	Ps 14:5	A	verse			
+bon-scon-c2	8	apparatus:p633-12	p633-12	scripture	apparatus-explicit	Ps. 5, 7	Ps 5:7	A	verse			
+bon-scon-c2	8	apparatus:p633-12	p633-12	authority	authority:Bonav.	III. Sent. d. 38.			excluded			
+bon-scon-c2	8	apparatus:p633-13	p633-13	crossref	page	tom. III. pag. 857	bon-sent-III-d38-dubia+bon-sent-III-d39-littera		page-multi			
+bon-scon-c2	8	apparatus:p634-1	p634-1	scripture	apparatus-explicit	Exod. 20, 7	Exod 20:7	A	verse			
+bon-scon-c2	8	apparatus:p634-1	p634-1	authority	authority:Bonav.	III. Sent. d. 39. a. 1. q. 1.			excluded			
+bon-scon-c2	8	apparatus:p634-5	p634-5	scripture	apparatus-explicit	Matth. 10, 8	Matth 10:8	A	verse			
 bon-scon-prooem	8	latin_body	p623-2	scripture	body-ordinal	Matthaei septimo	Matth 7:17	B	verse			
 bon-scon-prooem	8	latin_body		scripture	anaphor->body-ordinal	ibid	Matth 7:17	B	verse	yes	Matthaei septimo	
 bon-scon-prooem	8	latin_body	p624-3	scripture	body-ordinal	Lucae decimo tertio	Luc 13:8	B	verse			
