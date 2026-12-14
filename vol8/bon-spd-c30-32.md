@@ -363,7 +363,7 @@ HERE ENDS THE FIRST PART OF THIS LITTLE WORK[^p614-15].
 
      **En.** Ed. 2 has "providence" (*providentiam*).
 
-[^p614-14]: **La.** August., de Vera Relig. c. 41. n. 77: Nihil enim est ordinatum, quod non sit pulcrum. Et sicut ait Apostolus [Rom. 13, 1.]: *Omnis ordo a Deo est.* Cfr. Ambros., I. de Officiis ministrorum, c. 45. n. 228. seq., ubi ostendit, quod decorum « ita cum honesto iungitur, ut separari non queat, siquidem et quod decet honestum est, et quod honestum est decet » etc.
+[^p614-14]: **La.** August., de Vera Relig. c. 41. n. 77: Nihil enim est ordinatum, quod non sit pulcrum. Et sicut ait Apostolus [Rom. 13, 1.]: *Omnis ordo a Deo est.* Cfr. Ambros., I. de Officiis ministrorum, c. 45. n. 228. seq., ubi ostendit, quod decorum « ita eum honesto iungitur, ut separari non queat, siquidem et quod deect honestum est, et quod honestum est decet » etc.
 
      **En.** Augustine, *De vera religione* c. 41, n. 77: "For nothing is ordered that is not beautiful. And as the Apostle says [Rom. 13:1]: *All order is from God.*" Cf. Ambrose, *De officiis ministrorum* I, c. 45, n. 228 ff., where he shows that the fitting « is so joined with the honest that it cannot be separated, since both what is fitting is honest, and what is honest is fitting » etc.
 
