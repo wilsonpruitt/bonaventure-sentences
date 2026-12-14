@@ -1197,3 +1197,10 @@ Scouting sheet `manual-review/legenda-minor-pilot-scouting.md` (`a548cfe6`), dec
 786 closed. (Coordinator, 2026-12-13.) Repass done (`67ccf4c5`, `f5616620`): c1-a +10 worn forms (pp. 625–626 R), p. 627 clean at 6×; c1-b pp. 628, 629 L, 630 read independently: +2 (`vcl`, `zclum`), no misreads or order slips. **App. II CLOSED.** Plates p-625…p-630 deleted. Repass ≈ 0.55M.
 
 787. (Coordinator under 754/786, 2026-12-14.) **App. I located-cause sweep repass.** The full ≥ 4× line-tile sweep on pp. 599–600 (`c712ba81`) found 10 c/e and n/u forms the builder's OCR-guided sweep missed: the same failure App. II showed. So every App. I page whose STATE record does not show a full every-line tile sweep at ≥ 4× gets one now (expected: pp. 591 lower–598; the repass reads STATE and lists which pages it covers and why). Site decisions at 7–8× (670/755). Latin only; registry untouched. Builders from c18-21 on are held to the full tile sweep (no OCR-guided substitute).
+
+788. (Wilson, 2026-12-14: "Yes on your rec".) **App. I gate re-sweep trimmed to Tier A.** The gate's tile-width audit (`manual-review/vol8-appendix-i-workclose-gate.md`) found that 32 App. I page-parts had not been swept at a verifiable true 4× (the viewer downsamples past 1568 px).
+   - **Tier A** (18 page-parts recorded or inferred under 4×): re-swept at true 4× (≤ 390 px tiles).
+   - **Tier B** (10, 4× claimed with the width unrecorded) and **Tier C** (4, 6× claimed): NOT re-swept. They stand on the builders' sweeps.
+   - **Why:** cost. The full standard A runs about 0.19–0.27M per page against about 0.076M for the early Vol VIII works. Its finds are almost all printer's worn type restored as printed, and the re-sweep yield so far is 1 form in 2.5 pages (p. 619b gave 6). Trimming saves about 2M.
+   - The rest of the gate is unchanged: the second 4× footer read, the owed items, the spot-checks and the English.
+   - **Before Vol IX** the verification standard is to be decided afresh with Wilson: the text layer plus targeted plate checks, with one policy for worn type, rather than standard A by default.

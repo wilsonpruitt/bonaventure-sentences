@@ -142,3 +142,6 @@ True 4x, every body line, both columns (marginalia and footers excluded): geomet
 Confirmed AS PRINTED, as already in the chunk (no change): `Dco`, `oratie`, `nen innoxie`, `otiique`, `crit`, `cst` (italic `ubi cst`), `dicctur`, `exstiterint`, `diseiplina` (title, italic), `Leetionibus`, `Fratrum` forms with worn m. **Print damage, no change:** R ¶ Cap. XIII 1, line 10, `quam quod mores`: the q-u of the second word is broken to a speck plus a hook (`.Jod`); `quod` stands by sense (and the parallel `quod sensum acuat` two lines above is clear). A cedilla-like speck under the c of `vacandum` (Cap. XIII ¶2) is dirt, not a letter. **Findings (page / line / current / proposed): NONE.** No owed item falls on p. 594 (n. 10 is on 595).
 
 **Stop point after p. 594: next is p. 595 R column (595b, with the n. 10 italic word at 8x), then 596, 598, 600b, 601 ...**
+
+## Coordinator note (ruling 788, 2026-12-14)
+The re-sweep is TRIMMED to Tier A only. Tier B and Tier C are not re-swept; they stand on the builders' sweeps. After Tier A is finished, continue with the rest of the gate: the second true-4× read of every footer, the owed items, borderline decisions, the restoration spot-check, the body column spot-check per chunk, English fidelity incl. verb sense, PASS 1, and the docket.
