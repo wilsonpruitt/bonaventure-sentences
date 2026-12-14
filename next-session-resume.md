@@ -1,3 +1,5 @@
+**TOP (2026-12-14, session 31):** `bon-spd-c25-29` in progress, not assembled: p607b, p608 (14 notes, commit 762bbbb4) and p609 (13 notes, commit 2dfa6c66) DONE through all six steps; p610 not started (Cap. XXVIII ¶2 runs on from p609 `ne spiritum devotionis`). Chapters: XXVI p608 R y~1612, XXVII p609 L y~1974, XXVIII p609 R y~984; XXIX and `Capitulum XXX.` expected p610-611. Open: p609 footer n.8 last word (`cet`/`atio.`) unresolved. NEXT = p610, p611 to Cap. XXX, assemble. See `manual-review/draft-bon-spd/STATE.md` SESSION 31.
+
 **TOP (2026-12-14, session 30):** `bon-spd-c25-29` in progress, not assembled: p. 607 Cap. XXV part DONE (files `*-p607b.md`, nn.6-14); p. 608 pass 1 DONE (`pass1-p608.txt`), steps 2-6 owed; `Capitulum XXVI.` is p. 608 R col y~1612. NEXT = finish p608, then pp. 609-611 to the `Capitulum XXX.` heading, assemble. See `manual-review/draft-bon-spd/STATE.md` SESSION 30.
 
 **2026-12-14 (session 28):** bon-spd c22-24 p605 sites done, p606 DRAFTED; next = p607 to the Capitulum XXV heading, then assemble. See manual-review/draft-bon-spd/STATE.md SESSION 28.
