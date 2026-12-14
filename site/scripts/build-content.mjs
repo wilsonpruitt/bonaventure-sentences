@@ -343,7 +343,7 @@ const WORK_FACTS = {
   "legenda-minor": { titleEn: "The Minor Life of Saint Francis", genre: "Life", unit: ["lesson", "lessons"] }, // Vol VIII rulings 680-693 (Opusc. XXIV, four chunks bon-legm-*; seven titled sections of nine lessons, unnumbered in print; the cite unit is the lesson within its section, `Section N, Lesson M`; section ordinal = the chunk's `sections:` range; "Minor Life", ruling 684)
   "collatio-contemptu-saeculi": { titleEn: "Collation on Contempt of the World", genre: "Collation", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix pilot, rulings 708-720 (Appendix Opusc. IV, one chunk, bon-ccs; eleven numbered paragraphs; dubium)
   "compendium-virtute-humilitatis": { titleEn: "Compendium on the Virtue of Humility", genre: "Compendium", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. V, one chunk, bon-cvh; Divisio + three chapters (paragraph numbers restart per chapter); dubium
-  "speculum-conscientiae": { titleEn: "The Mirror of Conscience (or of the Soul)", genre: "Speculum", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum II, pp. 623-645 (chunk 1 = Prooemium; chunks 2-3 = Cap. I, `-c1-a`/`-c1-b`; chunk 4 = Cap. II, `-c2`; Cap. III + Epilogus to follow)
+  "speculum-conscientiae": { titleEn: "The Mirror of Conscience (or of the Soul)", genre: "Speculum", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum II, pp. 623-645 (chunk 1 = Prooemium; chunks 2-3 = Cap. I, `-c1-a`/`-c1-b`; chunk 4 = Cap. II, `-c2`; chunks 5-6 = Cap. III, `-c3-a`/`-c3-b`; Epilogus to follow)
   "summa-gradibus-virtutum": { titleEn: "Summa of the Degrees of Virtues", genre: "Summa", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum III, pp. 646-654 (chunks 1-3 of 3)
   "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
   "rhythmica": { titleEn: "Rhythmica", genre: "Hymn", unit: ["strophe", "strophes"] }, // Vol VIII Appendix Opusc. VII, piece I, bon-rhy-laudismus; 39 strophes (Laudismus de sancta cruce), pp. 667-669; later pieces are further divisions
@@ -2579,6 +2579,12 @@ const WORKS = {
       // (lower left of p. 631, second line worn) to the foot of the Cap. II text in
       // the left column of p. 635, above `CAPITULUM III.`. One file, division 2.
       2: "Cap. II: De radice concupiscentiae",
+      // Read in place at bon-scon-c3-a/-b: `CAPITULUM III.` (small caps, lower left of
+      // p. 635) / italic `Tertius ramus principalis est concupiscentia carnis.`, to the
+      // foot of p. 642 (the Epilogus heading opens p. 643). Cut in two files at the
+      // start of para 31 (`Tertius ramus carnalis concupiscentiae`, p. 639); both are
+      // division 3, section 1 / 2.
+      3: "Cap. III: Tertius ramus principalis est concupiscentia carnis",
     },
   },
   // TOME VIII APPENDIX, Opusculum III, pp. 646-654 (three chunks, `bon-sgv-*`, book 48),

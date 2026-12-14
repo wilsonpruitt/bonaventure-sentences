@@ -1,4 +1,4 @@
-**Update 2026-12-13:** Cap. III drafted through p. 642 (p635-642 done). NEXT: p. 643 down to the Epilogus heading only; gate row for 643 in tools/gate-footer-bands.py is a guess (re-measure). New on p. 642: barred-o glyph class, sound o.
+**Update 2026-12-13 (later):** Cap. III DONE and assembled: `vol8/bon-scon-c3-a.md` (¶1-30, pp. 635-639, 46 notes) and `bon-scon-c3-b.md` (¶31-56, pp. 639-642, 41 notes), registered, suite green. p. 643 has NO Cap. III text (the Epilogus heading opens the body). **NEXT = the Epilogus** (`bon-scon-epil`, chunk 7 of 7): p. 643 from the heading (nn.1-2 are its notes: `Apostolum¹` Epist. I ad Tim. 6, 10; `contumelia²` ed. 1 contumelia pro contumacia; gate row 643 re-measured) through p. 645 to the end. State: `manual-review/draft-bon-scon/STATE.md`.
 
 # Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. II Speculum conscientiae, Cap. III chunk (`bon-scon-c3`)
 

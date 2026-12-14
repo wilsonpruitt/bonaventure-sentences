@@ -7823,6 +7823,14 @@ KNOWN_TOTALS_VOL8 = {
     633: 13, # bon-scon-c2 (Cap. II paras 12-18 begun; L nn.1-6 / R nn.7-13); no runover. Plate-counted at the build (2026-12-13).
     634: 13, # bon-scon-c2 (Cap. II paras 18-28 begun; L nn.1-5 / R nn.6-13); no runover. Plate-counted at the build (2026-12-13).
     635: 11, # SHARED by body anchor: nn.1-2 bon-scon-c2 (Cap. II end, ¶28 cont.-30: n.1 *Augustinus dicit*, n.2 *rationem*) / nn.3-11 bon-scon-c3 (Cap. III on, from *Canonica sua*). Total counted 11 on the plate (L nn.1-5 / R nn.6-11).
+    636: 10, # bon-scon-c3-a (Cap. III paras 6-14; L nn.1-5 / R nn.6-10); no runover. Plate-counted at the build (2026-12-13).
+    637: 11, # bon-scon-c3-a (Cap. III paras 15-21 begun; L nn.1-5 / R nn.6-11); no runover. Plate-counted at the build (2026-12-13).
+    638: 13, # bon-scon-c3-a (Cap. III paras 21-29 begun); no runover. Plate-counted at the build (2026-12-13).
+    639: 11, # SHARED by body anchor: nn.1-3 bon-scon-c3-a (Cap. III paras 29 cont.-30: n.1 *affectu*, n.2 *qui*, n.3 *Apostolum ad Romanos*) / nn.4-11 bon-scon-c3-b (from para 31 *Tertius ramus carnalis concupiscentiae*: n.4 *dictum est*). No runover. Plate-counted at the build (2026-12-13).
+    640: 12, # bon-scon-c3-b (Cap. III paras 35 cont.-41 begun; L nn.1-6 / R nn.7-12); no runover. Plate-counted at the build (2026-12-13).
+    641: 11, # bon-scon-c3-b (Cap. III paras 42-50 begun; L nn.1-6 / R nn.7-11); no runover. Plate-counted at the build (2026-12-13).
+    642: 10, # bon-scon-c3-b (Cap. III paras 50 cont.-56, the end of Cap. III; L nn.1-4 / R nn.5-10); no runover. Plate-counted at the build (2026-12-13).
+    643: 2, # bon-scon Epilogus (NOT Cap. III): the leaf opens with the Epilogus heading, so n.1 *Apostolum* and n.2 *contumelia* are both the Epilogus chunk's by body anchor. Plate-counted 2026-12-13 (hand-off).
     646: 10, # bon-sgv-prol-c1-8 (App. Opusc. III opens; Prologus heading anchor n.1, Cap. I). Plate-counted at the build (2026-12-13).
     647: 17, # bon-sgv-prol-c1-8 (Cap. I end, Cap. II-IV begun). Plate-counted at the build (2026-12-13).
     648: 14, # bon-sgv-prol-c1-8 (Cap. IV end-VIII). Plate-counted at the build (2026-12-13).

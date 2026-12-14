@@ -53921,6 +53921,37 @@ bon-scon-c2	8	apparatus:p633-13	p633-13	crossref	page	tom. III. pag. 857	bon-sen
 bon-scon-c2	8	apparatus:p634-1	p634-1	scripture	apparatus-explicit	Exod. 20, 7	Exod 20:7	A	verse			
 bon-scon-c2	8	apparatus:p634-1	p634-1	authority	authority:Bonav.	III. Sent. d. 39. a. 1. q. 1.			excluded			
 bon-scon-c2	8	apparatus:p634-5	p634-5	scripture	apparatus-explicit	Matth. 10, 8	Matth 10:8	A	verse			
+bon-scon-c3-a	8	latin_body	p635-8	scripture	body-ordinal	ad Galatas quinto	Gal 5:21	B	verse			
+bon-scon-c3-a	8	latin_body	p638-6	scripture	body-ordinal	Deuteronomii primo	Deut 1:17	B	verse			
+bon-scon-c3-a	8	latin_body		scripture	body-ordinal	Iacobi secundo	Iac 2	C	chapter			
+bon-scon-c3-a	8	apparatus:p635-3	p635-3	scripture	apparatus-explicit	I. Ioan. 2, 16	1Ioan 2:16	A	verse			
+bon-scon-c3-a	8	apparatus:p636-7	p636-7	crossref	page	supra pag. 630, nota 10	bon-scon-c1-b		chunk			fn-p630-10
+bon-scon-c3-a	8	apparatus:p636-9	p636-9	crossref	page	tom. II. pag. 479, nota 5	bon-sent-II-d20-a1-q1+bon-sent-II-d20-a1-q2		page-multi			
+bon-scon-c3-a	8	apparatus:p637-2	p637-2	scripture	apparatus-explicit	Eph. 5, 3	Eph 5:3	A	verse			
+bon-scon-c3-a	8	apparatus:p637-11	p637-11	scripture	apparatus-explicit	Cor. 15, 50	1Cor 15:50	A	verse			
+bon-scon-c3-a	8	apparatus:p638-1	p638-1	scripture	apparatus-explicit	Matth. 10, 37	Matth 10:37	A	verse			
+bon-scon-c3-a	8	apparatus:p638-11	p638-11	scripture	apparatus-explicit	Deut. 16, 19	Deut 16:19	A	verse			
+bon-scon-c3-a	8	apparatus:p638-11	p638-11	scripture	apparatus-explicit	Exod. 23, 2	Exod 23:2	A	verse			
+bon-scon-c3-a	8	apparatus:p638-12	p638-12	authority	authority:Bonav.	III. Sent. d. 28. q. 6.			excluded			
+bon-scon-c3-a	8	apparatus:p638-12	p638-12	authority	authority:Bonav.	d. 29. q. 1.			excluded			
+bon-scon-c3-b	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-scon-c3-b	8	latin_body		scripture	body-ordinal	Matthaei vigesimo quinto	Matth 25	C	chapter			
+bon-scon-c3-b	8	latin_body		scripture	body-ordinal	Lucae decimo nono	Luc 19	C	chapter			
+bon-scon-c3-b	8	apparatus:p639-6	p639-6	crossref	page	supra pag. 637, nota 7	bon-scon-c3-a		chunk			fn-p637-7
+bon-scon-c3-b	8	apparatus:p639-7	p639-7	scripture	apparatus-explicit	Eccli. 3, 27	Eccli 3:27	A	verse			
+bon-scon-c3-b	8	apparatus:p639-9	p639-9	crossref	relative-bare	ibid. v. 3			unresolvable			
+bon-scon-c3-b	8	apparatus:p640-5	p640-5	crossref	relative-bare	loc. cit.			unresolvable			
+bon-scon-c3-b	8	apparatus:p640-6	p640-6	scripture	apparatus-explicit	Matth. 25, 25-29	Matth 25:25-29	A	verse			
+bon-scon-c3-b	8	apparatus:p640-6	p640-6	scripture	apparatus-explicit	Luc. 19, 20-26	Luc 19:20-26	A	verse			
+bon-scon-c3-b	8	apparatus:p641-2	p641-2	scripture	apparatus-explicit	Psalm. 75, 12	Ps 75:12	A	verse			
+bon-scon-c3-b	8	apparatus:p641-2	p641-2	crossref	page	tom. IV. pag. 816, nota 5	bon-sent-IV-d38-a1-q2		chunk			fn-p816-5
+bon-scon-c3-b	8	apparatus:p641-3	p641-3	crossref	page	supra pag. 634, nota 2	bon-scon-c2		chunk			fn-p634-2
+bon-scon-c3-b	8	apparatus:p641-11	p641-11	scripture	apparatus-explicit	Gen. 4, 23	Gen 4:23	A	verse			
+bon-scon-c3-b	8	apparatus:p642-2	p642-2	authority	authority:Bonav.	IV. Sent. d. 17. p. 1. a. 2. q. 3.			excluded			
+bon-scon-c3-b	8	apparatus:p642-3	p642-3	crossref	page	tom. II. pag. 907, nota 2	bon-sent-II-d39-a1-q3		chunk			
+bon-scon-c3-b	8	apparatus:p642-7	p642-7	scripture	apparatus-explicit	Matth. 12, 32	Matth 12:32	A	verse			
+bon-scon-c3-b	8	apparatus:p642-7	p642-7	authority	authority:Bonav.	II. Sent. d. 43.			excluded			
+bon-scon-c3-b	8	apparatus:p642-10	p642-10	scripture	apparatus-explicit	Psalm. 18, 13	Ps 18:13	A	verse			
 bon-scon-prooem	8	latin_body	p623-2	scripture	body-ordinal	Matthaei septimo	Matth 7:17	B	verse			
 bon-scon-prooem	8	latin_body		scripture	anaphor->body-ordinal	ibid	Matth 7:17	B	verse	yes	Matthaei septimo	
 bon-scon-prooem	8	latin_body	p624-3	scripture	body-ordinal	Lucae decimo tertio	Luc 13:8	B	verse			
