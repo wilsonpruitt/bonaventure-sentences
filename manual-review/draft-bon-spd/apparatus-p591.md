@@ -1,6 +1,6 @@
 [^p591-1]: **La.** Bernard., II. de Considerat. c. 6. n. 13. Allegatur Ps. 60, 4.
 
-     **En.** Bernard, *On Consideration*, book II (printed "II.", worn, possibly "H."), ch. 6, n. 13. Ps. 60, 4 is alleged.
+     **En.** Bernard, *On Consideration*, book II, ch. 6, n. 13. Ps. 60, 4 is alleged.
 
 [^p591-2]: **La.** Supra n. 1. — Inferius ex A B et ed. 2 supplevimus *alias.*
 
