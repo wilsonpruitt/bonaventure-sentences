@@ -1,4 +1,4 @@
-<!-- page 621: nn.1-16 (L block nn.1-8, R block nn.9-16, no run-over); read at 1.8x full blocks, session 44; NOT yet re-read at true 4x, digits NOT yet at 8x (worn 1 printed like 4: `ed. 1`, `n. 1`, `n. 11`, `c. 1.`; read by sense; Phil. 4, 12 / Matt. 5, 44 / Act. 20, 34 with true 4s) -->
+<!-- page 621: nn.1-16 (L block nn.1-8, R block nn.9-16, no run-over); CLOSED session 45: read at true 4x (388 px source tiles, 12 tiles), every digit at 8x (195x64 source crops, 23 crops): NO corrections. Worn 1 prints as a bare stem (`ed. 1`, `n. 1`, `n. 11`, `6, 1`, `lib. 1.`, `c. 1.`), true 4 has the open diagonal (`Phil. 4, 12`, `4, 18`, `c. 4. n. 19`, `2, 4`); worn second 4 in `5, 44` and `20, 34` prints as a bare slanted stem (read 44, 34 by the verse) -->
 [^p621-1]: **La.** Fide A B et ed. 2 supplevimus *non.*
 
      **En.** On the authority of A B and ed. 2 we have supplied *non.*
