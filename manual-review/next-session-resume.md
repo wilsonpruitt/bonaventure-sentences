@@ -1,3 +1,9 @@
+# Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. II Speculum conscientiae, Cap. III chunk (`bon-scon-c3`)
+
+DONE (six steps each) in `manual-review/draft-bon-scon/`: p635 Cap. III part (nn.3-11), p636 (nn.1-10), p637 (nn.1-11); p635 Cap. III right-column pass 2 done (0 discrepancies). NEXT: p638, which continues mid-¶21 (`quod esset peccatum mortale`), then through p643 (Epilogus heading). Check the gate row for each new page in `tools/gate-footer-bands.py` (637 added: 105,985,1850). Lesson: crop the left column from x=88, not 150 (line starts were cut once). State: `manual-review/draft-bon-scon/STATE.md`. Format model `vol8/bon-scon-c2.md`; rulings 709-776.
+
+---
+
 # Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. III Summa de gradibus virtutum, chunk 2
 
 Chunk 2 = `vol8/bon-sgv-c9-18.md`, pp. 649-651. Page drafts DONE (6 steps each) for p649 (11 notes) and p650 (13 notes) in `manual-review/draft-bon-sgv/` (latin/apparatus/english-pNNN.md). p651 NOT done (only pass-1 strips generated; no p651 draft files). p651 holds Cap XVI, XVII, XVIII, XIX whole and the opening of Cap XX (Dist. I), so chunk 2 must end at the p651 page boundary, mid-Cap. XX; chunk 3 resumes mid-Cap. XX on p. 652. Chunk 1's Notes claim "cut on a capitulum boundary" is wrong (p649 opens mid-Cap. VIII). Footer tool `tools/gate-footer-bands.py` has G entries for 649-651. Next: p651 six steps, assemble chunk, register (WORKS, KNOWN_TOTALS_VOL8 649:11 650:13 651:?, ledger, census), build-citations/index-json, suite, commit. See STATE.md.
