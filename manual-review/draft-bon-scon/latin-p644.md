@@ -2,7 +2,7 @@
 
 Secundus ramus principalis, qui ex radice concupiscentiae procedit, est *concupiscentia oculorum,* quae *avaritia* nominatur et est quartum vitium capitale.
 
-Ex avaritia autem tres rami principalcs procedunt: inordinatum *dcsidcrium habcndi,* vel inordinatus *amor habiti* et inordinatus *dolor amissi.*
+Ex avaritia autem tres rami principalcs procedunt: inordinatum *dcsiderium habcndi,* vel inordinatus *amor habiti* et inordinatus *dolor amissi.*
 
 Ex inordinato *dcsiderio habendi* procedunt duo fructus, scilicet *sollicitudo* et *iniustitia.* Ex *sollicitudine* autem procedit festorum violatio.
 
@@ -32,7 +32,7 @@ Fit his modis: iniusta impetratio, tacita veritate vel suggesta falsitate, inius
 
 Secundus ramus principalis avaritiac est *inordinatus amor habiti,* et ex hoc ramo hi *fructus* procedunt: iniusta congregatio, ad proximum incompassio, restitutionis dilatio, beneficii irrecompensatio.
 
-Tertius ramus principalis, qui ex radice cupiditatis procedit, est *concupiscentia carnis,* quae in duos ramos dividitur: in *quaercndo inordinate delcctationem* et *vitando molestiam.*
+Tertius ramus principalis, qui ex radice cupiditatis procedit, est *concupiscentia carnis,* quae in duos ramos dividitur: in *quaercndo inordinate dclcctationem* et *vitando molestiam.*
 
 Primus ramus dividitur, quia aut est circa delectationem actus, qui pertinet ad conservationem *individui,* scilicet circa actum nutritionis, aut est circa actum, qui pertinet ad conservationem *specici,* scilicet circa actum generationis.
 
@@ -83,3 +83,5 @@ Ex ramo carnalis *affcctionis* oritur acceptio personarum, perversio ordinis car
 Tertius ramus principalis concupiscentiae carnalis, est *incontinentia,* quae per hos *ramusculos* procedit, qui sunt: turpis imaginatio, morosa delectatio, consensus in delectatione et consensus in opere. Item, hos *fructus* secum habet, id est quinque sensus, in auditu, visu, odoratu, gustu et tactu.
 
 In *auditu* curioso, scilicet rumorum, canticorum, instrumentorum, verborum dissolutorum et scurrilium.
+
+<!-- Marginalia p. 644 (ruling 125; clipped forms in brackets). Left (even leaf, whole): `Epilogus se-` / `cundi capi-` / `toli.` (printed `secoadi`, n worn; borderline, kept sound), `Primo, de` / `inordinato` / `desiderio` / `habendi.`, `Secundo, de` / `inordinato` / `amore ha-` / `biti.`, `Epilogus ter-` / `tii capitoli.`, `Primo, de` / `inordinato` / `modo quae-` / `rendi dele-` / `ctationem.`. Right, clipped by the scan edge: `Luxuria` (¶ `Ex luxuria tres rami`), `Tres ra[…]` / `eius[…]`, `Primu[s…]`, `Secun[dus…]`, `Tertiu[s…]` (printed `Primos`, `Secuno`, `Tertios`: u/n worn, fragments only). Worn forms restored AS PRINTED (decided at 6-10x on the plate; 15 tokens): e printed c: `principalcs`, `dcsiderium` (it.; first e only, the second e carries its bar and is sound), `habcndi` (it.), `dcsiderio` (it.; first e only), `avaritiac` (it.), `quaercndo` (it.; first e of `quae` sound, e after r worn), `dclcctationem` (it.; second letter c, the later `em` sound), `specici` (it.), `gulac` x2 (it.), `habct` (¶ Rapina), `delcctatio` (it.; the first e carries its bar, the second is worn), `affcctio`, `affcctionis` (it.); l printed for t: `occulla` (it.; both ascenders full height); u printed n: `sollicitndinem`; n printed for u: `incontiuentia` (roman, flat-topped u in place of n). REVERSED to sound after the 6-10x check: the second e of `desiderium` (2x read had `dcsidcrium`; barred e, sound). CORRECTED the other way: `delcctationem` (2x read) became `dclcctationem` (first e worn too). Borderline, kept sound: `principales` (R col., ¶ Ex vitio gulae), `gulae` (roman x2), `sollicitudinem` (¶ Si respectu sui), `procedit`, bar-o throughout. Footer n.1 read at true 4x (`Vat. pro simpliciter ementis loco per simplicitatem ementis (ita ed. 1).`, one line across the column rule); digit `1` of `ed. 1` at 8x: plain bar-less 1, not 4. `[?]` 0. -->
