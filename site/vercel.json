@@ -656,6 +656,321 @@
       "permanent": true
     },
     {
+      "source": "/browse/36/d/:d/q/bon-sand",
+      "destination": "/sandaliis-apostolorum/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d/q/bon-sand.json",
+      "destination": "/sandaliis-apostolorum/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d/q/bon-sand.plain.txt",
+      "destination": "/sandaliis-apostolorum/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d",
+      "destination": "/sandaliis-apostolorum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36",
+      "destination": "/sandaliis-apostolorum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/37/d/:d/q/bon-exreg-:unit",
+      "destination": "/expositio-regulae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/37/d/:d",
+      "destination": "/expositio-regulae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/37",
+      "destination": "/expositio-regulae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/38/d/:d/q/bon-sermo-:unit",
+      "destination": "/sermo-super-regulam/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/38/d/:d",
+      "destination": "/sermo-super-regulam#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/38",
+      "destination": "/sermo-super-regulam",
+      "permanent": true
+    },
+    {
+      "source": "/browse/39/d/:d/q/bon-narb-:unit",
+      "destination": "/constitutiones-narbonenses/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/39/d/:d",
+      "destination": "/constitutiones-narbonenses#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/39",
+      "destination": "/constitutiones-narbonenses",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d/q/bon-epoff",
+      "destination": "/epistolae-officiales/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d/q/bon-epoff.json",
+      "destination": "/epistolae-officiales/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d/q/bon-epoff.plain.txt",
+      "destination": "/epistolae-officiales/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d",
+      "destination": "/epistolae-officiales#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40",
+      "destination": "/epistolae-officiales",
+      "permanent": true
+    },
+    {
+      "source": "/browse/41/d/:d/q/bon-regnov-:unit",
+      "destination": "/regula-novitiorum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/41/d/:d",
+      "destination": "/regula-novitiorum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/41",
+      "destination": "/regula-novitiorum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/42/d/:d/q/bon-memor-:unit",
+      "destination": "/viginti-quinque-memorialia/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/42/d/:d",
+      "destination": "/viginti-quinque-memorialia#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/42",
+      "destination": "/viginti-quinque-memorialia",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d/q/bon-imit",
+      "destination": "/imitatione-christi/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d/q/bon-imit.json",
+      "destination": "/imitatione-christi/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d/q/bon-imit.plain.txt",
+      "destination": "/imitatione-christi/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d",
+      "destination": "/imitatione-christi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43",
+      "destination": "/imitatione-christi",
+      "permanent": true
+    },
+    {
+      "source": "/browse/44/d/:d/q/bon-leg-:unit",
+      "destination": "/legenda-maior/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/44/d/:d",
+      "destination": "/legenda-maior#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/44",
+      "destination": "/legenda-maior",
+      "permanent": true
+    },
+    {
+      "source": "/browse/45/d/:d/q/bon-legm-:unit",
+      "destination": "/legenda-minor/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/45/d/:d",
+      "destination": "/legenda-minor#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/45",
+      "destination": "/legenda-minor",
+      "permanent": true
+    },
+    {
+      "source": "/browse/46/d/:d/q/bon-spd-:unit",
+      "destination": "/speculum-disciplinae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/46/d/:d",
+      "destination": "/speculum-disciplinae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/46",
+      "destination": "/speculum-disciplinae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/47/d/:d/q/bon-scon-:unit",
+      "destination": "/speculum-conscientiae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/47/d/:d",
+      "destination": "/speculum-conscientiae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/47",
+      "destination": "/speculum-conscientiae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/48/d/:d/q/bon-sgv-:unit",
+      "destination": "/summa-gradibus-virtutum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/48/d/:d",
+      "destination": "/summa-gradibus-virtutum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/48",
+      "destination": "/summa-gradibus-virtutum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d/q/bon-ccs",
+      "destination": "/collatio-contemptu-saeculi/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d/q/bon-ccs.json",
+      "destination": "/collatio-contemptu-saeculi/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d/q/bon-ccs.plain.txt",
+      "destination": "/collatio-contemptu-saeculi/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d",
+      "destination": "/collatio-contemptu-saeculi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49",
+      "destination": "/collatio-contemptu-saeculi",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d/q/bon-cvh",
+      "destination": "/compendium-virtute-humilitatis/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d/q/bon-cvh.json",
+      "destination": "/compendium-virtute-humilitatis/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d/q/bon-cvh.plain.txt",
+      "destination": "/compendium-virtute-humilitatis/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d",
+      "destination": "/compendium-virtute-humilitatis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50",
+      "destination": "/compendium-virtute-humilitatis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d/q/bon-enov",
+      "destination": "/epistola-novitium/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d/q/bon-enov.json",
+      "destination": "/epistola-novitium/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d/q/bon-enov.plain.txt",
+      "destination": "/epistola-novitium/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d",
+      "destination": "/epistola-novitium#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51",
+      "destination": "/epistola-novitium",
+      "permanent": true
+    },
+    {
+      "source": "/browse/52/d/:d/q/bon-rhy-:unit",
+      "destination": "/rhythmica/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/52/d/:d",
+      "destination": "/rhythmica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/52",
+      "destination": "/rhythmica",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true
