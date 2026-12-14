@@ -4,10 +4,10 @@
 
 ## STATE (read first)
 
-- **Item 1, second footer read at true 4x:** DONE pp. 623-634 (see Part 1). **NEXT LEAF = p. 635** (nn. 1-2 are c2's, nn. 3-11 c3-a's; then 636-645 in order). Method: own tiler `tools/gate-footer-bands2.py` (columns split into <= 470 px strips, 160 px rows at 4x, footer y-range auto-detected from the page's ink gaps; `python3 tools/gate-footer-bands2.py <page>` writes `/tmp/colcrop/<page>-{L,R}<k>-<row>.png`); note text compared against the chunk La. (per-page dump of La. notes by regex over `vol8/bon-scon-*.md`).
+- **Item 1, second footer read at true 4x:** DONE pp. 623-635 (see Part 1). **NEXT LEAF = p. 636** (then 637-645 in order). Method: own tiler `tools/gate-footer-bands2.py` (columns split into <= 470 px strips, 160 px rows at 4x, footer y-range auto-detected from the page's ink gaps; `python3 tools/gate-footer-bands2.py <page>` writes `/tmp/colcrop/<page>-{L,R}<k>-<row>.png`); note text compared against the chunk La. (per-page dump of La. notes by regex over `vol8/bon-scon-*.md`).
 - Item 2 (borderlines, >= 15, c-printed-as-e sites in the Prooemium first): NOT started.
 - Item 3 (restoration spot-check, body spot-check, English fidelity, PASS 1, registry, docket 777+): NOT started (next session).
-- Leaf ledger of what is left: pp. 635-645 footers (11 leaves) unread; all of Items 2-3.
+- Leaf ledger of what is left: pp. 636-645 footers (10 leaves) unread; all of Items 2-3.
 
 ## Part 1, the SECOND FOOTER READ
 
@@ -25,8 +25,9 @@
 | p. 632 | nn. 1-18 (c2) | 0 |
 | p. 633 | nn. 1-13 (c2) | 0 |
 | p. 634 | nn. 1-13 (c2) | 0 |
+| p. 635 | nn. 1-2 (c2), nn. 3-11 (c3-a) | 0 |
 
-**Discrepancies (page, note, printed, chunk):** none so far (pp. 623-634: 0 in 183 notes).
+**Discrepancies (page, note, printed, chunk):** none so far (pp. 623-635: 0 in 194 notes).
 
 **Worn 1 read like 4, how settled (source-settled unless stated).**
 - p. 623: n. 1 `an. 1495` and `ed. 1` (worn 1 with flag, the edition of Brescia 1495 = "ed. 1", as the whole note uses it); n. 4 `Cap. 11, 16` (Rom. 11:16, "si radix sancta, et rami"); n. 5 `c. 19. n. 33` (first digit the worn 1), `Epist. 64` (the 4 is slashed; fixed by n. 7's `Epist. 64` and Gregory Reg. XI ep. 64), `n. 44` two plain 4s, `interrog. 11`; n. 8 `c. 14. n. 21`; n. 9 `c. 12. n. 17` (worn 1 on `17`; Aug. *De Trin.* XII, 12, 17), `d. 41`.
@@ -41,3 +42,4 @@
 - p. 632: n. 2 `Exod. 20, 15`; n. 3 `serm. 64`, `d. 5. c. 26`; n. 5 `Matth. 13, 44`, `Serm. 178`, `serm. 19`, `c. 8. n. 9`; n. 8 `pag. 627, nota 1` (worn 1, source-settled: the p. 627 n. 1 note); n. 12 `Cap. I. n. 32`; n. 15 `Vers. 25`; n. 16 `Levit. 6, 2`.
 - p. 633: n. 1 `ed. 1` (worn 1); n. 2 `d. 35. c. 1`; n. 5 `Vers. 36. 37.`, `Ps. 14, 5` (the 1 prints like a 4; Ps. 14:5, source-settled); n. 6 `Vers. 35`; n. 9 `n. 4`; n. 12 `Ps. 5, 7`, `III. Sent. d. 38.`, `q. 5`; n. 13 `Ierem. 4, 2`, `tom. III. pag. 857 col. II, notam 1` (the 5 of 857 is worn, 7 clear). The printed `S. Bonav. - Tom. VIII.` and quire signature `80` are not notes.
 - p. 634: n. 1 `Exod. 20, 7`, `d. 39. a. 1. q. 1`; n. 2 `n. 58`, `c. 31. n. 8`; n. 4 `Supra n. 15` (worn 1); n. 5 `Vers. 1`, `Matth. 10, 8` (worn 1, source-settled: *gratis accepistis*); n. 10 `Vide supra n. 1.`; n. 12 `Vers. 19`; n. 13 `cap. 25, 42`, `d. 86. C. Pasce (c. 21.)`.
+- p. 635: n. 1 `Epist. 153. (alias 54.) ... c. 8. n. 20` (worn 1 in 153, the 4 of 54 slashed; Aug. ep. 153 = alias 54, source-settled); n. 2 `n. 1`; n. 3 `Ioan. 2, 16`; n. 4 `Cap. 18. n. 59`; n. 7 `d. 1. C. Sotent (50)`; n. 8 `Vers. 21`; n. 9 `Supra n. 2`; n. 11 `Epist. 71. (alias 28.) n. 6` (Aug. ep. 71 = alias 28). The printed forms the chunk flags (`Cabitonense`, `guta`, `veniatia`, `substitucndum`) read as in the chunk. Ed. 1 (n. 10) is the worn 1.
