@@ -468,3 +468,36 @@ Method: word located on the plate by a tesseract word-box search (`lat`, cache i
 | 15 | prol-c1-2 | 583 | `contemnere` | n of `-mn-` flat n/u class, top-left serif | sound confirmed |
 
 **Result: 14 sound confirmed, 1 clear non-word (c30-32 p. 611 `fructum` -> printed `frnctum`) with AS PRINTED proposed.** No other site shows a clear different letter.
+
+## SESSION 14, STEP 3: RESTORATION SPOT-CHECK (24 AS PRINTED restorations over ALL 12 chunks; each at true 8x, crops 190 px wide)
+
+Method as in step 2 (tesseract word-box locate, 8x crop). Each form is the chunk's AS PRINTED reading, compared with the plate letter by letter.
+
+| # | Chunk | Page | Form (chunk) | Plate at 8x | Result |
+|---|---|---|---|---|---|
+| 1 | prol-c1-2 | 583 | `hnius` | h, closed-arch n, i, open u, s | confirmed |
+| 2 | prol-c1-2 | 583 | `commatibns` | b then closed-arch n, s | confirmed |
+| 3 | prol-c1-2 | 584 | `reuuntiaturus` | r-e-u-u-n-t: the first n an open-topped u | confirmed |
+| 4 | c3-4 | 585 | `elatiouis` | o then open-topped u, i, s | confirmed |
+| 5 | c3-4 | 585 | italic `susceptioncm` | c without bar before the final m | confirmed |
+| 6 | c5-6 | 587 | `pracsumtione` | c (no bar) after pra | confirmed |
+| 7 | c5-6 | 587 | `Nemincm` | N-e-m-i-n-c(no bar)-m | confirmed |
+| 8 | c7-10 | 591 | `valemns` | m, closed-arch n, s | confirmed |
+| 9 | c7-10 | 592 | `coufessionem` | co then open u, f | confirmed |
+| 10 | c11-14 | 593 | `cxterioribus` | first glyph a barless c | confirmed |
+| 11 | c11-14 | 594 | roman `Dco` | D, barless c, o | confirmed |
+| 12 | c15-17 | 595 | `Roverentia` | 2nd letter a clean ring o (no bar): confirmed. **Side note (not a restoration, doubtful, kept sound):** the 6th glyph (the e after `r`) prints o-like with a small ink notch inside, so the plate may read `Roveronti-`; the chunk's `e` stands, flagged for the coordinator | confirmed (2nd letter) + 1 doubtful kept sound |
+| 13 | c15-17 | 595 | `veneramnr` | closed-arch n at the end of `-amnr` | confirmed |
+| 14 | c18-21 | 602 | `gchcnnae` | g, barless c, h, barless c, n, n, a, e | confirmed |
+| 15 | c18-21 | 602 | `Dissuescc` | final c barless | confirmed |
+| 16 | c22-24 | 604 | `Hngo` | H, closed-arch n, g, o | confirmed |
+| 17 | c22-24 | 606 | `Officiuis` | the glyph after `-ci-` is u-shaped (open-topped), not n | confirmed |
+| 18 | c25-29 | 611 | `incliuamus` | the glyph after `-cli-` u-shaped (flat n/u class, open top) | confirmed (weakest of the set: same flat class) |
+| 19 | c25-29 | 611 | `vultn` | final glyph a closed-arch n | confirmed |
+| 20 | c25-29 | 611 | `Verumtameu` (second site, L column) | final glyph open-topped u (the first `Verumtamen`, R, prints n: sound) | confirmed |
+| 21 | c30-32 | 611 | `prndens` | closed-arch n between r and d | confirmed |
+| 22 | c30-32 | 612 | `pericnlum` | closed-arch n after c, then l, u, m | confirmed |
+| 23 | p2-c1-3 | 616 | `bospitinm` | b-like first letter (heavy foot), closed n before final m | confirmed |
+| 24 | p2-c4-6 | 619 | `solatinm` | closed-arch n before the final m | confirmed |
+
+**Result: 24 checked, 24 confirmed, 0 wrong** (all 12 chunks covered; 1 side flag, Roverentia's 6th glyph, and the weakest flat-class site `incliuamus` noted). tesseract (`lat`) independently read the same misprint at 10 of the sites (hnius, commatibns, elatiouis, valemns, coufessionem, Roverentia, prndens, solatinm, Hngo, plus pericnlum), which is a second, non-human witness that these are printed forms, not restorations by sense.
