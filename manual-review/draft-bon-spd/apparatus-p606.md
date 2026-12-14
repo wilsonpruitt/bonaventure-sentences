@@ -51,7 +51,6 @@
 
      **En.** Proverbs 17:24, after which 21:4.
 
-[^p606-14]: **La.** Bernard., de Gradibus humilitatis, c. 10. n. 29: Levavit oculos David in montes, ut peteret [Ps. 120, 1.]; levavit et [the note continues on p. 607].
+[^p606-14]: **La.** Bernard., de Gradibus humilitatis, c. 10. n. 29: Levavit oculos David in montes, ut peteret [Ps. 120, 1.]; levavit et Dominus super turbas, ut impenderet [Ioan. 6, 5.]. Alter miserabiliter, alter misericorditer, ambo inculpabiliter. Tu quoque etc. De Dina cfr. Gen. 34, 1. seq. et de Eva ibid. 3, 6.
 
-     **En.** Bernard, On the Steps of Humility, ch. 10, n. 29: David lifted up his eyes to the mountains, that he might seek [Ps. 120:1]; he lifted up also [the note continues on p. 607].
-
+     **En.** Bernard, On the Steps of Humility, ch. 10, n. 29: David lifted up his eyes to the mountains, that he might seek [Ps. 120:1]; the Lord also lifted them up over the crowds, that he might bestow [John 6:5]. The one pitiably, the other mercifully, both blamelessly. You also etc. On Dinah cf. Gen. 34:1 ff. and on Eve ibid. 3:6.
