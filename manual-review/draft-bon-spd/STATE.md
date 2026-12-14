@@ -265,3 +265,4 @@ OWED: p607 (plate p-607 = pdf 739) six steps from the top to the `Capitulum XXV.
 
 ## SESSION 38 (Sonnet 5.5 subagent, 2026-12-14) -- `bon-spd-p2-c1-3`
 - p615 R-col 3.8x sweep DONE (y1000-2330, 14 half-col tiles): worn forms restored in latin-p615.md as printed: ct si (carni), exhibcnt, emendcnt, pcregerint, scd rebus, cst ncgligens, profcctus, cx studio, *bencdictionibus*, *dulccdinis*, *praevcniri*, psallcntes, irrevercnter. Borderline kept sound: somni (flat n), ibi, parvulis, accingantur. Chapter-1 text ends p615 R `cum reverentia debita laudent.` (R y~2330).
+- p615 8x site decisions (R col): PRINTED c: ct si, exhibcnt, emendcnt, pcregerint, profcctus, bencdictionibus, dulccdinis, praevcniri, psallcntes, irrevercnter. REVERTED to sound (e with faint bar at 8x): sed, est, negligens, ex studio. Sound: ibi, somni (flat n). (So the 3.8x `scd/cst/ncgligens/cx` readings above are withdrawn.)
