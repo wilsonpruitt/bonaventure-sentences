@@ -7819,6 +7819,8 @@ KNOWN_TOTALS_VOL8 = {
     589: 15, # bon-spd-c5-6 (Cap. V ¶7 end-¶8, Cap. VI ¶¶1-4 head); blocks L nn.1-9 / R nn.10-15 = anchors; no runover. Plate-counted 15 at the build (2026-12-13).
     590: 15, # bon-spd-c5-6 (Cap. VI ¶4 end-¶8); blocks L nn.1-7 / R nn.8-15 = anchors; no runover; n.12 carries the Corrigendum (590 nota 12, ed. 1 -> ed. 2). Plate-counted 15 at the build (2026-12-13).
     591: 15, # SHARED by body anchor: nn.1-6 bon-spd-c5-6 (Cap. VI ¶¶9-10, ends at *agetur.*; L block nn.1-7) / nn.7-15 bon-spd-c7-10 (n.7 anchored on the sub-head *Secundo, de ipsa disciplina*; R block nn.8-15). Plate-counted 15 at the build (2026-12-13).
+    592: 9,  # bon-spd-c7-10 (Cap. VIII ¶1 end, Cap. IX ¶¶1-4, Cap. X ¶¶1-3 head); blocks L nn.1-4 / R nn.5-9 = anchors; no runover. Plate-counted 9 at the build (2026-12-13).
+    593: 15, # SHARED by body anchor: nn.1-5 bon-spd-c7-10 (Cap. X ¶3 end, above the `Capitulum XI.` heading; L register nn.1-8 / R register nn.9-15); nn.6-15 the next chunk (n.6 anchored on the Cap. XI title). No runover. Plate-counted 15 at the build (2026-12-13).
     623: 10, # bon-scon-prooem (App. Opusc. II opens; display-title anchor n.1, Prooemium).
     624: 11, # bon-scon-prooem (Prooemium paras 3-7).
     625: 10, # SHARED by body anchor: n.1 bon-scon-prooem (Prooemium end) / nn.2-10 bon-scon-c1-a (Cap. I on). Total counted 10 on the plate.

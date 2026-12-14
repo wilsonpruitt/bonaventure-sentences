@@ -54579,6 +54579,17 @@ bon-spd-c5-6	8	apparatus:p590-15	p590-15	scripture	apparatus-explicit	Eccli. 3, 
 bon-spd-c5-6	8	apparatus:p590-15	p590-15	scripture	apparatus-explicit	Luc. 22, 26	Luc 22:26	A	verse			
 bon-spd-c5-6	8	apparatus:p590-15	p590-15	scripture	apparatus-explicit	Petr. 5, 5	1Petr 5:5	A	verse			
 bon-spd-c5-6	8	apparatus:p591-1	p591-1	scripture	apparatus-explicit	Ps. 60, 4	Ps 60:4	A	verse			
+bon-spd-c7-10	8	latin_body		crossref	relative-bare	ibid			unresolvable			
+bon-spd-c7-10	8	apparatus:p591-10	p591-10	scripture	apparatus-explicit	Prov. 6, 12	Prov 6:12	A	verse			
+bon-spd-c7-10	8	apparatus:p591-10	p591-10	crossref	relative-bare	loc. cit.			unresolvable			
+bon-spd-c7-10	8	apparatus:p591-12	p591-12	crossref	relative-bare	loc. cit.			unresolvable			
+bon-spd-c7-10	8	apparatus:p592-4	p592-4	scripture	apparatus-explicit	Eccli. 19, 1	Eccli 19:1	A	verse			
+bon-spd-c7-10	8	apparatus:p592-8	p592-8	scripture	apparatus-explicit	Prov. 16, 21	Prov 16:21	A	verse			
+bon-spd-c7-10	8	apparatus:p593-1	p593-1	scripture	apparatus-explicit	Apoc. 3, 19	Apoc 3:19	A	verse			
+bon-spd-c7-10	8	apparatus:p593-1	p593-1	scripture	apparatus-explicit	Prov. 3, 12	Prov 3:12	A	verse			
+bon-spd-c7-10	8	apparatus:p593-1	p593-1	scripture	apparatus-explicit	Hebr. 12, 6	Hebr 12:6	A	verse			
+bon-spd-c7-10	8	apparatus:p593-3	p593-3	crossref	page	supra pag. 583, nota 9	bon-spd-prol-c1-2		chunk			fn-p583-9
+bon-spd-c7-10	8	apparatus:p593-5	p593-5	crossref	page	pag. 15	bon-trip-c3		chunk			
 bon-spd-prol-c1-2	8	apparatus:p583-4	p583-4	scripture	apparatus-explicit	Prov. 22, 6	Prov 22:6	A	verse			
 bon-spd-prol-c1-2	8	apparatus:p583-6	p583-6	scripture	apparatus-explicit	Rom. 8, 14	Rom 8:14	A	verse			
 bon-spd-prol-c1-2	8	apparatus:p583-6	p583-6	scripture	apparatus-explicit	Prov. 18, 2	Prov 18:2	A	verse			

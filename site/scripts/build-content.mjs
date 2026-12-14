@@ -2591,6 +2591,13 @@ const WORKS = {
       // `bon-spd-c5-6` is filed under 5.
       5: "Cap. V: De praesumtione tam in re quam in signo vitanda",
       6: "Cap. VI: De vitio irreverentiae fugiendo",
+      // Read in place on p. 591 (the print has `Dc` for `De` in the Cap. VII and VIII titles, and `Fratrcs`, `respcctu`
+      // in Cap. VIII; the registry carries the sound words) and on p. 592 (Cap. IX, Cap. X); chunk 4 `bon-spd-c7-10`
+      // is filed under 7. The sub-head `Secundo, de ipsa disciplina` (anchor n. 7) opens the chunk.
+      7: "Cap. VII: De disciplina in generali",
+      8: "Cap. VIII: De disciplina in speciali circa spiritualia inter Fratres et primo, respectu amotionis mali",
+      9: "Cap. IX: De disciplina circa confessionem privatam",
+      10: "Cap. X: De disciplina circa confessionem publicam",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
