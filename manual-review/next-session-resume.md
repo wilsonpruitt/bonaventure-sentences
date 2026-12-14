@@ -1,3 +1,5 @@
+**bon-spd-p2-c1-3 IN PROGRESS (2026-12-14, session 37): p614 checks closed (n.14 `eum`/`deect` restored as printed in vol8/bon-spd-c30-32.md; digits ok); Pars II heading confirmed on p615 (PARS SECUNDA + INCIPIT SECUNDA ... + unnumbered intro + Capitulum I at L y~1290); p615 DRAFTED (pass 1, pass 2, L-col 4.2x sweep, footers, marginalia, Latin/English/apparatus in draft-bon-spd/*-p615.md; owed: R-col sweep from y~1025 and the 8x sites). Proposed numbering: Pars II Cap. n = division 32+n (33 = "Pars II, Cap. I: ..."), chapters "33-35". p616 n.13 has a printed Corrigendum (`616 nota 13. lin. penultima expungendum est et ed. 2.`), unapplied. See draft-bon-spd/STATE.md SESSION 37.**
+
 **bon-spd-c30-32 ASSEMBLED AND REGISTERED (2026-12-14, session 36): `vol8/bon-spd-c30-32.md` (pp. 611-614, 55 notes); next is `bon-spd-p2-c1-3` (Pars II; read the p615 top strip first). See draft-bon-spd/STATE.md SESSION 36.
 
 **Bon-spd c30-32 (session 35):** p612 closed; p613 drafted, 4x body sweep owed; next p614 to the Explicit. See draft-bon-spd/STATE.md SESSION 35.
