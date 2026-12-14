@@ -241,3 +241,9 @@ OWED: p607 (plate p-607 = pdf 739) six steps from the top to the `Capitulum XXV.
 - CORRIGENDUM p.612 col. II l. 9: row found on `p-758.png` (read at 1.3x): `612 col. II. lin. 9. sententia Impius est etc. invenitur apud Petr. Blesens., Epist. 11.` Line 9 = `moriens abdicavit. Impius est qui animae suae pro paren-`. It ADDS a source (Peter of Blois, Epist. 11); it does not correct a printed letter, so the Latin is unchanged, and the English carries a `tr-corrigenda-p612` translator's note quoting the row (printed `Impins`, worn, pending 8x). Record in the chunk Notes at assembly: the row, the line count, `Epist. 11` hooked 1s.
 - Also owed on the CORRIGENDUM list: row `616 nota 13. lin. penultima expungendum est et ed. 2.` belongs to the next chunk (p. 616).
 - NEXT: finish p612 (steps 2-5 above + the second footer read), then p613 (Cap. XXXI ¶2 end, Cap. XXXII), p614 to the Explicit, assemble `vol8/bon-spd-c30-32.md` (header pattern of c25-29, KNOWN_TOTALS_VOL8, ledger as needed). Not pushed.
+
+## SESSION 35 (2026-12-14)
+- p612 CLOSED (pass 2: 0 discrepancies; 4x sweep, ~50 8x decisions, footers true 4x, marginalia; footer n.4 Epist. 117, c. 12). Commit 5ebd0431.
+- p613 DRAFT: pass 1, pass 2 (0 discrepancies), footers nn.1-18 at true 4x, marginalia, Latin/English/apparatus written. OWED: full 4x tile sweep of the body (not done, budget). Worn forms restored: reqnirendum, nt per, qnia, comedcndi.
+- Cap. XXXI ends p613 R at "conversentur"; Cap. XXXII begins p613 R, continues p614. Pars I Explicit not yet located (p614).
+- NEXT: p613 4x sweep, then p614 (all six steps), then assemble vol8/bon-spd-c30-32.md.
