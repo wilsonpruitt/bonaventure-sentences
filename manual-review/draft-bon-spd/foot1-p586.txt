@@ -1,0 +1,18 @@
+# p586 footers, 4x first read (L block)
+1 Serm. 71[?digits 8x]. n. 14[8x], ubi tamen in textu originali secunda propositio (*Etenim*) primae praemittitur, pluribus additis, inter quae est sententia paulo inferius allegata (*Ego autem*). Pro *elegit* D *approbat.*
+2 Textus originalis *in ea.*
+3 Codd. C D E *dispensationem.*
+4 In C D E deest *etiam.*
+5 Ed. 2 *exsequendis*, ed. 1 cum C D E *exsequentis.*
+6 Codd. C D E et edd. 1, 2 *a prima.* Inferius pro *quemquam* (ita D E et ed. 2) in aliis *quemque.*
+7 Gal. 6, 2. et 5, 13. — Superius pro *videlicet* (ita A B et ed. 2), quod Vat. et ed. 1 omittunt, C D E *scilicet.* Inferius pro *alias iniuncta* (ita C D E et edd. 1, 2) Vat. *alia iniuncta.*
+8 Du Cange, Glossarium etc.: *Quaternio, Quaternus, Quaternunculus*, chartae invicem compactae, nostris *cahier* etc. — Inferius post *huiusmodi* Vat. et ed. 1 contra C D E et ed. 2 addunt *similia.* Subinde pro *superiorum* C D E et ed. 2 *superioris.*
+9 Benedict., Regul. c. 33[8x]: Quippe quibus [monachis] nec  >>> GUTTER to R block
+# R block
+9 (cont.) corpora sua nec voluntates licet habere in propria potestate [in alia lectione *voluntate*]. Ibid. c. 49[8x]. insinuatur seq. sententia.
+10 Vat. et ed. 1 cum nonnullis codd. *sive pro scribendo.* Inferius pro *aliquid immutando* Vat. *aliter immutando*, quae etiam subinde pro *disapto* (ita B et ed. 2) substituit *discoapto.*
+11 Ita A et ed. 2; Vat. cum ed. 1 *audiat, sine licentia speciali, sine qua nec ad portam.* Codd. A C D E et ed. 2 prosequuntur *nec ad ipsos extraneos eis indulgetur accessus.*  [CHECK italics extent: L2 "speciali, sine qua nec ad portam" italic, then ". Codd."]
+12 Du Cange, Glossarium etc.: *Inclinare*, capite seu corpore inclinato salutare. — Inferius pro *salutare* A et ed. 2 *salutent.*
+13 Edd. (excepta ed. 2) *vel*, quae etiam ante *instructore* omittunt *tantum* et vocibus *absque confusionis* contra A interserunt *vitandae.*
+14 Cod. D addit: Ad extraneos si quando procedunt, in eorum verbis, in incessu et habitu modestia fulgeat disciplinae; breviter et pauca loquantur, caput decenter operiant, manus abscondant, mulieris omnis quantumlibet propinquae osculum et nudae manus contactum penitus vitent.
+15 Codd. C D E *superioris.*
