@@ -304,9 +304,9 @@ humility and reverence the things that are to be done, not to command them but t
 
      **En.** Bernard, Epistle 113, n. 5. For "lays" (*ponit*) C D and edd. 1, 2 have "lays aside" (*deponit*), E "composes" (*componit*). — The following sentence is found in the book *On the Four Virtues* (cited a little above), the chapter on Continence.
 
-[^p617-6]: **La.** Auctor libri de Quatuor Virtutibus, c. de Continentia: « Non erit tibi scurrilitas, sed grata urbanitas ». De *sancta rusticitate* ait Hieron., Epist. 53. (alias 103.) n. 3: Sancta quippe rusticitas solum sibi prodest, et quantum aedificat ex vitae merito Ecclesiam Christi, tantum nocet, si destruentibus non resistat. Cfr. supra pag. 339, nota 9. Vat. legit: *Sit eis grata* *non scurrilitas seu curiosa urbanitas, sed sancta quaedam rusticitas, salva* etc.*
+[^p617-6]: **La.** Auctor libri de Quatuor Virtutibus, c. de Continentia: « Non erit tibi scurrilitas, sed grata urbanitas ». De *sancta rusticitate* ait Hieron., Epist. 53. (alias 103.) n. 3: Sancta quippe rusticitas solum sibi prodest, et quantum aedificat ex vitae merito Ecclesiam Christi, tantum nocet, si destruentibus non resistat. Cfr. supra pag. 339, nota 9. Vat. legit: *Sit eis grata non scurrilitas seu curiosa urbanitas, sed sancta quaedam rusticitas, salva* etc.
 
-     **En.** The author of the book *On the Four Virtues*, chapter on Continence: « There shall be in thee no scurrility, but a gracious urbanity ». Of "holy rusticity" (*sancta rusticitate*) Jerome says, Epistle 53 (otherwise 103), n. 3: Holy rusticity indeed profits only itself, and as much as it builds up the Church of Christ by the merit of its life, so much it harms, if it does not resist those who destroy. Cf. above p. 339, note 9. The Vat. reads: "Let there be to them a gracious" (*Sit eis grata*) "nor scurrilous or fussy urbanity, but a certain holy rusticity, saving" etc. (*non scurrilitas seu curiosa urbanitas, sed sancta quaedam rusticitas, salva*), continued in the right block.
+     **En.** The author of the book *On the Four Virtues*, chapter on Continence: « There shall be in thee no scurrility, but a gracious urbanity ». Of "holy rusticity" (*sancta rusticitate*) Jerome says, Epistle 53 (otherwise 103), n. 3: Holy rusticity indeed profits only itself, and as much as it builds up the Church of Christ by the merit of its life, so much it harms, if it does not resist those who destroy. Cf. above p. 339, note 9. The Vat. reads: "Let there be to them a gracious urbanity, not scurrility or fussy urbanity, but a certain holy rusticity, saving" etc. (*Sit eis grata non scurrilitas seu curiosa urbanitas, sed sancta quaedam rusticitas, salva*).
 
 [^p617-7]: **La.** Iac. 1, 26.
 
@@ -491,3 +491,5 @@ MARGINALIA (L, clipped by the plate edge): `[Disci]plina ad / [ext]raneos.` (as 
 Ledger/registration done at assembly (session 41).
 
 **Verification (for the gate).** Pass 1 and pass 2 on every page; the worn-form sweep as a FULL every-line 4x tile pass over every body line of the chunk (ruling 787), doubtful sites at 7-9x; footers at true 4x, digits at 8x. p. 619: the chunk portion ends at the Cap. IV heading; nn. 5-17 belong to the next chunk.
+
+**Work-close gate (2026-12-14) applied:** p. 617 n. 6 cleanup: stray `*` pairs dropped in La.; En. tail rewritten to match (docket 803). `gestunm` (line 67): borderline, kept sound (gate; docket 805a).

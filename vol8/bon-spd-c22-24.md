@@ -100,7 +100,7 @@ that alone « separated from the company of all, he be refreshed, his portion of
 
 3. Into *the garden* let them not go without leave, unless it chance that they are sent or called by some professed Brother, to their own places, after they have withdrawn from him or have done his business, to return as quickly as possible. Nevertheless their instructor, according to the disposition of superiors, may call now these, now those, or even all together, to walk about in the garden for the sake of recreation or of some good conversation[^p606-6], by himself or through another professed Brother, when he sees it expedient.
 
-4. In the time of probation let them not care to *go out of the house* or to visit their kinsfolk; for the Lord is not found *among kinsfolk and acquaintances*[^p606-7]; hence Bernard: « How shall I find thee, good Jesus, among my kinsfolk, who wast by thine own least found? » If at any time they go out of the house, though with the superior's leave, let them nonetheless make this known to their instructor; and let them observe the same in their other notable doings.
+4. In the time of probation let them not care to *go out of the house* or to visit their kinsfolk; for the Lord is not found *among kinsfolk and acquaintances*[^p606-7]; hence Bernard: « How shall I find thee, good Jesus, among my kinsfolk, who wast least found among thine own? » If at any time they go out of the house, though with the superior's leave, let them nonetheless make this known to their instructor; and let them observe the same in their other notable doings.
 
 5. *Order* in walking is to be especially observed in a Religious convent[^p606-8], that in processions each attend to the Brother beside him, that he keep the place of his choir in the refectory and in the cloister, when one goes to the church for the graces, in every place, nor transfer himself to the other choir, whether in the refectory or in the cloister or elsewhere, unless for a reasonable cause pressing. In the church indeed, between the lectern placed in the midst of the choir and the altar, especially while anything is being said there, let him not readily pass, unless the passage elsewhere be not open, and then, passing and bowing from the lectern itself, lest the lectern itself seem to be venerated[^p606-9], he shall bow more becomingly not directly before it, but from the side.
 
@@ -257,9 +257,9 @@ that alone « separated from the company of all, he be refreshed, his portion of
 
      **En.** MS A and ed. 2 "company" (*comitatu*). Next, A substituted "and religiously" (*et religiose*) for "Religiously" (*Religiose*).
 
-[^p606-9]: **La.** Codd. A B et ed. 2 *nisi* [A *si*] *forte liber pateat transitus* ... *transiens et inclinans, ne tamen inter pulpitum videatur pulpitum honorari* [ed. 2 *honorare*].
+[^p606-9]: **La.** Codd. A B et ed. 2 *nisi* [A *si*] *forte liber pateat transitus ab ipso pulpito multum distans, ne tamen inter pulpitum transiens et inclinans, ipsum videatur pulpitum honorari* [ed. 2 *honorare*].
 
-     **En.** MSS A B and ed. 2 "unless" (*nisi*) [A "if" (*si*)] "perchance the passage be open" (*forte liber pateat transitus*) ... "passing and bowing, lest however between the lectern the lectern seem to be honoured" [ed. 2 "to honour" (*honorare*)].
+     **En.** MSS A B and ed. 2 "unless" (*nisi*) [A "if" (*si*)] "perchance the passage be open, far distant from the lectern itself, lest however, passing between the lectern and bowing, the lectern itself seem to be honoured" (*forte liber pateat transitus ab ipso pulpito multum distans, ne tamen inter pulpitum transiens et inclinans, ipsum videatur pulpitum honorari*) [ed. 2 "to honour" (*honorare*)].
 
 [^p606-10]: **La.** Codd. C D E *vitare.*
 
@@ -354,3 +354,5 @@ MARGINALIA p607. L (clipped at the plate edge, bracketed, not guessed): `[...]ad
 **Register.** *disciplina* "discipline"; *Capitulum* "Chapter"; *incessus* "walking"; *gestus* "gesture", *membra* "members"; *opus manuale* "manual work"; *cachinnus* "cachinnation"; *dissolutio* "dissoluteness".
 
 **Verification (for the gate).** Pass 1 and pass 2 on every page (0 word discrepancies on each); the worn-form sweep as a FULL every-line 4.0x tile pass over every body line of the chunk (no OCR-guided substitute; ruling 787), doubtful sites at 7-9x; footers at true 4x once, digits 8x. A gate would re-read the as-printed list and the borderlines of the page records.
+
+**Work-close gate (2026-12-14) applied:** p. 606 n. 9 omitted clause restored in La. and En. (800); En. Bernard `who wast least found among thine own` (807).

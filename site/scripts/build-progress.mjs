@@ -241,6 +241,7 @@ const VOL8_WORKS = [
   { slug: "rhythmica", title: "Rhythmica", first: 667, last: 678, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix VII (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 756-)
   { slug: "summa-gradibus-virtutum", title: "Summa de gradibus virtutum", first: 646, last: 654, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix III (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 769-)
   { slug: "speculum-conscientiae", title: "Speculum conscientiae", first: 623, last: 645, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix II (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-13; docket 777-)
+  { slug: "speculum-disciplinae", title: "Speculum disciplinae", first: 583, last: 622, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix I (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-14; docket 789-)
 ];
 
 const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };

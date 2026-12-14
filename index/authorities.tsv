@@ -21682,6 +21682,97 @@ bon-sol-prol	8	p29-4	bernard	sermones		cited		11.	11	title	Bernard. Serm. 11.
 bon-sol-prol	8	p29-5	bernard	sermones		cited		11.	11	title	Bernardi Serm. 11.
 bon-sol-prol	8	p29-6	hugh-of-st-victor	de-arrha-animae		cited				title	Hugo a S. Vict. … Soliloquio de arrha animae
 bon-sol-prol	8	p29-6	isidore	synonyma		cited				title	Isidor. … de Synonymis
+bon-spd-c11-14	8	p593-14	hugh-of-st-victor			cited				anaphor-unresolved	Hug., loc. cit., ubi ostendit, quomodo devotio ex meditatione assidua gignitur et orationem perficit.
+bon-spd-c11-14	8	p593-15	isidore	sententiae		cited	3	c. 7. n. 4. (cfr. supra pag. 477, nota 2.).	3.7.4.477.2	body-join+note-title	Isidorus … Libr. III. Sent. c. 7. n. 4. (cfr. supra pag. 477, nota 2.). Ibid. n. 8-11. quae praecedunt insinuantur.
+bon-spd-c11-14	8	p594-1	isidore	sententiae		cited		n. 2.	2	anaphor	Isidor., loc. cit., n. 2.
+bon-spd-c11-14	8	p594-2	isidore	sententiae		cited	3	c. 7. n. 5	3.7.5	title	Isidor. III. Sent. c. 7. n. 5
+bon-spd-c11-14	8	p594-2	augustine	epistolae		cited		130. (alias 121.) c. 10. n. 20.	130.121.10.20	title	August. Epist. 130. (alias 121.) c. 10. n. 20.
+bon-spd-c11-14	8	p594-5	bernard	sermones		cited		86. n. 3.	86.3	title	Bernard. Serm. 86. n. 3.
+bon-spd-c11-14	8	p594-6	augustine	sermones		cited		302. (alias 112. de Tempore)	302.112	title	August. … Serm. 302. (alias 112. de Tempore)
+bon-spd-c11-14	8	p594-6	augustine			cited		n. 2.	2	no-title	August. n. 2. Cfr. etiam dictum S. Francisci in eius Legenda, c. 10. n. 6.
+bon-spd-c11-14	8	p594-8	isidore	sententiae		cited	3	c. 7. n. 4.	3.7.4	title	Isidor. III. Sent. c. 7. n. 4.
+bon-spd-c18-21	8	p600-14	hugh-of-st-victor			cited				anaphor-unresolved	Hug., loc. cit. Textus originalis hinc inde plura interserit et substituit sine disiectione membrorum pro sine deiectione membrorum ac sine 
+bon-spd-c18-21	8	p601-5	hugh-of-st-victor			cited				anaphor-unresolved	Hug., loc. cit. Finem sententiae textus originalis sic exhibet: « neque oculorum nutibus, aut indecenti conformatione sive transmutatione vu
+bon-spd-c18-21	8	p601-6	hugh-of-st-victor			cited		c. 12	12	anaphor-unresolved	Hug., loc. cit., c. 12: Est enim facies disciplinae speculum, cui etc. Pro si quid Vat. cum ed. 1 quod.
+bon-spd-c18-21	8	p601-8	hugh-of-st-victor			cited		c. 17	17	anaphor-unresolved	Hug., loc. cit. c. 17: Sonus loquentis esse debet demissus, ne strepitu et immoderata clamositate auditores suos aut iniuste terreat aut ius
+bon-spd-c18-21	8	p601-9	hugh-of-st-victor			cited		c. 16.	16	anaphor-unresolved	Hug., loc. cit., c. 16.
+bon-spd-c18-21	8	p602-1	bernard	de-consideratione		cited	2	c. 13. n. 22.	2.13.22	body-join+note-title	Bernardus … Libr. II. de Considerat. c. 13. n. 22. Plura in textu originali hinc inde interseruntur, et cum ipso C D E et 
+bon-spd-c18-21	8	p602-7	augustine	enchiridion		cited		c. 79. n. 21.	79.21	title	August. Enchirid. c. 79. n. 21.
+bon-spd-c18-21	8	p602-14	hugh-of-st-victor			cited				anaphor-unresolved	Hug., loc. cit. Pro habeant C D E et ed. 2 cum textu originali homo habeat, qui tamen subinde retinent prospiciant et attendant, pro quo tex
+bon-spd-c18-21	8	p602-16	hugh-of-st-victor			cited		c. 19	19	anaphor-unresolved	Hug., loc. cit., c. 19;
+bon-spd-c18-21	8	p602-16	bernard	epistolae		cited				title	Bernard. … Epist.
+bon-spd-c18-21	8	p603-5	hugh-of-st-victor			cited		c. 19.	19	anaphor-unresolved	Hug., loc. cit., c. 19.
+bon-spd-c18-21	8	p603-5	bernard	epistolae		cited		I. n. 11	1.11	title	Bernardi Epist. I. n. 11
+bon-spd-c18-21	8	p603-6	hugh-of-st-victor			cited		c. 20.	20	anaphor-unresolved	Hug., loc. cit., c. 20.
+bon-spd-c18-21	8	p603-7	hugh-of-st-victor			cited		c. 21.	21	anaphor-unresolved	Hug., loc. cit., c. 21.
+bon-spd-c22-24	8	p605-2	gregory-the-great	dialogi		cited	2	c. 4.	2.4	body-join+note-title	Gregorio … Libr. II. Dialog. c. 4. — Inferius pro remissionis A reprehensionis, ed. 2. religionis.
+bon-spd-c22-24	8	p606-7	bernard	epistolae		cited		107. n. 13	107.13	title	Bernard. Epist. 107. n. 13
+bon-spd-c22-24	8	p606-7	bernard	epistolae		cited		412. n. 1.	412.1	title	Bernard. … Epist. 412. n. 1.
+bon-spd-c22-24	8	p606-14	bernard	de-gradibus-humilitatis		cited		c. 10. n. 29	10.29	title	Bernard. de Gradibus humilitatis c. 10. n. 29
+bon-spd-c25-29	8	p607-10	bernard	sermones		cited		4.	4	title	Bernard. Serm. 4.
+bon-spd-c25-29	8	p608-7	vitae-patrum	vitae-patrum		cited		c. 32. (Patrol. Lat. tom. 73. col. 153).	32.73.153	default-work	de Vitis Patrum, c. 32. (Patrol. Lat. tom. 73. col. 153). Socius vocabatur Theodorus, et fluvius nominabatur Lycus. Codd. C D E et edd. 1, 2
+bon-spd-c25-29	8	p608-13	augustine	epistolae		cited		211. (alias 109.) n. 7.	211.109.7	title	August. … Epist. 211. (alias 109.) n. 7.
+bon-spd-c25-29	8	p610-4	augustine	confessiones		cited		c. 4. n. 4.	4.4	title	August. … Confess. c. 4. n. 4.
+bon-spd-c25-29	8	p610-6	bernard	epistolae		cited		42.	42	title	Bernard. … Epist. 42.
+bon-spd-c25-29	8	p610-11	bede	in-marcum		cited	3	11, 11.	3.11.11	title	Bedam III. in Marc. 11, 11.
+bon-spd-c25-29	8	p610-14	gregory-ix	decretales		cited		tit. 41	41	default-work	Decret. Gregor. tit. 41). Pro quod tunc C D E et ed. 2 quas tunc. Inferius fide A B et ed. 2 substituimus aut aliquam respectu habitus singu
+bon-spd-c3-4	8	p585-8	bernard	de-praecepto-et-dispensatione		cited		c. 9. n. 21.	9.21	title	Bernard. de Praecepto et dispensatione c. 9. n. 21.
+bon-spd-c3-4	8	p585-9	gregory-the-great	moralia		cited	35	c. 14. n. 28.	35.14.28	title	Gregor. XXXV. Moral. c. 14. n. 28.
+bon-spd-c3-4	8	p585-10	bernard	sermones		cited		41.	41	title	Bernard. Serm. 41.
+bon-spd-c3-4	8	p585-11	bernard	de-praecepto-et-dispensatione		cited		c. 7. n. 16.	7.16	title	Bernard. de Praecepto et dispensatione c. 7. n. 16.
+bon-spd-c3-4	8	p585-12	jerome	epistolae		cited		125. (alias 4.) n. 15.	125.4.15	title	Hieron. Epist. 125. (alias 4.) n. 15.
+bon-spd-c30-32	8	p611-9	bernard	de-consideratione		cited	3	c. 4. n. 15.	3.4.15	title	Bernard. III. de Considerat. c. 4. n. 15.
+bon-spd-c30-32	8	p612-3	augustine			cited				body-join	Augustinus … Libr. de Singularitate clericorum (inter opera Cypriani, Migne Patrol. Lat. tom. 4. col. 835-870, cuius princi
+bon-spd-c30-32	8	p612-4	jerome	epistolae		cited		117. (alias 47.) n. 3.	117.47.3	title	Hieron. Epist. 117. (alias 47.) n. 3.
+bon-spd-c30-32	8	p612-13	bernard	sermones		cited		3.	3	title	Bernardi … Serm. 3.
+bon-spd-c30-32	8	p613-4	bernard	epistolae		cited		7. n. 9.	7.9	body-join+note-title	Bernardus … Epist. 7. n. 9.
+bon-spd-c30-32	8	p614-2	isidore	sententiae		cited	2	c. 42. n. 10.	2.42.10	title	Isidor. II. Sent. c. 42. n. 10.
+bon-spd-c30-32	8	p614-7	bernard	de-consideratione		cited	4	c. 6. n. 22.	4.6.22	title	Bernard. IV. de Considerat. c. 6. n. 22.
+bon-spd-c30-32	8	p614-14	augustine	de-vera-religione		cited		c. 41. n. 77	41.77	title	August. de Vera Relig. c. 41. n. 77
+bon-spd-c30-32	8	p614-14	ambrose	de-officiis		cited	1		1	title	Ambros. I. de Officiis
+bon-spd-c5-6	8	p587-13	augustine			cited	3		3	body-join	Augustino … Libr. III. Conf. c. 9. n. 17. Ed. 2: Augustino testante, cum saepe species facti aliter se habeant etc. — Subi
+bon-spd-c5-6	8	p588-9	prosper	de-vita-contemplativa	true	cited	3	c. 8. n. 1.	3.8.1	body-join+note-title	Prosper … Libr. III. de Vita contemplativa, c. 8. n. 1. Cfr. etiam infra c. 19. — Superius pro sublimes Vat. cum ed. 1 s
+bon-spd-c5-6	8	p589-1	prosper	de-vita-contemplativa	true	cited	3	c. 19. n. 2.	3.19.2	body-join+note-title	Prosper … Libr. III. de Vita contemplativa, c. 19. n. 2.
+bon-spd-c5-6	8	p589-2	bernard	de-gradibus-humilitatis		cited		p. II. (de gradibus superbiae) c. 16. n. 44.	2.16.44	body-join+note-title	Bernardi … De Gradibus humilitatis, p. II. (de gradibus superbiae) c. 16. n. 44. Pro primus, quod bis occurrit, Vat. cum 
+bon-spd-c5-6	8	p589-14	jerome	in-matthaeum		cited		9, 9	9.9	title	Hieron. … Comment. in Matth. 9, 9
+bon-spd-c5-6	8	p590-13	prosper	de-vita-contemplativa	true	cited	3	c. 8. n. 2.	3.8.2	body-join+note-title	Prosper … Libr. III. de Vita contemplativa, c. 8. n. 2. Pro in obsequiis ed. 2 cum textu originali in obsequio. — Inferi
+bon-spd-c5-6	8	p591-1	bernard	de-consideratione		cited	2	c. 6. n. 13.	2.6.13	title	Bernard. II. de Considerat. c. 6. n. 13.
+bon-spd-c7-10	8	p591-10	gregory-the-great	regula-pastoralis		cited		p. III. c. 23.	3.23	title	Gregor. Regul. pastor. p. III. c. 23.
+bon-spd-c7-10	8	p591-12	hugh-of-st-victor			cited		c. 9.	9	anaphor-unresolved	Hug., loc. cit., c. 9. Ibid. c. 3. habetur seq. sententia.
+bon-spd-c7-10	8	p593-3	augustine	de-correptione-et-gratia		cited		c. 5. n. 7. seq.	5.7	title	August. de Correptione et gratia c. 5. n. 7. seq.
+bon-spd-c7-10	8	p593-4	gregory-the-great	moralia		cited	4	c. 27. n. 48	4.27.48	body-join+note-title	Gregorius … Libr. IV. Moral. c. 27. n. 48; XXII. c. 15. n. 30; XXXIII. c. 4. n. 10. et c. 28. n. 50, ubi docet, culpam def
+bon-spd-p2-c1-3	8	p615-10	ambrose	sermones		cited		43	43	title	Ambros. … Serm. 43
+bon-spd-p2-c1-3	8	p616-1	seneca	epistolae-ad-lucilium		cited		10.	10	title	Seneca Epist. 10.
+bon-spd-p2-c1-3	8	p616-3	bernard	sermones		cited		47.	47	title	Bernard. Serm. 47.
+bon-spd-p2-c1-3	8	p616-9	ovid	ars-amatoria		cited	2	v. 13.	2.13	title	Ovid. II. Artis amatoriae v. 13.
+bon-spd-p2-c1-3	8	p616-11	prosper	de-vita-contemplativa	true	cited	3	c. 3. n. 1.	3.3.1	title	Prosper. III. de Vita contemplativa c. 3. n. 1.
+bon-spd-p2-c1-3	8	p617-3	augustine	confessiones		cited	3	c. 8. n. 15.	3.8.15	title	August. III. Confess. c. 8. n. 15.
+bon-spd-p2-c1-3	8	p617-5	bernard	epistolae		cited		113. n. 5.	113.5	title	Bernard. Epist. 113. n. 5.
+bon-spd-p2-c1-3	8	p617-6	jerome	epistolae		cited		53. (alias 103.) n. 3	53.103.3	title	Hieron. Epist. 53. (alias 103.) n. 3
+bon-spd-p2-c1-3	8	p618-4	aristotle	ethica-nicomachea		cited	9	c. 2	9.2	title	Aristot. IX. Ethic. c. 2
+bon-spd-p2-c1-3	8	p618-8	jerome	epistolae		cited		125. (alias 4.) n. 15.	125.4.15	title	Hieron. Epist. 125. (alias 4.) n. 15.
+bon-spd-p2-c1-3	8	p618-10	augustine	epistolae		cited		211. (alias 109.) n. 12.	211.109.12	title	August. … Epist. 211. (alias 109.) n. 12.
+bon-spd-p2-c4-6	8	p619-10	bernard	epistolae		cited		90. n. 1.	90.1	title	Bernard. Epist. 90. n. 1.
+bon-spd-p2-c4-6	8	p619-15	bernard	de-consideratione		cited	2	c. 7. n. 14.	2.7.14	title	Bernard. II. de Considerat. c. 7. n. 14.
+bon-spd-p2-c4-6	8	p619-15	isidore	sententiae		cited	2	c. 10. n. 2	2.10.2	title	Isidor. II. Sent. c. 10. n. 2
+bon-spd-p2-c4-6	8	p619-16	isidore	sententiae		cited	2	c. 10. n. 2.	2.10.2	title	Isidor. II. Sent. c. 10. n. 2.
+bon-spd-p2-c4-6	8	p620-3	isidore	sententiae		cited	2	c. 10. n. 1.	2.10.1	title	Isidor. II. Sent. c. 10. n. 1.
+bon-spd-p2-c4-6	8	p620-4	bernard	de-gradibus-humilitatis		cited		p. II. (de gradibus superbiae) c. 10. n. 28. seqq.	2.10.28	title	Bernard. … de Gradibus humilitatis p. II. (de gradibus superbiae) c. 10. n. 28. seqq.
+bon-spd-p2-c4-6	8	p620-5	prosper	de-vita-contemplativa	true	cited	3	c. 8. n. 1-3	3.8.1.3	body-join+note-title	Prosper … Libr. III. de Vita contemplativa, c. 8. n. 1-3, ubi tamen textus originalis plura hinc inde interserit. In pri
+bon-spd-p2-c4-6	8	p620-13	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 8. n. 2.	1.8.2	title	Gregor. I. Homil. in Ezech. homil. 8. n. 2.
+bon-spd-p2-c4-6	8	p620-13	gregory-the-great	moralia		cited	10	c. 11. n. 21	10.11.21	title	Gregor. X. Moral. c. 11. n. 21
+bon-spd-p2-c4-6	8	p621-3	isidore	sententiae		cited	3	c. 19. n. 1.	3.19.1	title	Isidor. III. Sent. c. 19. n. 1.
+bon-spd-p2-c4-6	8	p621-4	bernard	epistolae		cited		87. n. 11.	87.11	title	Bernard. Epist. 87. n. 11.
+bon-spd-p2-c4-6	8	p621-5	gregory-the-great	moralia		cited	8	c. 47. n. 78.	8.47.78	title	Gregor. VIII. Moral. c. 47. n. 78.
+bon-spd-p2-c4-6	8	p621-6	bernard	epistolae		cited		42.	42	title	Bernard. … Epist. 42.
+bon-spd-p2-c4-6	8	p622-3	augustine	epistolae		cited		211. (alias 109.) n. 12.	211.109.12	title	August. … Epist. 211. (alias 109.) n. 12.
+bon-spd-p2-c4-6	8	p622-11	augustine	enarrationes-in-psalmos		cited		75. n. 2	75.2	title	August. Enarrat. in Ps. 75. n. 2
+bon-spd-prol-c1-2	8	p584-6	jerome	epistolae		cited		53. (alias 103.) n. 10. (cfr. supra pag. 399, nota 5.).	53.103.10.399.5	body-join+note-title	Hieronymi … Epist. 53. (alias 103.) n. 10. (cfr. supra pag. 399, nota 5.). Textus originalis hinc inde plura interserit.
+bon-spd-prol-c1-2	8	p584-7	augustine	in-ioannis-evangelium		cited		tr. 12. n. 13	12.13	title	August. in Ioan. Evang. tr. 12. n. 13
+bon-spd-prol-c1-2	8	p585-1	bernard	sermones		cited		4.	4	title	Bernard. Serm. 4.
+bon-spd-prol-c1-2	8	p585-1	bernard	sermones		cited		2.	2	title	Bernard. … Serm. 2.
+bon-spd-prol-c1-2	8	p585-1	bernard	sermones		cited		27.	27	title	Bernard. … Serm. 27.
+bon-spd-prol-c1-2	8	p585-2	isidore	sententiae		cited	2	c. 10. n. 7.	2.10.7	title	Isidor. II. Sent. c. 10. n. 7.
 bon-trib	8	p333-10	justinian	digesta		cited	41	tit. 1.	41.1	unique-title	Libr. XLI. Digest. tit. 1. leg. Adeo quidem (7.) § Praeterea dicitur: Omne, quod inaedificatur [id est in ipsa
 bon-trib	8	p334-3	augustine	in-ioannis-evangelium		cited		tr. 28. n. 9	28.9	title	August. in Ioan. Evang. tr. 28. n. 9
 bon-trib	8	p334-3	gregory-the-great	moralia		cited	15	c. 57. n. 68.	15.57.68	title	Gregor. XV. Moral. c. 57. n. 68.

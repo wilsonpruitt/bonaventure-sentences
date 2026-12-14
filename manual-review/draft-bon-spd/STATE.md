@@ -1,3 +1,5 @@
+# STATE bon-spd (App. I): **CLOSED 2026-12-14** -- work-close gate docket 789-814 applied (814 push HELD), suite green; see `manual-review/vol8-appendix-i-workclose-gate.md` and the foot of `vol8-pilot-setup.md`.
+
 # STATE bon-spd chunk 1 `prol-c1-2` — **BUILT AND REGISTERED (2026-12-13)**: `vol8/bon-spd-prol-c1-2.md`, 29 notes (583: 11, 584: 14, 585 nn.1-4), WORKS book 46 `speculum-disciplinae`, KNOWN_TOTALS_VOL8 583:11 584:14 585:14 (shared), ledger `-`, works.tsv row (generated from WORKS title), WORK_FACTS. Suite green. **NEXT = `bon-spd-c3-4`** (from the `Capitulum III.` heading on p. 585 left column; Cap. III is ONE paragraph, then `Capitulum IV.`), which owns **p. 585 nn.5-14** (n.8 runs over the gutter into the right block; ledger it `p.585 n.8:gutter`); the SESSION 4 block at the foot has the anchors.
 
 # STATE bon-spd (App. I, Speculum disciplinae, pp. 583-622), chunk 1 `prol-c1-2` (2026-12-13) — SESSION STOPPED AT BUDGET, NOT BUILT

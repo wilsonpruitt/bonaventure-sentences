@@ -253,9 +253,9 @@ is access easy or free to you; for it is more honourable that you should go to h
 
      **En.** Vat. *vel sacri ordinis*. Cod. A and ed. 2 continue: *vel alias pro vitae* etc.
 
-[^p589-7]: **La.** Epist. II. [sic] c. 2, 17: *Omnes honorate.* — Pro *sententiat* (ita C D E et ed. 2) alias *sentiebat*. Inferius post *sociis* C D E et ed. 2 omittunt *honorem*.
+[^p589-7]: **La.** Epist. II. c. 2, 17: *Omnes honorate.* — Pro *sententiat* (ita C D E et ed. 2) alias *sentiebat*. Inferius post *sociis* C D E et ed. 2 omittunt *honorem*.
 
-     **En.** Epist. II [sic; the text is 1 Pet. 2, 17] c. 2, 17: *Honour all men.* — For *sententiat* (so C D E and ed. 2) others have *sentiebat*. Below, after *sociis* C D E and ed. 2 omit *honorem*.
+     **En.** Epist. II c. 2, 17: *Honour all men.* — For *sententiat* (so C D E and ed. 2) others have *sentiebat*. Below, after *sociis* C D E and ed. 2 omit *honorem*.
 
 [^p589-8]: **La.** Cant. 6, 3. — Subinde allegatur Eccli. 10, 24. — Inferius pro *etiam maioris* A et ed. 2 *esse amplioris*.
 
@@ -404,3 +404,5 @@ is access easy or free to you; for it is more honourable that you should go to h
 **Outbound links (ruling 715).** The notes cite Gal. 6, 3, Augustine, *Confessions* III, c. 9, n. 17, Ovid, *Tristia* II, v. 301 (p. 587); Du Cange, *Glossarium* (*Forma*, *Superstitiosus*), Luke 14, 10, Wis. 4, 9, Prosper / Julianus Pomerius, *De vita contemplativa* III, c. 8, n. 1, Job 22, 29, Matt. 6, 22 ff., Hugh of St Victor, *De institutione novitiorum* c. 13 ff., Guigo the Carthusian (among the works of Bernard), *Epist. ad Fratres de Monte Dei* I, c. 12, n. 35, Ecclus. 32, 13 and 11, 8 (p. 588); *De vita contemplativa* III, c. 19, n. 2, Bernard, *De gradibus humilitatis* c. 16, n. 44, Ecclus. 1, 28, Rom. 13, 7 and 12, 10, 1 Pet. 2, 17, Cant. 6, 3, Ecclus. 10, 24, Benedict, *Regula* c. 6, Matt. 9, 9, Mark 2, 14, Luke 5, 27, Jerome, *Comm. in Matth.* I, Prov. 18, 17 (p. 589); Benedict, *Regula* c. 63, 1 Cor. 14, 40, 2 Chr. 30, 16, *De vita contemplativa* III, c. 8, n. 2, Ecclus. 3, 20, Luke 22, 26, 1 Pet. 5, 5 (p. 590); Bernard, *De consideratione* II, c. 6, n. 13, Ps. 60, 4, Chrysostom, *Hom. in Hebr.* 15, n. 4, Hugh of St Victor, *De institutione novitiorum* c. 4 (p. 591). The cross-references `supra n. 1` (p. 591 n. 2), `Prolog. n. 5` and `infra c. 19` / `c. 20` / `c. 10` / `Cap. 15-17` are internal to the work.
 
 **Verification (for the gate).** Pass 1 and pass 2 as above; the 670 net at 5-12x over the five leaves; footers at true 4x once (`tools/gate-footer-bands.py` rows to be added for 588-591 at the gate; the bands used were measured on the plate, p. 587 L x98-945 / R x995-1852, p. 591 L x98-945 / R x995-1860), the digits at 7-8x; the gate re-reads them all. Open items for the gate: the lower-confidence as-printed calls `praeseus` and `cansa` and the kept-sound `personarum` and `constituti` on p. 590; the p. 589 marginal `Continuator.`; the clipped marginalia of pp. 588-589; the p. 589 n. 2 digits `n. 44` (plate-settled; Bernard not on disk); the italic *Item, temporis* marginal of p. 591 (right margin, clean). `[?]`: none.
+
+**Work-close gate (2026-12-14) applied:** p. 589 n. 7: `[sic]` removed from both La. and En. (the plate prints no `[sic]`; docket 794).

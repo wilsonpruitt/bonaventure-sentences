@@ -419,3 +419,5 @@ ENGLISH NOTES p614: ¶2 close joins p613 (`solvere non permittit.` / `Et qui ser
 **Italics.** The italic spans of the Latin are those of the plate; the English italicises the rendering of each.
 
 **Verification (for the gate).** Pass 1 and pass 2 on every page; the worn-form sweep as a FULL every-line 4x tile pass over every body line of the chunk (ruling 787), doubtful sites at 7-9x; footers at true 4x, digits at 8x. p. 614: the top strip of p. 615 and the right-margin fragments are not read.
+
+**Work-close gate (2026-12-14) applied:** p. 611 `frnctum` (n/u flat class, `fructum` kept): borderline, kept sound (gate; docket 804). p. 613 ¶4 `frequentissime` (worn e, o-like): borderline, kept sound (gate; docket 805c).
