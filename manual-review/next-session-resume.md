@@ -1,3 +1,6 @@
+## TOP (2026-12-13, bon-spd c7-10 session)
+`bon-spd-c7-10` IN PROGRESS: p. 591 lower (sub-head n.7, Cap. VII, Cap. VIII start) and p. 592 (Cap. IX, Cap. X to mid-¶3) are DONE at the six steps (La.+En. in `manual-review/draft-bon-spd/{latin,english}-p591b.md`, `-p592.md`); p. 593 to the `Capitulum XI.` heading NOT started; then assemble/register/suite. Exact state: end of `manual-review/draft-bon-spd/STATE.md` (SESSION 14).
+
 **bon-spd c5-6 (2026-12-13, session 12):** p590 CLOSED (8ffcf20a, Corrigendum applied) and p591 DRAFTED to `agetur.` (commit after 8ffcf20a; files `draft-bon-spd/*-p591.*`). c5-6 body ends at `agetur.`; sub-head + n.7 + Cap. VII go to c7-8. NEXT: c5-6 ASSEMBLY + registration (see STATE.md SESSION 12).
 
 **bon-spd c5-6 (2026-12-13, session 11):** p589 CLOSED (4d8e9981). p590: pass 1 + pass 2 done (`draft-bon-spd/pass1-p590.txt`, `pass2-p590-deltas.txt`); OWED 6x net, footers incl. n.12 CORRIGENDUM (`Ita ed. 2`), marginalia, latin/english-p590, then p591. See STATE.md SESSION 11.

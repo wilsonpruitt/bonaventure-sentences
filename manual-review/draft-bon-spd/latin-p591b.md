@@ -18,6 +18,8 @@
 <!-- marginalia p591: L margin (clipped at the plate edge): ¶1 lines 5-7 `[...]io et / [d]ivisio / [...]bra.` (a glyph in the middle, probably a paragraph mark); ¶2 line 1 `[...]1 sit.`; ¶2 lines 2-3 `[...] modis / [...] compa-`; `[...]litas.` beside ¶1 (quote) line ~14; R margin (clean): `De costo- / dia ipsius.` (as printed, o for u) beside the R col line 13-14; `Divisiones / plures.` beside Cap. VIII ¶1 line 1. All clipped L forms stay bracketed. -->
 <!-- net p591 lower (tesseract-guided wide net over both columns at 2x/3x with plate decision at 6.5-8x on each candidate, plus the sites seen worn in the 2x reads): AS PRINTED (clear): gcnerali (italic, c), pervcniatur (italic, 2nd e = c), ct (utilis ct), neccssaria (italic, 4th letter c), cxerceri (italic, 1st letter c), intcrmitti (2nd, italic; the first is sound), Dc (twice, italic titles), Fratrcs (italic, title and ¶1 line 1; line 2 sound), respcctu (italic title), amotioncm (italic, last word of the page, e = c), occnlto (u = n), valemns (u = n), iuter (n = u; ¶ line 2). Borderline, kept sound (epsilon-c or bar-o, bar faint): conservanda (bar-o), exteriori, discernendum (2nd e), `et` of R2 line 1 (ot magis; bar-o), bona et, studet, agendo, cautiores, simulare, conantes, Hinc, nunc, notitiam, quae, examinet, orc/ore (not zoomed). -->
 
+<!-- FOOTER CORRECTION p591 n.11: hand-off read `c. 4.`; at 8x the digit is a stem with a faint left tick and NO crossbar, the same glyph as the worn `ed. 1` of p592 nn. 2, 3, 4, 6 (fixed there by sequence) -> `c. 1.`; carried as `c. 1.` (settled by glyph, not a [?]). Compare p591 n.4 `c. 4.` (not re-read here). -->
+
 ## NOTES
 
 [^p591-7]: **La.** Codd. et Vat. cum ed. 1 hanc rubricam omittunt, ed. 2 substituit: *Pars secunda huius operis;* cfr. Prolog. n. 5.
@@ -36,9 +38,9 @@
 
      **En.** Gregory, *Pastoral Rule,* part III, c. 23. — Prov. 6, 12 ff. follows, which Gregory, loc. cit., places before the sentence alleged.
 
-[^p591-11]: **La.** Hugo, de Institut. novit. c. 4.
+[^p591-11]: **La.** Hugo, de Institut. novit. c. 1.
 
-     **En.** Hugh, *On the Instruction of Novices,* c. 4.
+     **En.** Hugh, *On the Instruction of Novices,* c. 1.
 
 [^p591-12]: **La.** Hug., loc. cit., c. 9. Ibid. c. 3. habetur seq. sententia.
 
