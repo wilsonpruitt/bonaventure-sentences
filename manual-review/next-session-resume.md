@@ -1,8 +1,8 @@
 **Update 2026-12-13 (later):** Cap. III DONE and assembled: `vol8/bon-scon-c3-a.md` (¶1-30, pp. 635-639, 46 notes) and `bon-scon-c3-b.md` (¶31-56, pp. 639-642, 41 notes), registered, suite green. p. 643 has NO Cap. III text (the Epilogus heading opens the body). **NEXT = the Epilogus** (`bon-scon-epil`, chunk 7 of 7): p. 643 from the heading (nn.1-2 are its notes: `Apostolum¹` Epist. I ad Tim. 6, 10; `contumelia²` ed. 1 contumelia pro contumacia; gate row 643 re-measured) through p. 645 to the end. State: `manual-review/draft-bon-scon/STATE.md`.
 
-# Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. II Speculum conscientiae, Cap. III chunk (`bon-scon-c3`)
+# Next-session resume (TOP BLOCK, 2026-12-13): Vol VIII App. II Speculum conscientiae BUILT
 
-DONE (six steps each) in `manual-review/draft-bon-scon/`: p635 Cap. III part, p636-p641 (p641: nn.1-11, 34 worn forms). NEXT: p642 (continues mid-¶50 `haec ignorantia est`), then p643 to the Epilogus heading. Gate rows exist for 636-641 in `tools/gate-footer-bands.py`; add 642/643 (measure edges). Cut c3-a/c3-b at ¶31 (p639). State: `manual-review/draft-bon-scon/STATE.md`. Format model `vol8/bon-scon-c2.md`; rulings 709-776. Lesson: crop left column from the measured text edge; use half-column 3.4x strips for pass 2 and TSV-located 5x word tiles for worn-form settlement.
+**App. II is built:** `vol8/bon-scon-epilogus.md` (Epilogus Praedictorum, pp. 643-645, division 4, 4 notes = 2/1/1, Explicit `EXPLICIT SPECULUM CONSCIENTIAE.` transcribed as printed, nothing follows on p. 645 but the editors' footer and a printer's rule) is registered (build-content division 4 title read in place on p. 643, KNOWN_TOTALS_VOL8 643:2 644:1 645:1, ledger `-`, gate rows 644/645), suite green (apparatus 139 chunks / 6392 entries, census, validate-chunk, live-flags only the 2 pre-existing bon-exreg flags, polish-style clean, build-content, tsc). The draft dir `manual-review/draft-bon-scon/` is removed (page records live in each chunk's Notes). **NEXT = the App. II work-close gate over its 7 chunks (pp. 623-645):** `bon-scon-prooem`, `-c1-a`, `-c1-b`, `-c2`, `-c3-a`, `-c3-b`, `-epilogus`.
 
 ---
 

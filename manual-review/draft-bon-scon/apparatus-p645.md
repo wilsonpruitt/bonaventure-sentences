@@ -1,1 +1,0 @@
-[^p645-1]: La.: Hic Epilogus non perfecte exhibet omnia membra divisionum in opusculo contentarum; visum est superfluum hunc defectum supplere. — En.: This Epilogue does not set out perfectly all the members of the divisions contained in the opusculum; it has seemed superfluous to supply this defect.

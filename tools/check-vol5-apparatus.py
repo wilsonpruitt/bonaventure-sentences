@@ -7830,7 +7830,9 @@ KNOWN_TOTALS_VOL8 = {
     640: 12, # bon-scon-c3-b (Cap. III paras 35 cont.-41 begun; L nn.1-6 / R nn.7-12); no runover. Plate-counted at the build (2026-12-13).
     641: 11, # bon-scon-c3-b (Cap. III paras 42-50 begun; L nn.1-6 / R nn.7-11); no runover. Plate-counted at the build (2026-12-13).
     642: 10, # bon-scon-c3-b (Cap. III paras 50 cont.-56, the end of Cap. III; L nn.1-4 / R nn.5-10); no runover. Plate-counted at the build (2026-12-13).
-    643: 2, # bon-scon Epilogus (NOT Cap. III): the leaf opens with the Epilogus heading, so n.1 *Apostolum* and n.2 *contumelia* are both the Epilogus chunk's by body anchor. Plate-counted 2026-12-13 (hand-off).
+    643: 2, # bon-scon-epilogus (NOT Cap. III): the leaf opens with the Epilogus heading, so n.1 *Apostolum* and n.2 *contumelia* are both the Epilogus chunk's by body anchor. Plate-counted 2026-12-13 (hand-off).
+    644: 1, # bon-scon-epilogus (Epilogus, second leaf): n.1 *ementis*, one-line footer; no runover. Plate-counted at the build (2026-12-13).
+    645: 1, # bon-scon-epilogus (Epilogus, last leaf, to the Explicit): n.1 on `recurrat`, the editors' footer; no runover. Plate-counted at the build (2026-12-13).
     646: 10, # bon-sgv-prol-c1-8 (App. Opusc. III opens; Prologus heading anchor n.1, Cap. I). Plate-counted at the build (2026-12-13).
     647: 17, # bon-sgv-prol-c1-8 (Cap. I end, Cap. II-IV begun). Plate-counted at the build (2026-12-13).
     648: 14, # bon-sgv-prol-c1-8 (Cap. IV end-VIII). Plate-counted at the build (2026-12-13).

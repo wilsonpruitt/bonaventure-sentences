@@ -1,2 +1,0 @@
-[^p635-1]: La.: Epist. 153. (alias 54.) ad Maced. c. 8. n. 20. — Supra post *furto* in Vat. deest *usura.* — En.: Letter 153 (alias 54) to Macedonius, c. 8, n. 20. — Above, after *furto* the Vatican edition lacks *usura*.
-[^p635-2]: La.: Vat. inepte *radicem* pro *rationem.* — De hoc dictum est supra n. 1. — En.: The Vatican edition ineptly has *radicem* for *rationem*. — Of this it has been said above, n. 1.
