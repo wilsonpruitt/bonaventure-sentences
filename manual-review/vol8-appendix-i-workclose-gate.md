@@ -132,3 +132,13 @@ None of the owed items could be settled by a plate already extracted at the poin
 | p. 622 n. 9 `45,12`, n. 13 `70,16`, italic `relinentes` | 622 | OPEN |
 | English verb-sense check incl. *subticeat* (c5-6) | all chunks | OPEN (English read, a later session) |
 | 4x viewer-cap located cause | all | Part 1 DONE |
+
+### p. 594 (chunk c11-14): DONE (session 3), 0 findings
+
+True 4x, every body line, both columns (marginalia and footers excluded): geometry of `raw/vision/vol8/p-594.png`: body y 311-2075 both columns; L x 290/510/730, R x 1210/1430/1650, 390 px tiles, 5 rows x 3 (cuts in whitespace at y 305 / 697 / 1089 / 1479 / 1870 / 2080 L, 1088 / 1480 / 1869 R). 18 sites at 8x (195 x 42 crops, five montages).
+
+8x decisions (all sound, none restorable): `idee` (L ¶4 `Et ideo brevis`; last glyph a closed oval with a central bar: bar-o -> sound), `insinuavit` (flat-footed n, sound), `opportuuius` (`opportunius`; second glyph after t doubtful n/u -> sound), `fuerint` / `desierint` (flat-footed n -> sound), `interdum` (`interdnm` at 4x; glyph before m doubtful -> sound), `et ibi` (e open-eyed, sound), `hymnorum` (first glyph b-shaped at 8x and 16x, but the right leg joins the foot as in the `h` of `homo`; doubtful -> sound; weakest call of the page), `munitio`, `canonicas`, `nonnunquam`, `divinis`, `ingeniis`, `Fastidientis` (epsilon-c -> sound), `consolationis` (o of -tionis a closed oval with a bar: bar-o -> sound), `exer-` (initial theta-shaped e, sound), `primo` (R Cap. XIII ¶1 line 2: printed `priuio`, the m a bowl plus an extra stem, doubtful -> sound; second-weakest call).
+
+Confirmed AS PRINTED, as already in the chunk (no change): `Dco`, `oratie`, `nen innoxie`, `otiique`, `crit`, `cst` (italic `ubi cst`), `dicctur`, `exstiterint`, `diseiplina` (title, italic), `Leetionibus`, `Fratrum` forms with worn m. **Print damage, no change:** R ¶ Cap. XIII 1, line 10, `quam quod mores`: the q-u of the second word is broken to a speck plus a hook (`.Jod`); `quod` stands by sense (and the parallel `quod sensum acuat` two lines above is clear). A cedilla-like speck under the c of `vacandum` (Cap. XIII ¶2) is dirt, not a letter. **Findings (page / line / current / proposed): NONE.** No owed item falls on p. 594 (n. 10 is on 595).
+
+**Stop point after p. 594: next is p. 595 R column (595b, with the n. 10 italic word at 8x), then 596, 598, 600b, 601 ...**
