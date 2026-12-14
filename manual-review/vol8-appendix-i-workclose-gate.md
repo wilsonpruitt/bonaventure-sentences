@@ -1,12 +1,12 @@
 # Vol VIII Appendix I, *Speculum disciplinae* (`bon-spd-*`, 12 chunks, pp. 583-622, 562 notes): WORK-CLOSE GATE, begun 2026-12-14
 
-**STATUS: GATE SESSION 1 (Sonnet, no forks, nothing pushed).** The gate FINDS and RECORDS; no chunk file is edited here. The coordinator applies the findings under 732/754/787. Sections are appended as they are settled.
+**STATUS: GATE SESSION 1 DONE (Sonnet, no forks, nothing pushed): Part 1 audit complete, re-sweep begun (p. 591 lower clean, p. 592 half a column).** The gate FINDS and RECORDS; no chunk file is edited here. The coordinator applies the findings under 732/754/787. Sections are appended as they are settled.
 
 ## STATE (read first, updated at the end of each session)
 
 - Part 1 (tile-width audit): DONE session 1.
-- Part 2 (true-4x re-sweep): see the RESUME POINT at the foot of Part 2.
-- Part 3 (owed items): see Part 3.
+- Part 2 (true-4x re-sweep): IN PROGRESS. p. 591 lower DONE (0 findings); p. 592 L column rows 0-1 DONE. **RESUME POINT at the foot of Part 2.**
+- Part 3 (owed items): none of the listed owed items lies on pp. 591-592; see Part 3 for the page each one falls on.
 - MAGNIFICATION RULE: the viewer downsamples images wider than 1568 px, so true 4x = source tile <= 390 px wide; true 8x = <= 195 px. Every tile width below is recorded.
 
 ## Part 1, TILE-WIDTH AUDIT (the located cause)
@@ -83,7 +83,37 @@ Tiles: sub-head 2 crops (390 px); L column 12 tiles (x 80-470 / 320-710 / 540-93
 
 8x site decisions (crops 195 x 42): L `intrinsecus` (¶1, first n blotted, open-topped: doubtful -> sound), `exteriori` (first glyph epsilon-c -> sound), `fluere` (final e has its bar -> sound), `honeste` (first e epsilon-c; final e clear -> sound), `oportet` (second e a thin c, faint bar -> sound), `pertinet` (bar visible -> sound); R `et` in `cumspectus et providus` (faint bar -> sound), `examinet` (bar present -> sound), `eorum` (bar present -> sound), `agendo` (e epsilon-c -> sound), `ot magis` (bar-o -> sound), `consorvanda` (5th glyph a full oval with no visible bar, the same shape as the o of `con-`: bar-o by the standing rule -> sound; flagged as the weakest of the sound calls on this leaf), `etiam` (epsilon-c -> sound), `deserere` (sound), `positionem` / `amotionem` / italic `mali` (final m / initial m worn but three-minim -> sound), `conantes` (5th glyph n with a notch -> sound).
 
-Confirmed AS PRINTED, as already in the chunk (no change): `Dc` (x2, titles), `gcnerali`, `pervcniatur`, `ct` (`utilis ct neccssaria`), `neccssaria`, italic `orc`, `cxterci`..., `intcrmitti` (2nd), `cxerceri`, `occnlto`, `valemns`, `iuter`, `Fratrcs` (title and ¶ line 1), `respcctu`, `amotioncm` (last word of the page).
+Confirmed AS PRINTED, as already in the chunk (no change): `Dc` (x2, titles), `gcnerali`, `pervcniatur`, `ct` (`utilis ct neccssaria`), `neccssaria`, italic `orc`, `intcrmitti` (2nd), `cxerceri`, `occnlto`, `valemns`, `iuter`, `Fratrcs` (title and ¶ line 1), `respcctu`, `amotioncm` (last word of the page).
 
-**Findings (page / line / current / proposed): NONE new.** The three conditions the sweep was meant to test (2.5x tiles had missed sites) did not produce a miss on this portion: p. 591 lower was OWED nothing by the true-4x pass.
+**Findings (page / line / current / proposed): NONE new.** The earlier 2.5x tile sweep of this portion missed nothing that a true 4x read could settle; every non-word the earlier passes restored AS PRINTED was re-seen and stands.
 
+### p. 592 (chunk c7-10): PARTIAL, left column y 300-1076 done, 0 findings so far
+
+Geometry (300 dpi plate `raw/vision/vol8/p-592.png`, 2130 x 3317): L column x 280-1150, R column x 1190-2060, body y ~300-2490 (about 48 lines a column). Tiles 390 px wide, three across with stride 240 (L: x 280 / 520 / 760; R: x 1190 / 1430 / 1670), rows cut in whitespace (L rows: y 300-692, 692-1076, 1076-1463, 1463-1852, 1852-2239, 2239-2490).
+
+Done at true 4x: L rows 0 and 1 (6 tiles: the opening three lines, Cap. IX heading and title, ¶ 1 and the first lines of ¶ 2 down to `quem superior vel instructor`). Every line read; the print is sharp on this leaf; `coufessionem` (¶ 2, chunk as printed) not yet reached. **Findings: none.** Sound at 4x without needing 8x: `Hugonem`, `bonitatem`, `honestatem`, `discipline`, `quotidianis`, `offensis`, `confessio`, `quibus`, `superiori`, `instructori`.
+
+### RESUME POINT (end of session 1)
+
+**Session 2 resumes at p. 592, left column, row 2 (source y 1076-1463, x 280/520/760, 390 px tiles), then rows 3-5, then the whole right column (x 1190/1430/1670, y 300-2490), footers at true 4x (footer crops <= 390 px) and the 592 marginalia.** Then, in order: p. 593 (whole page, to the Cap. XI heading and Cap. XI-XII: both the chunk c7-10 part and c11-14 part), 594, 595 right column (595b), 596, 598, 600b, 601, 606, 607, 608, 611b, 612, 615 R lower, 616, 617 (Tier A); then Tier B: 597, 599, 600, 607b, 609, 610, 611 L, 614, 618, 619 upper; then Tier C (585b, 586, 587, 587b: one column each as a spot-check).
+
+Budget note for session 2: a full page is 36 tiles at ~3.3k tokens (about 0.12-0.15M with the 8x sites); p. 591 lower (a three-quarter page, 24 tiles + 7 montages) cost about 0.2M all in because the first pass had to build the tooling. Tooling is in the scratchpad (not kept); to rebuild: crop 390 px wide tiles, enlarge 4x with Lanczos, 3 across per column, row cuts at inter-line whitespace (<= 392 px tall); 8x site crops 195 x 42 px stacked four to a montage (1560 x 1376).
+
+## Part 3, OWED ITEMS (Item 3): status after session 1
+
+None of the owed items could be settled by a plate already extracted at the point the sweep reached (the sweep has only passed pp. 591-592). Where each falls, so the re-sweep settles it as it passes (plates are all present in `raw/vision/vol8/`, p-583 ... p-623):
+
+| Owed item | Page | Status |
+|---|---|---|
+| p. 595 n. 10 italic word (`candit` hand-off; chunk brackets `ca[...]t` per 125) | 595 (R col, footer) | OPEN; settle at 8x when the sweep passes 595 |
+| p. 597 n. 10 italic `va[..]a` / `vaga` (settled in STATE session 20 at 10x) | 597 | record check only |
+| p. 601 transposed n. 6 / n. 8 markers | 601 | OPEN |
+| p. 602 n. 16 marker printed `18` | 602 | OPEN |
+| p. 607/608 bracketed English seam | 607-608 | OPEN (English) |
+| p. 611 n. 9 `Considerat.` | 611 | OPEN |
+| p. 616 n. 13 Corrigendum application | 616 | OPEN |
+| `officiuis` (p. 618), `offendis` (p. 619), `cum A` (p. 619 n. 2) | 618-619 | OPEN |
+| `agendao` (p. 621) | 621 | OPEN |
+| p. 622 n. 9 `45,12`, n. 13 `70,16`, italic `relinentes` | 622 | OPEN |
+| English verb-sense check incl. *subticeat* (c5-6) | all chunks | OPEN (English read, a later session) |
+| 4x viewer-cap located cause | all | Part 1 DONE |
