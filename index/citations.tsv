@@ -54616,6 +54616,22 @@ bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	apparatus-explicit	Ps. 120,
 bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	apparatus-explicit	Ioan. 6, 5	Ioan 6:5	A	verse			
 bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	apparatus-explicit	Gen. 34, 1	Gen 34:1	A	verse			
 bon-spd-c22-24	8	apparatus:p606-14	p606-14	scripture	anaphor->apparatus-explicit	ibid. 3, 6	Gen 3:6	A	verse	yes	Gen. 34, 1	
+bon-spd-c25-29	8	apparatus:p607-8	p607-8	scripture	apparatus-explicit	Matth. 11, 8	Matth 11:8	A	verse			
+bon-spd-c25-29	8	apparatus:p607-9	p607-9	scripture	apparatus-explicit	Luc. 16, 19	Luc 16:19	A	verse			
+bon-spd-c25-29	8	apparatus:p607-10	p607-10	scripture	apparatus-explicit	Luc. 2, 34	Luc 2:34	A	verse			
+bon-spd-c25-29	8	apparatus:p609-1	p609-1	crossref	page	supra pag. 608, nota 3	bon-spd-c25-29		chunk			fn-p608-3
+bon-spd-c25-29	8	apparatus:p609-6	p609-6	scripture	apparatus-explicit	Eccli. 9, 7	Eccli 9:7	A	verse			
+bon-spd-c25-29	8	apparatus:p609-6	p609-6	scripture	apparatus-explicit	Ps. 118, 37	Ps 118:37	A	verse			
+bon-spd-c25-29	8	apparatus:p609-7	p609-7	crossref	page	supra pag. 608, nota 9	bon-spd-c25-29		chunk			fn-p608-9
+bon-spd-c25-29	8	apparatus:p609-8	p609-8	scripture	apparatus-explicit	Eccli. 21, 26	Eccli 21:26	A	verse			
+bon-spd-c25-29	8	apparatus:p609-12	p609-12	scripture	apparatus-explicit	Marc. 6, 7	Marc 6:7	A	verse			
+bon-spd-c25-29	8	apparatus:p609-12	p609-12	scripture	apparatus-explicit	Luc. 10, 1	Luc 10:1	A	verse			
+bon-spd-c25-29	8	apparatus:p609-13	p609-13	crossref	page	supra pag. 583, nota 9	bon-spd-prol-c1-2		chunk			fn-p583-9
+bon-spd-c25-29	8	apparatus:p610-2	p610-2	scripture	apparatus-explicit	Marc. 16, 15	Marc 16:15	A	verse			
+bon-spd-c25-29	8	apparatus:p610-2	p610-2	scripture	apparatus-explicit	Act. 8, 38	Act 8:38	A	verse			
+bon-spd-c25-29	8	apparatus:p610-3	p610-3	scripture	apparatus-explicit	Luc. 24, 13	Luc 24:13	A	verse			
+bon-spd-c25-29	8	apparatus:p610-9	p610-9	scripture	apparatus-explicit	Psalm. 5, 8	Ps 5:8	A	verse			
+bon-spd-c25-29	8	apparatus:p611-1	p611-1	scripture	apparatus-explicit	Act. 4, 32	Act 4:32	A	verse			
 bon-spd-c3-4	8	apparatus:p585-9	p585-9	scripture	apparatus-explicit	I. Reg. 15, 22	1Reg 15:22	A	verse			
 bon-spd-c3-4	8	apparatus:p585-9	p585-9	crossref	page	supra pag. 394, nota 7	bon-exreg-c1		chunk			fn-p394-7
 bon-spd-c3-4	8	apparatus:p585-10	p585-10	crossref	page	supra pag. 488, nota 12	bon-regnov-c13-16		chunk			fn-p488-12

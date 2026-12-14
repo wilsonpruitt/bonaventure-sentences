@@ -2625,6 +2625,14 @@ const WORKS = {
       22: "Cap. XXII: De disciplina in opere manuali",
       23: "Cap. XXIII: De disciplina in incessu",
       24: "Cap. XXIV: De disciplina in gestu membrorum",
+      // Chunk 9 `bon-spd-c25-29` is filed under 25. Read in place: p. 607 (left column, `Capitulum XXV.`; anchor n. 6), p. 608
+      // (right column, `Capitulum XXVI.`; n. 11), p. 609 (left column, `Capitulum XXVII.`; n. 4), p. 609 (right column,
+      // `Capitulum XXVIII.`; n. 9) and p. 610 (right column, `Capitulum XXIX.`; n. 8); all five titles print sound.
+      25: "Cap. XXV: De disciplina circa habitum",
+      26: "Cap. XXVI: De disciplina in officinis",
+      27: "Cap. XXVII: De disciplina inter extraneos, et primo de disciplina in villa",
+      28: "Cap. XXVIII: De disciplina in itinere",
+      29: "Cap. XXIX: De disciplina in ecclesiis",
     },
   },
   // TOME VIII APPENDIX, Opusculum II, pp. 623-645 (chunk 1 = Prooemium, `bon-scon-prooem`, book 47),
