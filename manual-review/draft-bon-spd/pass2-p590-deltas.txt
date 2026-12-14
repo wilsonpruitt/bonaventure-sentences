@@ -1,0 +1,8 @@
+p590 pass 2 (independent visual, 2.4x, different strip bounds: L/R x 45% split, bands from y=570-10+555k). Read all 4 bands of both halves, both columns, plus the top band y285-575.
+Result vs pass 1 (checked by eye, NOT difflib):
+- R1 italic heading word reads `Obscquio` on the plate (c for e; AS PRINTED candidate, to confirm in net).
+- R col `quoties necessarium` (pass 1 draft had `quotiens`; corrected: plate = quoties).
+- Worn forms seen, still to be settled at 5.2x net: `uon est reverentia` (R, ~line 20, n/u), `nou exhibet` (R4), `locum`/`eundo` (L ~L45-46, blotted u/n), `praeseus` (R, `cenda praeseus non fuerit`; n/u), italic `reverentia` (c/e), `praecordina-` (italic, c/e), `honorem vol obse-` (printed `vol`).
+- Left margin ticks near L42-43 present; right col has black vertical edge artifact at plate x~1156 (not text).
+- Footnote anchors: L 1-7 (landus 1, haec 2, sancita 3, semper 4, Apostolus 5, Omittendo 6, stantibus 7); R 8-15 (exhibet 8, choro 9, altari 10, gradatioribus 11, quae 12, Prosper 13, Namque 14, Sapientis 15). 15 notes.
+STILL OWED for p590: 6x net, footers (true 4x, digits 8x, n.12 CORRIGENDUM), marginalia, latin-p590.md / english-p590.md.

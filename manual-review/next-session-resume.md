@@ -1,3 +1,5 @@
+**bon-spd c5-6 (2026-12-13, session 11):** p589 CLOSED (4d8e9981). p590: pass 1 + pass 2 done (`draft-bon-spd/pass1-p590.txt`, `pass2-p590-deltas.txt`); OWED 6x net, footers incl. n.12 CORRIGENDUM (`Ita ed. 2`), marginalia, latin/english-p590, then p591. See STATE.md SESSION 11.
+
 # Next-session resume (TOP BLOCK, 2026-12-13, session 10): Vol VIII App. I Speculum disciplinae c5-6 IN PROGRESS
 
 Done: p587 Cap. V portion; p588 CLOSED (net all tiles at 5.4x, footer digits 8x); p589 DRAFTED (pass1+pass2, footers 4x, apparatus, English, marginalia; commit 45c078ae). Owed on p589: net beyond L00-L02 at >=4.5x, 8x digits (n.2 `n. 44`, n.7 `Epist. II`?), marginalia re-read. NOT started: p590 (starts mid-Cap. VI ¶4 at `ad quem`; n.12 printed CORRIGENDUM, check Vol VIII Corrigenda list in `raw/doctorisseraphic08bona_djvu.txt` and `grep Corrigend vol8/*.md` first), p591 to the `Capitulum VII.` heading; then assemble/register `bon-spd-c5-6` (ledger `p.588 n.9:gutter`). Read `manual-review/draft-bon-spd/STATE.md` SESSION 10.

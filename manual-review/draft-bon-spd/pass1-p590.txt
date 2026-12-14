@@ -1,0 +1,113 @@
+p590 pass 1 at 2.4x (half-column strips of 13 lines; even leaf: L col x280-1140, R x1160-2040)
+=== LEFT COLUMN ===
+[L1-13]
+est tibi facilis aut liber acces-
+sus; honestius enim ad eum
+cui reverentiam debes, tu accedis, quam ipsum accedere
+ad te facis. Nullus etiam Frater est puro nomine appel-
+landus ¹, sed proprio nomini apponendum est semper re-
+ligiosae praenominationis insigne; sed nec solo cognomine
+vel nomine patriae, puta Lombardus vel Gallicus, Frater
+est aliquis nuncupandus.
+5. Ad haec ², humilia et laboriosa officia recommendari
+coaequalibus et iunioribus maxime convenit. Quod autem
+suum quisque officium suo dumtaxat compari, ut acolythus
+acolytho, subdiaconus subdiacono, et sic de aliis, recom-
+mendet, in officio divino specialiter locum habet, ubi per-
+sonarum non quidem acceptio vitiosa, sed ordinata discre-
+[L14-26]
+tio iuxta cuiuslibet statum et ordinem est habenda, ne
+ordinum sancita ³ Patrum auctoritate distinctio confunda-
+tur. Propter hoc, etsi cantoris officium ad Fratres novitios
+nullo modo pertineat; si quando tamen ad hoc per supe-
+riorem cogantur, caute provideant, quod lectiones, respon-
+soria et antiphonas distribuant ordinate, ordinum gradibus
+observatis, primas antiphonas maioribus, videlicet prae-
+lato, vel hebdomadario, vel seniori alicui sacerdoti, vel
+quando mos habet, minoribus in Vesperis, Nocturno et
+Laudibus offerentes, deinde, post unum vel duos, si
+oportuerit, Fratres gradus eiusdem, ad alios ordinate se-
+cundum gradus ordinum processuri. Nec facile diversorum
+in ordinibus graduum Fratres combinent, aut minora of-
+[L27-39]
+ficia in maiori ordine constitutis imponant. Prius quoque
+ordinatos aliis praeferendos iura decernunt. Si *praeordina-
+tioni* rarius deferunt, *ordini* tamen semper ⁴; nunquam
+ordinum confusionem in choro religionem putent, cum id
+magis abusionem irreverentiaeque obnoxium esse constet.
+*Omnia*, inquit Apostolus ⁵, *honeste et ordinate fiant in
+vobis*; et in Paralipomenon de ministris Domini dicitur,
+quod *stabant secundum ordinem suum in ministerio*. Si
+quis sedilium chori dumtaxat ordinem sine alio personarum
+delectu in huiusmodi aestimat observandum, penset, si a
+carpentariis constructus lignorum ordo in sedilibus sit or-
+dini praeferendus ecclesiastico. In personis servandum in
+ecclesia Ecclesiae ordinem decrevit auctoritas, aequitas et
+[L40-49]  (left col ends at `cedit.`; footnote rule below)
+honestas.
+6. *Omittendo* ⁸ notam irreverentiae quis incurrit,
+quando senioribus et maxime praelatis *honorem* vol *obse-
+quium* debitum, aut in obsequio ipso *reverentiam* negligit
+exhibere. Aliqua de hoc potius expressione patebunt. *Ho-
+nori* quis detrahit, si eis humiliter non assurgit, vel eis
+stantibus ⁷, ipse sedet; si deficientibus in choro vel alibi
+sedibus, locum eis non offert; si eis in choro, in mensa,
+in sedendo, eundo et huiusmodi, si commode potest, non
+cedit.
+(anchors L: appellandus 1, haec 2, sancita 3, semper 4, Apostolus 5, Omittendo 6 (prints 8), stantibus 7; left margin ticks at ~L42-43 "a" "-")
+=== RIGHT COLUMN ===
+[R1-13]  (a black vertical rule/edge artifact at the far left of the R half, x~1156, not text)
+7. *Obsequio* detrahit, si *haec* eorum personis, quando
+palam egent, non exhibet; si eis in aliquo humili vel la-
+borioso officio in sui praesentia occupatis se ad id facien-
+dum vel coadiuvandum non exhibet ⁸; si quod ad se ex
+officio pertinet eis faciendum dimittit. Expedit itaque, ut
+iuniores Fratres, senioribus Fratribus humiliter deferentes,
+eos in his quae pure·sunt oneris, non honoris agendis,  (a speck/tilde between `pure` and `sunt`)
+sive ad officium divinum sive ad alia pertineant humili-
+tatis officia, studeant praevenire: ad providendum de lu-
+mine ac libris in choro, ad tenendam candelam ad librum,
+ad dicendum in choro ⁹ et extra Officium beatae Mariae
+Virginis quantum ad Invitatorium et Lectiones, cum plane
+dicuntur, Officium quoque mortuorum quantum ad primas
+[R14-26]
+Lectiones nec non et Horarum versiculos, ubi ad haec di-
+cenda praesens non fuerit aliquis specialiter assignatus,
+ad offerendum aquam pro manibus abluendis, ad levandum
+mensas, finitis gratiis, et ad ministrandum celebrantibus
+in altari ¹⁰; quoties necessarium fuerit, ex officio suo, sive
+in minoribus sive in sacris fuerint ordinibus constituti,
+solliciti sint et prompti, nec ista aut similia senioribus fa-
+cienda derelinquant. Erubescat diaconus vel subdiaconus
+vacans et obtendens officium, quod apte potest dimittere
+vel differre, sacerdote ad Missam vice diaconi vel diacono
+pro subdiacono ministrante. Nec magnum est, si hebdomadas
+casu continuet; graviora passim continuantur officia. Debe-
+tur cuilibet ordini gradus suus, nec de gradatioribus ¹¹ est
+[R27-39]
+agendum, nisi forte aliud congrua interdum causa deposcat.
+8. In obsequiis eorum maxime qui vice Christi no-
+strarum sunt animarum custodes, non est *reverentia*
+omittenda, quae ¹² per caputii abstractionem, dum eis mini-
+stramus aut loquimur, per humilem corporis inclinationem
+pro loco et tempore, vel alias per humilem obsequendi
+modum ostenditur. « Superbus autem, ut ait Prosper ¹³,
+non observat in obsequiis reverentiam ». Stolidis quibus-
+dam decretum est nulli deferre, discretionem personarum
+et graduum non curare, curantibus nunc adulationis, nunc
+acceptionis personarum crimen impingere. Namque ¹⁴ ad
+modum confusionis amici, ut superioribus de superbia ca-
+veant, sibi non cavent. Foedum enim irreverentiae vitium
+[R40-49]  (R col ends with the line `Omnes invicem humilitatem insinuate.`; footnote rule below; a black vertical edge artifact runs down the far left of the R col to y~1990)
+pro religione defendunt; humilitatem maioribus exhibendam
+Evangelii sanctio et professio nostra commendat, nusquam
+tamen, ut recolo, superbiam aliis seu temerariam paritatis
+usurpationem indulget. — Seniorum est utique, ut humi-
+liter sentiant, venerationem non appetant, humiles se aliis
+ac sociales exhibeant. Sapientis ¹⁵ est *consilium: Quanto
+magnus es, humilia te in omnibus*; Sapientiae vero *prae-
+ceptum: Qui maior est vestrum fiat sicut minor*; et Pe-
+trus, cum dixisset: *Adolescentes, subditi estote senioribus*,
+pro utrisque intulit: *Omnes invicem humilitatem insinuate*.
+(anchors R: exhibet 8, choro 9, altari 10, gradatioribus 11, quae 12, Prosper 13, Namque 14, Sapientis 15; so 15 notes, nn.1-7 L, 8-15 R)
+(pass-1 doubts for the net: `Obsequio`/`Obscquio` (R1), `praeordina-` (L28), italic `magnus es`/`humilia te`/`vestrum` e vs c, `vol` for vel (L42), `gradatioribus`)
