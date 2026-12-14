@@ -1,3 +1,5 @@
+**bon-spd c5-6 (2026-12-13, session 12):** p590 CLOSED (8ffcf20a, Corrigendum applied) and p591 DRAFTED to `agetur.` (commit after 8ffcf20a; files `draft-bon-spd/*-p591.*`). c5-6 body ends at `agetur.`; sub-head + n.7 + Cap. VII go to c7-8. NEXT: c5-6 ASSEMBLY + registration (see STATE.md SESSION 12).
+
 **bon-spd c5-6 (2026-12-13, session 11):** p589 CLOSED (4d8e9981). p590: pass 1 + pass 2 done (`draft-bon-spd/pass1-p590.txt`, `pass2-p590-deltas.txt`); OWED 6x net, footers incl. n.12 CORRIGENDUM (`Ita ed. 2`), marginalia, latin/english-p590, then p591. See STATE.md SESSION 11.
 
 # Next-session resume (TOP BLOCK, 2026-12-13, session 10): Vol VIII App. I Speculum disciplinae c5-6 IN PROGRESS
