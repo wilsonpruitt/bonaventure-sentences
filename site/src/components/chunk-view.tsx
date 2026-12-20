@@ -11,6 +11,7 @@ import { collectHeadings, headingIds, plainHeading } from "@/lib/headings";
 import progress from "@/data/progress.json";
 import { CrossDivider } from "@/components/decorations";
 import { TextReader } from "@/components/text-reader";
+import { CiteBox } from "@/components/cite-box";
 import { CitedBy } from "@/components/cited-by";
 import { AuthoritiesCited } from "@/components/authorities-cited";
 
@@ -140,6 +141,18 @@ export function ChunkView({ stop }: { stop: ReadingStop }) {
           </ol>
         </details>
       )}
+
+      <CiteBox
+        titleLa={book.titleLa}
+        titleEn={book.titleEn}
+        chunkTitle={oneChunk ? null : question.title.replace(/\.$/, "")}
+        tome={tomeN}
+        year={vol?.year ?? null}
+        pages={question.pages ?? null}
+        url={canonicalUrl}
+        paraRange={question.paragraphs ?? null}
+        dubium={book.attribution === "dubium"}
+      />
 
       <TextReader
         anchorIds={ids}

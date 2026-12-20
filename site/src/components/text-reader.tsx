@@ -187,6 +187,8 @@ function ParallelText({
     );
   }
   const n = la.length;
+  const laCtx: Ctx = { page: null, section: "", ids: anchorIds };
+  const enCtx: Ctx = { page: null, section: "", ids: anchorIds };
   return (
     <div className="parallel-grid parallel-sync">
       <div className="section-title" style={{ fontSize: "12px", gridColumn: 1, gridRow: 1, order: 0 }}>
@@ -197,12 +199,12 @@ function ParallelText({
       </div>
       {la.map((sec, i) => (
         <div key={`la-${i}`} className="text-column" style={{ gridColumn: 1, gridRow: i + 2, order: 1 }}>
-          {renderParas(sec, "latin-text", pageMode, anchors)}
+          {renderParas(sec, "latin-text", pageMode, anchors, laCtx)}
         </div>
       ))}
       {en.map((sec, i) => (
         <div key={`en-${i}`} className="text-column" style={{ gridColumn: 2, gridRow: i + 2, order: 4 }}>
-          {renderParas(sec, "english-text", pageMode)}
+          {renderParas(sec, "english-text", pageMode, undefined, enCtx)}
         </div>
       ))}
       {latinScholion && (
@@ -425,6 +427,14 @@ const cursor = (ids: string[], range?: [number, number]): Cursor => ({
   used: new Set(),
   taken: new Set(ids),
 });
+// Running position inside one rendered column: the printed page and the
+// nearest heading in force. Every body paragraph carries them as data-*
+// attributes so the citation box (cite-box.tsx) can cite a selection down to
+// its paragraph. One Ctx per column, shared across that column's sections.
+type Ctx = { page: number | null; section: string; ids?: string[]; heads?: number; secId?: string };
+const MARKER_G = /<!--\s*page\s+(\d+)\s*-->/g;
+const plainSection = (h: string) =>
+  h.replace(/<!--[\s\S]*?-->/g, "").replace(/\[\^[^\]]*\]/g, "").replace(/[*_]/g, "").trim();
 const PARA_NUM_RE = /^(?:<!--\s*page\s+\d+\s*-->)?(\d+)\.\s/;
 // A dubium set as a bold opener (`**Dub. VI.** Item quaeritur…`, the Vol II
 // style) gets the same `#dub-N` a `#### Dub. VI.` heading would.
@@ -455,14 +465,15 @@ function paraId(text: string, anchors?: Cursor): string | undefined {
 }
 
 function renderBody(body: string, className: string, pageMode: PageMode, anchors?: Cursor) {
-  return renderParas(joinPageTurns(body), className, pageMode, anchors);
+  return renderParas(joinPageTurns(body), className, pageMode, anchors, { page: null, section: "", ids: anchors?.ids });
 }
 
 function renderParas(
   paragraphs: string[],
   className: string,
   pageMode: PageMode,
-  anchors?: Cursor
+  anchors?: Cursor,
+  ctx: Ctx = { page: null, section: "" }
 ) {
   if (paragraphs.length === 0) return null;
   const nodes: React.ReactNode[] = [];
@@ -472,6 +483,7 @@ function renderParas(
 
     const pageOnly = trimmed.match(PAGE_ONLY_RE);
     if (pageOnly) {
+      ctx.page = Number(pageOnly[1]);
       if (pageMode !== "off") {
         nodes.push(
           <PageMarker key={`p-${i}`} page={pageOnly[1]} mode={pageMode} standalone />
@@ -489,6 +501,9 @@ function renderParas(
         if (!m) break;
         const [, hashes, headingText, rest] = m;
         const Tag = hashes === "####" ? "h4" : "h3";
+        ctx.section = plainSection(headingText);
+        ctx.secId = ctx.ids?.[ctx.heads ?? 0];
+        ctx.heads = (ctx.heads ?? 0) + 1;
         const cls = hashes === "####" ? "reader-h4" : "reader-h3";
         nodes.push(
           <Tag
@@ -562,8 +577,28 @@ function renderParas(
       return;
     }
 
+    // Citation data: the page this paragraph opens on (a marker at its head
+    // moves us first), the last page it reaches, its Quaracchi number, and the
+    // heading in force. Read by cite-box.tsx.
+    const markers = [...trimmed.matchAll(MARKER_G)];
+    const startsWithMarker = markers.length > 0 && trimmed.startsWith(markers[0][0]);
+    if (startsWithMarker) ctx.page = Number(markers[0][1]);
+    const pgStart = ctx.page;
+    if (markers.length > 0) ctx.page = Number(markers[markers.length - 1][1]);
+    const numM = trimmed.match(PARA_NUM_RE);
     nodes.push(
-      <p key={i} className={className} style={{ marginBottom: "1rem" }} id={paraId(trimmed, anchors)}>
+      <p
+        key={i}
+        className={className}
+        style={{ marginBottom: "1rem" }}
+        id={paraId(trimmed, anchors)}
+        data-lang={className.startsWith("latin") ? "la" : "en"}
+        data-pg={pgStart ?? undefined}
+        data-pg-end={ctx.page ?? undefined}
+        data-para={numM ? numM[1] : undefined}
+        data-sec={ctx.section || undefined}
+        data-sec-id={ctx.secId}
+      >
         {renderInline(trimmed, pageMode)}
       </p>
     );

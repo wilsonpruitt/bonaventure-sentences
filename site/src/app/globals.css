@@ -1161,3 +1161,16 @@ a { color: inherit; text-decoration: none; }
 .goto-msg { font-size: 14px; color: #6B4A3A; margin-top: 0.6rem; }
 .goto-msg ul { margin: 0.3rem 0 0 1.2rem; }
 .goto-msg a { text-decoration: underline; }
+
+/* Citation aid (cite-box.tsx): a slim sticky bar above the text. */
+.cite-bar { position: sticky; top: 0; z-index: 20; margin: 0 0 1rem; background: #EFE3C2; border: 1px solid rgba(139,105,20,0.35); border-radius: 3px; font-size: 13px; color: #3D1308; }
+.cite-bar-toggle { display: flex; gap: 0.75rem; align-items: baseline; width: 100%; padding: 0.4rem 0.7rem; background: none; border: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
+.cite-bar-toggle > span:first-child { font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; font-size: 11px; }
+.cite-bar-loc { flex: 1; color: #6B5A3A; font-style: italic; }
+.cite-bar-panel { padding: 0.2rem 0.7rem 0.7rem; border-top: 1px solid rgba(139,105,20,0.2); }
+.cite-bar-tabs { display: flex; gap: 0.4rem; margin: 0.5rem 0; flex-wrap: wrap; }
+.cite-bar-tabs button, .cite-bar-copy { font: inherit; font-size: 12px; padding: 0.15rem 0.6rem; border: 1px solid rgba(139,105,20,0.4); border-radius: 3px; background: transparent; color: inherit; cursor: pointer; }
+.cite-bar-tabs button.on { background: #3D1308; color: #F3E8CC; border-color: #3D1308; }
+.cite-bar-clear { margin-left: auto; border-style: dashed !important; }
+.cite-bar-text { margin: 0 0 0.5rem; line-height: 1.55; user-select: all; overflow-wrap: anywhere; }
+.cite-bar-hint { margin: 0.4rem 0 0; font-size: 12px; color: #6B5A3A; font-style: italic; }
