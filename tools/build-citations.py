@@ -1770,6 +1770,8 @@ CROSSREF_SLIPS = [
      "`in P. Fidelis opusculo Ratio novae collectionis etc. pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-ascensio-s1", "apparatus:p314-4", "pag. 192",
      "`Cfr. Ratio novae collectionis etc. pag. 192, sermo 15` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-ascensio-s7", "apparatus:p323-3", "pag. 395, nota 7",
+     "`Cfr. Bonav., III. Sent. d. 18. dub. 3. (pag. 395, nota 7.)` is a page of Tome III (the third book of the Sentences), not of Tome IX. NOT a printed slip."),
     ("bon-stemp-epiphania-s1", "apparatus:p145-1", "pag. 294",
      "`Cfr. P. Fidelis a Fanna, Ratio novae collectionis etc., pag. 294` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-epiphania-s2", "apparatus:p151-6", "pag. 476",

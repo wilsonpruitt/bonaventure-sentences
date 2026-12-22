@@ -8083,6 +8083,15 @@ KNOWN_TOTALS_VOL9 = {
     319: 12,  # nn. 1-7 ascensio-s2, nn. 8-9 s3, nn. 10-12 s4
     320: 14,  # nn. 1-11 ascensio-s4, nn. 12-14 s5
     321: 17,  # nn. 1-8 ascensio-s5, nn. 9-14 s6, nn. 15-17 s7
+    322: 12,  # ascensio-s7
+    323: 10,  # ascensio-s7
+    324: 14,  # nn. 1-4 ascensio-s7, nn. 5-14 s8
+    325: 15,  # ascensio-s8
+    326: 8,  # nn. 1-3 ascensio-s8, nn. 4-8 s9
+    327: 11,  # ascensio-s9
+    328: 12,  # nn. 1-7 infra-octavam-ascensionis-s1, nn. 8-12 s2
+    329: 11,  # infra-octavam-ascensionis-s2
+    330: 9,  # nn. 1-5 infra-octavam-ascensionis-s2, nn. 6-9 pentecoste-s1
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,
