@@ -167,6 +167,14 @@ VOLUMES: dict[str, VolumeConfig] = {
         printed_max=758,         # body ends p. 678; pp. 679–750 Index alphabeticus; pp. 751–757 Index generalis; p. 758 Corrigenda et addenda
         description="Opera Omnia, Tomus VIII — Opuscula mystica (I–X, pp. 3–229) + Opuscula ad Ordinem spectantia (XI–XXIV, pp. 233–579) + Appendix of seven dubia (pp. 583–678); two-column",
     ),
+    "vol9": VolumeConfig(
+        name="vol9",
+        pdf_path=REPO_ROOT / "raw" / "doctorisseraphic09bona.pdf",
+        pdf_offset=28,           # PDF page = printed page + 28 (= archive leaf + 1). PDF=790pp. Folios agree on 373 text-layer pages, every 50-page band 10-744. ⚠ MRC PDF: its bitonal text mask breaks strokes. Read the plate with tools/fetch-leaves.py, not from here.
+        printed_min=1,
+        printed_max=746,         # body ends p. 731; pp. 733–746 Index sermonum
+        description="Opera Omnia, Tomus IX — Sermones de tempore, de sanctis, de B. Virgine Maria, de diversis (pp. 3–731); two-column",
+    ),
 }
 
 
