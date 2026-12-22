@@ -1718,6 +1718,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-infra-octavam-epiphaniae-s7", "apparatus:p177-3", "tom. IV. pag. 857",
+     "Printed slip. Tome IV p. 857 (d. 41, divisio and littera) has nothing on the twofold robe and no `ad 4`; p. 887 ad 3 (d. 43 a. 1 q. 3) has *stola secunda* with its own note to tom. III. pag. 390, nota 4, as here. 887 is probably meant; the digits on the page are clear."),
     ("bon-stemp-epiphania-s3", "apparatus:p156-9", "pag. 294",
      "`P. Fidelis a Fanna, Ratio novae collectionis etc., pag. 294` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-adventus-1-s3", "apparatus:p29-11", "pag. 90",

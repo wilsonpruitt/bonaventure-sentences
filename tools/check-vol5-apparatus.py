@@ -8050,7 +8050,7 @@ KNOWN_TOTALS_VOL9 = {
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
-    182: 12, # n. 1 its Schema; nn. 2-12 Sermones II-III (not built)
+    182: 12, # n. 1 post-epiphaniam-2-s1 Schema, nn. 2-3 s2, nn. 4-12 s3
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,
