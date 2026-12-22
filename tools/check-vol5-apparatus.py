@@ -8087,7 +8087,16 @@ KNOWN_TOTALS_VOL9 = {
     178: 13,  # nn. 1-2 s8, nn. 3-13 octava-epiphaniae s1-s3
     193: 8,  # post-epiphaniam-5-s1
     194: 6,  # post-epiphaniam-5-s1
-    195: 11,  # n. 1 post-epiphaniam-5-s1, nn. 2-9 its s2, nn. 10-11 septuagesima (not built)
+    195: 11,  # n. 1 post-epiphaniam-5-s1, nn. 2-9 its s2, nn. 10-11 septuagesima
+    196: 7,  # septuagesima
+    197: 8,  # septuagesima
+    198: 11,  # nn. 1-5 septuagesima, nn. 6-11 sexagesima
+    199: 7,  # sexagesima
+    200: 6,  # sexagesima; n. 4 runs over the gutter
+    201: 7,  # nn. 1-4 sexagesima, nn. 5-7 quinquagesima
+    202: 12,  # quinquagesima
+    203: 12,  # quinquagesima; n. 7 runs over the gutter
+    204: 7,  # nn. 1-4 quinquagesima, nn. 5-7 quadragesima-1-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
