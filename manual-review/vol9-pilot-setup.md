@@ -1,6 +1,6 @@
 # Vol IX (Sermones): brief and rulings
 
-**Building a day? Read Part 1 and nothing else.** Part 2 is reference; search it, do not read it. Do not open the repo `CLAUDE.md` (367 KB), `next-session-resume.md` or earlier volumes' setup files: everything needed is here. **Read every repo file with the shell (`sed -n`, `cat`), never with the Read tool:** Read inside the repo loads `CLAUDE.md` by itself, about 90K tokens. Use Read only for the images in `/tmp/leaves/`. *Coordinator: put this line in the agent's prompt, and start agents outside the repo.*
+**Building a day? Read Part 1 and nothing else.** Part 2 is reference; search it, do not read it. Do not open the repo `CLAUDE.md` (367 KB), `next-session-resume.md` or earlier volumes' setup files: everything needed is here. **Read every repo file with the shell (`sed -n`, `cat`), never with the Read tool, and write them through the shell too, not with the Write or Edit tool:** those tools inside the repo load `CLAUDE.md` by itself, about 90K tokens. Use Read only for the images in `/tmp/leaves/`. *Coordinator: put this line in the agent's prompt, and start agents outside the repo.*
 
 # Part 1. The brief
 
@@ -35,7 +35,7 @@ division: 2
 liturgical_day: "Dominica II Adventus"      # Latin, exactly as `show` prints it
 type: sermo
 sermo: 1                                     # leave out if the day's one sermon is unnumbered; then the id has no -s
-thema_ref: "Rom 15:4"                        # Scripture-index keys: Isai Eccli Apoc 1Reg Ioan Matth Ps ...; as the note prints it
+thema_ref: "Rom 15:4"                        # Scripture-index keys: Isai Eccli Apoc 1Reg Ioan Matth Phil Ps ...; as the note prints it
 prothema_ref: "Ioan 1:23"                    # only if the prothema has its own verse
 title_la: "..."                              # opening words of the thema
 title_en: "..."
@@ -128,11 +128,15 @@ tr-codex || Translator's note: ...
 
 - **Manuscript sigla** (*Tabula codicum*, pp. XXIII-XXIV, archive leaves 26-27; PLATE). Use the English names in `codex:` and in `tr-codex`. A Milan, Ambrosiana, A. 11 · B Paris, BnF 14595 · C Florence, Laurentian, Plut. XXXIV sin. 2 · D Brunswick (*Brunopolitanus*; the identification is mine), City 54 · E Erlangen, University 566 · F Bamberg, City A. V. 41 · G Todi 104 · H Todi 115 · I Hohenfurth (*Altovadensis*) 71 · K Todi 140 · L Muenster, Paulina 519 · M Todi 64 · N Berlin, theol. lat. 31 · O Zwickau I. XV. IV · P Todi 111 · Q Troyes 951 · S Paris, BnF 16499 · U Florence, National 1017 E. 6 · V Todi 161 · W Munich 7776 · X Munich 16029 · Y Munich 15744 · aa Florence, National 47. I. II. Forty-two more are cited by library and number, without a siglum.
 
+- **Provisional words** (agents' choices, not yet ruled; use them so the sermons agree): *medium* middle · *dirigere* direct · *prope* near · *informator* model · *pius* (of a person) as *pietas* · *spiritualis intelligentia* spiritual understanding · *dignatio* condescension · *celsitudo* loftiness · *paranymphus* groomsman · *fulgor* radiance · *praeclaritas* surpassing brightness · *puritas* pureness · *existimare* account · *dispensator* dispenser · *germanitas* kinship · *furor* fury, *ira* wrath · *consternatus* dismayed · *salutare* salvation. New words that recur: choose, use one English word, and report it.
+- **`tr-lumen` when every *lumen* of the sermon is in a verse given as "light":** copy the wording from `bon-stemp-adventus-4-s6.md`.
+- **"Idem sermo in forma magis diffusa"** under one number stays in that sermon's file under its own heading (`bon-stemp-adventus-4-s6.md`). A note the corrigenda move to another sermon goes on that sermon's heading, with a pointer where it was printed (`-4-s3.md`).
+
 ## Known traps
 
 - "Vers. N." in a note is read together with the chapter in the body, so `Isaiae secundo[^p31-10]: ` must keep the marker straight after the reference.
 - A page number of an outside book (`P. Fidelis ... pag. 308`) is taken for a page of Tome IX: add a row to `CROSSREF_SLIPS` in `tools/build-citations.py`. So is a range (`pag. 308-310`).
-- An *ibid.* after a verse can be read as the wrong book: look at your records in `index/citations.tsv` after the check.
+- An *ibid.* after a verse can be read as the wrong book: look at your records in `index/citations.tsv` after the check; a wrong binding is undone with a row in `D1_SITES` in `tools/build-citations.py`.
 - The check prints the running head and the other sermons on a shared page as extra text. Ignore those.
 
 # Part 2. Reference

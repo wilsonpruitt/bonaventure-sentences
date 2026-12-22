@@ -66,10 +66,10 @@ def columns(page):
     im = Image.open(f"{ROOT}/raw/vision/vol9/p-{page:03d}.png")
     a = np.asarray(im) < 130
     H, W = a.shape
-    for top, foot in ((.1, .3), (.42, .7)):      # the second band is for a page that opens under a full-width heading
+    for level, top, foot in ((165, .1, .3), (165, .42, .7), (200, .1, .3), (200, .42, .7)):   # 200: a faint footer rule (pp. 76-77); the second band is for a page that opens under a full-width heading
         band = a[int(H * top):int(H * foot), int(W * .33):int(W * .67)]
         x = int(W * .33) + int(np.convolve(band.sum(0), np.ones(5), "same").argmax())
-        part = np.asarray(im)[int(H * .4):int(H * .87), x - 150:x + 150] < 165
+        part = np.asarray(im)[int(H * .4):int(H * .87), x - 150:x + 150] < level
         rows = np.array([part[i:i + 5].any(0).mean() for i in range(len(part) - 5)])   # short footer rule, slightly skewed
         if rows.max() > .8:
             break
@@ -152,7 +152,7 @@ def scrape(ours, them):
     return all(c in it for c in t(them))
 
 
-files = [a for a in sys.argv[1:] if a != "--notes"] or sys.exit("give the chunk files")
+files = sorted((a for a in sys.argv[1:] if a != "--notes"), key=lambda f: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", f)]) or sys.exit("give the chunk files")
 body, notes, ital = load(files)
 print(f"{len(files)} chunk(s), pages {sorted(body)}, {sum(map(len, body.values()))} body words, {sum(map(len, notes.values()))} note words, {len(ital)} quotations")
 lex = lexicon()
