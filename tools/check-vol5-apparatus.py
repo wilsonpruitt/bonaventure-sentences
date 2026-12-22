@@ -7953,6 +7953,23 @@ KNOWN_TOTALS_VOL9 = {
     80: 15,  # all s6; n. 9 printed without its numeral
     81: 18,  # all s6
     82: 19,  # nn. 1-11 s6, nn. 12-19 s7
+    57: 8,  # all Dominica III Adventus Sermo I
+    58: 12,  # adventus-3-s1
+    59: 14,  # nn. 1-8 s1, nn. 9-14 s2 (n. 9 runs over the gutter)
+    60: 13,  # adventus-3-s2
+    61: 13,  # s2
+    62: 16,  # s2
+    63: 12,  # s2
+    64: 8,  # s2 (nn. 2-8 its Collatio)
+    65: 14,  # s2
+    66: 15,  # s2
+    67: 18,  # n. 1 s2, nn. 2-11 s3, nn. 12-18 s4
+    68: 23,  # nn. 1-9 s4, nn. 10-17 s5, nn. 18-23 s6
+    69: 19,  # n. 1 s6, nn. 2-9 s7, nn. 10-15 s8, nn. 16-19 s9
+    70: 20,  # nn. 1-3 s9, nn. 4-9 s10, nn. 10-20 s11
+    71: 12,  # n. 1 s11, nn. 2-3 s12, nn. 4-12 s13
+    72: 16,  # nn. 1-13 s13, nn. 14-16 s14
+    73: 13,  # adventus-3-s14
     83: 28,  # nn. 1-3 s7, nn. 4-18 s8, nn. 19-28 s9
     84: 32,  # nn. 1-3 s9, nn. 4-20 s10, nn. 21-32 s11
     85: 17,  # nn. 1-2 s11, nn. 3-14 s12 (n. 14 runs over the gutter), nn. 15-17 s13
