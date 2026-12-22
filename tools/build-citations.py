@@ -1643,6 +1643,9 @@ D1_SITES = [
     ("bon-vit-add1-3", "apparatus:p190-8", "ibid. v. 41", "retarget", "Matth 25:41"),
     # Vol IX: `Vers. 8. seq. Glossa ... ; cfr. ibid. Glossa ordinaria` is the note's own verse (body: II Thess. 2).
     ("bon-stemp-adventus-1-s9", "apparatus:p34-15", "ibid.", "retarget", "2Thess 2:8"),
+    # Vol IX: the antecedent is the note's own Aristotle / Dionysius, not a verse.
+    ("bon-stemp-adventus-3-s2", "apparatus:p59-12", "loc. cit.", "unbind"),
+    ("bon-stemp-adventus-3-s11", "apparatus:p70-20", "ibid.", "unbind"),
 ]
 
 
