@@ -986,6 +986,21 @@
       "permanent": true
     },
     {
+      "source": "/browse/54/d/:d/q/bon-ssanct-:unit",
+      "destination": "/sermones-de-sanctis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/54/d/:d",
+      "destination": "/sermones-de-sanctis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/54",
+      "destination": "/sermones-de-sanctis",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true
