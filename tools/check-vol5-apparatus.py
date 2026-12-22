@@ -8152,6 +8152,19 @@ KNOWN_TOTALS_VOL9 = {
     257: 11,  # coena-domini-s5
     258: 10,  # coena-domini-s5
     259: 9,  # nn. 1-5 coena-domini-s5, nn. 6-9 parasceve-s1
+    260: 8,  # parasceve-s1
+    261: 11,  # parasceve-s1
+    262: 10,  # nn. 1-7 parasceve-s1, nn. 8-10 its s2
+    263: 10,  # parasceve-s2
+    264: 10,  # parasceve-s2
+    265: 6,  # parasceve-s2
+    266: 10,  # parasceve-s2
+    267: 11,  # nn. 1-7 parasceve-s2, nn. 8-11 sabbatum-sanctum-s1
+    268: 13,  # sabbatum-sanctum-s1; n. 13 runs over to p. 269
+    269: 13,  # sabbatum-sanctum-s1
+    270: 11,  # sabbatum-sanctum-s2
+    271: 11,  # sabbatum-sanctum-s2
+    272: 7,  # n. 1 sabbatum-sanctum-s2, nn. 2-7 resurrectio-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {

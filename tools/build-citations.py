@@ -1725,6 +1725,12 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-parasceve-s1", "apparatus:p259-6", "pag. 192",
+     "`Cfr. Ratio pag. 192, serm. 14` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-parasceve-s2", "apparatus:p262-8", "supra pag. 256, nota 4",
+     "Printed slip. The note on Uccelli's edition, S and the Troyes codex is p. 255 n. 4 (bon-stemp-coena-domini-s5), which p. 267 n. 8 cites rightly; p. 256 n. 4 has nothing on them. The digits on the page are clear."),
+    ("bon-stemp-sabbatum-sanctum-s1", "apparatus:p267-8", "pag. 135",
+     "`Ex editione Uccelli pag. 135` is a page of Uccelli's edition (Modena, 1869), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-coena-domini-s1", "apparatus:p247-3", "tom. V. pag. 42",
      "`teste Hauréau, tom. V. pag. 42` is a page of Hauréau's *Notices et extraits*, not of Tome V of this edition. NOT a printed slip; no corpus target."),
     ("bon-stemp-coena-domini-s1", "apparatus:p248-2", "pag. 231, nota 2",
