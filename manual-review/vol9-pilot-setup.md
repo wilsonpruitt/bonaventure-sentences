@@ -1,7 +1,7 @@
 # Vol IX (Sermones): pilot setup (opened 2026-12-22, Opus)
 
 Labels: **PLATE** (read on the archive's page image), **TEXT LAYER** (measured on OCR), **PREDICTION**.
-Ruling numbers restart at 1 in this file. **PROPOSED** = Wilson's to decide; the pilot is built on the recommendation meanwhile. Anything not so marked is an execution choice made here.
+Ruling numbers restart at 1 in this file. **RULED** = decided by Wilson. Anything not so marked is an execution choice made here. A new question for him is marked **PROPOSED**.
 Scout: `vol9-scout-report.md`, `vol9-scout-sermons.tsv` (462 rows).
 
 ## 1. Source and tools
@@ -26,14 +26,14 @@ The archive.org PDF is MRC-compressed. Its text is a one-bit JBIG2 mask that dro
 
 1. **The Latin starts from the text layer and is read once against the archive page image, at reading size.** On that image check every note and anchor, digit, reference, page and column break, rubric, italic boundary and doubtful word; enlarge 3x only what is still doubtful. No line-by-line 4x sweep, no second full visual pass.
 2. **Worn type.** *Correct a letter without comment only when the archive page image (never the PDF) shows worn, faint or broken type, only one Latin word is possible, and no number, proper name, Scripture or authority reference, or negation is involved. Anything else gets `[?]` in the text and a line in Notes.* A letter that is sharply printed but wrong is a **slip**: it stays as printed in the Latin, the English translates the intended word, and Notes records it "(so printed)". This replaces Vol VIII rulings 478/496/501/607/628/670 for Vol IX: a worn letter is no longer transcribed as another letter.
-3. **PROPOSED (Wilson).** Vol VIII carries several hundred "worn, so printed" forms (399 restored in Opusc. XXIII alone, 110 in XVI: rulings 501, 670), read from the PDF. The three tested are PDF damage, not the printer's. *Recommendation:* a cheap scripted pass that lists every such form from the Vol VIII Notes, crops each site from the archive image, and restores the sound word where the page prints it. Price it first; it is not part of Vol IX.
+3. **RULED (Wilson, 2026-12-22): PRICE the recheck only; the coordinator does it. No Vol IX agent touches vol8.** Vol VIII carries several hundred "worn, so printed" forms (399 restored in Opusc. XXIII alone, 110 in XVI: rulings 501, 670), read from the PDF. The three tested are PDF damage, not the printer's. *Recommendation:* a cheap scripted pass that lists every such form from the Vol VIII Notes, crops each site from the archive image, and restores the sound word where the page prints it. Price it first; it is not part of Vol IX.
 
 ### Chunks, ids, addresses
 
-4. **PROPOSED (Wilson): one file per sermon; the liturgical day is the unit of WORK, not of the file.** An agent is given a day (or half a large day, or several small ones: the scout's 120-125 parcels stand) and writes one file per sermon. *Why not one file per day:* a sermon has its own thema, preacher's headnote, audience, manuscript and page span, and one frontmatter block cannot hold several; the Scripture index then points at the sermon and not at a day of 22 sermons; Vol V's sermons are already one file each; and each address is permanent from the first build. *Cost of the choice:* about 426 short files, some of them 200 words; the overhead is a frontmatter block and three or four lines of Notes.
+4. **RULED (Wilson, 2026-12-22, as recommended): one file per sermon; the liturgical day is the unit of WORK, not of the file.** An agent is given a day (or half a large day, or several small ones: the scout's 120-125 parcels stand) and writes one file per sermon. *Why not one file per day:* a sermon has its own thema, preacher's headnote, audience, manuscript and page span, and one frontmatter block cannot hold several; the Scripture index then points at the sermon and not at a day of 22 sermons; Vol V's sermons are already one file each; and each address is permanent from the first build. *Cost of the choice:* about 426 short files, some of them 200 words; the overhead is a frontmatter block and three or four lines of Notes.
    - A sermon's **Prothema, Collatio, Continuatio, Schema** stay in its file, each under its own heading (`### Collatio.`, `### Schema.`). If the whole passes about 6,500 Latin words, split at the Collatio into `-a` / `-b` with `section: 1 / 2`. No single sermon is that long (largest 5.5K).
    - The two standalone Prothemata of *de Diversis* are files of their own.
-5. **PROPOSED (Wilson): four works in Tome IX, as the edition divides it**, each with its landing page; the liturgical day is the `division`.
+5. **RULED (Wilson, 2026-12-22, as recommended): four works in Tome IX, as the edition divides it**, each with its landing page; the liturgical day is the `division`.
 
    | Work (slug) | Id prefix | Book id | English title |
    |---|---|---|---|
@@ -56,7 +56,7 @@ The archive.org PDF is MRC-compressed. Its text is a one-bit JBIG2 mask that dro
 10. **Notes.** Labels carry the page (`[^p32-8]`), so sermons that share a page share its register without collision. A note belongs to the sermon where its marker stands; the file's Notes section says which numbers of a shared page it owns, and `check-vol5-apparatus.py --volume vol9` proves that each page's numbers are owned once.
     - *Ex eodem codice* is meaningless on a sermon's own page, so its English marker is followed by the standard note `tr-codex` (wording in `bon-stemp-adventus-1-s5`). Print addresses stay as printed: `Vers. 3.` in both languages, `Cap.` "Chap.", `seq.` "f.".
     - The intro line "The numbered footnotes below ..." is omitted, as in Vol VII.
-11. **PROPOSED (Wilson): marginal rubrics** (*Divisio, Pars I, Tria necessaria*) go in the Notes with an English gloss, not in the body, as in every volume. They are the editors', and the body prints its own `I. II. III.` at the parts. *Cost:* Notes are not shown on the site, so the rubrics are invisible to readers. *Alternative:* show them later as an outline above a sermon; the data will be there.
+11. **RULED (Wilson, 2026-12-22, as recommended): marginal rubrics** (*Divisio, Pars I, Tria necessaria*) go in the Notes with an English gloss, not in the body, as in every volume. They are the editors', and the body prints its own `I. II. III.` at the parts. *Cost:* Notes are not shown on the site, so the rubrics are invisible to readers. *Alternative:* show them later as an outline above a sermon; the data will be there.
 12. **Notes section: about five lines** (boundaries and note ownership, rubrics, anything as printed or doubtful). No gutter figures, block splits or essays.
 13. **English register.**
     - Scripture: Douay adjusted to the Latin printed. Where the sermon hangs on a word that returns in verse after verse, keep one English word for it even against the Douay (VI: *praeparare* / *paratus* "prepare", "prepared"; VIII: *fons* "fountain", *urna* "urn"; V: *claritas* "brightness", because the head is *splendorum*).
@@ -65,10 +65,10 @@ The archive.org PDF is MRC-compressed. Its text is a one-bit JBIG2 mask that dro
     - Divisions: keep the parallel syntax and the order of the members. The Latin rhymes them (*veneratores, cultores, zelatores ...*); let English echo it when a literal word allows, never at the cost of the sense. Plural abstracts may go singular (*sanctitatum* "holiness").
     - The long *Quasi / Per ... ; et hoc ad designandum* chains keep their dashes and semicolons. They are lists; do not break them into paragraphs.
     - Address to the hearers (*carissimi, fratres*): "dearly beloved", "brothers". None occurs in chunk A.
-    - *lumen* "lumen", *lux* "light" (**PROPOSED**: keep the standing rule here too, one short `tr-lumen` note per sermon. A sermon is where "lumens of spiritual virtues" will jar most, but "lumen" can be changed to "light" by script later and the reverse cannot.)
+    - *lumen* "lumen", *lux* "light" (**RULED (Wilson, 2026-12-22, as recommended)**: keep the standing rule here too, one short `tr-lumen` note per sermon. A sermon is where "lumens of spiritual virtues" will jar most, but "lumen" can be changed to "light" by script later and the reverse cannot.)
     - Set in chunk A: *honestas* decency, *munditia* cleanness, *pietas* piety, *utilitas* benefit, *desiderativus* longed-for, *adventus* advent (never "coming": the season and the event are one word), *Religio* the religious life, *insinuare* intimate, *celebritas* renown, *specula* mirrors, *superbenedictus* superblessed.
-14. **PROPOSED (Wilson): scope of pp. 3-21.** The *Introductio* (pp. 3-7) is the Quaracchi editors' own essay, not Bonaventure's (TEXT LAYER, p. 3): leave it out, as the Prolegomena always are. The *Ars concionandi* (pp. 8-21, about 13K words) is a text with its own Prooemium: include it, last, after its attribution is read in the Introductio and Prolegomena.
-15. **PROPOSED (Wilson): schemata are translated in full**, like everything else, never summarised or merged with the full sermon. Chunk C tests this.
+14. **RULED (Wilson, 2026-12-22, as recommended): scope of pp. 3-21.** The *Introductio* (pp. 3-7) is the Quaracchi editors' own essay, not Bonaventure's (TEXT LAYER, p. 3): leave it out, as the Prolegomena always are. The *Ars concionandi* (pp. 8-21, about 13K words) is a text with its own Prooemium: include it, last, after its attribution is read in the Introductio and Prolegomena.
+15. **RULED (Wilson, 2026-12-22, as recommended): schemata are translated in full**, like everything else, never summarised or merged with the full sermon. Chunk C tests this.
 
 ### The editors' own statements that govern the volume
 
