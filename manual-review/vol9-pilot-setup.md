@@ -26,4 +26,75 @@ The archive.org PDF is MRC-compressed. Its text is a one-bit JBIG2 mask that dro
 
 1. **The Latin starts from the text layer and is read once against the archive page image, at reading size.** On that image check every note and anchor, digit, reference, page and column break, rubric, italic boundary and doubtful word; enlarge 3x only what is still doubtful. No line-by-line 4x sweep, no second full visual pass.
 2. **Worn type.** *Correct a letter without comment only when the archive page image (never the PDF) shows worn, faint or broken type, only one Latin word is possible, and no number, proper name, Scripture or authority reference, or negation is involved. Anything else gets `[?]` in the text and a line in Notes.* A letter that is sharply printed but wrong is a **slip**: it stays as printed in the Latin, the English translates the intended word, and Notes records it "(so printed)". This replaces Vol VIII rulings 478/496/501/607/628/670 for Vol IX: a worn letter is no longer transcribed as another letter.
-3. **PROPOSED (Wilson).** Vol VIII carries several hundred "worn, so printed" forms taken from the PDF. The three tested are PDF damage, not the printer's. *Recommendation:* a cheap scripted pass that lists every such form from the Vol VIII Notes, crops each site from the archive image, and restores the sound word where the page prints it. Price it first; it is not part of Vol IX.
+3. **PROPOSED (Wilson).** Vol VIII carries several hundred "worn, so printed" forms (399 restored in Opusc. XXIII alone, 110 in XVI: rulings 501, 670), read from the PDF. The three tested are PDF damage, not the printer's. *Recommendation:* a cheap scripted pass that lists every such form from the Vol VIII Notes, crops each site from the archive image, and restores the sound word where the page prints it. Price it first; it is not part of Vol IX.
+
+### Chunks, ids, addresses
+
+4. **PROPOSED (Wilson): one file per sermon; the liturgical day is the unit of WORK, not of the file.** An agent is given a day (or half a large day, or several small ones: the scout's 120-125 parcels stand) and writes one file per sermon. *Why not one file per day:* a sermon has its own thema, preacher's headnote, audience, manuscript and page span, and one frontmatter block cannot hold several; the Scripture index then points at the sermon and not at a day of 22 sermons; Vol V's sermons are already one file each; and each address is permanent from the first build. *Cost of the choice:* about 426 short files, some of them 200 words; the overhead is a frontmatter block and three or four lines of Notes.
+   - A sermon's **Prothema, Collatio, Continuatio, Schema** stay in its file, each under its own heading (`### Collatio.`, `### Schema.`). If the whole passes about 6,500 Latin words, split at the Collatio into `-a` / `-b` with `section: 1 / 2`. No single sermon is that long (largest 5.5K).
+   - The two standalone Prothemata of *de Diversis* are files of their own.
+5. **PROPOSED (Wilson): four works in Tome IX, as the edition divides it**, each with its landing page; the liturgical day is the `division`.
+
+   | Work (slug) | Id prefix | Book id | English title |
+   |---|---|---|---|
+   | `sermones-de-tempore` (registered) | `bon-stemp-` | 53 | Sermons for the Seasons |
+   | `sermones-de-sanctis` | `bon-ssanct-` | 54 | Sermons on the Saints |
+   | `sermones-de-beata-virgine` | `bon-sbmv-` | 55 | Sermons on the Blessed Virgin Mary |
+   | `sermones-de-diversis` | `bon-sdiv-` | 56 | Sermons on Various Occasions |
+
+   `bon-serm-` (Vol V) and `bon-sermo-` (Vol VIII) are taken. The *Ars concionandi* (pp. 8-21) would be a fifth work, `ars-concionandi`, `bon-ars-`, 57 (ruling 14).
+6. **Id = prefix + day slug + `-s<N>`**: `bon-stemp-adventus-1-s5`, address `/sermones-de-tempore/adventus-1-s5`. A day with one unnumbered sermon takes no suffix (`bon-stemp-septuagesima`). Day slugs are Latin (SITE-PLAN Q1). **All 96 days are fixed in `site/scripts/lib/sermon-days.json`** (division number, slug, Latin and English name, calendar date for saints, pages); no agent invents one. The build fails if id, division and `liturgical_day` disagree. The names come from the volume's index; check each against the body heading when the day is built.
+7. **Pilot chunk A needs no folding in.** Its four files are the permanent ones; Sermones I-IV and IX-XXII of the same Sunday are added beside them.
+
+### Frontmatter
+
+8. Beyond the usual fields: `liturgical_day` (Latin, as in the day table) · `sermo` (number in the day; omit if unnumbered) · `thema_ref` in the Scripture index's keys (`"Isai 2:3"`, `"Eccli 2:20"`; the build rejects an unknown key; a prothema's verse goes in `prothema_ref`) · `title_la` / `title_en` = the opening words of the thema with `title_is_incipit: true` (the full verse is in the body, so it is not repeated in the frontmatter) · `place` / `audience`, English, only what the headnote says · `codex` = siglum, library, folio · `form: schema` when the editors say the text is a scribe's outline. **The calendar date is not repeated in the file**; it lives in the day table.
+
+### Text
+
+9. **Headnote** (the small-type heading, *Sermo fratris Bonaventurae Parisius ...*): in the body in both languages, as a `>` block under the sermon heading, because notes are anchored inside it (p. 32 n. 9). "Brother Bonaventure"; *Fratres* "the Friars"; *domus Praedicatorum* "the house of the Preachers".
+10. **Notes.** Labels carry the page (`[^p32-8]`), so sermons that share a page share its register without collision. A note belongs to the sermon where its marker stands; the file's Notes section says which numbers of a shared page it owns, and `check-vol5-apparatus.py --volume vol9` proves that each page's numbers are owned once.
+    - *Ex eodem codice* is meaningless on a sermon's own page, so its English marker is followed by the standard note `tr-codex` (wording in `bon-stemp-adventus-1-s5`). Print addresses stay as printed: `Vers. 3.` in both languages, `Cap.` "Chap.", `seq.` "f.".
+    - The intro line "The numbered footnotes below ..." is omitted, as in Vol VII.
+11. **PROPOSED (Wilson): marginal rubrics** (*Divisio, Pars I, Tria necessaria*) go in the Notes with an English gloss, not in the body, as in every volume. They are the editors', and the body prints its own `I. II. III.` at the parts. *Cost:* Notes are not shown on the site, so the rubrics are invisible to readers. *Alternative:* show them later as an outline above a sermon; the data will be there.
+12. **Notes section: about five lines** (boundaries and note ownership, rubrics, anything as printed or doubtful). No gutter figures, block splits or essays.
+13. **English register.**
+    - Scripture: Douay adjusted to the Latin printed. Where the sermon hangs on a word that returns in verse after verse, keep one English word for it even against the Douay (VI: *praeparare* / *paratus* "prepare", "prepared"; VIII: *fons* "fountain", *urna* "urn"; V: *claritas* "brightness", because the head is *splendorum*).
+    - Chapter references: "Isaias, the second chapter" (Vol VI ruling 98); *Psalmus* "the Psalm"; Douay names.
+    - *ibi:* "where he says:". *nota, quod* "note that". *id est* "that is". *scilicet* "namely".
+    - Divisions: keep the parallel syntax and the order of the members. The Latin rhymes them (*veneratores, cultores, zelatores ...*); let English echo it when a literal word allows, never at the cost of the sense. Plural abstracts may go singular (*sanctitatum* "holiness").
+    - The long *Quasi / Per ... ; et hoc ad designandum* chains keep their dashes and semicolons. They are lists; do not break them into paragraphs.
+    - Address to the hearers (*carissimi, fratres*): "dearly beloved", "brothers". None occurs in chunk A.
+    - *lumen* "lumen", *lux* "light" (**PROPOSED**: keep the standing rule here too, one short `tr-lumen` note per sermon. A sermon is where "lumens of spiritual virtues" will jar most, but "lumen" can be changed to "light" by script later and the reverse cannot.)
+    - Set in chunk A: *honestas* decency, *munditia* cleanness, *pietas* piety, *utilitas* benefit, *desiderativus* longed-for, *adventus* advent (never "coming": the season and the event are one word), *Religio* the religious life, *insinuare* intimate, *celebritas* renown, *specula* mirrors, *superbenedictus* superblessed.
+14. **PROPOSED (Wilson): scope of pp. 3-21.** The *Introductio* (pp. 3-7) is the Quaracchi editors' own essay, not Bonaventure's (TEXT LAYER, p. 3): leave it out, as the Prolegomena always are. The *Ars concionandi* (pp. 8-21, about 13K words) is a text with its own Prooemium: include it, last, after its attribution is read in the Introductio and Prolegomena.
+15. **PROPOSED (Wilson): schemata are translated in full**, like everything else, never summarised or merged with the full sermon. Chunk C tests this.
+
+### The editors' own statements that govern the volume
+
+- **p. 29 n. 11 (PLATE):** from Sermo III of Advent I on, the editors replace spurious sermons of the Vatican edition with *aliorum sermonum schemata, plerumque pro! nimis brevia*, from codex A (Milan, Ambrosiana), whose scribe shortened them. Many also stand in Paris B, "sometimes in a more diffuse form".
+- **Corrigenda et addenda, p. 753 (archive leaf 780; PLATE, read once at 0.74x: enlarge a row's digits when you apply it).** Applied in the text or note, with a `tr-corrigenda-p<N>` note, as in Vol VIII. **None touches pp. 30-34**; p. 543 falls in pilot chunk B.
+  - p. 4 col. II l. 10, after *de Corpore Christi* add: *Immo testimonio 4 codicum nunc nobis constat, illos 53 sermones de Tempore, quos genuinos probavimus, ab ipso Bonaventura scriptos et collectos fuisse; cfr. Prolegomena, cap. I. n. 1. et cap. II. n. 1. Alii etiam pauci sermones in hoc tomo contenti ita bene compositi sunt, ut ab ipso auctore saltem correcti esse videantur.*
+  - p. 8, before n. 4, text: *in eodem* → *in quarto* · p. 67 n. 12 l. 1: *Parisiensi R* → *Parisiensi B* · p. 68 n. 10 l. 2: *in R* → *in B* · p. 74 col. I l. 6: *viam Domino* → *viam Domini*
+  - p. 77 n. 3 l. 2: *in R* → *in B fol. 178*; and the note belongs to Sermo III · p. 79 n. 3 l. 2: *U (n. VI. E. 1017.)* → *aa (47. I. II.)* · p. 85 n. 2: *Vers. 6.* → *Psalm. 20, 6.* · p. 85 n. 4: *Psalm. 20, 6.* → *Vers. 1.* · p. 88: *Pars I.* wrongly set against col. II
+  - p. 93 n. 10 l. 3: *25595.* → *23595.* · p. 116 n. 12: read *Vers. 9.* · p. 138 n. 9, replace with: *Libr. I. Homil. in Evang. homil. 7. n. 4.* · p. 151 n. 4 l. 6: *n. 476.* → *n. 14761.*, and delete *Bonaventurae inscribitur in cod. Parisiensi 1650. fol. 226 r.* · p. 174 n. 4: delete *et Parisiensi R* etc.
+  - p. 255 n. 2 l. 2: *pag. XXI.* → *pag. XXXI.* · p. 285 n. 8, add: *De philosopho infra citato cfr. Diogen. Laert., de Vitis philosoph., Aristipp. lib. 2.* · p. 336 col. II near the end, rubric: *Divisio* → *Introductio*
+  - p. 472 n. 9 l. 1: *n. 1263.* → *n. 1265.* · p. 517 n. 9 l. 1: after *Trecensi* add *n. 1464.* · p. 519 n. 4, add: *Eundem sermonem Echard O. P., Scriptores O. P. pag. 269 c. I., attribuit S. Bonaventurae et exscribit additamenta in fine sermonis.* · p. 525 n. 7 l. 2: « Sequens locus Augustini verbotenus non invenitur » → « Locus Augustini habetur II. Soliloq. c. 1. n. 1. »
+  - p. 534 n. 1 l. 1: *n. 16464.* → *n. 1464.* · p. 543 n. 5 l. 5: *438.* → *8438.* · p. 578 n. 10: *Epist. 117. (alias 55.)* → *Epist. 118. (alias 56.)* · p. 590 n. 7 l. 3: *n. 22595.* → *n. 23595.*
+
+## 3. The aimed check for wrong words that are real words
+
+`python3.11 tools/check-sermo-latin.py vol9/<files>` compares the finished body with (A) the text layer, (B) an independent OCR (Tesseract) of the clean page image, and (C) the Clementine Vulgate for quotations. It prints only differences that could matter; each is looked up on the image. Give it all the finished sermons of a page together.
+
+- **On chunk A:** 37 lines for 1,901 words, about 2K tokens. **It found no error in the finished Latin.** It confirmed one word the text layer drops without trace, *incessabilem* (p. 33), which the reading had already restored. On p. 32, where the text layer is wrecked, the second OCR agrees with the finished text at every word but one, and there the image bears the text out.
+- **Seeded test:** 25 real-word swaps and one-word omissions planted in a scratch copy. First version 19 caught; after two rules added on seeing the misses, 22. Missed: *maximorum/maximarum, afflamine/afflamino, mansiva/massiva*. The 22 is therefore a tuned figure; expect somewhat less on fresh text.
+- It does not see italics, punctuation, note anchors, or footnotes (`--notes` adds them, noisily). Those rest on the reading.
+
+## 4. Procedure for a day
+
+1. `fetch-leaves.py vol9 <pages> --tiles`; read every tile in order (four a page). Read the head and foot of the day, and the page before for a shared register.
+2. Write each sermon's file: Latin, English and notes together, a sermon at a time, saved as it is finished.
+3. `check-sermo-latin.py` over the day; look up each line it prints.
+4. `KNOWN_TOTALS_VOL9` (notes per page, counted on the image), `vol9-runover-ledger.tsv`, then: `check-vol5-apparatus.py --volume vol9`, `check-vol5-census.py`, `check-live-flags.py vol9`, `polish-style-scan.py`, `build-citations.py`, `build-content.mjs`.
+5. Page numbers of outside books (`P. Fidelis ... pag. 308`) are read by the citation tool as pages of Tome IX. Add a `CROSSREF_SLIPS` row for each.
+6. Commit the day; delete its page images.
