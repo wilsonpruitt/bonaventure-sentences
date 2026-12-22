@@ -22,6 +22,15 @@ Run from `/Users/wilsonpruitt/bonaventure-sentences`. Keep your own temporary fi
 
 **Always the archive's page image, never the PDF:** the PDF's compression breaks letters and invents misprints.
 
+## Working beside other agents
+
+- Two or three agents build neighbouring days in this repo at once. Touch only your own sermon files and your own lines in the shared files. Register a shared page's full note count only if it is not there yet.
+- Commit by path. If git reports a lock, wait and retry; never delete the lock. No push, deploy, stash, reset, rebase, delegating or browser tools; do not write in `site/.vercel`; leave the rebuilt `index/` and report files uncommitted.
+- If the site data build or note ownership fails on a neighbour's unfinished file, say so and rerun later. Old exits that are not yours: gaps on p. 538, p. 543 unregistered, 11 style issues in other volumes.
+- Fetch about 5 pages at a time; before the last check, refetch any page that has gone.
+- Commit messages end with the two attribution lines in the coordinator's prompt.
+- **Report briefly:** sermons, Latin words, notes; check results, failures and anything not run; live `[?]`; true errors the Latin check caught; new recurring words and questions for Wilson, each with a recommendation; faults in this brief; what is unverified. No samples.
+
 ## Skeleton
 
 Leave the `#` comments out: a frontmatter line with one is not read.
