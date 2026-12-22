@@ -6,7 +6,7 @@ division: 6
 liturgical_day: "In Nativitate Domini"
 type: sermo
 sermo: 12
-thema_ref: "Esdr* 2:19"
+thema_ref: "4Esdr 2:19"
 title_la: "In lilio et rosa gaudio implebo filios tuos"
 title_en: "In the lily and the rose I will fill thy sons with joy"
 title_is_incipit: true

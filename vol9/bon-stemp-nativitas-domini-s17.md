@@ -6,7 +6,7 @@ division: 6
 liturgical_day: "In Nativitate Domini"
 type: sermo
 sermo: 17
-thema_ref: "Esdr* 2:36"
+thema_ref: "4Esdr 2:36"
 title_la: "Accipite iucunditatem gloriae vestrae"
 title_en: "Receive the joyfulness of your glory"
 title_is_incipit: true

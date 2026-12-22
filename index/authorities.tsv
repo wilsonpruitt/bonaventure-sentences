@@ -22014,3 +22014,94 @@ bon-stemp-adventus-4-s6	9	p81-14	jerome			same-passage				here	Hieron., in hunc 
 bon-stemp-adventus-4-s6	9	p82-9	augustine	sermones	true	cited		54.	54	title	August. Serm. 54.
 bon-stemp-adventus-4-s6	9	p82-10	augustine	enarrationes-in-psalmos		same-passage				here+verse	August., in hunc locum.
 bon-stemp-adventus-4-s9	9	p83-22	aristotle	ethica-nicomachea		cited		Cap. 9.	9	body-join+title	Philosophus … Cap. 9.
+bon-stemp-circumcisio-s1	9	p133-10	gregory-the-great	moralia		cited	19	c. 30. n. 55	19.30.55	body-join+title	Gregorius … Libr. XIX. c. 30. n. 55, ubi dicit: « Quid arcus nomine nisi sacrum eloquium debet intelligi? In chorda etenim
+bon-stemp-circumcisio-s1	9	p136-2	augustine	sermones		cited		194. (alias 23. de Tempore) n. 2.	194.23.2	body-join+note-title	Augustinum … Serm. 194. (alias 23. de Tempore) n. 2.
+bon-stemp-circumcisio-s1	9	p136-8	john-damascene	de-fide-orthodoxa		cited		IV. c. 13.	4.13	body-join+note-title	Damascenus … De Fide orthod., IV. c. 13., ubi respicitur Isai. 6, 6.
+bon-stemp-circumcisio-s1	9	p138-7	augustine			cited		serm. 225.	225	no-title	August., serm. 225. in appendice (alias de Sanctis 47.) n. 3.
+bon-stemp-circumcisio-s1	9	p138-9	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 4.	1.7.4	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 7. n. 4.
+bon-stemp-circumcisio-s1	9	p139-2	ambrose	sermones		cited		30. (in appendice) n. 3.	30.3	body-join+note-title	Ambrosius … Serm. 30. (in appendice) n. 3.
+bon-stemp-epiphania-s1	9	p146-5	leo-the-great	sermones		cited				title	S. Leo Serm.
+bon-stemp-epiphania-s1	9	p148-2	jerome	epistolae		cited		130. (alias 8.) n. 14	130.8.14	title	Hieron. Epist. 130. (alias 8.) n. 14
+bon-stemp-epiphania-s1	9	p148-4	john-chrysostom	opus-imperfectum-in-matthaeum	true	cited				title	Chrysost. Opus imperfect.
+bon-stemp-epiphania-s1	9	p148-4	john-chrysostom	in-matthaeum		cited		homil. 2.	2	title	Chrysost. … in Matth. homil. 2.
+bon-stemp-epiphania-s1	9	p149-2	glossa			same-passage				here	Glossa in hunc locum est ordinaria apud Lyranum.
+bon-stemp-epiphania-s1	9	p149-5	john-chrysostom	opus-imperfectum-in-matthaeum	true	cited				body-join+note-title	Chrysostomus … Opus imperfect. in Matth. homil. 2. De eo quod supra dicitur de cometis, cfr. Plinius, Natural. Histor. II. c.
+bon-stemp-epiphania-s1	9	p149-5	john-chrysostom	in-matthaeum		cited		2.	2	body-join+continued	… in Matth. homil. 2.
+bon-stemp-epiphania-s1	9	p150-4	leo-the-great	sermones		cited		7.	7	body-join+note-title	Leo … Sermo 7. in Nativ. Domini, c. 1.
+bon-stemp-epiphania-s1	9	p151-1	augustine	epistolae		cited		138. c. 2. n. 14.	138.2.14	body-join+note-title	Augustinus … Epist. 138. c. 2. n. 14.
+bon-stemp-epiphania-s13	9	p168-10	john-chrysostom	opus-imperfectum-in-matthaeum	true	cited		homil. 2	2	body-join+note-title	Chrysostomum … Opus imperfect., homil. 2, ubi longior de hoc narratio.
+bon-stemp-epiphania-s2	9	p153-2	seneca	epistolae-ad-lucilium		cited		20. n. 7.	20.7	body-join+note-title	Seneca … Epist. 20. n. 7.
+bon-stemp-epiphania-s2	9	p153-4	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 11. n. 1.	2.11.1	title	Gregor. II. Homil. in Evang. homil. 11. n. 1.
+bon-stemp-epiphania-s3	9	p158-11	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-stemp-epiphania-s3	9	p159-11	hugh-of-st-victor	de-sacramentis		cited	1	p. X. c. 2.	1.10.2	body-join+note-title	Hugo … Libr. I. de Sacram., p. X. c. 2.
+bon-stemp-epiphania-s3	9	p159-13	dionysius	de-divinis-nominibus		cited		I. c. 1. § 3.	1.1.3	body-join+note-title	Dionysius … De Divin. Nomin. I. c. 1. § 3.
+bon-stemp-epiphania-s3	9	p161-2	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 10. n. 6.	1.10.6	title	Gregor. I. Homil. in Evang. homil. 10. n. 6.
+bon-stemp-epiphania-s4	9	p163-4	bernard			cited		serm. 2.	2	no-title	Bernard., serm. 2. in Purificat. B. M. V. n. 3.
+bon-stemp-epiphania-s4	9	p163-6	bernard	sermones		cited		23. n. 16. et 15.	23.16.15	body-join+note-title	Bernardus … Serm. 23. n. 16. et 15.
+bon-stemp-epiphania-s5	9	p165-1	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 2.	1.5.2	body-join+note-title	Gregorii … Libr. I. Homil. in Evang. homil. 5. n. 2. — Sequitur Matth. 4, 20.
+bon-stemp-infra-octavam-epiphaniae-s1	9	p172-6	bernard	sermones		cited		25.	25	body-join+note-title	Bernardus … Sermo 25. in Cant. n. 8., ubi respicitur Ps. 117, 15. et Gal. 6, 14.
+bon-stemp-infra-octavam-epiphaniae-s1	9	p173-2	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-stemp-infra-octavam-epiphaniae-s1	9	p173-4	augustine	contra-faustum		cited	10	Cap. 14.	10.14	body-join+title	Augustinus … Cap. 14.
+bon-stemp-infra-octavam-epiphaniae-s8	9	p178-1	dionysius	de-caelesti-hierarchia		cited		c. 7. § 1	7.1	body-join+note-title	Dionysium … De Caelest. Hierarch. c. 7. § 1, ubi textus versionis pro plenitudinis habet pulcritudinis.
+bon-stemp-infra-octavam-nativitatis-s1	9	p130-7	isidore	etymologiae		cited	12	c. 4. n. 40.	12.4.40	body-join+note-title	Isidorum … Libr. XII. Etymol. c. 4. n. 40.
+bon-stemp-nativitas-domini-s1	9	p102-9	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-stemp-nativitas-domini-s1	9	p102-9	bede	in-lucam		cited		c. 2, lib. I. c. 6.	2.1.6	title	Beda in Evang. Lucae c. 2, lib. I. c. 6.
+bon-stemp-nativitas-domini-s1	9	p103-2	bernard	sermones		cited				title	Bernard. Serm.
+bon-stemp-nativitas-domini-s1	9	p103-3	augustine	de-doctrina-christiana		cited	1	Cap. 13. n. 12.	1.13.12	body-join+title	Augustinus … Cap. 13. n. 12.
+bon-stemp-nativitas-domini-s1	9	p103-8	jerome	epistolae		cited		53. (alias 103.) n. 1.	53.103.1	body-join+note-title	Hieronymus … Epist. 53. (alias 103.) n. 1.
+bon-stemp-nativitas-domini-s1	9	p104-2	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-stemp-nativitas-domini-s1	9	p104-9	bernard	sermones		cited		33. n. 4.	33.4	body-join+note-title	Bernardus … Serm. 33. n. 4.
+bon-stemp-nativitas-domini-s1	9	p104-11	augustine	de-libero-arbitrio		cited	2	c. 16. n. 43.	2.16.43	title	Augustini … II. de Lib. Arbitr. c. 16. n. 43.
+bon-stemp-nativitas-domini-s1	9	p104-12	augustine	de-libero-arbitrio		cited	2	c. 16. n. 43.	2.16.43	body-join+title	Augustinus … Libr. II. c. 16. n. 43. Sequitur Damasc., de Fide orthod. II. c. 6.
+bon-stemp-nativitas-domini-s1	9	p104-12	john-damascene	de-fide-orthodoxa		cited		II. c. 6.	2.6	title	Damasc. de Fide orthod. II. c. 6.
+bon-stemp-nativitas-domini-s1	9	p105-4	augustine	de-trinitate		cited	1	Cap. 13, n. 30	1.13.30	body-join+title	Augustinus … Cap. 13, n. 30; sequitur ibid. n. 31.
+bon-stemp-nativitas-domini-s1	9	p105-6	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 10. n. 7.	1.10.7	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 10. n. 7.
+bon-stemp-nativitas-domini-s1	9	p105-8	augustine	de-doctrina-christiana		cited	2	Cap. 7. n. 11.	2.7.11	body-join+title	Augustinus … Cap. 7. n. 11. Sequitur August., II. de Trin. c. 17. n. 28.
+bon-stemp-nativitas-domini-s1	9	p105-8	augustine	de-trinitate		cited	2	c. 17. n. 28.	2.17.28	title	August. II. de Trin. c. 17. n. 28.
+bon-stemp-nativitas-domini-s1	9	p105-9	augustine	de-trinitate		cited	10	Cap. 17. n. 23	10.17.23	body-join+title	Augustinus … Cap. 17. n. 23, ubi respicitur II. Cor. 4, 16.
+bon-stemp-nativitas-domini-s1	9	p105-11	augustine	sermones		cited		2.	2	title	August. Sermo 2.
+bon-stemp-nativitas-domini-s1	9	p105-11	augustine	enarrationes-in-psalmos		cited		90. n. 13.	90.13	title	August. … in Ps. 90. n. 13.
+bon-stemp-nativitas-domini-s1	9	p105-13	augustine	de-trinitate		cited	10	Cap. 9. n. 16	10.9.16	body-join+title	Augustinus … Cap. 9. n. 16; sequitur c. 25. n. 45.
+bon-stemp-nativitas-domini-s1	9	p106-2	augustine	de-trinitate		cited		c. 30. n. 1.	30.1	anaphor	August., loc. cit. c. 30. n. 1.
+bon-stemp-nativitas-domini-s2	9	p107-7	augustine	de-trinitate		cited	9	Cap. 7. n. 12	9.7.12	body-join+title	Augustinum … Cap. 7. n. 12; sequitur: Nemo enim volens aliquid facit, quod non in corde suo prius dixerit. — In seqq. aliqu
+bon-stemp-nativitas-domini-s2	9	p108-2	leo-the-great			cited		serm. I.	1	no-title	S. Leo, serm. I. de Nativ. Dom. c. 1.
+bon-stemp-nativitas-domini-s2	9	p108-6	augustine	de-trinitate		cited	7	c. 3. n. 5.	7.3.5	title	August. VII. de Trin. c. 3. n. 5.
+bon-stemp-nativitas-domini-s2	9	p109-7	bernard			cited		serm. 2.	2	no-title	Bernard., serm. 2. in Cant. n. 3, ubi respicitur I. Tim. 2, 5.
+bon-stemp-nativitas-domini-s2	9	p109-9	bernard			cited		serm. 3.	3	no-title	Bernard., serm. 3. in Nativ. Dom. n. 4.
+bon-stemp-nativitas-domini-s2	9	p109-11	gregory-the-great	moralia		cited	10	Cap. 30. n. 37.	10.30.37	body-join+title	Gregorius … Cap. 30. n. 37.
+bon-stemp-nativitas-domini-s2	9	p109-12	augustine	sermones		cited		176. (alias 10. de Verbis Apost.) c. 5. n. 5.	176.10.5.5	body-join+note-title	Augustinus … Serm. 176. (alias 10. de Verbis Apost.) c. 5. n. 5.
+bon-stemp-nativitas-domini-s22	9	p123-3	jerome	in-isaiam		cited	5	19, 1	5.19.1	body-join+note-title	Hieronymus … Libr. V. Comment. in Isai. 19, 1; sequitur Ps. 96, 11.
+bon-stemp-nativitas-domini-s26	9	p125-2	anselm	de-conceptu-virginali		cited		c. 18.	18	body-join+note-title	Anselmus … De Conceptu Virgin. c. 18.
+bon-stemp-nativitas-domini-s28	9	p129-1	ovid	metamorphoses		cited	2	v. 30. seqq.	2.30	title	Ovid. II. Metamorph. v. 30. seqq.
+bon-stemp-nativitas-domini-s3	9	p110-11	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. I. in Vigilia Nativit. n. 1. et super Missus est, homil. 2. n. 9.
+bon-stemp-nativitas-domini-s3	9	p111-1	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-stemp-nativitas-domini-s3	9	p111-4	bernard	epistolae		cited		114. n. 1	114.1	body-join+note-title	Bernardus … Epist. 114. n. 1, nonnullis hic omissis.
+bon-stemp-nativitas-domini-s4	9	p113-5	aristotle	meteorologica		cited	3	c. 2.	3.2	title	Aristot. III. Meteor. c. 2.
+bon-stemp-nativitas-domini-s4	9	p113-6	aristotle	meteorologica		cited				anaphor	Aristot., loc. cit.
+bon-stemp-nativitas-domini-s4	9	p113-8	aristotle	meteorologica		cited				anaphor	Aristot., loc. cit.
+bon-stemp-nativitas-domini-s6	9	p114-10	john-damascene	de-fide-orthodoxa		cited	2	c. 11.	2.11	body-join+note-title	Damascenum … Libr. II. de Fide orthod. c. 11.
+bon-stemp-nativitas-domini-s6	9	p114-11	peter-comestor	historia-scholastica		cited				title	Petr. Comestor Historia scholast.
+bon-stemp-nativitas-domini-s6	9	p114-12	isidore	etymologiae		cited	4	c. 3. n. 3.	4.3.3	title	Isidor. IV. Etymolog. c. 3. n. 3.
+bon-stemp-nativitas-domini-s6	9	p115-3	isidore	etymologiae		cited	10	Cap. 3.	10.3	body-join+title	Isidorum … Cap. 3.
+bon-stemp-nativitas-domini-s6	9	p115-6	isidore	etymologiae		cited	14	c. 3. n. 4	14.3.4	body-join+note-title	Isidorum … Libr. XIV. Etymolog. c. 3. n. 4; sequitur Gen. 3, 24. et c. 2, 8.
+bon-stemp-post-epiphaniam-4-s1	9	p189-1	jerome			cited		epist. 122. (alias 46.)	122.46	no-title	Hieron., epist. 122. (alias 46.) ad Rusticum, n. 1. in fine et n. 2, ubi citatur Ier. 3, 7.
+bon-stemp-post-epiphaniam-4-s5	9	p192-4	aristotle	meteorologica		cited	1	Cap. 2	1.2	body-join+title	Philosophus … Cap. 2; cfr. B. Albert., II. Meteor. c. 11. seq. Vide etiam Eccle. 1, 7.
+bon-stemp-post-epiphaniam-4-s5	9	p192-5	albert-the-great			cited		c. 7.	7	anaphor-unresolved	B. Albert., loc. cit. c. 7.
+bon-stemp-post-epiphaniam-4-s5	9	p192-6	albert-the-great			cited		c. 16.	16	anaphor-unresolved	B. Albert., loc. cit. c. 16.
+bon-stemp-post-epiphaniam-4-s5	9	p192-7	albert-the-great			cited		c. 16.	16	anaphor-unresolved	B. Albert., loc. cit. c. 16.
+bon-stemp-post-epiphaniam-4-s5	9	p192-8	bede	de-temporum-ratione		cited		c. 29.	29	title	Beda de Temporum ratione c. 29.
+bon-stemp-post-epiphaniam-4-s5	9	p192-8	macrobius	in-somnium-scipionis		cited		c. 6.	6	title	Macrob. … Somnio Scipionis c. 6.
+bon-stemp-post-epiphaniam-5-s1	9	p192-12	dionysius	de-caelesti-hierarchia		cited		c. 1. § 3.	1.3	body-join+note-title	Dionysium … De Caelesti Hierarch., c. 1. § 3. — Sequitur Gen. 1, 26.
+bon-stemp-post-epiphaniam-5-s1	9	p193-1	aristotle	physica		cited	2	text. 1.	2.1	title	Aristot. II. Physic. text. 1.
+bon-stemp-vigilia-nativitatis-s1	9	p88-4	augustine	de-trinitate		cited	8	c. 10. n. 14.	8.10.14	title	August. VIII. de Trin. c. 10. n. 14.
+bon-stemp-vigilia-nativitatis-s1	9	p90-1	hugh-of-st-victor	de-arrha-animae		cited				body-join+note-title	Hugo … De Arrha animae (ed. Migne, Patrol. lat. tom. 176 col. 961).
+bon-stemp-vigilia-nativitatis-s1	9	p91-12	augustine	enarrationes-in-psalmos		cited		67, 7.	67.7	title	August. Enarrat. in Ps. 67, 7.
+bon-stemp-vigilia-nativitatis-s1	9	p92-18	boethius	de-consolatione		cited	5		5	title	Boethius V. de Consol.
+bon-stemp-vigilia-nativitatis-s11	9	p98-11	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. in Domin. infra Octavam Assumt. B. V. M. n. 2, ubi respicitur Ioan. 1, 16.
+bon-stemp-vigilia-nativitatis-s11	9	p98-12	ambrose	in-lucam		cited		II. n. 1.	2.1	body-join+note-title	Ambrosius … Exposit. in Lucam, II. n. 1.
+bon-stemp-vigilia-nativitatis-s11	9	p98-13	augustine	de-sancta-virginitate		cited		c. 6. n. 6.	6.6	body-join+note-title	Augustinus … De Sancta Virginitate, c. 6. n. 6. et de Symbolo ad Catechum. serm. alius, c. 1. n. 1, sed locus parum est mut
+bon-stemp-vigilia-nativitatis-s11	9	p98-13	augustine	de-symbolo-ad-catechumenos		cited				body-join+continued	… de Symbolo ad Catechum.
+bon-stemp-vigilia-nativitatis-s11	9	p99-3	augustine	de-trinitate		cited	1	c. 13. n. 28.	1.13.28	body-join+title	Augustinus … Libr. I. c. 13. n. 28. — De ingressu Dei in creaturam cfr. Bonav., Breviloq., p. II. c. 12.
+bon-stemp-vigilia-nativitatis-s12	9	p100-1	augustine	de-trinitate		cited	9	c. 7. n. 12.	9.7.12	body-join+note-title	Augustinus … Libr. IX. de Trin. c. 7. n. 12. De seq. loco V. de Trin. c. 14. n. 15; cfr. XV. de Trin. c. 26. n. 47; serm. 7
+bon-stemp-vigilia-nativitatis-s12	9	p100-1	augustine	contra-maximinum		cited	2	c. 24. n. 1.	2.24.1	body-join+continued	… II. contra Maxim. c. 24. n. 1.
+bon-stemp-vigilia-nativitatis-s4	9	p94-4	alan-of-lille	regulae-theologicae		cited		regul. 7.	7	title	Alanus ab Insulis Theolog. Regul. regul. 7.

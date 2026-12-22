@@ -384,6 +384,8 @@ def scan_scripture_apparatus(text, cfg):
                 key = numbered_book_key(key, n, meta)
         chap, verse = int(m.group(2)), (int(m.group(3)) if m.group(3) else None)
         raw, vend = m.group(0), (int(m.group(4)) if m.group(4) else None)
+        if key == "Iudae" and chap > 1:      # `Iud. 13, 18`: Jude has one chapter, so Judges is meant
+            key = "Iudic"
         if verse is None and "\n" not in raw:
             # W41 (ruling 147): the point-for-comma misprint `Ps. 10. 7.` — `Book C. V.`
             # was filed chapter-level. Read the verse only when nothing that makes the

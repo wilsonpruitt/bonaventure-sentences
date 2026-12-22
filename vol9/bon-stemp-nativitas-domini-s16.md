@@ -6,7 +6,7 @@ division: 6
 liturgical_day: "In Nativitate Domini"
 type: sermo
 sermo: 16
-thema_ref: "Esdr* 8:52"
+thema_ref: "4Esdr 8:52"
 title_la: "Vobis apertus est paradisus, plantata est arbor vitae"
 title_en: "To you paradise is opened, the tree of life is planted"
 title_is_incipit: true
