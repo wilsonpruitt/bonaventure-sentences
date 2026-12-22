@@ -34,10 +34,13 @@ def leaf(vol, p):
         url = f"https://archive.org/download/{item}/page/n{p + off}.jpg"
         os.makedirs(os.path.dirname(path), exist_ok=True)
         part = f"{path}.{os.getpid()}.part"
-        for go in range(20):                     # the archive often cuts a transfer short: resume where it stopped
-            if subprocess.run(["curl", "-sfL", "-C", "-", "--max-time", "120", "-o", part, url]).returncode == 0:
+        for go in range(40):                     # the archive often cuts a transfer short, and only some of its
+            r = subprocess.run(["curl", "-sfL", "-C", "-", "--max-time", "120", "-o", part, url]).returncode
+            if r == 0:                           # servers can resume: where one cannot, start the page again
                 break
-            time.sleep(2)
+            if r != 18 and os.path.exists(part):
+                os.remove(part)
+            time.sleep(min(2 + go, 10))
         else:
             sys.exit(f"p. {p}: could not fetch {url}")
         im = Image.open(part).convert("L"); im.load(); os.remove(part)
