@@ -66,11 +66,16 @@ def columns(page):
     im = Image.open(f"{ROOT}/raw/vision/vol9/p-{page:03d}.png")
     a = np.asarray(im) < 130
     H, W = a.shape
-    band = a[int(H * .1):int(H * .3), int(W * .33):int(W * .67)]
-    x = int(W * .33) + int(np.convolve(band.sum(0), np.ones(5), "same").argmax())
-    part = np.asarray(im)[int(H * .4):int(H * .87), x - 150:x + 150] < 165
-    rows = np.array([part[i:i + 5].any(0).mean() for i in range(len(part) - 5)])   # short footer rule, slightly skewed
-    y = int(H * .4) + int(rows.argmax()) if rows.max() > .8 else sys.exit(f"p. {page}: footer rule not found")
+    for top, foot in ((.1, .3), (.42, .7)):      # the second band is for a page that opens under a full-width heading
+        band = a[int(H * top):int(H * foot), int(W * .33):int(W * .67)]
+        x = int(W * .33) + int(np.convolve(band.sum(0), np.ones(5), "same").argmax())
+        part = np.asarray(im)[int(H * .4):int(H * .87), x - 150:x + 150] < 165
+        rows = np.array([part[i:i + 5].any(0).mean() for i in range(len(part) - 5)])   # short footer rule, slightly skewed
+        if rows.max() > .8:
+            break
+    else:
+        sys.exit(f"p. {page}: footer rule not found; NO page was compared")
+    y = int(H * .4) + int(rows.argmax())
     side = [(max(0, x - 900), x - 9), (x + 9, min(W, x + 900))]
     return im, [(x0, t, x1, b) for t, b in ((int(H * .055), y - 4), (y + 10, int(H * .87)))[:1 + NOTES] for x0, x1 in side]
 

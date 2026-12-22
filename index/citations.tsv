@@ -56927,6 +56927,277 @@ bon-ssanct-ioannes-baptista-s1	9	apparatus:p543-2	p543-2	scripture	apparatus-exp
 bon-ssanct-ioannes-baptista-s1	9	apparatus:p543-3	p543-3	scripture	apparatus-explicit	Ioan. 8, 12	Ioan 8:12	A	verse			
 bon-ssanct-ioannes-baptista-s1	9	apparatus:p543-3	p543-3	scripture	apparatus-explicit	Ps. 30, 12	Ps 30:12	A	verse			
 bon-ssanct-ioannes-baptista-s1	9	apparatus:p543-4	p543-4	scripture	apparatus-explicit	Ioan. 1, 29	Ioan 1:29	A	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p23-2	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:28	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p24-4	scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24:3	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p24-6	scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24:24	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body		scripture	body-ordinal	ad Thessalonicenses secundo	2Thess 2	C	chapter			
+bon-stemp-adventus-1-s1	9	latin_body	p24-9	scripture	body-ordinal	Ecclesiastici quadragesimo tertio	Eccli 43:7	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p24-10	scripture	body-ordinal	Sapientiae secundo	Sap 2:8	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p25-2	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:10	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p25-8	scripture	body-ordinal	Threnorum tertio	Thren 3:28	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p25-10	scripture	body-ordinal	Esdrae quarto	Esdr* 4:58	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p26-2	scripture	body-ordinal	Iob decimo nono	Iob 19:25	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p26-6	scripture	body-ordinal	Petri primo	1Petr 1:18	B	verse			
+bon-stemp-adventus-1-s1	9	latin_body	p26-9	scripture	body-ordinal	Ieremiae trigesimo primo	Ierem 31:11	B	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p23-3	p23-3	scripture	body-book-note	Cap. 10, 6	Esth 10:6	B	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p23-3	p23-3	crossref	page	supra pag. 6	tom9:p6		forward			
+bon-stemp-adventus-1-s1	9	apparatus:p23-4	p23-4	scripture	apparatus-explicit	Luc. 21, 25	Luc 21:25	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-1	p24-1	scripture	apparatus-explicit	Matth. 24, 8	Matth 24:8	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-2	p24-2	scripture	apparatus-explicit	Matth. 2, 1	Matth 2:1	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-2	p24-2	scripture	apparatus-explicit	Luc. 23, 45	Luc 23:45	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-2	p24-2	scripture	apparatus-explicit	Matth. 27, 51	Matth 27:51	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-3	p24-3	scripture	apparatus-explicit	Phil. 2, 11	Phil 2:11	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-3	p24-3	scripture	apparatus-explicit	Matth. 28, 18	Matth 28:18	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-3	p24-3	scripture	apparatus-explicit	Phil. 2, 10	Phil 2:10	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p24-6	p24-6	scripture	apparatus-explicit	II. Thess. 2, 8-10	2Thess 2:8-10	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-1	p25-1	scripture	apparatus-explicit	Matth. 3, 12	Matth 3:12	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-1	p25-1	scripture	apparatus-explicit	Apoc. 12, 4	Apoc 12:4	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-2	p25-2	scripture	anaphor->body-ordinal	ibid. v. 25	Luc 21:25	B	verse	yes	body: Lucae vigesimo primo	
+bon-stemp-adventus-1-s1	9	apparatus:p25-2	p25-2	scripture	apparatus-explicit	Matth. 10, 21	Matth 10:21	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-3	p25-3	crossref	page	tom. VII. pag. 535	bon-luc-c21-v25-27		chunk			
+bon-stemp-adventus-1-s1	9	apparatus:p25-4	p25-4	scripture	apparatus-explicit	Luc. 21, 26	Luc 21:26	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-5	p25-5	scripture	apparatus-explicit	Psalm. 24, 1	Ps 24:1	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-7	p25-7	scripture	apparatus-explicit	Psalm. 24, 4	Ps 24:4	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-9	p25-9	scripture	apparatus-explicit	Coloss. 3, 2	Col 3:2	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-11	p25-11	scripture	apparatus-explicit	Sap. 8, 21	Sap 8:21	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-12	p25-12	scripture	apparatus-explicit	Psalm. 85, 4	Ps 85:4	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p25-12	p25-12	scripture	apparatus-explicit	Ps. 58, 2	Ps 58:2	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p26-1	p26-1	scripture	apparatus-explicit	Psalm. 93, 19	Ps 93:19	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p26-3	p26-3	scripture	apparatus-explicit	Phil. 3, 21	Phil 3:21	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p26-4	p26-4	scripture	apparatus-explicit	I. Cor. 13, 12	1Cor 13:12	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p26-7	p26-7	scripture	apparatus-explicit	Rom. 7, 14	Rom 7:14	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p26-8	p26-8	scripture	apparatus-explicit	Matth. 22, 30	Matth 22:30	A	verse			
+bon-stemp-adventus-1-s1	9	apparatus:p26-10	p26-10	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
+bon-stemp-adventus-1-s10	9	latin_body	p35-6	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:25	B	verse			
+bon-stemp-adventus-1-s10	9	apparatus:p35-5	p35-5	scripture	body-book-note	Cap. 21, 25-33	Luc 21:25-33	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p35-8	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:25	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-1	scripture	body-ordinal	Lucae secundo	Luc 2:12	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-2	scripture	body-ordinal	Isaiae undecimo	Isai 11:10	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-4	scripture	body-ordinal	Isaiae vigesimo	Isai 20:3	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-6	scripture	body-ordinal	Apocalypsis duodecimo	Apoc 12:1	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-7	scripture	body-ordinal	Isaiae sexagesimo secundo	Isai 62:10	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-8	scripture	body-ordinal	Isaiae quadragesimo nono	Isai 49:22	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-10	scripture	body-ordinal	Sapientiae decimo sexto	Sap 16:6	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-11	scripture	body-ordinal	Sapientiae decimo	Sap 10:16	B	verse			
+bon-stemp-adventus-1-s11	9	latin_body	p36-13	scripture	body-ordinal	Ecclesiastici quadragesimo quinto	Eccli 45:14	B	verse			
+bon-stemp-adventus-1-s11	9	apparatus:p36-3	p36-3	scripture	apparatus-explicit	Ioan. 11, 52	Ioan 11:52	A	verse			
+bon-stemp-adventus-1-s11	9	apparatus:p36-12	p36-12	scripture	apparatus-explicit	Psalm. 73, 4	Ps 73:4	A	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p36-15	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:25	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p36-17	scripture	body-ordinal	Ecclesiastici vigesimo sexto	Eccli 26:21	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p36-18	scripture	body-ordinal	Ecclesiastici quadragesimo tertio	Eccli 43:4	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-1	scripture	body-ordinal	Ecclesiastici quadragesimo	Eccli 40:16	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-2	scripture	body-ordinal	Ecclesiastae primo	Eccle 1:5	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-3	scripture	body-ordinal	Esdrae quarto	Esdr* 4:34	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-5	scripture	body-ordinal	Ecclesiastici quadragesimo tertio	Eccli 43:6	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-7	scripture	body-ordinal	Ecclesiastici quadragesimo tertio	Eccli 43:7	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-8	scripture	body-ordinal	Baruch tertio	Baruch 3:34	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-9	scripture	body-ordinal	Danielis duodecimo	Dan 12:3	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-10	scripture	body-ordinal	Ecclesiastici quadragesimo tertio	Eccli 43:10	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-12	scripture	body-ordinal	Apocalypsis octavo	Apoc 8:12	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-13	scripture	body-ordinal	Ezechielis trigesimo secundo	Ezech 32:7	B	verse			
+bon-stemp-adventus-1-s12	9	latin_body	p37-14	scripture	body-ordinal	Apocalypsis sexto	Apoc 6:12	B	verse			
+bon-stemp-adventus-1-s12	9	apparatus:p37-6	p37-6	scripture	apparatus-explicit	Psalm. 88, 38	Ps 88:38	A	verse			
+bon-stemp-adventus-1-s13	9	latin_body	p37-18	scripture	body-ordinal	ad Titum tertio	Tit 3:4	B	verse			
+bon-stemp-adventus-1-s13	9	latin_body	p37-23	scripture	body-ordinal	Ecclesiastici quadragesimo tertio	Eccli 43:2	B	verse			
+bon-stemp-adventus-1-s13	9	latin_body	p38-1	scripture	body-ordinal	Proverbiorum tertio	Prov 3:14	B	verse			
+bon-stemp-adventus-1-s13	9	latin_body	p38-3	scripture	body-ordinal	Canticorum secundo	Cant 2:3	B	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p37-16	p37-16	scripture	apparatus-explicit	Psalm. 84, 13	Ps 84:13	A	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p37-17	p37-17	scripture	apparatus-explicit	Eccli. 48, 27	Eccli 48:27	A	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p37-19	p37-19	scripture	apparatus-explicit	Psalm. 50, 20	Ps 50:20	A	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p37-20	p37-20	scripture	apparatus-explicit	Psalm. 64, 12	Ps 64:12	A	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p37-21	p37-21	scripture	apparatus-explicit	Psalm. 84, 2	Ps 84:2	A	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p37-22	p37-22	scripture	body-book-note	Cap. 2, 6	Gen 2:6	B	verse			
+bon-stemp-adventus-1-s13	9	apparatus:p38-2	p38-2	scripture	apparatus-explicit	Psalm. 1, 3	Ps 1:3	A	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p38-5	scripture	body-ordinal	Matthaei vigesimo primo	Matth 21:5	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p38-10	scripture	body-ordinal	Malachiae tertio	Malach 3:1	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p38-11	scripture	body-ordinal	Canticorum quinto	Cant 5:1	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p38-12	scripture	body-ordinal	Isaiae quadragesimo	Isai 40:10	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p38-14	scripture	body-ordinal	Ioannis duodecimo	Ioan 12:46	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p39-1	scripture	body-ordinal	Lucae duodecimo	Luc 12:49	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p39-2	scripture	body-ordinal	Zachariae nono	Zach 9:9	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p39-4	scripture	body-ordinal	Ioannis tertio	Ioan 3:17	B	verse			
+bon-stemp-adventus-1-s14	9	latin_body	p39-5	scripture	body-ordinal	Ioannis decimo sexto	Ioan 16:28	B	verse			
+bon-stemp-adventus-1-s14	9	apparatus:p38-5	p38-5	scripture	apparatus-explicit	Isai. 62, 11	Isai 62:11	A	verse			
+bon-stemp-adventus-1-s14	9	apparatus:p38-13	p38-13	scripture	apparatus-explicit	Psalm. 79, 3	Ps 79:3	A	verse			
+bon-stemp-adventus-1-s14	9	apparatus:p39-3	p39-3	scripture	apparatus-explicit	Rom. 12, 21	Rom 12:21	A	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-7	scripture	body-ordinal	Matthaei vigesimo primo	Matth 21:9	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-9	scripture	body-ordinal	Deuteronomii vigesimo octavo	Deut 28:6	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-10	scripture	body-ordinal	Regum vigesimo quinto	1Reg 25:32	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-11	scripture	body-ordinal	Deuteronomii trigesimo tertio	Deut 33:24	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-12	scripture	body-ordinal	Ioannis quinto	Ioan 5:43	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-13	scripture	body-ordinal	Iudith tertio	Iudith 3:6	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-14	scripture	body-ordinal	Ioannis decimo octavo	Ioan 18:37	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-15	scripture	body-ordinal	Lucae decimo nono	Luc 19:10	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-16	scripture	body-ordinal	Zachariae nono	Zach 9:9	B	verse			
+bon-stemp-adventus-1-s15	9	latin_body	p39-17	scripture	body-ordinal	Ioannis tertio	Ioan 3:31	B	verse			
+bon-stemp-adventus-1-s15	9	apparatus:p39-8	p39-8	scripture	apparatus-explicit	Luc. 1, 42	Luc 1:42	A	verse			
+bon-stemp-adventus-1-s16	9	latin_body	p39-19	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:28	B	verse			
+bon-stemp-adventus-1-s16	9	latin_body	p40-4	scripture	body-ordinal	Ecclesiastici vigesimo	Eccli 20:11	B	verse			
+bon-stemp-adventus-1-s16	9	latin_body	p40-5	scripture	body-ordinal	Matthaei decimo septimo	Matth 17:8	B	verse			
+bon-stemp-adventus-1-s16	9	latin_body	p40-6	scripture	body-ordinal	Threnorum tertio	Thren 3:41	B	verse			
+bon-stemp-adventus-1-s16	9	latin_body	p40-8	scripture	body-ordinal	Isaiae quinquagesimo secundo	Isai 52:8	B	verse			
+bon-stemp-adventus-1-s16	9	latin_body	p40-9	scripture	body-ordinal	Iob undecimo	Iob 11:15	B	verse			
+bon-stemp-adventus-1-s16	9	apparatus:p40-1	p40-1	scripture	apparatus-explicit	Ioan. 12, 13	Ioan 12:13	A	verse			
+bon-stemp-adventus-1-s16	9	apparatus:p40-2	p40-2	scripture	apparatus-explicit	Psalm. 24, 1	Ps 24:1	A	verse			
+bon-stemp-adventus-1-s16	9	apparatus:p40-7	p40-7	scripture	apparatus-explicit	Psalm. 118, 48	Ps 118:48	A	verse			
+bon-stemp-adventus-1-s16	9	apparatus:p40-10	p40-10	scripture	apparatus-explicit	Psalm. 24, 1	Ps 24:1	A	verse			
+bon-stemp-adventus-1-s17	9	latin_body	p40-13	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:31	B	verse			
+bon-stemp-adventus-1-s17	9	latin_body	p40-16	scripture	body-ordinal	ad Philippenses quarto	Phil 4:4	B	verse			
+bon-stemp-adventus-1-s17	9	apparatus:p40-14	p40-14	scripture	apparatus-explicit	Psalm. 84, 10	Ps 84:10	A	verse			
+bon-stemp-adventus-1-s17	9	apparatus:p40-15	p40-15	scripture	apparatus-explicit	Psalm. 118, 151	Ps 118:151	A	verse			
+bon-stemp-adventus-1-s17	9	apparatus:p40-17	p40-17	scripture	apparatus-explicit	Psalm. 144, 18	Ps 144:18	A	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-2	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:27	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-4	scripture	body-ordinal	Regum decimo octavo	3Reg 18:44	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-5	scripture	body-ordinal	Apocalypsis decimo quarto	Apoc 14:14	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-6	scripture	body-ordinal	Apocalypsis decimo	Apoc 10:1	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-7	scripture	body-ordinal	Ecclesiastici trigesimo quinto	Eccli 35:26	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-8	scripture	body-ordinal	Matthaei vigesimo sexto	Matth 26:64	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-9	scripture	body-ordinal	Ezechielis primo	Ezech 1:4	B	verse			
+bon-stemp-adventus-1-s18	9	latin_body	p41-11	scripture	body-ordinal	Danielis septimo	Dan 7:13	B	verse			
+bon-stemp-adventus-1-s18	9	apparatus:p41-10	p41-10	scripture	apparatus-explicit	Psalm. 96, 2	Ps 96:2	A	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p41-14	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:33	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p41-16	scripture	body-ordinal	Iob octavo	Iob 8:9	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p41-18	scripture	body-ordinal	Iacobi primo	Iac 1:10	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p41-19	scripture	body-ordinal	Petri tertio	2Petr 3:10	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p42-2	scripture	body-ordinal	Isaiae vigesimo tertio	Isai 23:10	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p42-3	scripture	body-ordinal	Iob nono	Iob 9:25	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p42-4	scripture	body-ordinal	Ecclesiastici vigesimo quarto	Eccli 24:26	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p42-6	scripture	body-ordinal	Ioannis decimo tertio	Ioan 13:1	B	verse			
+bon-stemp-adventus-1-s19	9	latin_body	p42-8	scripture	body-ordinal	Lucae duodecimo	Luc 12:37	B	verse			
+bon-stemp-adventus-1-s19	9	apparatus:p41-17	p41-17	scripture	apparatus-explicit	Psalm. 89, 6	Ps 89:6	A	verse			
+bon-stemp-adventus-1-s19	9	apparatus:p42-1	p42-1	crossref	logical	IV. Sent. d. 48. a. 2. q. 1	bon-sent-IV-d48-a2-q1		chunk			
+bon-stemp-adventus-1-s19	9	apparatus:p42-5	p42-5	crossref	logical	II. Sent. d. 4. a. 3. q. 1.	bon-sent-II-d4-a3-q1		chunk			
+bon-stemp-adventus-1-s19	9	apparatus:p42-7	p42-7	scripture	apparatus-explicit	Psalm. 41, 5	Ps 41:5	A	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p27-2	scripture	body-ordinal	Aggaei secundo	Agg 2:8	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body		scripture	body-ordinal	Ecclesiastae octavo	Eccle 8	C	chapter			
+bon-stemp-adventus-1-s2	9	latin_body	p27-5	scripture	body-ordinal	ad Ephesios secundo	Eph 2:14	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p28-3	scripture	body-ordinal	Osee decimo	Osee 10:12	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p28-4	scripture	body-ordinal	Isaiae vigesimo sexto	Isai 26:10	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p28-5	scripture	body-ordinal	Zachariae nono	Zach 9:9	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p28-11	scripture	body-ordinal	Regum decimo	3Reg 10:24	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p29-1	scripture	body-ordinal	Isaiae vigesimo sexto	Isai 26:9	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p29-2	scripture	body-ordinal	Proverbiorum tertio	Prov 3:15	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p29-3	scripture	body-ordinal	Canticorum secundo	Cant 2:3	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p29-5	scripture	body-ordinal	Actuum undecimo	Act 11:17	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p29-7	scripture	body-ordinal	Isaiae vigesimo sexto	Isai 26:2	B	verse			
+bon-stemp-adventus-1-s2	9	latin_body	p29-9	scripture	body-ordinal	Isaiae ultimo	Isai 66:12	B	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p27-2	p27-2	scripture	apparatus-explicit	Eccle. 8, 6	Eccle 8:6	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p27-3	p27-3	scripture	apparatus-explicit	Dan. 7, 9	Dan 7:9	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p27-4	p27-4	scripture	apparatus-explicit	II. Cor. 1, 3	2Cor 1:3	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-2	p28-2	scripture	apparatus-explicit	Ps. 76, 8	Ps 76:8	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-2	p28-2	scripture	apparatus-explicit	Cant. 1, 1	Cant 1:1	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-2	p28-2	scripture	apparatus-explicit	Gen. 37, 27	Gen 37:27	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-4	p28-4	scripture	apparatus-explicit	Iac. 2, 13	Iac 2:13	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-6	p28-6	scripture	apparatus-explicit	Ps. 19 	Ps 19	C	chapter			
+bon-stemp-adventus-1-s2	9	apparatus:p28-7	p28-7	scripture	apparatus-explicit	Matth. 21, 5	Matth 21:5	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-8	p28-8	scripture	apparatus-explicit	Matth. 20, 28	Matth 20:28	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-10	p28-10	scripture	apparatus-explicit	Psalm. 44, 3	Ps 44:3	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-10	p28-10	scripture	apparatus-explicit	Gen. 49, 26	Gen 49:26	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-10	p28-10	scripture	apparatus-explicit	Sap. 7, 26	Sap 7:26	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p28-10	p28-10	scripture	apparatus-explicit	I. Petr. 1, 12	1Petr 1:12	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p29-1	p29-1	scripture	apparatus-explicit	Ps. 35, 10	Ps 35:10	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p29-4	p29-4	scripture	apparatus-explicit	Psalm. 41, 2	Ps 41:2	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p29-6	p29-6	scripture	apparatus-explicit	Psalm. 116, 1	Ps 116:1	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p29-7	p29-7	scripture	apparatus-explicit	Ps. 23, 9	Ps 23:9	A	verse			
+bon-stemp-adventus-1-s2	9	apparatus:p29-8	p29-8	scripture	apparatus-explicit	Gen. 3, 24	Gen 3:24	A	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-10	scripture	body-ordinal	ad Romanos decimo tertio	Rom 13:11	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-11	scripture	body-ordinal	Ioannis quinto	Ioan 5:25	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-12	scripture	body-ordinal	Danielis decimo	Dan 10:11	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-13	scripture	body-ordinal	Ioannis duodecimo	Ioan 12:31	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-14	scripture	body-ordinal	ad Corinthios sexto	2Cor 6:2	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-16	scripture	body-ordinal	ad Romanos decimo	Rom 10:8	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-18	scripture	body-ordinal	ad Philippenses quarto	Phil 4:5	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-19	scripture	body-ordinal	Matthaei primo	Matth 1:21	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-20	scripture	body-ordinal	Isaiae quadragesimo sexto	Isai 46:4	B	verse			
+bon-stemp-adventus-1-s20	9	latin_body	p42-22	scripture	body-ordinal	ad Philippenses tertio	Phil 3:20	B	verse			
+bon-stemp-adventus-1-s20	9	apparatus:p42-15	p42-15	scripture	apparatus-explicit	Psalm. 84, 10	Ps 84:10	A	verse			
+bon-stemp-adventus-1-s20	9	apparatus:p42-17	p42-17	scripture	apparatus-explicit	Psalm. 144, 18	Ps 144:18	A	verse			
+bon-stemp-adventus-1-s20	9	apparatus:p42-21	p42-21	scripture	apparatus-explicit	Psalm. 43, 8	Ps 43:8	A	verse			
+bon-stemp-adventus-1-s21	9	latin_body	p42-24	scripture	body-ordinal	ad Romanos decimo tertio	Rom 13:14	B	verse			
+bon-stemp-adventus-1-s21	9	latin_body	p43-1	scripture	body-ordinal	ad Ephesios quarto	Eph 4:24	B	verse			
+bon-stemp-adventus-1-s21	9	latin_body	p43-2	scripture	body-ordinal	ad Colossenses tertio	Col 3:9	B	verse			
+bon-stemp-adventus-1-s21	9	latin_body	p43-3	scripture	body-ordinal	ad Ephesios sexto	Eph 6:14	B	verse			
+bon-stemp-adventus-1-s21	9	latin_body	p43-4	scripture	body-ordinal	ad Colossenses tertio	Col 3:12	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p43-8	scripture	body-ordinal	Exodi decimo quinto	Exod 15:11	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p43-9	scripture	body-ordinal	Proverbiorum decimo quinto	Prov 15:3	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Ieremiae decimo septimo	Ierem 17	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p43-10	scripture	body-ordinal	Ecclesiastici vigesimo tertio	Eccli 23:28	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	anaphor->body-ordinal	ibid	Eccli 23:28	B	verse	yes	Ecclesiastici vigesimo tertio	
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Ioannis ultimo	Ioan 21	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Danielis tertio	Dan 3	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Apocalypsis decimo sexto	Apoc 16	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Isaiae quinquagesimo quinto	Isai 55	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p43-16	scripture	body-ordinal	Ecclesiastici primo	Eccli 1:2	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p44-1	scripture	body-ordinal	Ecclesiastici vigesimo quarto	Eccli 24:6	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p44-2	scripture	body-ordinal	Deuteronomii vigesimo octavo	Deut 28:12	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p44-4	scripture	body-ordinal	Genesis undecimo	Gen 11:7	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p44-5	scripture	body-ordinal	ad Thessalonicenses quarto	1Thess 4:15	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Genesis decimo octavo	Gen 18	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p44-6	scripture	body-ordinal	Iudicum decimo quarto	Iudic 14:7	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Canticorum sexto	Cant 6	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p44-8	scripture	body-ordinal	Canticorum sexto	Cant 6:10	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p44-9	scripture	body-ordinal	Ioannis sexto	Ioan 6:51	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	anaphor->body-ordinal	ibid	Ioan 6:51	B	verse	yes	Ioannis sexto	
+bon-stemp-adventus-1-s22	9	latin_body	p44-10	scripture	body-ordinal	Esdrae nono	2Esdr 9:13	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Exodi decimo nono	Exod 19	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	anaphor->body-ordinal	ibid	Exod 19	C	chapter	yes	Exodi decimo nono	
+bon-stemp-adventus-1-s22	9	latin_body	p44-11	scripture	body-ordinal	Exodi decimo nono	Exod 19:18	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Lucae duodecimo	Luc 12	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p44-12	scripture	body-ordinal	Ioannis quinto	Ioan 5:4	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Lucae sexto	Luc 6	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p44-13	scripture	body-ordinal	Exodi decimo nono	Exod 19:14	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	ad Hebraeos decimo	Hebr 10	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p44-14	scripture	body-ordinal	Sapientiae decimo	Sap 10:13	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body	p45-1	scripture	body-ordinal	Exodi tertio	Exod 3:7	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	ad Ephesios quarto	Eph 4	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Matthaei tertio	Matth 3	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p45-2	scripture	body-ordinal	ad Ephesios quarto	Eph 4:10	B	verse			
+bon-stemp-adventus-1-s22	9	latin_body		scripture	body-ordinal	Genesis duodecimo	Gen 12	C	chapter			
+bon-stemp-adventus-1-s22	9	latin_body	p45-3	scripture	body-ordinal	Isaiae trigesimo octavo	Isai 38:8	B	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-6	p43-6	scripture	apparatus-explicit	Psalm. 143, 5	Ps 143:5	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-8	p43-8	scripture	apparatus-explicit	Ps. 88, 9	Ps 88:9	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-9	p43-9	scripture	apparatus-explicit	Ps. 93, 11	Ps 93:11	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-9	p43-9	scripture	apparatus-explicit	Ier. 17, 10	Ierem 17:10	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-10	p43-10	scripture	apparatus-explicit	Ioan. 21, 17	Ioan 21:17	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-11	p43-11	scripture	apparatus-explicit	Psalm. 134, 3	Ps 134:3	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-11	p43-11	scripture	apparatus-explicit	Ps. 145, 2	Ps 145:2	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-12	p43-12	scripture	apparatus-explicit	Psalm. 10, 8	Ps 10:8	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-12	p43-12	scripture	apparatus-explicit	Dan. 3, 26	Dan 3:26	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-12	p43-12	scripture	apparatus-explicit	Ps. 118, 137	Ps 118:137	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-12	p43-12	scripture	apparatus-explicit	Apoc. 16, 7	Apoc 16:7	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-13	p43-13	scripture	apparatus-explicit	Psalm. 85, 5	Ps 85:5	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-13	p43-13	scripture	apparatus-explicit	Ps. 129, 4	Ps 129:4	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-13	p43-13	scripture	apparatus-explicit	Isai. 55, 7	Isai 55:7	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-14	p43-14	scripture	apparatus-explicit	Psalm. 144, 8	Ps 144:8	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-14	p43-14	scripture	apparatus-explicit	Ps. 110, 4	Ps 110:4	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p43-15	p43-15	authority	authority:Bonav.	II. Sent. d. 2. p. II. a. 1. q. 2			excluded			
+bon-stemp-adventus-1-s22	9	apparatus:p44-3	p44-3	authority	authority:Bonav.	II. Sent. d. 2. p. II. dub. 2			excluded			
+bon-stemp-adventus-1-s22	9	apparatus:p44-5	p44-5	scripture	apparatus-explicit	Gen. 18, 20	Gen 18:20	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p44-6	p44-6	scripture	apparatus-explicit	Cant. 6, 1	Cant 6:1	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p44-9	p44-9	scripture	anaphor->body-ordinal	ibid. v. 50	Ioan 6:50	B	verse	yes	body: Ioannis sexto	
+bon-stemp-adventus-1-s22	9	apparatus:p44-10	p44-10	scripture	apparatus-explicit	Exod. 19, 25	Exod 19:25	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p44-11	p44-11	scripture	apparatus-explicit	Luc. 12, 49	Luc 12:49	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p44-12	p44-12	scripture	apparatus-explicit	Luc. 6, 17-19	Luc 6:17-19	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p44-13	p44-13	scripture	apparatus-explicit	Hebr. 10, 10	Hebr 10:10	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p45-1	p45-1	scripture	apparatus-explicit	Eph. 4, 9	Eph 4:9	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p45-1	p45-1	scripture	apparatus-explicit	Matth. 3, 15	Matth 3:15	A	verse			
+bon-stemp-adventus-1-s22	9	apparatus:p45-2	p45-2	scripture	apparatus-explicit	Gen. 12, 10	Gen 12:10	A	verse			
+bon-stemp-adventus-1-s3	9	latin_body	p29-12	scripture	body-ordinal	Genesis vigesimo septimo	Gen 27:27	B	verse			
+bon-stemp-adventus-1-s3	9	latin_body	p30-2	scripture	body-ordinal	Matthaei decimo tertio	Matth 13:44	B	verse			
+bon-stemp-adventus-1-s3	9	latin_body	p30-4	scripture	body-ordinal	Genesis vigesimo quarto	Gen 24:63	B	verse			
+bon-stemp-adventus-1-s3	9	latin_body	p30-5	scripture	body-ordinal	Canticorum septimo	Cant 7:11	B	verse			
+bon-stemp-adventus-1-s3	9	latin_body	p30-6	scripture	body-ordinal	Ieremiae quadragesimo primo	Ierem 41:8	B	verse			
+bon-stemp-adventus-1-s3	9	latin_body	p30-7	scripture	body-ordinal	Proverbiorum ultimo	Prov 31	C	chapter			
+bon-stemp-adventus-1-s3	9	apparatus:p29-11	p29-11	crossref	page	pag. 90			unresolvable			
+bon-stemp-adventus-1-s3	9	apparatus:p30-1	p30-1	scripture	apparatus-explicit	Coloss. 2, 3	Col 2:3	A	verse			
+bon-stemp-adventus-1-s3	9	apparatus:p30-3	p30-3	scripture	apparatus-explicit	Psalm. 49, 11	Ps 49:11	A	verse			
+bon-stemp-adventus-1-s4	9	latin_body	p30-9	scripture	body-ordinal	Ezechielis trigesimo primo	Ezech 31:3	B	verse			
+bon-stemp-adventus-1-s4	9	latin_body	p30-14	scripture	body-ordinal	Ecclesiastici vigesimo quarto	Eccli 24:17	B	verse			
+bon-stemp-adventus-1-s4	9	latin_body	p30-16	scripture	body-ordinal	Ecclesiastici quinquagesimo	Eccli 50:11	B	verse			
+bon-stemp-adventus-1-s4	9	latin_body	p30-17	scripture	body-ordinal	Canticorum septimo	Cant 7:7	B	verse			
+bon-stemp-adventus-1-s4	9	latin_body	p30-18	scripture	body-ordinal	Canticorum primo	Cant 1:11	B	verse			
+bon-stemp-adventus-1-s4	9	latin_body	p30-20	scripture	body-ordinal	Canticorum quinto	Cant 5:5	B	verse			
+bon-stemp-adventus-1-s4	9	apparatus:p30-19	p30-19	scripture	apparatus-explicit	Psalm. 50, 9	Ps 50:9	A	verse			
 bon-stemp-adventus-1-s5	9	latin_body	p30-22	scripture	body-ordinal	Isaiae secundo	Isai 2:3	B	verse			
 bon-stemp-adventus-1-s5	9	latin_body	p31-5	scripture	body-ordinal	Apocalypsis vigesimo primo	Apoc 21:10	B	verse			
 bon-stemp-adventus-1-s5	9	latin_body	p31-6	scripture	body-ordinal	Exodi vigesimo quarto	Exod 24:9	B	verse			
@@ -56990,6 +57261,25 @@ bon-stemp-adventus-1-s8	9	latin_body	p33-20	scripture	body-ordinal	Ecclesiastae 
 bon-stemp-adventus-1-s8	9	apparatus:p33-9	p33-9	scripture	apparatus-explicit	Eccli. 24, 16	Eccli 24:16	A	verse			
 bon-stemp-adventus-1-s8	9	apparatus:p33-10	p33-10	scripture	apparatus-explicit	Cant. 4, 15	Cant 4:15	A	verse			
 bon-stemp-adventus-1-s8	9	apparatus:p33-14	p33-14	scripture	apparatus-explicit	Exod. 25, 23	Exod 25:23	A	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-2	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:25	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-4	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:11	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-5	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:10	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-6	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:16	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-10	scripture	body-ordinal	Lucae vigesimo primo	Luc 21	C	chapter			
+bon-stemp-adventus-1-s9	9	latin_body	p34-11	scripture	body-ordinal	Lucae vigesimo primo	Luc 21:26	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-12	scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24:24	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-13	scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24:9	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-14	scripture	body-ordinal	Matthaei vigesimo quarto	Matth 24:10	B	verse			
+bon-stemp-adventus-1-s9	9	latin_body	p34-15	scripture	body-ordinal	ad Thessalonicenses secundo	2Thess 2:8	B	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p34-3	p34-3	scripture	apparatus-explicit	Psalm. 96, 3	Ps 96:3	A	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p34-15	p34-15	scripture	anaphor->apparatus-explicit	ibid.	Ps 96:3	A	verse	yes	Psalm. 96, 3	
+bon-stemp-adventus-1-s9	9	apparatus:p34-16	p34-16	scripture	apparatus-explicit	IV. Reg. 2, 11	4Reg 2:11	A	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p34-16	p34-16	scripture	apparatus-explicit	Eccli. 44, 16	Eccli 44:16	A	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p34-16	p34-16	scripture	apparatus-explicit	Apoc. 11, 3	Apoc 11:3	A	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p34-17	p34-17	crossref	page	supra pag. 25	bon-stemp-adventus-1-s1		chunk			
+bon-stemp-adventus-1-s9	9	apparatus:p34-18	p34-18	scripture	apparatus-explicit	Psalm. 92, 4	Ps 92:4	A	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p35-1	p35-1	scripture	body-book-note	Cap. 24, 2	Matth 24:2	B	verse			
+bon-stemp-adventus-1-s9	9	apparatus:p35-3	p35-3	authority	authority:Bonav.	IV. Sent. d. 48. a. 2. q. 1.			excluded			
 bon-stemp-post-epiphaniam-2-s1	9	latin_body	p179-2	scripture	body-ordinal	Ioannis secundo	Ioan 2:11	B	verse			
 bon-stemp-post-epiphaniam-2-s1	9	latin_body		scripture	body-ordinal	ad Corinthios duodecimo	1Cor 12	C	chapter			
 bon-stemp-post-epiphaniam-2-s1	9	latin_body		scripture	body-ordinal	Iob trigesimo secundo	Iob 32	C	chapter			

@@ -7910,10 +7910,29 @@ KNOWN_TOTALS_VOL8 = {
 
 # Vol IX: notes per page, counted on the archive page image. pp. 30 and 34 are shared with sermons not yet built.
 KNOWN_TOTALS_VOL9 = {
-    30: 23,  # nn. 1-20 Sermones III-IV (not built), nn. 21-23 adventus-1-s5
+    23: 4,   # adventus-1-s1 (pp. 23-26 all s1); n. 1 runs over the gutter
+    24: 10,
+    25: 12,  # n. 3 runs over the gutter
+    26: 10,  # n. 8 runs over the gutter
+    27: 5,   # all s2 (s1 closes at the head of the page without a note); n. 1 runs over the gutter
+    28: 12,
+    29: 12,  # nn. 1-10 s2, nn. 11-12 s3 (n. 11 runs over the gutter)
+    30: 23,  # nn. 1-7 s3, nn. 8-20 s4, nn. 21-23 s5
     31: 20,  # adventus-1-s5; n. 12 runs over the gutter
     32: 19,  # nn. 1-7 s5, nn. 8-17 s6 (n. 11 runs over the gutter), nn. 18-19 s7
     33: 20,  # nn. 1-6 s7, nn. 7-20 s8
+    34: 18,  # all s9 (s8 closes at the head of the page without a note)
+    35: 9,   # nn. 1-3 s9, nn. 4-6 s10, nn. 7-9 s11
+    36: 18,  # nn. 1-13 s11, nn. 14-18 s12
+    37: 23,  # nn. 1-14 s12, nn. 15-23 s13
+    38: 14,  # nn. 1-3 s13, nn. 4-14 s14
+    39: 19,  # nn. 1-5 s14, nn. 6-17 s15, nn. 18-19 s16
+    40: 17,  # nn. 1-11 s16, nn. 12-17 s17
+    41: 19,  # nn. 1-12 s18, nn. 13-19 s19
+    42: 24,  # nn. 1-8 s19, nn. 9-22 s20, nn. 23-24 s21
+    43: 16,  # nn. 1-4 s21, nn. 5-16 s22
+    44: 14,  # all s22
+    45: 10,  # nn. 1-3 s22, nn. 4-10 Dominica II Sermo I (not built)
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
