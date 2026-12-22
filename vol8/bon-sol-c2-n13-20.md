@@ -248,7 +248,7 @@ can deny his benefits to those who put perfect hope in him. Did not the eternal 
 **Raw-vs-plate corrections (every digit and siglum from the plate; none adopted from the raw).** Apparatus: p. 49 n. 8 *Rom. 8, 35.* (raw `Uom. 8, S.d.`) · p. 50 n. 4 *homil. 5. n. 13* (raw `3.`; read at 5×, the 5's left stem visible), *XX. Moral. c. 33. n. 65.* (raw `X.K.`, `6o`), *Matth. 5, 5.* (raw `S`) · p. 50 n. 5 *ibid. 5, 1* (raw `S`), *c. 11. n. 31-33* (raw `H.`) · **p. 51 n. 1 *Serm. 51. in Cant. n. 5.*** (raw `31`, `H`; at 6× both 5s carry the left stem — Bernard *In Cant.* 51 treats Cant. 2:5–6), *c. 4. n. 12* (raw `i.`) · p. 51 n. 4 *Luc. 15, 22* (raw `1.5`) · p. 51 n. 7 *Serm. 31.* (read at 6×: a true 3, no stem) · p. 51 n. 12 *Rom. 10, 12*, *Iac. 1, 17* (raw `Itom.`, `lac.`). Body: the raw loses all italics and the small-cap labels (restored from the plate); *excaecatam* (raw `excaecalam`).
 
 **Quaracchi-side readings, transcribed as printed (non-blocking).**
-- **p. 50 n. 5 *ubi humanitas Christi* tac *dicitur*** — read at 8×: the italic first letter has a crossbar (*t*), not the plain stem of this fount's italic *l* (cf. the body's *lacte*); evidently for *lac*. Transcribed *tac*; the English renders *milk* and says "printed *tac,* for *lac*".
+- **p. 50 n. 5 *ubi humanitas Christi* tac *dicitur*** — read at 8×: the italic first letter has a crossbar (*t*), not the plain stem of this fount's italic *l* (cf. the body's *lacte*); evidently for *lac*.
 - **p. 50 n. 5 *Cant. 2, 4*** for ¶ 16's *Introduxit me rex in cellaria sua*, whose words are Cant. 1:3 (2:4 is *Introduxit me in cellam vinariam*, the *cella vinaria* the body then glosses). Probably deliberate; transcribed as printed, no comment in the note.
 - **p. 50 n. 4 *restrictius... processerit*** — the editors' own ellipsis inside Benedict's Prologue, kept.
 
@@ -269,6 +269,8 @@ can deny his benefits to those who put perfect hope in him. Did not the eternal 
 
 **Registry.** `WORKS["soliloquium"].divisions[2]` (Capitulum II) was added by `bon-sol-c2-n1-12`; § 3 is a sub-heading inside division 2, so this chunk adds no registry line.
 
-**FOR WILSON — nothing needs a ruling now.** For the work-close gate: the two *pius* → "kind" sites and four *pietas* sites (above); the one *suave/suavely* site and four *suav-*-alone sites; the Quaracchi *tac* slip (p. 50 n. 5); and that this span has **no *lumen* and no *vacare***, so it carries neither `tr-lumen` nor `tr-vacare`.
+**FOR WILSON — nothing needs a ruling now.** For the work-close gate: the two *pius* → "kind" sites and four *pietas* sites (above); the one *suave/suavely* site and four *suav-*-alone sites; 50 n. 5; and that this span has **no *lumen* and no *vacare***, so it carries neither `tr-lumen` nor `tr-vacare`.
 
 Applied Vol VIII rulings 57, 59 (2026-11-27): 57: *pius* → "pious", 2 sites (*liberalis et pia*, *pii Patris*); 59: *iucunditatis* → "pleasantness", 1 site (was "delightfulness"); the verb *iucundatur* stays "is made joyful" by idiom.
+
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** The forms once kept here as worn, broken or "so printed" type were faults of the archive.org PDF, whose compression drops thin strokes. Each site was read again on the archive's page image, which prints the sound word, and the Latin now carries it (`manual-review/vol8-worn-forms-verdicts.tsv`). Marginalia: the worn or broken forms recorded in these Notes were read from the same PDF; they are unreliable and have not been read again.

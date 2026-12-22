@@ -436,3 +436,5 @@ because, renouncing the pomps of the world, they promised the Lord to be servant
 **Registry.** `WORKS["determinationes-quaestionum"]` (book 34, tome 8, `VOL8_CLASSIS_II`, initial `C`, divisions Pars I / Pars II, "two parts, 49 questions"), its meta row, `KNOWN_TOTALS_VOL8` 337–341 and the 342 boundary entry, the census prefix `bon-det`, the runover ledger line. The `VOL8_WORKS` progress row is NOT added (work close). The build title for this chunk reads `P. I, Qq. 1–6`.
 
 **For the work-close gate.** (1) p. 337 n. 1 in full. (2) `tr-corrigenda-p338`. (3) *otium contemplandi* → "leisure" (ruling 422). (4) The Prologue's Prov. 25:4 / 1 Pet. 3:15 chain.
+
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** Marginalia: the worn or broken forms recorded in these Notes were read from the same PDF; they are unreliable and have not been read again.

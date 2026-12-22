@@ -318,3 +318,5 @@ virtue he conserves all things in *being.* For all things would tend to nothing 
 - **2026-11-26 — Vol VIII ruling 21b applied.** Frontmatter `title_is_incipit: true`: the title fields are the incipit (no printed subtitle), and the work listing shows them as "*…* (incipit)".
 
 Applied Vol VIII ruling 69 (2026-11-27): p. 24 n. 2 **En.** "in the note, line 4" → "in the notes, line 4", 1 site, and one clause appended to `tr-corrigenda` (the fourth line of p. 41's notes is the end of p. 40 n. 10, *Soliloquium* Cap. I ¶ 36).
+
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** Slips the page itself prints, kept: p. 26 (note) *Ps. 76*. Marginalia: the worn or broken forms recorded in these Notes were read from the same PDF; they are unreliable and have not been read again.

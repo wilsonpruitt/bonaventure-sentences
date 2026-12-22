@@ -172,6 +172,8 @@ Set forth to me, then, to which of these four thou proposest to render what thou
 
 **HAND-OFF to `bon-trip-add3`:** **p. 19 n. 13 is yours** — anchored on your subtitle *De speculatione Dei per vestigia eius in universo*¹³ (full measure, centred, ~0.60 of p. 19), printed last in p. 19's RIGHT footer block, and it **does not end on the leaf** (*…quod non est nisi continuatio praecedentis. Duo* |), so it runs over onto p. 20's register (a page-crossing runover, yours to ledger). It carries the III–IV verdict: *quod ex variis locis operum S. Bonaventurae sumtum est, modo contractum, modo adauctum*. p. 19 nn. 1–12 are this chunk's. Your body region on p. 19 begins at ~0.63; the leaf's two-column gutter for the body above measured 968 and the register 966 — measure your own region.
 
-**FOR WILSON — nothing needs a ruling now.** For the work-close gate: *luci* (p. 19 n. 8) and *Isai.* for *Ezech.* (p. 19 n. 12), transcribed as printed; *debitor* kept as "debtor" against the editors' *sume pro creditorem*.
+**FOR WILSON — nothing needs a ruling now.** For the work-close gate: *debitor* kept as "debtor" against the editors' *sume pro creditorem*.
 
 - **2026-11-26 — Vol VIII ruling 21b applied.** Frontmatter `title_is_incipit: true`: the title fields are the incipit (no printed subtitle), and the work listing shows them as "*…* (incipit)".
+
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** The forms once kept here as worn, broken or "so printed" type were faults of the archive.org PDF, whose compression drops thin strokes. Each site was read again on the archive's page image, which prints the sound word, and the Latin now carries it (`manual-review/vol8-worn-forms-verdicts.tsv`). Slips the page itself prints, kept: p. 19 (note) *Isai. 28*. Marginalia: the worn or broken forms recorded in these Notes were read from the same PDF; they are unreliable and have not been read again.

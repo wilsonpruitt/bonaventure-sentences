@@ -532,7 +532,7 @@ My God, good Jesus, grant to me, although in every way undeserving and unworthy,
 - **p. 79's versicle prints *Iesus, sol morte pallidus:*** with an italic **colon** (read at 3×: two clear slanted dots), where every other versicle ends in a full stop and the table (p. 70) and the tree plate read *Iesus, sol morte pallidus* with no colon. Transcribed **as printed**, the colon kept in the Latin; the English versicle takes the full stop of its series. A Quaracchi slip of punctuation, non-blocking.
 - **p. 79 n. 4 prints `Luc. 23, 43-48`** (read at 2.5×), where the passage in view (the darkness, the veil, the centurion) is Luc. 23:44–48; v. 43 is *Hodie mecum eris in paradiso*. Transcribed as printed in both languages, non-blocking.
 - **p. 78 n. 2 prints `Luc 23, 26.`** without the full stop after *Luc*; transcribed as printed in the La., normalised in the En.
-- ⚠ **One type defect read through, the `bon-lv-m1` *sacratus* precedent:** p. 78 n. 7's variant prints ***moleficos*** (read at 4×): the first vowel is a closed round italic *o*-shape, where *maledicos* immediately before it sets the italic *a* with its tail. The word is the variant *maleficos* "evil-doing" (the raw reads `maleficosj`; *moleficos* is no Latin word), so the glyph may be the worn or broken italic *a* of this fount, as on p. 75's *sacrutus*; but on the plate it looks like a whole letter. **Transcribed as printed, *moleficos* (so printed), per Vol VIII ruling 98 (ruling 70's rule, the *Soliloquium*'s p. 50 n. 5 *tac*).** The edition intends *maleficos*; the English (*those evil-doing dogs*) is unchanged.
+- ⚠ **One type defect read through, the `bon-lv-m1` *sacratus* precedent:** p. 78 n. where *maledicos* immediately before it sets the italic *a* with its tail. The word is the variant *maleficos* "evil-doing" the raw reads `maleficosj`;
 
 **⚖ CORRIGENDA, t. VIII p. 758:** no row for pp. 75–80 (the one row in pp. 68–87 is p. 72's, applied at `bon-lv-m1`). Nothing applied.
 
@@ -551,3 +551,4 @@ My God, good Jesus, grant to me, although in every way undeserving and unworthy,
 
 **Registry.** `WORKS["lignum-vitae"].divisions` gains `2: "De mysterio passionis"`, read in place on p. 75 (in-column capitals, unanchored); the breadcrumb renders `Myst. 2`.
 
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** The forms once kept here as worn, broken or "so printed" type were faults of the archive.org PDF, whose compression drops thin strokes. Each site was read again on the archive's page image, which prints the sound word, and the Latin now carries it (`manual-review/vol8-worn-forms-verdicts.tsv`).

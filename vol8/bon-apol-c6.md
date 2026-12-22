@@ -395,3 +395,5 @@ of such a kind is the truth of the divine law, as Ambrose says, in the place abo
 **Cross-references (for the resolver).** p. 266 n. 6 *supra pag. 235, nota 8* (`bon-apol-c1`), n. 8 *supra c. 1. n. 7. seqq. et c. 5. n. 4*; p. 267 n. 1 *Cap. 1. n. 10. seq. et c. 2. n. 3*, n. 4 *supra c. 2. n. 12*, n. 5 *supra c. 2. n. 8*, n. 6 *supra c. 2. n. 5*, *Comment. in Ioan. c. 14. n. 47*, *III. Sent. d. 17. a. 2. q. 1. ad 2; ibid. a. 1. q. 1*, n. 8 *tom. VII. pag. 360, nota 2*; p. 268 n. 3 *supra c. 2. n. 3*, n. 6 *Cap. 2. n. 3. 6. 7. 14. seq.*; p. 269 n. 9 *Cap. 5. n. 15*; p. 270 n. 3 *supra pag. 263, nota 1* (`bon-apol-c5`), n. 6 *supra pag. 3, nota 4*. The *Num.* notes are discussed above.
 
 (Plate evidence: pp. 266–272 read at 300 dpi at 0.62× column-wide, ~1× footer crops, doubtful marginalia and joins at 1.6–2.2×; the whole p. 272 leaf read at 0.3× for the Cap. VII seam; no plate deleted.)
+
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** Marginalia: the worn or broken forms recorded in these Notes were read from the same PDF; they are unreliable and have not been read again.

@@ -325,3 +325,5 @@ Concerning the rents of houses bequeathed to the Friars we seek nothing, as neit
 **Registry.** `KNOWN_TOTALS_VOL8` 360–365 (360 shared: 8, nn. 6–8 landed; 365 shared: 10, nn. 3–10 PENDING for `bon-det-p2-q10-16`), the runover ledger line. Build title reads `P. II, Qq. 4–9`.
 
 **For the work-close gate.** (1) The marginalia `o`-for-`u` / `n`-for-`u` forms and the clipped stubs of pp. 360–365 (no `[?]` flag was needed). (2) The worn-type and l-for-I disclosures. (3) `[Exod. … seqq.),` printed bracket mismatch, p. 361 n. 1. (4) *Core*, *aër* and the Du Cange glosses in the English of p. 364 n. 5. (5) The two Q. IX marginalia of p. 365 (`[…]nsibus.`, `[…]ndum.`).
+
+**Type damage withdrawn (Vol VIII ruling 815, 2026-12-22).** Marginalia: the worn or broken forms recorded in these Notes were read from the same PDF; they are unreliable and have not been read again.
