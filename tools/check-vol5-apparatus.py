@@ -8021,6 +8021,18 @@ KNOWN_TOTALS_VOL9 = {
     131: 6,  # all s1
     132: 11,  # nn. 1-8 s1, nn. 9-11 s2
     133: 13,  # nn. 1-5 s2, nn. 6-13 circumcisio s1 (n. 6 runs over the gutter)
+    145: 10,  # all epiphania-s1
+    146: 8,  # all s1
+    147: 10,  # all s1
+    148: 10,  # all s1
+    149: 6,  # all s1 (nn. 4-6 its Collatio)
+    150: 8,  # all s1
+    151: 10,  # nn. 1-3 epiphania-s1, nn. 4-10 s2 (n. 4 runs over the gutter)
+    152: 8,  # all s2
+    153: 15,  # all s2
+    154: 13,  # all s2
+    155: 12,  # all s2 (nn. 5-12 its Schema)
+    156: 15,  # nn. 1-8 epiphania-s2 Schema, nn. 9-15 s3 (n. 9 runs over the gutter)
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema

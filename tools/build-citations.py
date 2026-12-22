@@ -1655,6 +1655,9 @@ D1_SITES = [
     ("bon-stemp-nativitas-domini-s3", "apparatus:p112-8", "ibid.", "retarget", "Isai 26:1"),
     ("bon-stemp-nativitas-domini-s3", "apparatus:p112-15", "ibid.", "retarget", "Isai 65:17"),
     ("bon-stemp-nativitas-domini-s5", "apparatus:p114-6", "ibid.", "retarget", "Ioan 14:6"),
+    # p. 146 n. 3 `Cap. 4, 4. 5; sequitur ibid. c. 4, 6` is Galatians; the body's `Item, ibidem` on p. 146 is Mark 10, 15 (n. 8)
+    ("bon-stemp-epiphania-s1", "apparatus:p146-3", "ibid.", "retarget", "Gal 4:6"),
+    ("bon-stemp-epiphania-s1", "latin_body", "ibid", "retarget", "Marc 10:15"),
 ]
 
 
@@ -1718,6 +1721,10 @@ CROSSREF_SLIPS = [
      "`Cfr. Kaulen, Einleitung in die h. Schrift (ed. 1876), pag. 401 et 412` is a page of a modern handbook, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-adventus-1-s7", "apparatus:p32-18", "pag. 308",
      "`in P. Fidelis opusculo Ratio novae collectionis etc. pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-epiphania-s1", "apparatus:p145-1", "pag. 294",
+     "`Cfr. P. Fidelis a Fanna, Ratio novae collectionis etc., pag. 294` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-epiphania-s2", "apparatus:p151-6", "pag. 476",
+     "`Cfr. Comment. in Luc., pag. 476 n. 11` is a page of Tome VII (the Commentary on Luke), not of Tome IX. NOT a printed slip."),
     ("bon-stemp-nativitas-domini-s6", "apparatus:p114-14", "pag. 428, nota 1",
      "`Cfr. Bonav., II. Sent. pag. 428, nota 1` is a page of Tome II (the Commentary on II Sent.), not of Tome IX. NOT a printed slip."),
     ("bon-cvh", "apparatus:p659-1", "pag. 7",
