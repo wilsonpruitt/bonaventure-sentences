@@ -8067,6 +8067,12 @@ KNOWN_TOTALS_VOL9 = {
     229: 13,  # nn. 1-11 quadragesima-3-s2 (n. 10 runs over the gutter), nn. 12-13 its s3
     230: 11,  # nn. 1-6 quadragesima-3-s3, nn. 7-11 its s4
     231: 11,  # nn. 1-3 quadragesima-3-s4, nn. 4-9 its s5, nn. 10-11 quadragesima-4-s1
+    306: 8,  # post-pascha-3-s1
+    307: 9,  # post-pascha-3-s1
+    308: 11,  # nn. 1-3 post-pascha-3-s1, nn. 4-7 its s2, nn. 8-11 its s3
+    309: 8,  # nn. 1-4 post-pascha-3-s3 (n. 4 runs over the gutter), nn. 5-8 post-pascha-4-s1
+    310: 8,  # post-pascha-4-s1
+    311: 13,  # nn. 1-4 post-pascha-4-s1, nn. 5-11 its s2, nn. 12-13 post-pascha-5-s1
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,
@@ -8170,6 +8176,14 @@ KNOWN_TOTALS_VOL9 = {
     291: 10,  # nn. 1-7 dominica-in-albis-s1, nn. 8-10 its s2
     292: 12,  # n. 1 dominica-in-albis-s2, nn. 2-6 its s3, nn. 7-12 its s4
     293: 12,  # n. 1 dominica-in-albis-s4, nn. 2-10 its s5, nn. 11-12 post-pascha-2-s1
+    294: 7,  # post-pascha-2-s1
+    295: 11,  # post-pascha-2-s1
+    296: 7,  # nn. 1-3 post-pascha-2-s1, nn. 4-7 its s2 (n. 4 runs over the gutter)
+    297: 8,  # post-pascha-2-s2
+    298: 10,  # post-pascha-2-s2
+    299: 10,  # post-pascha-2-s2
+    300: 10,  # nn. 1-10 post-pascha-2-s2 (nn. 8-10 its Schema)
+    301: 10,  # nn. 1-3 post-pascha-2-s2 (Schema), nn. 4-10 its s3
 }
 
 KNOWN_TOTALS_BY_VOL = {
