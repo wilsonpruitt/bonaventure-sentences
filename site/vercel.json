@@ -971,6 +971,21 @@
       "permanent": true
     },
     {
+      "source": "/browse/53/d/:d/q/bon-stemp-:unit",
+      "destination": "/sermones-de-tempore/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/53/d/:d",
+      "destination": "/sermones-de-tempore#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/53",
+      "destination": "/sermones-de-tempore",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

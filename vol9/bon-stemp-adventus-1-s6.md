@@ -49,7 +49,7 @@ Circa *haec omnia* nota, quod qui volunt digne praeparari ad celebrandum Christi
 
 ### Sermon VI[^p32-8].[^tr-codex]
 
-> Sermon of Brother Bonaventure on the first Sunday of Advent in the convent of the Friars of Montpellier before the Friars only, which he made at their request on the day of Saint Agatha[^p32-9], because the Friars were to receive communion.
+> Sermon of Brother Bonaventure on the first Sunday of Advent in the convent of the Friars of Montpellier before the Friars only, which he gave at request on the day of Saint Agatha[^p32-9], because the Friars were to receive communion.
 
 *They that fear the Lord will prepare their hearts, and in his sight will sanctify their souls,* Ecclesiasticus, the second chapter[^p32-10].
 

@@ -98,3 +98,11 @@ The archive.org PDF is MRC-compressed. Its text is a one-bit JBIG2 mask that dro
 4. `KNOWN_TOTALS_VOL9` (notes per page, counted on the image), `vol9-runover-ledger.tsv`, then: `check-vol5-apparatus.py --volume vol9`, `check-vol5-census.py`, `check-live-flags.py vol9`, `polish-style-scan.py`, `build-citations.py`, `build-content.mjs`.
 5. Page numbers of outside books (`P. Fidelis ... pag. 308`) are read by the citation tool as pages of Tome IX. Add a `CROSSREF_SLIPS` row for each.
 6. Commit the day; delete its page images.
+
+## 5. Status
+
+- **Chunk A done 2026-12-22:** `vol9/bon-stemp-adventus-1-s5.md` ... `-s8.md`, pp. 30-34, 1,901 Latin words in the body and 62 notes. Local only: not pushed, not deployed.
+- `check-vol5-apparatus.py --volume vol9` reports one expected problem, p. 30 nn. 1-20: they belong to Sermones III-IV, not yet built.
+- Not covering Vol IX, so not run: `audit-paraphrase.py`, `audit-headers.py`, `audit-apparatus-count.py` (Vols I-IV only), `audit-formatting.py` (Vol I), `audit-style-formatting.py` (Vols I-V).
+- **Site, for later (not needed to build):** the day listing shows a sermon by its opening words, without its number or thema reference; `/tome/9` counts one day as "One text"; `Collatio.` and `Schema.` headings have no readable anchor yet (`site/src/lib/headings.ts`, do it with chunk B, whole-heading match only, so no existing anchor moves); the calendar page and thema index can be built from `sermon-days.json` and `themaRef`.
+- Next: chunk C (pp. 179-182, a sermon and its Schema), then B (pp. 538-543, Prothema and Collatio; registers `sermones-de-sanctis`; Corrigenda row at p. 543 n. 5).
