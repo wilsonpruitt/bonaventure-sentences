@@ -12,7 +12,7 @@ Usage:
 Tiles and crops go to /tmp/leaves/. The viewer downsamples past 1568 px, so no output side exceeds it:
 a request that would is REFUSED rather than quietly shrunk.
 """
-import argparse, io, os, sys, urllib.request
+import argparse, http.client, io, os, sys, time, urllib.request
 from PIL import Image
 
 # leaf number in the archive's page/n<leaf>.jpg = printed page + LEAF_OFFSET (PDF page = leaf + 1)
@@ -32,7 +32,12 @@ def leaf(vol, p):
     if not os.path.exists(path):
         item, off = ITEMS[vol]
         url = f"https://archive.org/download/{item}/page/n{p + off}.jpg"
-        im = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert("L")
+        for go in range(5):                      # the archive often cuts a transfer short
+            try:
+                im = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert("L"); break
+            except (http.client.HTTPException, OSError) as e:
+                if go == 4: raise
+                print(f"p. {p}: {type(e).__name__}, trying again"); time.sleep(3 * (go + 1))
         os.makedirs(os.path.dirname(path), exist_ok=True)
         im.save(path)
         print(f"fetched {url} {im.size} -> {path}")
