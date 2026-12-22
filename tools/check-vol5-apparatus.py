@@ -8012,6 +8012,15 @@ KNOWN_TOTALS_VOL9 = {
     122: 12,  # nn. 1-3 s20, nn. 4-10 s21, nn. 11-12 s22
     123: 8,  # nn. 1-6 s22, nn. 7-8 s23
     124: 7,  # n. 1 s23, nn. 2-3 s24, nn. 4-5 s25, nn. 6-7 s26 (n. 6 runs over the gutter)
+    125: 9,  # all s26
+    126: 14,  # n. 1 s26, nn. 2-14 s27
+    127: 10,  # all s27
+    128: 13,  # nn. 1-3 s27, nn. 4-13 s28
+    129: 11,  # nn. 1-3 s28, nn. 4-11 infra-octavam-nativitatis-s1
+    130: 10,  # all infra-octavam-nativitatis-s1
+    131: 6,  # all s1
+    132: 11,  # nn. 1-8 s1, nn. 9-11 s2
+    133: 13,  # nn. 1-5 s2, nn. 6-13 circumcisio s1 (n. 6 runs over the gutter)
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
