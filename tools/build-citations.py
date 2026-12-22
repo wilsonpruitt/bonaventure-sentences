@@ -1570,6 +1570,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-stemp-coena-domini-s1", "apparatus:p249-4", "ibid", "unbind"),
     ("bon-ioan-c10-v22-42", "apparatus:p393-13", "ibid.", "unbind"),
     ("bon-ioan-c11-v1-6", "apparatus:p395-5", "ibid.", "unbind"),
     ("bon-ioan-c12-v20-23", "apparatus:p417-6", "loc. cit.", "unbind"),
@@ -1724,6 +1725,20 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-coena-domini-s1", "apparatus:p247-3", "tom. V. pag. 42",
+     "`teste Hauréau, tom. V. pag. 42` is a page of Hauréau's *Notices et extraits*, not of Tome V of this edition. NOT a printed slip; no corpus target."),
+    ("bon-stemp-coena-domini-s1", "apparatus:p248-2", "pag. 231, nota 2",
+     "`In tomo IV. tribuitur Eusebio Emiss., sed cfr. ibi pag. 231, nota 2` is a page of Tome IV, not of Tome IX. NOT a printed slip."),
+    ("bon-stemp-coena-domini-s1", "apparatus:p248-7", "pag. 198, nota 4",
+     "`cfr. III. Sent. pag. 198, nota 4` is a page of Tome III (the Commentary on III Sent.), not of Tome IX. NOT a printed slip."),
+    ("bon-stemp-coena-domini-s4", "apparatus:p255-2", "pag. 219",
+     "`P. Fidele a Fanna (Ratio novae collectionis etc. pag. 219-221)` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-coena-domini-s5", "apparatus:p255-4", "pag. 106",
+     "`S. Thomae... et S. Bonaventurae... Sermones anecdoti, pag. 106 seqq.` is a page of Uccelli's edition (Modena, 1869), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-coena-domini-s5", "apparatus:p255-4", "pag. 109",
+     "`ex codice Parisiensi S. Victor. n. 945. pag. 109 seqq.` is a page of a manuscript, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-coena-domini-s5", "apparatus:p255-4", "tom. V. pag. 150",
+     "`Hauréau, Notices et Extraits etc., tom. V. pag. 150` is a page of Hauréau, not of Tome V of this edition. NOT a printed slip; no corpus target."),
     ("bon-stemp-quadragesima-3-s1", "apparatus:p223-8", "tom. I. pag. 190",
      "`Serm. de Moyse, ed. Venet. 1583, tom. I. pag. 190 col. I` is a page of the Venice Chrysostom of 1583, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-quadragesima-1-s2", "apparatus:p208-2", "pag. 189",

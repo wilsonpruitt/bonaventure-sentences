@@ -8140,6 +8140,19 @@ KNOWN_TOTALS_VOL9 = {
     245: 16,  # nn. 1-12 dominica-in-palmis-s2, nn. 13-16 its s3
     246: 13,  # nn. 1-4 dominica-in-palmis-s3, nn. 5-13 in-palmis-feria-2 (n. 5 runs over the gutter)
     247: 8,  # nn. 1-2 in-palmis-feria-2, nn. 3-8 coena-domini-s1
+    247: 8,  # nn. 1-2 in-palmis-feria-2, nn. 3-8 coena-domini-s1
+    248: 11,  # coena-domini-s1
+    249: 13,  # coena-domini-s1
+    250: 13,  # nn. 1-2 coena-domini-s1, nn. 3-13 its s2
+    251: 12,  # coena-domini-s2
+    252: 9,  # coena-domini-s2
+    253: 18,  # nn. 1-12 coena-domini-s2, nn. 13-18 its s3
+    254: 14,  # coena-domini-s3
+    255: 6,  # n. 1 coena-domini-s3, nn. 2-3 its s4, nn. 4-6 its s5
+    256: 10,  # coena-domini-s5
+    257: 11,  # coena-domini-s5
+    258: 10,  # coena-domini-s5
+    259: 9,  # nn. 1-5 coena-domini-s5, nn. 6-9 parasceve-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
