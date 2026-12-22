@@ -21968,3 +21968,49 @@ bon-stemp-adventus-1-s5	9	p31-2	aristotle	ethica-nicomachea		cited	10	Cap. 7. se
 bon-stemp-adventus-1-s5	9	p31-3	augustine	soliloquia		cited	1	c. 12. n. 21.	1.12.21	body-join+title	Augustinus … Libr. I. c. 12. n. 21.
 bon-stemp-adventus-1-s9	9	p34-15	glossa	interlinearis		cited				title	Glossa interlinearis
 bon-stemp-adventus-1-s9	9	p34-15	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-stemp-adventus-2-s1	9	p45-7	jerome	in-prophetas-minores		cited		c. 3, 2	3.2	title	Hieron. … in Habac. c. 3, 2
+bon-stemp-adventus-2-s1	9	p46-9	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 6. n. 1.	1.6.1	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 6. n. 1. et I. Homil. in Ezech. homil. 1. n. 5.
+bon-stemp-adventus-2-s1	9	p46-9	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 1. n. 5.	1.1.5	body-join+continued	… I. Homil. in Ezech. homil. 1. n. 5.
+bon-stemp-adventus-2-s1	9	p47-2	gregory-the-great	homiliae-in-ezechielem		cited	2	homil. 2. n. 6.	2.2.6	title	Gregor. II. Homil. in Ezech. homil. 2. n. 6.
+bon-stemp-adventus-2-s1	9	p47-2	gregory-the-great	homiliae-in-evangelia		cited		homil. 17. n. 1.	17.1	title	Gregor. … Homil. in Evang. homil. 17. n. 1.
+bon-stemp-adventus-2-s1	9	p47-5	isidore	etymologiae		cited	12	c. 4. n. 12.	12.4.12	body-join+note-title	Isidorum … Libr. XII. Etymolog. c. 4. n. 12.
+bon-stemp-adventus-2-s1	9	p47-7	augustine	de-genesi-ad-litteram		cited	11	c. 31. n. 41. et c. 42. n. 59	11.31.41.42.59	body-join+note-title	Augustinus … Libr. XI. de Gen. ad lit. c. 31. n. 41. et c. 42. n. 59, quoad sensum; verbotenus Hug. I. de Sacram. p. VII. c
+bon-stemp-adventus-2-s1	9	p47-7	hugh-of-st-victor	de-sacramentis		cited	1	p. VII. c. 10.	1.7.10	title	Hug. I. de Sacram. p. VII. c. 10.
+bon-stemp-adventus-2-s2	9	p48-8	augustine	enarrationes-in-psalmos		cited		134. n. 5.	134.5	body-join+note-title	Augustinum … Enarrat. in Ps. 134. n. 5. Sequitur Ambros., I. de Fide, c. 8. n. 5, ubi docet, Verbum esse conditorem utriusq
+bon-stemp-adventus-2-s2	9	p48-8	ambrose	de-fide		cited	1	c. 8. n. 5	1.8.5	title	Ambros. I. de Fide c. 8. n. 5
+bon-stemp-adventus-2-s2	9	p48-8	ambrose	in-psalmos		cited		118. serm. 18. n. 37. seqq.	118.18.37	title	Ambros. … in Ps. 118. serm. 18. n. 37. seqq.
+bon-stemp-adventus-2-s2	9	p48-9	augustine	sermones		cited		370. (alias 20. de Tempore) c. 3. n. 3.	370.20.3.3	body-join+note-title	Augustinus … Serm. 370. (alias 20. de Tempore) c. 3. n. 3.
+bon-stemp-adventus-2-s6	9	p53-1	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-stemp-adventus-3-s1	9	p58-3	augustine	in-ioannis-evangelium		cited		tr. 9. n. 10. et tr. 15. n. 8.	9.10.15.8	body-join+note-title	Augustinum … In Ioan. Evang. tr. 9. n. 10. et tr. 15. n. 8.
+bon-stemp-adventus-3-s1	9	p58-4	dionysius	de-caelesti-hierarchia		cited		c. 3. § 2.	3.2	title	Dionysius De Caelest. Hierarch. c. 3. § 2.
+bon-stemp-adventus-3-s1	9	p58-6	augustine	de-genesi-ad-litteram		cited	1	c. 5. n. 10	1.5.10	body-join+title	Augustinus … Lib. I. c. 5. n. 10, nonnullis hic omissis.
+bon-stemp-adventus-3-s1	9	p58-12	augustine	in-ioannis-evangelium		cited		tr. 1. n. 5.	1.5	title	August. in Ioan. Evang. tr. 1. n. 5.
+bon-stemp-adventus-3-s11	9	p70-20	dionysius	de-divinis-nominibus		cited		Cap. 11. § 5.	11.5	body-join+title	Dionysium … Cap. 11. § 5. Locum hunc in codice corruptissimum ex originali correximus. Quae sequuntur exponuntur ibid., pr
+bon-stemp-adventus-3-s11	9	p71-1	augustine	de-trinitate		cited	4	c. 20. n. 28	4.20.28	body-join+note-title	Augustinus … Libr. IV. de Trin. c. 20. n. 28; sed ultima propositio est Bernardi, de Praecepto et dispens. c. 20. n. 60.
+bon-stemp-adventus-3-s11	9	p71-1	bernard	de-praecepto-et-dispensatione		cited		c. 20. n. 60.	20.60	title	Bernardi de Praecepto et dispens. c. 20. n. 60.
+bon-stemp-adventus-3-s13	9	p71-10	anselm	meditationes		cited		2.	2	title	Anselm. Meditat. 2.
+bon-stemp-adventus-3-s2	9	p59-12	priscian	institutiones-grammaticae		cited	2	c. 3. seqq.	2.3	title	Priscian. II. Grammat. c. 3. seqq.
+bon-stemp-adventus-3-s2	9	p59-12	aristotle			cited		c. 2-4.	2.4	anaphor-unresolved	Aristot., loc. cit. c. 2-4. De definitione signi cfr.
+bon-stemp-adventus-3-s2	9	p59-12	augustine	de-doctrina-christiana		cited	2	c. 1. n. 1.	2.1.1	title	August. II. de Doctrina christiana c. 1. n. 1.
+bon-stemp-adventus-3-s2	9	p59-13	priscian	institutiones-grammaticae		cited	2	c. 3.	2.3	title	Priscian. II. Grammat. c. 3.
+bon-stemp-adventus-3-s2	9	p60-1	augustine	in-epistolam-ioannis		cited		tr. 3. n. 13	3.13	title	August. in Epist. Ioan. tr. 3. n. 13
+bon-stemp-adventus-3-s2	9	p60-1	augustine	de-magistro		cited		c. 11. n. 38. seqq.	11.38	title	August. … de Magistro c. 11. n. 38. seqq.
+bon-stemp-adventus-3-s2	9	p61-3	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 10. n. 7.	1.10.7	title	Gregor. I. Homil. in Evang. homil. 10. n. 7.
+bon-stemp-adventus-3-s2	9	p64-5	gregory-the-great	homiliae-in-ezechielem		cited	2	homil. 2. n. 1.	2.2.1	body-join+note-title	Gregorius … Libr. II. Homil. in Ezech. homil. 2. n. 1.
+bon-stemp-adventus-3-s2	9	p64-6	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-stemp-adventus-3-s2	9	p66-1	gregory-the-great	homiliae-in-evangelia		cited		homil. 12. n. 1.	12.1	body-join+note-title	Gregorius … Homil. in Evang. homil. 12. n. 1.
+bon-stemp-adventus-4-s1	9	p74-5	gregory-the-great	moralia		cited	25	c. 6. n. 11.	25.6.11	title	Gregor. XXV. Moral. c. 6. n. 11.
+bon-stemp-adventus-4-s1	9	p75-2	bernard	sermones		cited		69.	69	body-join+note-title	Bernardus … Serm. 69. in Cant. n. 7: Igitur qualem te paraveris Deo, talis oportet appareat tibi Deus. Cum sancto sanctus 
+bon-stemp-adventus-4-s1	9	p75-10	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 30. n. 2.	2.30.2	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 30. n. 2.
+bon-stemp-adventus-4-s1	9	p76-4	gregory-the-great	homiliae-in-ezechielem		cited	2	homil. 5. n. 8.	2.5.8	body-join+note-title	Gregorius … Lib. II. Homil. in Ezech. homil. 5. n. 8.
+bon-stemp-adventus-4-s16	9	p86-23	dionysius	de-caelesti-hierarchia		cited		Cap. 3. § 3.	3.3	body-join+title	Dionysium … Cap. 3. § 3.
+bon-stemp-adventus-4-s6	9	p79-17	augustine	enarrationes-in-psalmos		cited		49. n. 28.	49.28	title	Augustini … Enarrat. in Ps. 49. n. 28.
+bon-stemp-adventus-4-s6	9	p80-1	bernard	epistolae		cited		7.	7	body-join+note-title	Bernardus … Epistola 7. ad Adam Monachum n. 13, ubi additur: Ibi facientes et consentientes pari poena punientur.
+bon-stemp-adventus-4-s6	9	p80-10	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nominibus Hebraicis
+bon-stemp-adventus-4-s6	9	p80-14	augustine	sermones		cited		44. (alias 36. ex Homiliis 50) n. 8	44.36.50.8	body-join+note-title	Augustinus … Sermo 44. (alias 36. ex Homiliis 50) n. 8, ubi legitur: « Quantum possumus totis viribus laboremus, ut benefic
+bon-stemp-adventus-4-s6	9	p81-3	bernard	de-consideratione		cited	5	c. 12. n. 26	5.12.26	body-join+note-title	Bernardus … Libr. V. de Considerat. c. 12. n. 26, mutato ordine propositionum.
+bon-stemp-adventus-4-s6	9	p81-4	augustine	de-civitate-dei		cited	19	c. 28.	19.28	body-join+title	Augustinus … Libr. XIX. c. 28.
+bon-stemp-adventus-4-s6	9	p81-14	jerome			same-passage				here	Hieron., in hunc locum.
+bon-stemp-adventus-4-s6	9	p82-9	augustine	sermones	true	cited		54.	54	title	August. Serm. 54.
+bon-stemp-adventus-4-s6	9	p82-10	augustine	enarrationes-in-psalmos		same-passage				here+verse	August., in hunc locum.
+bon-stemp-adventus-4-s9	9	p83-22	aristotle	ethica-nicomachea		cited		Cap. 9.	9	body-join+title	Philosophus … Cap. 9.
