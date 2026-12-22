@@ -20516,7 +20516,7 @@ bon-apol-c3	8	p250-7	dionysius	de-ecclesiastica-hierarchia		cited		c. 5. n. 3. s
 bon-apol-c3	8	p250-11	augustine	de-bono-coniugali		cited		Cap. 23. n. 29.	23.29	body-join+title	Augustinus … Cap. 23. n. 29. Ibid. est etiam seq. locus, in quo respiciuntur Luc. 19, 3: Quia statura pusillus erat; et I. 
 bon-apol-c3	8	p251-3	dionysius	de-ecclesiastica-hierarchia		cited		Cap. 1. § 3.	1.3	body-join+title	Dionysius … Cap. 1. § 3. — Superius post comparatio edd. supplent statuum.
 bon-apol-c3	8	p251-4	jerome	epistolae		cited		64. (alias 128.) n. 23.	64.128.23	body-join+note-title	Hieronymus … Epist. 64. (alias 128.) n. 23. Cum textu originali substituimus in fine doctrina populorum pro doctrina Aposto
-bon-apol-c3	8	p251-5	jerome	epistolae		cited		69. (alias 83.) n. 8	69.83.8	body-join+note-title	Hieronymus … Epist. 69. (alias 83.) n. 8: Futurus pastor Ecclesiae talis eligatur, ad cuius comparationem recte grex ceteri
+bon-apol-c3	8	p251-5	jerome	epistolae		cited		69. (alias 83.) n. 8	69.83.8	body-join+note-title	Hieronymus … Epist. 69. (alias 83.) n. 8: Futurus pastor Ecclesiae talis eligitur, ad cuius comparationem recte grex ceteri
 bon-apol-c3	8	p251-8	augustine	enarrationes-in-psalmos		cited		106. n. 7.	106.7	body-join+note-title	Augustini … Enarrat. in Ps. 106. n. 7.
 bon-apol-c3	8	p251-9	gregory-the-great	moralia		cited	24	c. 25. n. 52.	24.25.52	body-join+note-title	Gregorius … Libr. XXIV. Moral. c. 25. n. 52. in Iob 33, 18. — Superius pro periculi occasionem edd. periculum.
 bon-apol-c3	8	p251-11	gregory-the-great	moralia		cited	2	Cap. 48. n. 75.	2.48.75	body-join+title	Gregorius … Cap. 48. n. 75. Post patet textus originalis multa addit.
@@ -20546,7 +20546,7 @@ bon-apol-c5	8	p258-3	jerome	epistolae		cited		22. n. 35. et 36.	22.35.36	body-jo
 bon-apol-c5	8	p258-5	basil	regulae		cited				body-join+note-title	Basilius … Regulae fusius tractatae. Interrogatio 19, n. 2.
 bon-apol-c5	8	p258-8	jerome	epistolae		cited				body-join+note-title	Hieronymus … Epist. I. in Appendice, c. 9. (cfr. supra pag. 116, nota 8.).
 bon-apol-c5	8	p258-9	jerome	contra-iovinianum		cited	2	n. 6.	2.6	body-join+title	Hieronymus … Libr. II. n. 6. Allegatur Matth. 19, 21. Textus originalis omittit nam. Pro quam corpus (ita A B cum textu ori
-bon-apol-c5	8	p258-10	augustine	de-fide-ad-petrum	true	cited		Cap. 3. n. 45.	3.45	body-join+title	Augustinus … Cap. 3. n. 45. (Non est Augustini, sed Fulgentii). Textus originalis nonnulla interseruit.
+bon-apol-c5	8	p258-10	augustine	de-fide-ad-petrum	true	cited		Cap. 3. n. 45.	3.45	body-join+title	Augustinus … Cap. 3. n. 45. (Non est Augustini, sed Fulgentii). Textus originalis nonnulla interserit.
 bon-apol-c5	8	p258-11	gregory-the-great	moralia		cited	30	Cap. 18. n. 58.	30.18.58	body-join+title	Gregorius … Cap. 18. n. 58. Vocibus afflictam concupiscentiam textus originalis interseruit ventris.
 bon-apol-c5	8	p258-12	jerome	contra-iovinianum		cited	2	n. 9.	2.9	body-join+title	Hieronymus … Lib. II. n. 9. Pro potuumque textus originalis potionumque.
 bon-apol-c5	8	p259-1	jerome	epistolae		cited		22. n. 35. (cfr. supra n. 2.).	22.35.2	body-join+note-title	Hieronymus … Epist. 22. n. 35. (cfr. supra n. 2.). Ibidem habentur etiam duo seqq. loci.
@@ -20568,8 +20568,8 @@ bon-apol-c5	8	p261-6	augustine	de-civitate-dei		cited	19	c. 19	19.19	body-join+n
 bon-apol-c5	8	p261-7	jerome	contra-iovinianum		cited	2	n. 6.	2.6	body-join+title	Hieronymus … Libr. II. n. 6. Textus originalis hinc inde plura interserit. Pro reliquas animantes esse creatas Vat. cum edd
 bon-apol-c5	8	p261-9	jerome	epistolae		cited		79. (alias 9.) n. 7.	79.9.7	body-join+note-title	Hieronymus … Epist. 79. (alias 9.) n. 7. Allegantur I. Tim. 4, 4. et Rom. 14, 21, post quem textus originalis nonnulla addi
 bon-apol-c5	8	p261-10	jerome	epistolae		cited		22. n. 8.	22.8	body-join+note-title	Hieronymus … Epist. 22. n. 8. Post veneno in textu originali plura adduntur. — Superius pro contrahitur A B C D G et ed. 1 
-bon-apol-c5	8	p262-5	augustine	confessiones		cited	10	c. 31. n. 46	10.31.46	body-join+title	Augustini … Libr. X. c. 31. n. 46: Non ego immunditiam obsonii timeo, sed immunditiam cupiditatis. Scio, Noe umne carnis g
-bon-apol-c5	8	p262-9	jerome	epistolae		cited		22. n. 8. et 9	22.8.9	body-join+note-title	Hieronymus … Epist. 22. n. 8. et 9, ubi tamen textus originalis multa hinc inde interseruit. De Noe vide Gen. 9, 21; de Eli
+bon-apol-c5	8	p262-5	augustine	confessiones		cited	10	c. 31. n. 46	10.31.46	body-join+title	Augustini … Libr. X. c. 31. n. 46: Non ego immunditiam obsonii timeo, sed immunditiam cupiditatis. Scio, Noe omne carnis g
+bon-apol-c5	8	p262-9	jerome	epistolae		cited		22. n. 8. et 9	22.8.9	body-join+note-title	Hieronymus … Epist. 22. n. 8. et 9, ubi tamen textus originalis multa hinc inde interserit. De Noe vide Gen. 9, 21; de Elia
 bon-apol-c5	8	p263-1	jerome	contra-iovinianum		cited	1	n. 3.	1.3	body-join+note-title	Hieronymus … Libr. I. adversus Iovinian. n. 3. quatuor propositiones Ioviniani falsas recenset, de quibus prima et tertia s
 bon-apol-c5	8	p263-7	glossa			same-passage				here	Glossa in hunc locum est ordinaria (ex Hesychio).
 bon-apol-c5	8	p263-10	jerome	epistolae		cited		22. n. 7.	22.7	body-join+note-title	Hieronymus … Epist. 22. n. 7. Voci utantur Vat. cum ed. 1 et 2 praefigit vix (etiam contra textum originalem), et pro luxur
@@ -20868,7 +20868,7 @@ bon-exreg-c2-n13-26	8	p402-9	glossa	interlinearis		cited				title	Glossa interli
 bon-exreg-c2-n13-26	8	p402-11	glossa			same-passage				here	Glossa in hunc locum cfr. supra pag. 388, nota 5.
 bon-exreg-c2-n13-26	8	p402-13	jerome	epistolae		cited		22. n. 19.	22.19	body-join+note-title	Hieronymus … Epist. 22. n. 19. Cfr. supra pag. 386, nota 6.
 bon-exreg-c2-n13-26	8	p403-1	bede			cited		Cap. 3.	3	body-join	Beda … Cap. 3. Cfr. supra pag. 387, nota 6. Errorem plurium codd. et edd., secundum quem, omnibus quae de Origene dic
-bon-exreg-c2-n13-26	8	p403-5	jerome	epistolae		cited		123. (alias 11.) n. 15.	123.11.15	body-join+note-title	Hieronymus … Epist. 123. (alias 11.) n. 15. Plures codd. et ed. 1 sicut supra pag. 276, nota 3. et pag. 306, nota 3. pro Ag
+bon-exreg-c2-n13-26	8	p403-5	jerome	epistolae		cited		123. (alis 11.) n. 15.	123.11.15	body-join+note-title	Hieronymus … Epist. 123. (alis 11.) n. 15. Plures codd. et ed. 1 sicut supra pag. 276, nota 3. et pag. 306, nota 3. pro Age
 bon-exreg-c2-n13-26	8	p403-10	augustine	de-consensu-evangelistarum		cited	2	c. 30. n. 75	2.30.75	body-join+title	Augustinus … Libr. II. c. 30. n. 75, ubi textus originalis post Matthaeus [10, 10: Non peram in via, neque duas tunicas, ne
 bon-exreg-c2-n13-26	8	p403-13	jerome	in-isaiam		cited	7	20, 1. seqq.	7.20.1	title	Hieron. … VII. Comment. in Isai. 20, 1. seqq.
 bon-exreg-c2-n13-26	8	p404-5	augustine	de-consensu-evangelistarum		cited	2	c. 12. n. 29	2.12.29	title	August. II. de Consensu Evangelist. c. 12. n. 29
@@ -20969,6 +20969,7 @@ bon-exreg-c7-9	8	p428-2	gregory-the-great	moralia		cited	20	Cap. 23. n. 54.	20.2
 bon-exreg-c7-9	8	p428-8	dionysius	de-ecclesiastica-hierarchia		cited		c. 1. § 3	1.3	body-join+note-title	Dionysium … De Ecclesiastica Hierarchia, c. 1. § 3: Est quidem hierarchia omnis, secundum honorabile nostrae sacrae tradit
 bon-exreg-c7-9	8	p428-9	dionysius			cited		1.	1	no-title	Dionysius 1. Ecclesiast. Hierarchiae, quod licet ille hierarcha aliis etc. Fide B substituimus hierarcham pro hierarchiam.
 bon-exreg-c7-9	8	p429-5	augustine	epistolae		cited		153. (alias 54.) c. 6. n. 19	153.54.6.19	body-join+note-title	Augustino … Epist. 153. (alias 54.) c. 6. n. 19: Quia et plectendo et ignoscendo hoc solum bene agitur, ut vita hominum co
+bon-exreg-c7-9	8	p430-5	glossa	interlinearis		cited				title	Glossa interlinearis
 bon-exreg-c7-9	8	p430-9	glossa	ordinaria		cited				title	Glossa ordinaria
 bon-exreg-c7-9	8	p430-9	augustine	epistolae		cited				title	August. … Epist.
 bon-exreg-c7-9	8	p430-9	augustine	ad-simplicianum		cited		q. 2. n. 19.	2.19	title	August. … de Diversis Qq. ad Simplician. q. 2. n. 19.
@@ -21027,7 +21028,7 @@ bon-lv-m2	8	p76-10	anselm	meditationes		cited		9.	9	title	Anselm. Meditat. 9.
 bon-lv-m2	8	p77-5	anselm	meditationes		cited				anaphor	Anselm., loc. cit.
 bon-lv-m2	8	p77-9	anselm	meditationes		cited				anaphor	Anselm., loc. cit.
 bon-lv-m2	8	p78-2	anselm	meditationes		cited				anaphor	Anselm., loc. cit. De Christo haec passo vide Matth. 27, 31. seqq.; Luc 23, 26. seqq.; Ioan. 19, 17. seqq. Pro veste nudatur G veste denudat
-bon-lv-m2	8	p78-7	anselm	meditationes		cited				anaphor	Anselm., loc. cit.; allegatur Ioan. 9, 32. Pro maledictos illos canes Z maledicos (E F moleficos) illos canes; pro vel leviter diceret Vat. 
+bon-lv-m2	8	p78-7	anselm	meditationes		cited				anaphor	Anselm., loc. cit.; allegatur Ioan. 9, 32. Pro maledictos illos canes Z maledicos (E F maleficos) illos canes; pro vel leviter diceret Vat. 
 bon-lv-m2	8	p79-6	anselm	meditationes		cited				anaphor	Anselm., loc. cit. Allegantur Deut. 26, 15. et Exod. 32, 12.
 bon-lv-m3	8	p81-10	anselm	meditationes		cited		9.	9	title	Anselm. Meditat. 9.
 bon-lv-m3	8	p82-6	anselm	meditationes		cited				anaphor	Anselm. loc. cit.
@@ -21171,7 +21172,7 @@ bon-regnov-c13-16	8	p488-8	bernard	sermones		cited		35.	35	body-join+note-title	
 bon-regnov-c13-16	8	p488-9	bernard	sermones		cited		3.	3	body-join+note-title	Bernardus … Serm. 3. in tempore Resurrectionis, n. 3: Cesset voluntas propria, et infernus non erit. In quem enim ignis il
 bon-regnov-c13-16	8	p488-10	bernard	sermones		cited		71.	71	body-join+note-title	Bernardus … Serm. 71. in Cant. n. 14. Pro qua fit A D quae facit.
 bon-regnov-c13-16	8	p488-12	bernard	sermones		cited		41.	41	body-join+note-title	Bernardus … Serm. 41. de Diversis, n. 7, ubi tamen in textu originali pauca interseruntur.
-bon-regnov-c13-16	8	p489-2	gregory-the-great	moralia		cited	7	c. 17. n. 59	7.17.59	body-join+note-title	Gregorius … Libr. VII. Moral. c. 17. n. 59, ubi, explicans Prov. 25, 28: Sicnt urbs patens et absque murorum ambitu, ita v
+bon-regnov-c13-16	8	p489-2	gregory-the-great	moralia		cited	7	c. 17. n. 59	7.17.59	body-join+note-title	Gregorius … Libr. VII. Moral. c. 17. n. 59, ubi, explicans Prov. 25, 28: Sicut urbs patens et absque murorum ambitu, ita v
 bon-regnov-c13-16	8	p489-3	augustine	enarrationes-in-psalmos		cited		140. n. 1. seqq.	140.1	title	August. Enarrat. in Ps. 140. n. 1. seqq.
 bon-regnov-c13-16	8	p489-4	gregory-the-great	moralia		cited	7	c. 17. n. 58	7.17.58	title	Gregor. VII. Moral. c. 17. n. 58
 bon-regnov-c13-16	8	p489-5	augustine	sermones		cited		3.	3	title	August. … Serm. 3.
@@ -21180,7 +21181,7 @@ bon-regnov-c13-16	8	p489-5	gregory-the-great	moralia		cited	16	c. 3. n. 3.	16.3.
 bon-regnov-c13-16	8	p489-9	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 30. n. 2.	2.30.2	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 30. n. 2. Cfr. supra pag. 44, nota 6. Vide etiam XVIII. Moral. c. 9. n. 16. 
 bon-regnov-c13-16	8	p489-9	boethius	de-differentiis-topicis		cited	3		3	title	Boethius … III. de Differentiis topicis
 bon-regnov-c13-16	8	p489-9	gregory-the-great	moralia		cited	18	c. 9. n. 16.	18.9.16	body-join+continued	… XVIII. Moral. c. 9. n. 16.
-bon-regnov-c13-16	8	p490-2	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 37. n. 1.	2.37.1	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 37. n. 1. — Sequitur Matth. 5, 3. — Superius pro terrena bona conlemnere ex 
+bon-regnov-c13-16	8	p490-2	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 37. n. 1.	2.37.1	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 37. n. 1. — Sequitur Matth. 5, 3. — Superius pro terrena bona contemnere ex 
 bon-regnov-c13-16	8	p490-3	augustine	enarrationes-in-psalmos		cited		147. n. 12	147.12	title	August. Enarrat. in Ps. 147. n. 12
 bon-regnov-c13-16	8	p490-4	augustine	enarrationes-in-psalmos		cited		39. n. 22	39.22	body-join+note-title	Augustinus … Enarrat. in Ps. 39. n. 22: Praecavisti magna... moles istae sunt peccatorum. Magna praecavisti, de minutis qui
 bon-regnov-c13-16	8	p490-4	gregory-the-great	moralia		cited	10	c. 11. n. 21.	10.11.21	title	Gregorius … X. Moral. c. 11. n. 21.
@@ -21348,6 +21349,7 @@ bon-sermo-n1-22	8	p441-10	augustine	sermones		cited		105.	105	title	August. Serm
 bon-sermo-n1-22	8	p441-11	peter-comestor	historia-scholastica		cited				title	Petr. Comestor Histor. scholast.
 bon-sermo-n1-22	8	p441-11	glossa	interlinearis		cited				title	Glossa interlinearis
 bon-sermo-n1-22	8	p442-2	origen	homiliae		cited		7.	7	title	Origen. Homil. 7.
+bon-sermo-n1-22	8	p442-11	glossa	interlinearis		cited				title	Glossa interlinearis
 bon-sermo-n1-22	8	p443-1	glossa	interlinearis		cited				title	Glossa interlinearis
 bon-sermo-n1-22	8	p443-8	peter-lombard	collectanea		same-passage				here+verse	Petr. Lombard. in hunc loc. dicit, ad aures hominum inanis aëris ictu, non ad corda hominum intellectu.
 bon-sermo-n23-41	8	p444-4	bernard	sermones		cited		2.	2	body-join+note-title	Bernardum … Serm. 2. in Dominica palmarum, n. 3, ubi humilitatem Christi commendans dicit: « Propter quod et ipse paratus 
@@ -21361,7 +21363,7 @@ bon-sermo-n23-41	8	p446-1	aristotle	ethica-nicomachea		cited	1	c. 13.	1.13	title
 bon-sermo-n23-41	8	p446-4	glossa	interlinearis		cited				title	Glossa … interlinearis
 bon-sermo-n23-41	8	p446-7	augustine	sermones		cited		315. (alias 93. de Diversis) c. 6. n. 9	315.93.6.9	title	August. Serm. 315. (alias 93. de Diversis) c. 6. n. 9
 bon-sgv-c20-30	8	p652-4	gregory-ix	decretales		cited				default-work	Decret. Gregor. IX. tit. 38. c. 12.).
-bon-sgv-c20-30	8	p653-5	augustine	de-agone-christiano		cited		c. 8. n. 9	8.9	body-join+note-title	Augustinus … De Agone christiano, c. 8. n. 9: Sed quoniam mundus animas rationales per se ipse Deus curat, sive in optimis 
+bon-sgv-c20-30	8	p653-5	augustine	de-agone-christiano		cited		c. 8. n. 9	8.9	body-join+note-title	Augustinus … De Agone christiano, c. 8. n. 9: Sed quoniam mundas animas rationales per se ipse Deus curat, sive in optimis 
 bon-sgv-c20-30	8	p654-6	augustine			cited		c. 3. seq.	3	no-title	August., c. 3. seq. et Tract. de caritate, inter opera
 bon-sgv-c20-30	8	p654-6	bernard	epistolae		cited		55.	55	title	Bernardi … Epist. 55.
 bon-sgv-c20-30	8	p654-6	bernard	epistolae		cited		140.	140	title	Bernardi … Epist. 140.
@@ -21712,7 +21714,7 @@ bon-spd-c22-24	8	p606-14	bernard	de-gradibus-humilitatis		cited		c. 10. n. 29	10
 bon-spd-c25-29	8	p607-10	bernard	sermones		cited		4.	4	title	Bernard. Serm. 4.
 bon-spd-c25-29	8	p608-7	vitae-patrum	vitae-patrum		cited		c. 32. (Patrol. Lat. tom. 73. col. 153).	32.73.153	default-work	de Vitis Patrum, c. 32. (Patrol. Lat. tom. 73. col. 153). Socius vocabatur Theodorus, et fluvius nominabatur Lycus. Codd. C D E et edd. 1, 2
 bon-spd-c25-29	8	p608-13	augustine	epistolae		cited		211. (alias 109.) n. 7.	211.109.7	title	August. … Epist. 211. (alias 109.) n. 7.
-bon-spd-c25-29	8	p610-4	augustine	confessiones		cited		c. 4. n. 4.	4.4	title	August. … Confess. c. 4. n. 4.
+bon-spd-c25-29	8	p610-4	augustine	confessiones		cited	1	c. 4. n. 4.	1.4.4	title	August. I. Confess. c. 4. n. 4.
 bon-spd-c25-29	8	p610-6	bernard	epistolae		cited		42.	42	title	Bernard. … Epist. 42.
 bon-spd-c25-29	8	p610-11	bede	in-marcum		cited	3	11, 11.	3.11.11	title	Bedam III. in Marc. 11, 11.
 bon-spd-c25-29	8	p610-14	gregory-ix	decretales		cited		tit. 41	41	default-work	Decret. Gregor. tit. 41). Pro quod tunc C D E et ed. 2 quas tunc. Inferius fide A B et ed. 2 substituimus aut aliquam respectu habitus singu
@@ -21721,6 +21723,7 @@ bon-spd-c3-4	8	p585-9	gregory-the-great	moralia		cited	35	c. 14. n. 28.	35.14.28
 bon-spd-c3-4	8	p585-10	bernard	sermones		cited		41.	41	title	Bernard. Serm. 41.
 bon-spd-c3-4	8	p585-11	bernard	de-praecepto-et-dispensatione		cited		c. 7. n. 16.	7.16	title	Bernard. de Praecepto et dispensatione c. 7. n. 16.
 bon-spd-c3-4	8	p585-12	jerome	epistolae		cited		125. (alias 4.) n. 15.	125.4.15	title	Hieron. Epist. 125. (alias 4.) n. 15.
+bon-spd-c3-4	8	p586-1	bernard	sermones		cited		71. n. 14	71.14	body-join+note-title	Bernardus … Serm. 71. n. 14, ubi tamen in textu originali secunda propositio (Etenim) primae praemittitur, pluribus additi
 bon-spd-c30-32	8	p611-9	bernard	de-consideratione		cited	3	c. 4. n. 15.	3.4.15	title	Bernard. III. de Considerat. c. 4. n. 15.
 bon-spd-c30-32	8	p612-3	augustine			cited				body-join	Augustinus … Libr. de Singularitate clericorum (inter opera Cypriani, Migne Patrol. Lat. tom. 4. col. 835-870, cuius princi
 bon-spd-c30-32	8	p612-4	jerome	epistolae		cited		117. (alias 47.) n. 3.	117.47.3	title	Hieron. Epist. 117. (alias 47.) n. 3.
@@ -21945,7 +21948,23 @@ bon-vit-c7-13	8	p178-5	augustine	de-gratia-et-libero-arbitrio		cited		c. 6. n. 1
 bon-vit-c7-13	8	p178-8	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 25. n. 1	2.25.1	title	Gregor. II. Homil. in Evang. homil. 25. n. 1
 bon-vit-c7-13	8	p178-8	augustine	in-ioannis-evangelium		cited		tr. 67. n. 2.	67.2	title	August. in Ioan. Evang. tr. 67. n. 2.
 bon-ssanct-ioannes-baptista-s1	9	p542-3	augustine	de-civitate-dei		cited	19	c. 10	19.10	body-join+note-title	Augustinum … Libr. XIX. de Civ. Dei, c. 10; sequitur Num. 16, 42. seq.
+bon-stemp-adventus-1-s1	9	p25-3	thomas-aquinas	in-sententias		cited	4	dist. 48. q. 1. art. 4.	4.48.1.4	title	S. Thom. IV. Sent. dist. 48. q. 1. art. 4.
+bon-stemp-adventus-1-s1	9	p26-5	augustine	de-trinitate		cited	15	c. 25. n. 45.	15.25.45	body-join+title	Augustinus … Libr. XV. c. 25. n. 45.
+bon-stemp-adventus-1-s1	9	p26-10	augustine	de-civitate-dei		cited	22	c. 30. n. 1	22.30.1	body-join+title	Augustinus … Libr. XXII. c. 30. n. 1, in quo citatur I. Cor. 15, 28.
+bon-stemp-adventus-1-s14	9	p38-6	augustine	de-spiritu-et-anima	true	cited		Cap. 12.	12	body-join+title	Augustinum … Cap. 12.
+bon-stemp-adventus-1-s14	9	p38-8	dionysius			cited		Cap. 1. § 2	1.2	body-join	Dionysium … Cap. 1. § 2: Τὸ πατρικὸν φῶς.
+bon-stemp-adventus-1-s14	9	p38-9	anselm	cur-deus-homo		cited	1	c. 8. (inter Op. Augustini).	1.8	body-join+title	Anselmus … Lib. I. c. 8. (inter Op. Augustini).
+bon-stemp-adventus-1-s15	9	p39-17	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-stemp-adventus-1-s2	9	p27-3	boethius	de-consolatione		cited	3	metr. 9.	3.9	title	Boeth. III. de Consolat. metr. 9.
+bon-stemp-adventus-1-s2	9	p28-2	bede	in-cantica		cited		serm. 2. n. 6	2.6	unique-title	Bernardus … In Cant., serm. 2. n. 6, ubi citatur Ps. 76, 8, Cant. 1, 1. et Gen. 37, 27.
+bon-stemp-adventus-1-s2	9	p28-9	bernard			cited		serm. 5.	5	no-title	Bernard., serm. 5. in festo Omnium Sanctor. n. 9, et
+bon-stemp-adventus-1-s2	9	p28-9	augustine			cited		serm. 304.	304	no-title	August., serm. 304. (alias 37. de Diversis, vel serm. 3. in solemnitate Laurentii Mart.) c. 4. n. 3.
+bon-stemp-adventus-1-s2	9	p28-12	augustine	de-civitate-dei		cited	17	c. 8. n. 2.	17.8.2	body-join+title	Augustinus … Libr. XVII. c. 8. n. 2.
+bon-stemp-adventus-1-s2	9	p29-10	augustine	de-civitate-dei		cited	22	c. 20. n. 3.	22.20.3	body-join+title	Augustinus … Libr. XXII. c. 20. n. 3.
+bon-stemp-adventus-1-s4	9	p30-12	jerome	contra-iovinianum		cited	1	n. 30	1.30	title	Hieron. I. adversus Iovinian. n. 30
 bon-stemp-adventus-1-s5	9	p30-23	dionysius	de-ecclesiastica-hierarchia		cited		Cap. 2.	2	body-join+title	Dionysius … Cap. 2. et de Mystica Theolog. c. 1. secundum sensum; ibi inveniuntur etiam quae sequuntur.
 bon-stemp-adventus-1-s5	9	p30-23	dionysius	de-mystica-theologia		cited		c. 1.	1	body-join+continued	… de Mystica Theolog. c. 1.
 bon-stemp-adventus-1-s5	9	p31-2	aristotle	ethica-nicomachea		cited	10	Cap. 7. seq.	10.7	body-join+title	Philosophum … Cap. 7. seq., ubi haec sententia explicatur.
 bon-stemp-adventus-1-s5	9	p31-3	augustine	soliloquia		cited	1	c. 12. n. 21.	1.12.21	body-join+title	Augustinus … Libr. I. c. 12. n. 21.
+bon-stemp-adventus-1-s9	9	p34-15	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-stemp-adventus-1-s9	9	p34-15	glossa	ordinaria		cited				title	Glossa ordinaria
