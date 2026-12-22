@@ -36,11 +36,16 @@ def check(files):
     ok = True
     def step(name, cmd, keep):
         nonlocal ok
-        code, out = run(*cmd); lines = keep(out); print(f"== {name}" + (f" (exit {code})" if code else "")); print("\n".join("  " + l[:230] for l in lines))
+        code, out = run(*cmd); lines = keep(out); print(f"== {name}" + (f" (exit {code})" if code else "")); print("\n".join("  " + l[:900] for l in lines))
         return code
     py = "python3.11"; ids = [os.path.basename(f)[:-3] for f in files]
     ok &= step("notes", [py, "tools/expand-notes.py", *files], lambda o: o) == 0
-    step("Latin against two OCRs and the Vulgate: look up each on the image", [py, "tools/check-sermo-latin.py", *files], lambda o: [re.sub(r"^\s+", "", l) for l in o if not l.startswith("lexicon")])
+    seen = []
+    def latin(o): seen.extend(o); return [re.sub(r"^\s+", "", l) for l in o]
+    ok &= step("Latin against two OCRs and the Vulgate: look up each on the image", [py, "tools/check-sermo-latin.py", *files], latin) == 0
+    m = re.search(r"pages \[([\d, ]*)\]", " ".join(seen)); done = {int(l.split()[1]) for l in seen if re.match(r"p\. \d+ B:", l)}
+    lost = sorted({int(p) for p in m[1].split(",") if p.strip()} - done) if m else ["all"]
+    if lost: ok = False; print(f"  FAILED: pages not compared: {lost}")
     def owners(o):
         i = next((k for k, l in enumerate(o) if l.startswith("Footer")), 0); return [l.strip() for l in o[i:] if re.search(r"GAP|DOUBLE|PENDING|NOT IN KNOWN|entries|claimed|problem", l) and "PROBLEMS" not in l]
     step("note ownership by page (gaps are right only for sermons not yet built)", [py, "tools/check-vol5-apparatus.py", "--volume", "vol9"], owners)
@@ -62,7 +67,10 @@ def check(files):
 
 
 a = sys.argv[1:]
-if len(a) == 2 and a[0] == "show": show(a[1])
+if a == ["show"]:
+    for w, L in json.load(open("site/scripts/lib/sermon-days.json", encoding="utf-8")).items():
+        print(w, *(f"{d['slug']} (pp. {d['pages'][0]}-{d['pages'][1]})" for d in L), sep="\n  ")
+elif len(a) == 2 and a[0] == "show": show(a[1])
 elif len(a) == 2 and a[0] == "text":
     src = open("tools/check-sermo-latin.py", encoding="utf-8").read(); ns = {"__file__": os.path.abspath("tools/check-sermo-latin.py")}
     exec(src[:src.index("NOTES = ")] + "NOTES = True\n", ns)

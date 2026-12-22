@@ -162,9 +162,9 @@ Third, the nations by that advent obtained *the loftiness of final glory* on acc
 
      **En.** Vers. 9.
 
-[^p28-6]: **La.** Respicitur Ps. 19 [?], 8.
+[^p28-6]: **La.** Respicitur Ps. 19, 8.
 
-     **En.** The allusion is to Ps. 19 [?], 8.
+     **En.** The allusion is to Ps. 19, 8.
 
 [^p28-7]: **La.** Cfr. Matth. 21, 5.
 
@@ -242,4 +242,4 @@ Third, the nations by that advent obtained *the loftiness of final glory* on acc
 
 **Marginal rubrics.** p. 27 `Divisio.` (Division) · `Sermo.` (Sermon) · `Divisio principalis.` (Principal division) · `Pars I.` · `Ratio incarnationis.` (The reason of the incarnation) · `Finis eius triplex.` (Its threefold end) · `Venit primo ut mediator gratiosissimus.` (He came first as a most gracious mediator) · `Rationes congruentiae.` (Reasons of congruence). p. 28 `Confirmatur.` (It is confirmed) · `Secundo, ut doctor veracissimus.` (Second, as a most truthful teacher) · `Notandum.` (Note) · `Tertio, ut rex humillimus.` (Third, as a most humble king) · `Pars II.` · `Ratio mot[us] triplex.` (Threefold reason of the movement) · `Prima e[st] speciosita[s].` (The first is comeliness) · `Notandum.` (Note). p. 29 `[S]ecunda, pretiositas.` (The second, preciousness) · `[T]ertia, oblectatio.` (The third, delight) · `Conditiones [a]d degustan[d]um.` (Conditions for tasting) · `Pars III.` · `Utilitas triplex.` (Threefold benefit) · `De prima.` · `De secunda.` · `De tertia.` (Of the first, second, third). Bracketed letters are lost in the scan's edge.
 
-**As printed.** p. 28 n. 6: the 19 is broken type, read *19* with the help of the verse (Ps. 19, 8 *Hi in curribus et hi in equis*); flagged because it is a number. p. 27 *fecit utraque,* scilicet *Divinitatis et humanitatis,* genitives without a noun; so translated. p. 29 *sic* roman inside the verse of Acts.
+**As printed.** p. 28 n. 6: the 19 is broken type, read *19* with the help of the verse (Ps. 19, 8 *Hi in curribus et hi in equis*) (ruling 20). p. 27 *fecit utraque,* scilicet *Divinitatis et humanitatis,* genitives without a noun; so translated. p. 29 *sic* roman inside the verse of Acts.

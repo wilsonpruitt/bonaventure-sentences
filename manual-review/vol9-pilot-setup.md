@@ -1,6 +1,6 @@
 # Vol IX (Sermones): brief and rulings
 
-**Building a day? Read Part 1 and nothing else.** Part 2 is reference; search it, do not read it. Do not open the repo `CLAUDE.md` (367 KB), `next-session-resume.md` or earlier volumes' setup files: everything needed is here. *Coordinator: start agents with a working directory outside the repo, or `CLAUDE.md` loads itself, about 90K tokens each time.*
+**Building a day? Read Part 1 and nothing else.** Part 2 is reference; search it, do not read it. Do not open the repo `CLAUDE.md` (367 KB), `next-session-resume.md` or earlier volumes' setup files: everything needed is here. **Read every repo file with the shell (`sed -n`, `cat`), never with the Read tool:** Read inside the repo loads `CLAUDE.md` by itself, about 90K tokens. Use Read only for the images in `/tmp/leaves/`. *Coordinator: put this line in the agent's prompt, and start agents outside the repo.*
 
 # Part 1. The brief
 
@@ -12,13 +12,13 @@ One Markdown file per sermon in `vol9/`: the full Latin of the Quaracchi edition
 
 Run from `/Users/wilsonpruitt/bonaventure-sentences`.
 
-1. `python3.11 tools/vol9-day.py show <day-slug>`: ids, pages, sermons, corrigenda rows. Check the day's name against the heading on the page.
-2. `python3.11 tools/fetch-leaves.py vol9 <first>-<last> --tiles`, then read the tiles `/tmp/leaves/vol9-pNNN-{L0,L1,R0,R1}.png`: L0, L1, R0, R1 is not always the reading order. A full-width day heading cuts the page: read left then right above it, then left then right below. Skip tiles wholly outside your sermons. `vol9-day.py text <pages>` gives the text layer to work from.
+1. `python3.11 tools/vol9-day.py show <day-slug>` (`show` alone lists the slugs): ids, pages, sermons, corrigenda rows. Check the day's name against the heading on the page.
+2. `python3.11 tools/fetch-leaves.py vol9 <first>-<last> --tiles`, then read the tiles `/tmp/leaves/vol9-pNNN-{L0,L1,R0,R1}.png`: L0, L1, R0, R1 is not always the reading order. A full-width day heading cuts the page: read left then right above it, then left then right below. Skip tiles wholly outside your sermons. Transcribe from the tiles; the text layer (`vol9-day.py text <pages>`) is optional help, and leaving it aside keeps it an independent check. Say in `transcription_status` which you did.
 3. Enlarge only what is still doubtful: `fetch-leaves.py vol9 <page> --box x0,y0,x1,y1 --scale 3` (page pixels, 2243 x 3348). A tile is about 0.92 of page size.
 4. Write a sermon's Latin, English and notes together, on the skeleton below. Save each sermon as it is finished.
-5. Add the notes-per-page count, read from the image, to `KNOWN_TOTALS_VOL9` in `tools/check-vol5-apparatus.py`, and one line per file to `manual-review/vol9-runover-ledger.tsv` (id, tab, `-` or `p.31 n.12:gutter`; `page` if a note crosses to the next page).
-6. `python3.11 tools/vol9-day.py check vol9/<your files>`: expands the notes, compares the Latin, runs every audit and the site data build. Look up each Latin line it prints on the image. Fix and rerun.
-7. Commit (small, local; never push, deploy, stash or reset). Delete `raw/vision/vol9/*.png`.
+5. Add the notes-per-page count, read from the image, to `KNOWN_TOTALS_VOL9` in `tools/check-vol5-apparatus.py`, and one line per file to `manual-review/vol9-runover-ledger.tsv` (id, tab, `-` or `p.31 n.12:gutter`; `page` if a note crosses to the next page; several joined by commas, no spaces). Other agents edit these two files: re-read and change them in one short command, touching only your own pages.
+6. `python3.11 tools/vol9-day.py check vol9/<your files>`: expands the notes, compares the Latin, runs every audit and the site data build. Look up each Latin line it prints on the image, and glance down its list of unknown words for typos. If it says a page was not compared, that is a failure, not a pass. Fix and rerun.
+7. Commit (small, local; never push, deploy, stash or reset). Commit your own files by path; leave `index/` and the full site build to the coordinator, unless told otherwise (order: `build-citations.py`, `build-index-json.py`, then the site). Delete only your own pages from `raw/vision/vol9/` and `/tmp/leaves/`.
 
 **Always the archive's page image, never the PDF:** the PDF's compression breaks letters and invents misprints.
 
@@ -43,8 +43,8 @@ title_is_incipit: true
 parts: "prothema, collatio, schema"          # those present
 place: "..."                                 # English; only what the headnote or a note says
 audience: "..."
-codex: "A (Milan, Ambrosiana), fol. 2 r"     # sigla in Part 2
-form: schema                                 # only if the editors call the text itself an outline
+codex: "A (Milan, Ambrosiana), fol. 2 r"     # sigla below
+form: schema                                 # every sermon from codex A (p. 29 n. 11 calls them outlines), or where the editors say so
 printed_pages: [45, 46]
 pdf_pages: [73, 74]                          # printed + 28
 source: "S. Bonaventurae, Opera Omnia, Tomus IX (Quaracchi, 1901), pp. 45–46"
@@ -107,8 +107,9 @@ tr-codex || Translator's note: ...
 ## The Latin
 
 - As printed: spelling, punctuation, italics (check where they start and stop), editors' brackets, dots and `(?)`.
-- **Worn type.** Correct a letter without comment only when the archive image shows worn, faint or broken type, only one Latin word is possible, and no number, proper name, reference or negation is involved. Anything else: `[?]` in the text and a line in Notes.
+- **Worn type.** Correct a letter without comment only when the archive image shows worn, faint or broken type, only one Latin word is possible, and no number, proper name, reference or negation is involved. **One exception: a worn digit of a Scripture reference is read without a flag when the verse quoted beside it settles it.** Anything else: `[?]` in the text and a line in Notes.
 - **Slips.** A letter sharply printed but wrong stays; the English gives the intended word; Notes says "(so printed)".
+- **An editors' note that corrects the text** ("lege *potenter*", "substituimus *humilitatis*"): the Latin stays as printed, the English follows the note, Notes records it.
 - **Corrigenda rows** are applied, with a `tr-corrigenda-p<N>` note giving the printed reading. Make sure the note belongs to your sermon.
 
 ## The English
@@ -122,13 +123,16 @@ tr-codex || Translator's note: ...
 - **Divisions:** keep the parallel syntax and order. Let English echo the Latin's rhyme when a literal word allows (*spectabile, mirabile, amabile* "to be beheld, to be wondered at, to be loved"), never at the cost of the sense.
 - `ibi:` "where he says:" · `nota, quod` "note that" · `id est` "that is" · `scilicet` "namely" · `Item` "Again" in a sermon, "Likewise" in a headnote · `Rogemus etc.` "Let us ask etc."
 - Headnotes: "Brother Bonaventure"; `Fratres` "the Friars"; `domus Praedicatorum` "the house of the Preachers".
-- **Fixed words:** *lux* light, *lumen* lumen (verses too, when the prose leans on the word; *Pater luminum* "Father of lights") · *caritas* charity, *dilectio* love · *pietas* piety · *honestas* decency · *munditia* cleanness (but *castitas mundissima* "purest chastity"), *pudicitia* purity, *castitas* chastity · *adventus* advent · *Religio* the religious life · *poenitentia* penance, *poenalis* painful · *potentia, potestas* power · *virtus* virtue · *utilitas* benefit · *insinuare* intimate · *gratuitus* gratuitous (of virtues), gracious (of acts) · *manuductio* guiding hand · *elegantissima* choicest · *dispositio* ordering (but "disposition" where it means preparing or being prepared) · *singulariter* as at no other time (of an event) · *claritas* brightness · *consortium* company · *magister* teacher (master, of a craft).
+- **Fixed words:** *lux* light, *lumen* lumen (in a quoted verse "light", unless the prose leans on the word; *Pater luminum* "Father of lights") · *caritas* charity, *dilectio* love · *pietas* piety · *honestas* decency · *munditia* cleanness (but *castitas mundissima* "purest chastity"), *pudicitia* purity, *castitas* chastity · *adventus* advent · *Religio* the religious life · *poenitentia* penance, *poenalis* painful · *potentia, potestas* power · *virtus* virtue · *utilitas* benefit · *insinuare* intimate · *gratuitus* gratuitous (of virtues), gracious (of acts) · *manuductio* guiding hand · *elegantissima* choicest · *dispositio* ordering (but "disposition" where it means preparing or being prepared) · *singulariter* as at no other time (of an event) · *claritas* brightness · *consortium* company · *magister* teacher (master, of a craft) · *altissima paupertas* highest poverty · *dos* dowry · *tentio* holding · *fruitio* fruition · *fomes* tinder · *benignitas* kindness · *speciosus* comely · *conversatio* manner of life · *transitus* passing · *suavitas* sweetness (but "delight" beside *dulcedo*). Rhymed *-bilis* strings keep the rhyme ("incomparable, infallible, laudable").
 - **Standard notes.** `tr-lumen || Translator's note: this translation keeps *lux* as "light" and *lumen* as "lumen".` once in each sermon that has *lumen*. `tr-codex` on the sermon heading whenever a note says "the same codex" or cites bare sigla: copy the wording from `bon-stemp-adventus-1-s6.md` (codex A) or `bon-stemp-post-epiphaniam-2-s1.md` (sigla).
+
+- **Manuscript sigla** (*Tabula codicum*, pp. XXIII-XXIV, archive leaves 26-27; PLATE). Use the English names in `codex:` and in `tr-codex`. A Milan, Ambrosiana, A. 11 · B Paris, BnF 14595 · C Florence, Laurentian, Plut. XXXIV sin. 2 · D Brunswick (*Brunopolitanus*; the identification is mine), City 54 · E Erlangen, University 566 · F Bamberg, City A. V. 41 · G Todi 104 · H Todi 115 · I Hohenfurth (*Altovadensis*) 71 · K Todi 140 · L Muenster, Paulina 519 · M Todi 64 · N Berlin, theol. lat. 31 · O Zwickau I. XV. IV · P Todi 111 · Q Troyes 951 · S Paris, BnF 16499 · U Florence, National 1017 E. 6 · V Todi 161 · W Munich 7776 · X Munich 16029 · Y Munich 15744 · aa Florence, National 47. I. II. Forty-two more are cited by library and number, without a siglum.
 
 ## Known traps
 
 - "Vers. N." in a note is read together with the chapter in the body, so `Isaiae secundo[^p31-10]: ` must keep the marker straight after the reference.
-- A page number of an outside book (`P. Fidelis ... pag. 308`) is taken for a page of Tome IX: add a row to `CROSSREF_SLIPS` in `tools/build-citations.py`.
+- A page number of an outside book (`P. Fidelis ... pag. 308`) is taken for a page of Tome IX: add a row to `CROSSREF_SLIPS` in `tools/build-citations.py`. So is a range (`pag. 308-310`).
+- An *ibid.* after a verse can be read as the wrong book: look at your records in `index/citations.tsv` after the check.
 - The check prints the running head and the other sermons on a shared page as extra text. Ignore those.
 
 # Part 2. Reference
@@ -169,7 +173,6 @@ tr-codex || Translator's note: ...
   - p. 255 n. 2 l. 2: *pag. XXI.* → *pag. XXXI.* · p. 285 n. 8, add: *De philosopho infra citato cfr. Diogen. Laert., de Vitis philosoph., Aristipp. lib. 2.* · p. 336 col. II near the end, rubric: *Divisio* → *Introductio*
   - p. 472 n. 9 l. 1: *n. 1263.* → *n. 1265.* · p. 517 n. 9 l. 1: after *Trecensi* add *n. 1464.* · p. 519 n. 4, add: *Eundem sermonem Echard O. P., Scriptores O. P. pag. 269 c. I., attribuit S. Bonaventurae et exscribit additamenta in fine sermonis.* · p. 525 n. 7 l. 2: « Sequens locus Augustini verbotenus non invenitur » → « Locus Augustini habetur II. Soliloq. c. 1. n. 1. »
   - p. 534 n. 1 l. 1: *n. 16464.* → *n. 1464.* · p. 543 n. 5 l. 5: *438.* → *8438.* (the page prints `B 438`; the note is Sermo II's, not Sermo I's) · p. 578 n. 10: *Epist. 117. (alias 55.)* → *Epist. 118. (alias 56.)* · p. 590 n. 7 l. 3: *n. 22595.* → *n. 23595.*
-- **Manuscript sigla** (*Tabula codicum*, pp. XXIII-XXIV, archive leaves 26-27; PLATE). Use the English names in `codex:` and in `tr-codex`. A Milan, Ambrosiana, A. 11 · B Paris, BnF 14595 · C Florence, Laurentian, Plut. XXXIV sin. 2 · D Brunswick (*Brunopolitanus*; the identification is mine), City 54 · E Erlangen, University 566 · F Bamberg, City A. V. 41 · G Todi 104 · H Todi 115 · I Hohenfurth (*Altovadensis*) 71 · K Todi 140 · L Muenster, Paulina 519 · M Todi 64 · N Berlin, theol. lat. 31 · O Zwickau I. XV. IV · P Todi 111 · Q Troyes 951 · S Paris, BnF 16499 · U Florence, National 1017 E. 6 · V Todi 161 · W Munich 7776 · X Munich 16029 · Y Munich 15744 · aa Florence, National 47. I. II. Forty-two more are cited by library and number, without a siglum.
 
 ## The Latin check: what it is worth
 
@@ -209,3 +212,12 @@ Only in part, and mostly it cannot: these are a scribe's outlines, chains of hea
 - Built, local only: `bon-stemp-adventus-1-s5` to `-s8` (chunk A), `bon-stemp-post-epiphaniam-2-s1` (C), `bon-ssanct-ioannes-baptista-s1` (B).
 - Expected gaps in note ownership: p. 30 nn. 1-20, p. 182 nn. 2-12, p. 538 nn. 1-6, all sermons not yet built. p. 543's total is to be added with Sermo II.
 - Audits that do not cover Vol IX: `audit-paraphrase`, `audit-headers`, `audit-apparatus-count`, `audit-formatting`, `audit-style-formatting`.
+
+## Rulings 20-25 (Wilson, 2026-12-22, all as recommended after the cold-start test)
+
+20. A worn digit of a Scripture reference is read silently when its own verse settles it.
+21. *lumen* in a quoted verse: "lumen" where the prose leans on the word, otherwise "light".
+22. *altissima paupertas* "highest poverty".
+23. Fixed words: dowry, holding, fruition, tinder, kindness, comely, manner of life, passing (see Part 1).
+24. *suavitas* "delight" beside *dulcedo*, "sweetness" elsewhere.
+25. Rhymed *-bilis* strings keep the rhyme.
