@@ -8124,6 +8124,22 @@ KNOWN_TOTALS_VOL9 = {
     213: 10,  # nn. 1-2 quadragesima-1-feria-4, nn. 3-10 its feria-5
     214: 11,  # nn. 1-6 quadragesima-1-feria-5, nn. 7-11 its feria-6
     215: 11,  # nn. 1-7 quadragesima-1-feria-6, nn. 8-11 quadragesima-2-s1
+    232: 7,  # quadragesima-4-s1
+    233: 9,  # quadragesima-4-s1
+    234: 14,  # nn. 1-5 quadragesima-4-s1, nn. 6-14 its s2 (n. 8 runs over the gutter)
+    235: 12,  # nn. 1-6 quadragesima-4-s2, nn. 7-12 its s3
+    236: 10,  # n. 1 quadragesima-4-s3, nn. 2-6 its s4, nn. 7-10 its s5
+    237: 10,  # nn. 1-4 quadragesima-4-s5, nn. 5-10 dominica-de-passione-s1 (n. 5 runs over the gutter)
+    238: 7,  # dominica-de-passione-s1
+    239: 7,  # nn. 1-5 dominica-de-passione-s1, nn. 6-7 its s2
+    240: 11,  # nn. 1-4 dominica-de-passione-s2, nn. 5-11 its s3
+    241: 15,  # nn. 1-3 dominica-de-passione-s3, nn. 4-11 its s4 (n. 9 runs over the gutter), nn. 12-15 dominica-in-palmis-s1
+    242: 4,  # dominica-in-palmis-s1; n. 4 runs over the gutter
+    243: 7,  # dominica-in-palmis-s1
+    244: 6,  # nn. 1-3 dominica-in-palmis-s1, nn. 4-6 its s2 (n. 4 runs over the gutter)
+    245: 16,  # nn. 1-12 dominica-in-palmis-s2, nn. 13-16 its s3
+    246: 13,  # nn. 1-4 dominica-in-palmis-s3, nn. 5-13 in-palmis-feria-2 (n. 5 runs over the gutter)
+    247: 8,  # nn. 1-2 in-palmis-feria-2, nn. 3-8 coena-domini-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
