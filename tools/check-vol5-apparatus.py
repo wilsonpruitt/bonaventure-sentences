@@ -7989,6 +7989,29 @@ KNOWN_TOTALS_VOL9 = {
     99: 9,   # nn. 1-6 s11, nn. 7-9 s12
     100: 10,  # all s12
     101: 16,  # all s12
+    102: 10,  # nn. 1-6 vigilia-nativitatis, nn. 7-10 nativitas-domini-s1 (n. 7 runs over the gutter)
+    103: 10,  # all s1
+    104: 12,  # all s1
+    105: 13,  # all s1
+    106: 13,  # nn. 1-7 s1, nn. 8-13 s2 (n. 8 runs over the gutter)
+    107: 8,   # all s2
+    108: 12,  # all s2
+    109: 14,  # all s2
+    110: 11,  # nn. 1-7 s2, nn. 8-11 s3
+    111: 13,  # all s3
+    112: 16,  # nn. 1-15 s3, n. 16 s4
+    113: 10,  # all s4
+    114: 16,  # nn. 1-6 s5, nn. 7-16 s6
+    115: 10,  # nn. 1-6 s6, nn. 7-10 s7
+    116: 12,  # nn. 1-4 s8, nn. 5-10 s9, nn. 11-12 s10
+    117: 13,  # nativitas-domini: nn. 1-6 s10, nn. 7-10 s11, nn. 11-13 s12
+    118: 13,  # nn. 1-3 s12, nn. 4-7 s13, nn. 8-11 s14, nn. 12-13 s15
+    119: 16,  # nn. 1-7 s15, nn. 8-14 s16, nn. 15-16 s17
+    120: 12,  # nn. 1-4 s17, nn. 5-11 s18, n. 12 s19
+    121: 10,  # nn. 1-8 s19, nn. 9-10 s20
+    122: 12,  # nn. 1-3 s20, nn. 4-10 s21, nn. 11-12 s22
+    123: 8,  # nn. 1-6 s22, nn. 7-8 s23
+    124: 7,  # n. 1 s23, nn. 2-3 s24, nn. 4-5 s25, nn. 6-7 s26 (n. 6 runs over the gutter)
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema

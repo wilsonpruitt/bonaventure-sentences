@@ -1646,6 +1646,15 @@ D1_SITES = [
     # Vol IX: the antecedent is the note's own Aristotle / Dionysius, not a verse.
     ("bon-stemp-adventus-3-s2", "apparatus:p59-12", "loc. cit.", "unbind"),
     ("bon-stemp-adventus-3-s11", "apparatus:p70-20", "ibid.", "unbind"),
+    # Vol IX, In Nativitate Domini: the antecedent is the note's own Augustine / Aristotle, not a verse.
+    ("bon-stemp-nativitas-domini-s1", "apparatus:p105-4", "ibid.", "unbind"),
+    ("bon-stemp-nativitas-domini-s1", "apparatus:p106-2", "loc. cit.", "unbind"),
+    ("bon-stemp-nativitas-domini-s4", "apparatus:p113-6", "loc. cit.", "unbind"),
+    ("bon-stemp-nativitas-domini-s4", "apparatus:p113-8", "loc. cit.", "unbind"),
+    # Vol IX: `ibid. c. N, v` names a new chapter of the body's book (Isaias, Isaias, John).
+    ("bon-stemp-nativitas-domini-s3", "apparatus:p112-8", "ibid.", "retarget", "Isai 26:1"),
+    ("bon-stemp-nativitas-domini-s3", "apparatus:p112-15", "ibid.", "retarget", "Isai 65:17"),
+    ("bon-stemp-nativitas-domini-s5", "apparatus:p114-6", "ibid.", "retarget", "Ioan 14:6"),
 ]
 
 
@@ -1709,6 +1718,8 @@ CROSSREF_SLIPS = [
      "`Cfr. Kaulen, Einleitung in die h. Schrift (ed. 1876), pag. 401 et 412` is a page of a modern handbook, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-adventus-1-s7", "apparatus:p32-18", "pag. 308",
      "`in P. Fidelis opusculo Ratio novae collectionis etc. pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-nativitas-domini-s6", "apparatus:p114-14", "pag. 428, nota 1",
+     "`Cfr. Bonav., II. Sent. pag. 428, nota 1` is a page of Tome II (the Commentary on II Sent.), not of Tome IX. NOT a printed slip."),
     ("bon-cvh", "apparatus:p659-1", "pag. 7",
      "`apud Henr. de Hassia in Spec. animae, pag. 7` is a page of Henry of Hesse's *Speculum animae* (the edition the editors quote for Du Cange's *nihileitas*), not a page of this volume; the resolver filed it to bon-trip-c1 (Vol VIII p. 7). NOT a printed slip; no corpus target."),
     ("bon-cvh", "apparatus:p658-4", "ibid.",
