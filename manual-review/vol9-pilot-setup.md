@@ -18,3 +18,12 @@ The archive.org PDF is MRC-compressed. Its text is a one-bit JBIG2 mask that dro
 **This reaches back into Vol VIII, which was read from the PDF.** Three forms that `vol8/bon-sand.md` carries as "worn type, so printed" (ruling 478) were compared in both images: p. 389 `gloriosnm`, p. 389 `intellectnm` (first site), p. 390 `nnctio`. **All three are PDF artefacts: the page prints *gloriosum*, *intellectum*, *unctio*.** Three of three. Nothing in Vol VIII was changed; see PROPOSED ruling 3.
 
 - Read with `python3.11 tools/fetch-leaves.py vol9 <pages> --tiles` (four tiles a page at about 0.92x of a 500-dpi image; each fits the viewer unshrunk) and `--box x0,y0,x1,y1 --scale 3` for a doubtful spot. The tool refuses a crop the viewer would shrink.
+- Folios also read on the image at pp. 30-34, 100, 402, 563, 699, 731: all agree with the offset (PLATE).
+
+## 2. Rulings
+
+### Verification standard (replaces standard A for Vol IX; Wilson, 2026-12-22: "targeted")
+
+1. **The Latin starts from the text layer and is read once against the archive page image, at reading size.** On that image check every note and anchor, digit, reference, page and column break, rubric, italic boundary and doubtful word; enlarge 3x only what is still doubtful. No line-by-line 4x sweep, no second full visual pass.
+2. **Worn type.** *Correct a letter without comment only when the archive page image (never the PDF) shows worn, faint or broken type, only one Latin word is possible, and no number, proper name, Scripture or authority reference, or negation is involved. Anything else gets `[?]` in the text and a line in Notes.* A letter that is sharply printed but wrong is a **slip**: it stays as printed in the Latin, the English translates the intended word, and Notes records it "(so printed)". This replaces Vol VIII rulings 478/496/501/607/628/670 for Vol IX: a worn letter is no longer transcribed as another letter.
+3. **PROPOSED (Wilson).** Vol VIII carries several hundred "worn, so printed" forms taken from the PDF. The three tested are PDF damage, not the printer's. *Recommendation:* a cheap scripted pass that lists every such form from the Vol VIII Notes, crops each site from the archive image, and restores the sound word where the page prints it. Price it first; it is not part of Vol IX.

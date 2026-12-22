@@ -6,7 +6,7 @@ division: 1
 liturgical_day: "Dominica I Adventus"
 type: sermo
 sermo: 5
-thema_ref: "Isa 2:3"
+thema_ref: "Isai 2:3"
 title_la: "Venite, et ascendamus ad montem Domini"
 title_en: "Come, and let us go up to the mountain of the Lord"
 title_is_incipit: true

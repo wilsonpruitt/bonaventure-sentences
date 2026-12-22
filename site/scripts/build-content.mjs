@@ -10,13 +10,14 @@ import fs from "fs";
 import { assignAddresses } from "./lib/addresses.mjs";
 import path from "path";
 import { fileURLToPath } from "url";
+import SERMON_DAYS from "./lib/sermon-days.json" with { type: "json" };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE_DIR = path.resolve(__dirname, "..");
 const REPO_ROOT = path.resolve(SITE_DIR, "..");
 
 // Scan all volume dirs; each dir's files declare their own `book:` in frontmatter.
-const VOL_DIRS = ["vol1", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7", "vol8"]
+const VOL_DIRS = ["vol1", "vol2", "vol3", "vol4", "vol5", "vol6", "vol7", "vol8", "vol9"]
   .map((v) => path.join(REPO_ROOT, v))
   .filter((p) => fs.existsSync(p));
 const TRANS_DIR = path.join(REPO_ROOT, "translations", "vol1");
@@ -291,6 +292,9 @@ const TOMES = {
   // /tome/8 as a heading wherever the value changes; build-progress.mjs's
   // VOL8_WORKS carries the same string for /progress.
   8: { title: "Book VIII: Opuscula varia ad theologiam mysticam et res Ordinis", initial: "8" },
+  // Vol IX ruling 5: each of the edition's four sections is a work, a liturgical
+  // day is its division, a sermon is a chunk.
+  9: { title: "Book IX: Sermones de tempore, de sanctis, de B. Virgine Maria et de diversis", initial: "9" },
 };
 
 // Factual header for each work's landing page (SITE-PLAN Phase 1; Wilson,
@@ -348,6 +352,7 @@ const WORK_FACTS = {
   "summa-gradibus-virtutum": { titleEn: "Summa of the Degrees of Virtues", genre: "Summa", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum III, pp. 646-654 (chunks 1-3 of 3)
   "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
   "rhythmica": { titleEn: "Rhythmica", genre: "Hymn", unit: ["strophe", "strophes"] }, // Vol VIII Appendix Opusc. VII, piece I, bon-rhy-laudismus; 39 strophes (Laudismus de sancta cruce), pp. 667-669; later pieces are further divisions
+  "sermones-de-tempore": { titleEn: "Sermons for the Seasons", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX rulings 5-6 (English title PROPOSED)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -358,6 +363,21 @@ const VOL8_CLASSIS_I = "Classis I. Opuscula mystica";
 // Classis II: the contents list's own heading (raw L138) and the p. 231 half-title
 // ("OPUSCULA AD ORDINEM SPECTANTIA"). Must match build-progress.mjs's CLASSIS_II.
 const VOL8_CLASSIS_II = "Classis II. Opuscula ad Ordinem spectantia";
+
+// A sermon's thema verse, in the Scripture index's own keys ("Isai 2:3",
+// "Eccli 2:20"), so that index and any future thema index share one address.
+const SCRIPTURE_KEYS = new Set(JSON.parse(fs.readFileSync(path.join(REPO_ROOT, "tools", "scripture-books.json"), "utf-8")).books.map((b) => b.key));
+function checkThemaRef(meta) {
+  const m = meta.thema_ref.match(/^(\S+) \d+:\d+(-\d+)?$/);
+  if (!m || !SCRIPTURE_KEYS.has(m[1])) throw new Error(`build-content: ${meta.id} has a bad thema_ref "${meta.thema_ref}"`);
+  return meta.thema_ref;
+}
+
+// Vol IX: division titles from the day table, Latin then English, so the
+// contents of a sermon collection read as a calendar in both languages.
+function sermonDivisions(slug) {
+  return Object.fromEntries(SERMON_DAYS[slug].map((d) => [d.division, `${d.la} (${d.en})`]));
+}
 
 const WORKS = {
   breviloquium: {
@@ -2780,6 +2800,20 @@ const WORKS = {
       5: "Corona B. Mariae Virginis",
     },
   },
+  // ---- Tome IX ----------------------------------------------------------
+  // manual-review/vol9-pilot-setup.md, rulings 4-7. Division = liturgical day,
+  // numbered in the edition's order; every day of the tome is already in
+  // lib/sermon-days.json, so no division line is added here as chunks land.
+  // The three later sections take the next book ids: 54 sermones-de-sanctis,
+  // 55 sermones-de-beata-virgine, 56 sermones-de-diversis.
+  "sermones-de-tempore": {
+    book: 53,
+    tome: 9,
+    title: "Sermones de tempore",
+    initial: "T",
+    divisionLabel: "Liturgical days",
+    divisions: sermonDivisions("sermones-de-tempore"),
+  },
 };
 
 // Read the tree plate's transcription from the `## Notes` of its chunk: the
@@ -3069,6 +3103,15 @@ function buildWorkChunkTitle(meta) {
   // Flat work whose division is the sermon (Sermones selecti). Division 5, the
   // annexed Tractatus, is caught type-first above and never reaches here.
   if (meta.workSlug === "sermones-selecti") return `Sermo ${meta.division}`;
+  // Vol IX: the edition numbers its sermons inside each liturgical day
+  // ("Sermo V"); a day with one unnumbered sermon prints just "Sermo". The id,
+  // the division and the day named in the frontmatter must all agree.
+  if (SERMON_DAYS[meta.workSlug]) {
+    const day = SERMON_DAYS[meta.workSlug].find((d) => d.division === meta.division);
+    if (!day || day.la !== meta.liturgicalDay || !new RegExp(`^bon-[a-z]+-${day.slug}(-s\\d+)?(-[ab])?$`).test(meta.id))
+      throw new Error(`build-content: ${meta.id} disagrees with its liturgical day (division ${meta.division}, "${meta.liturgicalDay}")`);
+    return meta.sermo ? `Sermo ${toRoman(meta.sermo)}` : "Sermo";
+  }
   // The de mysterio Trinitatis divides its quaestiones into articuli, so its
   // chunk is finer than its division: "Quaest. 1, Art. 1". Quaestio VIII is
   // undivided and carries no `articulus`, so it names itself "Quaest. 8".
@@ -3175,6 +3218,9 @@ for (const { file, dir } of latinFiles) {
     quaestio: meta.quaestio ? parseInt(meta.quaestio) : undefined,
     capitulum: meta.capitulum ? parseInt(meta.capitulum) : undefined,
     section: meta.section ? parseInt(meta.section) : undefined,
+    // Vol IX: number within the day, and the day as the frontmatter names it.
+    sermo: meta.sermo ? parseInt(meta.sermo) : undefined,
+    liturgicalDay: meta.liturgical_day || undefined,
     additamentum: meta.additamentum ? parseInt(meta.additamentum) : undefined,
     // A chunk with no printed subtitle whose title_la / title_en are its
     // incipit (Vol VIII ruling 21b): the listing shows it as an incipit.
@@ -3286,6 +3332,9 @@ for (const { file, dir } of latinFiles) {
     ...(chunkMeta.additamentum ? { additamentum: chunkMeta.additamentum } : {}),
     ...(chunkMeta.attribution ? { attribution: chunkMeta.attribution } : {}),
     ...(chunkMeta.titleIsIncipit ? { titleIsIncipit: true } : {}),
+    ...(meta.thema_ref ? { themaRef: checkThemaRef(meta) } : {}),
+    // Sort-only: the sermon's number within its liturgical day (Vol IX).
+    sermo: chunkMeta.sermo,
     // Sort-only, stripped before output.
     isFront: isSentencesFront(chunkMeta),
     firstPage: chunkMeta.firstPage,
@@ -3347,6 +3396,8 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
       if (pa !== pb) return pa - pb;
       const aa = a.articulus ?? 0, ab = b.articulus ?? 0;
       if (aa !== ab) return aa - ab;
+      const na = a.sermo ?? 0, nb = b.sermo ?? 0;
+      if (na !== nb) return na - nb;
       const qa = a.quaestio ?? 0, qb = b.quaestio ?? 0;
       if (qa !== qb) return qa - qb;
       // Vol V+ ordering keys: prologue sections, then capitula.
@@ -3378,7 +3429,7 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
 
     // Strip grouping fields from output
     const cleaned = questions.map(
-      ({ book, distinctio, workSlug, isFront, firstPage, quaestioFirst, ...rest }) => rest
+      ({ book, distinctio, workSlug, isFront, firstPage, quaestioFirst, sermo, ...rest }) => rest
     );
     distinctions.push({ id: distId, title: divTitle, questions: cleaned });
   }

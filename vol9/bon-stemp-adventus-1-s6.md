@@ -6,7 +6,7 @@ division: 1
 liturgical_day: "Dominica I Adventus"
 type: sermo
 sermo: 6
-thema_ref: "Sir 2:20"
+thema_ref: "Eccli 2:20"
 title_la: "Qui timent Dominum praeparabunt corda sua"
 title_en: "They that fear the Lord will prepare their hearts"
 title_is_incipit: true

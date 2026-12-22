@@ -269,7 +269,7 @@ def build_indexes(chunks):
 # nearly every page of it has no owner yet, so a ref into it reads `forward` (the Vol VII shape).
 # Vol VII is True from 2026-11-26 (closed 2026-11-22, Vol VIII ruling 22), after the Vol VI-style
 # before/after measure (see manual-review/vol8-triplici-via-workclose-gate.md § RULINGS APPLIED).
-VOLUME_COMPLETE = {1: True, 2: True, 3: True, 4: True, 5: True, 6: True, 7: True, 8: False}
+VOLUME_COMPLETE = {1: True, 2: True, 3: True, 4: True, 5: True, 6: True, 7: True, 8: False, 9: False}
 
 
 # ------------------------------------------------------------------ ordinal parsing
@@ -1600,6 +1600,10 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-adventus-1-s6", "apparatus:p32-11", "pag. 401",
+     "`Cfr. Kaulen, Einleitung in die h. Schrift (ed. 1876), pag. 401 et 412` is a page of a modern handbook, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-adventus-1-s7", "apparatus:p32-18", "pag. 308",
+     "`in P. Fidelis opusculo Ratio novae collectionis etc. pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-cvh", "apparatus:p659-1", "pag. 7",
      "`apud Henr. de Hassia in Spec. animae, pag. 7` is a page of Henry of Hesse's *Speculum animae* (the edition the editors quote for Du Cange's *nihileitas*), not a page of this volume; the resolver filed it to bon-trip-c1 (Vol VIII p. 7). NOT a printed slip; no corpus target."),
     ("bon-cvh", "apparatus:p658-4", "ibid.",
@@ -2334,7 +2338,7 @@ def dedupe(rows):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--volumes", default="1,2,3,4,5,6,7,8",
+    ap.add_argument("--volumes", default="1,2,3,4,5,6,7,8,9",
                     help="volumes to EMIT records for. Resolution always indexes the "
                          "whole corpus — a vol5 cross-ref targets vols I-IV, so a "
                          "subset index would report the rest of the corpus as dangling.")

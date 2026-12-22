@@ -7908,11 +7908,20 @@ KNOWN_TOTALS_VOL8 = {
     678: 6, # bon-rhy-corona (nn.1-6; L block nn.1-5 with nn.4-5 side by side on one line, n.6 begins L and runs over the gutter into R). Plate-counted at the build (2026-12-13).
 }
 
+# Vol IX: notes per page, counted on the archive page image. pp. 30 and 34 are shared with sermons not yet built.
+KNOWN_TOTALS_VOL9 = {
+    30: 23,  # nn. 1-20 Sermones III-IV (not built), nn. 21-23 adventus-1-s5
+    31: 20,  # adventus-1-s5; n. 12 runs over the gutter
+    32: 19,  # nn. 1-7 s5, nn. 8-17 s6 (n. 11 runs over the gutter), nn. 18-19 s7
+    33: 20,  # nn. 1-6 s7, nn. 7-20 s8
+}
+
 KNOWN_TOTALS_BY_VOL = {
     "vol5": KNOWN_TOTALS,
     "vol6": KNOWN_TOTALS_VOL6,
     "vol7": KNOWN_TOTALS_VOL7,
     "vol8": KNOWN_TOTALS_VOL8,
+    "vol9": KNOWN_TOTALS_VOL9,
 }
 
 

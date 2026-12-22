@@ -42,6 +42,7 @@ VOLUMES = [
     # vol8 holds several works (bon-trip-, bon-sol-, bon-lv-, bon-fest-, bon-praep, bon-pvs-, bon-regim, bon-alis-, bon-offpass, bon-vit-, bon-apol-, bon-trib (suffix-less), bon-det- (Opusc. XIII), bon-exreg- (Opusc. XVI), bon-sermo- (Opusc. XVII, Sermo super Regulam), bon-narb- (Opusc. XVIII, Constitutiones Narbonenses), bon-quare (suffix-less body; Opusc. XIV), bon-quare-add, bon-sand (suffix-less; Opusc. XV), bon-epoff (suffix-less; Opusc. XIX, Epistolae officiales), bon-regnov- (Opusc. XX, Regula novitiorum: c1-2, c3-6, c7-12, c13-16, all four built), (prol is suffix-less-adjacent), bon-memor- (Opusc. XXI, Epistola viginti quinque memorialia: prol built, spec PENDING), ...); rows are
     # written as full slugs, so the default prefix is only the first work's.
     ("vol8", "manual-review/vol8-runover-ledger.tsv", "bon-trip-"),  # + bon-sol-, bon-lv-, bon-fest-, bon-praep (suffix-less), bon-pvs-, bon-regim (suffix-less), bon-alis-, bon-offpass (suffix-less), bon-vit-
+    ("vol9", "manual-review/vol9-runover-ledger.tsv", "bon-stemp-"),  # + the later sections' prefixes (vol9-pilot-setup.md ruling 4); rows are full ids
 ]
 
 

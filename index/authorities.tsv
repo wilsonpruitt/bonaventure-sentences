@@ -21944,3 +21944,7 @@ bon-vit-c7-13	8	p177-4	augustine	sermones		cited		218. (alias 76. de Diversis) c
 bon-vit-c7-13	8	p178-5	augustine	de-gratia-et-libero-arbitrio		cited		c. 6. n. 14. seqq. I	6.14.1	title	August. de Gratia et lib. arb. c. 6. n. 14. seqq. I
 bon-vit-c7-13	8	p178-8	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 25. n. 1	2.25.1	title	Gregor. II. Homil. in Evang. homil. 25. n. 1
 bon-vit-c7-13	8	p178-8	augustine	in-ioannis-evangelium		cited		tr. 67. n. 2.	67.2	title	August. in Ioan. Evang. tr. 67. n. 2.
+bon-stemp-adventus-1-s5	9	p30-23	dionysius	de-ecclesiastica-hierarchia		cited		Cap. 2.	2	body-join+title	Dionysius … Cap. 2. et de Mystica Theolog. c. 1. secundum sensum; ibi inveniuntur etiam quae sequuntur.
+bon-stemp-adventus-1-s5	9	p30-23	dionysius	de-mystica-theologia		cited		c. 1.	1	body-join+continued	… de Mystica Theolog. c. 1.
+bon-stemp-adventus-1-s5	9	p31-2	aristotle	ethica-nicomachea		cited	10	Cap. 7. seq.	10.7	body-join+title	Philosophum … Cap. 7. seq., ubi haec sententia explicatur.
+bon-stemp-adventus-1-s5	9	p31-3	augustine	soliloquia		cited	1	c. 12. n. 21.	1.12.21	body-join+title	Augustinus … Libr. I. c. 12. n. 21.
