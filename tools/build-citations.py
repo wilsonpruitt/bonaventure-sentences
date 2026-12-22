@@ -482,6 +482,112 @@ def scan_scripture_evangelist(text, cfg):
         }
 
 
+# Vol IX ruling 19 (Wilson, 2026-12-22): the body names ONLY THE BOOK and the note opens with
+# chapter and verse (`dicitur in Ecclesiastico[^3]` + `Cap. 21, 2.`). Neither half is a citation
+# alone, so no scanner saw it. The join is made only when the book's name is the LAST thing
+# before the note's marker (one speech verb may stand between): then nothing else can own
+# the note. Anything looser (a verse, `ibi`, `supra`, an author) is left unrecorded.
+# The nominatives and ablatives a body uses when it gives no chapter; genitives come from
+# `body_forms` in scripture-books.json.
+BOOK_ONLY_FORMS = {
+    "Gen": "Genesi Geneseos", "Exod": "Exodus Exodo", "Lev": "Leviticus Levitico",
+    "Num": "Numeri Numeris", "Deut": "Deuteronomio", "Ios": "", "Iudic": "Iudicibus",
+    "Tob": "Tobias Tobia", "Prov": "Proverbiis", "Cant": "Cantico Cantici",
+    "Eccli": "Ecclesiasticus Ecclesiastico", "Isai": "Isaias Isaia", "Ierem": "Ieremias Ieremia",
+    "Thren": "Threnis", "Ezech": "Ezechiel Ezechiele", "Dan": "Daniel Daniele",
+    "Abd": "Abdias Abdia", "Ionas": "Ionas Iona", "Mich": "Michaeas Michaea",
+    "Soph": "Sophonias Sophonia", "Agg": "Aggaeus Aggaeo", "Zach": "Zacharias Zacharia",
+    "Malach": "Malachias Malachia", "Matth": "Matthaeus Matthaeo", "Marc": "Marcus Marco",
+    "Luc": "Lucas Luca", "Ioan": "Ioannes Ioanne", "Act": "Actibus", "Iac": "Iacobus Iacobo",
+}
+# Accusatives: `per Isaiam` cites the book, `in / super Isaiam` is a commentary on it.
+BOOK_ONLY_ACC = {
+    "Gen": "Genesim", "Exod": "Exodum", "Lev": "Leviticum", "Num": "Numeros",
+    "Deut": "Deuteronomium", "Tob": "Tobiam", "Prov": "Proverbia", "Eccle": "Ecclesiasten",
+    "Cant": "Canticum Cantica", "Eccli": "Ecclesiasticum", "Isai": "Isaiam", "Ierem": "Ieremiam",
+    "Ezech": "Ezechielem", "Dan": "Danielem", "Ioel": "Ioelem", "Mich": "Michaeam",
+    "Zach": "Zachariam", "Malach": "Malachiam", "Matth": "Matthaeum", "Marc": "Marcum",
+    "Luc": "Lucam", "Ioan": "Ioannem", "Act": "Actus", "Iac": "Iacobum", "Apoc": "Apocalypsim",
+}
+BOOK_ONLY_AD = {"Rom", "Cor*", "Gal", "Eph", "Phil", "Col", "Thess*", "Tim*", "Tit", "Philem", "Hebr"}
+# The marker stands on the wrong word: note 54 (`Cap. 1, 5. 6.`) is Wisdom 1:5, quoted just before.
+BOOK_ONLY_REFUSED = {("bon-sent-I-d2-littera", "54")}
+BOOK_ONLY_NOTE_RE = re.compile(
+    r"\s*(?:(?P<kind>Libr|Epist)\.\s*(?P<n>I{1,3}|IV)\.\s*(?:c\.\s*)?|Cap\.\s*)"
+    r"(?P<c>\d{1,3})\s*,\s*(?P<v>\d{1,3})(?:\s*[-\u2013]\s*(?P<ve>\d{1,3}))?(?!\d)")
+BOOK_ONLY_NUM_RE = re.compile(
+    r"(?<![A-Za-z\u00c0-\u00ff])(" + "|".join(sorted(BODY_BOOK_NUMERAL, key=len, reverse=True))
+    + r")\s+(?:(?:libro|libri|librum|Epistola|Epistolae|Epistolam|Canonica|Canonicae)\s+)?(?:ad\s+)?$", re.IGNORECASE)
+BOOK_ONLY_LIBER_NUM_RE = re.compile(
+    r"\blib(?:ro|ri|rum)\s+(" + "|".join(sorted(BODY_BOOK_NUMERAL, key=len, reverse=True)) + r")\s+$",
+    re.IGNORECASE)
+
+
+def book_only_forms(cfg):
+    if "_book_only" not in cfg:
+        nom = {f: k for f, k in cfg["_body_map"].items() if k not in ("Ps", "Iudae")}
+        nom.update({f: k for k, fs in BOOK_ONLY_FORMS.items() for f in fs.split()})
+        acc = {f: k for k, fs in BOOK_ONLY_ACC.items() for f in fs.split()}
+        alt = "|".join(map(re.escape, sorted({**nom, **acc, "Sapientia": 1}, key=len, reverse=True)))
+        cfg["_book_only"] = (nom, acc, re.compile(
+            rf"(?<![A-Za-z\u00c0-\u00ff])({alt})(?:\s+Apostolorum)?[*,:]*"
+            rf"(?:\s+(?:{EVANGELIST_VERB}|dicens|dicentem))?[*,:]*\s*$"))
+    return cfg["_book_only"]
+
+
+def scan_book_only_note(label, note, body, cfg):
+    """One record for the note `label`, or None. `body` is the text holding its marker."""
+    m = BOOK_ONLY_NOTE_RE.match(note)
+    at = body.find(f"[^{label}]") if m else -1
+    if at < 0:
+        return None
+    nom, acc, tail = book_only_forms(cfg)
+    before = re.sub(r"\s*<!--.*?-->\s*", " ", body[max(0, at - 260): at]).split("\n\n")[-1]
+    b = tail.search(before)
+    if not b:
+        return None
+    form, pre = b.group(1), before[: b.start()].replace("*", "")
+    meta = cfg["_meta"]
+    if re.search(r"\bsuper\s+(?:(?!ill|loc|verb)\w+\s+){0,4}$", pre):
+        return None  # `Hieronymus super Epistolam ad Ephesios`: a commentary
+    if form == "Sapientia":  # `in Sapientia` is the book; `clamat Sapientia` is a speaker
+        if not re.search(r"\b(?:in|libro)\s+$", pre):
+            return None
+        key = "Sap"
+    elif form in acc:
+        if re.search(r"\bin\s+$", pre):
+            return None
+        key = acc[form]
+    else:
+        key = nom[form]
+    if key in BOOK_ONLY_AD and not re.search(r"\bad\s+$", pre):
+        return None
+    nm = BOOK_ONLY_NUM_RE.search(pre) or BOOK_ONLY_LIBER_NUM_RE.search(pre)
+    num = BODY_BOOK_NUMERAL[nm.group(1).lower()] if nm else None
+    if m.group("kind"):
+        if num and num != ROMAN[m.group("n")]:
+            return None
+        num = ROMAN[m.group("n")]
+        if not (key.endswith("*") or (key == "Ioan" and m.group("kind") == "Epist")):
+            return None
+    if key == "Ioan" and (m.group("kind") or re.search(
+            r"(?i)\b(?:prima|secunda|terti)(?:|a|e|m|ae|am)\s+$", pre) or re.search(
+            r"Canonic|Epistol|Apocalyps", pre[-40:])):
+        key = f"{num}Ioan"  # John's letters: only with their number
+        if key not in meta:
+            return None
+    elif key.endswith("*") and num:
+        key = numbered_book_key(key, num, meta)
+    chap = int(m.group("c"))
+    if chap > meta[key].get("chapters", 999):
+        return None
+    # `_d5`: like the other body joins, never the antecedent of a BARE `ibid.` / `loc. cit.`
+    # (measured here: 28 such binds, all but a few of them a Father's or Gratian's `ibid.`).
+    return {"_d5": True, "cls": "scripture", "sub": "body-book-note", "book": key, "chapter": chap,
+            "verse": int(m.group("v")), "verse_end": int(m.group("ve")) if m.group("ve") else None,
+            "raw": m.group(0).strip(), "pos": m.end() - len(m.group(0).lstrip()), "conf": "B"}
+
+
 IOAN_EPISTLE = {"primae": "1Ioan", "secundae": "2Ioan", "tertiae": "3Ioan"}
 IOAN_EPISTLE_RE = re.compile(r"(?<![A-Za-zÀ-ÿ])(primae|secundae|tertiae)\s+$", re.IGNORECASE)
 
@@ -2195,7 +2301,13 @@ def extract(chunks, cfg, by_locus, by_dist, by_page, by_id):
             app_label = section.split(":", 1)[1] if is_app else ""
 
             lucam_spans = luc_spans(text)
-            for scanner in scanners + ((scan_cioan_units,) if c.work == CIOAN_WORK else ()):
+            joined = None
+            if is_app:
+                host = c.latin_body if f"[^{app_label}]" in c.latin_body else c.scholion
+                if (c.cid, app_label) not in BOOK_ONLY_REFUSED:
+                    joined = scan_book_only_note(app_label, text, host or "", cfg)
+            extra = ((lambda _t, _c: [joined]),) if joined else ()
+            for scanner in scanners + extra + ((scan_cioan_units,) if c.work == CIOAN_WORK else ()):
                 # Body ordinals are a body phenomenon; apparatus never uses them.
                 if scanner in (scan_scripture_body, scan_scripture_evangelist) and is_app:
                     continue
@@ -2203,6 +2315,9 @@ def extract(chunks, cfg, by_locus, by_dist, by_page, by_id):
                     # Ruling 24 (Lucam): a Luke-commentary citation is not also a Gospel verse.
                     if rec["cls"] == "scripture" and any(
                             a <= rec["pos"] < b for a, b in lucam_spans):
+                        continue
+                    # The join has read the book in the body: the `Libr. N.` barrier is not needed.
+                    if joined and rec["sub"] == "book-unnamed" and rec["pos"] <= joined["pos"]:
                         continue
                     anchor = app_label if is_app else nearest_anchor(text, rec["pos"] + len(rec["raw"]))
 
