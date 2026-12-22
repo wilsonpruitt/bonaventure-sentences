@@ -8097,6 +8097,17 @@ KNOWN_TOTALS_VOL9 = {
     202: 12,  # quinquagesima
     203: 12,  # quinquagesima; n. 7 runs over the gutter
     204: 7,  # nn. 1-4 quinquagesima, nn. 5-7 quadragesima-1-s1
+    205: 7,  # quadragesima-1-s1
+    206: 7,  # quadragesima-1-s1
+    207: 11,  # quadragesima-1-s1
+    208: 6,  # n. 1 quadragesima-1-s1, nn. 2-6 its s2; n. 2 runs over the gutter
+    209: 8,  # quadragesima-1-s2
+    210: 11,  # quadragesima-1-s2
+    211: 8,  # quadragesima-1-s2
+    212: 11,  # n. 1 quadragesima-1-s2, nn. 2-6 its feria-3, nn. 7-11 its feria-4
+    213: 10,  # nn. 1-2 quadragesima-1-feria-4, nn. 3-10 its feria-5
+    214: 11,  # nn. 1-6 quadragesima-1-feria-5, nn. 7-11 its feria-6
+    215: 11,  # nn. 1-7 quadragesima-1-feria-6, nn. 8-11 quadragesima-2-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
