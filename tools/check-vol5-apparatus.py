@@ -8165,6 +8165,11 @@ KNOWN_TOTALS_VOL9 = {
     270: 11,  # sabbatum-sanctum-s2
     271: 11,  # sabbatum-sanctum-s2
     272: 7,  # n. 1 sabbatum-sanctum-s2, nn. 2-7 resurrectio-s1
+    289: 7,  # nn. 1-2 pascha-feria-2, nn. 3-7 dominica-in-albis-s1
+    290: 11,  # dominica-in-albis-s1
+    291: 10,  # nn. 1-7 dominica-in-albis-s1, nn. 8-10 its s2
+    292: 12,  # n. 1 dominica-in-albis-s2, nn. 2-6 its s3, nn. 7-12 its s4
+    293: 12,  # n. 1 dominica-in-albis-s4, nn. 2-10 its s5, nn. 11-12 post-pascha-2-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
