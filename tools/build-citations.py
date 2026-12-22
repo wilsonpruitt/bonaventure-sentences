@@ -1570,6 +1570,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-stemp-resurrectio-s3", "latin_body", "ibid", "unbind"),  # `sequitur ibidem decimo quinto` is 2 Kings 15, not 14; p278-12 carries both
     ("bon-stemp-coena-domini-s1", "apparatus:p249-4", "ibid", "unbind"),
     ("bon-ioan-c10-v22-42", "apparatus:p393-13", "ibid.", "unbind"),
     ("bon-ioan-c11-v1-6", "apparatus:p395-5", "ibid.", "unbind"),
@@ -1725,6 +1726,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-pascha-feria-2", "apparatus:p284-1", "pag. 206",
+     "`Aristotelis Fragmenta, Problemata, edit. Didot, vol. 4. pag. 206` is a page of the Didot Aristotle, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-parasceve-s1", "apparatus:p259-6", "pag. 192",
      "`Cfr. Ratio pag. 192, serm. 14` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-parasceve-s2", "apparatus:p262-8", "supra pag. 256, nota 4",

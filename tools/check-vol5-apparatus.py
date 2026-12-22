@@ -8174,6 +8174,22 @@ KNOWN_TOTALS_VOL9 = {
     270: 11,  # sabbatum-sanctum-s2
     271: 11,  # sabbatum-sanctum-s2
     272: 7,  # n. 1 sabbatum-sanctum-s2, nn. 2-7 resurrectio-s1
+    273: 8,  # resurrectio-s1
+    274: 8,  # resurrectio-s1
+    275: 9,  # nn. 1-6 resurrectio-s1 (n. 3 runs over the gutter), nn. 7-9 its s2
+    276: 15,  # nn. 1-11 resurrectio-s2, nn. 12-15 its s3
+    277: 12,  # resurrectio-s3
+    278: 12,  # resurrectio-s3
+    279: 16,  # resurrectio-s3
+    280: 15,  # nn. 1-10 resurrectio-s3, nn. 11-15 its s4
+    281: 11,  # nn. 1-3 resurrectio-s4, nn. 4-11 pascha-feria-2 (n. 4 runs over the gutter)
+    282: 15,  # pascha-feria-2
+    283: 11,  # pascha-feria-2
+    284: 10,  # pascha-feria-2
+    285: 8,  # pascha-feria-2
+    286: 7,  # pascha-feria-2
+    287: 10,  # pascha-feria-2
+    288: 12,  # pascha-feria-2
     289: 7,  # nn. 1-2 pascha-feria-2, nn. 3-7 dominica-in-albis-s1
     290: 11,  # dominica-in-albis-s1
     291: 10,  # nn. 1-7 dominica-in-albis-s1, nn. 8-10 its s2
