@@ -1206,3 +1206,16 @@ Scouting sheet `manual-review/legenda-minor-pilot-scouting.md` (`a548cfe6`), dec
    - **Before Vol IX** the verification standard is to be decided afresh with Wilson: the text layer plus targeted plate checks, with one policy for worn type, rather than standard A by default.
 
 - **Rulings 789-814 (work-close gate docket, App. I, 2026-12-14), CLOSED.** 789-794, 796-803, 806-813 APPLIED as the docket specifies (La. and En., rulings 732/754); honorable -> honourable approved (British spelling, corpus 143 to 48). **795** NOT applied: the gate's 8x re-read left n/u unresolved, so the bracket `ca[...]t` stays and "worn" is noted. **804** (`frnctum`) and **805** (`gestunm`, `hymnorum`, `frequentissime`) are DOUBTFUL and stay SOUND per 670/755; each recorded in its chunk's Notes as "borderline, kept sound (gate)". **814** (push) HELD: Wilson's "wait and bundle" stands.
+
+
+## Vol VIII ruling 815: the worn-type forms were PDF damage (Wilson, 2026-12-22: correction approved)
+
+815. (Wilson, 2026-12-22, approved.) **Vol VIII's "worn, so printed" forms are withdrawn. This supersedes the worn-type rulings: 478, 496, 501, 528, 555, 607, 628, 649, 670, 755, 786-788 and every "restored as printed" decision made under them.** The archive.org PDF stores its text as a mask that drops hairlines, so a sound `u` looks like `n`, `e` like `c`, `h` like `b`, `H` like `Il`. The archive's page JPEG keeps the strokes.
+   - **Evidence:** about 3,000 sites read on the page images, listed one by one in `manual-review/vol8-worn-forms-verdicts.tsv`. Apart from `Cans.` (below), no n/u, c/e or b/h form recorded as worn proved to be on the page.
+   - **Applied:** 2566 words of Latin corrected in 105 files, 36 of them our own misreadings. English that followed a wrong word is corrected. Notes and `transcription_status` no longer claim worn type.
+   - **Kept:** 51 slips the page really prints (doubled or dropped syllables, wrong reference numbers, a few wrong letters). They stand as printed, are glossed where they were, and are listed in each chunk's Notes.
+   - **Open:** `Cans.` (p. 485 n. 5; only *Caus.* makes sense) and `Matth. 25` (p. 348 n. 6; 23 or 25) could not be settled on the image.
+   - **Marginalia** in Notes were read from the PDF and are unreliable; they were not read again.
+   - **Not covered:** digits, manuscript sigla, Greek and punctuation were not checked systematically.
+   - **From now on:** plates are read from the archive's page images, never the PDF. A letter is called worn or a slip only on the page image.
+   - **Tools:** `tools/vol8-recheck-locate.py` finds a word on its page image; `tools/vol8-recheck-apply.py verify <commit>` compares the Latin with the TSV. `WORN_ANCHOR_FORMS` is gone from `tools/build-citations.py`.

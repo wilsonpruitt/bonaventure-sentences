@@ -10,6 +10,7 @@ This file is loaded into every Claude Code session in this repo. Read it before 
 - `raw/bonaventure_vol1_raw.txt` — OCR'd full text of Quaracchi Vol. I, used to extract chunk content.
 - `raw/doctorisseraphic11bona.pdf` — source PDF, 54 MB, **gitignored** (request separately).
 - `raw/vision/vol1/p-NNN.png` — page images at 200 dpi. Generate with `python3.11 tools/extract-pages.py --volume vol1 --pages 48-51`.
+- **Read plates from the archive's page JPEGs (`tools/fetch-leaves.py`; Vol VIII: `tools/vol8-recheck-locate.py`), never from the PDF or `extract-pages.py`:** PDF compression drops thin strokes and invents "worn" letters (Vol VIII ruling 815).
 - `tools/` — Python utilities (apparatus translation, page extraction, chunk scaffolding).
 - `site/` — Next.js 16 App Router site that renders the chunks. Static export, deployed to Vercel. **Only the project owner deploys to production.**
 - `translation-prompt.md` — original LLM translation prompt. Partly outdated (see "Translation depth" below).
