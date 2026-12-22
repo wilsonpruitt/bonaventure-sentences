@@ -36,7 +36,7 @@ def check(files):
     ok = True
     def step(name, cmd, keep):
         nonlocal ok
-        code, out = run(*cmd); lines = keep(out); print(f"== {name}" + (f" (exit {code})" if code else "")); print("\n".join("  " + l[:900] for l in lines))
+        code, out = run(*cmd); lines = keep(out); print(f"== {name}" + (f" (exit {code})" if code else "")); print("\n".join("  " + l[:4000] for l in lines))
         return code
     py = "python3.11"; ids = [os.path.basename(f)[:-3] for f in files]
     ok &= step("notes", [py, "tools/expand-notes.py", *files], lambda o: o) == 0
