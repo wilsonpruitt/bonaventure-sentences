@@ -609,16 +609,17 @@ def scan_scripture_body(text, cfg):
     #      scripture citation.
     pat = re.compile(
         rf"(?<![A-Za-zÀ-ÿ])(?:ad\s+)?({'|'.join(map(re.escape, forms))}),?\s+"
-        rf"((?:{ow})(?:\s+(?:{ow}))?|{LAST_CHAPTER_RE})(?![A-Za-zÀ-ÿ])",
+        rf"((?:{ow})(?:(?:\s+|\s*<!-- page \d+ -->\s*)(?:{ow}))?|{LAST_CHAPTER_RE})(?![A-Za-zÀ-ÿ])",
         re.IGNORECASE,
     )
+    # a page mark can fall inside the ordinal: `Ecclesiastici quadragesimo <!-- page 37 --> secundo`
     for m in pat.finditer(text):
         if not m.group(1)[0].isupper():
             continue
         key = body_map.get(m.group(1)) or body_map.get(m.group(1).capitalize())
         if not key:
             continue
-        chap = parse_ordinal_run(m.group(2).split(), ordinals)
+        chap = parse_ordinal_run(re.sub(r"<!--.*?-->", " ", m.group(2)).split(), ordinals)
         last = m.group(2).lower() in LAST_CHAPTER
         if chap is None and not last:
             continue
@@ -647,7 +648,7 @@ def scan_scripture_body(text, cfg):
             "chapter": chap,
             "verse": None,
             "verse_end": None,
-            "raw": m.group(0),
+            "raw": re.sub(r"\s*<!--.*?-->\s*", " ", m.group(0)),
             "pos": m.start(),
             "conf": "C",  # upgraded to B if an anchored `Vers. N` joins it
             "over_chapters": chap > meta[key].get("chapters", 999),
@@ -1649,6 +1650,8 @@ D1_SITES = [
     # v. 41` — the bare `25, 12` makes no record, so the coordinate ibid. took `Matth. 7, 23`
     # (Matt. 7 has 29 verses). The bare continuation is J-37's test case.
     ("bon-vit-add1-3", "apparatus:p190-8", "ibid. v. 41", "retarget", "Matth 25:41"),
+    # Vol IX: `Vers. 8. seq. Glossa ... ; cfr. ibid. Glossa ordinaria` is the note's own verse (body: II Thess. 2).
+    ("bon-stemp-adventus-1-s9", "apparatus:p34-15", "ibid.", "retarget", "2Thess 2:8"),
 ]
 
 
