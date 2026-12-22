@@ -7918,6 +7918,11 @@ KNOWN_TOTALS_VOL9 = {
     180: 8,
     181: 13, # nn. 10-13 its Schema
     182: 12, # n. 1 its Schema; nn. 2-12 Sermones II-III (not built)
+    538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
+    539: 4,
+    540: 4,
+    541: 7,
+    542: 6,  # 543 is left out until Sermo II is built: its register was not read to the end
 }
 
 KNOWN_TOTALS_BY_VOL = {

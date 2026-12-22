@@ -352,7 +352,8 @@ const WORK_FACTS = {
   "summa-gradibus-virtutum": { titleEn: "Summa of the Degrees of Virtues", genre: "Summa", unit: ["chapter", "chapters"] }, // Vol VIII Appendix Opusculum III, pp. 646-654 (chunks 1-3 of 3)
   "epistola-novitium": { titleEn: "Letter to a Certain Novice, Insolent and Unstable", genre: "Letter", unit: ["paragraph", "paragraphs"] }, // Vol VIII Appendix Opusc. VI, one chunk, bon-enov; eighteen numbered paragraphs (1-18) plus an unnumbered closing paragraph; dubium
   "rhythmica": { titleEn: "Rhythmica", genre: "Hymn", unit: ["strophe", "strophes"] }, // Vol VIII Appendix Opusc. VII, piece I, bon-rhy-laudismus; 39 strophes (Laudismus de sancta cruce), pp. 667-669; later pieces are further divisions
-  "sermones-de-tempore": { titleEn: "Sermons for the Seasons", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX rulings 5-6 (English title PROPOSED)
+  "sermones-de-tempore": { titleEn: "Sermons for the Seasons", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX rulings 5-6
+  "sermones-de-sanctis": { titleEn: "Sermons on the Saints", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX ruling 5
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2804,8 +2805,7 @@ const WORKS = {
   // manual-review/vol9-pilot-setup.md, rulings 4-7. Division = liturgical day,
   // numbered in the edition's order; every day of the tome is already in
   // lib/sermon-days.json, so no division line is added here as chunks land.
-  // The three later sections take the next book ids: 54 sermones-de-sanctis,
-  // 55 sermones-de-beata-virgine, 56 sermones-de-diversis.
+  // Still to come: 55 sermones-de-beata-virgine, 56 sermones-de-diversis.
   "sermones-de-tempore": {
     book: 53,
     tome: 9,
@@ -2813,6 +2813,14 @@ const WORKS = {
     initial: "T",
     divisionLabel: "Liturgical days",
     divisions: sermonDivisions("sermones-de-tempore"),
+  },
+  "sermones-de-sanctis": {
+    book: 54,
+    tome: 9,
+    title: "Sermones de sanctis",
+    initial: "S",
+    divisionLabel: "Feasts",
+    divisions: sermonDivisions("sermones-de-sanctis"),
   },
 };
 

@@ -21,7 +21,7 @@ BOOKS = dict(Gen="Gen.", Exod="Exod.", Lev="Lev.", Levit="Lev.", Num="Num.", Deu
     Apoc="Apoc.", Vers="Vers.", Cap="Chap.")
 WORDS = {"sequitur": "there follows", "sequuntur": "there follow", "Sequitur": "There follows", "Sequuntur": "There follow",
     "respicitur": "the allusion is to", "respiciuntur": "the allusions are to", "et": "and", "deinde": "then", "dein": "then",
-    "infra": "below", "ibid": "ibid.", "Cfr": "Cf.", "cfr": "cf.", "v": "v.", "c": "c.", "n": "n.", "seq": "f.", "seqq": "ff."}
+    "Respicitur": "The allusion is to", "Respiciuntur": "The allusions are to", "Libr": "Book", "infra": "below", "ibid": "ibid.", "Cfr": "Cf.", "cfr": "cf.", "v": "v.", "c": "c.", "n": "n.", "seq": "f.", "seqq": "ff."}
 
 
 def english(la):
