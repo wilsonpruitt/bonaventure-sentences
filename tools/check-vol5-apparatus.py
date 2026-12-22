@@ -8038,6 +8038,15 @@ KNOWN_TOTALS_VOL9 = {
     159: 14,  # s3
     160: 8,  # s3 (nn. 4-8 its Schema)
     161: 9,  # nn. 1-4 s3, nn. 5-9 s4 (n. 5 runs over the gutter)
+    162: 11,  # epiphania-s4
+    163: 15,  # nn. 1-13 s4 (nn. 7-13 its Schema), nn. 14-15 s5
+    164: 12,  # s5
+    165: 11,  # nn. 1-2 s5, nn. 3-11 s6
+    166: 13,  # nn. 1-2 s6, nn. 3-7 s7, nn. 8-9 s8, nn. 10-13 s9
+    167: 12,  # nn. 1-5 s10, nn. 6-9 s11, nn. 10-12 s12
+    168: 15,  # nn. 1-4 s12, nn. 5-11 s13, nn. 12-15 s14
+    169: 11,  # n. 1 s14, nn. 2-4 s15, nn. 5-7 s16, nn. 8-11 s17
+    170: 14,  # nn. 1-3 s18, nn. 4-6 s19, nn. 7-10 s20, nn. 11-14 s21
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
@@ -8058,6 +8067,24 @@ KNOWN_TOTALS_VOL9 = {
     142: 10,  # nn. 1-8 s6, nn. 9-10 s7
     143: 15,  # nn. 1-7 s7, nn. 8-10 s8, nn. 11-12 s9, nn. 13-15 s10
     144: 13,  # vigilia-epiphaniae: nn. 1-3 s1, nn. 4-7 s2, nn. 8-13 s3
+    183: 8,  # n. 1-4 post-epiphaniam-2-s3; nn. 5-8 post-epiphaniam-3-s1; n. 5 runs over the gutter
+    184: 7,  # post-epiphaniam-3-s1
+    185: 6,  # post-epiphaniam-3-s1
+    186: 10,  # nn. 1-5 s1 and its Schema; nn. 6-10 s2
+    187: 13,  # n. 1 s2; nn. 2-13 s3; n. 8 runs over the gutter
+    188: 8,  # post-epiphaniam-4-s1
+    189: 6,  # post-epiphaniam-4-s1
+    190: 8,  # nn. 1-2 s1, nn. 3-8 s2
+    191: 16,  # nn. 1-9 s3, nn. 10-16 s4
+    192: 12,  # n. 1 post-epiphaniam-4-s4, nn. 2-9 its s5 (n. 8 runs over the gutter), nn. 10-12 post-epiphaniam-5-s1
+    171: 7,  # infra-octavam-epiphaniae-s1
+    172: 8,  # all s1
+    173: 12,  # all s1 (nn. 11-12 its Schema)
+    174: 12,  # nn. 1-3 s1, nn. 4-8 s2, nn. 9-12 s3
+    175: 17,  # nn. 1-11 s3, nn. 12-15 s4, nn. 16-17 s5
+    176: 12,  # n. 1 s5, nn. 2-7 s6, nn. 8-12 s7 (n. 8 runs over the gutter)
+    177: 14,  # nn. 1-12 s7, nn. 13-14 s8
+    178: 13,  # nn. 1-2 s8, nn. 3-13 octava-epiphaniae s1-s3
 }
 
 KNOWN_TOTALS_BY_VOL = {
