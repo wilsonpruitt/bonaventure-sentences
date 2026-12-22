@@ -7953,6 +7953,12 @@ KNOWN_TOTALS_VOL9 = {
     80: 15,  # all s6; n. 9 printed without its numeral
     81: 18,  # all s6
     82: 19,  # nn. 1-11 s6, nn. 12-19 s7
+    83: 28,  # nn. 1-3 s7, nn. 4-18 s8, nn. 19-28 s9
+    84: 32,  # nn. 1-3 s9, nn. 4-20 s10, nn. 21-32 s11
+    85: 17,  # nn. 1-2 s11, nn. 3-14 s12 (n. 14 runs over the gutter), nn. 15-17 s13
+    86: 24,  # nn. 1-7 s13, nn. 8-18 s14, nn. 19-20 s15, nn. 21-24 s16
+    87: 24,  # nn. 1-12 s16, nn. 13-21 s17, nn. 22-24 s18
+    88: 11,  # all Vigilia Nativitatis Sermo I (not built); s18 closes at the head without a note
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
