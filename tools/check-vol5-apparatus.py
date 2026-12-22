@@ -8073,6 +8073,9 @@ KNOWN_TOTALS_VOL9 = {
     309: 8,  # nn. 1-4 post-pascha-3-s3 (n. 4 runs over the gutter), nn. 5-8 post-pascha-4-s1
     310: 8,  # post-pascha-4-s1
     311: 13,  # nn. 1-4 post-pascha-4-s1, nn. 5-11 its s2, nn. 12-13 post-pascha-5-s1
+    312: 6,  # post-pascha-5-s1
+    313: 10,  # nn. 1-8 post-pascha-5-s1, nn. 9-10 its s2
+    314: 8,  # nn. 1-3 post-pascha-5-s2, nn. 4-8 ascensio-s1 (n. 4 runs over the gutter)
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,
@@ -8184,6 +8187,8 @@ KNOWN_TOTALS_VOL9 = {
     299: 10,  # post-pascha-2-s2
     300: 10,  # nn. 1-10 post-pascha-2-s2 (nn. 8-10 its Schema)
     301: 10,  # nn. 1-3 post-pascha-2-s2 (Schema), nn. 4-10 its s3
+    302: 13,  # post-pascha-2-s4 (its s3 ends here without a note)
+    303: 16,  # nn. 1-7 post-pascha-2-s4, nn. 8-16 its s5 (n. 8 runs over the gutter)
 }
 
 KNOWN_TOTALS_BY_VOL = {
