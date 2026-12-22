@@ -7975,7 +7975,20 @@ KNOWN_TOTALS_VOL9 = {
     85: 17,  # nn. 1-2 s11, nn. 3-14 s12 (n. 14 runs over the gutter), nn. 15-17 s13
     86: 24,  # nn. 1-7 s13, nn. 8-18 s14, nn. 19-20 s15, nn. 21-24 s16
     87: 24,  # nn. 1-12 s16, nn. 13-21 s17, nn. 22-24 s18
-    88: 11,  # all Vigilia Nativitatis Sermo I (not built); s18 closes at the head without a note
+    88: 11,  # all vigilia-nativitatis-s1; adventus-4-s18 closes at the head without a note
+    89: 21,  # all vigilia-nativitatis-s1
+    90: 20,  # all s1
+    91: 16,  # all s1
+    92: 21,  # nn. 1-19 s1 (n. 12 runs over the gutter), nn. 20-21 s2
+    93: 11,  # nn. 1-7 s2, nn. 8-9 s3, nn. 10-11 s4 (n. 10 runs over the gutter)
+    94: 12,  # nn. 1-8 s4, nn. 9-12 s5
+    95: 9,   # nn. 1-4 s6, nn. 5-9 s7 (s5 closes at the head without a note)
+    96: 9,   # nn. 1-5 s8, nn. 6-9 s9
+    97: 9,   # nn. 1-2 s9, nn. 3-7 s10, nn. 8-9 s11
+    98: 13,  # all s11
+    99: 9,   # nn. 1-6 s11, nn. 7-9 s12
+    100: 10,  # all s12
+    101: 16,  # all s12
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
