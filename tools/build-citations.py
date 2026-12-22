@@ -1658,6 +1658,9 @@ D1_SITES = [
     # p. 146 n. 3 `Cap. 4, 4. 5; sequitur ibid. c. 4, 6` is Galatians; the body's `Item, ibidem` on p. 146 is Mark 10, 15 (n. 8)
     ("bon-stemp-epiphania-s1", "apparatus:p146-3", "ibid.", "retarget", "Gal 4:6"),
     ("bon-stemp-epiphania-s1", "latin_body", "ibid", "retarget", "Marc 10:15"),
+    # Vol IX, Circumcisio Domini: `ibid. c. N, v` names a new chapter of the body's book (II Cor., Isaias).
+    ("bon-stemp-circumcisio-s1", "apparatus:p139-5", "ibid.", "retarget", "2Cor 12:9"),
+    ("bon-stemp-circumcisio-s3", "apparatus:p140-4", "ibid.", "retarget", "Isai 26:8"),
 ]
 
 
@@ -1715,6 +1718,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-epiphania-s3", "apparatus:p156-9", "pag. 294",
+     "`P. Fidelis a Fanna, Ratio novae collectionis etc., pag. 294` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-adventus-1-s3", "apparatus:p29-11", "pag. 90",
      "`a P. Fideli a Fanna (Ratio novae collectionis etc. pag. 90-135)` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-adventus-1-s6", "apparatus:p32-11", "pag. 401",

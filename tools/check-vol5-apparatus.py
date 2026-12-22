@@ -8033,6 +8033,11 @@ KNOWN_TOTALS_VOL9 = {
     154: 13,  # all s2
     155: 12,  # all s2 (nn. 5-12 its Schema)
     156: 15,  # nn. 1-8 epiphania-s2 Schema, nn. 9-15 s3 (n. 9 runs over the gutter)
+    157: 11,  # epiphania-s3
+    158: 11,  # s3
+    159: 14,  # s3
+    160: 8,  # s3 (nn. 4-8 its Schema)
+    161: 9,  # nn. 1-4 s3, nn. 5-9 s4 (n. 5 runs over the gutter)
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
@@ -8042,6 +8047,17 @@ KNOWN_TOTALS_VOL9 = {
     540: 4,
     541: 7,
     542: 6,  # 543 is left out until Sermo II is built: its register was not read to the end
+    134: 11,  # circumcisio-s1
+    135: 8,  # circumcisio-s1
+    136: 10,  # circumcisio-s1
+    137: 8,  # circumcisio-s1
+    138: 9,  # circumcisio-s1; n. 9 replaced by the corrigenda
+    139: 15,  # nn. 1-10 s1, nn. 11-15 s2
+    140: 13,  # nn. 1-5 s3, nn. 6-13 s4 (n. 6 runs over the gutter)
+    141: 11,  # nn. 1-6 s4, nn. 7-11 s5
+    142: 10,  # nn. 1-8 s6, nn. 9-10 s7
+    143: 15,  # nn. 1-7 s7, nn. 8-10 s8, nn. 11-12 s9, nn. 13-15 s10
+    144: 13,  # vigilia-epiphaniae: nn. 1-3 s1, nn. 4-7 s2, nn. 8-13 s3
 }
 
 KNOWN_TOTALS_BY_VOL = {
