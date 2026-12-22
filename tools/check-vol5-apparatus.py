@@ -8140,7 +8140,6 @@ KNOWN_TOTALS_VOL9 = {
     245: 16,  # nn. 1-12 dominica-in-palmis-s2, nn. 13-16 its s3
     246: 13,  # nn. 1-4 dominica-in-palmis-s3, nn. 5-13 in-palmis-feria-2 (n. 5 runs over the gutter)
     247: 8,  # nn. 1-2 in-palmis-feria-2, nn. 3-8 coena-domini-s1
-    247: 8,  # nn. 1-2 in-palmis-feria-2, nn. 3-8 coena-domini-s1
     248: 11,  # coena-domini-s1
     249: 13,  # coena-domini-s1
     250: 13,  # nn. 1-2 coena-domini-s1, nn. 3-13 its s2
