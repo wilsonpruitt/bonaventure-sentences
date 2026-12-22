@@ -8080,6 +8080,9 @@ KNOWN_TOTALS_VOL9 = {
     316: 8,  # ascensio-s1
     317: 12,  # ascensio-s1
     318: 13,  # n. 1 ascensio-s1, nn. 2-13 ascensio-s2
+    319: 12,  # nn. 1-7 ascensio-s2, nn. 8-9 s3, nn. 10-12 s4
+    320: 14,  # nn. 1-11 ascensio-s4, nn. 12-14 s5
+    321: 17,  # nn. 1-8 ascensio-s5, nn. 9-14 s6, nn. 15-17 s7
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,

@@ -1768,6 +1768,8 @@ CROSSREF_SLIPS = [
      "`Cfr. Kaulen, Einleitung in die h. Schrift (ed. 1876), pag. 401 et 412` is a page of a modern handbook, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-adventus-1-s7", "apparatus:p32-18", "pag. 308",
      "`in P. Fidelis opusculo Ratio novae collectionis etc. pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-stemp-ascensio-s1", "apparatus:p314-4", "pag. 192",
+     "`Cfr. Ratio novae collectionis etc. pag. 192, sermo 15` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-epiphania-s1", "apparatus:p145-1", "pag. 294",
      "`Cfr. P. Fidelis a Fanna, Ratio novae collectionis etc., pag. 294` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-epiphania-s2", "apparatus:p151-6", "pag. 476",
