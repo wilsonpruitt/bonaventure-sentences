@@ -8085,6 +8085,9 @@ KNOWN_TOTALS_VOL9 = {
     176: 12,  # n. 1 s5, nn. 2-7 s6, nn. 8-12 s7 (n. 8 runs over the gutter)
     177: 14,  # nn. 1-12 s7, nn. 13-14 s8
     178: 13,  # nn. 1-2 s8, nn. 3-13 octava-epiphaniae s1-s3
+    193: 8,  # post-epiphaniam-5-s1
+    194: 6,  # post-epiphaniam-5-s1
+    195: 11,  # n. 1 post-epiphaniam-5-s1, nn. 2-9 its s2, nn. 10-11 septuagesima (not built)
 }
 
 KNOWN_TOTALS_BY_VOL = {

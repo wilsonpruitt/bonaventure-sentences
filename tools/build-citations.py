@@ -1658,6 +1658,10 @@ D1_SITES = [
     # p. 146 n. 3 `Cap. 4, 4. 5; sequitur ibid. c. 4, 6` is Galatians; the body's `Item, ibidem` on p. 146 is Mark 10, 15 (n. 8)
     ("bon-stemp-epiphania-s1", "apparatus:p146-3", "ibid.", "retarget", "Gal 4:6"),
     ("bon-stemp-epiphania-s1", "latin_body", "ibid", "retarget", "Marc 10:15"),
+    # p. 192 nn. 5-7: `Loc. cit.` is Aristotle, Meteorologica, not the Eccle. 1, 7 of n. 4
+    ("bon-stemp-post-epiphaniam-4-s5", "apparatus:p192-5", "loc. cit.", "unbind"),
+    ("bon-stemp-post-epiphaniam-4-s5", "apparatus:p192-6", "loc. cit.", "unbind"),
+    ("bon-stemp-post-epiphaniam-4-s5", "apparatus:p192-7", "loc. cit.", "unbind"),
     # Vol IX, Circumcisio Domini: `ibid. c. N, v` names a new chapter of the body's book (II Cor., Isaias).
     ("bon-stemp-circumcisio-s1", "apparatus:p139-5", "ibid.", "retarget", "2Cor 12:9"),
     ("bon-stemp-circumcisio-s3", "apparatus:p140-4", "ibid.", "retarget", "Isai 26:8"),
