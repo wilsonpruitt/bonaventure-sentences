@@ -54,7 +54,7 @@ Circa totum nota, quod exaltatio sive elevatio Christi hominis in cruce sive ips
 
 *When you shall have lifted up the Son of man, then shall you know that I am he,* in the eighth chapter of John[^p221-11].
 
-In this word to the Jews we must note two things, namely the highest *exalting* of *Christ* as man by the passion of the cross, and the due *punishing* of the *Jews* who crucified him. The first,
+In this word to the Jews we must note two things, namely the highest *exalting* of *Christ* as man by the passion of the cross, and the due *punishing* of the *Jews* who crucified him[^tr-jews]. The first,
 
 <!-- page 222 -->
 
@@ -87,6 +87,8 @@ Concerning the whole, note that the lifting up or raising of Christ as man on th
      **En.** Vers. 14 f.; there follows Cant. 3, 9: *King Solomon hath made him a litter of the wood of Libanus.* Cf. Forcellini, Lexicon: « *Ferculum:* Tertullian gives the name to waggons, others to carriages » etc.
 
 [^tr-codex]: **En.** Translator's note: A is an old manuscript of the Ambrosian Library in Milan. The editors print its sermons as outlines (*schemata*), "for the most part, alas, too brief", which a scribe had shortened (p. 29, note 11).
+
+[^tr-jews]: **En.** Translator's note: This passage repeats medieval Christian teaching against the Jewish people, here translated as it stands, as part of the historical record. Such teaching is false and has done grave harm, and the churches now reject it.
 
 ---
 

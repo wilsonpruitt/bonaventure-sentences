@@ -57,7 +57,7 @@ II. Quantum ad secundam partem dicitur: *Dirigite viam Domini,* primo, per perfe
 
 *I am the voice of one crying in the desert: Direct the way of the Lord,*[^tr-dirigere] in the first chapter of John[^p67-13].
 
-The venerable Baptist, breathed upon by the sacred breath, does chiefly two things in these words: for first, he shows the *most humble condition* of his ministry; second, he expresses its *most wholesome* form or *execution.* As regards the first, he calls himself an instrument only; the Gloss[^p67-14]: « The voice of the Word incarnate crying in me », in the people of the Jews, deserted by God on account of sin; as regards the second, he says: *Direct the way of the Lord.*
+The venerable Baptist, breathed upon by the sacred breath, does chiefly two things in these words: for first, he shows the *most humble condition* of his ministry; second, he expresses its *most wholesome* form or *execution.* As regards the first, he calls himself an instrument only; the Gloss[^p67-14]: « The voice of the Word incarnate crying in me », in the people of the Jews, deserted by God on account of sin;[^tr-jews] as regards the second, he says: *Direct the way of the Lord.*
 
 I. As regards the first part we must know that the holy and sanctified Forerunner was truly, by his life and teaching and fame and grace, the voice of *sanctity* and *cleanness,* because he preached the baptism of penance; the Psalm[^p67-15]: *The voice of the Lord is upon the waters, the God of majesty hath thundered, the Lord is upon many waters.* — The voice of *sweetness* and *gladness,* because he preached the advent of Christ, the person longed for; in the eighth chapter of the Canticle[^p67-16]: *The friends hearken, make me hear thy voice.* — The voice of *freedom* and *friendship,* because he preached *the year of kindness*[^p67-17] and of grace; in the eighth chapter of Proverbs: *O ye men, to you I cry, and my voice is to the sons of men.* — The voice of *truth* and *justice,* because he preached the severity of the divine wrath; in the thirty-seventh chapter of Job[^p67-18]: *God shall thunder wonderfully with his voice.* — The voice of *loveliness* and *glory,* because he preached the kingdom of happiness
 
@@ -140,6 +140,8 @@ II. As regards the second part it is said: *Direct the way of the Lord,* first, 
 [^tr-corrigenda-p67]: **En.** Translator's note: Printed in note 12: *codice Parisiensi R*; corrected by the editors to *B*, Corrigenda, p. 753.
 
 [^tr-dirigere]: **En.** Translator's note: *dirigere* is "direct" throughout, in the verses too, because the second part strings its proof-texts on the word; the Douay has now "make straight", now "guide", now "prosper".
+
+[^tr-jews]: **En.** Translator's note: This passage repeats medieval Christian teaching against the Jewish people, here translated as it stands, as part of the historical record. Such teaching is false and has done grave harm, and the churches now reject it.
 
 ---
 

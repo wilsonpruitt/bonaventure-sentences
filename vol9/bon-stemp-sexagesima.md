@@ -111,7 +111,7 @@ First, the word of God must be reverently *received* or heard *with quieting of 
 
 <!-- page 200 -->
 
-he who desires wisdom must be loosed from cares and distractions, for indeed *he that is less in action shall receive wisdom*[^p200-1]*; at the Lord's feet,* through the humbling of the heart, because the obstacle to truth is the swelling of the mind, which, while it puffs up, beclouds; *heard his word,* through the inclining of the hearing, and *forgetting* her *people,* the Jewish, *and the house of* her *father,* the devil, who is such by imitation.
+he who desires wisdom must be loosed from cares and distractions, for indeed *he that is less in action shall receive wisdom*[^p200-1]*; at the Lord's feet,* through the humbling of the heart, because the obstacle to truth is the swelling of the mind, which, while it puffs up, beclouds; *heard his word,* through the inclining of the hearing, and *forgetting* her *people,* the Jewish,[^tr-jews] *and the house of* her *father,* the devil, who is such by imitation.
 
 Second, it must be *kept* or believed firmly, *with the clinging of union;* hence of those who do not keep it well the Lord says[^p200-2]: *Now they upon the rock* are they *who, when they hear, receive the word with joy; and these have no roots, for they believe for a while, and in time of temptation they fall away.* But of those who have firmly believed or kept it he adds, saying: *But that on the good ground are they who in a good and perfect heart, hearing the word, keep it, and bring forth fruit in patience,* because they patiently bear persecutions and any evils of punishment for the word of God.
 
@@ -232,6 +232,8 @@ Third, those who have set their heart aflame with the fires of divine desires, a
 [^tr-codex]: **En.** Translator's note: the letters in the notes are manuscripts: C Florence, D Brunswick, E Erlangen, F Bamberg.
 
 [^tr-lumen]: **En.** Translator's note: this translation keeps *lux* as "light" and *lumen* as "lumen".
+
+[^tr-jews]: **En.** Translator's note: This passage repeats medieval Christian teaching against the Jewish people, here translated as it stands, as part of the historical record. Such teaching is false and has done grave harm, and the churches now reject it.
 
 ---
 

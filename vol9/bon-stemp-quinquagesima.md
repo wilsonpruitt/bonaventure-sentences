@@ -117,7 +117,7 @@ Second, he destroyed the *complacency in delight by bearing sorrow* in the scour
 
 Third, he destroyed the *pride of self-exaltation by bearing abasement* or debasement in the spitting; in the twenty-seventh chapter of Matthew[^p203-6]: *Spitting upon him, they took the reed and struck his head.* For in a wondrous way the high Son of God confounded our pride by bearing the abominations of spittle, which are signs of the utmost abasement, so that no one, however noble and high, may be ashamed to be humbled[^p203-7] and abased in the sight of men for the honour of God. « Let not the member, then, blush at the abasement of humility which it knows to have gone before in the head. For the member counts nothing more glorious than to bear the reproach of its head's abasement[^p203-8] ».
 
-III. Last, there is subjoined the *harshness of the sorrowful punishment,* when he says: *and after they have scourged him, they will slay him.* The harshness of this sorrowful punishment is shown, first, by the *nobility* of the tender or delicate subject, truly suffering; second, by the *malignity* of the Jewish people, cruelly raging; third, by the *atrocity* of the bitter punishment, quickly destroying.
+III. Last, there is subjoined the *harshness of the sorrowful punishment,* when he says: *and after they have scourged him, they will slay him.* The harshness of this sorrowful punishment is shown, first, by the *nobility* of the tender or delicate subject, truly suffering; second, by the *malignity* of the Jewish people,[^tr-jews] cruelly raging; third, by the *atrocity* of the bitter punishment, quickly destroying.
 
 First, the vehement bitterness of this sorrowful punishment is shown by the *nobility of the tender subject,* truly suffering. For on the part of the *flesh* there was the tenderness of a nature most excellently tempered; and the more tender the nature, the more sorrowful its pain. And by reason of this tenderness the mere imagining of death inflicted such pain that *his sweat became as drops of blood trickling down upon the ground*[^p203-9]*;* if, then, the mere imagining did so much, how much did the tasting of the most harsh passion add! For on the part of the *mind* there was in him freedom from every kind of sin;
 
@@ -262,6 +262,8 @@ Third, the vehement harshness of this sorrowful punishment is shown by the *atro
      **En.** The allusion is to Matt. 8, 20.
 
 [^tr-codex]: **En.** Translator's note: the letters in the notes are manuscripts: C Florence, D Brunswick, E Erlangen, F Bamberg.
+
+[^tr-jews]: **En.** Translator's note: This passage repeats medieval Christian teaching against the Jewish people, here translated as it stands, as part of the historical record. Such teaching is false and has done grave harm, and the churches now reject it.
 
 ---
 

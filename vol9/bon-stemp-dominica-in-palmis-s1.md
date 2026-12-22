@@ -108,7 +108,7 @@ Thirdly, *see king Solomon,* whose *humility* of abjection *is to be imitated in
 
 he might destroy *the chariot* of haughtiness *and the horse* of proud pomp, *and* break *the bow* of diabolical fraud, that by his poverty he might speak *peace to the nations,* by calling them back from the love of the world and drawing them to the love and praise of God.
 
-III. Lastly there is noted *the bestowing of honour* and magnificence, when he says: *in the diadem wherewith his mother crowned him.* Christ was honoured or crowned, first, by *his Mother, the Virgin Mary,* with the diadem of flesh of original innocence in his conception; secondly, by *his mother, the synagogue,* with the diadem of thorns of sorrow and ignominy in his passion; thirdly, by *his mother, divine justice,* with the splendid diadem of honour and glory in his resurrection.
+III. Lastly there is noted *the bestowing of honour* and magnificence, when he says: *in the diadem wherewith his mother crowned him.* Christ was honoured or crowned, first, by *his Mother, the Virgin Mary,* with the diadem of flesh of original innocence in his conception; secondly, by *his mother, the synagogue,* with the diadem of thorns[^tr-jews] of sorrow and ignominy in his passion; thirdly, by *his mother, divine justice,* with the splendid diadem of honour and glory in his resurrection.
 
 First, *his Mother, the Virgin Mary, crowned him with the diadem of flesh* of original innocence in his conception, according to what is said in the third chapter of the Canticle: *Go forth and see, ye daughters of Sion, king Solomon in the diadem wherewith his mother crowned him in the day of his espousals and of the gladness of his heart.* — *Daughters of Sion, go forth* from the deformity of sin, *and see the king* of kings, the true *Solomon,* the saviour, Christ incarnate, *in the diadem* of original innocence *wherewith his Mother,* the Virgin Mary, *crowned* him, by conceiving him by the power of the Holy Spirit, *in the day of the espousals* of human nature, which in the unity of the person was coupled and joined to the Word of God as bride to bridegroom by an indissoluble bond, in the virginal womb and with a pure and benevolent love, with unutterable gladness and great joy.
 
@@ -197,6 +197,8 @@ Thirdly, *his mother,* namely *divine justice, crowned him with the splendid dia
 [^tr-specula]: **En.** Translator's note: the Latin passes from *specula,* a watchtower, to *speculum,* a mirror.
 
 [^tr-lumen]: **En.** Translator's note: this translation keeps *lux* as "light" and *lumen* as "lumen".
+
+[^tr-jews]: **En.** Translator's note: This passage repeats medieval Christian teaching against the Jewish people, here translated as it stands, as part of the historical record. Such teaching is false and has done grave harm, and the churches now reject it.
 
 ---
 

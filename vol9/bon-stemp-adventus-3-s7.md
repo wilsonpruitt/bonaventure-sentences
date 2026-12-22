@@ -53,7 +53,7 @@ Sciendum etiam, quod Iudaeorum ignorantia, sicut et quorundam Christianorum, cau
 
 *I baptise in water, but in the middle of you there hath stood one whom you know not,*[^tr-medium] in the first chapter of John[^p69-3].
 
-In these words the noble Forerunner of Christ does three things. First, he expresses *his own* deep *humility,* where he says: *I baptise in water;* second, the sincere *fidelity of the incarnate Word,* when he adds: *but in the middle of you there hath stood one;* third, the *negligence of the Jews,* known to all the world, where he says: *whom you know not.*
+In these words the noble Forerunner of Christ does three things. First, he expresses *his own* deep *humility,* where he says: *I baptise in water;* second, the sincere *fidelity of the incarnate Word,* when he adds: *but in the middle of you there hath stood one;* third, the *negligence of the Jews,* known to all the world,[^tr-jews] where he says: *whom you know not.*
 
 Leaving aside how John baptised in water, we must know that the incarnate Word was and is in the middle of us in three ways. For he was the middle of wonderful *binding together* in the incarnation, in which the last was joined with the first, namely the human nature with the divine; in the fifth chapter of Deuteronomy[^p69-4]: *I was the go-between and the middle one between the Lord and you.* — Of holy *discipline* in his manner of life, in which what is decent was joined with what is true, namely holiness of life with truth of doctrine; in the twenty-second chapter of Luke[^p69-5]: *But I am in the middle of you, as he that serveth.* — Of the *inflowing* of life in the passion, in which the lowest was joined with the highest, namely our weakness, conjoined with the divine power; in the nineteenth chapter of John[^p69-6]: *They crucified him, and with him two others, one on each side, and Jesus in the middle,* as the mediator of the divine inflowing into souls.
 
@@ -98,6 +98,8 @@ We must know also that the ignorance of the Jews, as also that of certain Christ
 [^tr-codex]: **En.** Translator's note: A is an old manuscript of the Ambrosian Library in Milan. The editors print its sermons for these Sundays as outlines (*schemata*), "for the most part, alas, too brief", which a scribe had shortened (p. 29, note 11).
 
 [^tr-medium]: **En.** Translator's note: *medium* is "middle" throughout this sermon, in the verses too, because its second part hangs on the word. It is an outline on the same plan as Sermon I.
+
+[^tr-jews]: **En.** Translator's note: This passage repeats medieval Christian teaching against the Jewish people, here translated as it stands, as part of the historical record. Such teaching is false and has done grave harm, and the churches now reject it.
 
 ---
 
