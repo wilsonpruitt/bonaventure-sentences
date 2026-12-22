@@ -1,0 +1,463 @@
+section	liturgical_day	sermon_no	thema	start_page	end_page	latin_words_est	flags
+Introductio / Ars	Introductio	-		3	7	4489	
+Introductio / Ars	Ars praedicandi (Ars concionandi)	-		8	21	12946	
+de Tempore	Dominica I Adventus	I	Lc 21,28	23	27	2484	full; prothema Est 10,6 (p.23); weak-OCR p.25
+de Tempore	Dominica I Adventus	II	Ag 2,8	27	29	2003	full; prothema Qo 8,6 (p.27)
+de Tempore	Dominica I Adventus	III	Gn 27,27	29	30	221	outline
+de Tempore	Dominica I Adventus	IV	Ez 31,3	30	30	328	short
+de Tempore	Dominica I Adventus	V	Is 2,3	30	32	888	short; weak-OCR p.32
+de Tempore	Dominica I Adventus	VI	Sir 2,20	32	32	365	short; weak-OCR p.32
+de Tempore	Dominica I Adventus	VII	Apc 14,14	32	33	329	short; weak-OCR p.32
+de Tempore	Dominica I Adventus	VIII	Gn 1,11	33	34	448	short; weak-OCR p.34
+de Tempore	Dominica I Adventus	IX	Lc 21,25	34	35	881	short; weak-OCR p.34
+de Tempore	Dominica I Adventus	X	Lc 21,25	35	35	260	outline
+de Tempore	Dominica I Adventus	XI	Lc 21,25	35	36	644	short
+de Tempore	Dominica I Adventus	XII	Lc 21,25	36	37	604	short
+de Tempore	Dominica I Adventus	XIII	Ps 84,13	37	38	354	short
+de Tempore	Dominica I Adventus	XIV	Mt 21,5	38	39	961	full
+de Tempore	Dominica I Adventus	XV	Mt 21,9	39	39	410	short
+de Tempore	Dominica I Adventus	XVI	Lc 21,28	39	40	488	short
+de Tempore	Dominica I Adventus	XVII	Lc 21,31	40	41	221	outline
+de Tempore	Dominica I Adventus	XVIII	Lc 21,27	41	41	348	short
+de Tempore	Dominica I Adventus	XIX	Lc 21,33	41	42	564	short
+de Tempore	Dominica I Adventus	XX	Rm 13,11	42	42	358	short
+de Tempore	Dominica I Adventus	XXI	Rm 13,14	42	43	244	outline
+de Tempore	Dominica I Adventus	XXII	Ps 143,5	43	45	1221	full
+de Tempore	Dominica II Adventus	I	Mt 11,2	45	48	2423	full; prothema Job 26,14 (p.45)
+de Tempore	Dominica II Adventus	II	Ex 33,13	48	49	447	short
+de Tempore	Dominica II Adventus	III	Apc 22,20	49	50	467	short
+de Tempore	Dominica II Adventus	IV	Mt 11,2	50	51	1066	full
+de Tempore	Dominica II Adventus	V	Rm 15,12	51	52	821	short
+de Tempore	Dominica II Adventus	VI	Rm 15,4	52	53	476	short
+de Tempore	Dominica II Adventus	Continuatio	Rm 15,4	53	55	1280	continuatio; full
+de Tempore	Dominica II Adventus	VII	Rm 15,13	55	55	238	outline
+de Tempore	Dominica II Adventus	VIII	Mt 11,2	55	56	220	outline
+de Tempore	Dominica II Adventus	IX	Prv 13,12	56	57	490	short
+de Tempore	Dominica III Adventus	I	Io 1,26	57	59	1734	full; prothema Act 10,44 (p.57)
+de Tempore	Dominica III Adventus	II	Io 1,26	59	64	3696	long; prothema Io 1,23 (p.59)
+de Tempore	Dominica III Adventus	Collatio	Io 1,26	64	67	2062	collatio; full; prothema Sir 15,5 (p.64)
+de Tempore	Dominica III Adventus	III	Io 1,23	67	67	308	short
+de Tempore	Dominica III Adventus	IV	Io 1,23	67	68	457	short
+de Tempore	Dominica III Adventus	V	Io 1,23	68	68	185	outline
+de Tempore	Dominica III Adventus	VI	Io 1,23	68	69	215	outline
+de Tempore	Dominica III Adventus	VII	Io 1,26	69	69	310	short
+de Tempore	Dominica III Adventus	VIII	Phil 4,7	69	69	224	outline
+de Tempore	Dominica III Adventus	IX	Phil 4,5	69	70	161	outline
+de Tempore	Dominica III Adventus	X	Phil 4,5	70	70	172	outline
+de Tempore	Dominica III Adventus	XI	Phil 4,7	70	71	503	short
+de Tempore	Dominica III Adventus	XII	Io 1,19	71	71	143	outline
+de Tempore	Dominica III Adventus	XIII	Phil 4,5	71	72	964	full
+de Tempore	Dominica III Adventus	XIV	Io 1,20	72	74	925	full
+de Tempore	Dominica IV Adventus	I	Lc 3,4	74	76	1645	full; prothema Lc 5,5 (p.74); weak-OCR p.76
+de Tempore	Dominica IV Adventus	II	Lc 3,1	76	77	366	short; weak-OCR p.76
+de Tempore	Dominica IV Adventus	III	Lc 3,2	77	77	252	outline
+de Tempore	Dominica IV Adventus	IV	Lc 3,5	77	78	230	outline
+de Tempore	Dominica IV Adventus	V	Phil 4,4	78	78	193	outline
+de Tempore	Dominica IV Adventus	VI	Lc 3,6	78	79	487	short
+de Tempore	Dominica IV Adventus	Idem (VI)	Lc 3,6	79	82	2609	idem sermo, fuller form; full
+de Tempore	Dominica IV Adventus	VII	Lc 3,6	82	83	304	short
+de Tempore	Dominica IV Adventus	VIII	Lc 3,6	83	83	17	outline
+de Tempore	Dominica IV Adventus	IX	Lc 3,6	83	84	674	short
+de Tempore	Dominica IV Adventus	X	Lc 3,6	84	84	15	outline
+de Tempore	Dominica IV Adventus	XI	Lc 3,6	84	85	642	short
+de Tempore	Dominica IV Adventus	XII	1Cor 4,1	85	85	390	short
+de Tempore	Dominica IV Adventus	XIII	1Cor 4,1	85	86	275	outline
+de Tempore	Dominica IV Adventus	XIV	1Cor 4,1	86	86	281	outline
+de Tempore	Dominica IV Adventus	XV	2Cor 6,4	86	86	63	outline
+de Tempore	Dominica IV Adventus	XVI	1Cor 4,1	86	87	435	short
+de Tempore	Dominica IV Adventus	XVII	1Cor 4,3	87	87	233	outline
+de Tempore	Dominica IV Adventus	XVIII	Lc 3,1	87	88	91	outline
+de Tempore	Vigilia Nativitatis Domini	I	Ct 8,1	88	92	3355	long; weak-OCR p.90,92
+de Tempore	Vigilia Nativitatis Domini	II	Is 9,6	92	93	372	short; weak-OCR p.92
+de Tempore	Vigilia Nativitatis Domini	III	Mt 1,18	93	93	108	outline
+de Tempore	Vigilia Nativitatis Domini	IV	Ps 84,13	93	94	497	short
+de Tempore	Vigilia Nativitatis Domini	V	Ps 84,13	94	95	243	outline
+de Tempore	Vigilia Nativitatis Domini	VI	Mal 4,2	95	95	352	short
+de Tempore	Vigilia Nativitatis Domini	VII	Ps 84,12	95	96	278	outline
+de Tempore	Vigilia Nativitatis Domini	VIII	Ct 3,11	96	96	458	short
+de Tempore	Vigilia Nativitatis Domini	IX	Ios 3,5	96	97	339	short
+de Tempore	Vigilia Nativitatis Domini	X	Nm 11,18	97	97	267	outline
+de Tempore	Vigilia Nativitatis Domini	XI	Mt 1,18	97	99	1352	full
+de Tempore	Vigilia Nativitatis Domini	XII	Mt 1,20	99	102	2160	full
+de Tempore	In Nativitate Domini	I	Lc 2,15	102	106	2854	full
+de Tempore	In Nativitate Domini	Schema	Lc 2,15	106	106	151	schema; outline
+de Tempore	In Nativitate Domini	II	Io 1,14	106	109	2467	full; boundary-estimated
+de Tempore	In Nativitate Domini	Schema	Io 1,14	110	110	420	schema; short; boundary-estimated
+de Tempore	In Nativitate Domini	III	Lc 2,10	110	112	1303	full
+de Tempore	In Nativitate Domini	Schema	Lc 2,10	112	112	258	schema; outline
+de Tempore	In Nativitate Domini	IV	Sir 43,12	112	114	809	short
+de Tempore	In Nativitate Domini	V	Apc 22,16	114	114	249	outline
+de Tempore	In Nativitate Domini	VI	Sir 40,17	114	115	1007	full
+de Tempore	In Nativitate Domini	VII	Nm 24,17	115	116	145	outline
+de Tempore	In Nativitate Domini	VIII	Ct 2,1	116	116	174	outline
+de Tempore	In Nativitate Domini	IX	Gn 2,6	116	116	277	outline
+de Tempore	In Nativitate Domini	X	Gn 2,9	116	117	445	short
+de Tempore	In Nativitate Domini	XI	Gn 2,10	117	117	205	outline
+de Tempore	In Nativitate Domini	XII	4Esr 2,19	117	118	244	outline
+de Tempore	In Nativitate Domini	XIII	Ct 5,2	118	118	237	outline
+de Tempore	In Nativitate Domini	XIV	Ct 4,13	118	118	181	outline
+de Tempore	In Nativitate Domini	XV	Ct 4,13	118	119	388	short
+de Tempore	In Nativitate Domini	XVI	4Esr 8,52	119	119	298	outline
+de Tempore	In Nativitate Domini	XVII	4Esr 2,36	119	120	359	short
+de Tempore	In Nativitate Domini	XVIII	Ps 18,6	120	120	366	short
+de Tempore	In Nativitate Domini	XIX	Ct 3,11	120	121	657	short
+de Tempore	In Nativitate Domini	XX	Sir 43,9	121	122	259	outline
+de Tempore	In Nativitate Domini	XXI	Gn 2,8	122	122	241	outline
+de Tempore	In Nativitate Domini	XXII	Tob 13,19	122	123	823	short; weak-OCR p.123
+de Tempore	In Nativitate Domini	XXIII	Lc 2,1	123	124	179	outline; weak-OCR p.123
+de Tempore	In Nativitate Domini	XXIV	Lc 2,15	124	124	102	outline
+de Tempore	In Nativitate Domini	XXV	Io 1,1	124	124	292	outline
+de Tempore	In Nativitate Domini	XXVI	Ps 18,6	124	126	1018	full
+de Tempore	In Nativitate Domini	XXVII	Prv 8,17	126	128	1334	full
+de Tempore	In Nativitate Domini	XXVIII	Dt 33,2	128	129	743	short
+de Tempore	Dominica infra Octavam Nativitatis	I	Lc 2,34	129	132	2499	full; prothema Sir 48,1 (p.129); weak-OCR p.130,131,132
+de Tempore	Dominica infra Octavam Nativitatis	II	Gal 4,6	132	133	250	outline; weak-OCR p.132
+de Tempore	Circumcisio Domini	I	Gal 6,15	133	138	3802	long; prothema Job 29,20 (p.133); weak-OCR p.134,138
+de Tempore	Circumcisio Domini	Collatio	Gal 6,15	138	139	1024	collatio; full; weak-OCR p.138
+de Tempore	Circumcisio Domini	II	Lc 2,21	139	140	217	outline
+de Tempore	Circumcisio Domini	III	Lc 2,21	140	140	144	outline
+de Tempore	Circumcisio Domini	IV	Lc 2,21	140	141	834	short
+de Tempore	Circumcisio Domini	V	Tit 2,11	141	142	232	outline; weak-OCR p.142
+de Tempore	Circumcisio Domini	VI	Phil 3,3	142	142	433	short; weak-OCR p.142
+de Tempore	Circumcisio Domini	VII	Ez 17,3	142	143	281	outline; boundary-estimated; weak-OCR p.142
+de Tempore	Circumcisio Domini	VIII	Lc 2,21	143	143	322	short; boundary-estimated
+de Tempore	Circumcisio Domini	IX	Lc 2,21	143	143	100	outline
+de Tempore	Circumcisio Domini	X	Lc 2,21	143	144	67	outline
+de Tempore	Vigilia Epiphaniae	I	Mt 2,19	144	144	51	outline
+de Tempore	Vigilia Epiphaniae	II	Mt 2,20	144	144	241	outline
+de Tempore	Vigilia Epiphaniae	III	Mt 2,21	144	144	294	outline
+de Tempore	Epiphania	I	Mt 2,2	145	148	3002	long; prothema Job 28,12 (p.145); boundary-estimated
+de Tempore	Epiphania	Collatio	Mt 2,2	149	151	1830	collatio; full; boundary-estimated
+de Tempore	Epiphania	II	Mt 2,11	151	155	2909	full; weak-OCR p.152
+de Tempore	Epiphania	Schema	Mt 2,11	155	156	640	schema; short
+de Tempore	Epiphania	III	Mt 2,11	156	159	2621	full; boundary-estimated
+de Tempore	Epiphania	Schema	Mt 2,11	160	161	1023	schema; full; boundary-estimated
+de Tempore	Epiphania	IV	Mt 2,12	161	162	1102	full; boundary-estimated; weak-OCR p.162
+de Tempore	Epiphania	Schema	Mt 2,12	163	163	506	schema; short; boundary-estimated; weak-OCR p.163
+de Tempore	Epiphania	V	Mt 2,11	163	165	934	full; weak-OCR p.163,164
+de Tempore	Epiphania	VI	Ps 79,2	165	166	683	short; weak-OCR p.166
+de Tempore	Epiphania	VII	Mt 2,11	166	166	252	outline; weak-OCR p.166
+de Tempore	Epiphania	VIII	Mt 2,1	166	166	76	outline; weak-OCR p.166
+de Tempore	Epiphania	IX	Is 60,1	166	167	251	outline; weak-OCR p.166
+de Tempore	Epiphania	X	Is 60,1	167	167	260	outline
+de Tempore	Epiphania	XI	Mt 2,2	167	167	175	outline
+de Tempore	Epiphania	XII	Is 60,3	167	168	286	outline; weak-OCR p.168
+de Tempore	Epiphania	XIII	Mt 2,2	168	168	397	short; weak-OCR p.168
+de Tempore	Epiphania	XIV	Is 60,1	168	169	119	outline; weak-OCR p.168
+de Tempore	Epiphania	XV	Mt 2,10	169	169	164	outline
+de Tempore	Epiphania	XVI	Is 33,22	169	169	169	outline
+de Tempore	Epiphania	XVII	Is 60,3	169	170	173	outline
+de Tempore	Epiphania	XVIII	Mt 2,2	170	170	154	outline
+de Tempore	Epiphania	XIX	Is 60,1	170	170	168	outline
+de Tempore	Epiphania	XX	Is 60,1	170	170	11	outline
+de Tempore	Epiphania	XXI	Is 60,1	170	171	277	outline
+de Tempore	Dominica infra Octavam Epiphaniae	I	Lc 2,48	171	173	2069	full; prothema Io 15,5 (p.171); weak-OCR p.172
+de Tempore	Dominica infra Octavam Epiphaniae	Schema	Lc 2,48	173	174	295	schema; outline
+de Tempore	Dominica infra Octavam Epiphaniae	II	Rm 12,2	174	174	229	outline
+de Tempore	Dominica infra Octavam Epiphaniae	III	Lc 2,46	174	175	609	short
+de Tempore	Dominica infra Octavam Epiphaniae	IV	Lc 2,46	175	175	193	outline
+de Tempore	Dominica infra Octavam Epiphaniae	V	Lc 2,42	175	176	119	outline
+de Tempore	Dominica infra Octavam Epiphaniae	VI	Lc 2,39	176	176	277	outline
+de Tempore	Dominica infra Octavam Epiphaniae	VII	Lc 2,46	176	177	440	short; boundary-estimated
+de Tempore	Dominica infra Octavam Epiphaniae	Schema	Lc 2,46	177	177	431	schema; short; boundary-estimated
+de Tempore	Dominica infra Octavam Epiphaniae	VIII	Rm 12,1	177	178	89	outline
+de Tempore	In Octava Epiphaniae	I	Io 1,29	178	178	200	outline; boundary-estimated
+de Tempore	In Octava Epiphaniae	II	Io 1,29	178	178	200	outline; boundary-estimated
+de Tempore	In Octava Epiphaniae	III	Io 1,29	178	179	55	outline
+de Tempore	Dominica II post Epiphaniam	I	Io 2,11	179	181	1389	full; prothema - (p.179); boundary-estimated
+de Tempore	Dominica II post Epiphaniam	Schema	Io 2,11	181	182	681	schema; short; boundary-estimated
+de Tempore	Dominica II post Epiphaniam	II	Rm 12,11	182	182	142	outline
+de Tempore	Dominica II post Epiphaniam	III	Io 2,5	182	183	566	short
+de Tempore	Dominica III post Epiphaniam	I	Mt 8,2	183	185	1902	full; prothema Lam 4,4 (p.183); boundary-estimated
+de Tempore	Dominica III post Epiphaniam	Schema	Mt 8,2	186	186	459	schema; short; boundary-estimated; weak-OCR p.186
+de Tempore	Dominica III post Epiphaniam	II	Mt 8,3	186	187	329	short; weak-OCR p.186
+de Tempore	Dominica III post Epiphaniam	III	Mt 8,2	187	187	548	short
+de Tempore	Dominica IV post Epiphaniam	I	Mt 8,25	188	190	1525	full; prothema Rm 1,16 (p.188); weak-OCR p.188
+de Tempore	Dominica IV post Epiphaniam	II	Mt 8,23	190	191	552	short; weak-OCR p.191
+de Tempore	Dominica IV post Epiphaniam	III	Mt 8,26	191	191	248	outline; weak-OCR p.191
+de Tempore	Dominica IV post Epiphaniam	IV	Mt 8,25	191	192	417	short; weak-OCR p.191
+de Tempore	Dominica IV post Epiphaniam	V	Mt 8,24	192	192	62	outline
+de Tempore	Dominica V post Epiphaniam	I	Mt 13,24	192	195	2080	full; prothema Sir 48,1 (p.192); weak-OCR p.194
+de Tempore	Dominica V post Epiphaniam	II	Mt 13,24	195	195	102	outline
+de Tempore	Dominica in Septuagesima	-	Mt 20,8	195	198	1958	unnumbered sermon; full
+de Tempore	Dominica in Sexagesima	-	Lc 8,15	198	201	1961	unnumbered sermon; full; prothema Prv 9,9 (p.198)
+de Tempore	Dominica in Quinquagesima	-	Lc 18,32	201	204	2048	unnumbered sermon; full; prothema Prv 8,6 (p.201); weak-OCR p.203
+de Tempore	Dominica I in Quadragesima	I	Mt 4,1	204	208	2700	full; prothema Iac 1,5 (p.204)
+de Tempore	Dominica I in Quadragesima	II	Mt 4,11	208	212	3027	long; prothema Prv 9,6 (p.208)
+de Tempore	Feria III post Dom. I Quadragesimae	-	Is 55,6	212	212	203	unnumbered sermon; outline
+de Tempore	Feria IV Quatuor Temporum post Dom. I Quadragesimae	-	Mt 12,50	212	213	438	unnumbered sermon; short
+de Tempore	Feria V post Dom. I Quadragesimae	-	Mt 15,22	213	214	990	unnumbered sermon; full
+de Tempore	Feria VI post Dom. I Quadragesimae	-	Io 5,2	214	214	270	unnumbered sermon; outline; boundary-estimated
+de Tempore	Feria VI post Dom. I Quadragesimae	Schema	Io 5,2	215	215	180	schema; outline; boundary-estimated
+de Tempore	Dominica II in Quadragesima	I	Mt 17,1	215	219	2830	full; prothema Ps 118,66 (p.215)
+de Tempore	Dominica II in Quadragesima	II	Mt 17,1	219	219	352	short
+de Tempore	Dominica II in Quadragesima	III	Mt 17,2	219	220	545	short; weak-OCR p.220
+de Tempore	Dominica II in Quadragesima	IV	Mt 17,8	220	221	536	short; weak-OCR p.220
+de Tempore	Dominica II in Quadragesima	V	Mt 17,2	221	221	318	short
+de Tempore	Feria II post Dom. II Quadragesimae	-	Io 8,28	221	222	94	unnumbered sermon; outline
+de Tempore	Dominica III in Quadragesima	I	Lc 11,20	222	224	1798	full; prothema Mal 2,7 (p.222)
+de Tempore	Dominica III in Quadragesima	II	Eph 5,8	224	228	3007	long; prothema Lc 11,28 (p.224); boundary-estimated; weak-OCR p.228
+de Tempore	Dominica III in Quadragesima	III	Lc 11,14	229	230	1132	full; boundary-estimated
+de Tempore	Dominica III in Quadragesima	IV	Eph 5,2	230	231	268	outline
+de Tempore	Dominica III in Quadragesima	V	Eph 5,8	231	231	59	outline
+de Tempore	Dominica IV in Quadragesima	I	Io 6,2	231	234	2216	full; prothema Is 61,1 (p.231)
+de Tempore	Dominica IV in Quadragesima	II	Io 6,9	234	235	752	short
+de Tempore	Dominica IV in Quadragesima	III	Gal 4,26	235	236	463	short; weak-OCR p.236
+de Tempore	Dominica IV in Quadragesima	IV	Gal 4,26	236	236	121	outline; weak-OCR p.236
+de Tempore	Dominica IV in Quadragesima	V	Gal 4,30	236	237	369	short; weak-OCR p.236
+de Tempore	Dominica de Passione	I	Io 8,52	237	239	1872	full
+de Tempore	Dominica de Passione	II	Hbr 9,12	239	240	357	short
+de Tempore	Dominica de Passione	III	Io 8,46	240	241	664	short
+de Tempore	Dominica de Passione	IV	Io 8,59	241	241	24	outline
+de Tempore	Dominica in Palmis	I	Ct 3,11	241	244	2295	full
+de Tempore	Dominica in Palmis	II	Ct 3,11	244	245	637	short
+de Tempore	Dominica in Palmis	III	Mt 21,9	245	246	222	outline
+de Tempore	Feria II post Dom. in Palmis	-	Io 12,1	246	247	638	unnumbered sermon; short
+de Tempore	Feria V in Coena Domini	I	Apc 5,6	247	250	2198	full; prothema Lc 14,17 (p.247)
+de Tempore	Feria V in Coena Domini	II	Est 1,3	250	253	2539	full; prothema Ps 67,12 (p.250)
+de Tempore	Feria V in Coena Domini	III	Io 6,52	253	255	1112	full
+de Tempore	Feria V in Coena Domini	IV	Ps 110,4	255	255	319	short
+de Tempore	Feria V in Coena Domini	V	Mt 11,28	255	259	2513	full; prothema Apc 22,17 (p.255)
+de Tempore	Feria VI in Parasceve	I	Apc 5,6	259	262	2586	full; prothema Hbr 4,16 (p.259)
+de Tempore	Feria VI in Parasceve	II	Mt 11,28	262	267	3557	long
+de Tempore	Sabbato Sancto	I	Mt 11,28	267	270	2154	full
+de Tempore	Sabbato Sancto	II	Col 3,3	270	272	1564	full
+de Tempore	In Resurrectione Domini	I	Ps 3,7	272	275	2601	full; prothema Am 7,2 (p.272)
+de Tempore	In Resurrectione Domini	II	Col 3,1	275	276	465	short
+de Tempore	In Resurrectione Domini	III	Col 3,1	276	280	3194	long
+de Tempore	In Resurrectione Domini	IV	Lc 24,34	280	281	360	short
+de Tempore	Feria II post Pascha	-	Ps 27,7	281	285	3360	unnumbered sermon; long; prothema Lc 24,35 (p.281); boundary-estimated; weak-OCR p.284,285
+de Tempore	Feria II post Pascha	Collatio	Ps 27,7	286	288	2120	collatio; full; prothema - (p.286); boundary-estimated
+de Tempore	Feria II post Pascha	Schema	Ps 27,7	288	289	288	schema; outline
+de Tempore	Dominica in Albis	I	Io 20,20	289	291	1914	full
+de Tempore	Dominica in Albis	II	1Io 5,4	291	292	224	outline
+de Tempore	Dominica in Albis	III	Io 20,19	292	292	326	short; boundary-estimated
+de Tempore	Dominica in Albis	IV	Io 20,20	292	293	317	short; boundary-estimated
+de Tempore	Dominica in Albis	V	Io 20,19	293	293	199	outline
+de Tempore	Dominica II post Pascha	I	Io 10,11	293	296	2219	full
+de Tempore	Dominica II post Pascha	II	1Pt 2,21	296	300	3292	long
+de Tempore	Dominica II post Pascha	Schema	1Pt 2,21	300	301	387	schema; short
+de Tempore	Dominica II post Pascha	III	Io 10,11	301	302	457	short
+de Tempore	Dominica II post Pascha	IV	Io 10,14	302	303	948	full
+de Tempore	Dominica II post Pascha	V	1Pt 2,23	303	305	1876	full
+de Tempore	Dominica III post Pascha	I	Io 16,20	306	308	1700	full
+de Tempore	Dominica III post Pascha	II	Io 16,20	308	308	248	outline
+de Tempore	Dominica III post Pascha	III	Io 16,22	308	309	173	outline
+de Tempore	Dominica IV post Pascha	I	Io 16,13	309	311	1629	full
+de Tempore	Dominica IV post Pascha	II	Io 16,13	311	311	309	short; boundary-estimated
+de Tempore	Dominica V post Pascha	I	Io 16,24	311	313	1441	full; boundary-estimated
+de Tempore	Dominica V post Pascha	II	Io 16,28	313	314	173	outline
+de Tempore	In Ascensione Domini	I	Io 16,28	314	318	3030	long; prothema Act 1,8 (p.314)
+de Tempore	In Ascensione Domini	II	Io 3,13	318	319	1006	full
+de Tempore	In Ascensione Domini	III	Eph 4,10	319	319	136	outline
+de Tempore	In Ascensione Domini	IV	Am 9,6	319	320	626	short
+de Tempore	In Ascensione Domini	V	Ps 102,19	320	321	287	outline; boundary-estimated
+de Tempore	In Ascensione Domini	VI	Act 1,7	321	321	324	short; boundary-estimated
+de Tempore	In Ascensione Domini	VII	Eph 4,10	321	324	1694	full; weak-OCR p.322
+de Tempore	In Ascensione Domini	VIII	Ps 83,6	324	326	1732	full
+de Tempore	In Ascensione Domini	IX	Mi 2,13	326	328	1214	full
+de Tempore	Dominica infra Octavam Ascensionis	I	1Pt 4,7	328	328	37	outline
+de Tempore	Dominica infra Octavam Ascensionis	II	Io 15,26	328	330	1279	full
+de Tempore	In Pentecoste	I	Job 26,13	330	333	2125	full; prothema Mt 10,20 (p.330)
+de Tempore	In Pentecoste	II	Za 12,10	333	334	1028	full
+de Tempore	In Pentecoste	III	Gn 2,10	335	335	324	short
+de Tempore	In Pentecoste	IV	Gn 2,10	335	335	223	outline
+de Tempore	In Pentecoste	V	Ps 103,30	335	336	607	short
+de Tempore	In Pentecoste	VI	Eph 4,10	336	337	290	outline
+de Tempore	In Pentecoste	VII	Iac 1,17	337	339	1773	full
+de Tempore	In Pentecoste	VIII	Io 7,38	339	341	1243	full
+de Tempore	In Pentecoste	IX	Lam 1,13	341	345	3046	long
+de Tempore	In Pentecoste	X	Ioel 2,28	345	347	1223	full; weak-OCR p.346
+de Tempore	Dominica I post Pentecosten	I	Lc 6,36	347	349	1554	full; weak-OCR p.348
+de Tempore	Dominica I post Pentecosten	II	Lc 6,36	349	351	1376	full; prothema Ps 118,124 (p.349)
+de Tempore	De Trinitate	-	1Io 5,7	351	357	4281	unnumbered sermon; long; weak-OCR p.354
+de Tempore	Dominica II post Pentecosten	I	Lc 14,16	357	360	2170	full; weak-OCR p.358,359
+de Tempore	Dominica II post Pentecosten	II	Lc 14,16	360	360	444	short
+de Tempore	Dominica II post Pentecosten	III	Lc 14,16	360	364	2864	full
+de Tempore	Dominica II post Pentecosten	IV	Lc 16,25	364	366	1212	full; prothema 1Io 4,21 (p.364)
+de Tempore	Dominica III post Pentecosten	I	Lc 15,10	366	369	2403	full
+de Tempore	Dominica III post Pentecosten	II	1Pt 5,6	369	370	327	short; weak-OCR p.370
+de Tempore	Dominica III post Pentecosten	III	1Pt 5,6	370	370	115	outline; weak-OCR p.370
+de Tempore	Dominica III post Pentecosten	IV	Lc 15,10	370	371	1030	full; boundary-estimated; weak-OCR p.370
+de Tempore	Dominica III post Pentecosten	Schema	Lc 15,10	372	372	254	schema; outline; boundary-estimated; weak-OCR p.372
+de Tempore	Dominica IV post Pentecosten	I	Lc 5,11	372	375	1864	full; weak-OCR p.372
+de Tempore	Dominica IV post Pentecosten	II	Lc 5,4	375	375	120	outline
+de Tempore	Dominica V post Pentecosten	I	Mt 5,22	375	378	2237	full
+de Tempore	Dominica V post Pentecosten	II	Mt 5,20	378	378	125	outline
+de Tempore	Dominica VI post Pentecosten	I	Mc 8,1	378	380	1429	full
+de Tempore	Dominica VI post Pentecosten	II	Rm 6,4	380	381	207	outline
+de Tempore	Dominica VI post Pentecosten	III	Mc 8,6	381	381	62	outline
+de Tempore	Dominica VII post Pentecosten	I	Mt 7,19	381	384	1980	full
+de Tempore	Dominica VII post Pentecosten	II	Mt 7,21	384	384	297	outline
+de Tempore	Dominica VII post Pentecosten	III	Mt 7,18	384	384	203	outline
+de Tempore	Dominica VIII post Pentecosten	I	Lc 16,2	384	387	1611	full
+de Tempore	Dominica VIII post Pentecosten	II	Rm 8,14	387	387	210	outline
+de Tempore	Dominica VIII post Pentecosten	III	Rm 8,16	387	387	206	outline; boundary-estimated
+de Tempore	Dominica IX post Pentecosten	I	Lc 19,46	387	390	1778	full; boundary-estimated
+de Tempore	Dominica IX post Pentecosten	II	Lc 19,46	390	392	1322	full
+de Tempore	Dominica IX post Pentecosten	Schema	Lc 19,46	392	392	54	schema; outline
+de Tempore	Dominica X post Pentecosten	I	Lc 18,14	392	393	1185	full; boundary-estimated
+de Tempore	Dominica X post Pentecosten	II	1Cor 12,3	394	394	704	short; boundary-estimated
+de Tempore	Dominica X post Pentecosten	III	Lc 14,11	395	395	119	outline; boundary-estimated
+de Tempore	Dominica XI post Pentecosten	I	Mc 7,35	395	397	1970	full
+de Tempore	Dominica XI post Pentecosten	II	Mc 7,35	397	398	177	outline
+de Tempore	Dominica XII post Pentecosten	I	Lc 10,30	398	401	2400	full
+de Tempore	Dominica XII post Pentecosten	II	Lc 10,23	401	402	419	short; weak-OCR p.402
+de Tempore	Dominica XII post Pentecosten	III	Lc 10,25	402	403	573	short; weak-OCR p.402
+de Tempore	Dominica XIII post Pentecosten	I	Lc 17,12	403	405	1978	full
+de Tempore	Dominica XIII post Pentecosten	II	Gal 3,16	405	406	158	outline; weak-OCR p.406
+de Tempore	Dominica XIII post Pentecosten	III	Lc 17,11	406	406	464	short; weak-OCR p.406
+de Tempore	Dominica XIII post Pentecosten	IV	Lc 17,15	406	407	185	outline; weak-OCR p.406
+de Tempore	Dominica XIV post Pentecosten	I	Mt 6,33	407	410	2049	full
+de Tempore	Dominica XIV post Pentecosten	II	Mt 6,33	410	411	532	short
+de Tempore	Dominica XV post Pentecosten	I	Lc 7,15	411	413	1748	full
+de Tempore	Dominica XV post Pentecosten	II	Lc 7,16	413	414	755	short; weak-OCR p.414
+de Tempore	Dominica XV post Pentecosten	III	Lc 7,16	414	414	10	outline; weak-OCR p.414
+de Tempore	Dominica XV post Pentecosten	IV	Lc 7,16	414	415	258	outline; weak-OCR p.414
+de Tempore	Dominica XVI post Pentecosten	I	Lc 14,4	415	417	1938	full
+de Tempore	Dominica XVI post Pentecosten	II	Lc 14,10	417	418	355	short
+de Tempore	Dominica XVI post Pentecosten	III	Lc 14,10	418	418	31	outline
+de Tempore	Dominica XVII post Pentecosten	I	Mt 22,37	418	421	2287	full; prothema Is 18,4 (p.418)
+de Tempore	Dominica XVII post Pentecosten	II	Eph 4,3	421	422	449	short
+de Tempore	Dominica XVII post Pentecosten	III	Mt 22,36	422	423	501	short
+de Tempore	Dominica XVIII post Pentecosten	I	Mt 9,6	423	425	1710	full
+de Tempore	Dominica XVIII post Pentecosten	II	1Cor 1,4	425	426	574	short; weak-OCR p.426
+de Tempore	Dominica XVIII post Pentecosten	III	Mt 9,1	426	427	604	short; weak-OCR p.426
+de Tempore	Dominica XIX post Pentecosten	I	Mt 22,7	427	429	1538	full; weak-OCR p.428
+de Tempore	Dominica XIX post Pentecosten	II	Eph 4,23	429	429	265	outline
+de Tempore	Dominica XIX post Pentecosten	III	Mt 22,8	429	430	168	outline; weak-OCR p.430
+de Tempore	Dominica XIX post Pentecosten	IV	Eph 4,23	430	430	245	outline; weak-OCR p.430
+de Tempore	Dominica XIX post Pentecosten	V	Eph 4,23	430	430	178	outline; weak-OCR p.430
+de Tempore	Dominica XX post Pentecosten	I	Io 4,49	430	433	1712	full; prothema Ps 79,2 (p.430); weak-OCR p.430,432,433
+de Tempore	Dominica XX post Pentecosten	II	Eph 5,18	433	434	689	short; weak-OCR p.433,434
+de Tempore	Dominica XX post Pentecosten	III	Eph 5,18	434	434	295	outline; weak-OCR p.434
+de Tempore	Dominica XX post Pentecosten	IV	Eph 5,15	434	435	286	outline; weak-OCR p.434
+de Tempore	Dominica XX post Pentecosten	V	Io 4,50	435	435	186	outline
+de Tempore	Dominica XX post Pentecosten	VI	Eph 5,18	435	435	187	outline; boundary-estimated
+de Tempore	Dominica XXI post Pentecosten	I	Mt 18,32	435	438	1837	full; prothema Is 52,13 (p.435); boundary-estimated; weak-OCR p.436,438
+de Tempore	Dominica XXI post Pentecosten	II	Mt 18,32	438	439	1215	full; boundary-estimated; weak-OCR p.438,439
+de Tempore	Dominica XXI post Pentecosten	III	Mt 18,23	440	441	634	short; boundary-estimated; weak-OCR p.440
+de Tempore	Dominica XXII post Pentecosten	I	Mt 22,16	441	444	2208	full; prothema Ps 17,36 (p.441); weak-OCR p.444
+de Tempore	Dominica XXII post Pentecosten	II	Phil 1,6	444	444	181	outline; weak-OCR p.444
+de Tempore	Dominica XXII post Pentecosten	III	Mt 22,16	444	445	618	short; weak-OCR p.444
+de Tempore	Dominica XXII post Pentecosten	IV	Mt 22,16	445	445	470	short
+de Tempore	Dominica XXII post Pentecosten	V	Mt 22,20	445	446	524	short; weak-OCR p.446
+de Tempore	Dominica XXII post Pentecosten	VI	Mt 22,20	446	449	2159	full; weak-OCR p.446,447,448
+de Tempore	Dominica XXII post Pentecosten	Collatio	2Cor 3,18	449	449	278	collatio; outline
+de Tempore	Dominica XXIII post Pentecosten	I	Mt 9,22	450	452	1870	full; prothema Ct 7,1 (p.450)
+de Tempore	Dominica XXIII post Pentecosten	II	Mt 9,22	452	453	280	outline
+de Tempore	Dominica XXIII post Pentecosten	III	Mt 9,25	453	453	226	outline
+de Tempore	Dominica XXIII post Pentecosten	IV	Phil 3,19	453	454	738	short
+de Tempore	Dominica XXIV post Pentecosten	I	Mt 24,15	454	454	178	outline; boundary-estimated
+de Tempore	Dominica XXIV post Pentecosten	II	Mt 24,15	454	455	210	outline; boundary-estimated
+de Tempore	Dominica XXIV post Pentecosten	III	Mt 24,15	455	455	176	outline
+de Tempore	Dominica XXIV post Pentecosten	IV	Col 1,10	455	455	203	outline
+de Tempore	Dominica XXIV post Pentecosten	V	Col 1,12	455	456	281	outline; weak-OCR p.456
+de Tempore	Dominica XXIV post Pentecosten	VI	Col 1,10	456	461	3472	long; prothema Col 1,6 (p.456); weak-OCR p.456,458,460
+de Sanctis	S. Andreas (30 Nov.)	I	Prv 13,12	463	467	3037	long; prothema Prv 15,4 (p.463); weak-OCR p.466
+de Sanctis	S. Andreas (30 Nov.)	Collatio	Prv 13,12	467	470	2084	collatio; full; prothema Dn 9,23 (p.467)
+de Sanctis	S. Andreas (30 Nov.)	II	Job 23,11	470	472	1803	full; prothema Rt 2,7 (p.470)
+de Sanctis	S. Nicolaus (6 Dec.)	-	Prv 21,20	472	478	4540	unnumbered sermon; long; prothema Dt 32,13 (p.472)
+de Sanctis	S. Stephanus (26 Dec.)	I	Act 6,8	478	482	3082	long; prothema Act 9,17 (p.478)
+de Sanctis	S. Stephanus (26 Dec.)	Collatio	Act 6,8	482	484	1486	collatio; full
+de Sanctis	S. Stephanus (26 Dec.)	Schema	Act 6,8	484	485	391	schema; short
+de Sanctis	S. Stephanus (26 Dec.)	II	Ps 20,4	485	489	2928	full
+de Sanctis	S. Stephanus (26 Dec.)	III	1Mcc 10,19	489	489	333	short
+de Sanctis	S. Stephanus (26 Dec.)	IV	Sir 45,14	489	490	226	outline; weak-OCR p.490
+de Sanctis	S. Stephanus (26 Dec.)	V	Sir 50,16	490	490	136	outline; weak-OCR p.490
+de Sanctis	S. Stephanus (26 Dec.)	VI	1Par 20,2	490	490	192	outline; weak-OCR p.490
+de Sanctis	S. Stephanus (26 Dec.)	VII	Act 7,55	490	491	389	short; weak-OCR p.490
+de Sanctis	S. Stephanus (26 Dec.)	VIII	Sir 50,8	491	491	223	outline; boundary-estimated
+de Sanctis	S. Stephanus (26 Dec.)	IX	Sir 24,18	491	491	238	outline; boundary-estimated
+de Sanctis	S. Stephanus (26 Dec.)	X	Is 32,8	491	492	176	outline; weak-OCR p.492
+de Sanctis	S. Stephanus (26 Dec.)	XI	Act 7,55	492	492	364	short; weak-OCR p.492
+de Sanctis	S. Stephanus (26 Dec.)	XII	Act 7,56	492	493	390	short; weak-OCR p.492
+de Sanctis	S. Stephanus (26 Dec.)	XIII	Act 7,58	493	493	350	short
+de Sanctis	S. Stephanus (26 Dec.)	XIV	Sir 31,9	493	495	754	short; weak-OCR p.494
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	I	Os 11,1	495	495	396	short
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	II	Io 3,29	495	496	297	outline; boundary-estimated; weak-OCR p.496
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	III	Io 13,23	496	496	303	short; boundary-estimated; weak-OCR p.496
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	IV	Io 21,24	496	497	284	outline; boundary-estimated; weak-OCR p.496,497
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	V	Io 21,24	497	497	448	short; weak-OCR p.497
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	VI	Sir 45,1	497	497	11	outline; boundary-estimated; weak-OCR p.497
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	VII	Ez 17,3	497	498	153	outline; boundary-estimated; weak-OCR p.497,498
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	VIII	Sir 50,8	498	498	184	outline; weak-OCR p.498
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	IX	Os 14,6	498	498	156	outline; weak-OCR p.498
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	X	Qo 8,1	498	499	131	outline; weak-OCR p.498
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	XI	Prv 17,24	499	499	156	outline
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	XII	Lv 6,12	499	499	140	outline
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	XIII	Os 14,7	499	499	163	outline
+de Sanctis	S. Ioannes Evangelista (27 Dec.)	XIV	Sir 45,1	499	501	879	short; prothema - (p.499)
+de Sanctis	S. Agnes (21 Ian.)	I	Ct 1,8	501	505	3299	long; weak-OCR p.502
+de Sanctis	S. Agnes (21 Ian.)	II	Ct 1,14	505	510	3823	long; prothema 3Rg 1,2 (p.505)
+de Sanctis	S. Vincentius (22 Ian.)	-	1Mcc 3,4	510	513	2307	unnumbered sermon; full
+de Sanctis	S. Agatha (5 Febr.)	-	Prv 31,25	513	514	520	unnumbered sermon; short
+de Sanctis	S. Mathias (24/25 Febr.)	I	Act 1,24	514	517	2683	full
+de Sanctis	S. Mathias (24/25 Febr.)	II	Io 15,16	517	519	1136	full
+de Sanctis	S. Marcus (25 Apr.)	I	Sir 27,12	519	524	4140	long; prothema Mal 4,2 (p.519)
+de Sanctis	S. Marcus (25 Apr.)	II	Sap 7,13	524	528	2921	full; prothema Iac 1,21 (p.524)
+de Sanctis	S. Marcus (25 Apr.)	III	Ps 119,3	528	530	1487	full; weak-OCR p.530
+de Sanctis	SS. Philippus et Iacobus (1 Maii)	-	Za 4,14	530	534	3043	unnumbered sermon; long; prothema Io 14,6 (p.530); weak-OCR p.530
+de Sanctis	Translatio S. Francisci (25 Maii)	-	Lc 14,10	534	535	424	unnumbered sermon; short
+de Sanctis	S. Antonius (13 Iunii)	-	Ps 33,7	535	538	2200	unnumbered sermon; full
+de Sanctis	Nativitas S. Ioannis Baptistae (24 Iunii)	I	Ps 54,7	538	541	2798	full; prothema Io 1,23 (p.538)
+de Sanctis	Nativitas S. Ioannis Baptistae (24 Iunii)	Collatio	Ps 54,7	541	543	1186	collatio; full
+de Sanctis	Nativitas S. Ioannis Baptistae (24 Iunii)	II	Lc 1,63	543	546	2242	full; weak-OCR p.546
+de Sanctis	SS. Petrus et Paulus (29 Iunii)	I	Za 4,14	546	549	2192	full; weak-OCR p.546
+de Sanctis	SS. Petrus et Paulus (29 Iunii)	II	Mt 19,27	549	552	2164	full
+de Sanctis	SS. Petrus et Paulus (29 Iunii)	III	Mt 19,28	552	554	1597	full
+de Sanctis	S. Maria Magdalena (22 Iulii)	I	Lc 7,38	554	558	2911	full; prothema Lc 18,40 (p.554)
+de Sanctis	S. Maria Magdalena (22 Iulii)	II	Lc 7,47	558	560	1731	full
+de Sanctis	S. Maria Magdalena (22 Iulii)	III	Io 11,2	560	562	1319	full; weak-OCR p.562
+de Sanctis	S. Dominicus (4 Aug.)	-	Qo 8,1	562	565	2121	unnumbered sermon; full; weak-OCR p.562
+de Sanctis	S. Laurentius (10 Aug.)	-	Job 23,10	565	569	2845	unnumbered sermon; full
+de Sanctis	S. Bartholomaeus (24/25 Aug.)	-	1Rg 18,3	569	573	2880	unnumbered sermon; full; prothema Ps 118,162 (p.569)
+de Sanctis	S. Franciscus (4 Oct.)	I	Ag 2,24	573	575	1742	full
+de Sanctis	S. Franciscus (4 Oct.)	II	Is 42,1	575	580	3513	long; prothema Mt 24,45 (p.575); weak-OCR p.578
+de Sanctis	S. Franciscus (4 Oct.)	Collatio	Is 42,1	580	582	1880	collatio; full
+de Sanctis	S. Franciscus (4 Oct.)	III	Gn 1,27	582	585	2467	full
+de Sanctis	S. Franciscus (4 Oct.)	IV	Mt 24,30	585	590	3770	long; prothema Qo 11,6 (p.585)
+de Sanctis	S. Franciscus (4 Oct.)	V	Mt 11,29	590	597	5389	long; weak-OCR p.593
+de Sanctis	Omnium Sanctorum (1 Nov.)	I	Tob 2,18	598	600	1818	full
+de Sanctis	Omnium Sanctorum (1 Nov.)	II	Apc 21,2	600	605	3243	long; prothema Prv 9,1 (p.600)
+de Sanctis	In die Animarum (2 Nov.)	I	Hbr 11,13	605	607	1895	full
+de Sanctis	In die Animarum (2 Nov.)	II	Sir 8,8	607	609	708	short
+de Sanctis	De Sanctis Angelis (29 Sept.)	I	Gn 28,12	609	613	3644	long; prothema Sap 9,16 (p.609); boundary-estimated
+de Sanctis	De Sanctis Angelis (29 Sept.)	Collatio	Gn 28,12	614	618	3692	collatio; long; prothema Gn 15,5 (p.614); boundary-estimated
+de Sanctis	De Sanctis Angelis (29 Sept.)	II	Ps 137,2	618	619	687	short
+de Sanctis	De Sanctis Angelis (29 Sept.)	III	Dn 7,10	619	620	371	short
+de Sanctis	De Sanctis Angelis (29 Sept.)	IV	Mt 18,10	620	622	1152	full
+de Sanctis	De Sanctis Angelis (29 Sept.)	V	Ps 90,11	622	626	3843	long; prothema Mal 2,7 (p.622)
+de Sanctis	De Sanctis Angelis (29 Sept.)	Collatio	Ps 90,11	626	631	3567	collatio; long; prothema Za 1,13 (p.626)
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	I	Mal 3,3	633	637	3328	long; prothema Prv 15,26 (p.633)
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	Collatio	Mal 3,3	637	640	2267	collatio; full; prothema Ex 25,40 (p.637)
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	II	Hbr 10,14	640	644	3209	long; prothema Idt 8,29 (p.640)
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	Collatio	Hbr 10,14	644	648	2801	collatio; full; prothema 1Tim 4,4 (p.644)
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	III	Lc 2,39	648	649	1158	full; boundary-estimated
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	IV	Mal 3,1	649	653	2909	full; boundary-estimated; weak-OCR p.650
+de B. Virgine	Purificatio B.V.M. (2 Febr.)	V	Lc 2,22	653	657	2440	full
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	I	Is 11,1	657	659	1944	full
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	II	Is 7,14	659	667	5481	long
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	III	Ps 84,13	667	670	2148	full; prothema Io 3,31 (p.667)
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	Collatio	-	670	671	1191	collatio; full
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	IV	Sir 24,12	671	677	4771	long
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	V	Lc 1,28	677	682	3121	long
+de B. Virgine	Annuntiatio B.V.M. (25 Mart.)	VI	Lc 1,42	682	687	3753	long
+de B. Virgine	Assumtio B.V.M. (15 Aug.)	I	Is 2,2	687	691	2960	full; weak-OCR p.690
+de B. Virgine	Assumtio B.V.M. (15 Aug.)	II	Sap 7,29	691	693	1541	full
+de B. Virgine	Assumtio B.V.M. (15 Aug.)	III	3Rg 2,19	693	695	1603	full; weak-OCR p.694
+de B. Virgine	Assumtio B.V.M. (15 Aug.)	IV	Est 11,10	695	698	2699	full; prothema Prv 16,22 (p.695)
+de B. Virgine	Assumtio B.V.M. (15 Aug.)	V	Ct 4,8	699	700	1303	full
+de B. Virgine	Assumtio B.V.M. (15 Aug.)	VI	Apc 12,1	700	706	4302	long
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	I	Ps 96,11	706	708	1535	full
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	II	Sir 26,21	708	712	2775	full
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	III	Sir 26,21	712	713	1286	full
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	IV	Sir 43,2	713	715	912	full
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	V	Apc 11,19	715	719	3067	long
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	VI	Job 3,9	719	721	1592	full
+de B. Virgine	Nativitas B.V.M. (8 Sept.)	VII	Gn 2,6	721	722	378	short
+de Diversis	De Diversis	I	-	723	725	1792	full; boundary-estimated
+de Diversis	De Diversis	II	Apc 1,5	725	728	2240	full; boundary-estimated
+de Diversis	De Diversis	III	Io 3,3	729	731	1601	full; boundary-estimated
+de Diversis	De Diversis	Prothema I	Job 27,17	731	731	1	standalone prothema; outline
+de Diversis	De Diversis	Prothema II	-	731	731	520	standalone prothema; short
