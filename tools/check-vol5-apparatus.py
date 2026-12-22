@@ -8051,6 +8051,22 @@ KNOWN_TOTALS_VOL9 = {
     180: 8,
     181: 13, # nn. 10-13 its Schema
     182: 12, # n. 1 post-epiphaniam-2-s1 Schema, nn. 2-3 s2, nn. 4-12 s3
+    216: 6,  # quadragesima-2-s1
+    217: 8,  # quadragesima-2-s1
+    218: 12,  # quadragesima-2-s1
+    219: 12,  # nn. 1-2 quadragesima-2-s1, nn. 3-8 its s2, nn. 9-12 its s3
+    220: 14,  # nn. 1-10 quadragesima-2-s3, nn. 11-14 its s4
+    221: 11,  # nn. 1-3 quadragesima-2-s4, nn. 4-9 its s5, nn. 10-11 its feria-2
+    222: 9,  # nn. 1-3 quadragesima-2-feria-2, nn. 4-9 quadragesima-3-s1
+    223: 10,  # quadragesima-3-s1
+    224: 12,  # nn. 1-8 quadragesima-3-s1, nn. 9-12 its s2
+    225: 7,  # quadragesima-3-s2
+    226: 12,  # quadragesima-3-s2
+    227: 8,  # quadragesima-3-s2
+    228: 8,  # quadragesima-3-s2
+    229: 13,  # nn. 1-11 quadragesima-3-s2 (n. 10 runs over the gutter), nn. 12-13 its s3
+    230: 11,  # nn. 1-6 quadragesima-3-s3, nn. 7-11 its s4
+    231: 11,  # nn. 1-3 quadragesima-3-s4, nn. 4-9 its s5, nn. 10-11 quadragesima-4-s1
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,
