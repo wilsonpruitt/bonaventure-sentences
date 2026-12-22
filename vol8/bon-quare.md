@@ -345,7 +345,7 @@ The seventeenth, if he is the vicar of one who has not the right in the church, 
 
      **En.** Compare John 21, 6, where concerning the other catch of fishes: And now they were not able to draw it for the multitude of fishes. See above p. 339, note 3.
 
-[^p378-3]: **La.** Cfr. Bonav., Comment. in Luc. 9, 28. n. 45. Ibid. in c. 6, 14. n. 36, Iacubus vi nominis sui (cfr. Gen. 32, 24: Et ecce, vir luctabatur cum eo etc.) insinuat virtutem *fortitudinis,* quae adversa aggreditur et contra vitia reluctatur, Ioannes vero *in quo est gratia.* — Inferius pro *Ambas* A *Alias.*
+[^p378-3]: **La.** Cfr. Bonav., Comment. in Luc. 9, 28. n. 45. Ibid. in c. 6, 14. n. 36, Iacobus vi nominis sui (cfr. Gen. 32, 24: Et ecce, vir luctabatur cum eo etc.) insinuat virtutem *fortitudinis,* quae adversa aggreditur et contra vitia reluctatur, Ioannes vero *in quo est gratia.* — Inferius pro *Ambas* A *Alias.*
 
      **En.** Compare Bonaventure, *Commentary on Luke* 9, 28, n. 45. Ibid. in c. 6, 14, n. 36, James, by the force of his name (compare Gen. 32, 24: And behold a man wrestled with him, etc.), signifies the virtue of *fortitude,* which attacks adversity and struggles against vices, but John *in whom is grace.* — Below, for *Ambas* (*Both*) A has *Alias* (*Others*).
 
@@ -453,7 +453,7 @@ The seventeenth, if he is the vicar of one who has not the right in the church, 
 
      **En.** Compare above the Constitution of Gregory IX, *Quoniam abundavit,* alleged in note 1.
 
-[^p380-9]: **La.** Auctor ed. 2 hanc subiicit notam: Non enim clericis sua apud quemcumque confessarium peccata deponere fas erat, sed apud illos dumtaxat, quos episcopi ad sacerdotum et clericorum confessiones audiendas delegerant. In eorum autem numero, quibus episcopi sacc. XIII. clericorum confessiones audiendi potestatem facere consueverunt, fuisse potissimum Fratres Minores et Praedicatores, cum alia, tum praesertim synodi Nemausensis an. 1284 decreta *tit. de Poenitentia* (tom. XIV. Concil. col. 805) declarant.
+[^p380-9]: **La.** Auctor ed. 2 hanc subiicit notam: Non enim clericis sua apud quemcumque confessarium peccata deponere fas erat, sed apud illos dumtaxat, quos episcopi ad sacerdotum et clericorum confessiones audiendas delegerant. In eorum autem numero, quibus episcopi saec. XIII. clericorum confessiones audiendi potestatem facere consueverunt, fuisse potissimum Fratres Minores et Praedicatores, cum alia, tum praesertim synodi Nemausensis an. 1284 decreta *tit. de Poenitentia* (tom. XIV. Concil. col. 805) declarant.
 
      **En.** The author of ed. 2 appends this note: For it was not lawful for clerics to lay down their sins before any confessor whatever, but only before those whom the bishops had delegated for hearing the confessions of priests and clerics. Now that among the number of those to whom the bishops in the thirteenth century were accustomed to give the power of hearing the confessions of clerics there were most of all the Friars Minor and the Preachers, both other things and especially the decrees of the synod of Nîmes of the year 1284, tit. *On Penance* (tom. XIV of the *Councils,* col. 805), declare.
 

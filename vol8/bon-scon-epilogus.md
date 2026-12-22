@@ -22,7 +22,7 @@ format_version: 1
 
 #### Epilogus Praedictorum.
 
-Radix malae arboris *est cupiditas,* secundum Apostolum[^p643-1], ex qua *truncus* malae voluntatis procedit, qui incipit in *imaginatione* mala et procedit in mala et morosa *delectationc* et consummatur iu malo *consensu,* qui duplex est, scilicet consensus in *delectationem* et in *opus.*
+Radix malae arboris *est cupiditas,* secundum Apostolum[^p643-1], ex qua *truncus* malae voluntatis procedit, qui incipit in *imaginatione* mala et procedit in mala et morosa *delectatione* et consummatur in malo *consensu,* qui duplex est, scilicet consensus in *delectationem* et in *opus.*
 
 Sunt aliquae circumstantiae, quibus aggravatur peccatum, quae in hoc versiculo continentur:
 
@@ -38,21 +38,21 @@ Ex se, pro meritis, falso, plus omnibus.
 
 Et hos ramos habet praeeminentia in *gratuitis* et *gratis datis.*
 
-Ex primo ramo procedit *folium tcntationis divinae* cum *fructu discriminis.*
+Ex primo ramo procedit *folium tentationis divinae* cum *fructu discriminis.*
 
-Ex praeeminentia ex *gratis datis* sunt hi *rami: elatio mcntis, confidentia dc se,* de qua procedit *fructus* inordinatae *audaciae.*
+Ex praeeminentia ex *gratis datis* sunt hi *rami: elatio mentis, confidentia de se,* de qua procedit *fructus* inordinatae *audaciae.*
 
-Ex *ramo contcmptus* est ramus duplex: contemptus *Dei* et contemptus *proximi,* et horum medius est *inobcdientia ad Deum* et *ad proximum.*
+Ex *ramo contemptus* est ramus duplex: contemptus *Dei* et contemptus *proximi,* et horum medius est *inobedientia ad Deum* et *ad proximum.*
 
-Ex *contemptu Dei* procedunt hi *fructus: irrevercntia* rebus divinis exhibita, locis, personis, temporibus, Sacramentis, sustinere interdictum, suspensionem, excommunicationem, recipere quodcumque Sacramentum in mortali peccato, quodcumque Sacramentum ministrare, vel ecclesiam officiare, officium correctionis exercere, inconfessus Sacramentum recipere, habita copia sacerdotis, in statu suspensionis, vel interdicti, vel excommunicationis, vel irregularitatis celebrare; item, in excommunicatione se diviuis ingerere, vel iuteresse; item, cum excommunicato in divinis participare.
+Ex *contemptu Dei* procedunt hi *fructus: irreverentia* rebus divinis exhibita, locis, personis, temporibus, Sacramentis, sustinere interdictum, suspensionem, excommunicationem, recipere quodcumque Sacramentum in mortali peccato, quodcumque Sacramentum ministrare, vel ecclesiam officiare, officium correctionis exercere, inconfessus Sacramentum recipere, habita copia sacerdotis, in statu suspensionis, vel interdicti, vel excommunicationis, vel irregularitatis celebrare; item, in excommunicatione se divinis ingerere, vel interesse; item, cum excommunicato in divinis participare.
 
-Ex *contemptu proximi* hi *fructus* procedunt: *subtractio* a verbo, a societate, gestu vel modo indignationem ostendere. Haec sunt folia: *indignatio verborum, ironia, derisio, subsannatio, irrcvercntia in verbo.*
+Ex *contemptu proximi* hi *fructus* procedunt: *subtractio* a verbo, a societate, gestu vel modo indignationem ostendere. Haec sunt folia: *indignatio verborum, ironia, derisio, subsannatio, irreverentia in verbo.*
 
-Ex *inobedientia* procedit *ramus impatientiae,* cum *fructu murmurationis, blasphcmiac, pertinaciae, rebcllionis* et *transgrcssionis,* et haec possunt esse contra *Dcum* et contra *proximum.*
+Ex *inobedientia* procedit *ramus impatientiae,* cum *fructu murmurationis, blasphemiae, pertinaciae, rebellionis* et *transgressionis,* et haec possunt esse contra *Deum* et contra *proximum.*
 
-Item, ex ramo *inobcdientiae infidelitatis ramus* procedit, et hi rami ex ea exeunt: *divinatio, apostasia, idololatria;* item, haec folia praedicta, prout in verbis existunt, scilicet *pervcrsum dogma* seu praedicatio.
+Item, ex ramo *inobedientiae infidelitatis ramus* procedit, et hi rami ex ea exeunt: *divinatio, apostasia, idololatria;* item, haec folia praedicta, prout in verbis existunt, scilicet *perversum dogma* seu praedicatio.
 
-Secundus ramus *superbiae* est *inanis gloria,* ex qua quatuor rami oriuntur: *honoris ambitio, favoris humani appctitus, confusionis timor* et *laudis amor.*
+Secundus ramus *superbiae* est *inanis gloria,* ex qua quatuor rami oriuntur: *honoris ambitio, favoris humani appetitus, confusionis timor* et *laudis amor.*
 
 Ex ramo *ambitionis* oriuntur hi *fructus,* scilicet *pompa,* quae in tres fructus dividitur, scilicet *fastum* in superbo apparatu et comitatu et gestu ex cordis affectu, et *folium* fastus in verbo.
 
@@ -62,15 +62,15 @@ Item, ex *appetitu favoris* oritur *fructus prodigalitatis* quadripartitus, quia
 
 Ex ramo *timoris confusionis* hi *fructus* procedunt: mala verecundia et falsa humilitas in verbo vel in facto.
 
-*Verccundia mala* dividitur, quia aut est de bono opere, vel de paupertate parentum, vel de naturali defectu, vel carentia gratiae gratis datae. Item, in confessione haec *folia* secum habet, nempe excusationem, defensionem, veritatis negationem in iudicio, vel extra iudicium, veritatis impugnationem.
+*Verecundia mala* dividitur, quia aut est de bono opere, vel de paupertate parentum, vel de naturali defectu, vel carentia gratiae gratis datae. Item, in confessione haec *folia* secum habet, nempe excusationem, defensionem, veritatis negationem in iudicio, vel extra iudicium, veritatis impugnationem.
 
-Ex *amore humanae* laudis hi *fructus* oriuntur: simulatio seu hypocrisis, ostentatio, singularitas. Item, *iactantiac* est *folium,* quod quadripartitum est, quia aut est de bono habito, vel non habito, vel de malo facto, vel non facto.
+Ex *amore humanae* laudis hi *fructus* oriuntur: simulatio seu hypocrisis, ostentatio, singularitas. Item, *iactantiae* est *folium,* quod quadripartitum est, quia aut est de bono habito, vel non habito, vel de malo facto, vel non facto.
 
-Ex *singularitate* procedit *ramus invidiac,* quae est secundum vitium capitale. Invidia vero in duos ramos dividitur principales, qui sunt *cxsultatio in adversis proximi* et *dolor in prosperis.*
+Ex *singularitate* procedit *ramus invidiae,* quae est secundum vitium capitale. Invidia vero in duos ramos dividitur principales, qui sunt *exsultatio in adversis proximi* et *dolor in prosperis.*
 
 De *exsultatione in adversis* oriuntur hi *fructus:* machinatio, insidiae, scandalum, proditio, suspicio, iudicium. Item, habet *folia:* discordiarum seminatio, secretorum revelatio et maxime confessionis, verbo, signo, vel circumstantia; item, falsum testimonium.
 
-Ex secundo ramo, scilicet de *dolorc prosperitatis* proximi, procedit *detractionis folium* et *ramus rancoris.* Detractio autem dividitur, quia aut fit bonum alterius diminuendo vel destruendo, vel malum imponendo.
+Ex secundo ramo, scilicet de *dolore prosperitatis* proximi, procedit *detractionis folium* et *ramus rancoris.* Detractio autem dividitur, quia aut fit bonum alterius diminuendo vel destruendo, vel malum imponendo.
 
 *Primum folium* alia quatuor secum habet, scilicet bonum proximi tacere, diminuere, pervertere et negare.
 
@@ -84,25 +84,25 @@ Ex *ira* procedit *fructus* crudelitatis et hi fructus: percussio, verberatio, i
 
 Ex *folio discordiae* hi filii oriuntur: irritatio, comminatio, contumelia[^p643-2], improperium, convicium, maledictio, procacitas, clamor, irreconciliatio.
 
-Ex ramo *appetitus vindictac* oriuntur: calumnia, vexatio, damnificatio.
+Ex ramo *appetitus vindictae* oriuntur: calumnia, vexatio, damnificatio.
 
 *Vexatio* hos fructus secum habet, quia fit per falsas litteras, vel falso impetratas, tacita veritate, vel suggesta falsitate, vel per non suas, vel non ad hoc impetratas, vel coram diversis iudicibus ad impossibilia obligando.
 
-*Damnificatio* in duos fructus dividitur, quia fit aut *bonum impcdicndo* habitum, vel habendum, aut *malum infcrendo,* quod etiam multis modis fit, scilicet faciendo, praecipiendo, consulendo, iuvando, dissimulando.
+*Damnificatio* in duos fructus dividitur, quia fit aut *bonum impediendo* habitum, vel habendum, aut *malum inferendo,* quod etiam multis modis fit, scilicet faciendo, praecipiendo, consulendo, iuvando, dissimulando.
 
 <!-- page 644 -->
 
 Secundus ramus principalis, qui ex radice concupiscentiae procedit, est *concupiscentia oculorum,* quae *avaritia* nominatur et est quartum vitium capitale.
 
-Ex avaritia autem tres rami principalcs procedunt: inordinatum *dcsiderium habcndi,* vel inordinatus *amor habiti* et inordinatus *dolor amissi.*
+Ex avaritia autem tres rami principales procedunt: inordinatum *desiderium habendi,* vel inordinatus *amor habiti* et inordinatus *dolor amissi.*
 
-Ex inordinato *dcsiderio habendi* procedunt duo fructus, scilicet *sollicitudo* et *iniustitia.* Ex *sollicitudine* autem procedit festorum violatio.
+Ex inordinato *desiderio habendi* procedunt duo fructus, scilicet *sollicitudo* et *iniustitia.* Ex *sollicitudine* autem procedit festorum violatio.
 
-*Iniustitia* autem dividitur, quia aut est *manifesta,* aut *occulla,* quae *fraus* nuncupatur. Iniustitia *aperta* hos fructus habet secum, scilicet furtum, rapinam, usuram et iniquam sententiam.
+*Iniustitia* autem dividitur, quia aut est *manifesta,* aut *occulta,* quae *fraus* nuncupatur. Iniustitia *aperta* hos fructus habet secum, scilicet furtum, rapinam, usuram et iniquam sententiam.
 
 *Furtum* in quinque dividitur, qui sunt: occulta rei acceptio, rei inventae detentio, sacrilegium et proprietas in Religiosis et mala dispensatio.
 
-*Rapina* hos etiam fructus habct, qui sunt novae taliae, vel consuetudinis inductio, exactio, extorsio, munerum acceptio et ludus alearum.
+*Rapina* hos etiam fructus habet, qui sunt novae taliae, vel consuetudinis inductio, exactio, extorsio, munerum acceptio et ludus alearum.
 
 *Usura* dividitur, quia quaedam est in *spe,* quaedam in *rei contractu.*
 
@@ -122,17 +122,17 @@ Mala autem advocatio haec *folia* secum habet: iniustum patrocinium, iniustum co
 
 Fit his modis: iniusta impetratio, tacita veritate vel suggesta falsitate, iniusta extorsio, additio, vel diminutio, sive quaeque falsificatio.
 
-Secundus ramus principalis avaritiac est *inordinatus amor habiti,* et ex hoc ramo hi *fructus* procedunt: iniusta congregatio, ad proximum incompassio, restitutionis dilatio, beneficii irrecompensatio.
+Secundus ramus principalis avaritiae est *inordinatus amor habiti,* et ex hoc ramo hi *fructus* procedunt: iniusta congregatio, ad proximum incompassio, restitutionis dilatio, beneficii irrecompensatio.
 
-Tertius ramus principalis, qui ex radice cupiditatis procedit, est *concupiscentia carnis,* quae in duos ramos dividitur: in *quaercndo inordinate dclcctationem* et *vitando molestiam.*
+Tertius ramus principalis, qui ex radice cupiditatis procedit, est *concupiscentia carnis,* quae in duos ramos dividitur: in *quaerendo inordinate delectationem* et *vitando molestiam.*
 
-Primus ramus dividitur, quia aut est circa delectationem actus, qui pertinet ad conservationem *individui,* scilicet circa actum nutritionis, aut est circa actum, qui pertinet ad conservationem *specici,* scilicet circa actum generationis.
+Primus ramus dividitur, quia aut est circa delectationem actus, qui pertinet ad conservationem *individui,* scilicet circa actum nutritionis, aut est circa actum, qui pertinet ad conservationem *speciei,* scilicet circa actum generationis.
 
 Primus igitur ramus, qui ex concupiscentia carnis oritur, est inordinata delectatio circa *actum nutritionis* et quintum vitium capitale, quod *gastrimargia* dicitur.
 
-Ex vitio autem *gulac* tres rami principales procedunt, scilicet incontiuentia gulae, immodestia et inordinata delectatio.
+Ex vitio autem *gulae* tres rami principales procedunt, scilicet incontinentia gulae, immodestia et inordinata delectatio.
 
-Ex *incontinentia gulac* hi *fructus* procedunt: anticipatio horae, nimia frequentia, fractio ieiunii.
+Ex *incontinentia gulae* hi *fructus* procedunt: anticipatio horae, nimia frequentia, fractio ieiunii.
 
 Ex *immodestia* hi *fructus* procedunt: aviditas et nimietas.
 
@@ -140,11 +140,11 @@ Cum fructu autem isto, qui est *nimis sumere,* sunt hi fructus: corporis gravita
 
 *Loquacitas* autem haec *folia* secum habet: multiloquium, vaniloquium, stultiloquium, turpiloquium.
 
-Tertius ramus gulae est *inordinata delcctatio* circa cibum et hos *fructus* secum habet, scilicet sollicitndinem in procurando, studiositatem in praeparando, multiplicitatem in diversificando, caristiam in emendo.
+Tertius ramus gulae est *inordinata delectatio* circa cibum et hos *fructus* secum habet, scilicet sollicitudinem in procurando, studiositatem in praeparando, multiplicitatem in diversificando, caristiam in emendo.
 
 Secundus ramus, qui ex *carnali concupiscentia* procedit, est inordinatio circa actum generativum, qui *luxuria* dicitur, et est sextum vitium capitale.
 
-Ex luxuria tres rami principales procedunt: *inhonestas, affcctio, incontinentia.*
+Ex luxuria tres rami principales procedunt: *inhonestas, affectio, incontinentia.*
 
 *Inhonestas* hos fructus habet: inverecundia in verbo, in gestu, in habitu.
 
@@ -166,7 +166,7 @@ Si respectu *sui* sit, hos *fructus* habet, primo curam carnis, quae habet hos *
 
 Carnalis affectio ad *proximum* duplex potest esse: vel ad parentes, vel ad alios, potest etiam esse in affectu, vel in effectu.
 
-Ex ramo carnalis *affcctionis* oritur acceptio personarum, perversio ordinis caritatis et favor mali.
+Ex ramo carnalis *affectionis* oritur acceptio personarum, perversio ordinis caritatis et favor mali.
 
 *Personarum acceptio* est in beneficiis, electionibus, honoribus et iudiciis.
 
@@ -186,7 +186,7 @@ In *tactu* multipliciter: in osculis et tactibus libidinosis sui vel alterius, e
 
 *Moechiae* autem sex fructus ponuntur: fornicatio, adulterium, stuprum, raptus, incestus et sacrilegium.
 
-Secundus ramus principalis concupiscentiae carnalis, est *inordinatio in poenis cvitandis,* ex qua oritur ultimum vitium capitale, quod *accidia* nominatur.
+Secundus ramus principalis concupiscentiae carnalis, est *inordinatio in poenis evitandis,* ex qua oritur ultimum vitium capitale, quod *accidia* nominatur.
 
 Ex *accidia* procedunt hi fructus: pusillanimitas, torpor, evagatio mentis, instabilitas corporis, tristitia cordis et desperatio.
 
@@ -200,11 +200,11 @@ Ex *torpore* procedit negligentia, cuius fructus sunt: omissio, ignorantia et ob
 
 Ex *ignorantia* procedit error conscientiae et eius transgressio.
 
-*Oblivio* est duplex: pcccatorum et beneficiorum Dei et hominis.
+*Oblivio* est duplex: peccatorum et beneficiorum Dei et hominis.
 
 Ex his oritur ingratitudo et indevotio.
 
-Ultimus *fructus* est *dcsperatio,* peccatum in Spiritum sanctum.
+Ultimus *fructus* est *desperatio,* peccatum in Spiritum sanctum.
 
 Peccati in *Spiritum sanctum* sex species distinguuntur, scilicet desperatio, praesumtio, impoenitentia, obstinatio, impugnatio agnitae veritatis et invidentia fraternae gratiae. Si quis autem plenius de singulis velit habere notitiam, ad tractatum superiorem recurrat[^p645-1].
 
@@ -409,7 +409,7 @@ EXPLICIT SPECULUM CONSCIENTIAE.
 
      **En.** First Epistle to Timothy 6, 10.
 
-[^p643-2]: **La.** Cum ed. 1 substitnimus *contumelia* pro *contumacia.*
+[^p643-2]: **La.** Cum ed. 1 substituimus *contumelia* pro *contumacia.*
 
      **En.** With ed. 1 we have substituted *contumelia* ("insult") for *contumacia* ("contumacy").
 

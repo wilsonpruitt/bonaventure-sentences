@@ -259,9 +259,9 @@ they would not, because at that time, in the time of prohibition, it was not law
 
     **En.** Book II, n. 6. Matt. 19:21 is alleged. The original text omits *nam* ("for"). For *quam corpus* ("than the body"; so A B with the original text) the editions [have] *quam carnem* ("than the flesh").
 
-[^p258-10]: **La.** Cap. 3. n. 45. (Non est Augustini, sed Fulgentii). Textus originalis nonnulla interseruit.
+[^p258-10]: **La.** Cap. 3. n. 45. (Non est Augustini, sed Fulgentii). Textus originalis nonnulla interserit.
 
-    **En.** Chapter 3, n. 45. (It is not Augustine's, but Fulgentius's.) The original text has inserted some things.
+    **En.** Chapter 3, n. 45. (It is not Augustine's, but Fulgentius's.) The original text inserts some things.
 
 [^p258-11]: **La.** Cap. 18. n. 58. Vocibus *afflictam concupiscentiam* textus originalis interseruit *ventris.*
 
@@ -423,9 +423,9 @@ they would not, because at that time, in the time of prohibition, it was not law
 
     **En.** Phil. 4:12.
 
-[^p262-5]: **La.** Libr. X. c. 31. n. 46: Non ego immunditiam obsonii timeo, sed immunditiam cupiditatis. Scio, Noe umne carnis genus, quod cibo esset usui, manducare permissum, Eliam cibo carnis refectum, Ioannem mirabili abstinentia praeditum animalibus, hoc est locustis in escam cedentibus non fuisse pollutum. Et scio, Esau lenticulae concupiscentia deceptum etc.
+[^p262-5]: **La.** Libr. X. c. 31. n. 46: Non ego immunditiam obsonii timeo, sed immunditiam cupiditatis. Scio, Noe omne carnis genus, quod cibo esset usui, manducare permissum, Eliam cibo carnis refectum, Ioannem mirabili abstinentia praeditum animalibus, hoc est locustis in escam cedentibus non fuisse pollutum. Et scio, Esau lenticulae concupiscentia deceptum etc.
 
-    **En.** Book X, c. 31, n. 46: I do not fear the uncleanness of the dish, but the uncleanness of desire. I know that Noah was permitted to eat every kind of flesh that was for use, that Elijah was refreshed with the food of flesh, that John, endowed with wonderful abstinence, was not defiled by animals, that is, by locusts going to him for food. And I know that Esau was deceived by the concupiscence of a lentil, etc. (*umne* is printed so, evidently for *omne*; read at 1.6×, kept as printed.)
+    **En.** Book X, c. 31, n. 46: I do not fear the uncleanness of the dish, but the uncleanness of desire. I know that Noah was permitted to eat every kind of flesh that was for use, that Elijah was refreshed with the food of flesh, that John, endowed with wonderful abstinence, was not defiled by animals, that is, by locusts going to him for food. And I know that Esau was deceived by the concupiscence of a lentil, etc.
 
 [^p262-6]: **La.** Num. 1. seqq.
 
@@ -439,9 +439,9 @@ they would not, because at that time, in the time of prohibition, it was not law
 
     **En.** Chapter 2, n. 14 ff.
 
-[^p262-9]: **La.** Epist. 22. n. 8. et 9, ubi tamen textus originalis multa hinc inde interseruit. De Noe vide Gen. 9, 21; de Elia III. Reg. 19, 5. seq.; de Eliseo IV. Reg. 4, 40; de Daniel cfr. Dan. 14, 32. seqq.; ibid. 9, 23: Vir desideriorum es (cfr. 10, 11. et 19.).
+[^p262-9]: **La.** Epist. 22. n. 8. et 9, ubi tamen textus originalis multa hinc inde interserit. De Noe vide Gen. 9, 21; de Elia III. Reg. 19, 5. seq.; de Eliseo IV. Reg. 4, 40; de Daniel cfr. Dan. 14, 32. seqq.; ibid. 9, 23: Vir desideriorum es (cfr. 10, 11. et 19.).
 
-    **En.** Epist. 22, nn. 8 and 9, where however the original text has inserted much here and there. On Noah see Gen. 9:21; on Elijah 3 Kings 19:5 ff.; on Elisha 4 Kings 4:40; on Daniel cf. Dan. 14:32 ff.; ibid. 9:23: Thou art a man of desires (cf. 10:11 and 19).
+    **En.** Epist. 22, nn. 8 and 9, where however the original text inserts much here and there. On Noah see Gen. 9:21; on Elijah 3 Kings 19:5 ff.; on Elisha 4 Kings 4:40; on Daniel cf. Dan. 14:32 ff.; ibid. 9:23: Thou art a man of desires (cf. 10:11 and 19).
 
 [^p263-1]: **La.** Libr. I. adversus Iovinian. n. 3. quatuor propositiones Ioviniani falsas recenset, de quibus prima et tertia sic sonat: « Dicit, virgines, viduas et maritatas, quae semel in Christo lotae sunt, si non discrepent ceteris operibus, eiusdem esse meriti... Tertium proponit, inter abstinentiam ciborum et cum gratiarum actione perceptionem eorum nullam esse distantiam ». Primam propositionem Hieronymus impugnat libr. I. n. 4-49; tertiam libr. II. n. 5-17.
 

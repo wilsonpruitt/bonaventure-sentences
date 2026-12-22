@@ -26,7 +26,7 @@ format_version: 1
 
 > Iesu, salutis hostia, salutis sacrificium,  
 > Iesu, salutis gratia, salutis beneficium,  
-> Iesu, tuta fiducia et tutum nostrum[^p674-4] refuginm!  
+> Iesu, tuta fiducia et tutum nostrum[^p674-4] refugium!  
 > Tu pro humano genere, ut captivum redimeres,  
 > Tu pro humano scelere, ut culpas nostras tolleres,  
 > Tu pro divino munere, ut nos Deo coniungeres,  
@@ -38,7 +38,7 @@ format_version: 1
 > Dum passio te premeret, angustiaque cresceret,  
 > Patrem rogasti precibus, ut tanquam ignorantibus  
 > Tuis ignoscat hostibus ac te crucifigentibus,  
-> Dicens[^p674-5]: *Pater, ignosce illis, quia ncsciunt, quid faciunt.*  
+> Dicens[^p674-5]: *Pater, ignosce illis, quia nesciunt, quid faciunt.*  
 
 *Oratio.*
 
@@ -59,7 +59,7 @@ format_version: 1
 > Dum penderes innoxius, horum in poena socius  
 > Dum te unus argueret et stulte reprehenderet,  
 > Dum insultans insurgeret et blasphemando diceret[^p674-7]:  
-> *Si tu es Dei Fitius, satva lemetipsum et nos,*  
+> *Si tu es Dei Filius, salva temetipsum et nos,*  
 > Esto tibi propitius, sicut salvasti alios,  
 > Dum alter hunc corriperet et hunc stultum ostenderet,  
 > Dum se malum concederet et te iustum assereret,  
@@ -110,13 +110,13 @@ format_version: 1
 > Dum per Matrem suscipitur pro Deo vir pauperculus,  
 > Dum Matri custos mittitur pro rege simplex famulus.  
 > Sic tuae, Iesu, gratiae me commendo humiliter  
-> Tuaeque provideutiae me committo perenniter,  
+> Tuaeque providentiae me committo perenniter,  
 > Ut, exorante Virgine pro nobis te[^p675-2] suppliciter,  
 > A peccatorum turbine simus securi iugiter.  
 
 *Quartum Verbum.*
 
-> Iesu, Patris iugeniti virtus et sapientia,  
+> Iesu, Patris ingeniti virtus et sapientia,  
 > Iesu, cuiusque conditi tenor et consistentia,  
 > Tu virtute mirabili panes multiplicaveras,  
 > Tu virtute consimili stellam infans duxeras,  
@@ -124,8 +124,8 @@ format_version: 1
 > Morbos omnes sanaveras, totum orbem formaveras,  
 > Tu virtute terribili daemonia eieceras,  
 > Tu virtute consimili hostes tuos prostraveras,  
-> Sed affixus patibulo, Patri factus obedieus,  
-> Iussu Patris, ut vinculo vinctus mauens et patiens,  
+> Sed affixus patibulo, Patri factus obediens,  
+> Iussu Patris, ut vinculo vinctus manens et patiens,  
 > Qui vult, quod hanc angustiam ut infirmus sustineas,  
 > Nec praedictam[^p675-3] potentiam, te liberans, exerceas;  
 > Quapropter tuo sensui condolens naturaliter,  
@@ -138,9 +138,9 @@ format_version: 1
 > O lamentum mirabile, salutem agens hominum!  
 > O innocens cor humile, poenas deplorans criminum!  
 > Ad te fert me compassio, pro me te pati sentio,  
-> Aute te me proiicio tecumque luctum facio,  
+> Ante te me proiicio tecumque luctum facio,  
 > Nam iste luctus utilis est mihi pro solatio,  
-> Qui mibi praemiabilis[^p675-4] sit in aeterno gaudio.  
+> Qui mihi praemiabilis[^p675-4] sit in aeterno gaudio.  
 
 *Quintum Verbum.*
 
@@ -151,7 +151,7 @@ format_version: 1
 > Dum te nudum aspiceret mundus instar spectaculi,  
 > Dum lamentum ostenderet super te vultus saeculi,  
 > Dum hostes de te luderent, et noti tui fugerent[^p675-5],  
-> Dum clavi membra tenderent, et uervi se contraherent,  
+> Dum clavi membra tenderent, et nervi se contraherent,  
 > Dum vulnera tumescerent, et humores defluerent,  
 > Dum carnes contremiscerent, et virtutes arescerent,  
 > Sitim subisti fervidam, sitim amore languidam,  
@@ -174,9 +174,9 @@ format_version: 1
 > Iesu, nostra dilectio, Iesu, salus credentium!  
 > Dum per crucis mysterium diligenter perageres  
 > Redemptoris officium, ut hominem redimeres,  
-> Sustinendo supplicinm, ut inde nos eriperes,  
+> Sustinendo supplicium, ut inde nos eriperes,  
 > Consummans sacrificium tuae carnis et sanguinis,  
-> Consummans pacis preelium salutaris certaminis,  
+> Consummans pacis proelium salutaris certaminis,  
 > Consummans transitorium cursum *huius imaginis*[^p675-8],  
 > Consummans opificium redemptionis hominis,  
 > Dum mortis horam cerneres, dum hac vita deficeres,  
@@ -194,7 +194,7 @@ format_version: 1
 > O caritas, care Iesu, qui es nostra redemptio!  
 > O sanctitas, sancte Iesu, nostra sanctificatio!  
 > Consumma nobis gratiam et consumma iustitiam,  
-> Consumma conscientiam et consuuma laetitiam.  
+> Consumma conscientiam et consumma laetitiam.  
 
 *Septimum Verbum.*
 
@@ -204,8 +204,8 @@ format_version: 1
 > Iesu, vitae felicitas, dulcor in corde iubilans,  
 > Dum in extremis ageres, ut animam deponeres,  
 > Dum hanc vitam desereres, ut ad limbum descenderes,  
-> Volens viam ostendere, per quam dehemus pergere,  
-> Volens cuuctos instruere, qui facti sunt de pulvere,  
+> Volens viam ostendere, per quam debemus pergere,  
+> Volens cunctos instruere, qui facti sunt de pulvere,  
 > Volens illum ostendere, qui potest nos defendere,  
 > In quo debent confidere qui mortem debent capere,  
 > Tuum sacratum spiritum tuo Patri sanctissimo  

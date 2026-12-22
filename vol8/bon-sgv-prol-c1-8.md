@@ -26,45 +26,45 @@ format_version: 1
 
 #### Prologus[^p646-1]
 
-1. *Aceedite ad Dominum et illuminamini, ct facies vestrae non confundentur,* Psalmus[^p646-2]. Ius hominis est ad Deum accedere; ius Dei, accedentem ad ipsum illuminare. Ad Deum spiritualiter accedit qui affectiones suas ad Deum dirigit, qui sperat Dei laudem, qui timet Dei contumeliam, qui laetatur de omnibus, quae Deo placent, qui tristatur de omnibus, quae Deo displicent, qui diligit virtutes et opera virtutum, qui odit vitia et opera vitiorum, qui erubescit iniqua et opera iniquitatum et occasiones iniquitatum. Deus, *lux vera illuminat*[^p646-3] accedentem ad cognoscendum virtutes et gradus virtutum, quae sunt certissima via ad regnum caelorum. Si aliquis calumniatur gradus, qui ponuntur, et scit meliores gradus ponere, quam hic ponuntur, non est contra me, nec propter hoc volo litem subire. Et sciendum, quod gradus in plerisque ordinantur secundum raritatem, vel secundum perfectionem, tamen diversis respectibus se excedunt[^p646-4].
+1. *Accedite ad Dominum et illuminamini, et facies vestrae non confundentur,* Psalmus[^p646-2]. Ius hominis est ad Deum accedere; ius Dei, accedentem ad ipsum illuminare. Ad Deum spiritualiter accedit qui affectiones suas ad Deum dirigit, qui sperat Dei laudem, qui timet Dei contumeliam, qui laetatur de omnibus, quae Deo placent, qui tristatur de omnibus, quae Deo displicent, qui diligit virtutes et opera virtutum, qui odit vitia et opera vitiorum, qui erubescit iniqua et opera iniquitatum et occasiones iniquitatum. Deus, *lux vera illuminat*[^p646-3] accedentem ad cognoscendum virtutes et gradus virtutum, quae sunt certissima via ad regnum caelorum. Si aliquis calumniatur gradus, qui ponuntur, et scit meliores gradus ponere, quam hic ponuntur, non est contra me, nec propter hoc volo litem subire. Et sciendum, quod gradus in plerisque ordinantur secundum raritatem, vel secundum perfectionem, tamen diversis respectibus se excedunt[^p646-4].
 
 #### Capitulum I.
 #### *Gradus caritatis*[^p646-5]
 
-Primum autem notandum est de gradibus caritatis. Nam dicit sponsa in Canticis[^p646-6]: *Ordinavit in me caritatem.* Infimus gradus caritatis est diligere amicum, a quo homo diligitur, honoratur, fovetur et in omnibus adiuvatur; qui hoc non facit contra naturam nititur: « Diligere enim amicum naturae est », ut dicit Chrysostomus[^p646-7]. Altior gradus est diligere inimicum ex corde propter Deum, quia ad imaginem Dei factus est et sanguine Christi redemptus, quia, secundum Chrysostomum, « amare non amantem gratiae est »; qui hoc non facit non est filius Dei, *qui solem suum oriri facit super bonos et malos*[^p646-8]. Altissiinus gradus est inimicos beneficiis ad amorem trahere; Matthaei quinto[^p646-9]: *Benefacite his qui oderunt vos.* In primo gradu stant ethnici et publicani[^p646-10], in secundo perfecti Christiani, in tertio perfectissimi.
+Primum autem notandum est de gradibus caritatis. Nam dicit sponsa in Canticis[^p646-6]: *Ordinavit in me caritatem.* Infimus gradus caritatis est diligere amicum, a quo homo diligitur, honoratur, fovetur et in omnibus adiuvatur; qui hoc non facit contra naturam nititur: « Diligere enim amicum naturae est », ut dicit Chrysostomus[^p646-7]. Altior gradus est diligere inimicum ex corde propter Deum, quia ad imaginem Dei factus est et sanguine Christi redemptus, quia, secundum Chrysostomum, « amare non amantem gratiae est »; qui hoc non facit non est filius Dei, *qui solem suum oriri facit super bonos et malos*[^p646-8]. Altissimus gradus est inimicos beneficiis ad amorem trahere; Matthaei quinto[^p646-9]: *Benefacite his qui oderunt vos.* In primo gradu stant ethnici et publicani[^p646-10], in secundo perfecti Christiani, in tertio perfectissimi.
 
 <!-- page 647 -->
 
-Item, altus gradus[^p647-1] est, cum quis utilitatem amici cum proprio lucro quaerit; altior, cum commodum amici cum damno suo quaerit; altissimus, cum bonum amici cum propria morte quaerit; quod Christus fecit; Apostolus[^p647-2]: *Cum dives essct* in gloria sua etc.; Ioannes: *Maiorem hac dilcctioncm nemo habet* etc.
+Item, altus gradus[^p647-1] est, cum quis utilitatem amici cum proprio lucro quaerit; altior, cum commodum amici cum damno suo quaerit; altissimus, cum bonum amici cum propria morte quaerit; quod Christus fecit; Apostolus[^p647-2]: *Cum dives esset* in gloria sua etc.; Ioannes: *Maiorem hac dilectionem nemo habet* etc.
 
-Item[^p647-3], altus gradus est, cum quis diligit auferentem sibi res; altior, cum diligit auferentem sibi corpus, vel membra corporis; altissimus, cum diligit auferentem sibi per infamiam virtutes et spiritualia dona ct ipsum Deum[^p647-4] quacumque occasione.
+Item[^p647-3], altus gradus est, cum quis diligit auferentem sibi res; altior, cum diligit auferentem sibi corpus, vel membra corporis; altissimus, cum diligit auferentem sibi per infamiam virtutes et spiritualia dona et ipsum Deum[^p647-4] quacumque occasione.
 
 #### Capitulum II.
 #### *Gradus obedientiae.*
 
-Altus gradus obedientiae est obedire Creatori, Redemptori et Remuneratori in omnibus praeceptis et prohibitionibus, quia nihil praecipit, nisi quod ducit[^p647-5] nos ad summum bonum; et nihil prohibet, nisi quod abducit nos a summo bono. Altior est, cum obedimus homini, discreto praelato, in persona Dei. Altissimus, cum obedimus indiscreto et dyscolo; Petrus[^p647-6]: *Obcdite dominis, non tantum bonis et modestis, sed ctiam dyscolis;* Matthaei vigesimo tertio: *Omnia, quaecumque dixerint vobis, facite* etc.
+Altus gradus obedientiae est obedire Creatori, Redemptori et Remuneratori in omnibus praeceptis et prohibitionibus, quia nihil praecipit, nisi quod ducit[^p647-5] nos ad summum bonum; et nihil prohibet, nisi quod abducit nos a summo bono. Altior est, cum obedimus homini, discreto praelato, in persona Dei. Altissimus, cum obedimus indiscreto et dyscolo; Petrus[^p647-6]: *Obedite dominis, non tantum bonis et modestis, sed etiam dyscolis;* Matthaei vigesimo tertio: *Omnia, quaecumque dixerint vobis, facite* etc.
 
-Iteu, altus[^p647-7] gradus est obedientiae in eo quod homini suave est et leve; altior est obedire in eo quod grave est et ad breve tempus; altissimus, obedire in eo quod grave est ad longum tempus, vel usque ad mortem. In hoc gradu stetit Christus, cum obedivit Patri suo *usque ad mortem*[^p647-8], a principio vitae turpissima sustinendo.
+Item, altus[^p647-7] gradus est obedientiae in eo quod homini suave est et leve; altior est obedire in eo quod grave est et ad breve tempus; altissimus, obedire in eo quod grave est ad longum tempus, vel usque ad mortem. In hoc gradu stetit Christus, cum obedivit Patri suo *usque ad mortem*[^p647-8], a principio vitae turpissima sustinendo.
 
-Item, aliqualis gradus est obedire Deo vel homini ob timorem poenae; altior, propter spem gratiae in praesenti et gloriae in futuro; altissimus, propter neutrum istorum, sed pure propter Deum, quia Dominus noster est, et nos servi eius; nam *caritas non quaerit quac sua sunt*[^p647-9].
+Item, aliqualis gradus est obedire Deo vel homini ob timorem poenae; altior, propter spem gratiae in praesenti et gloriae in futuro; altissimus, propter neutrum istorum, sed pure propter Deum, quia Dominus noster est, et nos servi eius; nam *caritas non quaerit quae sua sunt*[^p647-9].
 
 #### Capitulum III.
 #### *Gradus humilitatis.*
 
 Altus gradus humilitatis est se subdere maiori; altior, se sponte subiicere pari, quia abundans est; altissimus, se subiicere minori, et haec est superabundans; hunc ostendit Christus recipiens baptismum a Ioanne[^p647-10].
 
-Item, altus gradus est, cum quis se humiliat in verbis; altior, in factis; altissimus, cum vero humilis sit in corde, quia virtus est in corde, non in *verbis* nec tantum in *factis* quandoque. Nam dicit Ecclesiasticus decimo nono[^p647-11]: *Est qui nequiter humiliat sc, et interiora cius plcna sunt dolo.* Hunc gradum Christus ostendit et docuit Matthaei undecimo: *Discite a me, quia mitis sum et humilis cordc.*
+Item, altus gradus est, cum quis se humiliat in verbis; altior, in factis; altissimus, cum vero humilis sit in corde, quia virtus est in corde, non in *verbis* nec tantum in *factis* quandoque. Nam dicit Ecclesiasticus decimo nono[^p647-11]: *Est qui nequiter humiliat se, et interiora eius plena sunt dolo.* Hunc gradum Christus ostendit et docuit Matthaei undecimo: *Discite a me, quia mitis sum et humilis corde.*
 
 Item, altus gradus, humiliare se propter multitudinem delictorum[^p647-12]; altior, propter abundantiam virtutum, sicut arbor nobilis inclinatur propter abundantiam fructuum; altissimus, propter imitationem exempli humilitatis Christi[^p647-13].
 
-Item, altus gradus est humiliare se de omuibus malis commissis; altior, de omnibus bonis omissis et de bonis gratiae deturpatis; altissimus, de omnibus bonis in vanum perceptis[^p647-14].
+Item, altus gradus est humiliare se de omnibus malis commissis; altior, de omnibus bonis omissis et de bonis gratiae deturpatis; altissimus, de omnibus bonis in vanum perceptis[^p647-14].
 
 #### Capitulum IV.
 #### *Gradus castitatis.*
 
 Altus gradus castitatis est castitas coniugalis; altior, vidualis; altissimus, virginalis. Hoc patet per fructus his statibus debitos, scilicet trigesimum, sexagesimum, centesimum[^p647-15]. In ultimo gradu fuit Christus et Virgo Mater eius. Damascenus etiam dicit: « A nuptiis abstinentia est Angelorum imitatio ».
 
-Item, altus gradus est detestari gestus et actus impudicos; altior, detestari verba impndica; altissimus, detestari voluntatem et concupiscentiam impudicam, sicut Sara dixit Tobiac tertio[^p647-16]: *Nunquam concupivi virum et mundam servavi animam meam;* superaltissimus est detestari cogitationes impudicas; unde Iob: *Pepigi foedus cum oculis meis, ut non cogitarem de virgine.*
+Item, altus gradus est detestari gestus et actus impudicos; altior, detestari verba impudica; altissimus, detestari voluntatem et concupiscentiam impudicam, sicut Sara dixit Tobiae tertio[^p647-16]: *Nunquam concupivi virum et mundam servavi animam meam;* superaltissimus est detestari cogitationes impudicas; unde Iob: *Pepigi foedus cum oculis meis, ut non cogitarem de virgine.*
 
 Item, periclitatur castitas ex auditu lubrico; amplius ex visu, ut patet in David[^p647-17] et duobus senibus Danielis decimo tertio; maxime ex attactu.
 
@@ -74,7 +74,7 @@ Item, multum adiuvatur castitas, cum quis vitat loca suspecta; magis, cum vitat 
 
 Hieronymum[^p648-1] sunt dulces litterae, dulces salutationes, blanda verba, crebra munuscula et cibi praegustati; haec omnia sanctus amor nescit.
 
-Item, altus gradus est esse castum per mnnditiam carnis, quia, secundum Apostolum[^p648-2], *qui fornicatur in corpus suum peccat;* altior, propter puritatem mentis; altissimus, per imitationem exempli castitatis Christi.
+Item, altus gradus est esse castum per munditiam carnis, quia, secundum Apostolum[^p648-2], *qui fornicatur in corpus suum peccat;* altior, propter puritatem mentis; altissimus, per imitationem exempli castitatis Christi.
 
 #### Capitulum V.
 #### *Gradus patientiae.*
@@ -83,7 +83,7 @@ Altus gradus patientiae est patienter sustinere amissionem rerum, ut Iob[^p648-3
 
 Item, altus gradus, cum quis patienter sustinet afflictionem, quam propter peccata meruit; unde Petrus in Canonica[^p648-4]: *Si peccantes et colaphizati suffertis* etc.; altior, tolerare afflictionem innocenter pro iustitia; unde Apostolus: *Si quid patimini propter iustitiam, beati;* altissimus est ferventer appetere afflictionem. In hoc gradu fuit Christus, unde: *Improperium exspectavit cor meum et miseriam.*
 
-Item, altus gradus patientiae, non vindicare iuiuriam facto; altior, non vindicare verbo; altissimus est non habere vindictam in desiderio[^p648-5].
+Item, altus gradus patientiae, non vindicare iniuriam facto; altior, non vindicare verbo; altissimus est non habere vindictam in desiderio[^p648-5].
 
 Item, altus, cum quis non vindicat iniuriam suam, quando vindicare potest, licet non sine damno; altior, cum non vindicat, quando vindicare potest sine damno; altissimus, cum Deo gratias agit pro afflictione, ut Tobias, qui dixit[^p648-6]: *Gratias ago tibi, Domine, quia castigasti me.*
 
@@ -96,7 +96,7 @@ Item, altus gradus est de iniuria nunquam querimoniam facere; altior, nulli iniu
 
 Misericordiae altus gradus est misereri proximi, iuxta illud[^p648-9]: *Estote misericordes;* et Iob: *Si negavi quod volebant pauperes;* et iterum: *Oculus fui caeco et pes claudo;* altior, misereri sui, secundum illud: *Miserere animae tuae, placens Deo;* altissimus, misereri Dei per compassionem passionis suae; Iob: *Miseremini mei, miseremini mei, saltem vos* etc.
 
-Item, altus est misereri consanguiueis afflictis; altior, misereri alienis afflictis; altissimns, misereri inimicis afflictis, quod Christus fecit, dicens[^p648-10]: *Misereor super turbam,* et iterum: *Pater, ignosce illis* etc.
+Item, altus est misereri consanguineis afflictis; altior, misereri alienis afflictis; altissimus, misereri inimicis afflictis, quod Christus fecit, dicens[^p648-10]: *Misereor super turbam,* et iterum: *Pater, ignosce illis* etc.
 
 Item, altus, misereri vivis in afflictione corporis; altior, misereri eis in afflictione spiritus; altissimus, misereri mortuis in purgatorio.
 
@@ -109,7 +109,7 @@ In alto gradu est, quem inducit ad miserandum natura[^p648-13]; in altiori, quem
 #### Capitulum VII.
 #### *Gradus veritatis.*
 
-Veritatis altus gradus est libenter cogitare veritatem et de veritate; altior, loqui eam et de ea; altissimns, libenter vivere secundum eam et alios ad hoc inducere.
+Veritatis altus gradus est libenter cogitare veritatem et de veritate; altior, loqui eam et de ea; altissimus, libenter vivere secundum eam et alios ad hoc inducere.
 
 Item, altus gradus, cognoscere veritatem; altior, amare eam; altissimus, se et alios iudicare secundum eam.
 
@@ -124,7 +124,7 @@ Altus gradus paupertatis est relinquere res temporales; altior, relinquere amico
 
 <!-- page 649 -->
 
-Item, altus est pro transitoriis non sollicitari; altior, ea non appetere; altissimus, oblata respuere. In secundo gradu fuit Apostolus, qui nullius *aurum ct argentum aut vestcm concupivit*[^p649-1]. In tertio fuit Daniel, qui dixit regi Baltassar: *Munera tua sint tibi* etc.
+Item, altus est pro transitoriis non sollicitari; altior, ea non appetere; altissimus, oblata respuere. In secundo gradu fuit Apostolus, qui nullius *aurum ct argentum aut vestem concupivit*[^p649-1]. In tertio fuit Daniel, qui dixit regi Baltassar: *Munera tua sint tibi* etc.
 
 Item, altus, nolle habere certum hospitium, sicut Christus *non habebat, ubi caput suum reclinaret*[^p649-2]; altior, nolle habere certum locum nec vestimentum nec victum tempore sanitatis; altissimus, nolle habere certum victum et vestitum tempore infirmitatis vel mortis. In ultimo gradu fuit Christus in hora mortis.
 
@@ -248,7 +248,7 @@ Likewise, he is in a high degree who has nothing of his own in particular; in a 
 
 ## Apparatus
 
-[^p646-1]: **La.** Haec *Summa* in non paucis codicibus, sed sequioris aetatis, attribuitur S. Bonaventurae; nihilominus eam inter dubia opera reiiciendam censemus ob rationes supra in Prolegomenis c. III. art. 1. § 3. allegatas. Porro, non est dubium, sed certissimum, editiones hucusque publicatas textum praebere insertionibus magnis ct parvis continuo et foede corruptum, ita ut Oudinus et editores Veneti hanc Summam irriserint tanquam librum prorsus insulsum. Fide codicum expunximus ea quae istos viros speciali modo offenderunt et haec ad calcem posuimus. Sed omnes insertiones, praesertim verborum et phrasium ad calcem ponere, id lectoribus et nobis nimis fuisset taediosum et prorsus inutile. In maiori enim parte opusculi vix aliqua linea editionis Vaticanae est, in qua nou fuerint tollenda saltem plura verba. Solummodo in principio operis speciminis gratia ista ad calcem notavimus. Praeter unum cod. A, qui fere convenit cum editis, alii quatuor B C D E constanter conveniunt in omittendis dictis insertionibus.
+[^p646-1]: **La.** Haec *Summa* in non paucis codicibus, sed sequioris aetatis, attribuitur S. Bonaventurae; nihilominus eam inter dubia opera reiiciendam censemus ob rationes supra in Prolegomenis c. III. art. 1. § 3. allegatas. Porro, non est dubium, sed certissimum, editiones hucusque publicatas textum praebere insertionibus magnis et parvis continuo et foede corruptum, ita ut Oudinus et editores Veneti hanc Summam irriserint tanquam librum prorsus insulsum. Fide codicum expunximus ea quae istos viros speciali modo offenderunt et haec ad calcem posuimus. Sed omnes insertiones, praesertim verborum et phrasium ad calcem ponere, id lectoribus et nobis nimis fuisset taediosum et prorsus inutile. In maiori enim parte opusculi vix aliqua linea editionis Vaticanae est, in qua non fuerint tollenda saltem plura verba. Solummodo in principio operis speciminis gratia ista ad calcem notavimus. Praeter unum cod. A, qui fere convenit cum editis, alii quatuor B C D E constanter conveniunt in omittendis dictis insertionibus.
 
      **En.** In not a few codices, though of a later age, this *Summa* is attributed to St Bonaventure; nonetheless we judge that it must be set aside among the doubtful works, for the reasons alleged above in the Prolegomena, c. III, art. 1, § 3. Furthermore, it is not doubtful but most certain that the editions published up to now present a text corrupted continually and foully by insertions great and small, so that Oudin and the Venetian editors have ridiculed this *Summa* as a thoroughly insipid book. On the authority of the codices we have expunged what particularly offended those men, and have placed it at the foot. But to put all the insertions, especially those of words and phrases, at the foot would have been too tedious for readers and for us, and wholly useless. For in the greater part of the little work there is scarcely a line of the Vatican edition in which at least several words did not have to be removed. Only at the beginning of the work have we noted these things at the foot, by way of specimen. Except for one codex, A, which agrees almost entirely with the printed editions, the other four, B C D E, agree constantly in omitting the said insertions.
 
@@ -284,7 +284,7 @@ Likewise, he is in a high degree who has nothing of his own in particular; in a 
 
      **En.** Verse 44. — The editions, with A, B C D E dissenting, add: Whence, on that text of Matthew, chapter 5 [v. 45]: *That you may be the children of your Father,* the Gloss [namely the *ordinaria* on v. 48] says: "It is the summit of perfection to love enemies and to pray earnestly for them, as Christ did"; and another Gloss, on that text of Luke, chapter 6 [v. 27]: *Do good* etc., says: "Extend the works of charity not only to friends, but even to enemies, that they may begin to be friends" [Gloss *ordinaria* on Luke 6:31].
 
-[^p646-10]: **La.** Cfr. Matth. 5, 46. — Edd. cum A addunt: *qui diligunt eos qui se diligunt.* Duo seqq. membra edd. cum A sic proponunt: In secundo stant perfecti Christiani, qui *matedicentibus* benedicunt [cfr. Luc. 6, 28.]; in tertio stant perfectissimi Religiosi, immo Christus, qui Iudam ad amorem suum traxit benignissime osculando, pedes lavando, sua carne cibando et in cruce pro persecutoribus orando.
+[^p646-10]: **La.** Cfr. Matth. 5, 46. — Edd. cum A addunt: *qui diligunt eos qui se diligunt.* Duo seqq. membra edd. cum A sic proponunt: In secundo stant perfecti Christiani, qui *maledicentibus* benedicunt [cfr. Luc. 6, 28.]; in tertio stant perfectissimi Religiosi, immo Christus, qui Iudam ad amorem suum traxit benignissime osculando, pedes lavando, sua carne cibando et in cruce pro persecutoribus orando.
 
      **En.** Cf. Matt. 5:46. — The editions, with A, add: *who love those who love them.* The two following members the editions, with A, set down thus: In the second stand perfect Christians, who bless *those who curse them* [cf. Luke 6:28]; in the third stand the most perfect Religious, indeed Christ, who drew Judas to his love by kissing him most kindly, by washing his feet, by feeding him with his own flesh, and by praying on the cross for his persecutors.
 
@@ -292,7 +292,7 @@ Likewise, he is in a high degree who has nothing of his own in particular; in a 
 
      **En.** Cod. B has *Likewise, in another way, the first degree.* Below, for *cum damno suo* ("with loss to himself") the editions, with A B, have *cum damno rerum suarum* ("with loss of his goods").
 
-[^p647-2]: **La.** Epist. II. Cor. 8, 9. — Sequitur Ioan. 15, 13. — Cod. B hos lucos omittit, edd. cum A eosdem invertunt, et illi ex II. Cor. 8, 9. sumto addunt: cum per suam contumeliam nobis obtinuit aeternam gloriam, cum per sua vulnera nobis exhibuit medicinam, cum per suam mortem turpissimam nobis comparavit vitam aeternam.
+[^p647-2]: **La.** Epist. II. Cor. 8, 9. — Sequitur Ioan. 15, 13. — Cod. B hos locos omittit, edd. cum A eosdem invertunt, et illi ex II. Cor. 8, 9. sumto addunt: cum per suam contumeliam nobis obtinuit aeternam gloriam, cum per sua vulnera nobis exhibuit medicinam, cum per suam mortem turpissimam nobis comparavit vitam aeternam.
 
      **En.** 2 Cor. 8:9. — John 15:13 follows. — Cod. B omits these passages; the editions, with A, invert them, and add to the text taken from 2 Cor. 8:9: when by his own contumely he obtained eternal glory for us, when by his wounds he provided medicine for us, when by his most shameful death he procured eternal life for us.
 

@@ -394,7 +394,7 @@ My God, good Jesus, grant to me, although in every way undeserving and unworthy,
 
      **En.** The Vatican edition has *dulcedinis* (*of sweetness*, for *dulcoris*).
 
-[^p78-7]: **La.** Anselm., loc. cit.; allegatur Ioan. 9, 32. Pro *maledictos illos canes* Z *maledicos* (E F *moleficos*) *illos canes;* pro *vel leviter diceret* Vat. *vel leniter diceret;* post *inimicos suos* F W Z et 1 addunt *ex abundantia pietatis.*
+[^p78-7]: **La.** Anselm., loc. cit.; allegatur Ioan. 9, 32. Pro *maledictos illos canes* Z *maledicos* (E F *maleficos*) *illos canes;* pro *vel leviter diceret* Vat. *vel leniter diceret;* post *inimicos suos* F W Z et 1 addunt *ex abundantia pietatis.*
 
      **En.** Anselm, at the place cited; Ioan. 9:32 is adduced. For *maledictos illos canes* (*those accursed dogs*) Z has *maledicos* (*those slanderous dogs*; E F *maleficos*, *those evil-doing dogs*); for *vel leviter diceret* (*to speak even lightly*) the Vatican edition has *vel leniter diceret* (*to speak even gently*); after *inimicos suos* (*his enemies*) F W Z and 1 add *ex abundantia pietatis* (*out of the abundance of piety*).
 

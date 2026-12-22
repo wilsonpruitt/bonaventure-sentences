@@ -25,7 +25,7 @@ format_version: 1
 #### Capitulum IX.
 #### *Gradus prudentiae.*
 
-Altus gradus prudentiae est cognoscere Deum per creaturas, ad Romanos primo[^p649-4]: *Invisibitia Dei per ca quae facta sunt, a creatura mundi intellecta conspiciuntur;* altior, per Scripturas; altissimus, per se ipsum.
+Altus gradus prudentiae est cognoscere Deum per creaturas, ad Romanos primo[^p649-4]: *Invisibilia Dei per ea quae facta sunt, a creatura mundi intellecta conspiciuntur;* altior, per Scripturas; altissimus, per se ipsum.
 
 Item, altus est ordinare mores exteriores; altior, ordinare affectiones interiores a malo; altissimus, ordinare vires animae secundum beneplacitum Dei[^p649-5].
 
@@ -33,14 +33,14 @@ Item, altus est ordinare vitam interius et exterius secundum exempla Sanctorum; 
 
 Item, in alto gradu est qui considerat amaritudinem animae, cum separatur a corpore; in altiori, qui considerat amaritudinem animae, cum separatur a familiaritate Dei ad tempus breve, scilicet in purgatorio; in altissimo, qui considerat amaritudinem animae, cum aeternaliter separatur a Deo.
 
-Item, in alto est qui considerat incunditatem animae, cum in contritione se sentit percipere peccatorum remissionem; in altiori, qui considerat iucunditatem animae, cum unitur Deo ad tempus breve; in altissimo, qui considerat iucunditatem animae, cum unitur Deo aeternaliter.
+Item, in alto est qui considerat iucunditatem animae, cum in contritione se sentit percipere peccatorum remissionem; in altiori, qui considerat iucunditatem animae, cum unitur Deo ad tempus breve; in altissimo, qui considerat iucunditatem animae, cum unitur Deo aeternaliter.
 
 Item, in alto est qui considerat, quomodo se Deus dat in bonis temporalibus; in altiori, quomodo se Deus dat in bonis spiritualibus; in altissimo, quomodo se Deus dat totum in gloria, tam in divina quam in humana natura.
 
 #### Capitulum X.
 #### *Gradus fortitudinis.*
 
-Altus gradus fortitudinis est vincere mundum et eius delicias contemnendo, ut Apostolus dicit[^p649-6]: *Omnia arbitratus sum ut stercora* etc.; altior, vincere carnem a noxiis restringendo; Apostolus: *Castigo corpus mcum* etc.; altissimus, vincere se ipsum simpliciter et sponte se tradere in mortem propter Christum.
+Altus gradus fortitudinis est vincere mundum et eius delicias contemnendo, ut Apostolus dicit[^p649-6]: *Omnia arbitratus sum ut stercora* etc.; altior, vincere carnem a noxiis restringendo; Apostolus: *Castigo corpus meum* etc.; altissimus, vincere se ipsum simpliciter et sponte se tradere in mortem propter Christum.
 
 Item, altus est resistere peccatis corporalibus, scilicet gulae etc.; altior, resistere peccatis spiritualibus, ut hypocrisi, complacentiae propriae, displicentiae alienae, personarum acceptioni; altissimus, vitare occasiones tam corporalium quam spiritualium peccatorum, ut munuscula, familiaritates etc.[^p649-7].
 
@@ -51,7 +51,7 @@ Item, altus est fortiter laborare in hoc mundo pro sancta vita, quae consistit i
 #### Capitulum XI.
 #### *Gradus iustitiae.*
 
-Altus gradus iustitiae est reddere proximo quod suum est, scilicet[^p649-8] *gaudere cum gaudentibus* etc.; altior, reddere sibimet ius suum, scilicet dolorem de commissis, iuxta illud: *Dole quasi parturiens,* et cautelam contra committenda, iuxta illud Apostoli: *Ab omni specie mata abstinete vos;* altissimus, reddere Deo quod suum est, scilicet timorem, quia Dominus; honorem, quia Pater; Malachias: *Si ego Pater sum, ubi est honor meus? Si ego Dominus, ubi timor meus?* amorem, quia Sponsus.
+Altus gradus iustitiae est reddere proximo quod suum est, scilicet[^p649-8] *gaudere cum gaudentibus* etc.; altior, reddere sibimet ius suum, scilicet dolorem de commissis, iuxta illud: *Dole quasi parturiens,* et cautelam contra committenda, iuxta illud Apostoli: *Ab omni specie mala abstinete vos;* altissimus, reddere Deo quod suum est, scilicet timorem, quia Dominus; honorem, quia Pater; Malachias: *Si ego Pater sum, ubi est honor meus? Si ego Dominus, ubi timor meus?* amorem, quia Sponsus.
 
 Item, altus, reddere unicuique bonum pro bono; altior, reddere bonum pro malo; altissimus, reddere optimum pro pessimo. Hoc Christus fecit, dans corpus suum Iudae traditori.
 
@@ -60,9 +60,9 @@ Item, altus, iustificare omnes operationes, ut Deo placeant; altior, iustificare
 Item, altus, exhibere naturalem iustitiam omnibus vivis, scilicet *quod tibi non vis fieri*[^p649-9] etc.; altior, exhibere iustitiam omnibus mortuis consanguineis per suffragia orationum et eleemosynarum; altissimus, eadem exhibere extraneis defunctis.
 
 #### Capitulum XII.
-#### *Gradus temperantiac.*
+#### *Gradus temperantiae.*
 
-Altus gradus temperantiae est moderare se in omnibus exterioribus, scilicet in victu, habitu, somno, incessu, verbis, factis et moribus, ut *omnia ordinatc fiant* secundum Deum[^p649-10]; altior est temperare se in motibus et affectionibus interioribus, ne nimis circa transitoria occupentur; altissimus, temperare cogitationes, ne extra Deum evagentur.
+Altus gradus temperantiae est moderare se in omnibus exterioribus, scilicet in victu, habitu, somno, incessu, verbis, factis et moribus, ut *omnia ordinate fiant* secundum Deum[^p649-10]; altior est temperare se in motibus et affectionibus interioribus, ne nimis circa transitoria occupentur; altissimus, temperare cogitationes, ne extra Deum evagentur.
 
 Item, altus est restringere se ab illicitis exterioribus; altior, refrenare se a licitis[^p649-11] exterioribus et interioribus
 
@@ -83,27 +83,27 @@ Item, altus est inferioribus parcere, si in aliquo excesserint, eosque benigne c
 
 Item, altus est nullum turbare factis; altior, nullum turbare verbis in facie vel post tergum; altissimus, nulli dare occasionem turbationis signo vel nutu. In omnibus his fuit Christus, qui dicit[^p650-4]: *Non veni facere voluntatem meam, sed eius qui misit me.*
 
-Item, altus est proximorum mala non publicare; altior, bona eorum non diminuere nec denigrare, sed extollere; altissimus, defectibus proximorum compati et profectibus eorum ex corde gratnlari.
+Item, altus est proximorum mala non publicare; altior, bona eorum non diminuere nec denigrare, sed extollere; altissimus, defectibus proximorum compati et profectibus eorum ex corde gratulari.
 
 #### Capitulum XIV.
 #### *Gradus constantiae.*
 
-Altus gradus constantiae est, cum homo tantum unitur Deo, quod non potest induci ad aliquod malum, quod Deo displiceat, nec abduci ab aliquo bono, quod Deo placeat, pro amissione rerum temporalium, sicut Iob[^p650-5], Tobias et Mathathias; altior, cum non potest cogi per mutilationem membrorum, sicut septem fratres, secundi Machabaeorum septimo; altissimus, cum non potest cogi per ablationem vitae temporalis, ut Paulus, qui dixit: *Non solum alligari, sed et mori paratus sum propter nomen Domini Icsu Christi.*
+Altus gradus constantiae est, cum homo tantum unitur Deo, quod non potest induci ad aliquod malum, quod Deo displiceat, nec abduci ab aliquo bono, quod Deo placeat, pro amissione rerum temporalium, sicut Iob[^p650-5], Tobias et Mathathias; altior, cum non potest cogi per mutilationem membrorum, sicut septem fratres, secundi Machabaeorum septimo; altissimus, cum non potest cogi per ablationem vitae temporalis, ut Paulus, qui dixit: *Non solum alligari, sed et mori paratus sum propter nomen Domini Iesu Christi.*
 
-Item, in altum ascendit qui non recedit a Deo in prosperitate, sicut David; in altiorem, qui non recedit a Deo in adversitate illata ab inimicis, ut Stephanus[^p650-6]; in altissimum, qui non recedit a Deo in adversitate illata ab amicis, ut Iob, qui dixit amicis: *Iustificationem, quam coepi tencre, non descram.*
+Item, in altum ascendit qui non recedit a Deo in prosperitate, sicut David; in altiorem, qui non recedit a Deo in adversitate illata ab inimicis, ut Stephanus[^p650-6]; in altissimum, qui non recedit a Deo in adversitate illata ab amicis, ut Iob, qui dixit amicis: *Iustificationem, quam coepi tenere, non deseram.*
 
-Item, in alto est qui non consentit tentatiouibus carnalibus, sed tamen[^p650-7] suffert; in altiori, qui non consentit tentationibus spiritualibus, sed tamen suffert; in altissimo, qui non consentit, sed et exstirpat a se occasiones tentationum carnalium et spiritualium peccatorum.
+Item, in alto est qui non consentit tentationibus carnalibus, sed tamen[^p650-7] suffert; in altiori, qui non consentit tentationibus spiritualibus, sed tamen suffert; in altissimo, qui non consentit, sed et exstirpat a se occasiones tentationum carnalium et spiritualium peccatorum.
 
 Item, in altum ascendit qui non movetur a bona et sancta conversatione derisione vel vituperio, ut David, cum Michol derideret eum[^p650-8]; in altiorem, qui non movetur adulatione vel laude quorumcumque malorum; in altissimum, qui non movetur laude bonorum.
 
 #### Capitulum XV.
 #### *Gradus largitatis.*
 
-Altus gradus largitatis est hilariter dare temporalia, ut fecit Abraham[^p650-9]; altior, dare spiritualia, ut Apostolus, qui *sapientibus et insipientibus debitorem se fecit;* altissimus, qui dat corpus suum, ut Christus dedit dicendo: *Hoc est corpus mcum.*
+Altus gradus largitatis est hilariter dare temporalia, ut fecit Abraham[^p650-9]; altior, dare spiritualia, ut Apostolus, qui *sapientibus et insipientibus debitorem se fecit;* altissimus, qui dat corpus suum, ut Christus dedit dicendo: *Hoc est corpus meum.*
 
 Item, in altum ascendit qui dat quidquid ab eo petitur, iuxta illud[^p650-10]: *Qui petit a te, da ei;* in altiorem, qui plus dat, quam ab eo petatur, ut Naaman Syrus Giezi, servo Elisei; in altissimum, qui arguit non petentes, inducens, ut petant, ut Christus; Ioannis decimo sexto: *Usque modo non petistis quidquam; petite et accipietis.*
 
-Item, in alto stat qui dat aliquid, habens spem recompensationis; Isaias[^p650-11]: *Omnes diligunt munera, sequuntur remunerationes;* in altiori, qui dat sine spe recompensationis, ut Apostolus dans spiritualia, dicens: *Non quaero vestra, sed vos;* in altissimo, qui gratias refert accipientibus dona sua; Chrysostomus[^p650-12] de Christo: « Pro omnibus, quae tribnisti nobis, Christe, uibil a nobis petis quam salvari, hoc ipsum tribuens et accipientibus gratias agens ».
+Item, in alto stat qui dat aliquid, habens spem recompensationis; Isaias[^p650-11]: *Omnes diligunt munera, sequuntur remunerationes;* in altiori, qui dat sine spe recompensationis, ut Apostolus dans spiritualia, dicens: *Non quaero vestra, sed vos;* in altissimo, qui gratias refert accipientibus dona sua; Chrysostomus[^p650-12] de Christo: « Pro omnibus, quae tribuisti nobis, Christe, nihil a nobis petis quam salvari, hoc ipsum tribuens et accipientibus gratias agens ».
 
 Item, in alto stat qui dat bona consanguineis indigentibus; in altiori, qui dat indigentibus extraneis; in altissimo, qui dat ingratis indigentibus, ut Deus, *qui solem suum oriri facit super bonos et malos*[^p650-13].
 
@@ -116,7 +116,7 @@ Altus gradus compassionis est medullitus condolere amico afflicto; altior, condo
 
 Item, in alto est qui condolet sanis in afflictione eorum; in altiori, qui condolet infirmis; in altissimo, qui condolet purgandis in purgatorio.
 
-Item, in alto stat qui afflictis condolet in corde, sicut dicit Apostolus[^p651-1]: *Quis scandalizatur,* scilicet « aliqua molestia tribulationis », *et ego non uror?* scilicet « igne compassionis »; in altiori, qui ore conqueritur incommodum afflictorum, ut David de morte Saul et Ionathae[^p651-2]; in altissimo, qui plorat super afflictos, ut David lugebat Absalom, inimicum suum, et Iob, qui dixit: *Flebam quondam super co qui afflictus crat, ct anima mea compaticbatur pauperi;* et Christus flevit super civitatem Ierusalem.
+Item, in alto stat qui afflictis condolet in corde, sicut dicit Apostolus[^p651-1]: *Quis scandalizatur,* scilicet « aliqua molestia tribulationis », *et ego non uror?* scilicet « igne compassionis »; in altiori, qui ore conqueritur incommodum afflictorum, ut David de morte Saul et Ionathae[^p651-2]; in altissimo, qui plorat super afflictos, ut David lugebat Absalom, inimicum suum, et Iob, qui dixit: *Flebam quondam super eo qui afflictus erat, et anima mea compatiebatur pauperi;* et Christus flevit super civitatem Ierusalem.
 
 Item, altus est qui compatitur afflictis corporaliter; altior, qui compatitur afflictis spiritualiter; altissimus, condolere omnibus in defectibus spiritualibus.
 
@@ -125,31 +125,31 @@ Item, altus, condolere afflictis ad breve tempus; altior, ad longum tempus; alti
 #### Capitulum XVII.
 #### *Gradus congratulationis.*
 
-Altus gradus congratulationis est congratulari omnibus hominibus, quod *ad imaginem et similitudinem Dei* facti sunt[^p651-3], et congratulari eis in omnibus bouis, quae a Deo perceperunt; altior, congratulari Angelis, quod *signaculum Dei* sunt; altissimus, congratulari Deo de aeterna et immensa beatitudine, quam habet a se ipso per naturam.
+Altus gradus congratulationis est congratulari omnibus hominibus, quod *ad imaginem et similitudinem Dei* facti sunt[^p651-3], et congratulari eis in omnibus bonis, quae a Deo perceperunt; altior, congratulari Angelis, quod *signaculum Dei* sunt; altissimus, congratulari Deo de aeterna et immensa beatitudine, quam habet a se ipso per naturam.
 
 Item, altus, congratulari in omni beneplacito suo, quod perficitur in caelo et in terra ab hominibus; altior, congratulari Deo de beneplacito suo, quod perficitur ab Angelis in caelo; altissimus, congratulari singulis personis Divinitatis in beneplacito, quod perficitur unicuique personae a duabus[^p651-4] personis.
 
-Item, altus est cougratulari omnibus hominibus in omnibus bonis iustis fortunae; altior, congratulari in donis naturalibus, scilicet et corporis et animae; altissimus, congratulari eis in omnibus donis spiritualibus et virtutibus.
+Item, altus est congratulari omnibus hominibus in omnibus bonis iustis fortunae; altior, congratulari in donis naturalibus, scilicet et corporis et animae; altissimus, congratulari eis in omnibus donis spiritualibus et virtutibus.
 
-Item, altus, cougratulari consanguineis in omui profectu; altior, congratulari extraneis; altissimus, congratulari inimicis.
+Item, altus, congratulari consanguineis in omni profectu; altior, congratulari extraneis; altissimus, congratulari inimicis.
 
 Item, altus, cum ad congrutulandum instigat natura; altior, cum Scriptura; altissimus, cum hoc facit inspiratio divina.
 
 #### Capitulum XVIII.
-#### *Grudus abstinentiae.*
+#### *Gradus abstinentiae.*
 
 Altus gradus abstinentiae est vitare superflua oblectamenta corporis in victu et in vestitu; altior, vitare oblectamenta carnis, quae subito veniunt et subito transeunt, ut luxuriari vel audire detractiones et similia; altissimus, vitare delectabilia spiritus, quae cito veniunt et diu permanent, sicut amicitia temporalis et gaudium mundanum.
 
-Item, altus est libenter vitare illicita oblectamenta, quae homo difficulter habere potest; altior, vitare delectabilia, quae faciliter habere potest; altissimus, vitare licita delectabilia, quae habet et quibus meritorie uti potest; unde pocta[^p651-5]:
+Item, altus est libenter vitare illicita oblectamenta, quae homo difficulter habere potest; altior, vitare delectabilia, quae faciliter habere potest; altissimus, vitare licita delectabilia, quae habet et quibus meritorie uti potest; unde poeta[^p651-5]:
 
 Virtus est licitis abstinuisse bonis.
 
-Item, altns est fugere consolationem transitoriam in omnibus visibilibus propter Deum; altior, fugere consolationem Angelorum propter Deum, ut Magdalena, quae non curavit videre Angelos propter Christum, quem amiserat[^p651-6]; altissimus, vitare ad tempus consolationem, quae potest haberi in ipso Creatore, propter salutem proximorum sicut Apostolus, qui dixit: *Optabam esse anathema a Christo pro fratribus meis.*
+Item, altus est fugere consolationem transitoriam in omnibus visibilibus propter Deum; altior, fugere consolationem Angelorum propter Deum, ut Magdalena, quae non curavit videre Angelos propter Christum, quem amiserat[^p651-6]; altissimus, vitare ad tempus consolationem, quae potest haberi in ipso Creatore, propter salutem proximorum sicut Apostolus, qui dixit: *Optabam esse anathema a Christo pro fratribus meis.*
 
 #### Capitulum XIX.
 #### *Gradus concordiae.*
 
-Altus gradus concordiae est concordare cum sanctis hominibus in sancta conversatione; altior, concordare cnm Angelis in vita pura et laude Dei; altissimus, concordare cum Deo in perfecta voluntate.
+Altus gradus concordiae est concordare cum sanctis hominibus in sancta conversatione; altior, concordare cum Angelis in vita pura et laude Dei; altissimus, concordare cum Deo in perfecta voluntate.
 
 Item, altus est concordare cum subditis, defectibus eorum compatiendo; altior, concordare cum paribus, profectibus eorum congaudendo; altissimus, concordare cum praelatis, voluntati eorum in omnibus obtemperando.
 

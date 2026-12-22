@@ -126,7 +126,7 @@ O cor durum[^p74-9], vesanum et impium et tanquam vera privatum vita plangendum,
 Surge nunc, Salvatoris ancilla, ut tanquam una de filiabus Ierusalem intuearis *regem Salomonem*[^p74-11] in honore, quem sibi mater Synagoga in Ecclesiae nascentis mysterium reverenter exhibuit, ut insidentem aselli tergo caeli terraeque Dominum, velut cum *ramis olivarum atque palmarum,* pietatis operibus virtutumque triumphis iugiter comiteris.
 <!-- page 75 -->
 
-*Iesus, panis sacrutus.*
+*Iesus, panis sacratus.*
 
 16. Inter omnia memorialia Christi praecipua recordatione constat esse dignissimum finale illud convivium sacratissimae coenae[^p75-1], in quo non solum agnus paschalis ad edendum proponitur, verum etiam Agnus immaculatus, *qui tollit peccata mundi,* sub specie panis *omne habentis delectamentum et omnis saporis suavitatem* praebetur in cibum. In quo quidem convivio mira Christi refulsit *bonitatis dulcedo,* quando cum pauperculis illis discipulis et Iuda proditore eadem mensa et scutella coenavit. Mirum claruit *humilitatis exemplum,* dum pedes piscatorum et etiam proditoris sui Rex gloriae, praecinctus linteo, studiosissime lavit. Mira patuit *munificentiae largitas,* dum sacerdotibus illis primis, et per consequens toti Ecclesiae et orbi terrarum corpus suum sacratissimum et sanguinem verum in[^p75-2] cibum dedit et potum, ut quod erat futurum in proximo sacrificium Deo placens et redemptionis nostrae impretiabile pretium esset viaticum et sustentamentum. Mirus tandem emicuit *dilectionis excessus,* quando *in finem diligens suos*[^p75-3], tam dulci eos exhortatione confortavit in bono, Petrum specialiter praemonens ad fidei robur et Ioanni offerens pectus ad recubitum iucundum et sacrum.
 

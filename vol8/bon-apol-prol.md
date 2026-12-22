@@ -212,9 +212,9 @@ HERE END THE CHAPTERS. HERE BEGINS THE TREATISE.
 
     **En.** Prov. 27:6. Ps. 140:5: The just man shall correct me in mercy, and shall reprove me; but let not the oil of the sinner fatten my head.
 
-[^p234-5]: **La.** Secunda manus in A adiunxit *hoc vocabulo utitur Girardus* (Gherardus de Abbatisvilla, magister Parisiensis).
+[^p234-5]: **La.** Secunda manus in A adiungit *hoc vocabulo utitur Girardus* (Gherardus de Abbatisvilla, magister Parisiensis).
 
-    **En.** A second hand in A added *Girardus uses this word* (Gherardus of Abbeville, Parisian master).
+    **En.** A second hand in A adds *Girardus uses this word* (Gherardus of Abbeville, Parisian master).
 
 [^p234-6]: **La.** Plures codd., ut D F, secuti, summam capitulorum hic inseruimus, quae alias ante Prologum exhibebatur. Notamus tamen, quod non in omnibus verba et ordinem praedictorum codd. exhibemus, quia ipsa materiam plurium capitulorum minus complete exprimunt. Cfr. tom. V. pag. 209, nota 1, ubi simile de capitulis *Breviloquii* occurrit.
 

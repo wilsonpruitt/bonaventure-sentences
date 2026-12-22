@@ -30,20 +30,20 @@ format_version: 1
 > Collaetare[^p667-3] iugiter.  
 > Sanctae crucis recordare  
 > Et in ipsa meditare  
-> Iusatiabiliter.  
+> Insatiabiliter.  
 
 > 2. Stes in cruce, Christo duce,  
 > Donec vivis in hac luce  
-> Modo proenl dubio.  
+> Modo procul dubio.  
 > Non quiescas, non tepescas,  
 > In hoc crescas, ut calescas  
 > Cordis desiderio.  
 
 > 3. Ama crucem, mundi lucem,  
 > Et habebis Christum ducem  
-> Per aeterua saecula.  
-> Crnce corpus circumcinge,  
-> Hac constringe, mann pinge,  
+> Per aeterna saecula.  
+> Cruce corpus circumcinge,  
+> Hac constringe, manu pinge,  
 > Consignando singula.  
 
 > 4. Cor in cruce, crux in corde,  
@@ -65,14 +65,14 @@ format_version: 1
 > Amoris incendio.  
 > Dissipata carnis rixa,  
 > Mens sit tota crucifixa  
-> Spiritali gandio.  
+> Spiritali gaudio.  
 
-> 7. Specialem fer auorem  
+> 7. Specialem fer amorem  
 > Et praecipuum honorem  
 > Cruci salutiferae.  
 > Cum fervore medullarum,  
 > Nisu[^p667-5] virium tuarum  
-> Velis hauc diligere.  
+> Velis hanc diligere.  
 
 > 8. In praeclara cruce stude  
 > Et in ipsa te reclude  
@@ -82,10 +82,10 @@ format_version: 1
 > Secum ad caelestia.  
 
 > 9. Quaere crucem, quaere clavos,  
-> Quaere mauus, pedes cavos,  
+> Quaere manus, pedes cavos,  
 > Quaere fossa lateris.  
 > Ibi plaude, ibi gaude  
-> Sine fraude, summa lande,  
+> Sine fraude, summa laude,  
 > Quantumcumque poteris.  
 
 <!-- page 668 -->
@@ -150,7 +150,7 @@ format_version: 1
 > In quo florent omnia.  
 > Crux est fortis armatura  
 > Et protectio secura,  
-> Couterens daemonia.  
+> Conterens daemonia.  
 
 > 19. Crux est arbor decorata,  
 > Christi sanguine sacrata,  
@@ -235,7 +235,7 @@ format_version: 1
 > Et vultus expalluit.  
 > Suo corpori tunc nudo  
 > Non remansit pulcritudo,  
-> Decor omuis aufugit.  
+> Decor omnis aufugit.  
 
 > 31. Propter hominum peccata  
 > Sua caro cruciata  
@@ -265,7 +265,7 @@ format_version: 1
 > Iam in cruce mori secum,  
 > Compati convitia.  
 
-> 35. Qnando vides te afflictum,  
+> 35. Quando vides te afflictum,  
 > Desolatum, ita victum,  
 > Quod[^p669-1] quasi deficias;  
 > Christi cogites dolores,  
@@ -284,7 +284,7 @@ format_version: 1
 > Plangam, donec vixero.  
 > Tecum volo vulnerari,  
 > Te libenter amplexari  
-> In crnce desidero.  
+> In cruce desidero.  
 
 > 38. Da dolorem quasi rorem,  
 > Ut te plorem Redemptorem  

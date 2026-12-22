@@ -110,9 +110,9 @@ Set forth to me, then, to which of these four thou proposest to render what thou
 
      **En.** I Corinthians 2:9. — There follow Psalm 144:13: Thy kingdom is a kingdom of all ages; Daniel 12:3: [They shall shine] for all eternity.
 
-[^p19-8]: **La.** Luc. 20, 36: Neque enim ultra mori poterunt; aequales enim Angelis sunt et filii sunt Dei, cum sint filii resurrectionis. — Duo seqq. luci sunt I. Cor. 15, 28: Ut sit Deus omnia in omnibus; Rom. 8, 18: Non sunt condignae passiones etc.
+[^p19-8]: **La.** Luc. 20, 36: Neque enim ultra mori poterunt; aequales enim Angelis sunt et filii sunt Dei, cum sint filii resurrectionis. — Duo seqq. loci sunt I. Cor. 15, 28: Ut sit Deus omnia in omnibus; Rom. 8, 18: Non sunt condignae passiones etc.
 
-     **En.** Luke 20:36: Neither can they die any more; for they are equal to the angels, and are the children of God, being the children of the resurrection. — The two following places (*luci,* so printed) are I Corinthians 15:28: That God may be all in all; Romans 8:18: The sufferings … are not worthy to be compared etc.
+     **En.** Luke 20:36: Neither can they die any more; for they are equal to the angels, and are the children of God, being the children of the resurrection. — The two following places (*loci*) are I Corinthians 15:28: That God may be all in all; Romans 8:18: The sufferings … are not worthy to be compared etc.
 
 [^p19-9]: **La.** Matth. 24, 33: Ita et vos, cum videritis haec omnia, scitote, quia prope est in ianuis. Ps. 120, 2: Auxilium meum a Domino, qui fecit etc. — *Debitorem* sume pro *creditorem.*
 

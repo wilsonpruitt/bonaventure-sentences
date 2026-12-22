@@ -29,24 +29,24 @@ Altus gradus gratitudinis est digne ponderare naturalia dona corporis, scilicet 
 
 <!-- page 652 -->
 
-altior, digne ponderare naturalia dona animae, scilicet memoriam, intelligentiam et voluntatem; altissimus, digne pouderare dona gratuita animae, scilicet virtutes et dona Spiritus sancti.
+altior, digne ponderare naturalia dona animae, scilicet memoriam, intelligentiam et voluntatem; altissimus, digne ponderare dona gratuita animae, scilicet virtutes et dona Spiritus sancti.
 
 Item, altus est ponderare dona temporalia a Deo collata; altior, ponderare tempus collatum ad bene vivendum; altissimus, digne ponderare dona aeterna a Deo percipienda.
 
-Item, altus est gratias agere de Scripturis veteris testameuti; altior est gratias agere de septem Sacramentis; altissimus, gratias agere de doctrina Christi, eius moribus et exemplis.
+Item, altus est gratias agere de Scripturis veteris testamenti; altior est gratias agere de septem Sacramentis; altissimus, gratias agere de doctrina Christi, eius moribus et exemplis.
 
 Item, altus est gratias agere de omnibus creaturis in terra; altior, gratias agere de sanctis Angelis, qui sunt in caelis et nobis ministrant in terris; altissimus, gratias agere de omnibus bonis, quae sunt in Deo.
 
 #### Capitulum XXI.
 #### *Gradus religionis.*
 
-Altus gradus religionis est cognoscere omuia impedimenta religionis et ea odire, sicut est otium, dissolntio, mala societas, curiositas, nimia libertas; altior, cognoscere omnia incitamenta religionis et ea desiderare, ut cst maturitas, solitudo, taciturnitas, bona societas, bona exempla; altissimus est se exercere in opcribus, quae pertinent ad religionem, ut virtutes etc.
+Altus gradus religionis est cognoscere omnia impedimenta religionis et ea odire, sicut est otium, dissolutio, mala societas, curiositas, nimia libertas; altior, cognoscere omnia incitamenta religionis et ea desiderare, ut est maturitas, solitudo, taciturnitas, bona societas, bona exempla; altissimus est se exercere in operibus, quae pertinent ad religionem, ut virtutes etc.
 
 Item, altus est servare omnia praecepta religionis; altior, servare omnia vota religionis, non solum maxima, sed et minima; Ecclesiastici decimo nono[^p652-1]: *Qui minima negligit paulatim decidet;* altissimus, imitari optimos in religione et ipsis se conformare.
 
 Item, altus est relinquere res temporales; altior, relinquere omnes amicos; altissimus, relinquere propriam voluntatem.
 
-Item, altus est amare et servare religionem propter poenam mandati, quae debetnr irreligiosis; altior, propter spem gratiae in praesenti et gloriae in futuro; altissimus, amare simpliciter[^p652-2] propter Deum.
+Item, altus est amare et servare religionem propter poenam mandati, quae debetur irreligiosis; altior, propter spem gratiae in praesenti et gloriae in futuro; altissimus, amare simpliciter[^p652-2] propter Deum.
 
 Item, altus, niti ad proprios defectus vincendos, qui semper pullulant; altior, semper niti ad crescendum in virtutibus et donis spiritualibus; altissimus, semper dolere, quod non potest omnes defectus devincere nec semper virtutes augere.
 
@@ -72,7 +72,7 @@ Item, in alto est qui dolorem mentis indicat in ore pure confitendo; in altiori,
 
 Altus gradus confessionis est declarare secundum praeceptum Apostolici[^p652-4] semel in anno omnia peccata illius anni; altior, confiteri singulis mensibus; altissimus, confiteri semel in die, cum scriptum sit: *Septies in die cadit iustus et resurgit* per confessionem.
 
-Item, in alto est quem ad confitendum movet horror ct foetor peccati; in altiori, quem movet desiderium regni caelestis; in altissimo, quem movet amor Dei.
+Item, in alto est quem ad confitendum movet horror et foetor peccati; in altiori, quem movet desiderium regni caelestis; in altissimo, quem movet amor Dei.
 
 Item, in alto est qui confitetur, ut a maculis emundetur; in altiori, ut per munditiam Sanctis assimiletur; in altissimo, ut per munditiam Deo habitaculum praeparetur.
 
@@ -81,7 +81,7 @@ Item, in alto est qui confitetur, ut a maculis emundetur; in altiori, ut per mun
 
 Altus gradus satisfactionis est digne emendare peccata propria; altior, peccata bonorum hominum; altissimus, emendare peccata malorum.
 
-Item, altns, emendare peccata consanguineorum; altior, extraneorum; altissimus, inimicorum.
+Item, altus, emendare peccata consanguineorum; altior, extraneorum; altissimus, inimicorum.
 
 Item, altus est emendare peccata in domo propria; altior, in peregrinatione; altissimus, in Monasterio vel eremo.
 
@@ -96,7 +96,7 @@ Item, altus gradus est emendare peccata eleemosynis; altior, bonis operibus corp
 
 Altus gradus contemplationis est cognoscere Deum in creaturis; altior, in Scripturis; altissimus, in sua potentia, sapientia et bonitate.
 
-Item, altus, coguoscere Denm in hominibus, qui *ad imaginem* eius creati sunt; altior, cognoscere ipsum in Angelis, qui suut *signaculum similitudinis Dei*[^p653-1]; altissimus, cognoscere Deum in sua snbstantia.
+Item, altus, cognoscere Deum in hominibus, qui *ad imaginem* eius creati sunt; altior, cognoscere ipsum in Angelis, qui sunt *signaculum similitudinis Dei*[^p653-1]; altissimus, cognoscere Deum in sua substantia.
 
 Item, altus, cognoscere Deum in suis operibus; altior, in suis moribus; altissimus, in claritate sua; Ioannis decimo septimo[^p653-2]: *Ut videant claritatem meam, quam dedisti mihi, priusquam mundus fieret.*
 
@@ -111,18 +111,18 @@ Item, altus, servare praecepta Scripturae; altior, consilia Scripturae; altissim
 
 Item, altus est cognoscere varia Dei beneficia; altior, de beneficiis eius gratias agere; altissimus, laudare divinam bonitatem, quae se ipsam cogit ad dandum beneficia.
 
-Item, altus est cautum esse coram saecularibus, ne scaudalizentur; altior, coram Religiosis, ut aedificentur; altissimus, coram Deo iudice, ne offeudatur.
+Item, altus est cautum esse coram saecularibus, ne scandalizentur; altior, coram Religiosis, ut aedificentur; altissimus, coram Deo iudice, ne offendatur.
 
 #### Capitulum XXVII.
 #### *Gradus spei.*
 
-Altus gradus spei est exspectare caelestem hereditatem, quam daturum se nobis obligavit per pignus, scilicet Spiritus saucti in baptismo[^p653-4]; altior, exspectare beatitudinis hereditatem, quam nobis se daturum iuramento firmavit; Lucae primo: *Iusiurandum, quod iuravit* etc.; altissimus, exspectare eandem, sicut nobis in Lege et Prophetis promisit; Isaias: *Regem in decore suo videbunt;* et iterum: *Oculus non vidit, Deus absque te, quae praeparasti exspectantibus te.*
+Altus gradus spei est exspectare caelestem hereditatem, quam daturum se nobis obligavit per pignus, scilicet Spiritus sancti in baptismo[^p653-4]; altior, exspectare beatitudinis hereditatem, quam nobis se daturum iuramento firmavit; Lucae primo: *Iusiurandum, quod iuravit* etc.; altissimus, exspectare eandem, sicut nobis in Lege et Prophetis promisit; Isaias: *Regem in decore suo videbunt;* et iterum: *Oculus non vidit, Deus absque te, quae praeparasti exspectantibus te.*
 
-Item, in alto est qui exspectat beatitudinem ex operibus misericordiae et institiae, in quibus se diu exercuit; in altiori est qui eam exspectat ex passione Christi, qui nobis eam promeruit; in altissimo, qui eam exspectat ex mera bonitate et misericordia Dei, qui nos ad eam creavit.
+Item, in alto est qui exspectat beatitudinem ex operibus misericordiae et iustitiae, in quibus se diu exercuit; in altiori est qui eam exspectat ex passione Christi, qui nobis eam promeruit; in altissimo, qui eam exspectat ex mera bonitate et misericordia Dei, qui nos ad eam creavit.
 
 Item, in alto est quem certificat de aeterna beatitudine bene discussa conscientia; in altiori, quem certificat de ea veteris et novae legis Scriptura; in altissimo, quem certificat inspiratio divina.
 
-Item, altum tenet qui exspectat eam ex multiplici iutercessione Sanctorum in via et illorum in patria; altiorem, qui exspectat eam ex diligeuti custodia Angelorum; altissimum, qui eam exspectat ex diligentissima custodia divina; unde Augustinus[^p653-5]: « Perfectioribus adest ipse Deus ad custodiam, imperfectioribus vero Angeli ».
+Item, altum tenet qui exspectat eam ex multiplici intercessione Sanctorum in via et illorum in patria; altiorem, qui exspectat eam ex diligenti custodia Angelorum; altissimum, qui eam exspectat ex diligentissima custodia divina; unde Augustinus[^p653-5]: « Perfectioribus adest ipse Deus ad custodiam, imperfectioribus vero Angeli ».
 
 #### Capitulum XXVIII.
 #### *Gradus timoris.*
@@ -131,16 +131,16 @@ Infimus gradus timoris est timere iudicem saecularem; altior, timere spiritualem
 
 Item, altus est timere iudicem Deum, qui potest punire corpus et animam in hoc mundo; altior, timere eundem, qui punire potest animam in purgatorio; altissimus, *qui potest corpus et animam mittere in gehennam*[^p653-6].
 
-Item, in alto est, quem timor cogit fugere omnia, quae elongant a familiaritate Dei ad breve tempus; in altiori, qui fugit timore ea quae faciunt elongationem familiaritatis Dei longo tempore; in altissimo, quem timor cogit fugere, quae separaut a fruitione Dei omui tempore.
+Item, in alto est, quem timor cogit fugere omnia, quae elongant a familiaritate Dei ad breve tempus; in altiori, qui fugit timore ea quae faciunt elongationem familiaritatis Dei longo tempore; in altissimo, quem timor cogit fugere, quae separant a fruitione Dei omni tempore.
 
 Item, in alto est, cui timor suadet semper requirere voluntatem Dei, iuxta illud[^p653-7]: *Qui timet Deum inquiret quae placita sunt ei;* in altiori, cui timor suadet nunquam negligere, sed semper perficere voluntatem Dei; in altissimo est, cui timor omnia bona conservat; Ecclesiastici vigesimo quinto: *Timor Domini omnibus se superponit,* quasi signaculum omnia conservans.
 
 #### Capitulum XXIX.
 #### *Gradus doloris.*
 
-Altus gradus doloris est tristari ex corde de omni incommodo proximorum corporali; altior, tristari de eornm omni incommodo spirituali; altissimus, tristari de omni contumelia Dei.
+Altus gradus doloris est tristari ex corde de omni incommodo proximorum corporali; altior, tristari de eorum omni incommodo spirituali; altissimus, tristari de omni contumelia Dei.
 
-Item, altus est tristari, quod animae continue peccatis venialibus maculantur; altior, tristari, quod animae mortalibus vulnerantur; Beruardus[^p653-8]: « Cogita, homo, quam aspera sunt peccatorum vulnera, pro qnibns Dominum Iesum oportuit vulnerari »; altissimus, dolere, quod
+Item, altus est tristari, quod animae continue peccatis venialibus maculantur; altior, tristari, quod animae mortalibus vulnerantur; Bernardus[^p653-8]: « Cogita, homo, quam aspera sunt peccatorum vulnera, pro quibus Dominum Iesum oportuit vulnerari »; altissimus, dolere, quod
 
 <!-- page 654 -->
 
@@ -148,22 +148,22 @@ vulnera Christi quotidie innovantur, cum *baptizati in morte Christi* peccati mo
 
 Item, altus, dolere de pronitate[^p654-1] cadendi in peccatum; altior, de tarditate surgendi a malo; altissimus est dolere de difficultate perseverandi in bono.
 
-Item, altus est tristari de dcbilitate perficiendi bonum; altior, de debilitate resistendi malo; altissimus, de fortitudiue perpetrandi malum[^p654-2].
+Item, altus est tristari de debilitate perficiendi bonum; altior, de debilitate resistendi malo; altissimus, de fortitudine perpetrandi malum[^p654-2].
 
 Item, altus, dolere, quod tam parum curantur exempla bonorum in terra; altior, quod tam parum curantur exempla perfectiora Sanctorum in patria; altissimus, quod tam parum curantur exempla perfectissima Iesu Christi, per quatuor Evangelia nobis testificata.
 
 #### Capitulum XXX.
 #### *Gradus gaudii.*
 
-Altus gradus gaudii est hic laetari et in futuro de aeterna societate inferiorum Angelorum et Sauctorum; altior, laetari de aeterna societate superiorum Angelorum et Sanctorum, praecipue Virginis Mariae, quae est super omnes Angelos et Sanctos; altissimus, de aeterna societate Dei.
+Altus gradus gaudii est hic laetari et in futuro de aeterna societate inferiorum Angelorum et Sanctorum; altior, laetari de aeterna societate superiorum Angelorum et Sanctorum, praecipue Virginis Mariae, quae est super omnes Angelos et Sanctos; altissimus, de aeterna societate Dei.
 
-Item, altus, laetari de mundissimo corpore Christi, quod sibi sumsit de purissimo[^p654-3] sanguine Virginis Mariae, quod videbitur a Sanctis iu aeternum carnalibus oculis; altior, laetari de perfectissima anima Christi omnibus virtutibus et donis spiritualibus plena, quia non accepit *Spiritum sanctum ad mensuram*[^p654-4]; altissimus, laetari de Divinitate Christi, quam habet communem cum Patre et Spiritu sancto aeterualiter.
+Item, altus, laetari de mundissimo corpore Christi, quod sibi sumsit de purissimo[^p654-3] sanguine Virginis Mariae, quod videbitur a Sanctis in aeternum carnalibus oculis; altior, laetari de perfectissima anima Christi omnibus virtutibus et donis spiritualibus plena, quia non accepit *Spiritum sanctum ad mensuram*[^p654-4]; altissimus, laetari de Divinitate Christi, quam habet communem cum Patre et Spiritu sancto aeternaliter.
 
 Item, altus, laetari de meritoriis cogitationibus et voluntatibus; altior, laetari de meritoriis locutionibus; altissimus, de meritoriis operationibus.
 
-Item, altus, laetari hic et in futuro de exteriori sancta conversatione; altior, laetari de interiori affectionum ordiuatione; altissimus, laetari de mentis securitate; Proverbiorum decimo quinto[^p654-5]: *Secura mens, quasi iugc convivium.*
+Item, altus, laetari hic et in futuro de exteriori sancta conversatione; altior, laetari de interiori affectionum ordinatione; altissimus, laetari de mentis securitate; Proverbiorum decimo quinto[^p654-5]: *Secura mens, quasi iuge convivium.*
 
-Item, altus, laetari de sanctae Trinitatis visioue; altior, de eiusdem aeterna fruitione; altissimus, laetari de eiusdem aeterna uuionc, ad quam nos perducat qui per infinita saeculorum saecula vivit et regnat. Amen[^p654-6].
+Item, altus, laetari de sanctae Trinitatis visione; altior, de eiusdem aeterna fruitione; altissimus, laetari de eiusdem aeterna unione, ad quam nos perducat qui per infinita saeculorum saecula vivit et regnat. Amen[^p654-6].
 
 ### Explicit Summa de gradibus virtutum.
 
@@ -350,9 +350,9 @@ Likewise, a high degree, to rejoice in the vision of the holy Trinity; higher, i
 
      **En.** Eph. 1:13 ff.: In whom also believing, you were signed with the holy Spirit of promise, who is the pledge of our inheritance, etc. — Next are alleged Luke 1:73; Isa. 33:17 and 64:4.
 
-[^p653-5]: **La.** De Agone christiano, c. 8. n. 9: Sed quoniam mundus animas rationales per se ipse Deus curat, sive in optimis et magnis Angelis, sive in hominibus tota sibi voluntate servientibus, cetera vero per ipsos gubernat, verissime dici potuit etiam illud ab Apostolo [I. Cor. 9, 9.]: *Non enim de bobus cura est Deo.*
+[^p653-5]: **La.** De Agone christiano, c. 8. n. 9: Sed quoniam mundas animas rationales per se ipse Deus curat, sive in optimis et magnis Angelis, sive in hominibus tota sibi voluntate servientibus, cetera vero per ipsos gubernat, verissime dici potuit etiam illud ab Apostolo [I. Cor. 9, 9.]: *Non enim de bobus cura est Deo.*
 
-     **En.** *On the Christian Contest,* c. 8, n. 9: But since the world, rational souls God himself cares for directly, whether in the best and great Angels, or in men serving him with their whole will, and the rest he governs through them, it could most truly be said even of that which is said by the Apostle [1 Cor. 9:9]: *For God hath no care for oxen.*
+     **En.** *On the Christian Contest,* c. 8, n. 9: But since clean rational souls God himself cares for directly, whether in the best and great Angels, or in men serving him with their whole will, and the rest he governs through them, it could most truly be said even of that which is said by the Apostle [1 Cor. 9:9]: *For God hath no care for oxen.*
 
 [^p653-6]: **La.** Matth. 10, 28; Luc. 12, 5.
 

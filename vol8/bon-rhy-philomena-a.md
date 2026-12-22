@@ -24,7 +24,7 @@ format_version: 1
 
 > 1. Philomena, praevia temporis amoeni,  
 > Quae recessum nuntias imbris atque coeni,  
-> Dum demulces[^p669-4] auimos tuo cantu leni,  
+> Dum demulces[^p669-4] animos tuo cantu leni,  
 > Avis praedulcissima, ad me, quaeso veni.  
 
 > 2. Veni, veni, mittam te, quo non possum ire,  
@@ -34,7 +34,7 @@ format_version: 1
 
 > 3. Ergo, pia[^p669-6], suppleas meum imperfectum,  
 > Salutando dulciter unicum dilectum  
-> Eique denuuties, qualiter affectum  
+> Eique denunties, qualiter affectum  
 > Sit cor meum iugiter eius ad aspectum.  
 
 > 4. Quodsi quaerat aliquis, quare te elegi[^p669-7],  
@@ -45,16 +45,16 @@ format_version: 1
 <!-- page 670 -->
 > 5. Igitur, carissime, audi nunc attente,  
 > Nam si cantus volucris huius serves mente  
-> Et secutns fueris, Spiritu[^p670-1] docente,  
-> Te caelestem mnsicum faciet repente.  
+> Et secutus fueris, Spiritu[^p670-1] docente,  
+> Te caelestem musicum faciet repente.  
 
-> 6. De hac ave legitur, qnod cum deprehendit  
+> 6. De hac ave legitur, quod cum deprehendit  
 > Mortem sibi proximam[^p670-2], arborem ascendit  
-> Summoque dilnculo sursum rostrum tendit  
+> Summoque diluculo sursum rostrum tendit  
 > Diversisque cantibus totam se impendit.  
 
-> 7. Cantilenis dulcibus praevenit[^p670-3] anroram,  
-> Sed cnm dies rutilat circa primam horam,  
+> 7. Cantilenis dulcibus praevenit[^p670-3] auroram,  
+> Sed cum dies rutilat circa primam horam,  
 > Elevat praedulcius vocem in canoram,  
 > In cantando nesciens pausam sive moram.  
 
@@ -68,7 +68,7 @@ format_version: 1
 > *Oci, oci* clamitans illo suo more,  
 > Sic, quod sensim deficit cantus prae labore.  
 
-> 10. Sic qnassatis organis[^p670-6] huins philomenae,  
+> 10. Sic quassatis organis[^p670-6] huius philomenae,  
 > Rostro tantum palpitans fit exsanguis pene.  
 > Sed ad nonam veniens moritur iam plene,  
 > Cum totius corporis dirumpuntur venae.  
@@ -79,7 +79,7 @@ format_version: 1
 > Mystice conveniunt legi Iesu Christi.  
 
 > 12. Restat, ut intelligas[^p670-8], esse philomenam  
-> Auimam virtutibns et amore plenam,  
+> Animam virtutibus et amore plenam,  
 > Quae, dum mente peragrat patriam amoenam,  
 > Satis favorabilem texit cantilenam.  
 
@@ -103,7 +103,7 @@ format_version: 1
 > Est omnino zabulus et hinc conturbatus[^p670-11].  
 > Vespera, cum Christus est sepulturae datus.  
 
-> 17. Diem istnm, anima, meditans[^p670-12] in hortis,  
+> 17. Diem istum, anima, meditans[^p670-12] in hortis,  
 > Suae facit terminum spiritalis mortis,  
 > Scandens crucis arborem, in qua Leo fortis  
 > Vicit adversarium, fractis portis mortis.  
@@ -116,7 +116,7 @@ format_version: 1
 > 19. Pie[^p670-13], inquit, conditor, quando me creasti,  
 > Quam sit tua pietas larga, declarasti.  
 > Nam consortem gloriae tuae cogitasti  
-> Facere gratnite, gratis quam amasti.  
+> Facere gratuite, gratis quam amasti.  
 
 > 20. O quam mira dignitas mihi est concessa,  
 > Cum imago Domini mihi est impressa!  
@@ -124,11 +124,11 @@ format_version: 1
 > Nisi iussum Domini fuissem transgressa.  
 
 > 21. Nam tu, summa caritas[^p670-14], tibi cohaerere  
-> Me volebas ingiter sursumque habere  
+> Me volebas iugiter sursumque habere  
 > Dulce domicilium tecumque manere,  
 > Et me velut filiam alere, docere.  
 
-> 22. Ex tunc disposueras me coadnnare[^p670-15]  
+> 22. Ex tunc disposueras me coadunare[^p670-15]  
 > Caelicis agminibus teque mihi dare;  
 > Sed pro tanta gratia quid recompensare  
 > Possim, prorsus nescio, nisi te amare.  
@@ -139,18 +139,18 @@ format_version: 1
 > Denique depositum meum[^p670-16] tibi credo.  
 
 > 24. Oci, cantat tale cor gaudens in pressura,  
-> Dicens, quia dignnm est, ut a creatura  
+> Dicens, quia dignum est, ut a creatura  
 > Diligatur opifex talis mente pura,  
 > Ei cum exstiterit de se tanta cura[^p670-17].  
 
 > 25. Sic mens hoc diluculum transit meditando,  
 > Se ad Primam transferens vocem exaltando,  
 > Tempus acceptabile pie ruminando,  
-> Iu quo venit Dominus, carne se velando.  
+> In quo venit Dominus, carne se velando.  
 
 > 26. Tunc liquescit anima tota per amorem,  
 > Pavida considerans omnium auctorem,  
-> Vagientem parvulum[^p670-18] inxta nostrum morem,  
+> Vagientem parvulum[^p670-18] iuxta nostrum morem,  
 > Ut curaret veterem suorum languorem.  
 
 <!-- page 671 -->
@@ -161,33 +161,33 @@ format_version: 1
 
 > 28. Digne zelus vehemens est hic ardor dictus,  
 > Per quem sponte Dominus est caelorum victus[^p671-2],  
-> Cuins sanctis vinculis captus et constrictus,  
+> Cuius sanctis vinculis captus et constrictus,  
 > Pauperis infantuli pannis est amictus.  
 
-> 29. O praednlcis parvule, puer sine pari,  
-> Felix, cni datum est, te nunc amplexari,  
+> 29. O praedulcis parvule, puer sine pari,  
+> Felix, cui datum est, te nunc amplexari,  
 > Pedes, manus lambere, de te[^p671-3] consolari,  
 > Tuis in obsequiis iugiter morari.  
 
 > 30. Heu me! cur non licuit mihi demulcere  
-> Vagientem parvulnm et cum flente flere[^p671-4],  
+> Vagientem parvulum et cum flente flere[^p671-4],  
 > Illos artus teneros sinu refovere  
 > Eiusque cunabulis semper assidere?  
 
-> 31. Puto, pius parvulns haec non abhorreret  
-> Nec se a panperculo tangi prohiberet[^p671-5];  
+> 31. Puto, pius parvulus haec non abhorreret  
+> Nec se a pauperculo tangi prohiberet[^p671-5];  
 > Immo more parvuli forsan arrideret  
 > Et petenti veniam facile praeberet.  
 
 > 32. Felix, qui tunc temporis Matri singulari  
 > Potuisset precibus ita famulari,  
-> Ut in die sineret semel oscnlari  
-> Pedes sui parvnli[^p671-6] eique iocari.  
+> Ut in die sineret semel osculari  
+> Pedes sui parvuli[^p671-6] eique iocari.  
 
 > 33. O quam libens balneum ei praeparassem!  
 > O quam libens humeris aquam apportassem,  
 > In hoc libens Virgini semper ministrassem,  
-> Panperisque parvuli pannulos lavassem[^p671-7]!  
+> Pauperisque parvuli pannulos lavassem[^p671-7]!  
 
 > 34. Sic affecta, pia mens sitit paupertatem,  
 > Cibi parsimoniam, vestis vilitatem,  
@@ -239,7 +239,7 @@ format_version: 1
 > Magdalena sensit hoc, ei cum offensa  
 > Est dimissa, gratia multiplex impensa.  
 
-> 44. Et quid multa referam? Quotqnot sunt secuti[^p671-16]  
+> 44. Et quid multa referam? Quotquot sunt secuti[^p671-16]  
 > Tuum magisterium, a suis abluti  
 > Vitiis, sunt moribus optimis imbuti,  
 > Et ab hostis invidi fraude facti tuti.  
@@ -255,7 +255,7 @@ format_version: 1
 > Sicque Horae tertiae cantus terminatur.  
 
 > 47. *Oci, oci* anima clamat in hoc statu,  
-> Crebro fundens lacrymas sub hoc iucolatu,  
+> Crebro fundens lacrymas sub hoc incolatu,  
 > Laudans et glorificans magno cum conatu  
 > Christum[^p671-19], qui tot pertulit suo pro reatu.  
 
@@ -564,9 +564,9 @@ format_version: 1
 
      **En.** This line ed. 1 reads thus: *Flagellari, conspui, spinis coronari*, which also after *terebrari* continues *Atque cum latronibus stans felle potari. Est nona, cum* etc.
 
-[^p670-11]: **La.** Pro *zubulus, et hinc conturbatus* ed. 1 substituit *satanas, et hinc effugatus.*
+[^p670-11]: **La.** Pro *zabulus, et hinc conturbatus* ed. 1 substituit *satanas, et hinc effugatus.*
 
-     **En.** For *zubulus, et hinc conturbatus* ed. 1 substitutes *satanas, et hinc effugatus.*
+     **En.** For *zabulus, et hinc conturbatus* ed. 1 substitutes *satanas, et hinc effugatus.*
 
 [^p670-12]: **La.** Ed. 1 *commorans*, quae etiam in seq. stropha ponit *Sicque cordis organum* pro *Statim cordis organa*, et deinde *Ei, quam* pro *Sibi quam.*
 
@@ -608,9 +608,9 @@ format_version: 1
 
      **En.** The words *de te*, for which the Vatican edition reads *flentem*, we have taken from ed. 1, which also above puts *te tunc amplexari* in place of *te nunc amplexari* and in the last line substitutes *et* for *in* and *digne mancipari* for *iugiter morari.*
 
-[^p671-4]: **La.** Ed. 1 hunc versum ita exhibet: *Istum dulcem parvulum blandeque tenere*; deinde ex eadem ed. substituimus *sinu refovere* loco *sive conforere*, quod habet Vat.
+[^p671-4]: **La.** Ed. 1 hunc versum ita exhibet: *Istum dulcem parvulum blandeque tenere*; deinde ex eadem ed. substituimus *sinu refovere* loco *sive confovere*, quod habet Vat.
 
-     **En.** Ed. 1 presents this line thus: *Istum dulcem parvulum blandeque tenere*; then from the same edition we have substituted *sinu refovere* in place of *sive conforere*, which the Vatican edition has.
+     **En.** Ed. 1 presents this line thus: *Istum dulcem parvulum blandeque tenere*; then from the same edition we have substituted *sinu refovere* in place of *sive confovere*, which the Vatican edition has.
 
 [^p671-5]: **La.** Ita ed. 1, Vat. hunc versum omittens post *arrideret* sic continuat: *Et flenti pauperculo fletu condoleret, Et peccanti facile venia faveret*; textus exhibet lectionem ed. 1.
 

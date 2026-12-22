@@ -48,7 +48,7 @@ Admodum[^p465-4] testitudinatae non fiant ecclesiae nisi super altare absque lic
 
 Quaelibet domus in terminis Provinciarum habebit loca sibi viciniora, sive sint de suo[^p465-5] episcopatu vel regno, sive non, nisi ex causa speciali Generalis aliter duxerit ordinandum.
 
-Declaratio domini Papae Innocentii quarti[^p465-6] maneat suspensa, sicut fuit in Capitulo Metensi[^p465-7] determinatum, et inhibemus districte, ne aliquis ntatur ea in his, in quibus expositioni domini Gregorii noni contradicit.
+Declaratio domini Papae Innocentii quarti[^p465-6] maneat suspensa, sicut fuit in Capitulo Metensi[^p465-7] determinatum, et inhibemus districte, ne aliquis utatur ea in his, in quibus expositioni domini Gregorii noni contradicit.
 
 Item, nullus confessor[^p465-8] possit absolvere de tactibus impudicis, nisi qui licentiam habuerit[^p465-9] absolvendi de lapsu carnis; et si qui consuetudinarie fuerint deprehensi, puniantur sicut de lapsu carnis. Idem dicimus de sollicitantibus[^p465-10] ex certa scientia ad peccatum.
 
@@ -62,7 +62,7 @@ Fiat officium duplex maius de beatissima Trinitate in octava Pentecostes. De qua
 
 De sancta Clara fiat officium duplex, sicut Papa mandavit, et nomen eius ponatur in litania. Antiphona de sancta Maria semper dicatur post Completorium nisi triduo ante Pascha. Nomen beati Francisci in confessione ponatur. Cantetur interdum in Vesperis: *Caelorum candor* in commemoratione beati Francisci. In illa antiphona beati Francisci, quae sic incipit: *Hic vir in vanitatibus nutritus indecenter,* fiat talis mutatio, *divinis charismatibus praeventus est clementer*[^p465-11].
 
-Item sollicite servetur constitutio generalis, quae dicit, quod in locis Fratrum Fratres carnes non comedant ullo tempore, exceptis debilibus et infirmis, quibus Gnardiani providere possint, secundum quod iudicaverint rationabiliter indigere; et illa etiam, quae dicit, quod Fratres in Capitulo generali vel provincialibus nullo modo carnes comedant.
+Item sollicite servetur constitutio generalis, quae dicit, quod in locis Fratrum Fratres carnes non comedant ullo tempore, exceptis debilibus et infirmis, quibus Guardiani providere possint, secundum quod iudicaverint rationabiliter indigere; et illa etiam, quae dicit, quod Fratres in Capitulo generali vel provincialibus nullo modo carnes comedant.
 
 Cingulum habeatur chorda communis et rudis, et nihil portetur appensum ad chordam. Nec cingula habeantur interius cum cultellis et bursis, nec etiam bursae inferius in tunica habitus habeantur laterales.
 
@@ -72,13 +72,13 @@ Cum autem curiositas et superfluitas directe obvient paupertati, ordinamus, quod
 
 Item, tabulae sumtuosae seu curiosae super altare vel alibi de cetero nullae fiant. Et si de cetero huiusmodi vitreae vel tabulae sic factae fuerint, per
 <!-- page 466 -->
-Visitatores Provinciarum amoveantur etc. Qui autem fuerint transgressores coustitutionis ipsius vel paragraphi graviter puniantur, et principales de locis irrevocabiliter expellantur, nisi per Ministrum generalem fuerint restituti. Et ad hoc firmiter teneantur Visitatores, si Ministri fuerint negligentes; qui nihilominus loca illarum Provinciarum, quas visitant, in huiusmodi vitiosa denuntiare debeant generali Capitulo per obedientiam salutarem. Et propter excessus iam factos circa huiusmodi, ne trahantur in consuetudinem, praecipimus Fratribus universis, ut nullus per se vel per alium, per quascumque personas in Ordine vel extra Ordinem ducere vel inducere faciat vel procuret, talia fieri, vel licentiam a praelatis Ordinis de cetero postulari. Et ad observantiam praedictorum Ministri, Custodes, Guardiani et eorum Vicarii ac Visitatores per obedientiam teneantur, transgressores acriter puniendo et attentata in contrarium de cetero destruendo.
+Visitatores Provinciarum amoveantur etc. Qui autem fuerint transgressores constitutionis ipsius vel paragraphi graviter puniantur, et principales de locis irrevocabiliter expellantur, nisi per Ministrum generalem fuerint restituti. Et ad hoc firmiter teneantur Visitatores, si Ministri fuerint negligentes; qui nihilominus loca illarum Provinciarum, quas visitant, in huiusmodi vitiosa denuntiare debeant generali Capitulo per obedientiam salutarem. Et propter excessus iam factos circa huiusmodi, ne trahantur in consuetudinem, praecipimus Fratribus universis, ut nullus per se vel per alium, per quascumque personas in Ordine vel extra Ordinem ducere vel inducere faciat vel procuret, talia fieri, vel licentiam a praelatis Ordinis de cetero postulari. Et ad observantiam praedictorum Ministri, Custodes, Guardiani et eorum Vicarii ac Visitatores per obedientiam teneantur, transgressores acriter puniendo et attentata in contrarium de cetero destruendo.
 
 Item, thuribula, cruces, ampullae et quaecumque vasa vel imagines de auro vel argento per obedientiam amoveantur et de cetero per eandem obedientiam nullatenus habeantur, nisi in crucibus vel aliis de praedictis essent aliquae reliquiae venerandae, vel nisi esset pyxis vel vasculum aliquod pro Christi corpore, ut moris est, reportando. Et de cetero calices simplices fiant in opere et pondus duarum marcharum et dimidiae non excedant. Nec plures calices quam altaria habeantur, excepto uno pro Conventu. Et ad haec Custodes et Guardiani per obedientiam teneantur. Nec auro frigiatos[^p466-1] vel sericosos pannos Fratres habeant absque licentia et dispositione Ministri et Definitorum in Capitulo provinciali, qui provideant, ut excessus in talibus evitetur.
 
 Fratres in locis suis habentes parochiale coemeterium aut baptisterium non morentur, si eos oporteat mortuos sepelire et pueros baptizare. Si autem in locis habentibus proprietatem morari contigerit, nec per se nec per interpositam personam de illa proprietate se aliquatenus intromittant nec ex pacto fructus eiusdem percipiant.
 
-Inhibemus etiam, ut nullus Frater inducat aliquam personam ad ordinandam eleemosynam perpetuam, annuatim vel certis temporibus Fratribus exhibendam. Et si aliqua taliter legata fuerit, nullo modo a Fratribus in iudicio exigatur.
+Inhibemus etiam, ut nullus Frater inducat aliquam personam ad ordinandum eleemosynam perpetuam, annuatim vel certis temporibus Fratribus exhibendam. Et si aliqua taliter legata fuerit, nullo modo a Fratribus in iudicio exigatur.
 
 Item, nec pro Fratre aliquo nec pro loco animal aliquod ab Ordine vel ab aliquo nomine Ordinis teneatur, exceptis murilegis et quibusdam avibus pro immunditiis removendis, nisi ex evidenti necessitate cum aliquo loco fuerit dispensandum per Ministrum cum consilio Capituli provincialis.
 
@@ -90,9 +90,9 @@ Item, laudes feriales legendae in festo sanctae Luciae sine capitulo, hymno, ver
 
 Nota, quod prima rubrica, si Nativitas Domini venerit die lunae, Sabbato sequenti fiat officium de Nativitate totaliter secundum primam rubricam, quae dicit: *In illo die* etc. Et in Missa dicatur totum officium maioris Missae Nativitatis praeter Epistolam: *Apparuit benignitas* etc., et Evangelium: *Pastores loquebantur.* Aliis autem temporibus dicantur omnia de Dominica secundum sequentem rubricam, quae incipit: *Si Nativitas Domini* etc. Tres Missae dicantur in Nativitate Domini solemniter, et in prima Missa dicatur Kyrie eleison et Gloria de Dominica; in secunda vero Kyrie eleison et Gloria de minoribus duplicibus; in tertia vero de maioribus. Rubricae, quae dicit, quod hymni in Nativitate Domini et per Octavam dicantur cum *Gloria tibi, Domine, qui natus es,* addatur: et usque ad Epiphaniam. Idem fiat in Responsoriis brevibus, in Prima scilicet, *Christe, Fili* etc. Si Epiphania, scilicet Octava eius, cadat in Sabbato, in secundis Vesperis a Capitulo in antea fit de Dominica, nec fiat commemoratio de Apostolis nec de beato Francisco nec de pace. In Coena Domini celebret quicumque vult, sed Sabbato sancto solus hebdomadarius. In ferialibus diebus infra Pascha et Pentecosten secundum Responsorium in Matutino et secundum Alleluia in Missa cantetur a duobus Fratribus. Semper cereus paschalis tollatur post diem Ascensionis et non ante, et accendatur in diebus solemnibus et dominicis ad minus in Missa.
 
-Si Kalendae Septembris veniunt in die *dominica,* *Iob* et *Tobias* habent Dominicas debitas, *Iudith* vero unum diem infra hebdomadam, Esther alium diem. Vel die Lunae veniunt, *Iob* et *Tobias* et *Iudith* singulas habent Dominicas, Esther autem unum diem. Vel die Martis et Mercurii, singulae habent Dominicas singulas. Vel die Iovis, tres primae habent Dominicas debitas, Esther unum diem tantum. Vel si die Veneris vel Sabbati, tres primae historiae habent singulas Dominicas, Esther autem dnos dies. Rubrica
+Si Kalendae Septembris veniunt in die *dominica,* *Iob* et *Tobias* habent Dominicas debitas, *Iudith* vero unum diem infra hebdomadam, Esther alium diem. Vel die Lunae veniunt, *Iob* et *Tobias* et *Iudith* singulas habent Dominicas, Esther autem unum diem. Vel die Martis et Mercurii, singulae habent Dominicas singulas. Vel die Iovis, tres primae habent Dominicas debitas, Esther unum diem tantum. Vel si die Veneris vel Sabbati, tres primae historiae habent singulas Dominicas, Esther autem duos dies. Rubrica
 <!-- page 467 -->
-vero de quinque Dominicis et de historia Esther ponenda in Quatuor Temporibus deleatur omnino. — Si Missa defunctorum solemniter celebretur in die feriali, sicut in tribus officiis in Constitutione positis[^p467-1], vel praesente funere, vel consimilibus; habeant se Fratres sicnt in festo. Similiter se habeant in Missis peculiaribus de sancto Spiritn, de Cruce, de beata Virgine, in quibus dicantur omnia in cantn solemni; non in huiusmodi Missis dicatur *Gloria in excelsis* etc.
+vero de quinque Dominicis et de historia Esther ponenda in Quatuor Temporibus deleatur omnino. — Si Missa defunctorum solemniter celebretur in die feriali, sicut in tribus officiis in Constitutione positis[^p467-1], vel praesente funere, vel consimilibus; habeant se Fratres sicut in festo. Similiter se habeant in Missis peculiaribus de sancto Spiritu, de Cruce, de beata Virgine, in quibus dicantur omnia in cantu solemni; non in huiusmodi Missis dicatur *Gloria in excelsis* etc.
 
 ## English
 <!-- page 464 -->
@@ -211,7 +211,7 @@ If the Kalends of September come on a *Sunday,* *Job* and *Tobias* have the Sund
 
      **En.** E omits *pro Fratribus;* this whole ordinance is lacking in Fir., as is also the following one.
 
-[^p465-2]: **La.** Hic ex Fir. addidimus *suis,* ct supra *in* ante *omnibus,* et infra Fir. habet *conturbent* pro *perturbent.*
+[^p465-2]: **La.** Hic ex Fir. addidimus *suis,* et supra *in* ante *omnibus,* et infra Fir. habet *conturbent* pro *perturbent.*
 
      **En.** Here we have added *suis* from Fir., and above *in* before *omnibus,* and below Fir. has *conturbent* for *perturbent.*
 
@@ -231,7 +231,7 @@ If the Kalends of September come on a *Sunday,* *Job* and *Tobias* have the Sund
 
      **En.** Fir. adds *supra relata,* and below after *Metensi* we have supplied *determinatum* from the same.
 
-[^p465-7]: **La.** Anno 1249 a B. Ioanne Parmensi celebrato. Litterae dictae Innocentii IV. de 14. Nov. 1245 habentur apud Sbaralcam, Bullar. I. 400. Plura ibi dubia circa Regulam solvuntur, ct quoad recursum ad amicos spirituales pro emendis rebus a Fratribus utendis quaedam ibi occurrunt loquendi formulae nimis vagae, praesertim quia, cum Gregorius IX. hunc recursum restringat ad *rem necessariam,* Innocentius addit *et utilem,* et verbis *pro necessitate* addit *vel commodo eorum.* Postea in declaratione Regulae Nicolai III. haec accuratius determinata sunt.
+[^p465-7]: **La.** Anno 1249 a B. Ioanne Parmensi celebrato. Litterae dictae Innocentii IV. de 14. Nov. 1245 habentur apud Sbaraleam, Bullar. I. 400. Plura ibi dubia circa Regulam solvuntur, et quoad recursum ad amicos spirituales pro emendis rebus a Fratribus utendis quaedam ibi occurrunt loquendi formulae nimis vagae, praesertim quia, cum Gregorius IX. hunc recursum restringat ad *rem necessariam,* Innocentius addit *et utilem,* et verbis *pro necessitate* addit *vel commodo eorum.* Postea in declaratione Regulae Nicolai III. haec accuratius determinata sunt.
 
      **En.** Celebrated in the year 1249 by blessed John of Parma. The said letters of Innocent IV. of 14 Nov. 1245 are found in Sbaralea, Bullar. I. 400. Many doubts about the Rule are resolved there, and as to recourse to spiritual friends for the buying of things to be used by the Friars, certain too vague formulas of speaking occur there, especially because, whereas Gregory IX. restricts this recourse to *a necessary thing,* Innocent adds *and useful,* and to the words *for necessity* adds *or for their convenience.* Afterwards in the declaration of the Rule by Nicholas III. these things were determined more accurately.
 
@@ -247,7 +247,7 @@ If the Kalends of September come on a *Sunday,* *Job* and *Tobias* have the Sund
 
      **En.** E has *sollicitationibus.*
 
-[^p465-11]: **La.** In *Firmamento* solo habentur sequentes ordinationes, dum supra quinque ultimas omisit; cum referantur sub cadem inscriptione, reputanda sunt csse Narbonenses.
+[^p465-11]: **La.** In *Firmamento* solo habentur sequentes ordinationes, dum supra quinque ultimas omisit; cum referantur sub eadem inscriptione, reputanda sunt esse Narbonenses.
 
      **En.** In the *Firmamentum* alone are found the following ordinances, whereas above it omitted the last five; since they are reported under the same inscription, they are to be reckoned to be Narbonnese.
 

@@ -62,7 +62,7 @@ Secundo, *qualis* est qui patitur, et ei coniungere[^p12-14] per *compassionis a
 
 Tertio, *quantus* est qui patitur, et ad ipsum egredere per *admirationis aspectum* et attende, quod immensus est potestate[^p13-1], speciositate, felicitate, aeternitate. Admirare igitur immensam potestatem annihilari, speciositatem decolorari, felicitatem tormentari, aeternitatem mori.
 
-Qnarto, *qua de causa* patitur, et te ipsum obliviscere[^p13-2] per *devotionis excessum,* quia scilicet patitur pro tua redemptione, illuminatione, sanctificatione, glorificatione.
+Quarto, *qua de causa* patitur, et te ipsum obliviscere[^p13-2] per *devotionis excessum,* quia scilicet patitur pro tua redemptione, illuminatione, sanctificatione, glorificatione.
 
 Quinto, *quali forma* patitur, et Christum induere per *assimilationis studium.* Passus est enim[^p13-3] libentissime respectu proximi, severissime respectu sui, obedientissime respectu Dei, prudentissime respectu adversarii. Stude igitur ad habendum habitum benignitatis ad proximum, severitatis ad te ipsum, humilitatis ad Deum, perspicacitatis contra diabolum, secundum effigiem imitationis Christi.
 
@@ -370,17 +370,17 @@ The *third* appropriated things are *height, beauty* and *sweetness: height* to 
 
      **En.** V. 5 ff. — Below, for *knowledge of things* K R have *knowledge of truth.*
 
-[^p13-6]: **La.** Pauci codd. *rationatis,* N *intelligibilis seu rationalis.*
+[^p13-6]: **La.** Pauci codd. *rationalis,* N *intelligibilis seu rationalis.*
 
-     **En.** A few codices have *rational* (*rationatis,* so printed), N *intelligible or rational.*
+     **En.** A few codices have *rational* (*rationalis*), N *intelligible or rational.*
 
 [^p13-7]: **La.** Codd. E M N P S *Et hoc, quia sua prudentia.*
 
      **En.** Codices E M N P S have *And this, because by his prudence.*
 
-[^p13-8]: **La.** Plures codd. *rationalis,* I *rationatis sive intelligibilis.*
+[^p13-8]: **La.** Plures codd. *rationalis,* I *rationalis sive intelligibilis.*
 
-     **En.** Several codices have *rational,* I *rational* (*rationatis,* so printed) *or intelligible.*
+     **En.** Several codices have *rational,* I *rational* (*rationalis*) *or intelligible.*
 
 [^p13-9]: **La.** Vat. cum nonnullis codd. *crudelem suggestionem.*
 
@@ -490,9 +490,9 @@ The *third* appropriated things are *height, beauty* and *sweetness: height* to 
 
      **En.** In the Vatican edition *committed* is added; E M T V here and twice below, after *of sorrows* and *of remedies,* add *and this.* Next, for *the remembering of sorrows* (so I S) E has *the memory of past sorrows,* and for *miseries* I *troubles.*
 
-[^p15-11]: **La.** Ita M R T V Z (cfr. infra additamentum II. n. 2.), Vat. *accumulatio* [E *anhelatio,* S *adminicutatio*] *meritorum.* Plures codd. post *de nihilo* addunt *ad imaginem Dei,* subinde post *de peccato* subiungunt *per proprium sanguinem,* et demum post *de inferno* de seq. propositione (*Fuit enim creatio* etc.) solum retinent *ad caeli altitudinem* [V *celsitudinem*].
+[^p15-11]: **La.** Ita M R T V Z (cfr. infra additamentum II. n. 2.), Vat. *accumulatio* [E *anhelatio,* S *adminiculatio*] *meritorum.* Plures codd. post *de nihilo* addunt *ad imaginem Dei,* subinde post *de peccato* subiungunt *per proprium sanguinem,* et demum post *de inferno* de seq. propositione (*Fuit enim creatio* etc.) solum retinent *ad caeli altitudinem* [V *celsitudinem*].
 
-     **En.** So M R T V Z (compare below, Additamentum II, n. 2); the Vatican edition has *the accumulation* [E *the panting after,* S *the propping up* (*adminicutatio,* so printed)] *of merits.* Several codices after *from nothing* add *to the image of God,* next after *from sin* subjoin *through his own blood,* and finally after *from hell* keep of the following proposition (*For creation was* etc.) only *to the height of heaven* [V *loftiness*].
+     **En.** So M R T V Z (compare below, Additamentum II, n. 2); the Vatican edition has *the accumulation* [E *the panting after,* S *the propping up* (*adminiculatio*)] *of merits.* Several codices after *from nothing* add *to the image of God,* next after *from sin* subjoin *through his own blood,* and finally after *from hell* keep of the following proposition (*For creation was* etc.) only *to the height of heaven* [V *loftiness*].
 
 [^p16-1]: **La.** Epist. II. Cor. 10, 5: In captivitatem redigentes omnem intellectum in obsequium Christi. Pro *fide formata* E *fidentia,* I Q *fiducia,* M T *fide,* V *fide et perspicacia.* Superius pro *ordinatus* S T V *coadunatus,* et pro *ut sic fiat erectio supra te* (ita M Q V; cfr. Bernard., II. de Considerat. c. 3. n. 6.) Vat. cum nonnullis codd. *Elevatio ad superiora* [K R *supra*] *debet diligenter fieri.*
 

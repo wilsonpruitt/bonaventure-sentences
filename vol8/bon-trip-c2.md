@@ -228,9 +228,9 @@ And so[^p11-3] through prayer let him first *deplore misery* with *sorrow* on ac
 
      **En.** Gal. 6:14: By whom [Jesus Christ] the world is crucified to me, and I to the world.
 
-[^p9-12]: **La.** Epist. II. Cor. 12, 15. — Superius pro *Tunc autem hanc perfectionem* [Vat. addit *homo*] K R *Tunc enim hamo perfectionem,* et subinde pro *cor semper invenit* cum Vat. *cor suum invenit.* Pro *secundum quod Paulus* L O *Ad hanc pervenit* (O *pervenerat*) *beatus Paulus, quando.*
+[^p9-12]: **La.** Epist. II. Cor. 12, 15. — Superius pro *Tunc autem hanc perfectionem* [Vat. addit *homo*] K R *Tunc enim homo perfectionem,* et subinde pro *cor semper invenit* cum Vat. *cor suum invenit.* Pro *secundum quod Paulus* L O *Ad hanc pervenit* (O *pervenerat*) *beatus Paulus, quando.*
 
-     **En.** II Cor. 12:15. — Above, for *And one … this perfection* [the Vatican edition adds *a man*] K R have *For then a man* (*hamo,* so printed) *… perfection,* and next, for *one always finds the heart,* with the Vatican edition, *finds his heart.* For *according to what Paul* L O have *To this blessed Paul came* (O *had come*), *when.*
+     **En.** II Cor. 12:15. — Above, for *And one … this perfection* [the Vatican edition adds *a man*] K R have *For then a man* (*homo*) *… perfection,* and next, for *one always finds the heart,* with the Vatican edition, *finds his heart.* For *according to what Paul* L O have *To this blessed Paul came* (O *had come*), *when.*
 
 [^p10-1]: **La.** Bernard., de Diligendo Deo, c. 8. n. 25: Ut tamen perfecta iustitia sit diligere proximum, Deum in causa haberi necesse est. Alioquin proximum pure diligere quomodo potest qui in Deo non diligit? Porro in Deo diligere non potest qui Deum non diligit. Oportet ergo, Deum diligi prius, ut in Deo diligi possit et proximus etc. Cfr. III. Sent. d. 27. a. 2. q. 3. et 4.
 
@@ -312,9 +312,9 @@ And so[^p11-3] through prayer let him first *deplore misery* with *sorrow* on ac
 
      **En.** John 14:27: Peace I leave with you, my peace I give unto you etc. — Above, for *the steps aforesaid* A U have *the steps determined beforehand* (above, nn. 9–11), and for *to the perfection of tranquillity* D R *to the perfect of tranquillity,* L *to perfect tranquillity.*
 
-[^p11-6]: **La.** Cod. U *qualibet epistolae suae salutatiane;* cfr. Rom. 1, 7: *Gratia vobis et pax;* I. Cor. 1, 3; II. Cor. 1, 2. etc.; sed I. Tim. 1, 2: *Gratia, misericordia et pax* etc.; II. Tim. 1, 2: *Gratia, misericordia, pax.*
+[^p11-6]: **La.** Cod. U *qualibet epistolae suae salutatione;* cfr. Rom. 1, 7: *Gratia vobis et pax;* I. Cor. 1, 3; II. Cor. 1, 2. etc.; sed I. Tim. 1, 2: *Gratia, misericordia et pax* etc.; II. Tim. 1, 2: *Gratia, misericordia, pax.*
 
-     **En.** Codex U has *in every salutation* (*salutatiane,* so printed) *of his epistle;* compare Rom. 1:7: *Grace to you and peace;* I Cor. 1:3; II Cor. 1:2, etc.; but I Tim. 1:2: *Grace, mercy and peace* etc.; II Tim. 1:2: *Grace, mercy, peace.*
+     **En.** Codex U has *in every salutation of his epistle;* compare Rom. 1:7: *Grace to you and peace;* I Cor. 1:3; II Cor. 1:2, etc.; but I Tim. 1:2: *Grace, mercy and peace* etc.; II Tim. 1:2: *Grace, mercy, peace.*
 
 [^p11-7]: **La.** Secundum A L U hic est finis opusculi, quibus consentiunt alii 10 codd. a nobis non collati. — Vat. cum K R non pauca, sed minus congrua huic capitulo addit, scil. quasdam meditationes infra Missam faciendas (easdem exhibent etiam D F), deinde illud de quatuor debitoribus, quibus sumus obnoxii (cfr. infra additamentum II.). Ista ultima pars sumta est ex Bernard., Serm. 22. de Diversis, n. 5-9.
 

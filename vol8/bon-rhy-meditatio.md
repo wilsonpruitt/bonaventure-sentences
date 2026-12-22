@@ -34,7 +34,7 @@ format_version: 1
 
 > 3. Cerne Iesu convitia  
 > Et valida supplicia,  
-> Inter ipsius bracbia  
+> Inter ipsius brachia  
 > Quaere tua solatia.  
 
 > 4. Attende caput inclytum,  
@@ -97,7 +97,7 @@ format_version: 1
 > Stude tibi pro viribus,  
 > Si vis frui caelestibus.  
 
-> 16. Attende Cbristum nobilem[^p676-8],  
+> 16. Attende Christum nobilem[^p676-8],  
 > Crucifixum mirabilem,  
 > Stantem in cruce flebilem,  
 > Quasi leproso similem.  
@@ -149,7 +149,7 @@ format_version: 1
 > Me pascas desiderio.  
 
 > 26. Fac mihi delectabile  
-> Signum crucis iuirabile,  
+> Signum crucis mirabile,  
 > Tam dulce, tam amabile,  
 > Quod sit inenarrabile.  
 

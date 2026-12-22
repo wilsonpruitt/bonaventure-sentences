@@ -368,9 +368,9 @@ cannot turn away from good works by depraved suggestions, he may at least make t
 
     **En.** Prov. 31:6. — Next, Gal. 6:10 is in view: Let us work good to all men, but especially to those who are of the household of the faith; and Matt. 5:45 is adduced.
 
-[^p215-8]: **La.** Ita A; Bon. cum ed. 1 *Deo mea, quod solem.*
+[^p215-8]: **La.** Ita A; Bon. cum ed. 1 *Deo meo, quod solem.*
 
-    **En.** So A; Bonelli with ed. 1 *Deo mea, quod solem* (so printed: *to God … mine, that … the sun*).
+    **En.** So A; Bonelli with ed. 1 *Deo meo, quod solem* (*to my God, that … the sun*).
 
 [^p215-9]: **La.** Psalm. 84, 9. — Inferius respicitur Matth. 5, 44: Orate pro persequentibus et calumniantibus vos.
 

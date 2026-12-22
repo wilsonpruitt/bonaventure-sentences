@@ -26,7 +26,7 @@ format_version: 1
 > Mox ab illa passio Christi recensetur.  
 
 > 49. Plorans ergo respicit Agnum delicatum,  
-> Agnum sine macula, spinis coronatnm,  
+> Agnum sine macula, spinis coronatum,  
 > Lividum verberibus, clavis perforatum  
 > Ac per cuncta corporis loca cruentatum[^p672-1].  
 
@@ -45,7 +45,7 @@ format_version: 1
 > Monstrans, quod sic moriens, nos amares[^p672-3] nimis,  
 > Dum te totum funderes tot apertis rimis.  
 
-> 53. Tu amicus uovus es, tu es novum mustum,  
+> 53. Tu amicus novus es, tu es novum mustum,  
 > Sic te vocat Sapiens, et est satis iustum,  
 > Totus enim affluis, reddens dulcem gustum,  
 > Fundens carnis dolium, licet vas venustum[^p672-4].  
@@ -91,9 +91,9 @@ format_version: 1
 > Quantumcumque saeculo propter hoc vilescam.  
 
 > 62. Tunc, ut demens clamitat[^p672-12]: Veniant lanistae,  
-> Qui affigant miseram cruci tnae, Christe,  
+> Qui affigant miseram cruci tuae, Christe,  
 > Erit enim exitus mihi dulcis iste,  
-> Si amplector moriens propriis nlnis te.  
+> Si amplector moriens propriis ulnis te.  
 
 > 63. Vere sic[^p672-13], non aliter, rabies doloris,  
 > Qua cor meum singulis terebratur horis,  
@@ -102,7 +102,7 @@ format_version: 1
 
 > 64. Plane, dulcis medicus es, qui nunquam pungis,  
 > Sed a corde vitium leniter emungis,  
-> Nam quos tibi firmiter per amorem inngis,  
+> Nam quos tibi firmiter per amorem iungis,  
 > Tuis charismatibus semper eos ungis[^p672-14].  
 
 > 65. Heu, quam damnabiliter mundus est caecatus!  
@@ -112,7 +112,7 @@ format_version: 1
 
 > 66. Heu! cur beneficia Christi passionis  
 > Penes te memoriter, homo, non reponis?  
-> Per hanc euim rupti sunt laquei praedonis,  
+> Per hanc enim rupti sunt laquei praedonis,  
 > Per hanc Christus maximis te ditavit bonis.  
 
 > 67. Suo quippe corpore languidum te pavit,  
@@ -122,18 +122,18 @@ format_version: 1
 
 > 68. O quam dulce balneum, esca quam suavis!  
 > Quae sumenti digne fit paradisi clavis,  
-> Et ei quem reficis, nnllus labor gravis,  
+> Et ei quem reficis, nullus labor gravis,  
 > Licet sis fastidio cordibus ignavis.  
 
 <!-- page 673 -->
 > 69. Cor ignavi siquidem minime perpendit,  
-> Ad quid Christns optimum suum cor ostendit  
+> Ad quid Christus optimum suum cor ostendit  
 > Super alas positum crucis, nec attendit,  
 > Quod reclinatorii vices hoc praetendit[^p673-1].  
 
 > 70. Hoc reclinatorium quoties monstratur  
 > Piae menti, toties ei glutinatur,  
-> Sicut et accipiter totns inescatur  
+> Sicut et accipiter totus inescatur  
 > Super carnem rubeam, per quam revocatur.  
 
 > 71. Post hoc clamat anima quasi dementata:  
@@ -161,12 +161,12 @@ format_version: 1
 > Suos enim oculos nescit revocare  
 > A Christi vulneribus, aut cor separare.  
 
-> 76. Sic est autem[^p673-7] animns illins illectus,  
+> 76. Sic est autem[^p673-7] animus illius illectus,  
 > Quasi ei praesens sit moriens dilectus,  
-> Et a cruce minime retrahit aspectns,  
+> Et a cruce minime retrahit aspectus,  
 > Quia ibi oculus, ubi est affectus.  
 
-> 77. Gemitns, suspiria, lacrymae, lamenta  
+> 77. Gemitus, suspiria, lacrymae, lamenta  
 > Sibi sunt deliciae, cibus, alimenta,  
 > Quibus nova martyr est iugiter intenta,  
 > Suoque martyrio[^p673-8] praebent incrementa.  
@@ -194,7 +194,7 @@ format_version: 1
 > 82. Eia dulcis anima, eia dulcis rosa,  
 > Lilium convallium, gemma pretiosa,  
 > Cui carnis foeditas exstitit exosa[^p673-12],  
-> Felix tuns exitus morsque pretiosa!  
+> Felix tuus exitus morsque pretiosa!  
 
 > 83. Felix, quae iam frueris requie cupita,  
 > Inter Sponsi brachia dulciter sopita,  
@@ -206,8 +206,8 @@ format_version: 1
 > Quia per quem saeculi evasisti fluctus  
 > Tuos inter oscula consolatur luctus[^p673-15].  
 
-> 85. Dic, dic, dulcis anima, ad quid nltra fleres?  
-> Habens caeli gaudium tecum, cur lngeres?  
+> 85. Dic, dic, dulcis anima, ad quid ultra fleres?  
+> Habens caeli gaudium tecum, cur lugeres?  
 > Nam salus est omnium, cui tu adhaeres,  
 > Et si velles amplius, certe non haberes[^p673-16].  
 
@@ -234,7 +234,7 @@ format_version: 1
 
 > 90. Tunc cessabunt gemitus et planctus dolorum,  
 > Cum adiuncta fueris choris Angelorum,  
-> Nam cantando trausies ad caelestem chorum,  
+> Nam cantando transies ad caelestem chorum,  
 > Nupta felicissimo Regi saeculorum. Amen.  
 > Deo gratias.  
 

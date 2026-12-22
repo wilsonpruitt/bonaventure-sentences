@@ -46,7 +46,7 @@ format_version: 1
 <!-- page 678 -->
 *Oratio.*
 
-> O igitur, mediatrix nostra Maria, mater gratiae, mater misericordiae, pro nobis, quaesumus, intercede, ut verae compuuctionis et devotionis gratiam nobis inspirare dignetur dilectissimus Filius tuus, Dominus noster Iesus Christus, qui cum Patre etc.
+> O igitur, mediatrix nostra Maria, mater gratiae, mater misericordiae, pro nobis, quaesumus, intercede, ut verae compunctionis et devotionis gratiam nobis inspirare dignetur dilectissimus Filius tuus, Dominus noster Iesus Christus, qui cum Patre etc.
 
 > II. Gaude, quia, Deo plena,  
 > Peperisti sine poena,  
@@ -119,7 +119,7 @@ format_version: 1
 
 *Oratio.*
 
-> O igitur gloriosissima Domina, excelsa super sidera, piissima advocata nostra! suscipe laudum pia precamina, quae ad honorem quinque vulnerum Filii tui et ad laudem sancti nominis tui decantavimus, et pro nobis, quaesumus, iutercedere festina, quatenus dulcissimus Filius tuus, Dominus noster Iesus Christus per suam magnam misericordiam a vinculis peccatorum nostrorum nos eripiat et iu suo saucto servitio nos conservet, confortet ac finaliter perseverare faciat; nam te nihil negaus honorat qui cum Deo Patre[^p678-6] etc.
+> O igitur gloriosissima Domina, excelsa super sidera, piissima advocata nostra! suscipe laudum pia precamina, quae ad honorem quinque vulnerum Filii tui et ad laudem sancti nominis tui decantavimus, et pro nobis, quaesumus, intercedere festina, quatenus dulcissimus Filius tuus, Dominus noster Iesus Christus per suam magnam misericordiam a vinculis peccatorum nostrorum nos eripiat et in suo sancto servitio nos conservet, confortet ac finaliter perseverare faciat; nam te nihil negans honorat qui cum Deo Patre[^p678-6] etc.
 
 EXPLICIT CORONA B. MARIAE VIRGINIS.
 
