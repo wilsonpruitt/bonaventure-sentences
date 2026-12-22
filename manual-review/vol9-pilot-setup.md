@@ -115,12 +115,14 @@ tr-codex || Translator's note: ...
 
 - Literal, sentence by sentence, in the order of the Latin. British spelling. *Italics match the Latin's.*
 - **Address:** `Carissimi` "Dearly beloved"; the hearer, `tu` or `vos`, "you"; God "thou". `Pro Deo!` "For God's sake!", `Propter Deum!` "For the love of God!", `Propter Dominum!` "For the Lord's sake!", `Per Deum!` "In God's name!". Where the preacher is plain and quick, be plain and quick: short clauses, common words.
-- **Scripture:** Douay, adjusted to the Latin on the page. **Check tense, person and negation against the Latin, not the Douay**: preachers and codices quote freely. "Holy Spirit", never "Holy Ghost". Douay names (Isaias, Ezechiel, Ecclesiasticus, the Canticle, Machabees). "Isaias, the second chapter"; `Psalmus` "the Psalm".
+- **Scripture:** Douay, adjusted to the Latin on the page. **Check tense, person and negation against the Latin, not the Douay**: preachers and codices quote freely. "Holy Spirit", never "Holy Ghost". Douay names (Isaias, Ezechiel, Ecclesiasticus, the Canticle, Machabees). `Psalmus` "the Psalm".
+- **References are spoken:** `Isaiae secundo` "in the second chapter of Isaias", never "Isaias, the second chapter"; `primi Regum septimo` "in the seventh chapter of the first book of Kings"; `ad Hebraeos nono` "in the ninth chapter to the Hebrews"; `et de hoc Iob ...` "and of this, in the ... chapter of Job". The note marker stays straight after the reference.
+- **Duty is said with "must":** `fugiendus est mundus` "we must flee the world", not "the world is to be fled"; `ascendendum est` "we must go up"; a named agent is the subject ("a man must do the same"). A rubric too: `Notandum` "Note".
 - **The word the sermon hangs on keeps one English word** through every verse and division, even against the Douay: *signum* "sign", *fugere* "flee", *praeparare* "prepare".
 - **Divisions:** keep the parallel syntax and order. Let English echo the Latin's rhyme when a literal word allows (*spectabile, mirabile, amabile* "to be beheld, to be wondered at, to be loved"), never at the cost of the sense.
 - `ibi:` "where he says:" · `nota, quod` "note that" · `id est` "that is" · `scilicet` "namely" · `Item` "Again" in a sermon, "Likewise" in a headnote · `Rogemus etc.` "Let us ask etc."
 - Headnotes: "Brother Bonaventure"; `Fratres` "the Friars"; `domus Praedicatorum` "the house of the Preachers".
-- **Fixed words:** *lux* light, *lumen* lumen (verses too, when the prose leans on the word; *Pater luminum* "Father of lights") · *caritas* charity, *dilectio* love · *pietas* piety · *honestas* decency · *munditia* cleanness, *pudicitia* purity, *castitas* chastity · *adventus* advent · *Religio* the religious life · *poenitentia* penance, *poenalis* painful · *potentia, potestas* power · *virtus* virtue · *utilitas* benefit · *insinuare* intimate · *gratuitus* gratuitous (of virtues), gracious (of acts) · *manuductio* guiding hand · *claritas* brightness · *consortium* company · *magister* teacher (master, of a craft).
+- **Fixed words:** *lux* light, *lumen* lumen (verses too, when the prose leans on the word; *Pater luminum* "Father of lights") · *caritas* charity, *dilectio* love · *pietas* piety · *honestas* decency · *munditia* cleanness (but *castitas mundissima* "purest chastity"), *pudicitia* purity, *castitas* chastity · *adventus* advent · *Religio* the religious life · *poenitentia* penance, *poenalis* painful · *potentia, potestas* power · *virtus* virtue · *utilitas* benefit · *insinuare* intimate · *gratuitus* gratuitous (of virtues), gracious (of acts) · *manuductio* guiding hand · *elegantissima* choicest · *dispositio* ordering (but "disposition" where it means preparing or being prepared) · *singulariter* as at no other time (of an event) · *claritas* brightness · *consortium* company · *magister* teacher (master, of a craft).
 - **Standard notes.** `tr-lumen || Translator's note: this translation keeps *lux* as "light" and *lumen* as "lumen".` once in each sermon that has *lumen*. `tr-codex` on the sermon heading whenever a note says "the same codex" or cites bare sigla: copy the wording from `bon-stemp-adventus-1-s6.md` (codex A) or `bon-stemp-post-epiphaniam-2-s1.md` (sigla).
 
 ## Known traps
@@ -134,6 +136,13 @@ tr-codex || Translator's note: ...
 ## Rulings, in brief
 
 **RULED (Wilson, 2026-12-22):** the targeted standard in place of standard A · (3) price the Vol VIII recheck; the coordinator does it, no Vol IX agent touches `vol8/` · (4) one file per sermon, the day is the unit of work · (5) four works: `sermones-de-tempore` *Sermons for the Seasons* (`bon-stemp-`, 53), `sermones-de-sanctis` *Sermons on the Saints* (`bon-ssanct-`, 54), both registered; `sermones-de-beata-virgine` *Sermons on the Blessed Virgin Mary* (`bon-sbmv-`, 55), `sermones-de-diversis` *Sermons on Various Occasions* (`bon-sdiv-`, 56), to be registered in `WORKS` and `WORK_FACTS` of `site/scripts/build-content.mjs` with their first sermon, copying the block of *de Sanctis* · (11) rubrics go in Notes with English · (13) *lumen* stays "lumen" · (14) the *Introductio* (pp. 3-7, the editors' essay) is left out; the *Ars concionandi* (pp. 8-21) comes last as a fifth work, `ars-concionandi`, `bon-ars-`, 57 · (15) schemata are translated in full.
+
+**RULED (Wilson, 2026-12-22), after the chunk A register review; the six pilot files conform:**
+
+- **(16) Gerundives of duty** become "we must ..." or the natural equivalent for the subject. Not touched: adjectives answering *spectabile, mirabile, amabile* ("to be beheld"), purpose (`ad fugiendum` "to flee"), and *debet* ("ought to").
+- **(17) Scripture references in the running English** read "in the second chapter of Isaias". **Vol IX only:** this departs from Vol VI ruling 98, which stands for the other volumes. The notes keep the short form ("Vers. 3").
+- **(18) Words:** *elegantissima* "choicest" · *dispositio* "ordering" · *castitas mundissima* "purest chastity" · *singulariter* "as at no other time". Each site is judged by its sense. Left as "disposition": s6 rubric `Tria ad dispositionem requisita` (preparing oneself) and Epiphany `nulla dispositione praecedente` (matter not prepared beforehand). *Singularis nobilitas* (s8) stays "singular".
+- **(19) Scripture index:** when the body names only the book and its note opens with chapter and verse (`in Ecclesiastico[^3]` + `Cap. 21, 2.`; `Libr. I. c. 2, 28.`), `tools/build-citations.py` now makes the record (subclass `body-book-note`), in every volume. Only when the book's name stands immediately before the marker, with at most a speech verb between.
 
 **Execution choices:** (6) day slugs, division numbers and names are fixed in `site/scripts/lib/sermon-days.json`; the build fails if id, division and `liturgical_day` disagree · (8) frontmatter as in the skeleton · (9) headnotes in the body as a `>` block, because notes hang on them · (10) page-qualified labels.
 
@@ -176,13 +185,12 @@ Seeded test (chunk A): 25 planted real-word errors, 19 caught by the first versi
 
 ## Open points
 
-- **Scripture index gap.** When the body names only the book and the note gives `Cap. 21, 2.`, no citation record is made: 7 of about 45 references in chunk B. The fix is in `build-citations.py` and would add records in older volumes too, so it needs a decision and a before/after measure.
 - **Site, later:** the day listing shows opening words without sermon number or thema reference; `/tome/9` says "One text" for a work with one day built; the calendar page and thema index can be made from `sermon-days.json` and `themaRef`.
-- **Chunk A English, register choices to reconsider** (nothing changed yet; see the list below).
+- **Chunk A English:** of the eleven register choices below, 1, 4, 5, 6, 9 and 10 are ruled (16-18). The other five (2, 3, 7, 8, 11) are not decided and nothing is changed.
 
 ### Chunk A: does it read as preaching?
 
-Only in part, and mostly it cannot: these are a scribe's outlines, chains of heads and proof-texts. The verses carry the voice. The openings of VI and VII read well enough aloud. What I would now reconsider:
+Only in part, and mostly it cannot: these are a scribe's outlines, chains of heads and proof-texts. The verses carry the voice. The openings of VI and VII read well enough aloud. What I would now reconsider (as written before rulings 16-18):
 
 1. *ascendendum est, fugiendus est* as "is to be ascended", "is to be fled": "we must climb", "we must flee" is as literal and can be spoken. Applies to B even more.
 2. *In quibus verbis tria tanguntur* "In which words three things are touched upon": "In these words he touches on three things".
