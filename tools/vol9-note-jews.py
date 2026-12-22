@@ -25,6 +25,9 @@ SITES = [
     ("parasceve-s2", "signifies the Jewish people, who at first were acceptable to the Lord"),
     ("quadragesima-2-feria-2", "the due *punishing* of the *Jews* who crucified him"),
     ("quinquagesima", "by the *malignity* of the Jewish people"),
+    ("pascha-feria-2", "violent persecution of the Jews"),
+    ("resurrectio-s1", "blinder than the blindness of the Jews"),
+    ("resurrectio-s3", "namely the Jews"),
     ("sexagesima", "*forgetting* her *people,* the Jewish"),
 ]
 bad = 0
