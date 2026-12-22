@@ -7932,7 +7932,27 @@ KNOWN_TOTALS_VOL9 = {
     42: 24,  # nn. 1-8 s19, nn. 9-22 s20, nn. 23-24 s21
     43: 16,  # nn. 1-4 s21, nn. 5-16 s22
     44: 14,  # all s22
-    45: 10,  # nn. 1-3 s22, nn. 4-10 Dominica II Sermo I (not built)
+    45: 10,  # nn. 1-3 s22, nn. 4-10 adventus-2-s1 (n. 6 runs over the gutter)
+    46: 9,   # all adventus-2-s1
+    47: 10,  # all s1
+    48: 15,  # nn. 1-5 s1, nn. 6-15 s2 (n. 8 runs over the gutter)
+    49: 26,  # nn. 1-6 s2, nn. 7-26 s3
+    50: 16,  # nn. 1-4 s3, nn. 5-16 s4
+    51: 14,  # nn. 1-8 s4, nn. 9-14 s5
+    52: 18,  # nn. 1-15 s5, nn. 16-18 s6
+    53: 17,  # all s6; n. 13 runs over the gutter
+    54: 10,  # all s6
+    55: 17,  # nn. 1-8 s6, nn. 9-15 s7, nn. 16-17 s8
+    56: 15,  # all s9 (s8 closes at the head of the page without a note)
+    74: 9,  # n. 1 Dominica III; nn. 2-9 adventus-4-s1
+    75: 11,  # all s1
+    76: 15,  # nn. 1-6 s1, nn. 7-15 s2
+    77: 20,  # nn. 1-2 s2; nn. 3-13 s3 (n. 3 printed in s2, moved by the Corrigenda; runs over the gutter); nn. 14-20 s4
+    78: 27,  # nn. 1-8 s5, nn. 9-27 s6
+    79: 17,  # all s6
+    80: 15,  # all s6; n. 9 printed without its numeral
+    81: 18,  # all s6
+    82: 19,  # nn. 1-11 s6, nn. 12-19 s7
     179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
     180: 8,
     181: 13, # nn. 10-13 its Schema
