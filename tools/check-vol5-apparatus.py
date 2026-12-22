@@ -7914,6 +7914,10 @@ KNOWN_TOTALS_VOL9 = {
     31: 20,  # adventus-1-s5; n. 12 runs over the gutter
     32: 19,  # nn. 1-7 s5, nn. 8-17 s6 (n. 11 runs over the gutter), nn. 18-19 s7
     33: 20,  # nn. 1-6 s7, nn. 7-20 s8
+    179: 7,  # post-epiphaniam-2-s1 (the Octave above the heading has none)
+    180: 8,
+    181: 13, # nn. 10-13 its Schema
+    182: 12, # n. 1 its Schema; nn. 2-12 Sermones II-III (not built)
 }
 
 KNOWN_TOTALS_BY_VOL = {

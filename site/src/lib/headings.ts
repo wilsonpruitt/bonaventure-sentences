@@ -63,6 +63,8 @@ const FIXED: [RegExp, string][] = [
   [/^summarium\b/i, "summarium"],
   [/^scholion\b/i, "scholion"],
   [/^prolog(?:us|i)\b/i, "prologus"],
+  // Vol IX: whole-heading matches only, so no older chunk's #sec-N moves.
+  [/^schema praecedentis sermonis\.?$/i, "schema"],
 ];
 
 export function headingIds(latinHeadings: string[]): string[] {
