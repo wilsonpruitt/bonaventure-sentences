@@ -8402,6 +8402,10 @@ KNOWN_TOTALS_VOL9 = {
     508: 7,  # agnes s2
     509: 8,  # agnes s2
     510: 9,  # nn. 1-6 agnes s2, nn. 7-9 vincentius
+    511: 4,  # vincentius
+    512: 10,  # vincentius
+    513: 8,  # nn. 1-6 vincentius, nn. 7-8 agatha
+    514: 9,  # nn. 1-3 agatha, nn. 4-9 mathias-s1 (n. 4 runs over the gutter)
 }
 
 KNOWN_TOTALS_BY_VOL = {
