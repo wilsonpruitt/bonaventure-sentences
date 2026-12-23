@@ -422,3 +422,5 @@ already runs in two columns on that leaf**. ⚠⚠ **p. 353's footer register is
 forwarded**; nn. 1–3 are this chunk's and are not to be re-claimed. ⚠ Whether `COLLATIO V.` carries
 an anchor is c5's first band question. ▶ **The shakedown gate for this work fires at the close of
 this collatio — before c5 is written.**
+
+**Settled 2026-12-23.** In n. 23 (p. 353) the word *rei* before *faciendae* has not taken ink in this copy; the space for it is there, and n. 24 has *rei factae*; it stands in our text, from the archive page image.
