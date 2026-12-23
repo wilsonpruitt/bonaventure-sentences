@@ -8337,6 +8337,20 @@ KNOWN_TOTALS_VOL9 = {
     442: 9,  # post-pentecosten-22-s1
     443: 7,  # post-pentecosten-22-s1
     444: 10,  # nn. 1-2 post-pentecosten-22-s1, nn. 3-6 its s2, nn. 7-10 its s3
+    450: 7,  # post-pentecosten-23-s1
+    451: 7,  # post-pentecosten-23-s1
+    452: 11,  # nn. 1-7 post-pentecosten-23-s1 (n. 7 runs over the gutter), nn. 8-11 its s2
+    453: 13,  # nn. 1-2 post-pentecosten-23-s2, nn. 3-7 its s3, nn. 8-13 its s4
+    454: 12,  # nn. 1-6 post-pentecosten-24-s1, nn. 7-12 its s2
+    455: 15,  # nn. 1-4 post-pentecosten-24-s2, nn. 5-8 its s3, nn. 9-13 its s4, nn. 14-15 its s5
+    456: 13,  # nn. 1-4 post-pentecosten-24-s5, nn. 5-13 its s6
+    457: 10,  # post-pentecosten-24-s6
+    458: 11,  # post-pentecosten-24-s6
+    459: 11,  # post-pentecosten-24-s6
+    460: 12,  # post-pentecosten-24-s6
+    461: 3,  # post-pentecosten-24-s6; the last leaf of the Sermones de tempore
+    445: 10,  # n. 1 post-pentecosten-22-s3, nn. 2-8 its s4, nn. 9-10 its s5
+    446: 10,  # nn. 1-7 post-pentecosten-22-s5, nn. 8-10 its s6
 }
 
 KNOWN_TOTALS_BY_VOL = {
