@@ -1667,6 +1667,15 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-agnes-s1", "apparatus:p503-4", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-agnes-s1", "apparatus:p505-6", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-agnes-s1", "apparatus:p505-9", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-agnes-s2", "apparatus:p507-2", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-agnes-s2", "apparatus:p508-2", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-agnes-s2", "apparatus:p508-3", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-agnes-s2", "apparatus:p508-7", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-ioannes-evangelista-s7", "apparatus:p498-2", "loc. cit.", "unbind"),  # Abdias
+    ("bon-ssanct-agnes-s2", "latin_body", "ibid", "unbind-all"),  # `gloriatur ibidem: Ego murus` is Cant 8:10 (p506-5), `dicebat ibidem` Cant 2:14 (p509-1); the notes carry both
     ("bon-ssanct-agnes-s2", "apparatus:p506-4", "loc. cit.", "unbind"),  # Surius for the feast of S. Agnes
     ("bon-ssanct-stephanus-s14", "latin_body", "ibid", "unbind-all"),  # Augustine, City of God XXII, not Acts 6
     ("bon-ssanct-stephanus-s14", "apparatus:p494-9", "ibid.", "unbind"),  # City of God XXII, not p. 487
