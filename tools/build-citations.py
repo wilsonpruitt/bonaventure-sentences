@@ -1503,6 +1503,20 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p555-6", "p555-6", "Ps 50:18", "Ps 50:19",
+     "p. 555 n. 6 prints `Ps. 50, 18`; the body quotes `Cor contritum et humiliatum`, Ps 50:19"),
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p556-3", "p556-3", "Ps 17:9", "Ps 17:10",
+     "p. 556 n. 3 prints `Ps. 17, 9. seq.`; the body quotes `Inclinavit caelos et descendit`, Ps 17:10"),
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p556-8", "p556-8", "Ps 6:6", "Ps 6:7",
+     "p. 556 n. 8 prints `Ps. 6, 6`; the body quotes `Lavabo per singulas noctes lectum meum`, Ps 6:7"),
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p557-3", "p557-3", "Ps 56:4", "Ps 56:5",
+     "p. 557 n. 3 prints `Ps. 56, 4`; the body quotes `acuunt dentes suos in sagittas`, Ps 56:5"),
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p557-6", "p557-6", "Ps 41:1", "Ps 41:2",
+     "p. 557 n. 6 prints `Ps. 41, 1. 3`; the body quotes `Quemadmodum desiderat cervus`, Ps 41:2"),
+    ("bon-ssanct-dominicus", "apparatus:p564-8", "p564-8", "Ps 35:9", "Ps 35:10",
+     "p. 564 n. 8 prints `Ps. 35, 9`; the body quotes `Apud te est fons vitae`, Ps 35:10"),
+    ("bon-ssanct-laurentius", "apparatus:p567-2", "p567-2", "Ps 111:8", "Ps 111:9",
+     "p. 567 n. 2 prints `Ps. 111, 8`; the body quotes `dispersit, dedit pauperibus`, Ps 111:9"),
     ("bon-ssanct-marcus-s1", "apparatus:p521-7", "p521-7", "Ps 45:4", "Ps 45:5",
      "p. 521 n. 7 prints `Psalm. 45, 4`; the body quotes `sanctificavit tabernaculum suum Altissimus`, Ps 45:5"),
     ("bon-ssanct-philippus-iacobus", "apparatus:p533-2", "p533-2", "Ps 54:21", "Ps 54:22",
@@ -1689,6 +1703,11 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-laurentius", "apparatus:p566-2", "ibid", "unbind"),  # Surius, not James
+    ("bon-ssanct-laurentius", "apparatus:p569-3", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-laurentius", "apparatus:p569-3", "ibid", "unbind"),  # Surius
+    ("bon-ssanct-laurentius", "apparatus:p568-9", "ibid", "retarget", "Iudic 7:3"),  # `ibidem v. 3. et 7.` is Judges 7, not 1 Cor 11
+    ("bon-ssanct-maria-magdalena-s2", "latin_body", "ibid", "retarget", "Eccli 40:20"),  # `Et ibidem dicitur: Vinum et musica` is Ecclesiasticus (p559-10), not Luke 7
     ("bon-ssanct-philippus-iacobus", "apparatus:p532-3", "ibid.", "unbind"),  # Aristotle, Meteorology IV
     ("bon-ssanct-philippus-iacobus", "apparatus:p531-2", "ibid.", "unbind"),  # Boethius, Consolation
     ("bon-ssanct-petrus-paulus-s3", "latin_body", "ibid", "unbind-all"),  # Matth 4:18-22 (in p553-7) and `et ibidem: Cupio dissolvi`, Phil 1:23 (in p554-5), not Matth 8
@@ -1896,6 +1915,12 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p554-7", "tom. V. pag. 44",
+     "`Hauréau, tom. V. pag. 44` is a page of Hauréau's *Notices et Extraits*, not of Tome V of this edition. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-maria-magdalena-s1", "apparatus:p554-7", "pag. 292",
+     "`P. Fidelis a Fanna Ratio etc., pag. 292` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-maria-magdalena-s2", "apparatus:p559-15", "pag. 72",
+     "`Polyanthea Ios. Langii pag. 72` is a page of Joseph Lang's *Polyanthea*, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-translatio-francisci", "apparatus:p534-1", "pag. 469",
      "`Lecoy (La chaire Française etc. pag. 469)` is a page of Lecoy de la Marche's book, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-marcus-s1", "apparatus:p519-4", "pag. 298",

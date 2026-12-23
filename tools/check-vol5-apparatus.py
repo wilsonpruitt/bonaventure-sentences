@@ -8154,6 +8154,20 @@ KNOWN_TOTALS_VOL9 = {
     552: 11,  # nn. 1-6 petrus-paulus-s2, nn. 7-11 its s3 (n. 7 runs over the gutter)
     553: 7,  # petrus-paulus-s3 (n. 4 runs over the gutter)
     554: 8,  # nn. 1-6 petrus-paulus-s3, nn. 7-8 maria-magdalena-s1
+    555: 8,  # maria-magdalena-s1
+    556: 10,  # maria-magdalena-s1
+    557: 9,  # maria-magdalena-s1
+    558: 10,  # nn. 1-3 maria-magdalena-s1, nn. 4-10 its s2
+    559: 15,  # maria-magdalena-s2
+    560: 11,  # nn. 1-5 maria-magdalena-s2, nn. 6-11 its s3
+    561: 11,  # maria-magdalena-s3
+    562: 13,  # nn. 1-10 maria-magdalena-s3, nn. 11-13 dominicus
+    563: 11,  # dominicus
+    564: 11,  # dominicus
+    565: 13,  # nn. 1-11 dominicus, nn. 12-13 laurentius
+    566: 10,  # laurentius
+    567: 10,  # laurentius
+    568: 11,  # laurentius
     134: 11,  # circumcisio-s1
     135: 8,  # circumcisio-s1
     136: 10,  # circumcisio-s1
@@ -8441,6 +8455,13 @@ KNOWN_TOTALS_VOL9 = {
     532: 13,  # philippus-iacobus
     533: 13,  # philippus-iacobus
     534: 10,  # translatio-francisci
+    569: 11,  # nn. 1-9 laurentius, nn. 10-11 bartholomaeus
+    570: 6,  # bartholomaeus
+    571: 7,  # bartholomaeus
+    572: 8,  # bartholomaeus
+    573: 12,  # nn. 1-4 bartholomaeus, nn. 5-12 franciscus-s1
+    574: 12,  # franciscus-s1
+    575: 12,  # nn. 1-9 franciscus-s1, nn. 10-12 its s2
 }
 
 KNOWN_TOTALS_BY_VOL = {
