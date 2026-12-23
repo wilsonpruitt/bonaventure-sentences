@@ -57,6 +57,8 @@ caeli potest esse simul et semel. Ergo si magis distat una pars circumferentiae 
 
 4. Item, si Angelus simul et semel esse posset in diversis locis, simul et semel posset in uno loco tacere et in alio loco loqui, in uno moveri et in alio quiescere: ergo duo opposita simul et semel essent vera de eodem.
 
+5. Item, ponatur, eundem Angelum simul esse Parisius et Romae; quaero, utrum de Urbe posset ire Parisius. Si *non*; quaero, quid impedit? Et non est dare. Si *sic*; sed nihil movetur ad id quod habet: ergo non potest ire Parisius; aut si vadit Parisius et ibi se invenit, simul fuit *prius* praesens et absens, et *post* bis est ibi praesens; quae omnia sunt inconvenientia et absurda: ergo etc.
+
 ### Conclusio
 
 > Angelus simul et semel est tantum in uno loco.
@@ -115,6 +117,8 @@ of the heaven can be at once and at the same time. Therefore if one part of the 
 
 4. Likewise, if an Angel could be at once and at the same time in diverse places, it could at once and at the same time be silent in one place and speak in another, be moved in one and at rest in another: therefore two opposites would at once and at the same time be true of the same [thing].
 
+5. Likewise, let it be supposed that the same Angel is at once at Paris and at Rome; I ask whether from the City he could go to Paris. If *not*; I ask, what hinders [him]? And there is nothing to assign. If *so*; but nothing is moved to that which it has: therefore he cannot go to Paris; or if he goes to Paris and finds himself there, he was at once *beforehand* present and absent, and *afterwards* is twice present there; all of which are unfitting and absurd: therefore etc.
+
 ### Conclusion
 
 > An Angel is at once and at the same time only in one place.
@@ -169,7 +173,7 @@ it must be understood in the matter at hand, that, even if the Angel were the mo
 
     **En.** Book I, c. 7, n. 81. — In the *minor* codex cc and ed. 1 [read] *secundum totum* for *secundum actum.*
 
-[^7]: **La.** aa Fide orthod. c. 13: *Angelus autem, etsi non ad modum corporis ita in loco continetur, ut formam et figuram recipiat, in loco tamen esse dicitur, quia spirituali modo* [νοητῶς] *adest et agit, prout naturae suae consentaneum est; nec alibi est, sed ibi intelligibili modo* [νοητῶς] *circumscribitur, ubi et operatur. Neque enim in diversis locis eodem tempore operari potest. Dei namque solius est ubique simul operari. Nam Angelus quidem ob naturae pernicitatem, ac quia prompte ac celeriter pertransit, in diversis locis operatur* etc. — Cfr. etiam II. c. 3.
+[^7]: **La.** De Fide orthod. c. 13: *Angelus autem, etsi non ad modum corporis ita in loco continetur, ut formam et figuram recipiat, in loco tamen esse dicitur, quia spirituali modo* [νοητῶς] *adest et agit, prout naturae suae consentaneum est; nec alibi est, sed ibi intelligibili modo* [νοητῶς] *circumscribitur, ubi et operatur. Neque enim in diversis locis eodem tempore operari potest. Dei namque solius est ubique simul operari. Nam Angelus quidem ob naturae pernicitatem, ac quia prompte ac celeriter pertransit, in diversis locis operatur* etc. — Cfr. etiam II. c. 3.
 
     **En.** [II *On the*] *Orthodox Faith*, c. 13: *But the Angel, although it is not contained in a place in the manner of a body, so as to receive form and figure, is nevertheless said to be in a place, because in a spiritual mode* [νοητῶς, "intelligibly"] *it is present and acts, as is consonant with its nature; nor is it elsewhere, but is there circumscribed in an intelligible mode* [νοητῶς] *where it also operates. For it cannot operate in diverse places at the same time. For it belongs to God alone to operate everywhere at once. For the Angel indeed, on account of the swiftness of [its] nature, and because it passes promptly and quickly, operates in diverse places* etc. — Cf. also II, c. 3.
 
@@ -227,3 +231,5 @@ it must be understood in the matter at hand, that, even if the Angel were the mo
 - *Outgoing (a2-q2 → a2-q3): SPLIT at p.80.* q2's replies + Scholion I–II occupy the upper/middle of p.80; `QUAESTIO III` of the next chunk begins lower on p.80. p.80's footer splits by body anchor: **notes 1–5 → this chunk** (`[^12]`–`[^16]`, anchored in q2 replies 3/4/5); **notes 6–9 → `d2-p2-a2-q3`** (n.6 `Libr. 1. de Fide orthod. c. 13. … in loco vel partibili vel pro in loco impartibili sive`; n.7 `Aristot., 1. de Anima, text. 70…`; n.8 `Cod. aa locus ille`; n.9 `Libr. de Causis, prop. 10. et 20. seq.…`). When `d2-p2-a2-q3` is built, **start its apparatus at p.80 footer note 6**, by body anchor; **no backfill to this chunk.**
 
 **Decade polish (d.10 blocker).** No hard `[?]` flags — the 450 dpi crops were clean. The p.80 footer notes 1–5 (`[^12]`–`[^16]`) anchor in the two-column-cascade Solutio replies 3/4/5; their per-clause marker positions are content-matched to the printed footer (note 1 → reply 3's *esse naturae* var.; n.2 → reply 4 *Sodomam* [Gen 19]; n.3 → reply 3 *in esse definito*; n.4 → reply 4 *exemplar*; n.5 → reply 5 *in primo libro et in quarto*) and may be off by a few words where the L/R linearization is ambiguous — secure on content, parked for the 600 dpi d.1–d.10 pass.
+
+**Added 2026-12-23.** argument 5 *Contra*, p. 79; the first word of n. 5 of that page ([^7]), printed with its letters turned, read as *De*, from the archive page image.

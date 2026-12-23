@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Angeli naturali dilectione dilexerint Deum propter ipsum et super omnia."
 title_en: "Whether the Angels by natural love loved God for His own sake and above all things."
-printed_pages: [124, 125, 126]
-pdf_pages: [146, 147, 148]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 124–126"
+printed_pages: [124, 125, 126, 127]
+pdf_pages: [146, 147, 148, 149]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 124–127"
 has_scholion: true
 has_apparatus: true
 line_start: 9323
@@ -93,9 +93,13 @@ SCHOLION.
 
 I. Vocabulum *naturali* in titulo quaestionis intelligitur, quatenus distinguitur a *gratuito* i. e. supernaturali. In alio sensu naturale distinguitur ab actu deliberativo et libero; sic «amor naturalis respicit ipsam inclinationem naturae, quae est ad unum determinata» (III. Sent. d. 31. a. 1. q. 1. ad 1; cfr. infra d. 5. a. 3. q. 1. ad 4, d. 6. a. 1. q. 2. ad 3, d. 24. p. 1. a. 2. q. 3.). De amore naturali in utroque sensu haec quaestio a posterioribus theologis tractata est. — Praeter ea quae in corp. de amore concupiscentiae et benevolentiae (amicitiae), de diligere propter se et propter aliud dicuntur, cfr. de his I. Sent. d. 17. p. 1. a. 1. q. 2; III. Sent. d. 27. a. 2. q. 2. ad 2, d. 26. a. 2. q. 3. ad 3, d. 29. a. 1. q. 2. ad 4.
 
-II. Quaestio solvitur a Seraphico affirmative quoad amorem tum concupiscentiae tum benevolentiae. Consentiunt S. Thom., Petr. a Tar., Richard. a Med., Aegid. R. et etiam Scotus (cfr. H. de Montefortino, Sum. Scoti, t. III. p. II. q. 26. a. 3, et t. II. p. 1. q. 60. a. 5.), licet (III. Sent. d. 27. q. unica) arguat contra argumentum principale S. Thomae, unde a nonnullis pro opposita sententia citatur. — Alii autem affirmative respondent quoad amorem concupiscentiae, negative quoad amorem benevolentiae. Ita, teste Dionysio Carth., Gulielm. Antissiodorensis, quem sequuntur Alex. Hal., B. Albert. aliique, qui putant, quod amare Deum propter ipsum et super omnia sit caritas supernaturalis. — De differentia autem caritatis sive amoris gratuiti a naturali amore bene loquitur Seraphicus in solut. ad 3; quam doctrinam Petr. a Tar. iisdem fere verbis in compendium redegit.
+II. Quaestio solvitur a Seraphico affirmative quoad amorem tum concupiscentiae tum benevolentiae. Consentiunt S. Thom., Petr. a Tar., Richard. a Med., Aegid. R. et etiam Scotus (cfr. H. de Montefortino, Sum. Scoti, t. III. p. II. q. 26. a. 3, et t. II. p. 1. q. 60. a. 5.), licet (III. Sent. d. 27. q. unica) arguat contra argumentum principale S. Thomae, unde a nonnullis pro opposita sententia citatur. — Alii autem affirmative respondent quoad amorem concupiscentiae, negative quoad amorem benevolentiae. Ita, teste Dionysio Carth., Gulielm. Antissiodorensis, quem sequuntur Alex. Hal., B. Albert. aliique, qui putant, quod amare Deum propter ipsum et super omnia sit caritas supernaturalis. — De differentia autem caritatis sive amoris gratuiti
 
-III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. et Report. III. Sent. d. 27. n. 11-13. — S. Thom., hic q. 4; S. I. q. 60. a. 5. — B. Albert., hic a. 18; S. p. II. tr. 4. q. 14. m. 4. a. 2. — Petr. a Tar., hic q. 3. a. 1. — Richard. a Med., hic a. 7. q. 1. — Aegid. R., hic p. II. q. 3. a. 1. dub. lit. 2. — Henr. Gand., Quodl. 4. q. 11. — Dionys. Carth., de hac et seq. q. hic q. 7.
+<!-- page 127 -->
+
+a naturali amore bene loquitur Seraphicus in solut. ad 3; quam doctrinam Petr. a Tar. iisdem fere verbis in compendium redegit.
+
+III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. et Report. III. Sent. d. 27. n. 11-13. — S. Thom., hic q. 4; S. I. q. 60. a. 5. — B. Albert., hic a. 18; S. p. II. tr. 4. q. 14. m. 4. a. 2. — Petr. a Tar., hic q. 5. a. 1. — Richard. a Med., hic a. 7. q. 1. — Aegid. R., hic p. II. q. 3. a. 1. dub. lat. 2. — Henr. Gand., Quodl. 4. q. 11. — Dionys. Carth., de hac et seq. q. hic q. 7.
 
 ## English
 
@@ -167,7 +171,7 @@ I. The word *natural* in the title of the question is understood insofar as it i
 
 II. The question is resolved by the Seraphic Doctor affirmatively as to love both of concupiscence and of benevolence. Agreeing are St. Thomas, Petr. a Tar., Richard a Med., Aegid. R. and also Scotus (cfr. H. de Montefortino, Sum. Scoti, t. III. p. II. q. 26. a. 3, and t. II. p. 1. q. 60. a. 5.), although (III. Sent. d. 27. q. unica) he argues against the principal argument of St. Thomas, whence by some he is cited for the opposite opinion. — But others answer affirmatively as to the love of concupiscence, negatively as to the love of benevolence. So, on the testimony of Dionysius Carth., William of Auxerre, whom Alex. of Hales, B. Albert and others follow, who hold that to love God for His own sake and above all things is supernatural charity. — But concerning the difference of charity or gratuitous love from natural love the Seraphic Doctor speaks well in the solution to argument 3; which doctrine Petr. a Tar. reduced to a compendium in nearly the same words.
 
-III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. and Report. III. Sent. d. 27. n. 11-13. — S. Thom., here q. 4; S. I. q. 60. a. 5. — B. Albert, here a. 18; S. p. II. tr. 4. q. 14. m. 4. a. 2. — Petr. a Tar., here q. 3. a. 1. — Richard a Med., here a. 7. q. 1. — Aegid. R., here p. II. q. 3. a. 1. dub. lit. 2. — Henr. Gand., Quodl. 4. q. 11. — Dionys. Carth., on this and the following q. here q. 7.
+III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. and Report. III. Sent. d. 27. n. 11-13. — S. Thom., here q. 4; S. I. q. 60. a. 5. — B. Albert, here a. 18; S. p. II. tr. 4. q. 14. m. 4. a. 2. — Petr. a Tar., here q. 5. a. 1. — Richard a Med., here a. 7. q. 1. — Aegid. R., here p. II. q. 3. a. 1. dub. lat. 2. — Henr. Gand., Quodl. 4. q. 11. — Dionys. Carth., on this and the following q. here q. 7.
 
 ## Apparatus
 
@@ -227,3 +231,5 @@ III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. and Repo
 **Low-confidence items — RESOLVED at the d.1–d.10 600 dpi polish-blocker (2026-05-22):**
 - `[^5]` — RESOLVED. The p.125 footer reads `Alluditur ad Thren. 3, 25:` at 600 dpi (the IA OCR `3, 23` was the digit-mangle). `25` is correct and matches the rendered text. No change.
 - `[^1]` — RESOLVED. The p.124 footer note 3 reads `Cfr. etiam Epist. 11, ubi n. 5.` at 600 dpi — `Epist. 11` (arabic 11) confirmed. No change.
+
+**Added 2026-12-23.** the page turn to p. 127 in the Scholion; *q. 5* (Petr. a Tar.) and *dub. lat.* corrected there, from the archive page image.

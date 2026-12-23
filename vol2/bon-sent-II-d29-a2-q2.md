@@ -76,7 +76,7 @@ Patet igitur, quod multiplex ordo hoc exigebat, ut homo prius fieret in naturali
 
 *Ad 4.* Ad illud quod obiicitur de perfectione aetatis et cognitionis, dicendum, quod non est simile, quia perfectio aetatis et cognitionis non tantum elongatur a perfectione naturae, sicut perfectio gratiae. Unde homo per vim naturae sibi inditam potest pervenire ad perfectam aetatem et proficere ad cognitionem, sed nunquam potest per se homo in habitum gratiae, nisi Deus infundat mera sua benignitate.
 
-*Ad 5.* Ad illud quod obiicitur, quod homo erat idoneus, et Deus erat liberalissimus; dicendum, quod Deus maiorem idoneitatem exspectabat, quae quidem competeret ordini sapientiae et bonitatis et iustitiae, sicut prius ostensum est; et ideo non statim gratiam dedit, sed distulit, pro eo quod Deus sic operatur liberaliter, ut tamen sua liberalitas non excludat sapientiam nec iustitiam.
+*Ad 5.* Ad illud quod obiicitur, quod homo erat idoneus, et Deus erat liberalissimus; dicendum, quod Deus maiorem idoneitatem exspectabat, quae quidem competeret ordini sapientiae et bonitatis et iustitiae, sicut prius ostensum est; et ideo non statim gratiam dedit, sed distulit, pro eo quod Deus sic operatur liberaliter, ut tamen sua liberalitas non excludat sapientiam nec iustitiam[^p704-2].
 
 ---
 
@@ -129,7 +129,7 @@ It is clear, therefore, that a manifold order required this, that man should fir
 
 *To 4.* To that which is objected concerning the perfection of age and of knowledge, it must be said that the case is not similar, because the perfection of age and of knowledge is not so far removed from the perfection of nature as is the perfection of grace. Hence man by the power of nature implanted in him can attain to perfect age and advance to knowledge, but man can never by himself attain to the habit of grace, unless God infuses it of his pure goodness.
 
-*To 5.* To that which is objected, that man was fit and God was most liberal; it must be said that God awaited a greater fitness, which indeed would befit the order of wisdom and of goodness and of justice, as was shown before; and therefore he did not give grace at once, but deferred it, because God so works liberally that nevertheless his liberality does not exclude wisdom nor justice.
+*To 5.* To that which is objected, that man was fit and God was most liberal; it must be said that God awaited a greater fitness, which indeed would befit the order of wisdom and of goodness and of justice, as was shown before; and therefore he did not give grace at once, but deferred it, because God so works liberally that nevertheless his liberality does not exclude wisdom nor justice[^p704-2].
 
 ---
 
@@ -182,8 +182,13 @@ It is clear, therefore, that a manifold order required this, that man should fir
 [^15]: **La.** Serm. 169. c. 11. n. 13. Vide supra pag. 671, nota 4. — Paulo inferius pro *quam in donis* Vat. cum edd. 2, 3, 4 et paucis tantum codd. *quam donis;* in ed. 1 legitur *quam in gratuitis formaretur.*
     **En.** Sermon 169, c. 11, n. 13. See above, p. 671, note 4. — A little further down, for *quam in donis* the Vatican edition with editions 2, 3, 4 and only a few codices [read] *quam donis;* in ed. 1 is read *quam in gratuitis formaretur.*
 
-[^16]: **La.** *gratis datis.* (Sc. similitudo attenditur in gratiis gratis datis.)
-    **En.** "gratuitously given." (That is, the likeness is understood in graces gratuitously given.)
+[^16]: **La.** In cod. Q secunda manus annotavit *scilicet in originali iustitia sive rectitudine*.
+
+    **En.** In codex Q a second hand has noted *scilicet in originali iustitia sive rectitudine* ("namely in original justice or rectitude").
+
+[^p704-2]: **La.** Vide scholion ad praecedentem quaestionem.
+
+    **En.** See the scholion on the preceding question.
 
 ---
 
@@ -208,3 +213,5 @@ Note: the raw p.703 footer block has two distinct *habuit/habuerit* codex varian
 **[?] flags:** NONE.
 
 **Marker pairing:** 16 Latin `[^N]` = 16 English `[^N]` = 16 `[^N]:` defs.
+
+**Added 2026-12-23.** nn. 1 and 2 of p. 704 ([^16], where a made-up note had stood, and [^p704-2], which had been given to the next question), from the archive page image.

@@ -145,8 +145,9 @@ The reasonings that show that free choice names a habit[^17] are therefore to be
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. **La.** gives the Quaracchi editors' Latin note; **En.** gives its English rendering.
 
-[^1]: **La.** Cap. 3: Illa libertas arbitrii est potestas servandi rectitudinem.
-    **En.** Ch. 3: "That freedom of choice is the power of preserving rectitude."
+[^1]: **La.** Cap. 3: Illa libertas arbitrii est potestas servandi rectitudinem. — B. Albert., in V. Metaph. tr. 2. c. 12: Differt *potestas* a *potentia* in hoc: *potestas* est potentia stans sub complemento actualis habitus, et ideo activa est potestas; *potentia* autem est interminata adhuc et incompleta, et ideo proprie materialis potentia potentia vocatur.
+
+    **En.** Ch. 3: "That freedom of choice is the power of preserving rectitude." — B. Albert, on *Metaphysics* V, tr. 2, c. 12: *Potestas* ("power") differs from *potentia* ("potency") in this: *potestas* is a potency standing under the completion of an actual habit, and therefore *potestas* is active; but *potentia* is still undetermined and incomplete, and therefore properly it is material potency that is called potency.
 
 [^2]: **La.** Cap. 1. n. 2, ubi textus original. *et* pro *iam.* — Paulo inferius pro *ratione substantiae* Vat. *ratione potentiae,* refragantibus codd. E F H M T Y aa bb ee, quos nos secuti sumus.
     **En.** Ch. 1, n. 2, where the original text reads *et* for *iam.* — A little below, for *by reason of substance* (*ratione substantiae*) the Vatican edition reads *by reason of power* (*ratione potentiae*), against codices E F H M T Y aa bb ee, which we have followed.
@@ -157,8 +158,8 @@ The reasonings that show that free choice names a habit[^17] are therefore to be
 [^4]: **La.** Cap. 30. n. 9.
     **En.** Ch. 30, n. 9.
 
-[^5]: **La.** Lit. Magistri, c. 3. Cfr. supra pag. 392, nota 6. — Quoad seq. propos. delegamus lectorem ad illud Ciceron. I. Rhetor. c. 26: « Facultates sunt aut quibus facilius fit, aut sine quibus aliquid confici non potest ». In hac nec non in seqq. quaest. pluries respicitur illa sententia, quae ex F. M. Victorini expositione in I. Rhetor. c. 2. et 23, et II. c. 56. sumta ac formata est, quamque attulimus tom. I. pag. 31, nota 2, illa nimirum: Natura habilem facit, ars facilem, usus potentem, vel iuxta prolationem B. Alberti: Natura habilem facit, ars potentem, usus facilem.
-    **En.** The text of the Master, c. 3. Cf. above p. 392, note 6. — As to the following proposition, we refer the reader to that [saying] of Cicero, *Rhetoric* I, c. 26: "Faculties are either those by which a thing is more easily done, or those without which something cannot be accomplished." In this and in the following questions that maxim is repeatedly had in view which was taken and formed from the exposition of F. M. Victorinus on the *Rhetoric* I, cc. 2 and 23, and II, c. 56, and which we adduced in vol. I, p. 31, note 2, namely this: "Nature makes [one] apt, art [makes one] facile, use [makes one] potent," or, according to the wording of B. Albert: "Nature makes [one] apt, art [makes one] potent, use [makes one] facile."
+[^5]: **La.** Lit. Magistri, c. 3. Cfr. supra pag. 592, nota 6. — Quoad seq. propos. delegamus lectorem ad illud Ciceron. I. Rhetor. c. 26: « Facultates sunt aut quibus facilius fit, aut sine quibus aliquid confici non potest ». In hac nec non in seqq. quaest. pluries respicitur illa sententia, quae ex F. M. Victorini expositione in I. Rhetor. c. 2. et 25, et II. c. 56. sumta ac formata est, quamque attulimus tom. I. pag. 31, nota 2, illa nimirum: Natura habilem facit, ars facilem, usus potentem, vel iuxta prolationem B. Alberti: Natura habilem facit, ars potentem, usus facilem.
+    **En.** The text of the Master, c. 3. Cf. above p. 592, note 6. — As to the following proposition, we refer the reader to that [saying] of Cicero, *Rhetoric* I, c. 26: "Faculties are either those by which a thing is more easily done, or those without which something cannot be accomplished." In this and in the following questions that maxim is repeatedly had in view which was taken and formed from the exposition of F. M. Victorinus on the *Rhetoric* I, cc. 2 and 25, and II, c. 56, and which we adduced in vol. I, p. 31, note 2, namely this: "Nature makes [one] apt, art [makes one] facile, use [makes one] potent," or, according to the wording of B. Albert: "Nature makes [one] apt, art [makes one] potent, use [makes one] facile."
 
 [^6]: **La.** Cap. 1. n. 2.
     **En.** Ch. 1, n. 2.
@@ -220,3 +221,5 @@ The reasonings that show that free choice names a habit[^17] are therefore to be
 **has_scholion:** TRUE — q4 has its own SCHOLION I–III (printed p.602, raw 41131–41162 region of the dump; lines 146–162 of the prior skeleton). SCHOLION II/III explicitly forward-point to "the following (5th) question."
 
 **[?] flags:** none. Latin fully resolved against the PDF column bands; all OCR garbles (*liabitus*→habitus, *arhitrium*→arbitrium, *Eiichiridio*→Enchiridio, *innuiratur*→innuatur, *secl*→sed, *umis*→unus) silently corrected per OCR-cleanup rules with PDF confirmation.
+
+**Added 2026-12-23.** the words of Albert in n. 4 of p. 600 ([^1]); two numbers in [^5] corrected, from the archive page image.

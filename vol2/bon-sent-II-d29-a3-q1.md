@@ -38,18 +38,18 @@ Circa primum sic proceditur et quaeritur, utrum homo habuerit tot virtutes ante 
 
 1. *Primo* per Damascenum[^1] dicentem, quod Deus fecit « hominem omni virtute circumdatum et omnibus bonis ornatum »: ergo non videtur, quod aliquis habitus virtutis, qui sit in nobis, deesset eidem.
 
-2. Item, ex parte *cognitionis*[^2] non cognoscimus plura, quam Adam cognovit, nec plures habemus in nobis scientias: ergo pari ratione ex parte *affectionis* non videtur, quod plures in nobis habeamus habitus virtutum, quam habuit primus homo.
+2. Item, ex parte *cognitionis* non cognoscimus plura, quam Adam cognovit, nec plures habemus in nobis scientias: ergo pari ratione ex parte *affectionis* non videtur, quod plures in nobis habeamus habitus virtutum, quam habuit primus homo.
 
-3. Item, connexio est in virtutibus, sicut Sancti dicunt, et suo loco ostendetur in tertio: ergo si Adam habuit aliquam virtutem, necesse fuit, quod omnes habuerit: ergo tot habuit, quot nos habemus.
+3. Item, connexio est in virtutibus, sicut Sancti dicunt, et suo loco ostendetur in tertio[^4]: ergo si Adam habuit aliquam virtutem, necesse fuit, quod omnes habuerit: ergo tot habuit, quot nos habemus.
 
 4. Item, aut aliquam virtutem *habemus*, quam non habuit Adam, aut non. Si non: ergo tot virtutes habuit, quot nos habemus. Si sic: aut ergo illius virtutis fuit Adam capax, aut non. Si non: ergo videtur, quod per peccatum creverit in nobis boni capacitas; quod absurdum est dicere. Si sic: cum Deus daret gratiam Adae secundum capacitatem suam, videtur, quod omnem virtutem, quam nobis confert post lapsum, et ipsi Adae contulerit ante lapsum.
 
 **Sed contra:**
-1. Virtus *fortitudinis* consistit in perpessione terribilium[^4]; sed in Adam in statu innocentiae non poterat esse talis perpessio: ergo nec fortitudo.
+1. Virtus *fortitudinis* consistit in perpessione terribilium[^5]; sed in Adam in statu innocentiae non poterat esse talis perpessio: ergo nec fortitudo.
 
-2. Item, *temperantia* consistit in coercendis pravis carnis passionibus[^5]; sed tales non poterant reperiri in natura instituta: ergo nec temperantia.
+2. Item, *temperantia* consistit in coercendis pravis carnis passionibus[^6]; sed tales non poterant reperiri in natura instituta: ergo nec temperantia.
 
-3. Item, *poenitentia* consistit in detestatione malorum perpetratorum[^6]; sed nullo modo contingebat in statu innocentiae de malis commissis dolere: ergo tunc non poterat esse in homine virtus *poenitentiae*.
+3. Item, *poenitentia* consistit in detestatione malorum perpetratorum[^p704-7]; sed nullo modo contingebat in statu innocentiae de malis commissis dolere: ergo tunc non poterat esse in homine virtus *poenitentiae*.
 
 <!-- page 705 -->
 
@@ -95,18 +95,18 @@ Concerning the first point one proceeds thus, and it is asked whether man had as
 
 1. *First*, by Damascene[^1], who says that God made « man surrounded by every virtue and adorned with all goods »: therefore it does not seem that any habit of virtue which is in us was lacking to him.
 
-2. Likewise, on the side of *cognition*[^2] we do not know more things than Adam knew, nor do we have more sciences in us: therefore by parity of reasoning, on the side of *affection*, it does not seem that we have more habits of virtues in us than the first man had.
+2. Likewise, on the side of *cognition* we do not know more things than Adam knew, nor do we have more sciences in us: therefore by parity of reasoning, on the side of *affection*, it does not seem that we have more habits of virtues in us than the first man had.
 
-3. Likewise, there is a connection among the virtues, as the Saints say, and as will be shown in its place in the third [book]: therefore if Adam had any virtue, it was necessary that he had them all: therefore he had as many as we have.
+3. Likewise, there is a connection among the virtues, as the Saints say, and as will be shown in its place in the third [book][^4]: therefore if Adam had any virtue, it was necessary that he had them all: therefore he had as many as we have.
 
 4. Likewise, either we *have* some virtue which Adam did not have, or not. If not: then he had as many virtues as we have. If so: then either Adam was capable of that virtue, or not. If not: then it seems that through sin the capacity for the good has grown in us; which is absurd to say. If so: since God gave grace to Adam according to his capacity, it seems that every virtue which he confers on us after the fall, he also conferred on Adam himself before the fall.
 
 **On the contrary:**
-1. The virtue of *fortitude* consists in the enduring of terrible things[^4]; but in Adam, in the state of innocence, there could be no such enduring: therefore neither [could there be] fortitude.
+1. The virtue of *fortitude* consists in the enduring of terrible things[^5]; but in Adam, in the state of innocence, there could be no such enduring: therefore neither [could there be] fortitude.
 
-2. Likewise, *temperance* consists in restraining the depraved passions of the flesh[^5]; but such [passions] could not be found in established nature: therefore neither [could there be] temperance.
+2. Likewise, *temperance* consists in restraining the depraved passions of the flesh[^6]; but such [passions] could not be found in established nature: therefore neither [could there be] temperance.
 
-3. Likewise, *penance* consists in the detestation of evils committed[^6]; but in the state of innocence it in no way happened that one should grieve over evils committed: therefore at that time the virtue of *penance* could not exist in man.
+3. Likewise, *penance* consists in the detestation of evils committed[^p704-7]; but in the state of innocence it in no way happened that one should grieve over evils committed: therefore at that time the virtue of *penance* could not exist in man.
 
 4. Likewise, whoever has the gift of *perseverance* does not fall from righteousness; but Adam fell from righteousness: therefore he did not have *perseverance*. But many have this in the state of fallen nature: therefore not every virtue which now exists existed in the state of innocence.
 
@@ -136,11 +136,8 @@ But if anyone should ask of what sort were the acts which the virtues had in the
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. **La.** gives the Quaracchi editors' Latin note; **En.** gives its English rendering.
 
-[^1]: **La.** Libr. II. de Fide orthod. c. 12. Vide supra a. 1. q. 2. arg. 3. ad opposit. — Paulo superius pro *habuit* codd. C H R S bb ee et alii bene *habet*, et paulo inferius pro *circumdatum* cod. N *decoratum*.
-    **En.** [John Damascene,] Book II, *On the Orthodox Faith*, c. 12. See above, a. 1, q. 2, arg. 3, to the contrary. — A little above, in place of *habuit* (he had) codices C H R S bb ee and others rightly read *habet* (he has), and a little below, in place of *circumdatum* (surrounded) codex N reads *decoratum* (adorned).
-
-[^2]: **La.** Vide scholion ad praecedentem quaestionem.
-    **En.** See the scholion on the preceding question.
+[^1]: **La.** Libr. II. de Fide orthod. c. 12. Vide supra a. 2. q. 2. arg. 3. ad opposit. — Paulo superius pro *habuit* codd. C H R S bb ee et alii bene *habet*, et paulo inferius pro *circumdatum* cod. N *decoratum*.
+    **En.** [John Damascene,] Book II, *On the Orthodox Faith*, c. 12. See above, a. 2, q. 2, arg. 3, to the contrary. — A little above, in place of *habuit* (he had) codices C H R S bb ee and others rightly read *habet* (he has), and a little below, in place of *circumdatum* (surrounded) codex N reads *decoratum* (adorned).
 
 [^4]: **La.** Dist. 36. q. 1. Cfr. Aristot., VI. Ethic. c. 13.
     **En.** Distinction 36, q. 1. Cf. Aristotle, *Ethics* VI, c. 13.
@@ -151,11 +148,16 @@ But if anyone should ask of what sort were the acts which the virtues had in the
 [^6]: **La.** Cfr. Aristot., III. Ethic. c. 10. seq.
     **En.** Cf. Aristotle, *Ethics* III, c. 10 ff.
 
+[^p704-7]: **La.** Poenitentia vera est, ut docetur in Serm. 25. n. 1. (serm. 9. de Quadrages., olim Ambrosio tribut.), dolor cordis et amaritudo animae pro malis, quae quisque commisit.
+
+    **En.** True penance is, as is taught in Sermon 25, n. 1 (sermon 9 *On Lent*, formerly attributed to Ambrose), sorrow of heart and bitterness of soul for the evils which each one has committed.
+
 [^7]: **La.** Verbum *est* ex codd. E P Q cc et ed. 1 adiicimus. Vat. cum edd. 3, 4 legit sic: *sicut gratiam sanitatum et operationem virtutum*. Exempla, quae hic afferuntur, sumta sunt ex I. Cor. 12, 9. seq.
     **En.** We add the word *est* (is) from codices E P Q cc and ed. 1. The Vatican edition, with edd. 3, 4, reads thus: *sicut gratiam sanitatum et operationem virtutum* (as the grace of healings and the working of miracles). The examples adduced here are taken from 1 Cor. 12:9 ff.
 
-[^8]: **La.** Cfr. August., XIV. de Trin. c. 9. n. 12. — Paulo superius pro *non competit illis*, quod habent codd. F aa bb ee et alii, edd. et multi codd. *non competit aliis*; nostra lectio non modice commendatur tum illis quae proferuntur in corp. et fine huius quaest., tum etiam illis verbis Alex. Hal., S. p. II. q. 91. m. 2. a. 2. § 2: « Dicendum, quod poenitentia reduci habet ad virtutem iustitiae; est enim de speciebus iustitiae, existente statu personae lapsae; non autem fuisset de speciebus illius, si permansisset status naturae conditae; tunc enim esset actus iustitiae, Deo regenti subiectum esse ». Ultima huius sententiae verba lectorem delegant ad August., XIV. de Trin. c. 9. n. 12, ubi docetur, virtutes cardinales quoad suos actus perfectos in utroque statu manere.
-    **En.** Cf. Augustine, *On the Trinity* XIV, c. 9, n. 12. — A little above, in place of *non competit illis* (does not belong to those), which codices F aa bb ee and others have, the editions and many codices read *non competit aliis* (does not belong to others); our reading is not slightly commended both by what is brought forward in the body and at the end of this question, and also by those words of Alexander of Hales, Summa, p. II, q. 91, m. 2, a. 2, § 2: « It must be said that penance is to be reduced to the virtue of justice; for it is among the species of justice, given that the state of the fallen person exists; but it would not have been among the species of that [justice], if the state of created nature had remained; for then it would be an act of justice, [namely] to be subject to God who rules ». The last words of this sentence refer the reader to Augustine, *On the Trinity* XIV, c. 9, n. 12, where it is taught that the cardinal virtues remain, as to their perfect acts, in both states.
+[^8]: **La.** Cfr. August., XIV. de Trin. c. 9. n. 12. — Paulo superius pro *non competit illis*, quod habent codd. F aa bb ee et alii, edd. et multi codd. *non competit aliis*; nostra lectio non modice commendatur tum illis quae proferuntur in corp. et fine huius quaest., tum etiam illis verbis Alex. Hal., S. p. II. q. 91. m. 2. a. 2. § 2: « Dicendum, quod poenitentia reduci habet ad virtutem iustitiae; est enim de speciebus iustitiae, existente statu personae lapsae; non autem fuisset de speciebus illius, si permansisset status naturae conditae; tunc enim esset actus iustitiae, Deo regenti subiectum esse ». Ultima huius sententiae verba lectorem delegant ad August., XIV. de Trin. c. 9. n. 12, ubi docetur, virtutes cardinales quoad suos actus perfectos in aeterna beatitudine manere et additur: «Cui [Deo] regenti esse subditum, si iustitiae est, immortalis est omnino iustitia, nec in illa esse beatitudine desinet, sed talis ac tanta erit, ut perfectior et maior esse non possit. Fortassis et aliae tres virtutes, prudentia sine ullo iam periculo erroris, fortitudo sine molestia tolerandorum malorum, temperantia sine repugnantia libidinum, erunt in illa felicitate; ut prudentiae sit nullum bonum Deo praeponere vel aequare, fortitudinis ei firmissime cohaerere, temperantiae nullo defectu noxio delectari». Deinde eod. loc. Augustinus easdem virtutes explicat quoad actus suos imperfectos, sive respectu eorum quae eis conveniunt in statu miseriae, ut e. g. fortitudinis est molestias perferre.
+
+    **En.** Cf. Augustine, *On the Trinity* XIV, c. 9, n. 12. — A little above, in place of *non competit illis* (does not belong to those), which codices F aa bb ee and others have, the editions and many codices read *non competit aliis* (does not belong to others); our reading is not slightly commended both by what is brought forward in the body and at the end of this question, and also by those words of Alexander of Hales, Summa, p. II, q. 91, m. 2, a. 2, § 2: « It must be said that penance is to be reduced to the virtue of justice; for it is among the species of justice, given that the state of the fallen person exists; but it would not have been among the species of that [justice], if the state of created nature had remained; for then it would be an act of justice, [namely] to be subject to God who rules ». The last words of this sentence refer the reader to Augustine, *On the Trinity* XIV, c. 9, n. 12, where it is taught that the cardinal virtues remain, as to their perfect acts, in eternal happiness, and it is added: «If to be subject to Him [God] who rules belongs to justice, justice is altogether immortal, nor will it cease to be in that happiness, but will be such and so great that it could not be more perfect and greater. Perhaps the other three virtues also — prudence now without any danger of error, fortitude without the trouble of enduring evils, temperance without the resistance of lusts — will be in that felicity; so that it belongs to prudence to set no good before God or equal to Him, to fortitude to cling to Him most firmly, to temperance to take delight in no harmful defect». Then in the same place Augustine explains the same virtues as to their imperfect acts, or in respect of those things which befit them in the state of misery, as e.g. it belongs to fortitude to bear troubles.
 
 [^9]: **La.** Matth. 10, 22: *Qui autem perseveraverit usque in finem* etc. Cfr. August., de Corrept. et gratia, c. 10. n. 26. seqq. — Aliquanto inferius pro *habuerunt* cod. cc et ed. 1 *habuerint*.
     **En.** Matthew 10:22: *But he who shall have persevered unto the end* etc. Cf. Augustine, *On Correction and Grace*, c. 10, n. 26 ff. — Somewhat below, in place of *habuerunt* (they had) codex cc and ed. 1 read *habuerint* (they may have had).
@@ -185,3 +187,5 @@ But if anyone should ask of what sort were the acts which the virtues had in the
 **Cascade-dropout check PASSED:** all 4 pro-args + 4 Sed contra + the full duplex Respondeo + Ad 1.2.3 + Ad 4 + Quaestio incidens + both SCHOLION parts read against both 450 dpi column bands of pp.704–706. Body seams 704→705 (SC3 *poenitentiae* ‖ SC4 *qui habet donum perseverantiae*) and 705→706 (SCHOLION I *Eadem sen-‖tentia etiam Dionysio Carth.*) grammatically continuous. No mid-page splice; OCR complete.
 
 **No [?] flags.** Marker pairing OK (9 La = 9 En = 9 defs; markers [^1][^2][^4][^5][^6][^7][^8][^9][^10] present in both bodies).
+
+**Added 2026-12-23.** n. 7 of p. 704; the quotation from Augustine in n. 2 of p. 705 ([^8]), where *in aeterna beatitudine* had been replaced by *in utroque statu*; the markers of p. 704, which had stood one note off, set at their printed places, and n. 2 of that page moved to the preceding question, where it belongs, from the archive page image.

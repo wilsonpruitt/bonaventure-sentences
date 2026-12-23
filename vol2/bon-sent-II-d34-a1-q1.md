@@ -78,9 +78,9 @@ Propter has igitur deductiones et consimiles, quae in obiiciendo adductae sunt, 
 
 Ad obiectorum autem manifestationem intelligendum est, quod malum *culpae*, de quo est hic sermo, quod quidem consistit circa rationalem creaturam, tripliciter potest circa ipsam consistere et considerari: aut quantum ad *exteriorem effectum*, aut quantum ad *interiorem*[^19], aut quantum ad *habitum*. Malum enim sive peccatum dicitur aliquando *actus exterior*, aliquando *habitus interior*, aliquando *actus interior*. Unde *actus* furandi est malus, et *voluntas* furandi in actu est mala, et *habilitatio* sive habitualis affectio ad furandum est mala. Secundum igitur quod malum dicitur *opus exterius*, sic nec est primum in genere *entis* nec in genere *mali*, quoniam actus exterior causatur ab actu interiori, et malitia actus exterioris a malitia voluntatis interioris[^20]. — Secundum autem quod malum dicitur *malus habitus*, similiter nec est primum in genere *entis* nec in genere *mali*. Nam malus habitus a malo actu causatur: quia enim mala facimus, mali sumus[^21]. — Secundum autem quod malum dicitur *malus actus interior*, sic potest esse primum in genere *mali*, sed non in genere *entis*. In genere *mali* potest esse primum, sicut patet in prima deordinatione voluntatis luciferi, ante quam nulla praecesserat malitia; nec tamen potest esse principium in genere entis. Actus enim omnis a potentia procedit, et illa est posterior, tanquam effectus posterior est causa[^22]. Et quoniam potentia illa bona est et de genere bonorum, patet, quod malum originem habet a bono. — Et concedendae sunt rationes hoc ostendentes.
 
-1. Ad illud vero quod obiicitur de auctoritate Domini in Matthaeo, et de Glossa, dicendum, quod tam textus quam Glossa intelligitur de malo, secundum quod consideratur circa actum exteriorem; et hoc quidem manifestum est per ipsum textum consequentem.
+1. Ad illud vero quod obiicitur de auctoritate Domini in Matthaeo, et de Glossa, dicendum, quod tam textus quam Glossa intelligitur de malo, secundum quod consideratur circa actum exteriorem; et hoc quidem manifestum est per ipsum textum consequentem[^p804-9].
 
-2. Ad illud quod obiicitur de maxima illa: *Cuius causa bona* etc.: dicendum, quod illa maxima intelligenda est *per se* sive secundum se, videlicet si causat in quantum *bona*, et est bona, secundum quod *causat*. Hoc non est verum in proposito, quia si concedatur, quod bonum sit principium mali, non tamen conceditur, quod sit principium mali, secundum
+2. Ad illud quod obiicitur de maxima illa: *Cuius causa bona* etc.: dicendum, quod illa maxima intelligenda est *per se* sive secundum se, videlicet si causat in quantum *bona*, et est bona, secundum quod *causat*. Hoc non est verum in proposito, quia si[^p804-10] concedatur, quod bonum sit principium mali, non tamen conceditur, quod sit principium mali, secundum
 
 <!-- page 805 -->
 
@@ -154,9 +154,9 @@ Therefore on account of these deductions and similar ones, which have been adduc
 
 But for the clarification of the objections it must be understood that the evil *of guilt*, of which the discourse here is, which indeed consists about the rational creature, can consist and be considered about it in three ways: either as to the *exterior effect*, or as to the *interior*[^19], or as to the *habit*. For evil or sin is called sometimes an *exterior act*, sometimes an *interior habit*, sometimes an *interior act*. Whence the *act* of stealing is evil, and the *will* of stealing in act is evil, and the *aptitude* or habitual affection toward stealing is evil. Therefore insofar as evil is called an *exterior work*, thus it is not first either in the genus of *being* or in the genus of *evil*, since the exterior act is caused by the interior act, and the malice of the exterior act by the malice of the interior will[^20]. — But insofar as evil is called an *evil habit*, likewise it is not first either in the genus of *being* or in the genus of *evil*. For an evil habit is caused by an evil act: for because we do evils, we are evil[^21]. — But insofar as evil is called an *evil interior act*, thus it can be first in the genus of *evil*, but not in the genus of *being*. In the genus of *evil* it can be first, as is plain in the first disordering of the will of Lucifer, before which no malice had preceded; nor yet can it be a principle in the genus of being. For every act proceeds from a potency, and that is posterior, as the effect is posterior to the cause[^22]. And since that potency is good and of the genus of goods, it is plain that evil has its origin from the good. — And the reasons showing this are to be granted.
 
-1. To that indeed which is objected from the authority of the Lord in Matthew, and from the Gloss, it must be said that both the text and the Gloss are understood of evil, insofar as it is considered about the exterior act; and this indeed is manifest from the text which follows.
+1. To that indeed which is objected from the authority of the Lord in Matthew, and from the Gloss, it must be said that both the text and the Gloss are understood of evil, insofar as it is considered about the exterior act; and this indeed is manifest from the text which follows[^p804-9].
 
-2. To that which is objected from that maxim: *That whose cause is good* etc.: it must be said that that maxim is to be understood *per se* or in itself, namely if it causes insofar as it is *good*, and is good insofar as it *causes*. This is not true in the case at hand, because, even if it be conceded that the good is the principle of evil, yet it is not conceded that it is the principle of evil insofar as it is good.
+2. To that which is objected from that maxim: *That whose cause is good* etc.: it must be said that that maxim is to be understood *per se* or in itself, namely if it causes insofar as it is *good*, and is good insofar as it *causes*. This is not true in the case at hand, because, even if[^p804-10] it be conceded that the good is the principle of evil, yet it is not conceded that it is the principle of evil insofar as it is good.
 
 <!-- page 805 -->
 
@@ -227,8 +227,8 @@ To that which is asked last, whether a first evil is to be posited, the answer i
 [^15]: **La.** Cap. 11. n. 15. — Seq. textus est ibid. c. 10. n. 14. — Cfr. supra d. 31. a. 1. q. 1. in corp.
     **En.** Chapter 11. n. 15. — The following text is ibid. c. 10. n. 14. — Cfr. above d. 31. a. 1. q. 1. in the body.
 
-[^16]: **La.** Cap. 12. n. 16. — In testimonio allato pro *ratiunculis* plures codd., ut F I X Z, cum ed. 1 exhibent *minusculis*, alii, ut F W bb, cum edd. 2, 3, 4 *minusculis*. — Aliquantulum prius pro *quomodo error* codd. H T substituunt *quod error*.
-    **En.** Chapter 12. n. 16. — In the testimony adduced, for *ratiunculis* several codd., as F I X Z, with ed. 1 give *minusculis*, others, as F W bb, with edd. 2, 3, 4 *minusculis*. — A little before, for *quomodo error* codd. H T substitute *quod error*.
+[^16]: **La.** Cap. 12. n. 16. — In testimonio allato pro *ratiunculis* plures codd., ut F I X Z, cum ed. 1 exhibent *munusculis*, alii, ut F W bb, cum edd. 2, 3, 4 *minusculis*. — Aliquantulum prius pro *quomodo error* codd. H T substituunt *quod error*.
+    **En.** Chapter 12. n. 16. — In the testimony adduced, for *ratiunculis* several codd., as F I X Z, with ed. 1 give *munusculis* ("little gifts"), others, as F W bb, with edd. 2, 3, 4 *minusculis* ("very small"). — A little before, for *quomodo error* codd. H T substitute *quod error*.
 
 [^17]: **La.** Cap. 14. n. 22.
     **En.** Chapter 14. n. 22.
@@ -242,11 +242,20 @@ To that which is asked last, whether a first evil is to be posited, the answer i
 [^20]: **La.** Vide infra d. 42. a. 1. q. 1. seq.
     **En.** See below d. 42. a. 1. q. 1. seq.
 
-[^21]: **La.** Cfr. supra pag. 718.
-    **En.** Cfr. above p. 718.
+[^21]: **La.** Cfr. supra pag. 718, nota 9.
+
+    **En.** Cfr. above p. 718, note 9.
 
 [^22]: **La.** Aristot., IX. Metaph., text. 19. (VIII. c. 9.): *Patet igitur, quod malum non est praeter res; malum namque natura posterius potentia est* etc. — Paulo superius cod. bb *et ille* pro *et illa*. In nostra lectione *illa* est ablativus.
     **En.** Aristotle, IX. *Metaphysics*, text. 19. (VIII. c. 9.): *It is plain therefore that evil is not apart from things; for evil is by nature posterior to potency* etc. — A little above, cod. bb [reads] *et ille* for *et illa*. In our reading *illa* is ablative.
+
+[^p804-9]: **La.** Scilicet ex v. 20: *Igitur ex fructibus eorum cognoscetis eos.*
+
+    **En.** Namely from v. 20: *Wherefore by their fruits you shall know them.*
+
+[^p804-10]: **La.** Vat. cum edd. 3, 4 *etsi*.
+
+    **En.** The Vatican with editions 3, 4 [reads] *etsi* ("although").
 
 [^23]: **La.** Aristot., IX. Metaph. text. 3. et 10. (VIII. c. 2. et 5.).
     **En.** Aristotle, IX. *Metaphysics* text. 3. and 10. (VIII. c. 2. and 5.).
@@ -283,3 +292,5 @@ To that which is asked last, whether a first evil is to be posited, the answer i
 **Cascade-dropout check.** PASSED. Both column bands of each of pp. 802–805 read top→bottom. The p.802/803 seam (inside fundamentum 1, `…a libero ar-/bitrium…`), p.803/804 seam (Contra 5 → Conclusio), and p.804/805 seam (inside Ad obiectum 3, `…contra-/riorum`) are each grammatically continuous. No mid-paragraph splice signature found. The shared p.802 footer block is accounted across divisio (NOTAE + fundamenta-source notes) and this q1 ([^1]–[^3]); the shared p.805 footer block is split q1 ([^23]–[^26]) vs forwarded-to-q2.
 
 **[?] flags.** None.
+
+**Added 2026-12-23.** nn. 9 and 10 of p. 804 (the run listed in the OCR is the page's marginal titles, which this edition does not carry); two words in [^16] and [^21], from the archive page image.
