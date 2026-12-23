@@ -138,9 +138,9 @@ I RESPOND: It must be said that God *does not restrain wills* on account of the 
 
     **En.** The Vatican edition reads *poenis* ['penalties'] [for *peius*].
 
-[^8]: **La.** Cfr. B. Albert., hic a. 4; Ægid. R., hic dub. lit. 2, S. c. Gent. III. c. 103. seqq. — B. Albert., hic a. 12. — Petr. a Tar., hic q. 3. a. 3.
+[^8]: **La.** Cfr. B. Albert., hic a. 4; Ægid. R., hic dub. lit. 2.
 
-    **En.** Cf. B. Albert here a. 4; Ægidius Romanus here in the *dubia circa litteram* 2; *Summa contra Gentiles* III, c. 103 ff. — B. Albert here a. 12. — Petrus a Tarantasia here q. 3, a. 3.
+    **En.** Cf. B. Albert here a. 4; Ægidius Romanus here in the *dubia circa litteram* 2.
 
 [^9]: **La.** Vide supra a. 2. q. 2.
 
@@ -185,3 +185,5 @@ I RESPOND: It must be said that God *does not restrain wills* on account of the 
 - Running heads: p.206 = `SENTENTIARUM LIB. II.` (left page); p.207 = `DISTINCTIO VII.` 207 (right page; the OCR's `DISTINCTIO VI[I.` is bracket-noise — the page belongs to DIST. VII still, since DIST. VIII opens on p.207 L-col bottom and the new running head only takes effect on p.208).
 
 **No [?] flags** — all 13 superscripts + the clean incoming + the cross-distinction NOTAE split + the OCR-garbled `DuB./DuR.` titles + the marginal-gloss anchors verified column-by-column on the cached `/tmp/colcrop/vol2-p20{6,7}-{L,R}-{0..2}.png` and `raw/vision/vol2/p-20{6,7}.png` 450 dpi extractions.
+
+**Settled 2026-12-23.** Some words that are not printed taken out of note 8, p. 206, from the archive page image.

@@ -112,9 +112,9 @@ Here it is wont to be asked whether in the confirmation itself the Angels were b
 
     **En.** Codices B C E [read] *acceperunt* ("they received").
 
-[^8]: **La.** Cod. Erf. annotat: Hic non tenetur Magister. — Nec [?]
+[^8]: **La.** Cod. Erf. annotat: *Hic non tenetur Magister.* — Nec S. Bonav. hanc sententiam approbat. Cfr. Comment. hic a. 3. q. 2.
 
-    **En.** The Erfurt codex annotates: Here the Master is not followed. — Nor [?] *(the printed p.144 footnote breaks off at* Nec *at the L→R column edge; full continuation to be confirmed in the d.10 600 dpi polish pass).*
+    **En.** The Erfurt codex annotates: *Here the Master is not followed.* — Nor does St. Bonaventure approve this opinion. Cf. the Commentary here, a. 3, q. 2.
 
 ## Notes
 
@@ -126,3 +126,5 @@ Here it is wont to be asked whether in the confirmation itself the Angels were b
 - **Apparatus crosswalk (per-page footer → continuous renumber 1–8):** p.143 main-stream ¹ → [^1]; p.143 `NOTAE AD LIBR. SENTENTIARUM` ¹ → [^2]; p.143 main-stream ² ³ ⁴ → [^3] [^4] [^5]; p.144 L-column main-stream ¹ ² ³ → [^6] [^7] [^8].
 - **One `[?]` flag — [^8] tail.** The p.144 L-column note ³ reads `Cod. Erf. annotat: Hic non tenetur Magister. — Nec` and visibly breaks off at *Nec* at the L→R column edge on the 450 dpi crop (the raw OCR line 10713 merges the R-column `q. 2.` bleed and the `NOTAE AD COMMENTARIUM` note ² into the same physical line). The continuation after *Nec* is not resolvable at 450 dpi. Parked for the **d.10 600 dpi polish-blocker** (no separate `manual-review` file for Vol II per the override).
 - Marginal editorial glosses trimmed per CLAUDE.md (`Dubium 1`, `Dubium 2`, `Notandum`, `Opinio falsa quorundam`, `Ad 1. quaestionem`, `Ad 2. quaestionem`, `solut. 1`, `Solutio 2. Magistro probata`).
+
+**Settled 2026-12-23.** The end of note 8, p. 144, from the archive page image.

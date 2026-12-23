@@ -141,9 +141,9 @@ That which is added: *And let them be for signs and seasons,* *Dubium 4.* *and d
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering in the footer of each printed page; here they are renumbered continuously across pp. 333–335.
 
-[^1]: **La.** Gen. 1, 6. 7. — Teste cod. Erf., haec et sequentia usque ad cap. VII. sumpta sunt ex Gandolpho, *Sent.* II. c. 37.
+[^1]: **La.** Gen. 1, 6. 7. — Testante cod. Erf., haec et sequentia usque ad cap. VII. sumta sunt ex Gandolpho, *Sent.* II. c. 57.
 
-     **En.** Gen. 1:6–7. — According to the witness of codex Erf., these [words] and what follows up to cap. VII are taken from Gandulph, *Sentences* II c. 37.
+     **En.** Gen. 1:6–7. — According to the witness of codex Erf., these [words] and what follows up to cap. VII are taken from Gandulph, *Sentences* II c. 57.
 
 [^2]: **La.** *Hexaëm.* ad v. 6. Hic textus, qui excurrit usque in cap. IV, habetur in *Glossa ordinaria* fere ad verbum. — Locus sequens s. Scripturae est Ps. 103, 3.
 
@@ -199,3 +199,5 @@ That which is added: *And let them be for signs and seasons,* *Dubium 4.* *and d
 - 13 apparatus entries: p.333 footer NOTAE 1–6 → `[^1]`–`[^6]`; p.334 footer NOTAE 1–6 (split L/R) → `[^7]`–`[^12]`; p.335 footer NOTA 1 → `[^13]`.
 - The two p.333 Bonaventure-side variant notes above the dividing line (*Vat. cum uno alteroque cod. quando.* and *Art. 2. q. 2. — Cfr. etiam supra d. I. p. I. dub. 1...*) are body-anchored on the *Commentarius* side of p.333 and therefore belong to the adjacent `d14-p1-divisio` / `d14-p1-a1-q1` chunks (Vol II cross-chunk footer-split convention). Verify capture when those chunks are promoted.
 - **Polish-blocker resolution 2026-05-25 (600 dpi).** All three Dubium-label `[?]` flags resolved against `raw/vision/vol2/r600/p-{333,334,335}-r600.png`. Pars II numbering is continuous (NOT reset): Cap. VII = *Dubium 1.* + *Dubium 2.*; Cap. IX = *Dubium 3.* (RESOLVED — real label, both Lat. + Eng.); Cap. X = *Dubium 4.* (the prior `Dubium 1.` reading was a column-gutter mis-read at 450 dpi — corrected to *Dubium 4.* both Lat. + Eng.). Pars I separately runs Cap. IV *Dubium 1./2.*, Cap. VI *Dubium 3.*
+
+**Settled 2026-12-23.** Note 1, p. 333, from the archive page image.

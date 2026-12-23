@@ -189,9 +189,9 @@ It is also to be known that the evil angels can do *certain* things by the subtl
 
     **En.** Augustine, loc. cit., c. 8, n. 13.
 
-[^16]: **La.** Vat. cum paucis edd. voci *ista* praefigit *ad*, et paulo post sola Vat. *si* pro *sed*, *subtilitate* pro *subtilitate* [?].
+[^16]: **La.** Vat. cum paucis edd. voci *ista* praefigit *ad*, et paulo post sola Vat. *si pro subtilitate* pro *sed pro subtilitate*.
 
-    **En.** The Vatican edition, with a few editions, prefixes *ad* to the word *ista*, and a little after, the Vatican edition alone [reads] *si* for *sed*, and *subtilitate* for *subtilitate* [?]. *(The terminal orthographic variant pair in this note is indistinct at 450 dpi — parked for the d.10 polish-blocker.)*
+    **En.** The Vatican edition, with a few editions, prefixes *ad* to the word *ista*, and a little after, the Vatican edition alone [reads] *si pro subtilitate* ("if in proportion to the subtlety") for *sed pro subtilitate* ("but in proportion to the subtlety").
 
 [^17]: **La.** Hoc totum cap. mutuatum est ex August., loc. cit., pluribus omissis et mutilis.
 
@@ -229,3 +229,5 @@ It is also to be known that the evil angels can do *certain* things by the subtl
 - **Page-break placement.** Two-column-by-chapter Lombard layout; page breaks set at the running-head boundaries in chapter-reading order: `<!-- page 171 -->` mid-Cap. II (after *ergo et boni* / before *Angeli et mali ad utrumque*); `<!-- page 172 -->` mid-Cap. VI (after *infirmae cogitationi* / before *quid possit occurrere*); `<!-- page 173 -->` mid-Cap. X (after *quia non permittuntur.* / before *Neque enim occurrit alia ratio*).
 - **One `[?]` flag, parked for the d.10 polish-blocker.** p.172 footer note 3 → [^16]: the terminal orthographic variant pair (`subtilitate` pro `subtilitate`) is indistinct at 450 dpi (an orthographic, not lexical, variant; the lexical content of the note — Vat. prefixes *ad* to *ista*, and reads *si* for *sed* — is secure). Resolve at 600 dpi in the d.1–d.10 polish-blocker. All other 20 superscripts + the three page-footers + the p.170 cross-distinction `NOTAE AD LIBR. SENTENTIARUM` split verified on the crops.
 - **Outgoing boundary (note for the d7-p1-divisio build).** This littera ends mid-p.173 at Cap. X's close (*…quae concessit, ut possint».*, raw 12653); the `COMMENTARIUS IN DISTINCTIONEM VII. Pars I.` opens immediately below on p.173 (raw 12656 — next chunk `bon-sent-II-d7-p1-divisio`). p.173's footer apparatus (if any) is the divisio's, not this littera's — resolve at that build, no backfill here.
+
+**Settled 2026-12-23.** Note 16, p. 172, from the archive page image.

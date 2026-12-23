@@ -95,9 +95,9 @@ The second with respect to the differences according to which they are distingui
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. They are renumbered 1–2 within this chunk; in the Quaracchi printed page they are notes 7 and 8 of the page-38 footer (see Notes for the page-by-page crosswalk).
 
-[^1]: **La.** Vide infra d. 36. a. 3. q. 1. — [?] In the OCR the marker at *In prima* is an isolated `*`, which in the Quaracchi divisio may be a diagram-brace rather than note 7; the page-38 footer-to-body split here is OCR-linearization-approximate. To be confirmed against the 600 dpi PDF (printed p. 38 = PDF p. 60) at the d.10 polish-blocker.
+[^1]: **La.** In Vat. additur *praemisso, quare rationalis creatura facta sit*.
 
-    **En.** See below d. 36, a. 3, q. 1. — [?] In the OCR the marker at *In the first* is an isolated `*`, which in the Quaracchi divisio may be a diagram-brace rather than note 7; the page-38 footer-to-body split here is OCR-linearization-approximate. To be confirmed against the 600 dpi PDF (printed p. 38 = PDF p. 60) at the d.10 polish-blocker.
+    **En.** In the Vatican edition is added *having premised why the rational creature was made*.
 
 [^2]: **La.** In Vat. additur praemisso, *quare rationalis creatura facta sit.*
 
@@ -116,3 +116,5 @@ The second with respect to the differences according to which they are distingui
 **Marginal glosses trimmed.** Editorial side-glosses bleeding inline per CLAUDE.md are not rendered. The `IN culpae` fragment at raw line 3321 is two-column bleed: `IN` belongs to the *COMMENTARIUS IN DISTINCTIONEM I* header, `culpae` is the tail of d1-p1-dubia DUB V (now carrying that chunk's [^21] anchor).
 
 **No scholion.** A divisio chunk carries no Quaracchi SCHOLION block.
+
+**Settled 2026-12-23.** Note 1, which had the text of the note to the preceding Dub. V, p. 38 n. 8, from the archive page image.
