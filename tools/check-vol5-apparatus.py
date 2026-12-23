@@ -8277,6 +8277,32 @@ KNOWN_TOTALS_VOL9 = {
     382: 9,  # post-pentecosten-7-s1
     383: 9,  # post-pentecosten-7-s1
     384: 17,  # nn. 1-7 post-pentecosten-7-s2, nn. 8-14 its s3, nn. 15-17 post-pentecosten-8-s1
+    385: 9,  # post-pentecosten-8-s1
+    386: 10,  # post-pentecosten-8-s1
+    387: 15,  # nn. 1-3 post-pentecosten-8-s1, nn. 4-9 its s2, nn. 10-13 its s3, nn. 14-15 post-pentecosten-9-s1
+    388: 8,  # post-pentecosten-9-s1
+    389: 9,  # post-pentecosten-9-s1
+    390: 9,  # nn. 1-2 post-pentecosten-9-s1, nn. 3-9 its s2 (n. 3 runs over the gutter)
+    391: 13,  # post-pentecosten-9-s2
+    392: 13,  # nn. 1-9 post-pentecosten-9-s2 (nn. 5-9 its Schema), nn. 10-13 post-pentecosten-10-s1
+    393: 6,  # post-pentecosten-10-s1
+    394: 11,  # nn. 1-3 post-pentecosten-10-s1, nn. 4-11 its s2
+    395: 11,  # nn. 1-6 post-pentecosten-10-s3, nn. 7-11 post-pentecosten-11-s1
+    396: 7,  # post-pentecosten-11-s1
+    397: 9,  # nn. 1-7 post-pentecosten-11-s1, nn. 8-9 its s2
+    398: 9,  # nn. 1-4 post-pentecosten-11-s2, nn. 5-9 post-pentecosten-12-s1
+    399: 10,  # post-pentecosten-12-s1
+    400: 7,  # post-pentecosten-12-s1
+    401: 12,  # nn. 1-5 post-pentecosten-12-s1, nn. 6-12 its s2
+    402: 11,  # nn. 1-5 post-pentecosten-12-s2, nn. 6-11 its s3
+    403: 7,  # n. 1 post-pentecosten-12-s3, nn. 2-7 post-pentecosten-13-s1
+    404: 7,  # post-pentecosten-13-s1
+    405: 8,  # nn. 1-6 post-pentecosten-13-s1, nn. 7-8 its s2
+    406: 13,  # nn. 1-4 post-pentecosten-13-s2, nn. 5-11 its s3, nn. 12-13 its s4
+    407: 10,  # nn. 1-4 post-pentecosten-13-s4, nn. 5-10 post-pentecosten-14-s1
+    408: 9,  # post-pentecosten-14-s1
+    409: 10,  # post-pentecosten-14-s1
+    410: 13,  # nn. 1-2 post-pentecosten-14-s1, nn. 3-13 its s2
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -1558,6 +1558,8 @@ PRINTED_SLIPS = [
      "ruling 343 — p. 228 n. 15 prints `II. Cor. 1, 27`"),
     ("bon-stemp-post-pentecosten-2-s3", "apparatus:p364-4", "p364-4", "Ioan 7:22", "Luc 7:22",
      "p. 364 n. 4 prints `Ioan. 7, 22`; the body reads `Lucae septimo: Caeci vident`"),
+    ("bon-stemp-post-pentecosten-8-s1", "apparatus:p387-1", "p387-1", "Prov 8:21", "Prov 18:21",
+     "p. 387 n. 1 prints `Prov. 8, 21`; the body quotes `mors et vita in manu linguae`, Prov 18:21"),
 ]
 
 
@@ -1572,6 +1574,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-stemp-post-pentecosten-9-s2", "latin_body", "ibid", "unbind"),  # `et ibidem: Intret in conspectu tuo` is Psalm 87, not 1 Peter 4,7; p391-7 carries it
     ("bon-stemp-pentecoste-s10", "apparatus:p346-2", "ibid.", "unbind"),  # the opusculum de Triplici Via, not Isa 4,4
     ("bon-stemp-resurrectio-s3", "latin_body", "ibid", "unbind"),  # `sequitur ibidem decimo quinto` is 2 Kings 15, not 14; p278-12 carries both
     ("bon-stemp-coena-domini-s1", "apparatus:p249-4", "ibid", "unbind"),
