@@ -101,7 +101,7 @@ The sinner, then, set as it were in the middle, is first *invited* to penance an
 
 I. Now in the Scriptures there can be found a fourfold *reason* or cause which invites us to penance.
 
-The first is the *softening of the severity* of God, of which it is said in the eighteenth chapter of Jeremias[^p370-10]: *If that nation shall do penance for its evil, which I have spoken against it, I also will do penance over the evil that I have thought to do to it;* as if he said: otherwise my wrath will not be softened; in the second chapter of Ecclesiasticus: *If we do not penance, we shall fall into the hands of the Lord and not into the hands of men.* For *it is a fearful thing to fall into the hands of the living God,* as is said in the tenth chapter to the Hebrews.
+The first is the *softening of the severity* of God, of which it is said in the eighteenth chapter of Jeremias[^p370-10]: *If that nation shall do penance for its evil, which I have spoken against it, I also will do penance over the evil that I have thought to do to it;*[^tr-penance] as if he said: otherwise my wrath will not be softened; in the second chapter of Ecclesiasticus: *If we do not penance, we shall fall into the hands of the Lord and not into the hands of men.* For *it is a fearful thing to fall into the hands of the living God,* as is said in the tenth chapter to the Hebrews.
 
 The second is the *avoiding of calamity* everlasting; in the thirteenth chapter of Luke[^p370-11]: *Unless you have penance, you shall all likewise perish,* namely by the peril of everlasting damnation, of which it is said in the sixteenth chapter of the Apocalypse: *They gnawed their tongues for sorrow, and they blasphemed the God of heaven for their sorrows and wounds, and did not penance for their works.*
 
@@ -278,6 +278,8 @@ But because there is no joy in heaven except after perfect penance, he instructs
 [^p372-13]: **La.** Vers. 8. seqq.; sequitur Matth. 3, 8.
 
      **En.** Vers. 8 ff.; there follows Matt. 3, 8.
+
+[^tr-penance]: **En.** Translator's note: the Latin is *agam et ego poenitentiam*, the same words as for the nation's penance, and the sermon rests on them. The Douay has "I also will repent of the evil". Said of God it means that he turns from the punishment, not that he has done wrong.
 
 [^tr-codex]: **En.** Translator's note: A is an old manuscript of the Ambrosian Library in Milan, B one in Paris. The editors print codex A's sermons as outlines (*schemata*), "for the most part, alas, too brief", which a scribe had shortened (p. 29, note 11).
 

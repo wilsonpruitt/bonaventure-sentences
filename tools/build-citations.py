@@ -392,6 +392,10 @@ def scan_scripture_apparatus(text, cfg):
             # second number another coordinate (`Sent.`, `q.`, `n.` …) follows it, and
             # never across a paragraph break (`…et Iacob.` + reply numerals `1. 2.`).
             pm = POINT_VERSE_RE.match(text, m.end())
+            if pm and key == "Ps":           # `Psalm. 104. 105. et 135`: a list of whole Psalms, not Ps 104:105
+                more = re.match(r"\.?\s*(?:et\s+)?(\d{1,3})\b(?!\s*,)", text[pm.end():])
+                if more and chap < int(pm.group(1)) < int(more.group(1)):
+                    pm = None
             if pm:
                 verse, raw = int(pm.group(1)), raw + pm.group(0)
         # Abbreviations that collide with a non-scripture sense are admitted only in
@@ -609,6 +613,8 @@ def scan_scripture_body(text, cfg):
     for m in pat.finditer(text):
         if not m.group(1)[0].isupper():
             continue
+        if m.group(1).startswith("Genes") and text[: m.start()].endswith("super "):
+            continue                         # `Augustinus super Genesis undecimo`: his eleventh book, not Gen 11
         key = body_map.get(m.group(1)) or body_map.get(m.group(1).capitalize())
         if not key:
             continue
@@ -2400,6 +2406,10 @@ def extract(chunks, cfg, by_locus, by_dist, by_page, by_id):
 
             lucam_spans = luc_spans(text)
             joined = None
+            # Where each chapter reference opens in the body: a note's `Vers. N` belongs to the LAST of
+            # them before its marker (`Genesis trigesimo secundo. ...; Marci nono[^5]` + `Vers. 44` is Mark).
+            opens = [] if is_app else sorted(q["pos"] for sc in (scan_scripture_body, scan_scripture_evangelist)
+                                             for q in sc(text, cfg) if q.get("sub") == "body-ordinal")
             if is_app:
                 host = c.latin_body if f"[^{app_label}]" in c.latin_body else c.scholion
                 if (c.cid, app_label) not in BOOK_ONLY_REFUSED:
@@ -2421,7 +2431,12 @@ def extract(chunks, cfg, by_locus, by_dist, by_page, by_id):
 
                     # Tier B join: body chapter + anchor -> apparatus `Vers. N`.
                     if rec.get("sub") == "body-ordinal" and anchor and anchor in c.apparatus:
-                        vm = VERS_RE.search(c.apparatus[anchor])
+                        end = rec["pos"] + len(rec["raw"])
+                        mark = ANCHOR_RE.search(text, end, end + 60)
+                        later = next((p for p in opens if end <= p < mark.start()), None)
+                        # `ad Galatas quinto; et ad Romanos septimo[^2]`: one pair, one note, and its `Vers.` is the first's
+                        pair = later is not None and re.fullmatch(r"[;,.]?\s+et\s+(?:\w+\s+)?", text[end:later])
+                        vm = None if later is not None and not pair else VERS_RE.search(c.apparatus[anchor])
                         if vm:
                             rec["verse"] = int(vm.group(1))
                             rec["conf"] = "B"
