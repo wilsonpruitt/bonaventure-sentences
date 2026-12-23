@@ -8103,6 +8103,21 @@ KNOWN_TOTALS_VOL9 = {
     355: 11,  # trinitas
     356: 11,  # trinitas
     357: 10,  # nn. 1-6 trinitas, nn. 7-10 post-pentecosten-2-s1
+    358: 6,  # post-pentecosten-2-s1
+    359: 11,  # post-pentecosten-2-s1
+    360: 13,  # nn. 1-2 post-pentecosten-2-s1, nn. 3-11 its s2, nn. 12-13 its s3
+    361: 8,  # post-pentecosten-2-s3
+    362: 7,  # post-pentecosten-2-s3
+    363: 10,  # post-pentecosten-2-s3
+    364: 10,  # nn. 1-5 post-pentecosten-2-s3, nn. 6-10 its s4 (n. 6 runs over the gutter)
+    365: 9,  # post-pentecosten-2-s4
+    366: 12,  # nn. 1-10 post-pentecosten-2-s4, nn. 11-12 post-pentecosten-3-s1
+    367: 11,  # post-pentecosten-3-s1
+    368: 9,  # post-pentecosten-3-s1
+    369: 7,  # nn. 1-4 post-pentecosten-3-s1, nn. 5-7 its s2
+    370: 13,  # nn. 1-3 post-pentecosten-3-s2, nn. 4-7 its s3, nn. 8-13 its s4
+    371: 13,  # post-pentecosten-3-s4
+    372: 15,  # nn. 1-13 post-pentecosten-3-s4 (nn. 3-13 its Schema), nn. 14-15 post-pentecosten-4-s1
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,

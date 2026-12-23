@@ -1556,6 +1556,8 @@ PRINTED_SLIPS = [
     # Vol VIII ruling 343 (the Opusc. X Gate B).
     ("bon-vit-add6-n160-177", "apparatus:p228-15", "p228-15", "2Cor 1:27", "2Cor 11:27",
      "ruling 343 — p. 228 n. 15 prints `II. Cor. 1, 27`"),
+    ("bon-stemp-post-pentecosten-2-s3", "apparatus:p364-4", "p364-4", "Ioan 7:22", "Luc 7:22",
+     "p. 364 n. 4 prints `Ioan. 7, 22`; the body reads `Lucae septimo: Caeci vident`"),
 ]
 
 
@@ -1728,6 +1730,12 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-post-pentecosten-3-s1", "apparatus:p369-1", "d. 11. a. 3. q. 2.",
+     "Printed slip. II Sent. d. 11 has two articles only; a. 2. q. 2 (on the increase of the guardian Angel's joy) is probably meant. The digits on the page are clear."),
+    ("bon-stemp-post-pentecosten-2-s3", "apparatus:p360-12", "tom. IV. pag. 41",
+     "`cfr. Hauréau, Notices et Extraits etc., tom. IV. pag. 41` is a page of Hauréau, not of Tome IV of this edition. NOT a printed slip; no corpus target."),
+    ("bon-stemp-post-pentecosten-2-s3", "apparatus:p360-12", "pag. 295",
+     "`P. Fidelis a Fanna, Ratio etc., pag. 295` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-post-pentecosten-1-s2", "apparatus:p349-5", "tom. IV. pag. 42",
      "`ab Hauréau, Notices et extraits etc., tom. IV. pag. 42` is a page of Hauréau's *Notices et extraits*, not of Tome IV of this edition. NOT a printed slip; no corpus target."),
     ("bon-stemp-post-pentecosten-1-s2", "apparatus:p349-5", "tom. III. pag. 280",
