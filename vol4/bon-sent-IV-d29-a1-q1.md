@@ -74,7 +74,7 @@ Sed ratio huius sumitur a diversis diversimode. Quidam enim dicunt, quod hoc est
 
 <!-- page 701 -->
 
-**III.** Circa solutionem 3. quaestionis omnes conveniunt. Quod autem in solut. ad 3. determinatur de potestate Summi Pontificis, quod possit praecipere acceptationem episcopatus, hoc approbat S. Thomas (locis citt. a. 4. ad 4; a. 6. ad 4.), sed ibi non facit mentionem de illa restrictione, quam ponit Bonav., scilicet de eo qui insufficientiam suam scit et periculum animae suae rationabiliter timet. — De ipsa quaestione praeter S. Thom.: Scot., loc. cit. n. 12. — [?] Albert., supra d. 28. a. 4. — Petr. a Tar., hic a. 4. — Richard. a Med., hic a. 1. q. 4.
+**III.** Circa solutionem 3. quaestionis omnes conveniunt. Quod autem in solut. ad 3. determinatur de potestate Summi Pontificis, quod possit praecipere acceptationem episcopatus, hoc approbat S. Thomas (locis citt. a. 4. ad 4; a. 6. ad 4.), sed ibi non facit mentionem de illa restrictione, quam ponit Bonav., scilicet de eo qui insufficientiam suam scit et periculum animae suae rationabiliter timet. — De ipsa quaestione praeter S. Thom.: Scot., loc. cit. n. 12. — B. Albert., supra d. 28. a. 4. — Petr. a Tar., hic a. 4. — Richard. a Med., hic a. 1. q. 4.
 
 ## English
 
@@ -129,7 +129,7 @@ But the reason for this is taken by different people in different ways. For some
 
 <!-- page 701 -->
 
-**III.** Concerning the solution to question 3, all agree. But what is determined in the solution to [question] 3 concerning the power of the Supreme Pontiff, that he can command the acceptance of a bishopric — this St. Thomas approves (in the places cited, a. 4, ad 4; a. 6, ad 4), but there he makes no mention of that restriction which Bonaventure lays down, namely concerning one who knows his own insufficiency and reasonably fears the peril of his soul. — On the question itself, besides St. Thomas: Scotus, loc. cit., n. 12. — [?] Albert, above, d. 28, a. 4. — Peter of Tarantaise, here a. 4. — Richard of Middleton, here a. 1, q. 4.
+**III.** Concerning the solution to question 3, all agree. But what is determined in the solution to [question] 3 concerning the power of the Supreme Pontiff, that he can command the acceptance of a bishopric — this St. Thomas approves (in the places cited, a. 4, ad 4; a. 6, ad 4), but there he makes no mention of that restriction which Bonaventure lays down, namely concerning one who knows his own insufficiency and reasonably fears the peril of his soul. — On the question itself, besides St. Thomas: Scotus, loc. cit., n. 12. — B. Albert, above, d. 28, a. 4. — Peter of Tarantaise, here a. 4. — Richard of Middleton, here a. 1, q. 4.
 
 ## Apparatus
 
@@ -199,6 +199,7 @@ But the reason for this is taken by different people in different ways. For some
 
 **Scholion structure:** Three roman-numeral notes (I, II, III), each followed by its own "De ... quaestione" bibliography paragraph rather than a single trailing bibliography block — this matches the printed layout exactly (confirmed via PDF column bands) and differs from a simple "notes then one bibliography" pattern; preserved as printed.
 
-**[?] flag:** Scholion III bibliography, "— [?] Albert., supra d. 28. a. 4." — the raw OCR and the 400 dpi PDF both show a stray "13." (or similar digit fragment) immediately before "Albert." where the printed pattern (an em-dash introducing each successive citation, as with "— Petr. a Tar." and "— Richard. a Med." in the same list) suggests it should simply read "— Albert." The "13." does not fit the citation's own structure (Albert's citation is "supra d. 28. a. 4.", not a section/question number) and most likely bleeds in from an adjacent running annotation or a mis-OCR'd page-number fragment. Rendered as `[?] Albert.` pending a fresh eyes-on pass at the d.21–d.30 decade polish-blocker (600 dpi flag-resolution gate).
 
 **Hand-offs:** None inherited from `d29-divisio.md` (its `## Notes` section is still skeleton — no hand-off addressed to this chunk). None forwarded to `d29-a1-q2` — the printed page 701 content captured here is exhaustive of Q1's share of that page, and q2 begins cleanly at its own `QUAESTIO II.` heading with no shared footer notes to migrate.
+
+**Settled 2026-12-23.** Scholion III (p. 701): *B. Albert.*, from the archive page image.

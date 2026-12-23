@@ -273,8 +273,8 @@ In another mode the powers of the soul are distinguished thus: into *rational*, 
 [^p617-1]: **La.** Vide supra pag. 585, nota 13. — Paulo superius pro *secum annexam* codd. uz *sibi annexam.*
      **En.** See above p. 585, note 13. — A little above, in place of *secum annexam* codices uz read *sibi annexam.*
 
-[^p617-2]: **La.** Ex codd. M N O X bb supplevimus *vivificante*, pro quo codd. A K aa *vivificantem*, codd. H L *vivificatam*, alii codd. *vivificare.*
-     **En.** From codices M N O X bb we have supplied *vivificante* [vivifying], in place of which codices A K aa read *vivificantem*, codices H L *vivificatam*, other codices *vivificare.*
+[^p617-2]: **La.** Ex codd. M N O X bb supplevimus *vivificante*, pro quo codd. A K aa *vivificantem*, codd. H Z *vivificatam*, alii codd. *vivificare.*
+     **En.** From codices M N O X bb we have supplied *vivificante* [vivifying], in place of which codices A K aa read *vivificantem*, codices H Z *vivificatam*, other codices *vivificare.*
 
 [^p617-3]: **La.** Libr. II. de Anima, text. 13. (c. 2.). Cfr. supra pag. 444, nota 7. Aristot., loc. cit. text. 2. seqq. (c. 1.), etiam insinuat duplicem acceptionem vitae, in actum scil. primum et secundum. — Paulo ante edd. omittunt *extra.*
      **En.** Book II *On the Soul*, text 13 (c. 2). Cf. above p. 444, note 7. Aristotle, at the place cited, text 2 ff. (c. 1), also intimates a twofold sense of life, namely into first and second act. — A little before, the editions omit *extra.*
@@ -391,3 +391,5 @@ In another mode the powers of the soul are distinguished thus: into *rational*, 
 
 **[?] flags:** none open.
 - **q6 p.615 footers nn.1–4 — RESOLVED / BACKFILLED into `bon-sent-III-d27-a2-q6` (2026-06-11).** The four p.615 footers that print at the top of the page and attach to a2-q6's tail markers ¹²³⁴ (William-of-Auxerre/Antissiodorensis opinion) were restored to q6 as `[^14]`–`[^17]` (commit landed with the d27-q6 footer backfill of 2026-06-11). **Verified at 600 dpi in the d.21–d.30 polish gate** (`/tmp/hires/p615-foot-L.png`): the p.615 footer sequence runs nn.1–17 contiguously — n.1 (*…pro in quo potest cod. Z quia potest. Inferius etiam pro iustis omnibus codd. A K Z et edd. iustis hominibus.*), n.2 (`Cfr. August., de Spiritu et littera, c. 36. n. 66.` — note the correct number is **n.66**, NOT the earlier provisional "n.196"), n.3 (`Hic c. 6.`), n.4 (`Vide scholion ad praecedentem quaest.`) belong to q6; **nn.5–17 belong to this Dubia chunk** (n.5 = `Secundum Aristot., VI. Topic. c. 3. (c. 4.). Vide supra pag. 504, nota 2.` = this chunk's `[^p615-5]`). This chunk correctly owns only nn.5–17; the gap is closed. All Dub. I–IV bodies and footers were legible at 450 dpi; no other ambiguities.
+
+**Settled 2026-12-23.** Note p617-2 agrees with the print, but for *codd. H Z*, from the archive page image.

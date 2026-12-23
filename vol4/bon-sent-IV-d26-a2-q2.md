@@ -185,9 +185,9 @@ the soul is disposed, that grace may be given for a *more perfect remedy*. Whenc
 
     **En.** Cf. the canon *Cum in Ecclesiae* (9) and (42), in the Decretals (X), *On Simony* etc. (bk. V, tit. 3).
 
-[^17]: **La.** Vide C. *De illis* (3.), X. *de Conditionibus appositis in desponsatione* etc. (lib. IV. tit. 5.), ex quo elicitur, quod non est illicitum apponere conditionem pecuniae in matrimonio contrahendo. — Non pauci codd. hic prosequuntur *unde istud*, edd. *quia id*, quae etiam inferius pro *alias* [codd. ER addunt [?]].
+[^17]: **La.** Vide C. *De illis* (3.), X. *de Conditionibus appositis in desponsatione* etc. (lib. IV. tit. 5.), ex quo elicitur, quod non est illicitum apponere conditionem pecuniae in matrimonio contrahendo. — Non pauci codd. hic prosequuntur *unde istud*, edd. *quia id*, quae etiam inferius pro *alias* [codd. E R addunt *gratia*] *detur* substituunt *aliquid detur* et *desponsatur* pro *disponitur*.
 
-    **En.** See the canon *De illis* (3), in the Decretals (X), *On conditions attached in betrothal* etc. (bk. IV, tit. 5), from which it is drawn that it is not illicit to attach a condition of money in contracting a marriage. — Not a few codices here continue *unde istud*, the editions *quia id*, which [words] also below, in place of *alias* [codices ER add [?] — reading cut at the foot of the column].
+    **En.** See the canon *De illis* (3), in the Decretals (X), *On conditions attached in betrothal* etc. (bk. IV, tit. 5), from which it is drawn that it is not illicit to attach a condition of money in contracting a marriage. — Not a few codices here continue *unde istud*, the editions *quia id*, which editions also below, in place of *alias* [codices E R add *gratia*] *detur*, substitute *aliquid detur*, and *desponsatur* for *disponitur*.
 
 [^18]: **La.** Ier. 15, 19. — In seqq. respicitur C. *Sponsus et sponsa* (5.), C. 30. q. 5. — Pro *respicere* cod. R *inspicere*. Mox pro *huic* edd. *habuit*. Inferius pro *efficaciam* cod. R *gratiam*.
 
@@ -211,3 +211,5 @@ the soul is disposed, that grace may be given for a *more perfect remedy*. Whenc
 **`[?]` flags.**
 - [^17] (p. 669 printed note 4): the variant clause `...quae etiam inferius pro alias [codd. ER addunt ___]` is cut off at the very foot of the left footnote column; the word(s) the codices ER add could not be read from the 450 dpi band. Flagged pending a 600 dpi re-read at the d.20 polish gate.
 - Minor: [^3]'s cross-reference `ad 3` follows the IA djvu OCR; one band glimpse suggested `ad 5`. Left as `ad 3` (OCR-supported); low stakes.
+
+**Settled 2026-12-23.** Note 17 (p. 669, n. 4): its end put back, from the archive page image.

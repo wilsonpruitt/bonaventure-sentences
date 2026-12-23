@@ -29,7 +29,7 @@ format_version: 1
 
 ### Quaestio III. *Utrum virtutes cardinales sint in parte animae rationali, an in ea parte, quae solum obtemperat rationi.*
 
-Tertio quaeritur de virtutibus cardinalibus quantum ad subiectum, et est quaestio, utrum sint in parte animae rationali[^1], an in ea parte, quae solum obtemperat rationi. Et quod sint in parte animae rationali, videtur:
+Tertio quaeritur de virtutibus cardinalibus quantum ad subiectum, et est quaestio, utrum sint in parte animae rationali, an in ea parte, quae solum obtemperat rationi. Et quod sint in parte animae rationali, videtur:
 
 <!-- page 716 -->
 
@@ -101,7 +101,7 @@ diversas ineunt vias. S. Thom. in Sum. (I. II. q. 61. a. 2.) duplicem viam assig
 
 ### Question III. *Whether the cardinal virtues are in the rational part of the soul, or in that part which only obeys reason.*
 
-Thirdly there is inquiry concerning the cardinal virtues as regards their subject, and the question is whether they are in the rational part of the soul[^1], or in that part which only obeys reason. And that they are in the rational part of the soul seems to be the case:
+Thirdly there is inquiry concerning the cardinal virtues as regards their subject, and the question is whether they are in the rational part of the soul, or in that part which only obeys reason. And that they are in the rational part of the soul seems to be the case:
 
 1. *First*, by the authority of Augustine in the *Soliloquies*[^6]: « Virtue is right reason leading to the end »; but it is established that this is a causal or material predication: therefore it seems that the subject of virtue is reason itself, that is, the rational power.
 
@@ -162,43 +162,49 @@ But for the elucidation of the objections which are urged to the contrary, anoth
 
 <!-- p.715 (Quaestio III opener band, nn.1–10) -->
 
-[^1]: **La.** Sive pro omnibus potentiis animae rationalis. Vide quaest. seq. Cfr. etiam tom. II. pag. 600, nota 1, ubi describitur *totum potentiale*. — Pro *potentialibus*, quam lectionem restituimus ex codd. ATOYZbb, alii codd. et edd. 1, 2 *rationabilibus*, alii codd. et Vat. *rationalibus*, cod. K *rationalis*, et Supplement. Sum. Alex. Hal. *possibilibus*.
-    **En.** Or, "for all the powers of the rational soul." See the following question. Cfr. also tom. II, p. 600, note 1, where the *whole potential* is described. — For *potentialibus*, the reading we have restored from codices ATOYZbb, other codices and editions 1, 2 read *rationabilibus*, other codices and the Vatican *rationalibus*, codex K *rationalis*, and the Supplement of the *Summa* of Alexander of Hales *possibilibus*.
+[^2]: **La.** Cfr. Aristot., I. Ethic. c. 12; II. c. 5; III. c. 1. seqq.
 
-[^2]: **La.** Cfr. II. Sent. d. 24. p. 1. a. 3. q. 1. ad 8. — Paulo inferius pro *partialiter* edd. *particulariter*.
-    **En.** Cfr. II Sent. d. 24 p. 1 a. 3 q. 1 ad 8. — A little below, for *partialiter* the editions read *particulariter*.
+    **En.** Cf. Aristotle, *Ethics* I, c. 12; II, c. 5; III, c. 1 ff.
 
-[^3]: **La.** Cfr. supra pag. 171, nota 1; pag. 226, nota 1; pag. 528, nota 5.
-    **En.** Cfr. above, p. 171, note 1; p. 226, note 1; p. 528, note 5.
+[^3]: **La.** Vide August., XIV. de Trin. c. 3. n. 6. et c. 8. n. 11. — Quod virtutes aliquo modo ortum habeant a gratia, vide infra q. 5. et in scholio. — In *maiori* pro *in eo* [cod. G *eodem*] *subiecto* codd. A F T V bb *in eo solo*. Vocabulum *ceterae* hic idem valet ac *cunctae*; cfr. supra pag. 680, nota 1.
 
-[^4]: **La.** Vide supra d. 27. a. 1. q. 1. in corp. opinionem primam eiusque improbationem. — Paulo ante pro *de omnibus actibus*, quibus verbis Vat. addit *vel accidentibus*, cod. V substituit *de aliis actibus*.
-    **En.** See above, d. 27 a. 1 q. 1 in the corpus, the first opinion and its rejection. — A little before, for *de omnibus actibus*, to which words the Vatican adds *vel accidentibus*, codex V substitutes *de aliis actibus*.
+    **En.** See Augustine, *On the Trinity* XIV, c. 3, n. 6, and c. 8, n. 11. — That the virtues in some way have their rise from grace, see below, q. 5, and in the scholion. — In the *major*, for *in eo* [codex G *eodem*] *subiecto* codices A F T V bb read *in eo solo*. The word *ceterae* (the other) here has the same force as *cunctae* (all); cf. above, p. 680, note 1.
 
-[^5]: **La.** Aristot., V. Ethic. c. 1. inter alia dicit: « Adde quod in proverbium dicimus: *Iustitia in se virtutes complectitur omnes*... Itaque neque haec iustitia pars virtutis, sed integra virtus est, neque huic opposita iniustitia pars vitii, sed integra est vitiositas ». De iustitia speciali (quae est ad alterum) agitur ibid. c. 2. seqq. — Paulo post pro *et hoc* Vat. *et haec*.
-    **En.** Aristotle, *Ethics* V c. 1, among other things says: « Add that we say in a proverb: *Justice embraces in itself all the virtues*... And so neither is this justice a part of virtue, but the whole virtue, nor is the injustice opposed to it a part of vice, but the whole viciousness ». Of special justice (which is toward another) it is treated ibid. c. 2 ff. — A little after, for *et hoc* the Vatican has *et haec*. [Tully's *honestum* here equated with Aristotle's general justice.]
+[^4]: **La.** Aristot., II. Ethic. c. 6, virtutem declarat habitum electivum in mediocritate quantum ad nos consistentem etc. Cfr. tom. II. pag. 671, nota 9. Ibid. pag. 599, nota 5. vide de *minori*.
 
-[^6]: **La.** Cod. Z subdit *cardinales*. [Marker on *Soliloquiis*, fundam. 1.] — Cfr. Bernard., I. de Considerat. c. 8. n. 9. seqq.
-    **En.** Codex Z adds *cardinales*. [Marker on *Soliloquia*, fundamentum 1.] — Cfr. Bernard, *On Consideration* I c. 8 n. 9 ff.
+    **En.** Aristotle, *Ethics* II, c. 6, declares virtue to be an elective habit consisting in a mean with regard to us etc. Cf. vol. II, p. 671, note 9. On the *minor* see ibid., p. 599, note 5.
 
-[^6b]: **La.** Codd. a n i et Supplement. Sum. Alex. Hal. *discretae* (secundum Du Cange, Glossarium etc., *discretus* idem dicit ac *discernens*, *prudens*), pro quo fortasse melius esset *discretivae*, alii plurimi codd. *directae*, Vat. *directivae*. Cfr. II. Sent. d. 24. p. 1. a. 3. [Marker on *Novae Ethicae*, sed contra 1.]
-    **En.** Codices a, n, i and the Supplement of the *Summa* of Alexander of Hales read *discretae* (according to Du Cange's *Glossarium* etc., *discretus* means the same as *discerning*, *prudent*), for which perhaps it would be better to read *discretivae*; very many other codices read *directae*, the Vatican *directivae*. Cfr. II Sent. d. 24 p. 1 a. 3. [Marker on *New Ethics*, sed contra 1.]
+[^5]: **La.** Libr. II. Rhetor. c. 53. et 54. Cfr. tom. II. pag. 593, nota 1, ubi et explicatio *minoris* habetur.
 
-[^7]: **La.** Edd. omittunt *quin habet prudentiam*. Superius pro *potentiam rationalem* cod. F *ipsam vim rationalem*.
-    **En.** The editions omit *quin habet prudentiam*. Above, for *potentiam rationalem* codex F reads *ipsam vim rationalem*.
+    **En.** *Rhetoric*, book II, c. 53 and 54. Cf. vol. II, p. 593, note 1, where the explanation of the *minor* is also found.
 
-[^8]: **La.** Vide scholion ad praecedentem quaest. [Marker on *obedientes rationi*, sed contra 3.]
-    **En.** See the scholion on the preceding question. [Marker on *obedient to reason*, sed contra 3.]
+[^6]: **La.** Libr. I. c. 6. n. 13. Cfr. supra pag. 448, nota 9. — Quoad hanc definitionem virtutis in *Supplemento* Sum. Alex. Hal. collat. 16. a. 2. q. 6. dicitur: Non est formalis praedicatio, quia virtus non est ipsa ratio, sed est habitus in ratione existens, quantum est ex parte cognitionis etc. Cfr. supra pag. 616, nota 8. et pag. 528, nota 5.
 
-[^9]: **La.** [In hac parte, sed contra 4: textual continuity with the p.716 band.] Cfr. supra fundam. 4.
-    **En.** [In this part, sed contra 4: continues into the p.716 footer band.] Cfr. above, fundamentum 4.
+    **En.** Book I, c. 6, n. 13. Cf. above, p. 448, note 9. — As to this definition of virtue, in the *Supplement* to the *Summa* of Alexander of Hales, collat. 16, a. 2, q. 6, it is said: It is not a formal predication, because virtue is not reason itself, but is a habit existing in reason, so far as it is on the part of cognition etc. Cf. above, p. 616, note 8, and p. 528, note 5.
 
-[^10]: **La.** Sed contra 5: marker on *Philosophus* (Aristot., III. de Anima); vide infra notam ad textum.
-    **En.** Sed contra 5: marker on *the Philosopher* (Aristotle, *On the Soul* III); see the note below on the text.
+[^6b]: **La.** Sive in fine Ethic. ex Graeco in Latinum translatae (cfr. tom. I. pag. 10, nota 2.). Docetur ibi, quod in anima fortasse sit quidpiam praeter rationem, quod ei adversetur ac resistat; « quod tamen etiam ipsum rationis esse particeps videtur... continentis enim rationi obtemperat. Atque etiam magis fortasse in temperante ac forti obediens est; omnia enim in his rationi consonant. Esse igitur irrationalis quoque haec duplex videtur; nam vegetalis nullo modo cum ratione communicat; concupiscibilis autem et omnino appetibilis particeps rationis quodam modo est, quatenus ipsi obedit imperioque eius obtemperat ». — De *maiori* cfr. Aristot., de Virtut. et vitiis, c. 1.
 
-<!-- p.716 (Respondeo band, nn.1–11) -->
+    **En.** Or, at the end of the *Ethics* as translated from Greek into Latin (cf. vol. I, p. 10, note 2). It is taught there that in the soul there is perhaps something besides reason, which is opposed to it and resists it; "which nevertheless itself too seems to be a partaker of reason... for in the continent man it obeys reason. And perhaps it is still more obedient in the temperate and brave man; for in these all things accord with reason. This irrational part too therefore seems to be twofold; for the vegetative in no way shares in reason; but the concupiscible, and the appetitive altogether, is in a certain way a partaker of reason, inasmuch as it obeys it and complies with its command". — On the *major* cf. Aristotle, *On Virtues and Vices*, c. 1.
 
-[^11]: **La.** Libr. I. c. 6. n. 13. Cfr. supra pag. 448, nota 9. — Quoad hanc definitionem virtutis in Supplemento Sum. Alex. Hal. collat. 16. a. 2. q. 6. dicitur: *Non est formalis praedicatio, quia virtus non est ipsa ratio, sed est habitus in ratione existens, quantum est ex parte cognitionis* etc. Cfr. supra pag. 616, nota 8. et pag. 528, nota 5.
-    **En.** Book I c. 6 n. 13. Cfr. above, p. 448, note 9. — Concerning this definition of virtue, in the Supplement of the *Summa* of Alexander of Hales, collatio 16 a. 2 q. 6, it is said: *It is not a formal predication, because virtue is not reason itself, but is a habit existing in reason, as far as it is on the side of cognition*, etc. Cfr. above, p. 616, note 8, and p. 528, note 5.
+[^7]: **La.** Aristot., III. de Anima, text. 50. (c. 10.): Appetitus autem movet praeter rationem; concupiscentia enim appetitus quidam est. Cfr. ibid. text. 47. (c. 9.). — In initio arg. post *in ea* [cod. G *eadem*] *parte* cod. Z subdit *solum*.
+
+    **En.** Aristotle, *On the Soul* III, text 50 (c. 10): But appetite moves apart from reason; for concupiscence is a certain appetite. Cf. ibid., text 47 (c. 9). — At the beginning of the argument, after *in ea* [codex G *eadem*] *parte*, codex Z adds *solum*.
+
+[^8]: **La.** Aristot., III. Ethic. c. 10: Hae [fortitudo et temperantia] enim irrationalium partium esse virtutes videntur. Cfr. de Virtut. et vitiis, c. 2. — Paulo ante pro *actum ipsius virtutis* cod. Z *actum suum*.
+
+    **En.** Aristotle, *Ethics* III, c. 10: For these [fortitude and temperance] seem to be virtues of the irrational parts. Cf. *On Virtues and Vices*, c. 2. — A little before, for *actum ipsius virtutis* codex Z reads *actum suum*.
+
+[^9]: **La.** Aristot., I. Ethic. c. 13: Virtus quoque secundum hanc differentiam [quatenus scil. rationem proprie in se habet, aut rationi obtemperat] distinguitur; nam alias ex ipsis intellectivas, alias morales dicimus; sapientiam, perspicaciam [σύνεσιν] et prudentiam [φρόνησιν] intellectivas; liberalitatem et temperantiam morales. — Pro *in ratione* codd. H U *in ratione virtute*, edd. *in rationali parte*.
+
+    **En.** Aristotle, *Ethics* I, c. 13: Virtue too is distinguished according to this difference [namely, as the part properly has reason in itself, or obeys reason]; for some of them we call intellectual, others moral; wisdom, perspicacity [σύνεσιν] and prudence [φρόνησιν] intellectual; liberality and temperance moral. — For *in ratione* codices H U read *in ratione virtute*, the editions *in rationali parte*.
+
+[^10]: **La.** Libr. III. de Anima, text. 51. (c. 10.). In textu origin. ante *phantasia recta* habetur *appetitus autem et*.
+
+    **En.** *On the Soul*, book III, text 51 (c. 10). In the original text, before *phantasia recta*, there stands *appetitus autem et* (but appetite and).
+
+[^11]: **La.** Libr. I. Ethic. c. 13. Cfr. supra nota 6. et 9. — Rationale, in quantum rationem participat, ab aliis, ut a S. Thoma, appellatur etiam rationale per essentiam; et in quantum rationi obedit, rationale per participationem.
+
+    **En.** *Ethics*, book I, c. 13. Cf. above, notes 6 and 9. — The rational, in so far as it partakes of reason, is by others, as by St. Thomas, called also rational by essence; and in so far as it obeys reason, rational by participation.
 
 [^12]: **La.** Cfr. Aristot., 1. Ethic. c. 12; II. c. 5; III. c. 1. seqq.
     **En.** Cfr. Aristotle, *Ethics* I c. 12; II c. 5; III c. 1 ff.
@@ -274,7 +280,7 @@ But for the elucidation of the objections which are urged to the contrary, anoth
 **Page span.** Printed **pp.715–719** (PDF 737–741). QUAESTIO III header + opener at the foot of **p.715** (raw 49685); QUAESTIO IV opens on **p.719** (raw 49924). The body runs: Fundamenta + Sed contra (p.715 foot → p.716), Conclusio + Respondeo (p.716–717), replies 1–5 (p.717–718), SCHOLION §I–III (p.718 foot → p.719 top).
 
 **Apparatus — 32-entry NOTAE AD COMMENTARIUM, per-page restart, renumbered continuous.** Page-split map:
-- **p.715 (Quaestio III opener band) nn.1–10 → [^1]–[^10]** (q3's OWN fresh band; the *rationali* opener variant n.1, the Soliloquia/Bernard n.6, *Novae Ethicae* discretae n.6b, and the *Vide scholion ad praecedentem quaest.* n.8). Two markers landed on adjacent body words near the page seam (sed contra 4/5), rendered [^9]/[^10].
+- **p.715 (Quaestio III opener band) nn.1–10 → –[^10]** (q3's OWN fresh band; the *rationali* opener variant n.1, the Soliloquia/Bernard n.6, *Novae Ethicae* discretae n.6b, and the *Vide scholion ad praecedentem quaest.* n.8). Two markers landed on adjacent body words near the page seam (sed contra 4/5), rendered [^9]/[^10].
 - **p.716 (Respondeo band) nn.1–11 → [^11]–[^21]** (the *dupliciter rationale* Aristotle citations, the *ratiocinatus* will note, the *rationale per essentiam/participationem* gloss n.11→[^21]).
 - **p.717 (replies band) nn.1–7 → [^22]–[^28]** (*per participationem* n.2→[^23]; the William de la Mare / separated-spirits note n.3→[^24]; the *voluntas/innitendo* variant cluster n.4→[^25]).
 - **p.718 (replies + scholion band) nn.1–4 → [^29]–[^32]** (the *per interemptionem* note n.2→[^30]; the *rectificatio* variant n.3→[^31]; n.4→[^32] closes the band). Marker pairing 32/32/32 clean.
@@ -297,4 +303,6 @@ But for the elucidation of the objections which are urged to the contrary, anoth
 - **[^31]** (cross-ref II Sent d.5/d.24; *rectitudo*/*rectificatio*) → p.718 footer n.3, on *erroneus* (Ad 5, next to existing [^21]).
 - **[^32]** (cross-ref pp.481–482) → p.718 footer n.4, on *errare* (Ad 5, next to existing [^22]).
 
-No Latin text, English wording, or apparatus prose was changed — only `[^N]` marker tokens were added, mirrored at the same lemma in both bodies. Pre-existing anchors [^1]–[^22] were left untouched even where the page evidence suggested some may be mis-anchored by position (a Trap-1-shaped question, out of scope for this Class-B orphan pass).
+No Latin text, English wording, or apparatus prose was changed — only `[^N]` marker tokens were added, mirrored at the same lemma in both bodies. Pre-existing anchors –[^22] were left untouched even where the page evidence suggested some may be mis-anchored by position (a Trap-1-shaped question, out of scope for this Class-B orphan pass).
+
+**Settled 2026-12-23.** The eleven notes of p. 716 put in as printed, in place of what stood here: notes of p. 715, which belong to question 2, and remarks of ours; note 1, a note of question 2, removed, from the archive page image.

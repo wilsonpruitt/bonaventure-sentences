@@ -106,17 +106,17 @@ Hence it is that certain of the doctors have said that that woman does not perta
 
     **En.** Heb. 13:4. Compare also Gratian on C. *Sicut non omnis* (2), C. 32 q. 2. — The following scriptural passage is Gen. 1:28 and 9:1.
 
-[^3]: **La.** *Super Gen. ad lit.* libr. IX. c. 7. n. 12. In fine cap. respicitur Rom. 7, 15[?]. 23.
+[^3]: **La.** *Super Gen. ad lit.* libr. IX. c. 7. n. 12. In fine cap. respicitur Rom. 7, 15. 23.
 
-    **En.** [Augustine,] *On Genesis according to the Letter*, book IX, c. 7, n. 12. At the end of the chapter Rom. 7:15[?], 23 is alluded to.
+    **En.** [Augustine,] *On Genesis according to the Letter*, book IX, c. 7, n. 12. At the end of the chapter Rom. 7:15, 23 is alluded to.
 
 [^4]: **La.** Epist. 1. Cor. 7, 6.
 
     **En.** [The Apostle,] 1 Cor. 7:6.
 
-[^5]: **La.** August., *de Haeresibus*, c. 25. (cfr. infra d. XXXI. c. 6.), cuius sunt ipsa verba, quae sequuntur. — Alter locus est Hug., *Sum. Sent.* tr. 7. c. 2; ubi respicitur Gen. 2, 24[?]. et Ioan. 2, 2. seqq., deinde Matth. 5, 32; 19, 9, denique 1. Cor. 7, 36.
+[^5]: **La.** August., *de Haeresibus*, c. 25. (cfr. infra d. XXXI. c. 6.), cuius sunt ipsa verba, quae sequuntur. — Alter locus est Hug., *Sum. Sent.* tr. 7. c. 2; ubi respicitur Gen. 2, 24. et Ioan. 2, 2. seqq., deinde Matth. 5, 32; 19, 9, denique 1. Cor. 7, 36.
 
-    **En.** Augustine, *On Heresies*, c. 25 (cf. below, d. XXXI, c. 6), whose very words follow. — The other passage is Hugh, *Summa Sententiarum*, tr. 7, c. 2; where Gen. 2:24[?] and John 2:2 ff. are alluded to, then Matt. 5:32; 19:9, finally 1 Cor. 7:36.
+    **En.** Augustine, *On Heresies*, c. 25 (cf. below, d. XXXI, c. 6), whose very words follow. — The other passage is Hugh, *Summa Sententiarum*, tr. 7, c. 2; where Gen. 2:24 and John 2:2 ff. are alluded to, then Matt. 5:32; 19:9, finally 1 Cor. 7:36.
 
 [^6]: **La.** Eph. 5, 31. 32.
 
@@ -145,3 +145,5 @@ Hence it is that certain of the doctors have said that that woman does not perta
 **Health-scan false positive (2026-07-17, J4 Class D/E audit).** The scanner flagged `defs=8 la=10 en=8`. This is the documented §2 false-positive pattern (J4-CLASS-DE-HANDOFF.md), not a real defect: the explanatory blockquote opening the `## Latin` section ("...here p.659's four *notae ad librum Sententiarum* and p.660's four are renumbered continuously [^1]–[^8].") contains literal `[^1]` and `[^8]` as prose describing the numbering scheme, not real markers. These inflate the scanned Latin anchor count from 8 to 10. Verified by direct grep: each of `[^1]`–`[^8]` appears exactly once in the real Latin body and exactly once in the real English body, matching the 8 apparatus defs 1:1 with no duplicates and no gaps. No edits made; this chunk is healthy as-is.
 
 **[?] flags (2).** [^3] — the "in fine cap." scripture ref reads **Rom. 7, 15. 23** on the band (last-but-one digit legibly a "5"); the raw OCR had *Rom. 7, 13. 23*. [^5] — the Hug. *Sum. Sent.* ref reads **Gen. 2, 24** on the band; the raw OCR had *Gen. 2, 21*. Both are single-digit ambiguities in the footer font (1/4/5) that a 600 dpi pass at the next decade-polish gate should settle; band readings retained inline with [?].
+
+**Settled 2026-12-23.** Notes 3 and 5: the two verse numbers confirmed (*Rom. 7, 15; Gen. 2, 24*), from the archive page image.

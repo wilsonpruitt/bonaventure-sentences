@@ -152,9 +152,9 @@ To that, then, which is objected as to the second part, that marriage does not s
 
     **En.** Cod. K [reads] *dicendum, quod verum* ["it must be said, that it is true"]. For *quia simplex potest esse*, the printed editions [read] *quando simplex est*.
 
-[^10]: **La.** Cfr. supra d. 27. a. 1. q. 1. in corp. — Edd. cum pluribus codd. *indivisibilis unio*. — Vide scholion ad [?] articuli quaest.
+[^10]: **La.** Cfr. supra d. 27. a. 1. q. 1. in corp. — Edd. cum pluribus codd. *indivisibilis unio*. — Vide scholion ad 1. huius articuli quaest.
 
-    **En.** Cf. above, d. 27, a. 1, q. 1, in the body [of the response]. — The printed editions, with several codices, [read] *indivisibilis unio* ["an indivisible union"]. — See the scholion for [this][?] question of the article.
+    **En.** Cf. above, d. 27, a. 1, q. 1, in the body [of the response]. — The printed editions, with several codices, [read] *indivisibilis unio* ["an indivisible union"]. — See the scholion on the 1st question of this article.
 
 ## Notes
 
@@ -166,10 +166,11 @@ To that, then, which is objected as to the second part, that marriage does not s
 
 **Footer hand-off from `d28-a1-q2`.** Per `d28-a1-q2.md`'s Notes, printed p.691's footer restarts Quaracchi's per-page numbering at "1", and note "1" (→ q2's own `[^10]`) belongs to Q2 while notes "2" through "7" belong to this chunk. Confirmed directly against the PDF: p.691 footer notes 2–7 attach to markers *faciat*², *matrimonium*³, *non est uxor*⁴, *iudicari*⁵, *poenam*⁶, and *desponsatione*⁷ in this chunk's own Latin body — no duplication, no gaps. Printed p.692 restarts its own footer numbering at "1"; all four of its notes (1–4) belong to this chunk (Q3's tail ends before Q4's own footer notes, which restart again at "5" through "10" on the same page — not reproduced here, as they belong to `d28-a1-q4`).
 
-**`[?]` flag.** Footnote [^10] (printed p.692, note 4): "*Vide scholion ad [?] articuli quaest.*" — the PDF at 450 dpi reads clearly "*Vide scholion ad*" at the end of one footer line, then "*articuli quaest.*" beginning the next, with no legible word or numeral filling the gap (checked against a dedicated 1.8–3× zoom crop of that exact line-break region; no ink is present between "ad" and "articuli" beyond ordinary word-spacing). The sense is unambiguous from context and from Q1's/Q2's parallel cross-references (almost certainly an abbreviated demonstrative such as *hanc* or *huius*, or possibly a dropped "3."), but the exact word is not rendered — flagged rather than silently supplied.
 
 **Marginalia.** The printed pages carry running structural marginalia in a smaller type face outside the two body columns (*Distinctio.*, *Subdistinctio.*, *Iterum subdistinctio.*, *Conclusio 1.*–*8.*, *Membrum 2. cum distinctione.*, *Adargg. pro parte negat.*, *Adargg. pro parte affirm.*) marking the Respondeo's nested distinctions for the printed edition's own analytical apparatus. These are editorial finding-aids, not part of Bonaventure's text (per the corpus convention of trimming marginal glosses), and are omitted from the body; the "Ad argumenta pro parte affirmativa" heading and the *Ad 1/2/3* markers in the English/Latin above render the corresponding structure literally without inventing numbering the print does not give the negative-part reply.
 
 **Hand-off to `d28-a1-q4`.** (1) Printed p.692's footer notes 5–10 (visible in the same page's footer block, confirmed via `/tmp/colcrop/vol4-p692-{L,R}-1.png` and `-2.png`) belong to Q4's own arguments (*responsalibus*⁵, *exteriori*⁶, *unum*⁷, *post*⁸, *sensui*⁹, *baptizat*¹⁰) — do not duplicate them here; confirm they land in q4's apparatus when it is promoted. (2) Q4's opener "Quarto quaeritur, utrum consensus tacitus faciat matrimonium" begins at raw line 74820/PDF p.712, already read in this session (`/tmp/colcrop/vol4-p692-{L,R}-0.png` and `-1.png`) — q4's dispatch can reuse these crops rather than re-extracting p.692.
 
 **No other `[?]` flags.** All other text on both pages was fully legible in the 450 dpi column-band PDF crops; no further guesswork was needed.
+
+**Settled 2026-12-23.** Note 10 (p. 692, n. 4): *ad 1. huius articuli quaest.*, from the archive page image.

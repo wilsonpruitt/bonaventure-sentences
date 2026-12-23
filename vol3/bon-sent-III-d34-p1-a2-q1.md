@@ -263,23 +263,25 @@ for, since the rational governs itself and the others[^32], more impediments occ
 [^16]: **La.** Cod. A *magis*. Post pauca pro *expeditio* edd. *expediens*.
     **En.** Cod. A reads *magis*. After a few words, for *expeditio* the editions read *expediens*.
 
-[^17]: **La.** Libr. II. c. 49. n. 77. Cfr. supra pag. 700, nota 1. Locus Scripturae est Iob 1, 19. — Paulo superius pro *cui non sapiunt* edd. *quae non sapit*.
-    **En.** Book II, c. 49, n. 77. Cfr. above pag. 700, nota 1. The Scripture passage is Job 1:19. — A little above, for *cui non sapiunt* the editions read *quae non sapit*.
+[^17]: **La.** Libr. II. c. 49. n. 77. Cfr. supra pag. 740, nota 5. Locus Scripturae est Iob 1, 19. — Paulo superius pro *cui non sapiunt* edd. *quae non sapit*.
+    **En.** Book II, c. 49, n. 77. Cfr. above p. 740, note 5. The Scripture passage is Job 1:19. — A little above, for *cui non sapiunt* the editions read *quae non sapit*.
 
-[^18]: **La.** Cfr. Aristot., I. Prior. c. 5. et I. Poster. c. 13. (c. 11.). — Pro *circulatio* edd. 1, 2 *circumlocutio*, codd. W Y *quaedam adaptatio et circulatio*.
-    **En.** Cfr. Aristotle, *Prior Analytics* I, c. 5, and *Posterior Analytics* I, c. 13 (c. 11). — For *circulatio* edd. 1, 2 read *circumlocutio*; codd. W Y *a certain adaptation and circularity*.
+[^18]: **La.** Cfr. Aristot., II. Prior. c. 5, et II. Poster. c. 13. (c. 11.). — Pro *circulatio* edd. 1, 2 *circumlocutio*, codd. W Y *quaedam adaptatio et circulatio*.
+
+    **En.** Cf. Aristotle, *Prior Analytics* II, c. 5, and *Posterior Analytics* II, c. 13 (c. 11). — For *circulatio* editions 1, 2 read *circumlocutio*; codices W Y *quaedam adaptatio et circulatio* (a certain adaptation and circling).
 
 [^19]: **La.** Art. 1. q. 1. in corp. — Paulo post pro *secundum quae* tuetur edd. *secundum quae erat*.
     **En.** Art. 1, q. 1, in the body. — A little after, for *secundum quae* [it is to be read?] the editions read *secundum quae erat*.
 
-[^20]: **La.** Complures codd. et edd. 1, 2 *et quantum ad hanc attenditur* [partim: *partim*] *attenditur* [codd. I, S: *datur*]. Subinde pro *Post hoc* codd. A I K L Z ae *Post haec*.
-    **En.** Several codices and edd. 1, 2 read *et quantum ad hanc attenditur* (in part *partim*) [codd. I, S: *datur*]. Thereupon for *Post hoc* codd. A I K L Z ae read *Post haec*.
+[^20]: **La.** Complures codd. et edd. 1, 2 *et quantum ad hanc artem* [cod. G *partem*] *dicitur* [edd. 1, 2 *datur*]. Subinde pro *Post hoc* codd. A I K L Z aa *Post haec*.
 
-[^21]: **La.** Libr. I. c. 38. n. 41.
-    **En.** Book I, c. 38, n. 41.
+    **En.** Several codices and editions 1, 2 read *et quantum ad hanc artem* [codex G *partem*] *dicitur* [editions 1, 2 *datur*]. Then for *Post hoc* codices A I K L Z aa read *Post haec*.
 
-[^22]: **La.** Codd. F V *Si secundum*.
-    **En.** Codd. F V read *Si secundum*.
+[^21]: **La.** Libr. I. c. 32. n. 44.
+    **En.** Book I, c. 32, n. 44.
+
+[^22]: **La.** Codd. U V *Si secundum*.
+    **En.** Codd. U V read *Si secundum*.
 
 [^23]: **La.** Secundum Dionysium; cfr. tom. II. pag. 127, nota 2.
     **En.** According to Dionysius; cfr. tom. II, pag. 127, nota 2.
@@ -339,3 +341,5 @@ for, since the rational governs itself and the others[^32], more impediments occ
 **Footer hand-offs.** PICKED UP: the p.743 R-column NOTAE band (nn.6–10 → `[^1]`–`[^5]`) from the prior chunk's page (a1-q3 owned p.743 nn.1–5). FORWARDED to `d34-p1-a2-q2`: the p.747 footer band SPLITS at the q1/q2 seam — a2-q1 keeps p.747 nn.1–3 (`[^32]`–`[^34]`, anchoring its *Ad 5* tail + *Ad 6*, which are printed on p.747); **a2-q2 should pick up p.747 nn.4–5 (`Vers. 2. 3.`; `Cod. Z incipere`) plus the entire `DIST. … P. I. ART. II. QUAEST. II.` NOTAE band as its leading apparatus** (its `Argg. contra ordinem` args open on p.747-L). The SCHOLION §II is a forward cross-reference (S. Thom./Petr. a Tar./Durand. on *this* q.1 a.2), not a "pro quaest. seq." redirect, so it forwards nothing of q2/q3's own scholia.
 
 **`[?]` flags.** NONE — all five PDF pages legible at 450 dpi; the cascade-shattered OCR Respondeo and footer regions were fully recoverable from the column bands.
+
+**Settled 2026-12-23.** P. 745: notes 18 and 20 as printed; numbers and sigla in notes 17, 21 and 22 corrected, from the archive page image.

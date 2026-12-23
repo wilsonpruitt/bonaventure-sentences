@@ -79,7 +79,7 @@ accipitur et pro vera materia et pro vera forma», et de his dicitur secundum qu
 
 3. Ad illud quod obiicitur, quod omne quod assumitur ab aliquo, acquirit aliquam proprietatem; dicendum, quod verum est, quod aliquam proprietatem acquirit; sed hoc potest esse *in recto*, vel *in obliquo*; vel ratione *suppositi*, vel ratione *formae*. Et quamvis non videatur humanae naturae acquiri proprietas ex ratione *formae*, acquiritur ratione *suppositi*; quamvis etiam[^5b] non conveniat ei proprietas *in recto*, convenit *in obliquo*, secundum quod natura abstractive sumitur. (*Notandum.*)
 
-4. Ad illud quod obiicitur: secundum quam illarum notificationum accipitur ibi natura? dico, quod secundum *omnem* potest accipi, maxime tamen secundum *ultimam*, quia completivam et specificam habuit hominis differentiam. Nec valent illae instantiae, quia Christus dicitur non solum assumsisse humanam naturam, sed *totam* humanam naturam; nec dicitur assumsisse specificam differentiam, secundum quod specifica differentia sumitur *per abstractionem* a singularibus, sed assumsit specificam differentiam *in particulari* veraciter existentem[^6b]; et hoc modo datur intelligi nomine naturae. — In hoc enim differt *essentia* a *natura*; quia *essentia* nominat rei formam in quadam *abstractione*, *natura* eam nominat *entem* in motu et materia ut naturalium operationum principium. (*Differt essentia a natura.*) Et ideo doctores catholici magis isto verbo uti voluerunt: Deus assumsit humanam *naturam*, quam hoc: Deus assumsit humanam *essentiam*, quamvis utraque sit vera; ista enim[^7b] est magis propria.
+4. Ad illud quod obiicitur: secundum quam illarum notificationum accipitur ibi[^p131-6] natura? dico, quod secundum *omnem* potest accipi, maxime tamen secundum *ultimam*, quia completivam et specificam habuit hominis differentiam. Nec valent illae instantiae, quia Christus dicitur non solum assumsisse humanam naturam, sed *totam* humanam naturam; nec dicitur assumsisse specificam differentiam, secundum quod specifica differentia sumitur *per abstractionem* a singularibus, sed assumsit specificam differentiam *in particulari* veraciter existentem[^6b]; et hoc modo datur intelligi nomine naturae. — In hoc enim differt *essentia* a *natura*; quia *essentia* nominat rei formam in quadam *abstractione*, *natura* eam nominat *entem* in motu et materia ut naturalium operationum principium. (*Differt essentia a natura.*) Et ideo doctores catholici magis isto verbo uti voluerunt: Deus assumsit humanam *naturam*, quam hoc: Deus assumsit humanam *essentiam*, quamvis utraque sit vera; ista enim[^7b] est magis propria.
 
 ### Scholion
 
@@ -141,7 +141,7 @@ Concerning the first, one proceeds thus, and it is asked whether it is to be con
 
 3. To that which is objected, that everything which is assumed by something acquires some property; it must be said that it is true that it acquires some property; but this can be *in the direct* [case], or *in the oblique*; or by reason of the *supposit*, or by reason of the *form*. And although it does not seem that a property is acquired by the human nature from the account of *form*, it is acquired by reason of the *supposit*; and although[^5b] a property does not befit it *in the direct*, it befits it *in the oblique*, according as the nature is taken abstractively. (*Notandum.*)
 
-4. To that which is objected: according to which of those notifications is nature taken there? I say that it can be taken according to *every* one, yet most of all according to the *last*, because He had the completive and specific difference of a man. Nor do those counter-instances avail, because Christ is said to have assumed not only the human nature, but the *whole* human nature; nor is He said to have assumed the specific difference, according as the specific difference is taken *by abstraction* from singulars, but He assumed the specific difference *in the particular*, truly existing[^6b]; and in this way it is given to be understood by the name of nature. — For in this *essence* differs from *nature*; because *essence* names the form of a thing in a certain *abstraction*, while *nature* names it as *a being* in motion and matter, as the principle of natural operations. (*Differt essentia a natura.*) And therefore the catholic doctors preferred to use this word: God assumed a human *nature*, rather than this: God assumed a human *essence*, although both are true; for the former[^7b] is more proper.
+4. To that which is objected: according to which of those notifications is nature taken there[^p131-6]? I say that it can be taken according to *every* one, yet most of all according to the *last*, because He had the completive and specific difference of a man. Nor do those counter-instances avail, because Christ is said to have assumed not only the human nature, but the *whole* human nature; nor is He said to have assumed the specific difference, according as the specific difference is taken *by abstraction* from singulars, but He assumed the specific difference *in the particular*, truly existing[^6b]; and in this way it is given to be understood by the name of nature. — For in this *essence* differs from *nature*; because *essence* names the form of a thing in a certain *abstraction*, while *nature* names it as *a being* in motion and matter, as the principle of natural operations. (*Differt essentia a natura.*) And therefore the catholic doctors preferred to use this word: God assumed a human *nature*, rather than this: God assumed a human *essence*, although both are true; for the former[^7b] is more proper.
 
 ### Scholion
 
@@ -194,11 +194,16 @@ Concerning the first, one proceeds thus, and it is asked whether it is to be con
 [^4b]: **La.** Cfr. infra d. 6. a. 1. q. 3. et a. 2. q. 1. seqq. — De differentia, quae est inter hypostasim et naturam in creaturis, vide scholion ad sequentem quaest.
     **En.** Cf. below, d. 6, a. 1, q. 3, and a. 2, q. 1 ff. — On the difference which is between hypostasis and nature in creatures, see the scholion to the following question.
 
-[^5b]: **La.** Edd. habent *enim*, et tum post *acquiritur* tum post *convenit* subiciunt *tamen*. Aliquanto superius pro *proprietati in acquiritur* Edd. I. Z. illa, codd. aa bb *proprietatem acquirat*.
-    **En.** The editions have *enim*, and both after *acquiritur* and after *convenit* they subjoin *tamen*. Somewhat above, for *proprietati … acquiritur* editions I, Z [read] *illa*, codices aa, bb *proprietatem acquirat*.
+[^5b]: **La.** Edd. habent *enim*, et tum post *acquiritur* tum post *convenit* subdunt *tamen*. Aliquanto superius pro *proprietatem acquirit* codd. L Z aa bb *proprietatem acquirat*.
 
-[^6b]: **La.** Cfr. supra lit. Magistri, d. 11. c. 1, et Comment. a. 3. q. 3. — Subinde Vat. omittit *modo*.
-    **En.** Cf. above, the Master's text, d. 11, c. 1, and the Commentary, a. 3, q. 3. — Then the Vatican edition omits *modo*.
+    **En.** The editions have *enim*, and both after *acquiritur* and after *convenit* they add *tamen*. Somewhat above, for *proprietatem acquirit* codices L Z aa bb read *proprietatem acquirat*.
+
+[^p131-6]: **La.** Edd. *illa*.
+
+    **En.** The editions read *illa*.
+
+[^6b]: **La.** Cfr. supra lit. Magistri, d. II. c. 1, et Comment. a. 2. q. 3. — Subinde Vat. omittit *modo*.
+    **En.** Cf. above, the Master's text, d. II, c. 1, and the Commentary, a. 2, q. 3. — Then the Vatican edition omits *modo*.
 
 [^7b]: **La.** Edd. *tamen*.
     **En.** The editions read *tamen*.
@@ -225,3 +230,5 @@ Concerning the first, one proceeds thus, and it is asked whether it is to be con
 **Marginal labels** rendered inline in parens, not anchored: *Fundamenta*, *Definitiones naturae*, *Ad oppositum*, *Conclusio*, *Solutio oppositorum*, *Duplex sensus*, *Notandum* (×3), *Differt essentia a natura*.
 
 **[?] flags:** none.
+
+**Settled 2026-12-23.** P. 131: note 5b as printed; the printed note 6 put back; the reference in note 6b corrected (*d. II ... a. 2. q. 3.*), from the archive page image.

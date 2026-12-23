@@ -74,7 +74,7 @@ Quantum ad primum quaeritur, utrum matrimonium sit coniunctio maris et feminae. 
 
 **I.** Etiam S. Thom. (hic q. 1. a. 1. quaestiunc. 1; Suppl. q. 44. a. 1.) cum aliis docet, matrimonium esse in genere *coniunctionis*, qua coniuges ordinantur ad aliquod unum, et quae simul est «vinculum, quo ligantur *formaliter*, non *effective*»; «coniunctio autem corporum vel animorum ad matrimonium consequitur». Idem (locc. citt. quaestiunc. 3. et a. 3.) explicat etiam definitionem Hugonis a S. Vict., quod matrimonium sit «duarum idonearum personarum legitimus de coniunctione consensus» [definitio per *causam*]; nec non tertiam, quod sit «consortium vitae communis et communicatio divini et humani iuris» [secundum *effectum*, ad quem ordinatur]. De 3. definitione dicit B. Albert. (hic a. 2.), quod sit decretistarum, qui «parum solent curare de definitionibus, vel aliis ad subtilem intellectum pertinentibus». Cfr. hic dub. 1.
 
-De 1. quaestione praeter citatos locos: Scot., hic q. 1. et supra d. 16. q. unica n. 17. — B. Albert., loc. cit. et a. 1. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., supra d. 26. a. 4.[?] q. 1. — Dionys. Carth., hic q. 1.
+De 1. quaestione praeter citatos locos: Scot., hic q. 1. et supra d. 16. q. unica n. 17. — B. Albert., loc. cit. et a. 1. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., supra d. 26. a. 4. q. 1. — Dionys. Carth., hic q. 1.
 
 **II.** De nomine *matrimonii* etiam alii coaevi magistri referunt easdem vel similes etymologias, plerumque parum solidas.
 
@@ -136,7 +136,7 @@ Concerning the first point it is asked whether marriage is the union (*coniuncti
 
 **I.** St. Thomas too (here q. 1, a. 1, quaestiuncula 1; Suppl. q. 44, a. 1) teaches with others that marriage is in the genus of *union* (*coniunctio*), by which spouses are ordered to some one thing, and which is at the same time «a bond by which they are bound *formally*, not *effectively*»; «but a union of bodies or of souls follows upon marriage». The same [Thomas] (in the places cited, quaestiuncula 3 and a. 3) also explains the definition of Hugh of St. Victor, that marriage is «the lawful consent of two fit persons concerning their conjunction» [a definition by *cause*]; and also a third, that it is «a partnership of common life and a sharing of divine and human law» [according to the *effect* to which it is ordered]. Concerning the 3rd definition B. Albert (here a. 2) says that it belongs to the decretists, who «are wont to care little about definitions, or about other things pertaining to subtle understanding». Cf. here dub. 1.
 
-On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 16, q. unica, n. 17. — B. Albert, loc. cit. and a. 1. — Peter of Tarentaise, here q. 1, a. 1. — Richard of Mediavilla, above, d. 26, a. 4[?], q. 1. — Dionysius the Carthusian, here q. 1.
+On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 16, q. unica, n. 17. — B. Albert, loc. cit. and a. 1. — Peter of Tarentaise, here q. 1, a. 1. — Richard of Mediavilla, above, d. 26, a. 4, q. 1. — Dionysius the Carthusian, here q. 1.
 
 **II.** Concerning the name *matrimony*, other contemporary masters too report the same or similar etymologies, for the most part not very solid.
 
@@ -212,6 +212,7 @@ On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 1
 **Apparatus count: 10 footnotes** — p. 675 notes 2–6 (5), p. 676 notes 1–5 (5). Per-page numbering restarts (Quaracchi convention), so markers are page-prefixed (`p675-`, `p676-`). **Shared-page split:** p. 675's footer **note 1 is claimed by the d.27 divisio chunk** (its marker sits in the DIVISIO TEXTUS: *In secunda… confirmat*), not here — verify at the seam when that chunk is promoted.
 
 **[?] flags:**
-- **Scholion §I register, `Richard. a Med., supra d. 26. a. 4.[?] q. 1.`** — the digit after `a.` in the Richard-of-Mediavilla back-reference is ambiguous on the band: it reads as **`4`** (open-top four glyph), but the IA djvu OCR read it as `a. i.` (i.e. `a. 1.`). Rendered `a. 4[?]` per the band. Not doctrinally load-bearing (a doctor-citation register digit); to be resolved at the d.21–d.30 decade-gate 600 dpi pass.
 
 **Added 2026-12-23.** Section III of the scholion, p. 677. From the archive page image.
+
+**Settled 2026-12-23.** Scholion I (p. 676): *a. 4.* for Richard confirmed, from the archive page image.

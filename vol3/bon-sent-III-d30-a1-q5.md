@@ -226,3 +226,5 @@ is by nature a gentle animal[^21] », according to the natural order he ought to
 **`[?]` flags:** none remaining — `[^19]` (p.667 n.9) **RESOLVED at 600 dpi** (d.21–d.30 polish gate, 2026-06-11; `/tmp/hires/p667-foot-R.png`). The bracketed `[?]` is **Quaracchi's OWN printed editorial query mark**, not our transcription ambiguity: the printed footer reads `…quod homo est animal **ratione [?]** amicis benefaciens et inimicis malefaciens…`, with Quaracchi setting `[?]` after *ratione* in its own apparatus (they could not certainly read Albert's source). The word IS *ratione*; the `[?]` is reproduced verbatim as printed (now spaced `ratione [?]` to match the print). Not a flag to clear — a faithful transcription of an editorial query.
 
 **OPEN (not this chunk):** d.27 q6 footer gap (p.615 nn.1–4 owed to `d27-a2-q6` tail) still pending for the d.21–d.30 polish gate.
+
+**Settled 2026-12-23.** The [?] after *ratione* in note 19 (p. 667) is printed by the editors themselves and stays, from the archive page image.

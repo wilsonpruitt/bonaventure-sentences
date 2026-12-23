@@ -13,7 +13,7 @@ pdf_pages: [725, 726, 727]
 source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 703–705"
 has_scholion: true
 has_apparatus: true
-transcription_status: "Phase C Tier 2 complete — Latin re-set from PDF column bands (Vol III two-column, PDF-priority inversion; pp.703–705), fresh literal English translation, 14-entry NOTAE AD COMMENTARIUM apparatus (continuous [^1]–[^14]; p.703 nn.4–11 picked-up hand-off from q3, p.704 nn.1–6 own), own article-master scholion §I–III (forwards q5/q6) (2026-06-12)"
+transcription_status: "Phase C Tier 2 complete — Latin re-set from PDF column bands (Vol III two-column, PDF-priority inversion; pp.703–705), fresh literal English translation, 14-entry NOTAE AD COMMENTARIUM apparatus (continuous –[^14]; p.703 nn.4–11 picked-up hand-off from q3, p.704 nn.1–6 own), own article-master scholion §I–III (forwards q5/q6) (2026-06-12)"
 format_version: 1
 ---
 
@@ -30,21 +30,21 @@ format_version: 1
 
 Quarto quaeritur, utrum Deus magis diligat hominem quam Angelum, an e converso. Et quod magis Angelum, videtur:
 
-1. Quia tanto aliquis est Deo amabilior, quanto est ipsi similior: si ergo natura angelica est Deo similior quam humana[^1], videtur, quod ab eo sit magis dilecta.
+1. Quia tanto aliquis est Deo amabilior, quanto est ipsi similior: si ergo natura angelica est Deo similior quam humana[^4], videtur, quod ab eo sit magis dilecta.
 
-2. Item, maior dilectio et minor attenditur secundum maiorem et minorem communicationem divinae liberalitatis; sed Deus pro uno solo motu Angelum glorificavit[^2], quod non facit hominibus: ergo exstitit eis liberalior quam nobis: igitur magis diligit genus angelicum quam humanum.
+2. Item, maior dilectio et minor attenditur secundum maiorem et minorem communicationem divinae liberalitatis; sed Deus pro uno solo motu Angelum glorificavit[^5], quod non facit hominibus: ergo exstitit eis liberalior quam nobis: igitur magis diligit genus angelicum quam humanum.
 
-3. Item, Angeli magis diligunt Deum quam nos, pro eo quod nullam habent retardationem, qua praepediantur, ne totaliter possint tendere in Deum: ergo si Deus magis diligit magis se diligentes[^3], videtur, quod magis diligat Angelos quam homines.
+3. Item, Angeli magis diligunt Deum quam nos, pro eo quod nullam habent retardationem, qua praepediantur, ne totaliter possint tendere in Deum: ergo si Deus magis diligit magis se diligentes[^6], videtur, quod magis diligat Angelos quam homines.
 
-4. Item, Angeli sunt mediatores inter nos et Deum, secundum quod vult Augustinus octavo de Civitate Dei[^4]; sed medium magis unitur extremo et ei est familiarius, quam unum extremum respectu alterius: ergo videtur, quod Deus magis diligat Angelos quam homines.
+4. Item, Angeli sunt mediatores inter nos et Deum, secundum quod vult Augustinus octavo de Civitate Dei[^7]; sed medium magis unitur extremo et ei est familiarius, quam unum extremum respectu alterius: ergo videtur, quod Deus magis diligat Angelos quam homines.
 
-**Sed contra:** 1. Ad Hebraeos secundo[^5]: *Nusquam Angelos apprehendit, sed semen Abrahae;* sed illud fuit potissimum signum dilectionis et familiaritatis divinae, quod assumeret naturam creatam in unitatem personae suae: ergo videtur, quod magis dilexerit humanam naturam quam angelicam.
+**Sed contra:** 1. Ad Hebraeos secundo[^8]: *Nusquam Angelos apprehendit, sed semen Abrahae;* sed illud fuit potissimum signum dilectionis et familiaritatis divinae, quod assumeret naturam creatam in unitatem personae suae: ergo videtur, quod magis dilexerit humanam naturam quam angelicam.
 
-2. Item, Ioannis decimo quinto[^6]: *Maiorem caritatem nemo habet* etc.; sed Deus posuit animam suam pro hominibus, non posuit eam pro Angelis: ergo magis homines quam Angelos dilexit.
+2. Item, Ioannis decimo quinto[^p703-9]: *Maiorem caritatem nemo habet* etc.; sed Deus posuit animam suam pro hominibus, non posuit eam pro Angelis: ergo magis homines quam Angelos dilexit.
 
 3. Item, illam naturam magis Deus diligit, quam in altiori gradu honoris constituit: sed Deus humanam naturam in utroque sexu angelicis spiritibus superposuit, videlicet Christum et eius nobilissimam Matrem: ergo videtur, quod humanam naturam magis diligat et magis dilexerit.
 
-4. Item, magis diligit quis aliquem, cum diligit eum in statu amicitiae et inimicitiae, quam solum cum diligit in statu amicitiae; sed Deus humanum genus diligit in statu amicitiae et in statu inimicitiae, quia, cum essemus peccatores et inimici Dei, dilexit nos[^7], Angelos vero malos nec dilexit nec diligit: ergo videtur, quod prae Angelis genus humanum dilexerit.
+4. Item, magis diligit quis aliquem, cum diligit eum in statu amicitiae et inimicitiae, quam solum cum diligit in statu amicitiae; sed Deus humanum genus diligit in statu amicitiae et in statu inimicitiae, quia, cum essemus peccatores et inimici Dei, dilexit nos[^p703-10], Angelos vero malos nec dilexit nec diligit: ergo videtur, quod prae Angelis genus humanum dilexerit.
 
 ### Conclusio.
 
@@ -52,7 +52,7 @@ Quarto quaeritur, utrum Deus magis diligat hominem quam Angelum, an e converso. 
 
 **Respondeo:** Dicendum, quod cum Deus dicatur diligere creaturas effectu, secundum quod duplex est effectus principalis Dei respectu creaturae rationalis, secundum hoc potest dilectio Dei maior et minor dupliciter considerari. Est enim effectus conditionis et effectus reparationis. Et in effectu conditionis praecipue manifestatur Dei potentia, in effectu reparationis praecipue manifestatur Dei misericordia, in utroque autem manifestatur Dei sapientia.
 
-Si ergo loquamur de dilectione Dei quantum ad effectum conditionis, sic magis dilexit Angelos[^8], quia meliora contulit eis naturalia et magis poten-
+Si ergo loquamur de dilectione Dei quantum ad effectum conditionis, sic magis dilexit Angelos[^p703-11], quia meliora contulit eis naturalia et magis poten-
 
 <!-- page 704 -->
 
@@ -88,21 +88,21 @@ Et sic patet responsio ad quaestionem propositam. Patet etiam responsio ad obiec
 
 Fourthly it is asked, whether God loves man more than the Angel, or the reverse. And that [He loves] the Angel more, seems to be the case:
 
-1. Because someone is more lovable to God in proportion as he is more like Him: if therefore the angelic nature is more like God than the human[^1], it seems that it is more loved by Him.
+1. Because someone is more lovable to God in proportion as he is more like Him: if therefore the angelic nature is more like God than the human[^4], it seems that it is more loved by Him.
 
-2. Likewise, a greater and a lesser love is attended to according to the greater and lesser communication of divine liberality; but for one single motion God glorified the Angel[^2], which He does not do for men: therefore He was more liberal to them than to us: therefore He loves the angelic kind more than the human.
+2. Likewise, a greater and a lesser love is attended to according to the greater and lesser communication of divine liberality; but for one single motion God glorified the Angel[^5], which He does not do for men: therefore He was more liberal to them than to us: therefore He loves the angelic kind more than the human.
 
-3. Likewise, the Angels love God more than we do, in that they have no retardation by which they are hindered from being able to tend wholly into God: therefore if God loves more those who love Him more[^3], it seems that He loves the Angels more than men.
+3. Likewise, the Angels love God more than we do, in that they have no retardation by which they are hindered from being able to tend wholly into God: therefore if God loves more those who love Him more[^6], it seems that He loves the Angels more than men.
 
-4. Likewise, the Angels are mediators between us and God, according to what Augustine holds in the eighth book of the *City of God*[^4]; but the middle is more united to the extreme and is more familiar to it than one extreme is with respect to the other: therefore it seems that God loves the Angels more than men.
+4. Likewise, the Angels are mediators between us and God, according to what Augustine holds in the eighth book of the *City of God*[^7]; but the middle is more united to the extreme and is more familiar to it than one extreme is with respect to the other: therefore it seems that God loves the Angels more than men.
 
-**On the contrary:** 1. To the Hebrews, chapter two[^5]: *Nowhere did He take hold of the Angels, but of the seed of Abraham;* but it was the most powerful sign of divine love and familiarity, that He should assume a created nature into the unity of His own person: therefore it seems that He loved the human nature more than the angelic.
+**On the contrary:** 1. To the Hebrews, chapter two[^8]: *Nowhere did He take hold of the Angels, but of the seed of Abraham;* but it was the most powerful sign of divine love and familiarity, that He should assume a created nature into the unity of His own person: therefore it seems that He loved the human nature more than the angelic.
 
-2. Likewise, John, chapter fifteen[^6]: *Greater love has no one* etc.; but God laid down His soul for men, He did not lay it down for the Angels: therefore He loved men more than the Angels.
+2. Likewise, John, chapter fifteen[^p703-9]: *Greater love has no one* etc.; but God laid down His soul for men, He did not lay it down for the Angels: therefore He loved men more than the Angels.
 
 3. Likewise, God loves more that nature which He has set in a higher grade of honor: but God set the human nature, in both sexes, above the angelic spirits — namely Christ and His most noble Mother: therefore it seems that He loves and has loved the human nature more.
 
-4. Likewise, one loves another more when he loves him in the state of friendship and of enmity, than only when he loves him in the state of friendship; but God loves the human kind in the state of friendship and in the state of enmity, for, when we were sinners and enemies of God, He loved us[^7], whereas the evil Angels He neither loved nor loves: therefore it seems that He has loved the human kind above the Angels.
+4. Likewise, one loves another more when he loves him in the state of friendship and of enmity, than only when he loves him in the state of friendship; but God loves the human kind in the state of friendship and in the state of enmity, for, when we were sinners and enemies of God, He loved us[^p703-10], whereas the evil Angels He neither loved nor loves: therefore it seems that He has loved the human kind above the Angels.
 
 ### Conclusion.
 
@@ -110,7 +110,7 @@ Fourthly it is asked, whether God loves man more than the Angel, or the reverse.
 
 **I respond:** It must be said that, since God is said to love creatures by an effect, according as there is a twofold principal effect of God with respect to the rational creature, accordingly God's love can be considered greater and lesser in two ways. For there is the effect of creation and the effect of reparation. And in the effect of creation God's power is chiefly manifested, in the effect of reparation God's mercy is chiefly manifested, and in both God's wisdom is manifested.
 
-If therefore we speak of God's love as to the effect of creation, thus He loved the Angels more[^8], because He conferred upon them better natural endowments and made them more power-
+If therefore we speak of God's love as to the effect of creation, thus He loved the Angels more[^p703-11], because He conferred upon them better natural endowments and made them more power-
 ful, and in them divine power is more manifested. — But if we speak as to the effect of reparation, thus He loved men more than the Angels, since He deserted the Angels but raised up men. And thus it is clear that, according to diverse effects, man and the Angel mutually exceed each other in God's love.
 
 But if you ask which of these loves exceeds the other more; then it must be answered that one may speak of the excess of love *as now*, or *absolutely*, that is, either according to the present state, or according to the final state. If we speak of the excess of love according to the present state, thus it must be conceded that He loves the Angels more than men. But if we speak according to the state of final grace[^9], in which the reparation will be consummated, thus it seems it can reasonably enough be said that He loves men more. For man will have in paradise more reasons whereby he may stand grateful and devout to God than the angelic order does: both because of the benefit of the incarnation, and because of the benefit of redemption, and because of the benefit of his eminent glorification; which manifest toward us not only the greatness of divine charity but also its excess, according to that which is said to the Ephesians, chapter two[^10]: *God, who is rich in mercy, for His exceeding charity wherewith He loved us, even when we were dead in sin, has quickened us together in Christ.*
@@ -139,29 +139,36 @@ And thus the response to the question proposed is clear. The response to the obj
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. **La.** gives the Quaracchi editors' note; **En.** an English rendering.
 
-[^1]: **La.** Codd. A U *Utrumquemque.* Mox *minus;* Deus enim plures codd. omittunt; *minus quanto inferius iam delectatur;* hanc tamen Vat. *delectat, aut minus.* Deinde pro *maiora bona* cod. bb *magna bona,* multi alii codd. et edd. 1, 2 *magis amati.*
-     **En.** Codices A U read *Utrumquemque.* Soon, *minus;* "Deus enim" several codices omit; *minus quanto inferius iam delectatur;* this, however, the Vatican edition [reads] *delectat, aut minus.* Then for *maiora bona* codex bb [reads] *magna bona,* many other codices and editions 1, 2 *magis amati.*
+[^4]: **La.** Vide verba Gregorii, supra pag. 39, nota 2. allata.
 
-[^2]: **La.** Cfr. supra q. 1 ad 5. — In fine solut. pro *contingit dici* cod. tt *contingit dicere,* sicut post *aliud minus diligi* cod. k *udlecti et patent obiecta.*
-     **En.** Cf. above, q. 1, reply to 5. — At the end of the solution, for *contingit dici* codex tt [reads] *contingit dicere,* as after *aliud minus diligi* codex k [reads] *udlecti et patent obiecta.*
+    **En.** See the words of Gregory, brought forward above, p. 39, note 2.
 
-[^3]: **La.** Vide scholion ad I. huius articuli quaest.
-     **En.** See the scholion to question I of this article.
+[^5]: **La.** Cfr. II. Sent. lit. Magistri, d. III. c. 4; ibid. Comment. p. II. a. 1. q. 2. et d. 4. a. 1. q. 1. seq.
 
-[^4]: **La.** Vide verba Gregorii, supra pag. 39, nota i, collata.
-     **En.** See the words of Gregory, above, p. 39, note 1, compared.
-
-[^5]: **La.** Cfr. II Sent. lit. Magistri, d. III c. 1; ibid. Comment. p. II a. 1 q. 2 et d. 1 a. 1 q. 1 seq.
-     **En.** Cf. II Sent., the text of the Master, d. III, c. 1; ibid. the Commentary, p. II, a. 1, q. 2, and d. 1, a. 1, q. 1 ff.
+    **En.** Cf. II *Sent.*, the text of the Master, d. III, c. 4; ibid., the Commentary, p. II, a. 1, q. 2, and d. 4, a. 1, q. 1 f.
 
 [^6]: **La.** Prov. 8, 17: *Ego diligentes me diligo.*
      **En.** Prov. 8:17: *I love those who love me.*
 
-[^7]: **La.** Cap. 25, ubi s. Doctor non obscure innuit, Angelos bonos esse infra Deum et supra hominem, nosque per fidem prius ad eos accedere, «si ab illo nos fieri beatos, a quo ipsi facti sunt, etiam *ipsis parentibus,* credimus».
-     **En.** Chapter 25, where the holy Doctor not obscurely intimates that the good Angels are below God and above man, and that we first approach them through faith, «if we believe that we are made blessed by Him by whom they themselves were made, *they too sharing in it.*»
+[^7]: **La.** Cap. 25, ubi s. Doctor non obscure innuit, Angelos bonos esse *infra* Deum et *supra* hominem, nosque per fidem propius ad eos accedere, « si ab illo nos fieri beatos, a quo et ipsi facti sunt, etiam *ipsis faventibus*, credimus ».
 
-[^8]: **La.** Vers. 16. Cfr. supra d. 2, a. 1, q. 2. — Paulo inferius pro *naturam creatam* cod. Q *naturam humanam.* — Vers. 13.
-     **En.** Verse 16. Cf. above, d. 2, a. 1, q. 2. — A little below, for *naturam creatam* codex Q [reads] *naturam humanam.* — Verse 13.
+    **En.** Chapter 25, where the holy Doctor not obscurely intimates that the good Angels are *below* God and *above* man, and that we by faith come nearer to them, "if we believe that we are made blessed by him by whom they too were made so, with *themselves* also *favouring* it".
+
+[^8]: **La.** Vers. 16. Cfr. supra d. 2. a. 1. q. 2. — Paulo inferius pro *naturam creatam* cod. Q *naturam humanam*.
+
+    **En.** Verse 16. Cf. above, d. 2, a. 1, q. 2. — A little below, for *naturam creatam* (created nature) codex Q reads *naturam humanam* (human nature).
+
+[^p703-9]: **La.** Vers. 13.
+
+    **En.** Verse 13.
+
+[^p703-10]: **La.** Respicitur Rom. 5, 8. seqq. Cfr. supra d. 30. q. 6. ad 2.
+
+    **En.** Rom. 5:8 ff. is alluded to. Cf. above, d. 30, q. 6, to 2.
+
+[^p703-11]: **La.** Cod. Z supplet *quam homines*.
+
+    **En.** Codex Z supplies *quam homines* (than men).
 
 [^9]: **La.** Cod. A *gloriae.*
      **En.** Codex A [reads] *gloriae* [for *gratiae*].
@@ -190,14 +197,16 @@ And thus the response to the question proposed is clear. The response to the obj
 - **p.704** (running head `704 SENTENTIARUM LIB. III`): `-tes eos fecit ...` continuation of Respondeo; the *Si autem quaeras* excursus (conclusiones 2–4); replies 1–4 (*Ad arg.*); then `SCHOLION` §I begins, §II begins.
 - **p.705** (running head OCR-mangled as `703 DIST. XXXII. ART. UNICUS QUAEST. V.` — actually **printed p.705**, the page where QUAESTIO V begins; trusted by running-head TEXT + +22 offset, NOT the OCR digit): scholion §III runs L→R col and completes (`...spirituum ponderator est Dominus, et non alius» ... Dionys. Carth., III. Sent. d. 31. q. 3.`).
 
-**Apparatus map (14 entries, continuous [^1]–[^14]).** NOTAE AD COMMENTARIUM, per-page restart in the source, renumbered continuous:
-- **p.703 nn.4–11 → [^1]–[^8]** (PICKED-UP footer hand-off from q3; body markers ⁴–¹¹ all on p.703).
+**Apparatus map (14 entries, continuous –[^14]).** NOTAE AD COMMENTARIUM, per-page restart in the source, renumbered continuous:
+- **p.703 nn.4–11 → –[^8]** (PICKED-UP footer hand-off from q3; body markers ⁴–¹¹ all on p.703).
 - **p.704 nn.1–6 → [^9]–[^14]** (own; body markers ¹–⁶ in the Respondeo/excursus/replies on p.704). Note the p.704 footers are physically printed split across the body block and the scholion block, but all anchor to q4 body markers.
 
 **Scholion disposition: OWN scholion (not a redirect).** q4 begins a FRESH article-master scholion §I–III (diagnosed at p.704–705, header `SCHOLION` confirmed eyes-on). The q1 article-master scholion §I–IV covered q1–q3 only. This q4 scholion's §I treats q4 ("In solutione *huius* et duarum sequentium quaestionum"), and FORWARDS: **§II → q5** ("In solutione *sequentis (5.) quaestionis*"), **§III → q6** ("Ultima *(6.) quaestio*"). Therefore **a1-q5 and a1-q6 carry NO own scholion** — they redirect here (mirror the q2/q3→q1 redirect convention).
 
 **Footer hand-offs.**
-- *Picked-up:* p.703 NOTAE nn.4–11 (from q3's forwarded hand-off) = [^1]–[^8] here.
+- *Picked-up:* p.703 NOTAE nn.4–11 (from q3's forwarded hand-off) = –[^8] here.
 - *Forwarded to a1-q5:* none on the footer-split axis — q5 opens on **p.705** with its own fresh NOTAE sequence (read eyes-on at promotion). Scholion-wise, **§II forwards to q5** and **§III to q6** (q5/q6 will redirect to this q4 scholion).
 
 **[?] flags:** none. (n.4 [^4] "Vide verba Gregorii, supra pag. 39, nota i" — page reference transcribed as printed; the cross-reference target not re-verified but the note text is clean.)
+
+**Settled 2026-12-23.** P. 703: notes 1–3 taken out, being notes of question 3 (its 20–22), the first of them garbled here; every marker, slipped by three places, moved to where it is printed; notes 9–11 of the page put back; notes 4, 5, 7 and 8 as printed, from the archive page image.
