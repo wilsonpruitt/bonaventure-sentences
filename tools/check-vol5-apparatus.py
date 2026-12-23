@@ -8462,6 +8462,28 @@ KNOWN_TOTALS_VOL9 = {
     573: 12,  # nn. 1-4 bartholomaeus, nn. 5-12 franciscus-s1
     574: 12,  # franciscus-s1
     575: 12,  # nn. 1-9 franciscus-s1, nn. 10-12 its s2
+    576: 6,  # franciscus-s2
+    577: 7,  # franciscus-s2
+    578: 10,  # franciscus-s2 (n. 10 corrected, p. 753)
+    579: 7,  # franciscus-s2
+    580: 7,  # franciscus-s2
+    581: 13,  # franciscus-s2
+    582: 13,  # nn. 1-10 franciscus-s2, nn. 11-13 its s3
+    583: 6,  # franciscus-s3
+    584: 9,  # franciscus-s3
+    585: 12,  # nn. 1-10 franciscus-s3, nn. 11-12 its s4
+    586: 6,  # franciscus-s4
+    587: 5,  # franciscus-s4
+    588: 5,  # franciscus-s4
+    589: 6,  # franciscus-s4
+    590: 9,  # nn. 1-6 franciscus-s4, nn. 7-9 its s5 (n. 7 corrected, p. 753)
+    591: 7,  # franciscus-s5
+    592: 8,  # franciscus-s5
+    593: 7,  # franciscus-s5 (n. 4 runs over the gutter)
+    594: 8,  # franciscus-s5
+    595: 9,  # franciscus-s5
+    596: 9,  # franciscus-s5
+    597: 9,  # franciscus-s5 (n. 9 runs over the gutter and on to p. 598)
 }
 
 KNOWN_TOTALS_BY_VOL = {

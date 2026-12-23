@@ -1503,6 +1503,20 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-bartholomaeus", "apparatus:p570-6", "p570-6", "Ps 127:4", "Ps 127:3",
+     "p. 570 n. 6 prints `Psalm. 127, 4`; the body quotes `Filii tui sicut novellae olivarum`, Ps 127:3"),
+    ("bon-ssanct-bartholomaeus", "apparatus:p571-5", "p571-5", "Ps 18:14", "Ps 18:15",
+     "p. 571 n. 5 prints `Psalm. 18, 14`; the body quotes `Meditatio cordis mei in conspectu tuo semper`, Ps 18:15"),
+    ("bon-ssanct-franciscus-s1", "apparatus:p573-9", "p573-9", "Ps 115:4", "Ps 115:13",
+     "p. 573 n. 9 prints `Ps. 115, 4`; the body quotes `Calicem salutaris accipiam`, Ps 115:13"),
+    ("bon-ssanct-franciscus-s2", "apparatus:p576-4", "p576-4", "Ps 115:6", "Ps 115:16",
+     "p. 576 n. 4 prints `Psalm. 115, 6`; the body quotes `O Domine, quia ego servus tuus`, Ps 115:16"),
+    ("bon-ssanct-franciscus-s2", "apparatus:p577-4", "p577-4", "Ps 21:6", "Ps 21:7",
+     "p. 577 n. 4 prints `Ps. 21, 6`; the body quotes `Vermis et non homo`, Ps 21:7"),
+    ("bon-ssanct-franciscus-s2", "apparatus:p578-8", "p578-8", "Ps 72:23", "Ps 72:24",
+     "p. 578 n. 8 prints `Psalm. 72, 23`; the body quotes `Tenuisti manum dexteram meam`, Ps 72:24"),
+    ("bon-ssanct-franciscus-s2", "apparatus:p582-3", "p582-3", "Ps 50:13", "Ps 50:14",
+     "p. 582 n. 3 prints `Ps. 50, 13`; the body quotes `Redde mihi laetitiam salutaris tui`, Ps 50:14"),
     ("bon-ssanct-maria-magdalena-s1", "apparatus:p555-6", "p555-6", "Ps 50:18", "Ps 50:19",
      "p. 555 n. 6 prints `Ps. 50, 18`; the body quotes `Cor contritum et humiliatum`, Ps 50:19"),
     ("bon-ssanct-maria-magdalena-s1", "apparatus:p556-3", "p556-3", "Ps 17:9", "Ps 17:10",
