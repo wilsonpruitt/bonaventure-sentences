@@ -62,7 +62,7 @@ Et quod sic, videtur:
 **[Ad argumenta:]** Rationes ergo probantes, quod confirmationis gratia maior est, intelliguntur *cum praesuppositione,* quia auget gratiam baptismalem; sed rationes probantes contrarium, intelliguntur *cum praecisione,* hanc gratiam illi cui additur, comparando; et hoc patet per singulas rationes cuilibet inspicienti[^12].
 
 ### Scholion
-*[De 3. quaestione — section of the unified ARTICULUS II scholion, which is printed in full after q2 (p.170); rendered here for the q3-keyed portion only.]*
+*[De 3. quaestione — section of the unified ARTICULUS II scholion, which is printed in full after q1 (p. 169); rendered here for the q3-keyed portion only.]*
 
 **De 3. quaestione:** Alex. Hal., loc. cit. m. 4. a. 2. — Scot., hic q. 3. — S. Thom. hic loc. cit. — B. Albert. hic a. 6. — Petr. a Tar., loc. cit. quaestiunc. 3. — Richard. a Med., hic a. 5. q. 2.
 
@@ -108,7 +108,7 @@ And that it is so, it seems:
 **[To the arguments:]** The reasons therefore proving that the grace of confirmation is greater are understood *with presupposition,* because it augments the baptismal grace; but the reasons proving the contrary are understood *with absoluteness,* comparing this grace to that to which it is added; and this is clear through the individual reasons to anyone who inspects them[^12].
 
 ### Scholion
-*[On the 3rd question — section of the unified ARTICULUS II scholion, which is printed in full after q2 (p.170); rendered here for the q3-keyed portion only.]*
+*[On the 3rd question — section of the unified ARTICULUS II scholion, which is printed in full after q1 (p. 169); rendered here for the q3-keyed portion only.]*
 
 **On the 3rd question:** Alexander of Hales, in the place cited, member 4, art. 2. — Scotus, here q. 3. — St. Thomas, here in the place cited. — Bl. Albert, here art. 6. — Peter of Tarentaise, in the place cited, little-question 3. — Richard of Mediavilla, here art. 5, q. 2.
 
@@ -161,3 +161,5 @@ And that it is so, it seems:
 - **Footer ownership.** p.171 footnotes 1–11 all anchor in this q3 body → rendered here as [^1]–[^11]. On p.172 only footnote **1** ("Vide scholion ad 1. huius articuli quaest.") anchors in this q3 body (at "inspicienti") → rendered here as [^12]. **p.172 footnotes 2–10 belong to ARTICULUS III** (d7-a3-q1) — left to that neighbor. The prior chunk **d7-a2-q2** owns all of p.170 and the p.170/171 q2 footers (incl. the p.171 q2-solutio "Notandum" marginal block) — nothing parked for it here.
 - **Scholion disposition.** ARTICULUS II has a **single unified scholion printed after q2** (p.170, raw L19345), structured by question (it carries a "De 3. quaestione" sub-section, L19354). Per task scope, only the **q3-keyed "De 3. quaestione" sub-section** is rendered in this chunk; the scholion's header and "De 1./2. quaestione" sub-sections are owned by the d7-a2-q2 chunk where the block physically prints. `has_scholion: true` reflects this rendered sub-section.
 - **`[?]` flags.** None outstanding. Two minor editorial bracketings noted, not flagged: (a) the post-Respondeo "Notandum" paragraph ("ente et subsequente…") is the OCR/print continuation of the reply absorbing an objection about preventing/subsequent grace — opening word truncated in source margin, rendered "[Note:]"; (b) "[Ad argumenta:]" supplied as the resolution heading (Quaracchi prints it as a running "Ad argg." margin only).
+
+**Settled 2026-12-23.** The scholion (II, p. 169) agrees with the print, from the archive page image.

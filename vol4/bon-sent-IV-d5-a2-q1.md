@@ -137,7 +137,7 @@ To that which is objected concerning the simoniac, some say that *first*[^13] on
 [^3]: **La.** Vers. 3: *Omnia ergo quaecumque dixerint* [Pharisaei] *vobis, servate et facite.*
      **En.** Verse 3 [Matt. 23]: *All things therefore whatsoever they* [the Pharisees] *shall say to you, observe and do.*
 
-[^4]: **La.** Vers. 2. — Verba Hieronymi, hunc sunt: *Quidquid a vobis benedicetur, me maledictum erit.*
+[^4]: **La.** Vers. 2. — Verba Hieronymi, in hunc loc. sunt: *Quidquid a vobis benedicetur, me maledictum erit.*
      **En.** Verse 2. — The words of Jerome are these: *Whatever shall be blessed by you, shall be cursed by me.*
 
 [^5]: **La.** Eccli. 34, 30: *Qui baptizatur a mortuo, et iterum tangit eum, quid proficit lavatio illius?*
@@ -170,8 +170,8 @@ To that which is objected concerning the simoniac, some say that *first*[^13] on
 [^14]: **La.** Rom. 3, 8. Cfr. infra lit. Magistri, d. XXV. c. 4. — Paulo ante pro *debet* codd. A O V *deberet.*
      **En.** Romans 3, 8. Cf. below in the Master's text, d. XXV, c. 4. — Shortly before, for *debet* ("he ought") codices A O V [read] *deberet* ("he should").
 
-[^15]: **La.** Vide tom. III. pag. 833, nota 11. Cfr. de hac et seq. quaest.
-     **En.** See tome III, p. 833, note 11. Cf. on this and the following question.
+[^15]: **La.** Vide tom. III. pag. 835, nota 11. Cfr. de hac et seq. quaest.
+     **En.** See tome III, p. 835, note 11. Cf. on this and the following question.
 
 ## Notes
 
@@ -186,3 +186,5 @@ To that which is objected concerning the simoniac, some say that *first*[^13] on
 - **No `[?]` flags.** Body and all footers were legible in the PDF column bands; OCR garbles in the running prose (e.g. `baplismi`→baptismi, `vitiatnr`→vitiatur, `eflicax`→efficax, `imraundus`→immundus, `seraen`→semen, `malonim`→malorum, `imitatione`→imitationem) were resolved unambiguously against the bands.
 - **Hand-off picked up from a1-q2 (prior commit):** q1's first two p.124 footers are notes **9** and **10** (note 9 = `Hic c. 1. — Seq. auctoritas est August., In Ioan. Evang. tr. 5. n. 18`; note 10 = `Cfr. infra dub. 4`). Confirmed and carried as [^1]/[^2]. They did NOT migrate from a1-q2.
 - **Hand-off forward to d5-a2-q2** (QUAESTIO II, header raw **L14334**, body opener raw **L14342**, *Utrum haeretici dent rem Sacramenti*; ARTICULUS III at raw L14447): q2's body begins at the BOTTOM of p.126 (its CONCLUSIO `Baptismus haereticorum in forma Ecclesiae collatus habet efficaciam, nisi obsit obex` and the start of its Respondeo are visible at the foot of p.126-R) and runs onto the following pages. **q2 carries NO scholion** — the Article-II scholion (covering both quaestiones) lives body-last in THIS chunk (a2-q1); q2 should cross-reference it. q2 opens a fresh p.126 footer series; the p.126 footer note(s) anchoring in q2's fundamenta begin at p.126 note 1.
+
+**Settled 2026-12-23.** P. 125, note 2: *in hunc loc.* restored; the scholion (p. 126) agrees with the print, from the archive page image.

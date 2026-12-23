@@ -88,17 +88,21 @@ According to these two modes of taking, the understanding of certain ambiguously
 [^6]: **La.** Collectus est ex tr. 6. in Ioan. Evang. n. 15. et tr. 62. n. 1; C. *Et sancta* (66.), ibid.; ubi citatur I. Cor. 11, 29.
     **En.** It is gathered from tr. 6 *On the Gospel of John* n. 15 and tr. 62 n. 1; canon *Et sancta* (66), ibid.; where 1 Cor. 11:29 is cited.
 
-[^7]: **La.** Augustinus, ex eodem fonte; cfr. supra. (In textu Magistri sequitur citatio Apostoli *Qui manducat indigne*, I. Cor. 11, 29.)
-    **En.** Augustine, from the same source; cf. above. (In the Master's text there follows the citation of the Apostle, *He who eats unworthily*, 1 Cor. 11:29.)
+[^7]: **La.** Libr. V. de Baptismo contra Donatistas, c. 8. n. 9; C. *Sicut Iudas* (68.), ibid.
 
-[^8]: **La.** Augustinus, locus de spiritualibus *Sacramento* et *re Sacramenti*; cfr. supra cit. canones de Consecrat. dist. 2.
-    **En.** Augustine, the passage concerning the *Sacrament* and the *reality of the Sacrament*; cf. the canons cited above, *De Consecratione* dist. 2.
+    **En.** *On Baptism against the Donatists*, book V, c. 8, n. 9; canon *Sicut Iudas* (68), ibid.
 
-[^9]: **La.** Item, ex eadem doctrina de manducatione sacramentali et spirituali distincta; cfr. Cap. I supra.
-    **En.** Likewise, from the same teaching distinguishing sacramental from spiritual eating; cf. Chap. I above.
+[^8]: **La.** Ex locis citt. collectus; verbotenus in Glossa ad I. Cor. 11, 24, apud Lyranum. — Inferius pro *natum* codd. et ed. 1 *ductum*.
 
-[^10]: **La.** Oratio (Postcommunio) «Perficiant in nobis», ex Sacramentariis; *rerum veritate* pro efficacia, scilicet remissione peccatorum.
-    **En.** The prayer (Postcommunion) «May they accomplish in us», from the Sacramentaries; *in the truth of the realities*, [taken] for the efficacy, namely the remission of sins.
+    **En.** Gathered from the places cited; word for word in the Gloss on 1 Cor. 11:24, in Lyra. — Below, for *natum* (born) the codices and edition 1 read *ductum* (drawn).
+
+[^9]: **La.** In Glossa cit.
+
+    **En.** In the Gloss cited.
+
+[^10]: **La.** Apud Lanfranc., ut supra, et C. *Species et similitudo* (34.), ibid. Seq. Oratio habetur in Gregorii Libr. Sacrament. n. 487; cfr. Guitmund., II. de Corporis et sang. Dom. veritate.
+
+    **En.** In Lanfranc, as above, and canon *Species et similitudo* (34), ibid. The prayer that follows is found in Gregory's *Book of Sacraments*, n. 487; cf. Guitmund, *On the Truth of the Body and Blood of the Lord*, II.
 
 ---
 
@@ -113,11 +117,13 @@ According to these two modes of taking, the understanding of certain ambiguously
 **Footer-ownership.**
 - p.199 left column carries d.8's *Dub. II* tail and Cap. I opening; its footer block (upper *Notae* nn. 1–5 + the *Notae ad Libr. Sententiarum* sub-block) supplies the littera source citations rendered here as [^1]–[^3] / [^5]–[^6]. The Beda note and Glossa/Prosper notes belong to THIS littera body.
 - p.199 right column footers (nn. 2–6) continue the same littera apparatus (the Augustine/John and Lanfranc citations) and are folded into [^2], [^4], [^5], [^6].
-- p.200 left column footers (nn. 1–3, beginning «Libr. V. de Baptismo contra Donatistas») belong to the **COMMENTARIUS / d9-divisio**, NOT the littera — EXCLUDED here.
-- p.200 right column footers (n. 4 «Apud Lanfranc.» + the «NOTAE AD COMMENTARIUM» n. 1 «Non pauci codd. omittunt *qui manducatur*») also belong to the **d9-divisio/commentarius** — EXCLUDED here. The littera body on p.200 (Cap. II tail + Cap. III) carries no upper-*Notae* markers of its own; its citations [^7]–[^10] are continuations of Augustine/the Postcommunion already keyed on p.199's apparatus and are supplied editorially from the cited sources.
+- p.200 footers nn. 1–4 belong to the littera: [^7]–[^10].
+- p.200 «NOTAE AD COMMENTARIUM» n. 1 «Non pauci codd. omittunt *qui manducatur*» belongs to d9-divisio.
 
-**Neighbor footers seen but excluded.** The d.8 *Dub. II / Respondeo* footer (raw context above L22542) and all p.200 COMMENTARIUS footers (left col nn.1–3, right col n.4 + NOTAE AD COMMENTARIUM n.1) belong to neighboring chunks (d.8 littera/dubia and d9-divisio respectively).
+**Neighbor footers seen but excluded.** The d.8 *Dub. II / Respondeo* footer (raw context above L22542) and the p.200 NOTAE AD COMMENTARIUM n.1 belong to neighboring chunks (d.8 littera/dubia and d9-divisio respectively).
 
-**[?] flags.** None. All readings resolved against the PDF bands; the Quaracchi apparatus for the littera was reconstructed continuously from the page-restarted footers ([^7]–[^10] are editorially keyed to the named sources, marked in the per-entry notes).
+**[?] flags.** None. All readings resolved against the PDF bands; the Quaracchi apparatus for the littera was reconstructed continuously from the page-restarted footers.
 
 **Added 2026-12-23.** Corrected in note 1 against the archive page image, p. 199: *I. Cor. 11, 29*, for 20.
+
+**Settled 2026-12-23.** Notes 7–10 were ours, not the editors'; replaced by the four printed notes of p. 200, from the archive page image.

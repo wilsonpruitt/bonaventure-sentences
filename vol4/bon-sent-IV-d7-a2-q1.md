@@ -65,7 +65,7 @@ Et quod conferat gratiam gratum facientem ostenditur:
 *Ad 4.* Ad ultimum dicendum, quod quamvis possit aliquis Christum confiteri sine gratia confirmationis, non tamen ita faciliter nec ita utiliter nec ita salubriter, sicut cum gratia gratum faciente, quoniam ex ipsa est confessio laudabilis et Deo accepta.
 
 ### Scholion
-*[De 1. quaestione.]* In solvendis tribus huius articuli quaestionibus auctores nunc satis conveniunt. — De charactere indelebili, quem confirmatio imprimit, cfr. supra d. 6. p. I. q. 1–5. — Gratia confirmatione collata est sanctificans, sed secunda, quae praehabitam auget et specialiter confortat. — Quoad seq. (2). quaestionem cfr. supra d. 1. p. I. q. 6. De utraque quaestione antiqui Scholastici plerumque simul agunt. Cfr. Alex. Hal., S. p. IV. q. 9. m. 3. a. 2. § 1. —
+*[De 1. quaestione.]* In solvendis tribus huius articuli quaestionibus auctores nunc satis conveniunt. — De charactere indelebili, quem confirmatio imprimit, cfr. supra d. 6. p. I. q. 1–5. — Gratia confirmatione collata est sanctificans, sed secunda, quae praehabitam auget et specialiter confortat. — Quoad seq. (2). quaestionem cfr. supra d. 1. p. I. q. 6. De utraque quaestione antiqui Scholastici plerumque simul agunt. Cfr. Alex. Hal., S. p. IV. q. 9. m. 3. a. 2. § 1. — S. Thom., hic q. 2. a. 2. quaestiunc. 1. 2. 3; S. III. q. 72. a. 7. — B. Albert., hic a. 5. — Petr. a Tar., hic q. 2. a. 2. quaestiunc. 1. 2. — Richard. a Med., hic a. 4. q. 2. — Dionys. Carth., de his et 3. q. hic q. 4.
 
 ---
 
@@ -108,7 +108,7 @@ And that it confers sanctifying grace is shown:
 *To the fourth.* To the last it must be said that although someone can confess Christ without the grace of confirmation, yet not so easily nor so usefully nor so wholesomely as with sanctifying grace, since from it confession is praiseworthy and acceptable to God.
 
 ### Scholion
-*[On the 1st question.]* In resolving the three questions of this article the authors are now in fair agreement. — On the indelible character which confirmation imprints, cf. above d. 6 p. I q. 1–5. — The grace conferred in confirmation is sanctifying, but a second [grace], which augments the previously possessed [grace] and specially strengthens it. — As to the following (2nd) question, cf. above d. 1 p. I q. 6. On both questions the old Scholastics for the most part treat together. Cf. Alexander of Hales, *Summa* p. IV q. 9 m. 3 a. 2 §1. —
+*[On the 1st question.]* In resolving the three questions of this article the authors are now in fair agreement. — On the indelible character which confirmation imprints, cf. above d. 6 p. I q. 1–5. — The grace conferred in confirmation is sanctifying, but a second [grace], which augments the previously possessed [grace] and specially strengthens it. — As to the following (2nd) question, cf. above d. 1 p. I q. 6. On both questions the old Scholastics for the most part treat together. Cf. Alexander of Hales, *Summa* p. IV q. 9 m. 3 a. 2 §1. — St. Thomas, here q. 2 a. 2 quaestiunc. 1, 2, 3; *Summa* III q. 72 a. 7. — Bl. Albert, here a. 5. — Peter of Tarentaise, here q. 2 a. 2 quaestiunc. 1, 2. — Richard of Mediavilla, here a. 4 q. 2. — Dionysius the Carthusian, on these and the 3rd question, here q. 4.
 
 ---
 
@@ -153,3 +153,5 @@ And that it confers sanctifying grace is shown:
 - **[?] flags.**
   - [^3]: the printed p.169 fn 3 is *Cfr. infra q. 3. fundam. 1. — Cod. aa addit quae remanet post baptismum.* Its body anchor was read as *Contra* 3's `contra poenam³` from the p.169 L-1 band; the *infra q.3 fundam.1* cross-reference and the *quae remanet post baptismum* codex variant sit slightly awkwardly against the *poena/culpa* clause and could instead key the *Respondeo* — re-verify the superscript glyph at 600 dpi in the decade polish gate. `[?]`
   - **[?] a1-q3 under-claims printed p.168 fns 4–7.** The PDF bands show a1-q3's Solutio replies 2–4 + the *ratione institutionis* tail carry superscripts ⁴⁵⁶⁷ that anchor p.168 fns 4 (*opera meritoria*), 5 (*cfr. d.6 p.II a.3 q.2*), 6 (*vide infra d.24…*), 7 (*vide scholion ad 1.*); but `bon-sent-IV-d7-a1-q3.md` claims only p.168 fns 1–3 (its [^10]–[^12]) and places no markers on those replies. These four footers belong to a1-q3, NOT to a2-q1, so they are deliberately NOT claimed here — flagged for an a1-q3 fix in the decade polish gate. (This corrects the original FIX-brief assumption that "p.168 footers from #4 onward are a2-q1's"; they are not — they sit on a1-q3's body, which fills both p.168 columns before ARTICULUS II begins.)
+
+**Settled 2026-12-23.** The end of scholion I (p. 169), from S. Thom. on, put back, from the archive page image.

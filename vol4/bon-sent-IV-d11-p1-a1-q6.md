@@ -74,17 +74,17 @@ Prima est, quod omnia verba significantia identitatem panis ad corpus Christi fa
 
 Secunda regula est, quod omnia verba significantia innovationem circa corpus Christi sunt falso dicta; quae autem significant conversionem et transitum vere dicuntur. Et quia generari dicit innovationem, fieri potest dicere transitum, ut cum dicitur: hoc fit illud; ideo cum verbo fiendi potest concedi, non cum verbo generandi. Et concedendae sunt rationes ad hoc. — Ratio ad oppositum non valet, quia obiicit de fieri, prout dicit alicuius generationem; sed non sic accipitur hic. Unde haec est magis propria: panis fit corpus, quam[^14]: de pane fit corpus; et haec simpliciter est impropria: corpus Christi fit, sed conceditur: fit hic.
 
-Tertia regula est: quia non est ordinatio panis ad corpus Christi secundum causas inferiores[^15], ideo verba hoc significantia, sicut hoc verbum *potest*, absolute dictum, faciunt locutionem falsam, ut si dicatur: panis potest esse corpus.
+Tertia regula est: quia non est ordinatio panis ad corpus Christi secundum causas inferiores[^15]; ideo verba hoc significantia, sicut hoc verbum *potest*, absolute dictum, faciunt locutionem falsam, ut si dicatur: panis potest esse corpus.
 
 <!-- page 252 -->
 
 Sed si dicatur ordinatio secundum causas superiores; tunc est in locutione veritas, ut si dicatur: panis potest converti a Deo. — Et sic dicit Ambrosius, et ratio concludit, quia actus ille est a potentia superiori.
 
-Quarta regula est: quia nulla est causalitas, sed solum transitus panis in corpus Christi; quod omnes praepositiones causalitatem importantes reddunt locutionem impropriam. Unde impropriae sunt cum hac praepositione *de* vel *ex*, secundum quod dicunt causalitatem; sed cum est aliqua acceptio ordinis, sustineri potest, nec tamen secundum illam omnino propria. — Et dicendum, quod illa est conclusio vera et propria, in qua verbum significans non identitatem nec innovationem nec ordinationem naturalem, sed solum conversionem cum praepositione importante transitum, non causam. Unde haec est propria: panis convertitur in corpus Christi.
+Quarta regula est: quia nulla est causalitas, sed solum transitus panis in corpus Christi; quod omnes praepositiones causalitatem importantes reddunt locutionem impropriam. Unde impropriae sunt cum hac praepositione *de* vel *ex*, secundum quod dicunt causalitatem; sed cum est aliqua acceptio ordinis, sustineri potest[^p252-1], nec tamen secundum illam omnino propria. — Et dicendum, quod illa est conclusio vera et propria, in qua verbum significans non identitatem nec innovationem nec ordinationem naturalem, sed solum conversionem cum praepositione importante transitum, non causam. Unde haec est propria: panis convertitur in corpus Christi[^p252-2].
 
 ### Scholion
 
-(Nullum scholion ad hanc quaestionem; vide scholion ad quaest. IV huius articuli, ubi articuli scholion sequentes quaestiones complectitur — cf. apparatum, notam 5.)
+(Nullum scholion ad hanc quaestionem; vide scholion ad quaest. IV huius articuli, ubi articuli scholion sequentes quaestiones complectitur.)
 
 ---
 
@@ -138,11 +138,11 @@ The second rule is, that all words signifying innovation concerning the body of 
 
 The third rule is: because there is no ordination of the bread to the body of Christ according to lower causes[^15], therefore words signifying this, such as this verb *is able*, said absolutely, make the locution false, as if it be said: the bread is able to be the body. But if order according to higher causes be meant, then there is truth in the locution, as if it be said: the bread is able to be converted by God. — And thus Ambrose says, and the reasoning concludes, because that act is from a higher power.
 
-The fourth rule is: because there is no causality, but only transit of the bread into the body of Christ; [so] that all prepositions importing causality render the locution improper. Hence locutions with this preposition *from* (*de*) or *out of* (*ex*) are improper, according as they state causality; but when there is some sense of order, it can be sustained, yet not according to that sense altogether proper. — And it must be said that that is the true and proper conclusion in which the verb signifies neither identity nor innovation nor natural ordination, but only conversion with a preposition importing transit, not cause. Hence this is proper: the bread is converted into the body of Christ.
+The fourth rule is: because there is no causality, but only transit of the bread into the body of Christ; [so] that all prepositions importing causality render the locution improper. Hence locutions with this preposition *from* (*de*) or *out of* (*ex*) are improper, according as they state causality; but when there is some sense of order, it can be sustained[^p252-1], yet not according to that sense altogether proper. — And it must be said that that is the true and proper conclusion in which the verb signifies neither identity nor innovation nor natural ordination, but only conversion with a preposition importing transit, not cause. Hence this is proper: the bread is converted into the body of Christ[^p252-2].
 
 ### Scholion
 
-(There is no scholion to this question; see the scholion to question IV of this article, where the article's scholion embraces the following questions — cf. apparatus, note 5.)
+(There is no scholion to this question; see the scholion to question IV of this article, where the article's scholion embraces the following questions.)
 
 ---
 
@@ -189,11 +189,20 @@ The fourth rule is: because there is no causality, but only transit of the bread
 [^13]: **La.** In Vat. desideratur *id est, conversum est in corpus.* Immediate post voci *simpliciter*, cui Vat. cum paucis codd. praemittit *et*, codd. H P Q subiungunt *etiam*, cod. M tamen.
      **En.** In the Vatican edition *that is, it has been converted into the body* is lacking. Immediately after the word *absolutely* (*simpliciter*), to which the Vatican edition with a few codices prefixes *and*, codices H P Q subjoin *also*, codex M however [reads] *yet.*
 
-[^14]: **La.** Codd. US supplent *haec.* Iidem codd. cum cod. T superius pro *ideo cum* substituunt *aeque cum.*
-     **En.** Codices US supply *this.* The same codices, with codex T, above substitute *equally with* (*aeque cum*) for *therefore with* (*ideo cum*).
+[^14]: **La.** Codd. R S supplent *haec.* Iidem codd. cum cod. T superius pro *ideo cum* substituunt *aeque cum.*
+     **En.** Codices R S supply *this.* The same codices, with codex T, above substitute *equally with* (*aeque cum*) for *therefore with* (*ideo cum*).
 
-[^15]: **La.** Cfr. I. Sent. d. 42. q. 4. — [Tertia regula.] In Vat. *Et dicendum* etc. legitur, omisso *ideo*; vide notam pag. seq.
-     **En.** Cf. *I Sent.*, d. 42, q. 4. — [Third rule.] In the Vatican edition *And it must be said*, etc., is read, *therefore* (*ideo*) being omitted; see the note on the following page.
+[^15]: **La.** Cfr. I. Sent. d. 42. q. 4.
+
+    **En.** Cf. I *Sent.*, d. 42, q. 4.
+
+[^p252-1]: **La.** Ex cod. L supplevimus *sustineri potest*, scil. locutio. Inferius verbis *Et dicendum* Vat. cum uno alteroque cod. interiicit *ideo*.
+
+    **En.** From codex L we have supplied *sustineri potest* (can be sustained), namely the locution. Below, the Vatican edition with one or two codices inserts *ideo* between the words *Et dicendum*.
+
+[^p252-2]: **La.** Vide scholion ad 4. huius articuli quaest.
+
+    **En.** See the scholion on the 4th question of this article.
 
 ## Notes
 
@@ -210,3 +219,5 @@ The fourth rule is: because there is no causality, but only transit of the bread
 **[?] flags.** None. The PDF bands were fully legible at 450 dpi for body and footers; the only ambiguity (note 11's long Aristotle quotation, heavily fragmented in OCR) was resolved against the printed band. Footnote 15 reconstructs the Quaracchi cross-reference (`I. Sent. d. 42. q. 4.`) plus the p252→p253 *Et dicendum/ideo* variant note; the editorial bracket `[Tertia regula.]` and `[Third rule.]` flag the marginal-rubric attachment, not a textual doubt.
 
 **J4 Class D/E repair (2026-07-17).** Health scan flagged `defs=15 la=16 en=16`. Diagnosis: NOT the §2 backtick-blockquote false positive (no backtick-quoted `[^N]` ranges in this file) and NOT missing/mislabeled apparatus content — this was a genuine instance of the separately-documented "literal `[^N]` in prose steals the binding" bug (per repo `CLAUDE.md` / J2), located inside the translator-added editorial parenthetical that stands in the `### Scholion` slot in both language blocks (this question has no real scholion; see the **Scholion disposition** note above). The parenthetical's own cross-reference to apparatus note 5 — "cf. apparatum, `[^5]`" (La) / "cf. apparatus, `[^5]`" (En) — was written using literal footnote-marker syntax, duplicating the real `[^5]` anchor at line 50 (La) / 110 (En) and creating a second, un-defined binding that the live renderer would turn into a spurious clickable superscript. Fixed by de-fencing the cross-reference text only, no wording or apparatus content changed: La → "cf. apparatum, notam 5."; En → "cf. apparatus, note 5." Post-fix: `defs=15 la=15 en=15`, all label sets identical, no dupes/extras.
+
+**Settled 2026-12-23.** Note 15: only the printed reference kept; the two notes of p. 252 put back; note 14: codd. R S, from the archive page image.

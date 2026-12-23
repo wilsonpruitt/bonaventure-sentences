@@ -86,8 +86,8 @@ plement in the resurrection and its manifestation in the ascension. And since th
 [^p89-3]: **La.** Aristot., I. Topic. c. 6. (c. 5.). — Inferius pro *speciali* codd. F H aa *specialiter.*
     **En.** Aristotle, *Topics* I, c. 6 (c. 5). — Below, for *speciali* codices F H aa read *specialiter.*
 
-[^p89-4]: **La.** Cfr. supra a. 1. q. 1. — Pro *suam qualitatem* cod. II *suam naturam,* cod. G *suas proprietates.*
-    **En.** Compare above, a. 1, q. 1. — For *suam qualitatem* codex II reads *suam naturam,* codex G *suas proprietates.*
+[^p89-4]: **La.** Cfr. supra a. 1. q. 1. — Pro *suam qualitatem* cod. H *suam naturam,* cod. G *suas proprietates.*
+    **En.** Compare above, a. 1, q. 1. — For *suam qualitatem* codex H reads *suam naturam,* codex G *suas proprietates.*
 
 [^p89-5]: **La.** Codd. G I U Y (F a secunda manu) addunt *vel quia* [cod. U *sive quia*] *artificialis* [cod. F *sit aqua artificialis*]. Pro *hoc perdat* edd. *has conditiones perdat.* Mox pro *vel quod* cod. Z *vel quando.* Subinde pro *in illo liquore tradi* codd. K aa *quod in illo liquore tradi possit.*
     **En.** Codices G I U Y (F by a second hand) add *vel quia* [codex U, *sive quia*] *artificialis* [codex F, *sit aqua artificialis*]. For *hoc perdat* the editions read *has conditiones perdat.* Soon after, for *vel quod* codex Z reads *vel quando.* Then for *in illo liquore tradi* codices K aa read *quod in illo liquore tradi possit.*
@@ -98,8 +98,8 @@ plement in the resurrection and its manifestation in the ascension. And since th
 [^p89-7]: **La.** Vide supra d. I. p. II. a. 2. q. I. et 3. ac infra d. 4. p. I. a. 1. q. I.
     **En.** See above, d. I, p. II, a. 2, q. 1 and 3, and below, d. 4, p. I, a. 1, q. 1.
 
-[^p89-8]: **La.** Vers. 21. — Glossa est ordinaria apud Strabum et Lyranum. In ipsa textus originalis substituit *tingitur* pro *tangitur* et pro *nec Christus caelum tunc aperire coepit* ponit *nec ibi Christo caelum aperiri coepit,* quibus verbis exprimit hanc sententiam Bedae (in hunc loc.): *Quid enim, nunquid ei tunc caelum apertum est, cuius oculi caelorum interiora cernebant?* — Non pauci codd. pro *opposita quondam* substituunt *opposita commoda,* et subinde omittunt *tunc,* cui cod. Iv praefigit *ibi.* Pro *Christus* cod. V *Christo.*
-    **En.** Verse 21. — The Gloss is the ordinary one in Strabo and Lyra. In it the original text substitutes *tingitur* for *tangitur,* and for *nec Christus caelum tunc aperire coepit* puts *nec ibi Christo caelum aperiri coepit,* by which words it expresses this opinion of Bede (on this passage): *For what — was heaven then opened to him, whose eyes beheld the interior of the heavens?* — Not a few codices for *opposita quondam* substitute *opposita commoda,* and then omit *tunc,* to which codex Iv prefixes *ibi.* For *Christus* codex V reads *Christo.*
+[^p89-8]: **La.** Vers. 21. — Glossa est ordinaria apud Strabum et Lyranum. In ipsa textus originalis substituit *tingitur* pro *tangitur* et pro *nec Christus caelum tunc aperire coepit* ponit *nec ibi Christo caelum aperiri coepit,* quibus verbis exprimit hanc sententiam Bedae (in hunc loc.): *Quid enim, nunquid ei tunc caelum apertum est, cuius oculi caelorum interiora cernebant?* — Non pauci codd. pro *opposita quondam* substituunt *opposita commoda,* et subinde omittunt *tunc,* cui cod. K praefigit *ibi.* Pro *Christus* cod. V *Christo.*
+    **En.** Verse 21. — The Gloss is the ordinary one in Strabo and Lyra. In it the original text substitutes *tingitur* for *tangitur,* and for *nec Christus caelum tunc aperire coepit* puts *nec ibi Christo caelum aperiri coepit,* by which words it expresses this opinion of Bede (on this passage): *For what — was heaven then opened to him, whose eyes beheld the interior of the heavens?* — Not a few codices for *opposita quondam* substitute *opposita commoda,* and then omit *tunc,* to which codex K prefixes *ibi.* For *Christus* codex V reads *Christo.*
 
 [^p89-9]: **La.** Vers. 20. — Strabus et Lyranus exhibent Glossam ut ordinariam.
     **En.** Verse 20. — Strabo and Lyra present the Gloss as the ordinary one.
@@ -107,8 +107,8 @@ plement in the resurrection and its manifestation in the ascension. And since th
 [^p89-10]: **La.** In die Paschae, et exhibetur iam in Gregorii libr. Sacrament.
     **En.** On the day of Easter, and it is already found in Gregory's book of Sacraments.
 
-[^p89-11]: **La.** Cfr. III. Sent. d. 18. q. [?]. — Superius pro *spiritualis* cod. U *satis bene spiritualiter,* et pro *prohibentia* Vat. bis *prohibitio.* Mox post *Merebatur* in codd. G I additur *enim.*
-    **En.** Compare III *Sentences,* d. 18, q. [?]. — Above, for *spiritualis* codex U reads *satis bene spiritualiter,* and for *prohibentia* the Vatican edition twice reads *prohibitio.* Soon after, after *Merebatur,* in codices G I is added *enim.*
+[^p89-11]: **La.** Cfr. III. Sent. d. 18. a. 2. q. 3. — Superius pro *spiritualis* cod. U satis bene *spiritualiter,* et pro *prohibentia* Vat. bis *prohibitio.* Mox post *Merebatur* in codd. G I O additur *enim.*
+    **En.** Compare III *Sentences,* d. 18, a. 2, q. 3. — Above, for *spiritualis* codex U reads, well enough, *spiritualiter,* and for *prohibentia* the Vatican edition twice reads *prohibitio.* Soon after, after *Merebatur,* in codices G I O is added *enim.*
 
 [^p89-12]: **La.** Vers. 2: *Non enim erat licitum indutum sacco aulam regis intrare.* — Inferius pro *ratione offensae* codd. F H *id est offensae.* Subinde post *passio* cod. Z supplet *Christi,* et pro *ubi* edd. substituunt *per quam.*
     **En.** Verse 2: *For it was not lawful to enter the king's hall clothed in sackcloth.* — Below, for *ratione offensae* codices F H read *id est offensae.* Then after *passio* codex Z supplies *Christi,* and for *ubi* the editions substitute *per quam.*
@@ -128,4 +128,5 @@ plement in the resurrection and its manifestation in the ascension. And since th
 **Boundary confirmation.** DUB. III is the last unit of d.3. On p.90 the text "…Et sic patet illud." is immediately followed by the running head transition and `DISTINCTIO IV` / `Pars I` / `Cap. I` (raw L10386, OCR'd as `DISTINCTIO lY.`). No d.4 content is included; d.3 ends cleanly before DISTINCTIO IV at raw L10386. (The prior skeleton body was contaminated: it ran from raw L10294 all the way to ~L10881, sweeping in DISTINCTIO IV Cap. I–VII and the d.4 dubia; the `## Latin` body was therefore rebuilt from scratch capturing only L10293–L10385.)
 
 **[?] flags.**
-- `[^11]`: the cross-reference "Cfr. III. Sent. d. 18. q. [?]" — the OCR footer (`1' Cfr. 111. Sent. d. 18. q-`) breaks off without a legible question number, and the PDF right-column footer band is clipped at the inner margin at exactly this token. Rendered with `q. [?]` rather than guessing a number; the rest of the note (the *spiritualis*/*prohibentia*/*Merebatur* variants) is fully legible.
+
+**Settled 2026-12-23.** P. 89, note 11: the reference to III *Sent.* d. 18 (a. 2. q. 3.) and cod. O restored; in notes 4 and 8 the codices are H and K, not II and Iv, from the archive page image.

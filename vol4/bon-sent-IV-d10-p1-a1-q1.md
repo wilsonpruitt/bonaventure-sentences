@@ -271,3 +271,5 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 **Cross-chunk footer hand-offs.** The divisio chunk (raw L24313–24363) owns everything above `QUAESTIO I.` (L24364), including the p.216 ARTICULUS-opener band. The a1-q2 chunk (raw L24708+) owns p.219's body (QUAESTIO II opener), the §II/*Quoad 2. quaestionem* scholion block, and p.219's footer apparatus.
 
 **[?] flags.** None unresolved. Notable silent OCR corrections from PDF bands: arg. 4 *cibus* (OCR `cil^an-dum`→*cibandum*); Respondeo *consummativum* (OCR `consummalivum`); *Ad 2* *mystico* (OCR `myStico`); Damascene quote *carbo ignitus*; scholion *Carlostadio* (OCR `Carlesludio`/`Carlostadio` — PDF reads *Carlostadio*). Marginal rubrics in the right column (*Opinio haeretica*, *Reprobatur dupliciter*, *Conclusio*, *Ratio 1/2/3*, *Ad 1./2./3./4./5./6. oppos.*) are editorial side-notes, omitted from the body per corpus convention.
+
+**Settled 2026-12-23.** The scholion (pp. 218–219) agrees with the print, from the archive page image.

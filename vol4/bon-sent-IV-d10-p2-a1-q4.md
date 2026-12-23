@@ -182,8 +182,9 @@ and therefore it cannot be consecrated in any quantity whatsoever, on account of
 [^20]: **La.** Cfr. supra d. 6. p. II. a. 2. q. 2. in corp.
     **En.** Cf. above d. 6, p. II, a. 2, q. 2, in the body.
 
-[^21]: **La.** [?] Brevis nota apparatus huic loco (p. 234) apposita; eius textus in tabula notarum p. 234 — quae integra ad ARTICULUM II. spectat — non distincte legitur. Cfr. supra de *usu fidelium*.
-    **En.** [?] A short apparatus note attached to this place (p. 234); its text in the footer block of p. 234 — which otherwise belongs wholly to ARTICULUS II — is not distinctly legible. Cf. the standing cross-references above on the *use of the faithful*.
+[^21]: **La.** Vide scholion ad 1. huius articuli quaest.
+
+    **En.** See the scholion on the 1st question of this article.
 
 ## Notes
 
@@ -204,5 +205,5 @@ and therefore it cannot be consecrated in any quantity whatsoever, on account of
 
 **Scholion disposition.** `has_scholion: false`. The Articulus I scholion (covering all four of its questions) is rendered in `bon-sent-IV-d10-p2-a1-q1`; footnote [^7] here ("Vide scholion ad I. huius articuli quaest.") points to it. No distinct q4 scholion section exists.
 
-**`[?]` flags.**
-- **[^21]** — the apparatus note keyed to the q4 closing line "…potest venire in usum" (p. 234): p. 234's printed footer block is entirely ARTICULUS II's, and the q4 closing note's text is not distinctly recoverable from the bands; rendered as a placeholder cross-ref. Resolve at the d.10 decade-polish gate via 600 dpi p. 234.
+
+**Settled 2026-12-23.** Note 21: the printed note (p. 234, n. 1) in place of ours, from the archive page image.

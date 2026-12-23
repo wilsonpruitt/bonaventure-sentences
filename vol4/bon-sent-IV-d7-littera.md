@@ -54,7 +54,7 @@ Nec debet iterari, sicut nec baptismus vel ordo. Nulli enim Sacramento facienda 
 
 facienda est iniuria. Quod indubitanter etiam de confirmatione tenendum est; de aliis vero, utrum iterari valeant vel debeant, postea disseremus.
 
-*Notula.* Gregorius[^7] ita scribit Ianuario episcopo: «Pervenit ad nos, quosdam scandalizatos fuisse, quod presbyteros chrismate tangere eos qui baptizati sunt, prohibuimus; et nos quidem secundum veterem usum nostrae Ecclesiae fecimus. Sed si omnino de hac re aliqui contristantur; ubi episcopi desunt, ut presbyteri etiam in frontibus baptizatos chrismate tangere debeant, concedimus». «Sed istud pro scandalo sedando semel[^8] mihi concessum esse aestimatur».
+*Notula.* Gregorius[^7] ita scribit Ianuario episcopo: «Pervenit ad nos, quosdam scandalizatos fuisse, quod presbyteros chrismate tangere eos qui baptizati sunt, prohibuimus; et nos quidem secundum veterem usum nostrae Ecclesiae fecimus. Sed si omnino de hac re aliqui contristantur; ubi episcopi desunt, ut presbyteri etiam in frontibus baptizatos chrismate tangere debeant, concedimus». «Sed istud pro scandalo sedando semel mihi concessum esse aestimatur».
 
 ## English
 
@@ -88,7 +88,7 @@ Nor ought it to be repeated, just as neither baptism nor order. For no injury is
 
 is injury to be done. This is undoubtedly to be held also concerning confirmation; but concerning the others, whether they can or ought to be repeated, we shall treat hereafter.
 
-*Notula.* Gregory[^7] writes thus to Bishop Januarius: «It has come to us that some have been scandalized because we forbade presbyters to touch with chrism those who have been baptized; and we indeed did this according to the ancient custom of our Church. But if some are altogether grieved over this matter; where bishops are lacking, we concede that presbyters too may touch the baptized with chrism upon their foreheads». «But this seems to have been conceded to me once for all[^8] for the allaying of the scandal».
+*Notula.* Gregory[^7] writes thus to Bishop Januarius: «It has come to us that some have been scandalized because we forbade presbyters to touch with chrism those who have been baptized; and we indeed did this according to the ancient custom of our Church. But if some are altogether grieved over this matter; where bishops are lacking, we concede that presbyters too may touch the baptized with chrism upon their foreheads». «But this seems to have been conceded to me once for all for the allaying of the scandal».
 
 ## Apparatus
 
@@ -113,9 +113,6 @@ is injury to be done. This is undoubtedly to be held also concerning confirmatio
 [^7]: **La.** Libr. IV. Regist. indict. 12. epist. 26, et C. *Pervenit* (1.), dist. 95. Seq. locus exhibet verba Gratiani super C. *Presbyteros* (2.), ibid.
     **En.** [Gregory,] Book IV of the *Register*, indiction 12, letter 26, and the Canon *Pervenit* (1.), dist. 95. The following passage gives the words of Gratian upon the Canon *Presbyteros* (2.), in the same place.
 
-[^8]: **La.** Verba haec («Sed istud … aestimatur») apud Gratianum (Dubium 1. Gratiani) sunt verba super C. *Presbyteros* (2.), dist. 95, in fronte capituli relata.
-    **En.** These words («But this … once for all») in Gratian (Gratian's first doubt) are the words upon the Canon *Presbyteros* (2.), dist. 95, reported at the head of the chapter. *[?]* — the marginal footer here was OCR-shattered (`nubinn) i. / Gratianus`); the substance (Gratian, C. *Presbyteros*, dist. 95) is read off the PDF band but the exact Quaracchi wording of this short footer is reconstructed and flagged.
-
 ## Notes
 
 **Provenance.** Latin re-set from the IA djvu OCR base (raw lines 18489–18615) with PDF column-band authority over the cascade-shattered footers, per the Vol II/IV override (two-column; `colcrop.py vol4`, split x≈1880). Pages 162–163, columns read L-then-R, body bands then footer bands. English is a fresh literal parallel translation. `has_scholion: false` — a littera (Lombard's text) has no scholion. Single-pars distinction → id carries no pars label.
@@ -129,10 +126,12 @@ is injury to be done. This is undoubtedly to be held also concerning confirmatio
 - p.163 right column: continuation/close of the *Notula* Gregorii ("prohibuimus… aestimatur»").
 
 **Footer ownership — claimed vs left to neighbors.**
-- *Claimed (8, renumbered continuously):* p.162 **L** footers ¹ ² ³ (the NOTAE block anchored to Cap. II/III body markers Quod/Rabanus/Item → `[^1]`–`[^3]`); p.162 **R** footers ¹ ² ³ (anchored to Cap. IV/V body, the *Dubium 3–6* margin run → `[^4]`–`[^6]`); p.163 **L** footer ¹ (the Gregorius *Notula* → `[^7]`); p.163 **R** Gratianus/*Dubium 1* footer for the «Sed istud…» close → `[^8]`.
+- *Claimed (8, renumbered continuously):* p.162 **L** footers ¹ ² ³ (the NOTAE block anchored to Cap. II/III body markers Quod/Rabanus/Item → `[^1]`–`[^3]`); p.162 **R** footers ¹ ² ³ (anchored to Cap. IV/V body, the *Dubium 3–6* margin run → `[^4]`–`[^6]`); p.163 **L** footer ¹ (the Gregorius *Notula* → `[^7]`); p.163 **R** Gratianus/*Dubium 1* footer for the «Sed istud…» close → ``.
 - *Left to the d.6-p2-dubia neighbor:* the **p.162 dubia-side / d.6 footers** (incl. the *Notandum* footer at p.162 R top tied to the "si adultus est… parvuli" d.6 tail) — per the brief, d6-p2-dubia already claimed p.162's dubia-side footers.
 - *Left to the d.7 divisio / a1-q1 neighbors:* on p.163, the **NOTAE AD COMMENTARIUM** block (footer ¹ "Edd. *ad ministri dignitatem*") and the *Fundamenta* footer ³ ("Libr. IV. Regist…" for the COMMENTARIUS/articulus body) belong to the COMMENTARIUS IN DISTINCTIONEM VII (divisio) and the following ART. I QUAEST. I — NOT claimed here.
 
 **`[?]` flags.**
-- `[^8]` — the short marginal footer behind the «Sed istud… aestimatur» close was OCR-shattered (`nubinn) i. / (^rali.iniis.` ≈ "Dubium 1. / Gratianus"); the reference (Gratian on C. *Presbyteros*, dist. 95) is read off the PDF, but the precise Quaracchi wording of this footer is reconstructed and flagged.
+- `` — the short marginal footer behind the «Sed istud… aestimatur» close was OCR-shattered (`nubinn) i. / (^rali.iniis.` ≈ "Dubium 1. / Gratianus"); the reference (Gratian on C. *Presbyteros*, dist. 95) is read off the PDF, but the precise Quaracchi wording of this footer is reconstructed and flagged.
 - The body marker on *Item* (Cap. III, `[^3]`) prints as a worn superscript in both OCR and the PDF band (OCR rendered it "²"); read as the third left-column footer by position. Not a content ambiguity, noted for completeness.
+
+**Settled 2026-12-23.** Note 8, which was ours and not printed, removed; what it said is in the printed note 7 (p. 163, note 1), from the archive page image.

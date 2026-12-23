@@ -99,7 +99,7 @@ aliquem statum, unde distinguit vel fidelem ab infideli, vel fidelem a fideli; e
 
 ### Scholion
 
-**II.** De seq. (2.) quaestione: Alex. Hal., loc. cit. § 2. — Scot., hic q. 10. n. 12. — S. Thom., loc. cit. a. 1. 2. — B. Albert., hic a. 4. 8. — Petr. a Tar., loc. cit. quaestiunc. 3. — Richard. a Med., loc. cit.
+**II.** De seq. (2.) quaestione: Alex. Hal., loc. cit. § 2. — Scot., hic q. 10. n. 12. — S. Thom., loc. cit. a. 2; S. loc. cit. a. 1. 2. — B. Albert., hic a. 4. 8. — Petr. a Tar., loc. cit. quaestiunc. 3. — Richard. a Med., loc. cit.
 
 ---
 
@@ -173,7 +173,7 @@ aliquem statum, whence it distinguishes either the faithful one from the unfaith
 
 ### Scholion
 
-**II.** On the following (2nd) question: Alexander of Hales, in the place cited, § 2. — Scotus, here, q. 10, n. 12. — St. Thomas, in the place cited, a. 1, 2. — Bl. Albert, here, a. 4, 8. — Peter of Tarentaise, in the place cited, quaestiuncula 3. — Richard of Mediavilla, in the place cited.
+**II.** On the following (2nd) question: Alexander of Hales, in the place cited, § 2. — Scotus, here, q. 10, n. 12. — St. Thomas, in the place cited, a. 2; *Summa*, in the place cited, a. 1, 2. — Bl. Albert, here, a. 4, 8. — Peter of Tarentaise, in the place cited, quaestiuncula 3. — Richard of Mediavilla, in the place cited.
 
 ---
 
@@ -284,3 +284,5 @@ aliquem statum, whence it distinguishes either the faithful one from the unfaith
 **Scholion ordering (parser rule).** Per CLAUDE.md, `### Scholion` must be the LAST subsection of both the `## Latin` and `## English` blocks (body-then-scholion), regardless of the source's print layout — done here.
 
 **[?] flags.** None unresolved. One readability note (not an ambiguity): the word read as "comparticipationis" (p.140 R-col, Solutio 2) is faint in the band — low-risk, flagged for the decade-polish 600 dpi pass.
+
+**Settled 2026-12-23.** Scholion II (p. 139): the two references to St. Thomas restored, from the archive page image.

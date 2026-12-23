@@ -67,7 +67,7 @@ Alia ratio potest reddi, quod ipsis episcopis est cura de subditis et maxime de 
 
 ### Scholion
 
-**V. De 3. quaestione:** Alex. Hal., loc. cit. m. 3. a. 1. —, hic q. 1. n. 4. seqq. — S. Thom., hic q. 3. a. 4; Scot., c. cit. a. 11. — B. Albert., hic a. 4. — Petr. a Tar., hic a. 1. — Richard. a Med., hic a. 2. q. 1. 2. — Durand., q. 3. 4. — Dionys. Carth., hic q. 5.
+**V. De 3. quaestione:** Alex. Hal., loc. cit. m. 5. a. 1. — Scot., hic q. 1. n. 4. seqq. — S. Thom., hic q. 3. a. 1; S. loc. cit. a. 11. — B. Albert., hic a. 4. — Petr. a Tar., hic q. 3. a. 1. — Richard. a Med., hic a. 2. q. 1. 2. — Durand., hic q. 3. 4. — Dionys. Carth., hic q. 5.
 
 ---
 
@@ -113,7 +113,7 @@ Another reason can be given, namely that to the bishops themselves belongs the c
 
 ### Scholion
 
-**V. On the third question:** Alexander of Hales, loc. cit., m. 3, a. 1. —, here q. 1, n. 4 ff. — St. Thomas, here q. 3, a. 4; Scotus, c. cit., a. 11. — Bl. Albert, here a. 4. — Peter of Tarentaise, here a. 1. — Richard of Mediavilla, here a. 2, q. 1, 2. — Durandus, q. 3, 4. — Dionysius the Carthusian, here q. 5.
+**V. On the third question:** Alexander of Hales, loc. cit., m. 5, a. 1. — Scotus, here q. 1, n. 4 ff. — St. Thomas, here q. 3, a. 1; *Summa*, loc. cit., a. 11. — Bl. Albert, here a. 4. — Peter of Tarentaise, here q. 3, a. 1. — Richard of Mediavilla, here a. 2, q. 1, 2. — Durandus, here q. 3, 4. — Dionysius the Carthusian, here q. 5.
 
 ---
 
@@ -151,20 +151,20 @@ Another reason can be given, namely that to the bishops themselves belongs the c
 [^10]: **La.** Cod. aa, post *clericis* addito *corporaliter et spiritualiter,* hic subiungit *laicorum.*
     **En.** Codex aa, having added after *clericis* the words *corporaliter et spiritualiter* (bodily and spiritually), here subjoins *laicorum* (of the laity).
 
-[^11]: **La.** Vers. 11. — Inferius pro *et convenientiae* permulti codd. *et conveniens est,* codd. MS *ut conveniens est.*
-    **En.** Verse 11. — Below, for *et convenientiae* (and fittingnesses) very many codices read *et conveniens est* (and it is fitting), codices MS *ut conveniens est* (as is fitting).
+[^11]: **La.** Vers. 11. — Inferius pro *et convenientiae* permulti codd. *et conveniens est,* codd. M S *ut conveniens est.*
+    **En.** Verse 11. — Below, for *et convenientiae* (and fittingnesses) very many codices read *et conveniens est* (and it is fitting), codices M S *ut conveniens est* (as is fitting).
 
 [^12]: **La.** Hugo a S. Vict., Sum. Sent. tr. 6. c. 1: Ex quo enim quodlibet Sacramentum contra institutionem celebratur, irritum deputatur.
     **En.** Hugh of St. Victor, *Sum of Sentences,* tr. 6, c. 1: For from the fact that any Sacrament is celebrated contrary to institution, it is reckoned void.
 
-[^13]: **La.** Cod. ll *opera meritoria,* cod. bb a secunda manu *opera interiora nostra.*
-    **En.** Codex ll reads *opera meritoria* (meritorious works), codex bb in a second hand *opera interiora nostra* (our interior works).
+[^13]: **La.** Cod. H *opera meritoria,* cod. bb a secunda manu *opera interiora nostra.*
+    **En.** Codex H reads *opera meritoria* (meritorious works), codex bb in a second hand *opera interiora nostra* (our interior works).
 
 [^14]: **La.** Cfr. supra d. 6. p. II. a. 3. q. 2. circa finem, ubi proponitur significatio huius unctionis, quae immediate post trinam immersionem datur baptizato. — Pro *coniunctum* ed. 1 *coniunctim.* Mox pro *non tamen* plures codd. *non tantum,* edd. *tamen non tantum.*
     **En.** Cf. above, d. 6, p. II, a. 3, q. 2, near the end, where the signification of this unction is set forth, which is given to the baptized immediately after the threefold immersion. — For *coniunctum* (conjoined) edition 1 reads *coniunctim* (jointly). Presently, for *non tamen* (not however) very many codices read *non tantum* (not only), the editions *tamen non tantum* (however not only).
 
-[^15]: **La.** Vide infra d. 25. p. II. a. 2. q. 3. in corp. et d. 25. a. 1. q. 1.
-    **En.** See below, d. 25, p. II, a. 2, q. 3, in the body, and d. 25, a. 1, q. 1.
+[^15]: **La.** Vide infra d. 24. p. II. a. 2. q. 3. in corp. et d. 25. a. 1. q. 1.
+    **En.** See below, d. 24, p. II, a. 2, q. 3, in the body, and d. 25, a. 1, q. 1.
 
 [^16]: **La.** Vide scholion ad 1. huius articuli quaest.
     **En.** See the scholion on the first question of this article.
@@ -188,3 +188,5 @@ Another reason can be given, namely that to the bishops themselves belongs the c
 - **[?] d.10 decade gate:** Articulus I has two scholion *locations* — the early p. 164–165 block (sections I–V; I–IV in q1, V here) and (mistakenly attributed) a "p. 168" block. Verify no q1/q2 scholion material is duplicated across the two, and that a2's "In solvendis tribus..." scholion is not double-claimed by any Art. I question.
 - **Footer renumbering p. 168 (RESOLVED 2026-06-20).** All p. 168 footers 1–7 (cod. aa *clericis* / *Vers. 11* / Hugh / cod. ll *opera meritoria* / *coniunctum*-*non tamen* / d.25 cross-ref / scholion cross-ref) were verified by anchor position against the L-2 + R-2 colcrop bands and are claimed here as [^10]–[^16]. The marginal "Fundamenta" / "Notandum" side-glosses on p. 168 are editorial running labels, not numbered footnotes, and are not counted in the apparatus. p. 168 footer 8 (Rabanus) anchors in Art. II and is not claimed.
 - **[?] Reading.** Body recovered cleanly from the bands; no unresolved garbles. The cod. variant at [^8] (*et ratio* vs *dicendum, quod ratio*) is reported per the footer.
+
+**Settled 2026-12-23.** Scholion V (p. 165) set right after the print; p. 168, notes 2, 4 and 6: codd. M S, cod. H, d. 24, from the archive page image.
