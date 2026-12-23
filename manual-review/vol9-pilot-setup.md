@@ -28,6 +28,16 @@ Run from `/Users/wilsonpruitt/bonaventure-sentences`. Keep your own temporary fi
 - These sermons are long: watch the 6,500-word limit for a sermon with its Collatio.
 - Francis in his titles: *Seraphicus* seraphic, *stigmata* stigmata, *Pater noster Franciscus* "our Father Francis". Names of saints in their usual English form (Andrew, Nicholas, Stephen, Agnes, Matthias, Bartholomew).
 
+## Sermones de beata Virgine, de diversis, Ars concionandi
+
+- **On the Virgin:** `work: "sermones-de-beata-virgine"`, ids `bon-sbmv-<day-slug>-s<N>`, breadcrumb `# Sermones de B. Virgine Maria: ...`; a Collatio goes in its sermon's file.
+- **De diversis:** `work: "sermones-de-diversis"`, ids `bon-sdiv-varii-s<N>`, breadcrumb `# Sermones de diversis: ...`. The two loose Prothemata on p. 731 are one file, `bon-sdiv-varii`, with `type: prothemata` and no `sermo:`, their printed headings kept as `###`.
+- **Words settled for the Virgin:** *thalamus* bridal chamber · *mediatrix* mediatrix · *advocata* advocate · *obumbrare* overshadow · *fecundus, fecunditas* fruitful, fruitfulness · *integritas* integrity · *oblatio* offering · *stella maris* star of the sea · *Dei genitrix, Deipara* Mother of God · *beatissima Virgo* most blessed Virgin · *Domina* Lady · *ave, gratia plena* "hail, full of grace".
+- **Doctrine is translated, never corrected or softened.** Where Bonaventure says the Virgin was sanctified after contracting original sin, the English says exactly that, without a note of ours.
+
+- **Ars concionandi, pp. 8-21** (a treatise, not a sermon): `work: "ars-concionandi"`, `type: opusculum`, `attribution: "dubium"`, no `liturgical_day`, `sermo` or `thema_ref`; `paragraphs: "1-14"` as printed; `title_en: "The Art of Preaching: Part I, nn. 1-14"`, `title_la` likewise, no `title_is_incipit`; breadcrumb `# Ars concionandi: ...`. Files: `bon-ars-n<a>-<b>` (Pars II, one paragraph, is `bon-ars-n29`), `division:` 1 Prooemium with Pars prima, 2 Pars secunda, 3 Pars tertia, and `section: 1, 2 ...` for the order inside a division. Start at the title on p. 8, below the editors' codex list; stop at the Explicit. Paragraph numbers stay as printed (`1. Primum itaque ...`). Codex sigla here are the treatise's own (pp. 7-8; A London, Gray's Inn 12 · B Florence, National, class. VIII. D. 1412 · C Colmar 5 · D Fribourg, Cordeliers 21 · E Paris, BnF 16475 · F Florence, National 1780. B. 9 · G Paris, BnF 3640; `ed.` = Bonelli's edition from the Assisi codex; check these against pp. 7-8): explain them in one `tr-codex` note on each file's first heading.
+- **Words for the Ars:** *thema* theme · *dividere, divisio* divide, division · *distinguere, distinctio* distinguish, distinction · *dilatare sermonem, dilatatio* enlarge a sermon, enlargement · *auctoritas* authority (a text quoted) · *clavis divisionis* key of the division · *membrum* member · *concordare* agree, *concordantia* concordance · *ratiocinari* reason · *clausula* clause. Grammar terms by their usual English names (oblique cases, participle, noun).
+
 ## Working beside other agents
 
 - Two or three agents build neighbouring days in this repo at once. Touch only your own sermon files and your own lines in the shared files. Register a shared page's full note count only if it is not there yet.

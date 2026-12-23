@@ -1001,6 +1001,51 @@
       "permanent": true
     },
     {
+      "source": "/browse/55/d/:d/q/bon-sbmv-:unit",
+      "destination": "/sermones-de-beata-virgine/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/55/d/:d",
+      "destination": "/sermones-de-beata-virgine#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/55",
+      "destination": "/sermones-de-beata-virgine",
+      "permanent": true
+    },
+    {
+      "source": "/browse/56/d/:d/q/bon-sdiv-:unit",
+      "destination": "/sermones-de-diversis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/56/d/:d",
+      "destination": "/sermones-de-diversis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/56",
+      "destination": "/sermones-de-diversis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/57/d/:d/q/bon-ars-:unit",
+      "destination": "/ars-concionandi/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/57/d/:d",
+      "destination": "/ars-concionandi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/57",
+      "destination": "/ars-concionandi",
+      "permanent": true
+    },
+    {
       "source": "/browse/tome/:n",
       "destination": "/tome/:n",
       "permanent": true

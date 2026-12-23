@@ -354,6 +354,9 @@ const WORK_FACTS = {
   "rhythmica": { titleEn: "Rhythmica", genre: "Hymn", unit: ["strophe", "strophes"] }, // Vol VIII Appendix Opusc. VII, piece I, bon-rhy-laudismus; 39 strophes (Laudismus de sancta cruce), pp. 667-669; later pieces are further divisions
   "sermones-de-tempore": { titleEn: "Sermons for the Seasons", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX rulings 5-6
   "sermones-de-sanctis": { titleEn: "Sermons on the Saints", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX ruling 5
+  "sermones-de-beata-virgine": { titleEn: "Sermons on the Blessed Virgin Mary", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX ruling 5
+  "sermones-de-diversis": { titleEn: "Sermons on Various Occasions", genre: "Sermons", unit: ["sermon", "sermons"] }, // Vol IX ruling 5
+  "ars-concionandi": { titleEn: "The Art of Preaching", genre: "Treatise", unit: ["section", "sections"] }, // Vol IX pp. 8-21 (chunks bon-ars-*; three Partes, paragraphs numbered 1-51 straight through; the cite unit is `n. N`)
 };
 const SENTENCES_FACTS = { genre: "Commentary on the Sentences of Peter Lombard", unit: ["question", "questions"] };
 const SENTENCES_LA = (n) => `Commentarius in ${["I", "II", "III", "IV"][n - 1]} librum Sententiarum`;
@@ -2805,7 +2808,6 @@ const WORKS = {
   // manual-review/vol9-pilot-setup.md, rulings 4-7. Division = liturgical day,
   // numbered in the edition's order; every day of the tome is already in
   // lib/sermon-days.json, so no division line is added here as chunks land.
-  // Still to come: 55 sermones-de-beata-virgine, 56 sermones-de-diversis.
   "sermones-de-tempore": {
     book: 53,
     tome: 9,
@@ -2821,6 +2823,40 @@ const WORKS = {
     initial: "S",
     divisionLabel: "Feasts",
     divisions: sermonDivisions("sermones-de-sanctis"),
+  },
+  "sermones-de-beata-virgine": {
+    book: 55,
+    tome: 9,
+    title: "Sermones de B. Virgine Maria",
+    initial: "V",
+    divisionLabel: "Feasts",
+    divisions: sermonDivisions("sermones-de-beata-virgine"),
+  },
+  "sermones-de-diversis": {
+    book: 56,
+    tome: 9,
+    title: "Sermones de diversis",
+    initial: "D",
+    divisionLabel: "Occasions",
+    divisions: sermonDivisions("sermones-de-diversis"),
+  },
+  // Printed first in the tome, inside the editors' Introductio, because they
+  // would not count it among the genuine works (p. 7: *inter legitima eiusdem
+  // opera libellum assumere ausi non sumus*): hence `attribution: "dubium"`.
+  // Only the Assisi codex names Bonaventure. The editors' preface (pp. 3-8 top)
+  // is not translated, like the prolegomena of the other tomes.
+  "ars-concionandi": {
+    book: 57,
+    tome: 9,
+    title: "Ars concionandi",
+    initial: "A",
+    divisionLabel: "Parts",
+    attribution: "dubium",
+    divisions: {
+      1: "Prooemium. Pars prima",
+      2: "Pars secunda",
+      3: "Pars tertia",
+    },
   },
 };
 
@@ -2916,8 +2952,11 @@ function buildWorkChunkTitle(meta) {
   if (meta.type === "appendix") return "Appendix";
   // Sermo super Regulam (Vol VIII Opusc. XVII, rulings 517-527): ONE division,
   // two `type: opusculum` chunks (so BEFORE the type-first opusculum line) named by their id suffix (`-n1-22`, `-n23-41`) as "nn. 1-22".
-  if (meta.workSlug === "sermo-super-regulam") {
+  // The Ars concionandi (Vol IX, pp. 8-21) is named the same way ("n. 29" for its one-paragraph Pars II).
+  if (meta.workSlug === "sermo-super-regulam" || meta.workSlug === "ars-concionandi") {
     const nn = String(meta.id ?? "").match(/-n(\d+)-(\d+)$/);
+    const one = String(meta.id ?? "").match(/-n(\d+)$/);
+    if (one) return `n. ${one[1]}`;
     return nn ? `nn. ${nn[1]}–${nn[2]}` : `Sermo`;
   }
   // An undivided work is one chunk and names itself (De reductione).
@@ -3118,6 +3157,7 @@ function buildWorkChunkTitle(meta) {
     const day = SERMON_DAYS[meta.workSlug].find((d) => d.division === meta.division);
     if (!day || day.la !== meta.liturgicalDay || !new RegExp(`^bon-[a-z]+-${day.slug}(-s\\d+)?(-[ab])?$`).test(meta.id))
       throw new Error(`build-content: ${meta.id} disagrees with its liturgical day (division ${meta.division}, "${meta.liturgicalDay}")`);
+    if (meta.type === "prothemata") return "Prothemata";
     return meta.sermo ? `Sermo ${toRoman(meta.sermo)}` : "Sermo";
   }
   // The de mysterio Trinitatis divides its quaestiones into articuli, so its
@@ -3380,6 +3420,7 @@ for (const [bookId, distMap] of [...bookMap.entries()].sort((a, b) => a[0] - b[0
       if (q.type === "littera-magistri" || q.type === "littera") return 0;
       if (q.type === "divisio") return 1;
       if (q.type === "dubia") return 3;
+      if (q.type === "prothemata") return 3; // the two loose Prothemata after the last Sermo de diversis (Vol IX p. 731)
       return 2; // quaestio, prologus, capitulum, and anything else
     };
     questions.sort((a, b) => {
