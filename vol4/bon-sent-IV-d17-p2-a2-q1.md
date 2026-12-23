@@ -163,17 +163,20 @@ On this 3rd question: Alex. of Hales, loc. cit. a. 3. § 7. — St. Thomas, here
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the entries are rendered page by page.
 
-[^1]: **La.** Tit. 38. c. 12. [Decretal., lib. V, *de Poenitentiis et remissionibus*.]
-     **En.** Title 38, c. 12 [Decretals, book V, *On Penances and Remissions*].
+[^1]: **La.** Tit. 38. c. 12.
 
-[^2]: **La.** Vers. 8, ubi Vulgata, quam sequuntur edd., post *mendaces sumus* addit *ipsi nos seducimus*.
-     **En.** Verse 8, where the Vulgate, which the editions follow, after *we are liars* adds *we deceive ourselves*.
+    **En.** Title 38, c. 12.
+
+[^2]: **La.** Vers. 8, ubi Vulgata, quam sequuntur edd., post *sumus* addit *ipsi nos seducimus*.
+
+    **En.** Verse 8, where the Vulgate, which the editions follow, after *sumus* (we are) adds *ipsi nos seducimus* (we deceive ourselves).
 
 [^3]: **La.** Matth. 6, 12. — De oratione, quatenus est opus satisfactorium, dictum est supra d. 15. p. II. a. 1. q. 1. et a. 2. q. 3.
      **En.** Matt. 6:12. — On prayer, insofar as it is a satisfactory work, it was said above d. 15. p. II. a. 1. q. 1. and a. 2. q. 3.
 
-[^4]: **La.** Sext. d. XV. tit. Magistri, c. 7.
-     **En.** [In the] preceding [distinction], d. XV [under] the heading of the Master, c. 7.
+[^4]: **La.** Scil. d. XV. lit. Magistri, c. 7.
+
+    **En.** Namely d. XV, the text of the Master, c. 7.
 
 [^5]: **La.** Cfr. a. 1. q. 3. in corp.
      **En.** Cf. a. 1. q. 3. in the body.
@@ -227,3 +230,5 @@ On this 3rd question: Alex. of Hales, loc. cit. a. 3. § 7. — St. Thomas, here
 **[?] flags.** None. OCR was clean enough (cross-checked against PDF) that no readings remain genuinely ambiguous. The phrase "tentio ad confessionem" in reply 3 is an OCR truncation of "[teneri / obliga]tio ad confessionem"; rendered as "the being-bound to confession" per the parallel Respondeo phrasing ("teneri ad confessionem est dupliciter").
 
 **Added 2026-12-23.** Notes 2, 9 and 10 of p. 443; the markers of its notes 3–8 moved to their printed places. From the archive page image.
+
+**Settled 2026-12-23.** P. 442: notes 1, 2 and 4 as printed, from the archive page image.

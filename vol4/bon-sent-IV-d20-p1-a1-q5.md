@@ -31,7 +31,7 @@ format_version: 1
 
 Quinto quaeritur, quorum ministerio poena illa infligitur. Et quod ministerio daemonum, videtur.
 
-1. Sicut dicit auctoritas, et habetur infra distinctione quadragesima septima[^1]: « Illos habebunt tortores in poena, quos habuerunt incentores in culpa »; sed constat, quod iusti purgantur pro culpis, quas daemones incenderunt: ergo etc.
+1. Sicut dicit auctoritas, et habetur infra distinctione quadragesima septima[^4]: « Illos habebunt tortores in poena, quos habuerunt incentores in culpa »; sed constat, quod iusti purgantur pro culpis, quas daemones incenderunt: ergo etc.
 
 2. Item, in legenda beati Martini[^2] dicitur, quod diabolus stabat ad eius obitum, sicut ibi dicitur, quod dixit: « Quid astas hic, cruenta bellua »? sed constans est, quod sciebat, se non posse eum trahere ad infernum, cum sciret virum sanctum: ergo saltem volebat ducere in purgatorium.
 
@@ -40,19 +40,19 @@ Quinto quaeritur, quorum ministerio poena illa infligitur. Et quod ministerio da
 4. Item, viri iusti affliguntur in purgatorio: constat, quod non ratione eius quod habuerunt simile Deo, sed ratione eius quod habuerunt simile diabolo: ergo quamdiu est in illis ille reatus, non sunt omnino erepti ab eius potestate: ergo videtur, quod ab eis affligantur.
 
 **Contra:**
-1. Gregorius in quarto Dialogorum[^4] dicit, quod animae reproborum per se ipsas descendunt ad infernum: ergo pari ratione, immo multo fortiori, per se ipsas sine daemonum ministerio descendunt in purgatorium.
+1. Gregorius in quarto Dialogorum[^5] dicit, quod animae reproborum per se ipsas descendunt ad infernum: ergo pari ratione, immo multo fortiori, per se ipsas sine daemonum ministerio descendunt in purgatorium.
 
 2. Item, animae puniuntur in purgatorio ad hoc, ut purgentur et in caelum introducantur; sed daemones abhorrent animarum purgationem et liberationem: ergo talem purgationem sive punitionem non administrant, sed fugiunt.
 
-3. Item, sicut dicit Augustinus[^5]: « Si diabolus cognovisset patientiam Iob, et quod eius tentatione deberet proficere; nequaquam ipsum amplius vexasset »: ergo cum sciat certis signis, quod illae animae iustae suae non sunt, et quod ex poena sunt meliorandae; videtur, quod eas amplius nullatenus vexet.
+3. Item, sicut dicit Augustinus[^6]: « Si diabolus cognovisset patientiam Iob, et quod eius tentatione deberet proficere; nequaquam ipsum amplius vexasset »: ergo cum sciat certis signis, quod illae animae iustae suae non sunt, et quod ex poena sunt meliorandae; videtur, quod eas amplius nullatenus vexet.
 
-4. Item, alius est qui punit filium, alius qui punit latrunculum — filium enim punit dominus domus vel doctor, sed latronem punit emissarius[^6] vel tortor — sed daemones sunt tortores, et iusti sunt sicut filii: ergo nequaquam conveniens est, illos ab eis puniri.
+4. Item, alius est qui punit filium, alius qui punit latrunculum — filium enim punit dominus domus vel doctor, sed latronem punit emissarius[^7] vel tortor — sed daemones sunt tortores, et iusti sunt sicut filii: ergo nequaquam conveniens est, illos ab eis puniri.
 
 5. Item, iniustum est, ut qui de altero triumphavit eidem subiiciatur post triumphum; sed anima viri iusti de daemonibus triumphavit in hac vita: ergo iniustum est, ut diabolus super eam posse habeat post hanc vitam.
 
 > **Conclusio.** Poena purgatorii non infligitur ministerio daemonum nec bonorum Angelorum; probabile tamen est, animas deduci ad caelum et purgatorium a bonis Angelis, ad infernum a malis.
 
-**Respondeo:** Dicendum, quod aliqui voluerunt dicere, quod poena purgatorii ministerio daemonum infligatur, pro eo quod in Scriptura aut vix aut nunquam legitur, quod bonus Angelus bonos vexaverit, sed vexatio bonorum solum a malis fuit, sicut est exemplum de Iob[^7], exemplum etiam de Antonio; mali vero vexati sunt a bonis et a malis. —
+**Respondeo:** Dicendum, quod aliqui voluerunt dicere, quod poena purgatorii ministerio daemonum infligatur, pro eo quod in Scriptura aut vix aut nunquam legitur, quod bonus Angelus bonos vexaverit, sed vexatio bonorum solum a malis fuit, sicut est exemplum de Iob[^p524-8], exemplum etiam de Antonio; mali vero vexati sunt a bonis et a malis. —
 
 <!-- page 525 -->
 
@@ -81,7 +81,7 @@ The scholion for Articulus unicus is rendered in full with QUAESTIO I (`bon-sent
 
 Fifthly it is asked, by whose ministry that punishment is inflicted. And that it is by the ministry of demons, it seems.
 
-1. As the authority says, and as is found below in the forty-seventh distinction[^1]: "Those will have as torturers in their punishment whom they had as instigators in their fault"; but it is established that the just are purged for the faults which the demons kindled: therefore, etc.
+1. As the authority says, and as is found below in the forty-seventh distinction[^4]: "Those will have as torturers in their punishment whom they had as instigators in their fault"; but it is established that the just are purged for the faults which the demons kindled: therefore, etc.
 
 2. Likewise, in the legend of blessed Martin[^2] it is said that the devil stood at his death, as it is there related, that he said: "Why do you stand here, bloody beast?" but it is constant that he knew that he could not drag him to hell, since he knew him to be a holy man: therefore at least he wished to lead him into purgatory.
 
@@ -90,19 +90,19 @@ Fifthly it is asked, by whose ministry that punishment is inflicted. And that it
 4. Likewise, the just men are afflicted in purgatory: it is established that this is not by reason of that which they had like to God, but by reason of that which they had like to the devil: therefore so long as that guilt is in them, they are not wholly snatched from his power: therefore it seems that they are afflicted by them.
 
 **On the contrary:**
-1. Gregory in the fourth book of the Dialogues[^4] says that the souls of the reprobate descend by themselves to hell: therefore, by parity of reason — indeed by a much stronger one — they descend by themselves into purgatory without the ministry of demons.
+1. Gregory in the fourth book of the Dialogues[^5] says that the souls of the reprobate descend by themselves to hell: therefore, by parity of reason — indeed by a much stronger one — they descend by themselves into purgatory without the ministry of demons.
 
 2. Likewise, souls are punished in purgatory for this, that they may be purged and led into heaven; but demons abhor the purgation and liberation of souls: therefore they do not administer such purgation or punishment, but flee it.
 
-3. Likewise, as Augustine says[^5]: "If the devil had known the patience of Job, and that he ought to profit by his temptation, he would by no means have vexed him further": therefore, since he knows by certain signs that those just souls are not his, and that they are to be made better by the punishment, it seems that he in no way vexes them further.
+3. Likewise, as Augustine says[^6]: "If the devil had known the patience of Job, and that he ought to profit by his temptation, he would by no means have vexed him further": therefore, since he knows by certain signs that those just souls are not his, and that they are to be made better by the punishment, it seems that he in no way vexes them further.
 
-4. Likewise, one is he who punishes a son, another he who punishes a thief — for the master of the house or the teacher punishes a son, but a hangman[^6] or torturer punishes a robber — but demons are torturers, and the just are as sons: therefore it is in no way fitting that they be punished by them.
+4. Likewise, one is he who punishes a son, another he who punishes a thief — for the master of the house or the teacher punishes a son, but a hangman[^7] or torturer punishes a robber — but demons are torturers, and the just are as sons: therefore it is in no way fitting that they be punished by them.
 
 5. Likewise, it is unjust that he who has triumphed over another should be subjected to that same one after the triumph; but the soul of the just man triumphed over the demons in this life: therefore it is unjust that the devil should have power over it after this life.
 
 > **Conclusion.** The punishment of purgatory is not inflicted by the ministry of demons nor of the good Angels; yet it is probable that souls are led to heaven and to purgatory by good Angels, to hell by evil ones.
 
-**I respond:** It must be said that some have wished to say that the punishment of purgatory is inflicted by the ministry of demons, on the ground that in Scripture it is either scarcely or never read that a good Angel has vexed the good, but the vexation of the good came only from the evil, as is the example of Job[^7], and also the example of Anthony; but the evil have been vexed both by the good and by the evil. —
+**I respond:** It must be said that some have wished to say that the punishment of purgatory is inflicted by the ministry of demons, on the ground that in Scripture it is either scarcely or never read that a good Angel has vexed the good, but the vexation of the good came only from the evil, as is the example of Job[^p524-8], and also the example of Anthony; but the evil have been vexed both by the good and by the evil. —
 
 <!-- page 525 -->
 
@@ -128,9 +128,6 @@ The scholion for the single Article is rendered in full with QUESTION I (`bon-se
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the entries here are renumbered continuously for this chunk.
 
-[^1]: **La.** Vide infra dist. XLVII, dub. 4 et 5 (apud Magistrum). Sententia communiter Augustino vel Gregorio adscripta.
-     **En.** See below, dist. XLVII, dubia 4 and 5 (in the Master). The sentence is commonly ascribed to Augustine or Gregory.
-
 [^2]: **La.** Cfr. Sulpit. Sever. *Epist.* 3. ad Bassulam, et *Breviar. Roman.* in festo S. Martini (11 Nov.) II. Noct. 3. lect., ubi pro *bellua* substituitur *bestia,* quod exhibent etiam codd. EGNaa. — Inferius post *cum sciret* cod. A supplet *ipsum,* codd. FG *eum.*
      **En.** Cf. Sulpicius Severus, *Letter* 3 to Bassula, and the *Roman Breviary*, on the feast of St. Martin (11 November), Second Nocturn, lesson 3, where for *bellua* ("beast") is substituted *bestia,* which codices EGNaa also exhibit. — Lower down, after *cum sciret*, codex A supplies *ipsum*, codices FG *eum*.
 
@@ -148,6 +145,10 @@ The scholion for the single Article is rendered in full with QUESTION I (`bon-se
 
 [^7]: **La.** Emissarius secundum Du Cange, *Glossarium* etc., idem est ac percussor, sanguinarius, satelles etc. — Mox voci *tortores* cod. F praemittit *sicut.*
      **En.** *Emissarius*, according to Du Cange's *Glossarium* etc., is the same as a smiter, a man of blood, a henchman, etc. — Soon, before the word *tortores* ("torturers"), codex F prefixes *sicut.*
+
+[^p524-8]: **La.** Iob 1, 8. seqq. — De Antonio vide eius vitam in I. libro de Vitis Patrum, c. 4.
+
+    **En.** Job 1:8 ff. — On Anthony see his life in book I of the *Lives of the Fathers*, c. 4.
 
 [^8]: **La.** Iob 1, 8. seqq. — De Antonio vide eius vitam in 1. libro *de Vitis Patrum*, c. 4.
      **En.** Job 1:8 ff. — On Anthony, see his life in the first book *On the Lives of the Fathers*, chapter 4.
@@ -181,10 +182,12 @@ The scholion for the single Article is rendered in full with QUESTION I (`bon-se
 
 **Page-span correction.** The dispatch brief listed bands p522–524, but pp. 522–523 are entirely QUAESTIO IV (Conclusio "In purgatorio est maior certitudo de gloria quam in via, minor quam in patria" + Respondeo + replies). q5 actually opens mid-left-column of **p.524** and closes on **p.525**. printed_pages set to [524, 525] accordingly. The p.524 footer note 1 (Hebr. 11, 1) belongs to q4's tail and is excluded from this chunk.
 
-**Footnote split.** p.524 footer notes 2–8 (q5 arguments) + p.525 footer notes 1–8 (Respondeo and replies) are captured here, renumbered continuously [^1]–[^15]. p.525 footer notes 9–10 (Col. 1, 13; secundum August. et Bernard.) belong to QUAESTIO VI and are forwarded to q6.
+**Footnote split.** p.524 footer notes 2–8 (q5 arguments) + p.525 footer notes 1–8 (Respondeo and replies) are captured here, renumbered continuously –[^15]. p.525 footer notes 9–10 (Col. 1, 13; secundum August. et Bernard.) belong to QUAESTIO VI and are forwarded to q6.
 
 **Scholion disposition.** has_scholion: false. The Articulus-unicus scholion renders in full with q1 (`bon-sent-IV-d20-p1-a1-q1`); confirmed by the apparatus cross-reference at [^15] ("Vide scholion ad 1. huius articuli quaest.").
 
 **[?] flags.** None. All readings legible in the bands; OCR garbles (minislerio→ministerio, AugusLinus→Augustinus, calcaneo, emarcuit) silently corrected per CLAUDE.md cleanup rules, all confirmed against the PDF column bands.
 
 **J4 Class D/E fix (2026-07-17).** Health scan flagged `defs=15 la=16 en=16`. Diagnosis: the sole genuine printed footnote 15 anchors correctly at "...non spectat[^15]" (end of reply 4, matching def [^15]'s content — the *sic*-variant note plus its "Vide scholion ad 1. huius articuli quaest." pointer). The second `[^15]` occurrence in both bodies was NOT a second printed superscript — it sat inside the `### Scholion` cross-reference note's own explanatory prose ("cf. the apparatus note ... at [^15]"), a meta-reference to the apparatus entry written by the transcriber, not a Bonaventure-text anchor. This is the known "literal `[^N]` in prose steals the binding" bug (documented in CLAUDE.md; precedent fix at `III-d34-p2-a2-q2`, J2). Fix: de-linked the prose mention to plain "at footnote 15" in both Latin and English Scholion notes — no change to Latin wording, English wording, or apparatus content. Post-fix: defs=15, la=15, en=15, fully matched, no dupes/extras.
+
+**Settled 2026-12-23.** P. 524: note 1, which was ours, removed; the printed note 8 put back; the markers of notes 4–7 moved to their printed places, from the archive page image.

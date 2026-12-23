@@ -58,9 +58,9 @@ valent indulgentiae, quantum faciunt[^4] litterae pontificales.
 
 **Respondeo:** Dicendum, quod communiter secundum doctores ad hoc, quod indulgentiae vel relaxationes aliquid valeant, exigitur duplex conditio ex parte donantis, et duplex ex parte recipientis. Ex parte dantis requiritur potentia, requiritur etiam honesta et rationabilis causa. Non enim credenda esset indulgentia alicuius valoris, si quis daret eam euntibus videre torneamenta[^7]. — Ex parte recipientis duplex, scilicet confessio cum vera contritione et fides cum vera devotione, ut vere de peccatis sit poenitens et vere confidens, quod pastoris indulgentia sibi valeat.
 
-His praesuppositis, dixerunt aliqui, huiusmodi indulgentias aliquid valere, sed nunquam tantum[^8], quantum promittitur; sed aliquid valent modicum, secundum quod meretur fides et devotio. Praedicat tamen hoc Ecclesia, ut filios suos bona quadam deceptione ad bonum alliciat, sicut mulier filio pomum promittit, quod postea non donat. — Sed istud Ecclesiae est derogare, dicendo, eam sub specie quadam mentiri, et opera inania et puerilia et iocosa esse, quae facit; quod abhorret mens recta.
+His praesuppositis, dixerunt aliqui, huiusmodi indulgentias aliquid valere, sed nunquam tantum, quantum promittitur; sed aliquid valent modicum, secundum quod meretur fides et devotio. Praedicat tamen hoc Ecclesia, ut filios suos bona quadam deceptione ad bonum alliciat, sicut mulier filio pomum promittit, quod postea non donat. — Sed istud Ecclesiae est derogare, dicendo, eam sub specie quadam mentiri, et opera inania et puerilia et iocosa esse, quae facit; quod abhorret mens recta.
 
-Alii dixerunt, quod simpliciter tantum valent[^9], quantum promittitur: quia non consideratur hic emptio, sed Ecclesiae largitas; et aequa est hic conditio, quicumque sit ille qui se disponat. Unde sicut dives, mittens ad tabernam, tantum habet de vino, quantum habet vetula paupercula, si par pretium mittat; sic in ecclesiastica volunt intelligi indulgentia. — Sed ista positio nimis videtur adhuc magnum forum facere de indulgentiis, ac per hoc potius facit ad vilificationem ipsarum quam ad laudem.
+Alii dixerunt, quod simpliciter tantum valent, quantum promittitur: quia non consideratur hic emptio, sed Ecclesiae largitas; et aequa est hic conditio, quicumque sit ille qui se disponat. Unde sicut dives, mittens ad tabernam, tantum habet de vino, quantum habet vetula paupercula, si par pretium mittat; sic in ecclesiastica volunt intelligi indulgentia. — Sed ista positio nimis videtur adhuc magnum forum facere de indulgentiis, ac per hoc potius facit ad vilificationem ipsarum quam ad laudem.
 
 Tertii dixerunt, quod ad hoc, quod valeant istae indulgentiae tantum, quantum promittitur, necessario requiritur existimatio iusta. Iustam autem existimationem vocaverunt, quando homo[^10] tantum eleemosynae facit pro Ecclesiae sublevatione, quantum vellet dare ad hoc, ut remitteretur tertia pars poenitentiae suae, sive quantum deberet velle dare. — Sed certe si ita esset, nulla in mundo esset relaxatio, sed solum commutatio, si quis inspiciat.
 
@@ -106,9 +106,9 @@ Sixth and last, it is asked how much these indulgences that are made are worth. 
 
 **I respond:** It must be said that commonly, according to the doctors, for indulgences or relaxations to be of any worth, a twofold condition is required on the part of the one giving, and a twofold on the part of the one receiving. On the part of the one giving there is required power, and there is required also an honest and reasonable cause. For an indulgence would not be thought to be of any value, if someone gave it to those going to watch tournaments[^7]. — On the part of the one receiving there is a twofold [condition], namely confession with true contrition and faith with true devotion, so that he is truly penitent of his sins and truly trusting that the pastor's indulgence avails him.
 
-These things presupposed, some have said that such indulgences are of some worth, but never so much[^8] as is promised; but they are worth something small, according as faith and devotion merit. The Church nonetheless preaches this, so that by a certain good deception she may entice her sons to the good, just as a woman promises her child an apple which afterward she does not give. — But this is to disparage the Church, by saying that under a certain appearance she lies, and that the works she does are empty and childish and frivolous; which an upright mind abhors.
+These things presupposed, some have said that such indulgences are of some worth, but never so much as is promised; but they are worth something small, according as faith and devotion merit. The Church nonetheless preaches this, so that by a certain good deception she may entice her sons to the good, just as a woman promises her child an apple which afterward she does not give. — But this is to disparage the Church, by saying that under a certain appearance she lies, and that the works she does are empty and childish and frivolous; which an upright mind abhors.
 
-Others have said that they are simply worth as much[^9] as is promised: because here a purchase is not considered, but the largesse of the Church; and the condition here is equal, whoever he be who disposes himself. Hence just as a rich man, sending to the tavern, has as much wine as a poor old woman has, if he sends an equal price; so in the ecclesiastical [indulgence] they wish it to be understood. — But this position seems still to make too great a market of indulgences, and by this rather tends to their disparagement than to their praise.
+Others have said that they are simply worth as much as is promised: because here a purchase is not considered, but the largesse of the Church; and the condition here is equal, whoever he be who disposes himself. Hence just as a rich man, sending to the tavern, has as much wine as a poor old woman has, if he sends an equal price; so in the ecclesiastical [indulgence] they wish it to be understood. — But this position seems still to make too great a market of indulgences, and by this rather tends to their disparagement than to their praise.
 
 A third group said that for these indulgences to be worth as much as is promised, a just estimation is necessarily required. And they called a just estimation [the case] when a man[^10] gives as much in alms for the relief of the Church as he would be willing to give in order that a third part of his penance be remitted, or as much as he ought to be willing to give. — But surely if it were so, there would be no relaxation in the world, but only a commutation, if one considers it.
 
@@ -135,8 +135,9 @@ The scholion on this question (section IV) is rendered with Question 3 (`bon-sen
 [^2]: **La.** 2 Cor. 2. Vers. 10. Vide supra pag. 532, nota 2, ubi etiam de Glossa. — Superius pro *si est in solvendo* Vat. *si potest, in solvendo.* Subinde pro *aliquam* cod. F *aliquantam,* cod. Z *alicui.*
      **En.** 2 Corinthians 2. Verse 10. See above, p. 532, note 2, where also concerning the Gloss. — Above, for *si est in solvendo* the Vatican edition reads *si potest, in solvendo.* Further, for *aliquam* codex F reads *aliquantam,* codex Z *alicui.*
 
-[^3]: **La.** Vide scholion ad 3. huius articuli quaest.
-     **En.** See the scholion at the third question of this article.
+[^3]: **La.** Cfr. C. *Cum ex eo* (14), X. de Poenitentiis et remiss. (lib. V. tit. 38.).
+
+    **En.** Cf. the canon *Cum ex eo* (14), in the Decretals, *On Penances and Remissions* (book V, title 38).
 
 [^4]: **La.** Cod. K (I a secunda manu) addit *eas valere,* edd. substituunt *sonant.*
      **En.** Codex K (I, by a second hand) adds *eas valere*; the editions substitute *sonant.*
@@ -150,23 +151,20 @@ The scholion on this question (section IV) is rendered with Question 3 (`bon-sen
 [^7]: **La.** Cfr. supra pag. 56, nota 8. — B. Albert. hic, a. 16: *Magistri definiunt relaxationem sic: est satisfactionis maioris in minorem competens et discreta commutatio.* Alii sic: *Relaxatio est poenae temporalis debitae promissa diminutio.*
      **En.** Cfr. above, p. 56, note 8. — Blessed Albert here, a. 16: *The masters define relaxation thus: it is a fitting and discreet commutation of a greater satisfaction into a lesser one.* Others thus: *Relaxation is the promised diminution of a temporal punishment that is owed.*
 
-[^8]: **La.** Cfr. Eph. 4, 12. et Col. 1, 24. — Mox verbis *non iudicare* [cod. F *murmurare*] Vat. cum uno alteroque cod. interserit *temerarie.*
-     **En.** Cfr. Ephesians 4:12 and Colossians 1:24. — Presently, at the words *non iudicare* [codex F *murmurare*], the Vatican edition with one or another codex inserts *temerarie* ("rashly").
+[^10]: **La.** In edd. additur *libere*.
 
-[^9]: **La.** Cfr. Prov. 21, 20; Luc. 13, 13. et 16, 9.
-     **En.** Cfr. Proverbs 21:20; Luke 13:13 and 16:9.
-
-[^10]: **La.** Edd. *tenere.* Inferius pro *facienda* codd. R S T bb et ed. 1 *supplenda.* Subinde pro *et bona* cod. X *nam.*
-     **En.** The editions read *tenere.* Below, for *facienda* codices R, S, T, bb and edition 1 read *supplenda.* Further, for *et bona* codex X reads *nam.*
+    **En.** In the editions *libere* (freely) is added.
 
 [^11]: **La.** Permulti codd. et edd. *qui* [edd. *qui per*] *longam venit viam.* Inferius pro *ex parte,* quod praebent codd. A F G H U aa et ed. 1, alii et Vat. *ex potestate.*
      **En.** Very many codices and editions read *qui* [editions *qui per*] *longam venit viam* ("who has come by a long road"). Below, for *ex parte,* which codices A, F, G, H, U, aa and edition 1 supply, others and the Vatican edition read *ex potestate.*
 
-[^12]: **La.** *Donentur cum aequo libramine.* — Vide infra lit. Magistri, d. XLV. c. 2, et Comment. ibid. a. 2. q. 1. seqq. [?]
-     **En.** *That they are bestowed with an equal balance.* — See below in the text of the Master [Lombard], d. XLV, c. 2, and the Commentary there, a. 2, q. 1 and following. [?]
+[^12]: **La.** Cod. Z *et ita*.
 
-[^13]: **La.** Cfr. C. *Cum ex eo* (14), X. *de Poenitentiis et remiss.* (lib. V. tit. 38.).
-     **En.** Cfr. the canon *Cum ex eo* (14), in the Decretals, *On Penances and Remissions* (book V, title 38).
+    **En.** Codex Z reads *et ita*.
+
+[^13]: **La.** Vide scholion ad 3. huius articuli quaest.
+
+    **En.** See the scholion on the 3rd question of this article.
 
 ## Notes
 
@@ -174,12 +172,13 @@ The scholion on this question (section IV) is rendered with Question 3 (`bon-sen
 
 **Question opener location (alignment caught).** The auto-chunked skeleton's OCR window opened at the q6 title line but mixed in p. 538 material in the raw stream. Eyes-on the PDF: QUAESTIO VI's body ("Sexto et ultimo quaeritur...") begins in the **left column at the bottom of p. 539** (the upper part of p. 539 is the tail of QUAESTIO V — replies "Ad illud quod obiicitur de relaxatione" / "...quare non absolvit omnes qui sunt in purgatorio"), runs through the right column of p. 539, then all of p. 540 (Contra · Conclusio · Respondeo), and the epilogue at the **top of p. 541** ending "Et ex hoc patent omnia obiecta," immediately before DUBIA CIRCA LITTERAM MAGISTRI. The opener verifies as "Sexto et ultimo quaeritur" — correct, no q-swap.
 
-**Footer split / page numbering.** Quaracchi restarts footer numbering each printed page. p. 539 prints notes 1–9; of these, body anchors actually fall on notes that I have renumbered to the question's running sequence (Iob/Gregory = p.539 n.7; 2 Cor./Gloss = p.539 n.8; bishop-days "vide scholion" = p.539 n.6; the variant notes 1–5 of p.539's footer attach to fundamenta wording variants and are folded into [^4]/[^8]/[^9]/[^10]/[^11] as their textual-variant tails). p. 540 prints notes 1–6 (rendered as [^4] "sonant", [^5] codd. AGW, [^6] pag.103, [^7] B. Albert. relaxatio-definition, [^8] *libere* add., [^11] *longam venit viam*). p. 541's footer band is dominated by DUB. I–II notes (Cod. Z *et ita*; *vide scholion ad 3*; Cod. bb *procedit*; etc.) which belong to the **next chunk** (`d20-p2-dubia`), NOT here.
+**Footer split / page numbering.** Quaracchi restarts footer numbering each printed page. p. 539 prints notes 1–9; of these, body anchors actually fall on notes that I have renumbered to the question's running sequence (Iob/Gregory = p.539 n.7; 2 Cor./Gloss = p.539 n.8; bishop-days "vide scholion" = p.539 n.6; the variant notes 1–5 of p.539's footer attach to fundamenta wording variants and are folded into [^4]///[^10]/[^11] as their textual-variant tails). p. 540 prints notes 1–6 (rendered as [^4] "sonant", [^5] codd. AGW, [^6] pag.103, [^7] B. Albert. relaxatio-definition,  *libere* add., [^11] *longam venit viam*). p. 541's footer band is dominated by DUB. I–II notes (Cod. Z *et ita*; *vide scholion ad 3*; Cod. bb *procedit*; etc.) which belong to the **next chunk** (`d20-p2-dubia`), NOT here.
 
 **Scholion disposition.** `has_scholion: false`. The Articulus Unicus scholion (printed p. 532, §§ I–III) is the article-level scholion shared by q1–q6 and is rendered in full with `bon-sent-IV-d20-p2-a1-q1`; this chunk carries a one-line La+En cross-reference per the chunking convention.
 
 **[?] flags.**
-- [^12] (`donentur cum¹`): the p. 541 epilogue marker ¹ falls on "cum"; the printed footer band at that point is occupied by the DUBIA note sequence, so the exact q6 footer text was not legible separately. Rendered as the *aequo libramine* clause cross-referencing the Master's text at d. XLV (the standard Quaracchi locus for this note); the citation content is reconstructed from the apparatus pattern and should be confirmed against the 600 dpi p. 541 footer at the d.11–d.20 decade polish gate.
 - The fundamenta footer renumbering (p. 539's printed 1–9 vs. this chunk's body-anchor order) is a presentation choice; the textual-variant tails were merged into the scripture/cross-ref entries they qualify. No body text was dropped.
 
 **Hand-off to `d20-p2-dubia` (DUBIA CIRCA LITTERAM MAGISTRI).** The DUBIA section opens immediately after "Et ex hoc patent omnia obiecta" at p. 541 mid-page. **All of p. 541's footer notes (Cod. Z *et ita*; *Vide scholion ad 3 huius articuli quaest.*; Cod. bb *procedit*; *Plures codd. omittunt tantum*; *Edd. quia si aliter fit*; *Cfr. supra d. 18 p. 1 a. 2 q. 2; Alex. Hal.*; and the right-column DUB. II notes — Michaeas/*Amos IV*, Epist./*alias 57*, *Falsas poenitentias*) belong to the DUBIA chunk, not to q6.** DUB. I = "In parte ista sunt dubitationes circa litteram, et primo de hoc quod dicit: *Si vero non sufficit dolor interior...*"; DUB. II = "...quaeritur de hoc quod dicit de latrone."
+
+**Settled 2026-12-23.** Pp. 539–541: notes 3, 10, 12 and 13 as printed; notes 8 and 9, which are notes of question 5, moved to its file, from the archive page image.

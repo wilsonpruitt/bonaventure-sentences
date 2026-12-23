@@ -39,11 +39,11 @@ Circa primum ostenditur, quod sit successivus hoc modo.
 
 2. Item, «nostrum intelligere est cum continuo et tempore», ut dicit Philosophus[^2], quia est animae ut corpori unitae; sed contritio similiter est animae ut corpori unitae: ergo etc.
 
-3. Item, omnis aspectus collativus est successivus; sed in contritione est aspectus collativus, quia[^3] dolet de peccato in comparatione ad Deum, quem offendit[^4]: ergo etc.
+3. Item, omnis aspectus collativus est successivus; sed in contritione est aspectus collativus, quia dolet de peccato in comparatione ad Deum, quem offendit: ergo etc.
 
-4. Item, quod successive inducatur contritio, videtur: quia omnis forma habens partem et partem inducitur successive; sed contritio habet partem et partem, quia potest intendi et remitti: ergo inducitur successive.
+4. Item, quod successive inducatur contritio, videtur: quia omnis forma habens partem et partem inducitur successive; sed contritio habet partem et partem, quia potest intendi et remitti[^3]: ergo inducitur successive.
 
-5. Item, omnis forma, quae habet contrariam dispositionem in materia, inducitur successive[^5]; sed contritio habet induci in liberum arbitrium subiectum peccato, per quod privatur gratia et fit ad ma-
+5. Item, omnis forma, quae habet contrariam dispositionem in materia, inducitur successive[^4]; sed contritio habet induci in liberum arbitrium subiectum peccato, per quod privatur gratia et fit ad ma-
 
 <!-- page 391 -->
 
@@ -101,11 +101,11 @@ Concerning the first, it is shown that it is successive, in this way.
 
 2. Likewise, "our understanding is with the continuum and with time," as the Philosopher says[^2], because it belongs to the soul as united to a body; but contrition likewise belongs to the soul as united to a body: therefore etc.
 
-3. Likewise, every comparative regard is successive; but in contrition there is a comparative regard, because[^3] one grieves over sin in comparison to God, whom one offends[^4]: therefore etc.
+3. Likewise, every comparative regard is successive; but in contrition there is a comparative regard, because one grieves over sin in comparison to God, whom one offends: therefore etc.
 
-4. Likewise, that contrition is induced successively seems to be the case: because every form having part and part is induced successively; but contrition has part and part, since it can be intensified and remitted: therefore it is induced successively.
+4. Likewise, that contrition is induced successively seems to be the case: because every form having part and part is induced successively; but contrition has part and part, since it can be intensified and remitted[^3]: therefore it is induced successively.
 
-5. Likewise, every form which has a contrary disposition in the matter is induced successively[^5]; but contrition has to be induced into free will subjected to sin, through which it is deprived of grace and made prone to e-
+5. Likewise, every form which has a contrary disposition in the matter is induced successively[^4]; but contrition has to be induced into free will subjected to sin, through which it is deprived of grace and made prone to e-
 
 <!-- page 391 -->
 
@@ -157,14 +157,12 @@ when from hot cold comes to be. And there is a having [of it] as resisting not t
 [^2]: **La.** De Memoria et reminisc. c. 1: Non contingit intelligere aliquid sine continuo neque sine tempore etc.
      **En.** *On Memory and Reminiscence* c. 1: It does not happen that one understands anything without a continuum nor without time, etc.
 
-[^3]: **La.** Ut ostenditur infra a. 1. q. 1. [*scil.* a. 1, q. 1, but the running reference here points within the article].
-     **En.** As is shown below, a. 1, q. 1.
+[^3]: **La.** Ut ostenditur infra a. 4. q. 1.
+
+    **En.** As is shown below, a. 4, q. 1.
 
 [^4]: **La.** Cfr. supra pag. 248, nota 4. et 6.
      **En.** Cf. above, p. 248, notes 4 and 6.
-
-[^5]: **La.** Cfr. supra d. 15. p. II. a. 2. q. 2. ad 7. — Cod. E *esset* (pro *est*). Codd. A K *informaret*. — *Vide scholion ad praecedentem quaest.*
-     **En.** Cf. above, d. 15, p. II, a. 2, q. 2, ad 7. — Codex E reads *esset* (for *est*). Codices A and K read *informaret*. — See the scholion to the preceding question.
 
 [^6]: **La.** Vide infra d. 17. p. I. a. 1. q. 1. ad 4, a. 2. q. 1. seqq. et dub. 5.
      **En.** See below, d. 17, p. I, a. 1, q. 1, ad 4; a. 2, q. 1 and following, and dubium 5.
@@ -205,3 +203,5 @@ when from hot cold comes to be. And there is a having [of it] as resisting not t
 - Hand-off to **q2** (`bon-sent-IV-d16-p1-a3-q2`): q2 opens at "QUAESTIO II. Utrum homo debeat semper conteri." (bottom of p. 392 / raw ~44633). q2 owns p. 392's footers 4–7 and should reference THIS chunk's Scholion II for its own scholion coverage.
 
 **Added 2026-12-23.** Note 11 of p. 391. From the archive page image.
+
+**Settled 2026-12-23.** P. 390: the markers of notes 3 and 4 (printed 7 and 8) moved to their printed places, note 3 as printed (*a. 4. q. 1.*); note 5 taken out: it was four notes of the question before (printed 1–4), from the archive page image.

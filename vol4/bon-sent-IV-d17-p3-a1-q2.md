@@ -185,8 +185,9 @@ The reasons to the opposite, however, prove the truth.
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi editors' note (**La.**) followed by an English rendering (**En.**). Quaracchi restarts footnote numbering on each printed page, so markers recur across pages 452–454.
 
-[^1]: **La.** Vers. 23. Cfr. supra pag. 413, nota 3. — Inferius post *vultus* pro *pecoris* codd. P G U; li[?] *peccatoris*, cod. U autem post *conscientia* bene addit *subditi.*
-     **En.** [Proverbs 27,] verse 23. Cf. above p. 413, note 3. — Below, after *vultus* ["countenance"], for *pecoris* ["of the cattle"] codd. P G U [read otherwise]; [some read] *peccatoris* ["of the sinner"], but cod. U after *conscientia* aptly adds *subditi* ["of the subject"].
+[^1]: **La.** Vers. 23. Cfr. supra pag. 443, nota 3. — Inferius post *vultus* pro *pecoris* codd. F G H I K Z *peccatoris*, cod. U autem post *conscientia* bene addit *subditi*.
+
+    **En.** [Proverbs 27,] verse 23. Cf. above p. 443, note 3. — Below, after *vultus* ["countenance"], for *pecoris* ["of the cattle"] codices F G H I K Z read *peccatoris* ["of the sinner"], but codex U after *conscientia* aptly adds *subditi* ["of the subject"].
 
 [^2]: **La.** Vers. 17. Vulgata pro *per omnia* substituit *et subiacete eis.*
      **En.** [Hebrews 13,] verse 17. The Vulgate, for *per omnia* ["in all things"], substitutes *et subiacete eis* ["and be subject to them"].
@@ -197,8 +198,8 @@ The reasons to the opposite, however, prove the truth.
 [^4]: **La.** Cap. 3. Habetur etiam c. 9. q. 2. c. 2, ubi editores notant, quod Gratianus erraverit tribuens hunc canonem Urbano, et quod Anselm. citet ex Hibernensi. Cfr. infra lit. Magistri, d. XXI. in fine.
      **En.** Chapter 3. It is also found in c. 9, q. 2, c. 2, where the editors note that Gratian erred in attributing this canon to Urban, and that Anselm cites it from the Hibernensis [collection]. Cf. below, in the text of the Master, d. XXI, at the end.
 
-[^5]: **La.** Vide supra pag. 131, nota 5.
-     **En.** See above p. 131, note 5.
+[^5]: **La.** Vide supra pag. 151, nota 5.
+     **En.** See above p. 151, note 5.
 
 [^6]: **La.** Cfr. supra d. 12. p. II. a. 2. q. 1. in fine corp.
      **En.** Cf. above d. 12, p. II, a. 2, q. 1, at the end of the body [of the article].
@@ -260,6 +261,6 @@ The reasons to the opposite, however, prove the truth.
 
 **Cross-chunk footer split.** No footer is shared with q1 (q1 ends before p.452). The p.455 footer block is shared with q3 by body anchor: p.455 footers numbered 5–8 (de codd. desideratur alii / Vide supra pag. 452 / Dist. 19 / Ultima ratio) belong by anchor to THIS q's replies and are captured here as [^18]–[^21]; q3's own footers begin fresh on p.455. Hand-off to q3: the p.455 left column opens QUAEST III ("Utrum proprio sacerdoti debeat quis confiteri in publico, vel in occulto") with fundamenta beginning "...endit: ergo videtur, quod quilibet peccator…" and "Item, Bernardus super Cantica, homilia… secunda: « Si veritatis amore affectus… »" — q3 picks up from raw 50911.
 
-**[?] flags.**
-- [^1]: the OCR fragment "li[?]" before *peccatoris* (p.452 L footer) is illegible in the band (a worn abbreviation/siglum); the substance (codd. P G U variant on *pecoris*) is secure. Marked [?].
 - "*homilia quaedam* / *secunda*" of the q3 Bernard citation (p.455 R) is NOT in this chunk; noted only for the q3 hand-off.
+
+**Settled 2026-12-23.** P. 452: note 1 read (*F G H I K Z peccatoris*; pag. 443), and note 5 (pag. 151), from the archive page image.

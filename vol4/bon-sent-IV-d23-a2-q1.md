@@ -177,8 +177,9 @@ On the 4th question: St. Thomas, loc. cit., a. 4. — Bl. Albert, here a. 20. �
 [^11]: **La.** Codd. F L M U X *in ferrum*.
      **En.** Codices F L M U X [read] *in ferrum* [into the iron].
 
-[^12]: **La.** Cfr. supra a. 1. q. 3. ad 5. 6.[?]
-     **En.** Cf. above, a. 1, q. 3, to [replies] 5, 6. [OCR/band reads "ad 56"; a. 1 q. 3 would not have 56 objections, so read as "ad 5. 6." — see Notes.]
+[^12]: **La.** Cfr. supra a. 1. q. 3. ad 56.
+
+    **En.** Cf. above, a. 1, q. 3, to 56 [a misprint, it seems, for 5 and 6].
 
 [^13]: **La.** Fere omnes codd. *sit*, cod. bb *fit*.
      **En.** Nearly all codices [read] *sit*, codex bb *fit*.
@@ -205,8 +206,9 @@ On the 4th question: St. Thomas, loc. cit., a. 4. — Bl. Albert, here a. 20. �
 **Scholion disposition.** The Article II scholion (OCR garbled the header as `SCHOLIOK`; the band `vol4-p597-L-1.png` shows the printed centered header **SCHOLION**) sits entirely on p.597 and is rendered in full here (La + En) as the last subsection. Its four sections cover **all four questions of Article II**: **I** = q1 (the minister — Trent on presbyters as proper ministers), **II** = q2, **III** = q3 (parts of the body anointed), **IV** = q4 (repetition of the unction). Therefore siblings **a2-q2, a2-q3, a2-q4 render no scholion** (`has_scholion: false` on each).
 
 **[?] flags.**
-- [^12]: the p.597 right-column footer note 5 reads "Cfr. supra a. 1. q. 3. ad 56" in OCR and on the band. Since a. 1, q. 3 would not have 56 objections, this is almost certainly "ad 5. 6." (to replies 5 and 6). Rendered as "ad 5. 6.[?]" pending 600 dpi confirmation at the d.20-decade polish gate.
 
 **Marginalia trimmed.** Quaracchi's inline editorial marginal glosses ("Ad oppositum.", "Conclusio", "Notandum.") were dropped per the corpus OCR-cleanup convention (centered section headers CONCLUSIO / SCHOLION are preserved as structural headings).
 
 **Cross-page footer split.** Both printed pages that this chunk spans are wholly contained within q1 (no chunk boundary falls inside a shared footer block), so there is no shared-footer hand-off to a sibling chunk; all 14 footnotes belong to this chunk.
+
+**Settled 2026-12-23.** Note 12 (p. 597, n. 5): the print has *ad 56.*, plainly; a misprint, it seems, for *ad 5. 6.*, from the archive page image.

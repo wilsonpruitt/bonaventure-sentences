@@ -67,15 +67,15 @@ Ad illud enim quod obiicitur, quod potest; dicendum, quod verum est per modum ad
 
 <!-- page 539 -->
 
-Tamen ad illud quod obiicitur de potestate clavis, quod potest usque ad apertionem caeli; dicendum, quod si intelligatur per modum iudicii, non habet veritatem nisi quantum ad eos qui sunt de Ecclesia militante; si quantum ad adiutorium, sic quantum ad omnes bonos, qui sunt extra caelum. — Unde nota, quod quidam sunt de Ecclesia triumphante, et super tales non potest nec iudicando nec adiuvando; quidam de militante, et super tales potest tam adiuvando quam iudicando; quidam in statu medio, qui iam iudicati sunt, et tamen miseri sunt; et super tales non potest iudicando, sed potest adiuvando, quia, dum viverent, meruerunt adiuvari. — Et sic patent obiecta ad primam partem.
+Tamen ad illud quod obiicitur de potestate clavis, quod potest usque ad apertionem caeli; dicendum, quod si intelligatur per modum iudicii, non habet veritatem nisi quantum ad eos qui sunt de Ecclesia militante; si quantum ad adiutorium, sic quantum ad omnes bonos, qui sunt extra caelum. — Unde nota, quod quidam sunt de Ecclesia triumphante, et super tales non potest nec iudicando nec adiuvando; quidam de militante, et super tales potest tam adiuvando quam iudicando; quidam in statu medio, qui iam iudicati sunt, et tamen miseri sunt; et super tales non potest iudicando, sed potest adiuvando, quia, dum viverent, meruerunt adiuvari[^p539-1]. — Et sic patent obiecta ad primam partem.
 
 1. Ad illud quod obiicitur ad oppositum, quod non possit propter hoc, quod dicit *super terram*; dicendum, quod illud intelligitur de iudiciaria potestate. Nihilominus tamen posset dici, quod quodam modo super terram sunt, dum super terram hoc meruerunt.
 
-2. Ad illud quod obiicitur de absolutione et ligatione, potest responderi, quod non est simile, quia pronior est Deus ad misericordiam, et ideo abundantiorem dedit potentiam ad miserendum. — Vel dicendum, quod alius se potest in hac vita ligare, pro eo quod ex vinculo caritatis alius absolvitur.
+2. Ad illud quod obiicitur de absolutione et ligatione, potest responderi, quod non est simile, quia pronior est Deus ad misericordiam[^p539-2], et ideo abundantiorem dedit potentiam ad miserendum. — Vel dicendum, quod alius se potest in hac vita ligare, pro eo quod ex vinculo caritatis alius absolvitur.
 
 3. Ad illud quod obiicitur de relaxatione, quod includit iudicium; respondendum, quod ipse procedit, prout relaxatio proprie dicitur; et sic respicit solos vivos.
 
-4. Ad illud quod obiicitur: quare non absolvit solo verbo omnes qui sunt in purgatorio? dicendum, quod si Deus per se ipsum sic miseretur ut semper velit timeri suam iustitiam, multo fortius Dei minister. Unde dispensatio bonorum Ecclesiae discrete et cum moderamine facienda est; alioquin, nisi discrete fiat, Deus non acceptat; et bona spiritualia non possunt dissipari nec contra divinam acceptationem distribui; quamvis possint bona temporalia non solum dispensari, verum etiam dissipari de facto, quamvis aliter dictet ius divinum esse faciendum. — Si quis autem contendat, vicarium Iesu Christi habere iudiciariam potestatem super eos qui sunt in purgatorio, non est ei multum improbe resistendum, dum tamen hoc dictet ratio, vel auctoritas manifesta. — Quidquid enim loquamur disputantes vel etiam praedicantes, hoc sana fide tenendum est, quod Dominus vicario suo plenitudinem potestatis contulit et tantam utique potestatem, quanta debebat homini puro dari; et hoc ad aedificationem corporis sui, quod est Ecclesia. Unde super hoc non iudicare, sed gratias plurimas Deo debemus agere.
+4. Ad illud quod obiicitur: quare non absolvit solo verbo omnes qui sunt in purgatorio? dicendum, quod si Deus per se ipsum sic miseretur ut semper velit timeri[^p539-3] suam iustitiam, multo fortius Dei minister. Unde dispensatio bonorum Ecclesiae discrete et cum moderamine facienda est; alioquin, nisi discrete fiat, Deus non acceptat; et bona spiritualia non possunt dissipari nec contra divinam acceptationem distribui; quamvis possint bona temporalia non solum dispensari, verum etiam dissipari de facto, quamvis aliter dictet ius divinum esse faciendum[^p539-4]. — Si quis autem contendat, vicarium Iesu Christi habere iudiciariam potestatem super eos qui sunt in purgatorio, non est ei multum improbe resistendum, dum tamen hoc dictet ratio, vel auctoritas manifesta. — Quidquid enim loquamur disputantes vel etiam praedicantes, hoc sana fide tenendum est, quod Dominus vicario suo plenitudinem potestatis contulit et tantam utique potestatem, quanta debebat homini puro dari; et hoc ad aedificationem corporis sui, quod est Ecclesia[^p539-5]. Unde super hoc non iudicare, sed gratias plurimas Deo debemus agere[^p539-6].
 
 ## English
 
@@ -112,15 +112,15 @@ But as to the *authority of judging*, since they have already gone out of the fo
 
 To that which is objected, that he can; it must be said that this is true by way of aid and suffrage.
 
-Yet to that which is objected concerning the power of the key, that it extends even to the opening of heaven; it must be said that if it be understood by way of judgment, it has no truth except with respect to those who are of the Church militant; if with respect to aid, then with respect to all the good who are outside heaven. — Whence note that some are of the Church triumphant, and over such ones he can [act] neither by judging nor by aiding; some are of the militant, and over such ones he can [act] both by aiding and by judging; some are in a middle state, who have already been judged, and yet are wretched; and over such ones he cannot [act] by judging, but he can by aiding, because, while they were living, they merited to be aided. — And thus the objections to the first part are clear.
+Yet to that which is objected concerning the power of the key, that it extends even to the opening of heaven; it must be said that if it be understood by way of judgment, it has no truth except with respect to those who are of the Church militant; if with respect to aid, then with respect to all the good who are outside heaven. — Whence note that some are of the Church triumphant, and over such ones he can [act] neither by judging nor by aiding; some are of the militant, and over such ones he can [act] both by aiding and by judging; some are in a middle state, who have already been judged, and yet are wretched; and over such ones he cannot [act] by judging, but he can by aiding, because, while they were living, they merited to be aided[^p539-1]. — And thus the objections to the first part are clear.
 
 1. To that which is objected to the opposite, that he cannot, because he says *upon earth*; it must be said that this is understood of judiciary power. Nevertheless it could still be said that in a certain way they are upon earth, since upon earth they merited this.
 
-2. To that which is objected concerning absolution and binding, it can be answered that there is no parallel, because God is more prone to mercy, and therefore he gave more abundant power for showing mercy. — Or it must be said that one can bind himself in this life, in that, by the bond of charity, another is absolved.
+2. To that which is objected concerning absolution and binding, it can be answered that there is no parallel, because God is more prone to mercy[^p539-2], and therefore he gave more abundant power for showing mercy. — Or it must be said that one can bind himself in this life, in that, by the bond of charity, another is absolved.
 
 3. To that which is objected concerning relaxation, that it includes judgment; it must be answered that he proceeds insofar as relaxation is properly so called; and thus it regards the living only.
 
-4. To that which is objected: why does he not absolve by word alone all who are in purgatory? it must be said that, if God by his very self has mercy in such a way that he always wills his justice to be feared, much more so the minister of God. Whence the dispensation of the goods of the Church is to be done discreetly and with moderation; otherwise, unless it be done discreetly, God does not accept [it]; and spiritual goods cannot be squandered nor distributed against the divine acceptance; although temporal goods can not only be dispensed, but even squandered in fact, although the divine law dictates that it ought to be done otherwise. — But if anyone should contend that the vicar of Jesus Christ has judiciary power over those who are in purgatory, he is not to be resisted too unfittingly, provided however that reason, or manifest authority, dictate this. — For whatever we may say as disputants or even as preachers, this is to be held by sound faith, that the Lord has conferred upon his vicar the fullness of power and indeed as much power as ought to be given to a mere man; and this for the building up of his body, which is the Church. Whence over this we ought not to judge, but to give very many thanks to God.
+4. To that which is objected: why does he not absolve by word alone all who are in purgatory? it must be said that, if God by his very self has mercy in such a way that he always wills his justice to be feared[^p539-3], much more so the minister of God. Whence the dispensation of the goods of the Church is to be done discreetly and with moderation; otherwise, unless it be done discreetly, God does not accept [it]; and spiritual goods cannot be squandered nor distributed against the divine acceptance; although temporal goods can not only be dispensed, but even squandered in fact, although the divine law dictates that it ought to be done otherwise[^p539-4]. — But if anyone should contend that the vicar of Jesus Christ has judiciary power over those who are in purgatory, he is not to be resisted too unfittingly, provided however that reason, or manifest authority, dictate this. — For whatever we may say as disputants or even as preachers, this is to be held by sound faith, that the Lord has conferred upon his vicar the fullness of power and indeed as much power as ought to be given to a mere man; and this for the building up of his body, which is the Church[^p539-5]. Whence over this we ought not to judge, but to give very many thanks to God[^p539-6].
 
 ## Apparatus
 
@@ -162,6 +162,30 @@ Yet to that which is objected concerning the power of the key, that it extends e
 [^12]: **La.** Cfr. supra p. I. q. 3.
      **En.** Compare above, Part I, question 3.
 
+[^p539-1]: **La.** Vide infra lit. Magistri, d. XLV. c. 2, et Comment. ibid. a. 2. q. 1. seqq. — Pro *dum* codd. E W *cum*.
+
+    **En.** See below, the text of the Master, d. XLV, c. 2, and the Commentary there, a. 2, q. 1 ff. — For *dum* codices E W read *cum*.
+
+[^p539-2]: **La.** Vide supra pag. 333, nota 3. — Cod. H *ad miserendum*. Inferius post *pro eo* pro *quod* codd. E G *et*, Vat. *et tunc*.
+
+    **En.** See above, p. 333, note 3. — Codex H reads *ad miserendum*. Below, after *pro eo*, for *quod* codices E G read *et*, the Vatican edition *et tunc*.
+
+[^p539-3]: **La.** Edd. *tenere*. Inferius pro *facienda* codd. R S T bb et ed. 1 *supplenda*. Subinde pro *et bona* cod. X *nam*.
+
+    **En.** The editions read *tenere*. Below, for *facienda* codices R S T bb and edition 1 read *supplenda*. Then for *et bona* codex X reads *nam*.
+
+[^p539-4]: **La.** Cfr. Prov. 21, 20; Luc. 15, 13. et 16, 9.
+
+    **En.** Cf. Prov. 21:20; Luke 15:13 and 16:9.
+
+[^p539-5]: **La.** Eph. 4, 12. et Col. 1, 24. — Mox verbis *non iudicare* [cod. F *murmurare*] Vat. cum uno alteroque cod. interserit *temerarie*.
+
+    **En.** Eph. 4:12 and Col. 1:24. — Presently, with the words *non iudicare* [codex F *murmurare*] the Vatican edition with one or two codices inserts *temerarie* (rashly).
+
+[^p539-6]: **La.** Vide scholion ad 3. huius articuli quaest.
+
+    **En.** See the scholion on the 3rd question of this article.
+
 ## Notes
 
 **Provenance.** Latin re-set from IA djvu OCR raw lines 59410–59591, verified column-by-column against vol4 PDF column bands p537–539 (`/tmp/colcrop/vol4-p53{7,8}-{L,R}-{0,1,2}.png`). Offset pdf = printed + 20. The OCR cascade-shattered the two-column footers and the Conclusio/Respondeo region; the PDF bands are authoritative there (Vol II Override).
@@ -175,3 +199,5 @@ Yet to that which is objected concerning the power of the key, that it extends e
 **Hand-off to q6.** QUAESTIO VI begins at raw line 59592 with "QUAESTIO VI." The text on p539 from "...IV. Ad illud quod obiicitur: quare non absolvit..." is still q5 (its 4th reply, the long "Notandum de potestate Papae" passage closing q5). The p539 footers 5–10 of the OCR ("Hic c. 4.", "Extra lib. V. tit. 38...", "Cod. P et ita statuere", "Quaest. 3, in cuius fine...", "Vide supra pag. 533", "Cfr. supra p. I. q. 3.") were captured here as [^7]–[^12]. q6's own page-top footer block on p539 belongs to q6 — verify when promoting q6 that no q5 footer is double-claimed.
 
 **[?] flags.** None unresolved. OCR garbles silently corrected against the PDF bands (e.g. `relaxaiiones→relaxationes`, `vivenli→viventi`, `lioc→hoc`, `raortali→mortali`, `Dorainus→Dominus`, `Malthaei→Matthaei`, `iram→iam`, `confertur` per cod. note, `assumtam`/`assumtio` retained as Quaracchi spelling). The OCR-cut "di-/cendum" splice across the p538/p539 break was re-joined ("...quod potest; dicendum, quod verum est...").
+
+**Settled 2026-12-23.** The six notes of p. 539 that belong to this question put back (four of them had stood in the file of question 6), from the archive page image.
