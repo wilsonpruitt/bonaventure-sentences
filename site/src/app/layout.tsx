@@ -8,6 +8,7 @@ import {
 } from "next/font/google";
 import { Illumination } from "@/components/decorations";
 import { META_DESCRIPTION, SupportAppeal, SUPPORT_TIERS } from "@/components/site-copy";
+import { OG_BASE } from "@/lib/og";
 import "./globals.css";
 
 // next/font self-hosts these at build time — zero CLS, no external request.
@@ -45,14 +46,8 @@ export const metadata: Metadata = {
   title: "Bonaventure — Opera Omnia",
   description: META_DESCRIPTION,
   metadataBase: new URL("https://bonaventure.wrootpress.com"),
-  // Social preview. A page that sets no openGraph of its own keeps these, with its own title
-  // and address filled in. Image source: og/og.html.
-  openGraph: {
-    type: "website",
-    siteName: "Bonaventure — Opera Omnia",
-    url: "./",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "St. Bonaventure, Opera Omnia, in English and Latin side by side" }],
-  },
+  // A page that sets no openGraph of its own keeps this, with its own title and address filled in.
+  openGraph: OG_BASE,
   twitter: { card: "summary_large_image", images: ["/og.png"] },
 };
 

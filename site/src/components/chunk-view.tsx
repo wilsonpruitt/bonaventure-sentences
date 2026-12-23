@@ -11,6 +11,7 @@ import { collectHeadings, headingIds, plainHeading } from "@/lib/headings";
 import progress from "@/data/progress.json";
 import { CrossDivider } from "@/components/decorations";
 import { TextReader } from "@/components/text-reader";
+import { OG_BASE } from "@/lib/og";
 import { CiteBox } from "@/components/cite-box";
 import { CitedBy } from "@/components/cited-by";
 import { AuthoritiesCited } from "@/components/authorities-cited";
@@ -20,9 +21,17 @@ const SITE_URL = "https://bonaventure.wrootpress.com";
 /** Metadata for a chunk page, at its readable address. */
 export function chunkMetadata(stop: ReadingStop | undefined) {
   if (!stop) return {};
+  // A shared link has no breadcrumb around it, so its title names the text and the work:
+  // `Sermo II` alone says nothing. Sermons are known by their day, given in brackets in dist.title.
+  const day = stop.q.type === "sermo" ? stop.dist.title.match(/ \((.+)\)$/)?.[1] : undefined;
+  const heading = stop.q.titleEn || stop.q.title;
+  const where = day ?? stop.book.titleEn ?? stop.book.title;
+  const shareTitle = `${heading} · St. Bonaventure, ${where}`;
   return {
     title: stop.q.title,
     alternates: { canonical: `${SITE_URL}${stop.q.path}` },
+    openGraph: { ...OG_BASE, title: shareTitle },
+    twitter: { card: "summary_large_image" as const, images: ["/og.png"], title: shareTitle },
   };
 }
 
