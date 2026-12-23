@@ -21,6 +21,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 708 -->
 
 # DUBIA CIRCA LITTERAM MAGISTRI.
@@ -35,9 +36,11 @@ In parte ista sunt quaestiones circa litteram, et primo dubitatur de situ huius 
 
 Item quaeritur de hoc quod dicit, quod dilectio Dei est divina usia. Si ergo[^6] dilectio Dei est substantia et essentia, ergo videtur, quod *Deum diligere est Deum esse*: cum ergo Deus non sit aliud a se, videtur, quod nec aliud a se diligat. — Item, Deus incipit aliquem diligere: ergo si dilectio eius[^7] est eius essentia, videtur, quod Deus incipiat esse. — Item, nullum aeternum est temporale, et nullum temporale aeternum; sed dilectio Dei, qua diligit viros iustos, est temporalis, Dei substantia[^8] est aeterna: ergo Dei dilectio non est divina substantia.
 
-**Respondeo:** Ad haec et consimilia breviter est dicendum, quod dupliciter est loqui de dilectione Dei: aut a parte *principalis significati*, aut a parte *connotati*. Si loquamur de ipsa quantum ad *principale significatum*, sic est Dei essentia et est quid aeternum, nec est aliud quam Deus. Si vero loquamur quantum ad *connotatum*, sic connotat quid temporale et habet respectum ad extrinsecum[^9], quod est a Deo diversum et quod non est Dei substantia, sed cuius Dei substantia est causa; et quantum ad hoc currunt illa tria obiecta. Et sic patet responsio ad omnia[^10].
+**Respondeo:** Ad haec et consimilia breviter est dicendum, quod dupliciter est loqui de dilectione Dei: aut a parte *principalis significati*, aut a parte *connotati*. Si loquamur de ipsa quantum ad *principale significatum*, sic est Dei essentia et est quid aeternum, nec est aliud quam Deus. Si vero loquamur quantum ad *connotatum*,
 
 <!-- page 709 -->
+
+sic connotat quid temporale et habet respectum ad extrinsecum[^9], quod est a Deo diversum et quod non est Dei substantia, sed cuius Dei substantia est causa; et quantum ad hoc currunt illa tria obiecta. Et sic patet responsio ad omnia[^10].
 
 ### Dub. III.
 
@@ -58,6 +61,7 @@ Et per hoc patet responsio ad illud quod quaerebatur consequenter, quia quantum 
 ---
 
 ## English
+
 <!-- page 708 -->
 
 # DOUBTS CONCERNING THE TEXT OF THE MASTER.
@@ -72,9 +76,11 @@ In this part there are questions concerning the text, and first there is a doubt
 
 Likewise it is asked concerning what he says, that the love of God is the divine *usia*. If therefore[^6] the love of God is substance and essence, then it seems that *to love God is to be God*: since therefore God is not other than himself, it seems that he loves nothing other than himself either. — Likewise, God begins to love someone: therefore if his love[^7] is his essence, it seems that God begins to be. — Likewise, nothing eternal is temporal, and nothing temporal eternal; but the love of God by which he loves just men is temporal, [whereas] God's substance[^8] is eternal: therefore God's love is not the divine substance.
 
-**I respond:** To these and similar [objections] it must be said briefly that there are two ways of speaking about the love of God: either from the side of the *principal signified*, or from the side of the *connoted*. If we speak of it as to the *principal signified*, thus it is the essence of God and is something eternal, nor is it other than God. But if we speak of it as to the *connoted*, thus it connotes something temporal and has a respect to something extrinsic[^9], which is diverse from God and which is not the substance of God, but of which God's substance is the cause; and as regards this, those three objections run their course. And thus the response to all of them is clear[^10].
+**I respond:** To these and similar [objections] it must be said briefly that there are two ways of speaking about the love of God: either from the side of the *principal signified*, or from the side of the *connoted*. If we speak of it as to the *principal signified*, thus it is the essence of God and is something eternal, nor is it other than God. But if we speak of it as to the *connoted*,
 
 <!-- page 709 -->
+
+thus it connotes something temporal and has a respect to something extrinsic[^9], which is diverse from God and which is not the substance of God, but of which God's substance is the cause; and as regards this, those three objections run their course. And thus the response to all of them is clear[^10].
 
 ### Doubt III.
 

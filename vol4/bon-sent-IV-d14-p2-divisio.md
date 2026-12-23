@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 330 -->
 
 ## Commentarius in Distinctionem XIV
@@ -41,11 +42,11 @@ Prima pars habet tres partes. In prima ponit errorem cum confirmatione. In secun
 
 Prima pars duas habet secundum duo membra erroris. In prima adducit auctoritates, quae ostendunt, quod vera poenitentia non est, a qua quis recidivat. In secunda probat, quod post recidivum non est iteranda, ibi: *Item Ambrosius: Reperiuntur qui saepius etc.*
 
+<!-- page 331 -->
+
 Similiter secunda pars duas habet. In prima respondet auctoritatibus, quae videntur ostendere primam partem erroris. In secunda respondet auctoritatibus, quae ostendunt secundam, ibi: *Illud autem, quod Ambrosius ait etc.*
 
 Similiter tertia pars dividitur in duas. In prima adducit auctoritates ad improbationem illius erroris. In secunda exempla Patrum. Primum facit ibi: *Quod vero poenitentia non semel tantum agatur etc.* Secundum, ibi: *Exemplis etiam astrui potest.*
-
-<!-- page 331 -->
 
 ### Tractatio quaestionum.
 

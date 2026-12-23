@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 962 -->
 
 ### Quaestio II. *Utrum peccatum operis addat aliquid supra peccatum voluntatis.*
@@ -42,15 +43,17 @@ Secundo quaeritur, utrum peccatum operis addat supra peccatum voluntatis. Et quo
 **Sed contra:**
 1. Super illud Psalmi[^6]: *Etenim in corde inquitates operamini*; Glossa: « Si vis et non potes, Deus factum reputat »; ergo si voluntas reputatur pro facto, videtur, quod factum quantum ad rationem peccati nihil addat supra voluntatem.
 
-2. Item, Augustinus[^7]: « Si contingat, aliquem non concumbere cum uxore aliena, planum autem est, eum cupere, et si potestas daretur, eum esse facturum; non minus reus est, quam si in ipso facto deprehenderetur »: ergo si non est minus reus, non magis peccat, quando consummat in opere, quam quando plene vult in voluntate.
+2. Item, Augustinus[^7]: « Si contingat, aliquem non concumbere cum uxore aliena, planum autem est, eum cupere, et si potestas daretur, eum esse facturum; non minus reus est, quam si in ipso facto deprehenderetur »: ergo si non est minus reus, non magis peccat, quando consummat in
+
+<!-- page 963 -->
+
+opere, quam quando plene vult in voluntate.
 
 3. Item, gravitas et magnitudo peccati consistit in quantitate contemptus; sed quando voluntas omnino consentit, tunc plena est aversio et contemptus: ergo aequale est peccatum, sive opus adsit, sive desit.
 
 4. Item, opus exterius non est culpabile nisi propter voluntatem interiorem: ergo si tota ratio culpabilitatis ortum habet ab ipsa voluntate, videtur, quod sola voluntate peccati existente, tantum est homo culpabilis, quantum si peccaret in opere.
 
 5. Item, peccata spiritualia, quae sola voluntate consummantur, graviora sunt quam peccata carnalia, quorum consummatio fit in carne. Si ergo prima, quae in sola voluntate consistunt, graviora sunt quam secunda, quae consistunt in voluntate et opere; videtur, quod opus non addat aliquid ad malitiam voluntatis.
-
-<!-- page 963 -->
 
 ### Conclusio
 

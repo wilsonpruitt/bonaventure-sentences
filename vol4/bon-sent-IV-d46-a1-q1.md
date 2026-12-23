@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 956 -->
 
 ### Articulus I. *De mitigatione poenae malorum.*
@@ -36,9 +37,11 @@ Quantum ergo ad primum sic proceditur, et ostenditur, quod per suffragia Ecclesi
 
 1. Primo per Augustinum in *Enchiridio*[^p956-4], qui dicit, quod «quibus prosunt vel ad hoc prosunt, ut plena fiat remissio, vel ut tolerabilior sit eis damnatio»: ergo si damnatio est in damnatis, videtur, quod illa possit mitigari.
 
-2. Item, Augustinus[^p956-5] dicit, quod poena Arii non est determinata, quia augetur, secundum quod peccantes suo errore multiplicantur; sed Deus pronior est ad miserandum quam ad condemnandum: ergo si in statu, in quo sunt, potest eorum poena augeri, potest et minui.
+2. Item, Augustinus[^p956-5] dicit, quod poena Arii non est determinata, quia augetur, secundum quod peccantes
 
 <!-- page 957 -->
+
+suo errore multiplicantur; sed Deus pronior est ad miserandum quam ad condemnandum: ergo si in statu, in quo sunt, potest eorum poena augeri, potest et minui.
 
 3. Item, impossibile est, multorum preces non exaudiri; sed Ecclesia orat pro omnibus baptizatis[^p957-1] et fidelibus, qui moriuntur, de quibus non constat, quod vadant in infernum; sed multi talium damnantur: ergo si Ecclesia non frustra orat, patet etc.
 
@@ -68,9 +71,11 @@ Quantum ergo ad primum sic proceditur, et ostenditur, quod per suffragia Ecclesi
 
 **Respondeo:** Dicendum, quod aliquorum fuit positio, ut magistri Praepositivi[^p957-10], quod suffragia damnatis prosunt, non tamen omnibus, quia non valde malis, sed mediocriter, ut puta illis qui habuerunt opera bona, per quae merentur ab aliis adiuvari. Sed in modo positionis diversificati sunt.
 
-Nam quidam dicunt, quod prosunt ad dimissionem[^p957-11] poenae quantum ad *interpolationem*; et ideo non totaliter aufertur, sed solum ad modicum temporis. — Sed ista positio non videtur conveniens. Cum enim deordinatio culpae non recipiat intermissionem, quomodo reordinatio poenae recipiet?
+Nam quidam dicunt, quod prosunt ad dimissionem[^p957-11] poenae quantum ad *interpolationem*; et ideo non totaliter aufertur, sed solum ad modicum
 
 <!-- page 958 -->
+
+temporis. — Sed ista positio non videtur conveniens. Cum enim deordinatio culpae non recipiat intermissionem, quomodo reordinatio poenae recipiet?
 
 Ideo dicunt alii, quod fit remissio *simpliciter*, non ad tempus; sed tamen nunquam tota poena aufertur, quia fit ablatio secundum proportionem *geometricam*, non secundum proportionem *arithmeticam*[^p958-1], id est, quando fit, remittitur primo aliquota pars poenae, in secunda vice adimitur tantum, non secundum *quantitatem*, sed secundum *proportionem*, ut si primo aufertur centesima pars, similiter et secundo et tertio centesima pars eius quod remanet; et ideo semper remanet. — Sed certe istud non solvit, quia suffragia sequentia non minus valent quam praecedentia: ergo tantundem de poena faciunt remitti secundum quantitatem poenae remissae.
 
@@ -109,9 +114,11 @@ As regards the first, one proceeds thus, and it is shown that through the suffra
 
 1. First, through Augustine in the *Enchiridion*[^p956-4], who says that "those to whom they are of profit, are profited either to this end, that full remission be made, or that their damnation be more tolerable": therefore, if damnation is in the damned, it seems that it can be mitigated.
 
-2. Likewise, Augustine[^p956-5] says that the punishment of Arius is not fixed, because it is increased in proportion as those who sin by his error are multiplied; but God is more inclined to have mercy than to condemn: therefore, if in the state in which they are their punishment can be increased, it can also be diminished.
+2. Likewise, Augustine[^p956-5] says that the punishment of Arius is not fixed, because it is increased in proportion as those who sin by his error are multiplied;
 
 <!-- page 957 -->
+
+but God is more inclined to have mercy than to condemn: therefore, if in the state in which they are their punishment can be increased, it can also be diminished.
 
 3. Likewise, it is impossible that the prayers of many should not be heard; but the Church prays for all the baptized[^p957-1] and the faithful who die, concerning whom it is not established that they go to hell; yet many such are damned: therefore, if the Church does not pray in vain, the point is plain, etc.
 
@@ -141,9 +148,11 @@ As regards the first, one proceeds thus, and it is shown that through the suffra
 
 **I respond:** It must be said that it was the position of some, such as master Praepositivus[^p957-10], that suffrages profit the damned, yet not all of them, because not the very wicked, but the moderately wicked — such, for instance, as had good works, by which they merit to be helped by others. But they differed in the manner of the position.
 
-For some say that they profit toward a remission[^p957-11] of punishment as regards *interpolation*; and therefore it is not taken away wholly, but only for a short space of time. — But this position does not seem fitting. For since the disorder of guilt does not admit of intermission, how shall the reordering of punishment admit of it?
+For some say that they profit toward a remission[^p957-11] of punishment as regards *interpolation*; and therefore it is not taken away wholly, but only for a short space of time.
 
 <!-- page 958 -->
+
+— But this position does not seem fitting. For since the disorder of guilt does not admit of intermission, how shall the reordering of punishment admit of it?
 
 Therefore others say that remission is made *simply*, not for a time; yet nevertheless the whole punishment is never taken away, because the removal is made according to *geometrical* proportion, not according to *arithmetical* proportion[^p958-1] — that is, when it happens, an aliquot part of the punishment is first remitted; on the second occasion just as much is taken away, not according to *quantity*, but according to *proportion*, so that if at first a hundredth part is taken away, likewise on the second and third occasion a hundredth part of what remains; and therefore something always remains. — But surely this does not solve the difficulty, because subsequent suffrages are not worth less than preceding ones: therefore they cause just as much of the punishment to be remitted according to the quantity of the punishment remitted.
 

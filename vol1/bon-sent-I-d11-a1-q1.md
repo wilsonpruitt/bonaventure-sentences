@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Spiritus sanctus a Patre et a Filio procedat"
 title_en: "Whether the Holy Spirit proceeds from the Father and the Son"
-printed_pages: [209, 210, 211, 212, 213]
-pdf_pages: [311, 312, 313, 314, 315]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 209–213"
+printed_pages: [209, 210, 211, 212, 213, 214]
+pdf_pages: [311, 312, 313, 314, 315, 316]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 209–214"
 has_scholion: true
 has_apparatus: true
 line_start: 40549
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 209 -->
 
 ### Articulus unicus.
@@ -39,7 +40,11 @@ Quod autem solum a Patre procedat, probant Graeci ratione et auctoritate.
 
 3. Item, Spiritus sanctus, ut omnes dicunt, procedit per modum nexus, sed nexus tenet rationem medii; sed si procederet a Patre et Filio, teneret rationem tertii et extremi, non medii: ergo non procedit a Patre et Filio, sed potius a Patre in Filium.
 
-4. Item, Spiritus sanctus procedit a Patre aut sufficienter, aut non. Si non sufficienter et plene, ergo Pater imperfectus est in spirando; si sufficienter, ergo superfluum est fieri per duo quod potest fieri per unum sufficienter[^1]: ergo si a Filio procedit, cum procedat plene a Patre, in illa summa Trinitate est superfluitas, quod absurdum est.
+4. Item, Spiritus sanctus procedit a Patre aut sufficienter, aut non. Si non sufficienter et plene, ergo Pater imperfectus est in spirando; si sufficienter, ergo superfluum est fieri
+
+<!-- page 210 -->
+
+per duo quod potest fieri per unum sufficienter[^1]: ergo si a Filio procedit, cum procedat plene a Patre, in illa summa Trinitate est superfluitas, quod absurdum est.
 
 5. Item, hoc ipsum nituntur Graeci ostendere per *auctoritatem*; sed non possunt per sacrae Scripturae introductionem[^2], ideo arguunt per privationem in Evangeliis, et maxime in Evangelio Ioannis et Epistolis, ubi integre traditur nostra fides, sed in nullo dicitur, quod Spiritus sanctus procedat nisi a Patre tantum; Ioannis decimo quinto[^3]: *Spiritum veritatis, qui a Patre procedit*: ergo aut Evangelia insufficienter fidem docent, aut Spiritus sanctus tantum procedit a Patre.
 
@@ -87,9 +92,11 @@ Ad intelligentiam autem controversiae Latinorum et Graecorum et originem[^18] ei
 
 Similiter, Scriptura dicit, Spiritum sanctum per spirationem procedere. Et cum duplex sit spiratio, scilicet flatus exterioris et amoris interioris, Graeci comparaverunt Spiritum spirationi flatus exterioris; sed Latini spirationi amoris interioris: et ideo Latini melius, quia spiritualiori et similiori similitudini aptaverunt.
 
-Similiter, cum Scriptura dicat[^24], Spiritum sanctum procedere ut nexum et communionem, et duplex possit esse nexus, vel sicut medium iungens unum[^25] alteri, vel sicut extremum, in quo coniunguntur; Graeci comparaverunt primo modo, Latini secundo, et ideo spiritualiori modo[^26] et similiori, quia ille nexus magis habet similitudinem personae.
+Similiter, cum Scriptura dicat[^24], Spiritum sanctum procedere ut nexum et communionem, et duplex possit esse nexus, vel sicut medium iungens unum[^25] alteri, vel sicut extremum, in quo coniunguntur; Graeci comparaverunt primo
 
 <!-- page 212 -->
+
+modo, Latini secundo, et ideo spiritualiori modo[^26] et similiori, quia ille nexus magis habet similitudinem personae.
 
 Quia ergo differentiam habuerunt in ratione, et Latini spiritualius et convenientius comparaverunt; ideo in ratione sua sunt elevati, et per hoc ad intelligentiam Scripturae dispositi, et ideo manifesta revelatione edocti sunt de Spiritus sancti processione. Graeci vero, quia similitudines differentes et minus proprias aptabant, ideo sunt sua ratione depressi; et non valentes intelligere, Spiritum a Verbo procedere, nec in alium ab aeterno procedere, arctaverunt Scripturam ad intelligendum de processione temporali, et ideo sibi viam revelationis clauserunt. Haec est ergo ratio diversitatis in huius articuli cognitione.
 
@@ -113,9 +120,11 @@ Et sic patet, quod frivolae sunt eorum accusationes. Ad rationes autem, intellec
 
 **Ad argumenta pro parte Graecorum:**
 
-*Ad 1.* Ad illud ergo quod obiicitur, quod processio est ab uno in alium; dicendum, quod verum est de processione *locali*, sed non est verum de processione *causali*, sicut infra melius patebit[^39]; cum procedere in alium sit dupliciter, aut quia in alium tendit sicut[^40] obiectum; et sic Spiritus sanctus est amor, quo Filius amat Patrem, sicut e converso; si autem sic dicatur procedere in aliquem, ut ab eo recipiatur, omnino stultus est intellectus. Est enim dicere, quod amor, qui est Spiritus sanctus, oriatur a Patre et subsistat in Filio, sicut rivus oritur a fonte et requiescit in lacu profundo[^41].
+*Ad 1.* Ad illud ergo quod obiicitur, quod processio est ab uno in alium; dicendum, quod verum est de processione *locali*, sed non est verum de processione *causali*, sicut infra melius patebit[^39]; cum procedere in alium sit dupliciter, aut quia in alium tendit sicut[^40] obiectum; et sic Spiritus sanctus est amor, quo Filius amat Patrem, sicut e converso; si autem sic dicatur procedere in aliquem, ut ab eo recipiatur, omnino stultus est intellectus. Est enim dicere, quod amor, qui est
 
 <!-- page 213 -->
+
+Spiritus sanctus, oriatur a Patre et subsistat in Filio, sicut rivus oritur a fonte et requiescit in lacu profundo[^41].
 
 *Ad 2.* Ad illud quod obiicitur de spiratione, quod praecedit verbum; dicendum, quod verum est de exteriori verbo, et non de interiori: et exterius[^42] non est simile.
 
@@ -132,6 +141,8 @@ Et sic patet, quod frivolae sunt eorum accusationes. Ad rationes autem, intellec
 *Ad 9.* Ad illud quod obiicitur de Damasceno, dicendum, quod non est in ista parte ei assentiendum, sicut enim intellexi, ipse fuit in tempore, quando orta est contentio. Unde non est in hoc sustinendus, quia simpliciter fuit Graecus, tamen ipse caute loquitur. Unde non dicit, quod Spiritus non sit a Filio, sed dicit, *non dicimus a Filio*, quia Graeci non confitebantur, nec tamen negabant; sed modo eorum maledicta progenies addidit ad paternam dementiam et dicit, quod non procedit a Filio nisi temporaliter. Et ideo tanquam haereticos et schismaticos eos damnat Romana Ecclesia.
 
 ### Scholion
+
+<!-- page 214 -->
 
 **I.** Haec conclusio, quam schismatici Graeci reiiciunt, habetur in Symbolo Concilii XI. Toletani (a. 675) et definita est ut articulus fidei decretis plurium Conciliorum, scil. Barensis (1098), Lugdunensis II. et Florentini in decreto unionis. Ceterum etiam formula apud Graecos usitata, scil. Patrem per Filium spirare Spiritum sanctum, a Concilio Florentino (Decret. unionis) approbata et in hoc sensu explicata est: «ut per hoc significetur, Filium quoque esse secundum Graecos quidem causam, secundum Latinos vero principium substantiae Spiritus sancti, sicut et Patrem. Et quoniam omnia, quae Patris sunt, ipse Pater unigenito Filio suo gignendo dedit, praeter esse Patrem, hoc ipsum, quod Spiritus sanctus procedit ex Filio, ipse Filius a Patre aeternaliter habet, a quo aeternaliter etiam genitus est».
 

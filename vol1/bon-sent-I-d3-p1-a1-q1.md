@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Deus sit cognoscibilis a creatura"
 title_en: "Whether God is knowable by a creature"
-printed_pages: [67, 68, 69, 70]
-pdf_pages: [169, 170, 171, 172]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 67–70"
+printed_pages: [67, 68, 69, 70, 71]
+pdf_pages: [169, 170, 171, 172, 173]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 67–71"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 19050-19635), fresh literal English translation, full apparatus from raw OCR (32 entries from p.67-70 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch) — 2026-05-12 [?]-flag polish pass: 5 resolved via 600dpi PDF, 0 accepted-illegible"
@@ -100,7 +100,11 @@ Fundamentalis huius doctrinae ratio, quae communiter ab antiquis scholasticis pr
 
 Ratio secunda est, quod Deus non tantum lumen intellectus ad exemplar divinum creat et conservat, sed etiam ad actus eiusdem concurrit, dum immediate eum movet et dirigit. Etiam hac ratione actus intellectuales a Deo dependere et in eum debere aliquo modo refundi, est sententia communis antiquorum scholasticorum; cfr. S. Thom., S. I. q. 105. a. 3; I. II. q. 10. a. 4. — Scot., pluribus in locis, collectis ab Hieron. de Montefortino in Sum. Scoti, Romae, 1728, p. I. q. 105. a. 3-5. — Iste concursus divinus non immerito quaedam illuminatio Dei immediata vocari potest, uti bene docent Em. Card. Zigliara in opere: *Della Luce intellettuale* IV. c. 12. et P. Kleutgen in libro: *Philosophie der Vorzeit* t. I. 1. Abth. n. 60; cfr. etiam S. Thom. in Ioan. c. 1. lect. 3. n. 2; S. III. q. 9. a. 4. ad 2; S. I. q. 79. a. 4; Quaest. unica de anima a. 5. ad 9; Opusc. 73 supra Boeth. q. 1. a. 4. et alibi.
 
-Hanc cooperationem divinam sive illuminationem multum urgent et S. August. et S. Bonav. Mens Doctoris Seraphici de hac re, sexcenties breviter expressa, fuse declaratur anecdota quadam quaestione disputata, a P. Fidele a Fanna reperta et quoad partem principalem in lucem edita (Ratio novae collectionis etc. Taurini, 1874, p. 222). Hanc quaestionem integram, additis aliis documentis ineditis tum ipsius Bonav., tum trium eiusdem discipulorum, nempe Matthaei ab Aquasparta, Ioan. Pecchami et cuiusdam Eustachii, Deo favente, libro speciali proxime in lucem dabimus, quo tum sententia S. Doctoris penitus declarabitur, tum demonstrabitur, B. Albertum M. aliosque antiquos omnino cum ipso Seraphico consentire, nec S. Thom. in re principali contrarium docere.
+Hanc cooperationem divinam sive illuminationem multum urgent et S. August. et S. Bonav. Mens Doctoris Seraphici de
+
+<!-- page 71 -->
+
+hac re, sexcenties breviter expressa, fuse declaratur anecdota quadam quaestione disputata, a P. Fidele a Fanna reperta et quoad partem principalem in lucem edita (Ratio novae collectionis etc. Taurini, 1874, p. 222). Hanc quaestionem integram, additis aliis documentis ineditis tum ipsius Bonav., tum trium eiusdem discipulorum, nempe Matthaei ab Aquasparta, Ioan. Pecchami et cuiusdam Eustachii, Deo favente, libro speciali proxime in lucem dabimus, quo tum sententia S. Doctoris penitus declarabitur, tum demonstrabitur, B. Albertum M. aliosque antiquos omnino cum ipso Seraphico consentire, nec S. Thom. in re principali contrarium docere.
 
 **II.** His praesuppositis, verba: « Deus est praesens omni intellectui per veritatem », nullam faciunt difficultatem, praesertim cum ab ipso S. Doctore interpretatio Ontologistarum explicite reprobetur (II. Sent. d. 10. a. 1. q. 1. ad 1, et ibid. d. 3. p. II. a. 2. q. 2. ad 3. 4.). Egregie sinceram suam sententiam explicat infra d. 17. p. I. q. 4 in corp., ubi cum S. August. distinguit cognitionem per speciem a rebus materialibus abstractam ab illa cognitione, quae fit per veritatem, id est « per similitudinem infusam vel innatam »; et addit: « Utraque autem, quae sic cognoscuntur, dicuntur ab Augustino cognosci in veritate ». De similitudine vel habitu innato cfr. II. Sent. d. 39. a. 1. q. 2. — Recte S. Doctor (ad 5.) negat, Deum cognosci per similitudinem ab ipso abstractam, quia de Deo non habemus conceptum nisi analogum et aliunde formatum. Etiam S. Thom. (I. Sent. d. 3. q. 1. a. 1. ad 3.) docet: « Non dicimur cognoscere ea (Deum et Angelos) per abstractionem, sed per impressionem in intelligentias nostras ». Consentiunt B. Albert. (hic a. 2. ad 2.) et Petr. a Tar. (hic a. 1. ad 4.).
 

@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum in divinis persona praedicetur de natura, et natura de persona"
 title_en: "Whether in divine matters person is predicated of nature, and nature of person"
-printed_pages: [588, 590, 591]
-pdf_pages: [178, 180, 181]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 588, 590–591"
+printed_pages: [589, 590, 591]
+pdf_pages: [179, 180, 181]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 589–591"
 has_scholion: true
 has_apparatus: true
 line_start: 17309
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 588 -->
+<!-- page 589 -->
 
 ### Quaestio II.
 #### *Utrum in divinis persona praedicetur de natura, et natura de persona.*
@@ -102,7 +102,7 @@ Quod ergo obiicitur, quod natura est forma; respondendum est dupliciter[^20]: qu
 
 ## English
 
-<!-- page 588 -->
+<!-- page 589 -->
 
 ### Question II.
 #### *Whether in divine matters person is predicated of nature, and nature of person.*

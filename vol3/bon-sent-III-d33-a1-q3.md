@@ -24,15 +24,16 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 715 -->
 
 ### Quaestio III. *Utrum virtutes cardinales sint in parte animae rationali, an in ea parte, quae solum obtemperat rationi.*
 
 Tertio quaeritur de virtutibus cardinalibus quantum ad subiectum, et est quaestio, utrum sint in parte animae rationali[^1], an in ea parte, quae solum obtemperat rationi. Et quod sint in parte animae rationali, videtur:
 
-1. *Primo* per auctoritatem Augustini in *Soliloquiis*[^6]: « Virtus est ratio recta perducens in finem »; sed constat, quod hic est praedicatio causalis sive materialis: ergo videtur, quod subiectum virtutis sit ipsa ratio sive potentia rationalis.
-
 <!-- page 716 -->
+
+1. *Primo* per auctoritatem Augustini in *Soliloquiis*[^6]: « Virtus est ratio recta perducens in finem »; sed constat, quod hic est praedicatio causalis sive materialis: ergo videtur, quod subiectum virtutis sit ipsa ratio sive potentia rationalis.
 
 2. *Item*, virtus est principium merendi et operis meritorii et laudabilis: ergo circa illam potentiam habet esse, circa cuius actum consistit laus et meritum; sed talis est potentia rationalis, scilicet liberum arbitrium: ergo videtur idem quod prius[^2].
 
@@ -57,13 +58,15 @@ Tertio quaeritur de virtutibus cardinalibus quantum ad subiectum, et est quaesti
 
 > Secundum theologos virtutes cardinales omnes ponendae sunt in parte animae rationali, quatenus rationale dicitur quod participat rationem.
 
-**Respondeo:** Ad praedictorum intelligentiam est notandum, quod cum rationale dicatur dupliciter, secundum quod vult Philosophus[^11], videlicet quod rationem participat, et quod rationi obedit. Si large accipiatur pars rationalis, sic non est dubium, quin omnes virtutes in parte rationali sint, sive theologicae sive cardinales, sive intellectuales, sive consuetudinales. — Si vero rationale dicatur proprie, secundum quod participat rationem, sic voluerunt aliqui dicere, quod quaedam virtutes cardinales sunt in parte rationali, utpote prudentia et iustitia; quaedam vero non, sed in potentia inferiori, quae est rationalis largo modo dicta, quia obtemperat rationi, ut fortitudo et temperantia, quae sunt in irascibili et concupiscibili.
+**Respondeo:** Ad praedictorum intelligentiam est notandum, quod cum rationale dicatur dupliciter, secundum quod vult Philosophus[^11], videlicet quod rationem participat, et quod rationi obedit. Si
+
+<!-- page 717 -->
+
+large accipiatur pars rationalis, sic non est dubium, quin omnes virtutes in parte rationali sint, sive theologicae sive cardinales, sive intellectuales, sive consuetudinales. — Si vero rationale dicatur proprie, secundum quod participat rationem, sic voluerunt aliqui dicere, quod quaedam virtutes cardinales sunt in parte rationali, utpote prudentia et iustitia; quaedam vero non, sed in potentia inferiori, quae est rationalis largo modo dicta, quia obtemperat rationi, ut fortitudo et temperantia, quae sunt in irascibili et concupiscibili.
 
 Licet autem hic modus dicendi aliquo modo probabilis videatur secundum morales philosophos; tamen secundum theologum non videtur rationabiliter dici, quasdam virtutes cardinales reponi in parte superiori et quasdam in inferiori; cum omnes virtutes cardinales aequales sint quantum ad meriti dignitatem[^12]; omnes etiam sunt principium merendi. Et propterea, cum meritum consistat radicaliter circa liberum arbitrium, in solis illis potentiis habent esse virtutes, sive cardinales sive theologicae, in quibus reperitur libertas arbitrii. — Propter quod, cum libertas arbitrii non sit nisi in parte animae rationali, secundum quod rationale dicitur quod participat rationem[^13][^23]; necesse est, ceteras virtutes cardinales in parte illa reponi. Et hoc necessario exigit earum dignitas; cum ipsae habeant ortum a gratia, et sint perfectiones animae multo nobiliores quam ipsa scientia, quae ponitur tanquam in subiecto in parte animae rationali et intellectiva[^14][^24]. — Et propterea concedendae sunt rationes, quae sunt ad partem istam.
 
 Ad evidentiam vero obiectorum, quae in contrarium opponuntur, notandus est alius modus distinguendi rationale secundum theologum. Uno enim modo distinguitur rationale contra partem sensitivam; alio modo distinguitur contra potentiam affectivam. Secundum quod distinguitur contra potentiam sensitivam, sic sunt in parte ista rationali omnes virtutes. Secundum vero quod distinguitur contra potentiam affectivam, sic non sunt in ea omnes virtutes, sed illae solum, quae dirigunt in discernendo, sicut fides et prudentia; aliae vero reponuntur in potentia affectiva, quae quidem pars est liberi arbitrii et dicitur voluntas, secundum quod est coniuncta rationi; dicitur etiam concupiscibilis et irascibilis, secundum quod diversimode habet affici et moveri. Nihil enim aliud est voluntas quam affectus sive appetitus ratiocinatus[^15][^25]. Omnis autem affectus sive appetitus vel est vis irascibilis, vel concupiscibilis, quae duae vires, secundum quod sunt liberi arbitrii partes, rationales sunt; et in ipsis possunt esse virtutes theologicae et cardinales: theologicae, in quantum immediate elevantur in Deum, ipsum diligendo et ipsi innitendo; cardinales vero, in quantum versantur circa bonum creatum. Et per hoc pro magna parte patet responsio ad obiecta.
-
-<!-- page 717 -->
 
 **Ad argumenta pro parte negativa** [Ad opposita]:
 
@@ -85,9 +88,12 @@ Ad evidentiam vero obiectorum, quae in contrarium opponuntur, notandus est alius
 
 **II.** Praeter laudatos: Scot., hic q. unica n. 4. seqq. — B. Albert., hic a. 2. ad 6. 7. — Henr. Gand., Quodl. 4. q. 22. — Durand., hic q. 1.
 
-**III.** In numero quaternario virtutum cardinalium omnes conveniunt; sed in assignandis rationibus pro aptitudine et sufficientia huius numeri magistri diversas ineunt vias. S. Thom. in Sum. (I. II. q. 61. a. 2.) duplicem viam assignat, scilicet alteram secundum principia formalia, alteram secundum subiecta; et secunda convenit cum septima, quam auctor noster iudicat esse magis probabilem (cfr. hic dubia circa lit.).
+**III.** In numero quaternario virtutum cardinalium omnes conveniunt; sed in assignandis rationibus pro aptitudine et sufficientia huius numeri magistri
 
 <!-- page 719 -->
+
+diversas ineunt vias. S. Thom. in Sum. (I. II. q. 61. a. 2.) duplicem viam assignat, scilicet alteram secundum principia formalia, alteram secundum subiecta; et secunda convenit cum septima, quam auctor noster iudicat esse magis probabilem (cfr. hic dubia circa lit.).
+
 
 ---
 

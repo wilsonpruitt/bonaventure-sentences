@@ -7,9 +7,9 @@ pars: 1
 type: divisio
 title_la: "Divisio textus"
 title_en: "Division of the text"
-printed_pages: [349, 350]
-pdf_pages: [369, 370]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 349–350"
+printed_pages: [349]
+pdf_pages: [369]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 349"
 has_scholion: false
 has_apparatus: false
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw lines 39847–39920) with PDF column-band priority in the two-column cascade-fragmented DIVISIO/TRACTATIO/footer regions, fresh literal English translation, 2-footnote apparatus from raw OCR / p.349 footer (notes 1–2), no scholion (2026-06-22)"
@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 349 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XV.
@@ -54,8 +55,6 @@ Quinto quaeritur, utrum per talia opera aliquid mereatur.
 
 Sexto et ultimo quaeritur, quid sit illud quod meretur.
 
-<!-- page 350 -->
-
 ### ARTICULUS UNICUS.
 
 #### *De satisfactione in genere.*
@@ -67,6 +66,7 @@ Sexto et ultimo quaeritur, quid sit illud quod meretur.
 ---
 
 ## English
+
 <!-- page 349 -->
 
 ### COMMENTARY ON DISTINCTION XV.
@@ -98,8 +98,6 @@ Fourth, whether works of satisfaction done outside charity are vivified upon the
 Fifth, it is asked, whether through such works one merits anything.
 
 Sixth and last it is asked, what that is which is merited.
-
-<!-- page 350 -->
 
 ### SINGLE ARTICLE.
 

@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Ad quid sit utilis missio visibilis Spiritus sancti"
 title_en: "To what end the visible mission of the Holy Spirit is useful"
-printed_pages: [281, 282]
-pdf_pages: [383, 384]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 281–282"
+printed_pages: [280, 281, 282]
+pdf_pages: [382, 383, 384]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 280–282"
 has_scholion: true
 has_apparatus: true
 line_start: 51067
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 281 -->
+<!-- page 280 -->
 
 ### Quaestio II. *Ad quid sit utilis missio visibilis Spiritus sancti.*
 
@@ -39,7 +39,7 @@ Secundo quaeritur, ad quid sit utilis missio visibilis, et constat quod ad effic
 
 3. Item, probatur etiam, quod impediat, sic: affectus, circa bona visibilia occupatus, minus surgit ad bona invisibilia, ergo similiter intellectus: ergo si debet ad perceptionem invisibilium elevari, non debet ei fieri ostensio visibilium; quod si fiat, videtur potius impediri quam iuvari.
 
-<!-- page 282 -->
+<!-- page 281 -->
 
 4. Item, si missio est ad innotescendum, cum triplex sit in nobis vis cognitiva, scilicet sensus exterior[^5], imaginatio et intellectus, et secundum hanc triplicem vim triplex assignetur visio prophetalis, pari ratione videtur, quod triplex missio deberet distingui.
 
@@ -73,7 +73,11 @@ Quod dicitur, quod nemo scit, utrum odio, an amore dignus sit: verum est[^18], n
 
 *Ad 2.* Ad illud quod obiicitur, quod necessaria est aliqua revelatio; dicendum, quod verum est, nec tamen superfluit apparitio, quia excitat intellectum ad inquisitionem et sic excitando praeparat ad revelationem et post revelationem excitat[^19] ad dilectionem. Revelatio enim, etsi sit interior cognitio, tamen adhuc est viatoris, et ideo non evacuat cognitionem apparitionis.
 
-*Ad 3.* Ad illud quod obiicitur, quod visibilia impediunt affectum; dicendum, quod visibilia possunt dupliciter considerari: vel ut res absolutae, vel ut signa et nutus ducentia in aliud[^20]. Primo modo si amentur et considerentur, retardant intellectum et affectum; secundo modo iuvant; et sic est in apparitione visibili, quia ibi consideratur creatura ut signum faciens aliud in intellectum venire[^21].
+*Ad 3.* Ad illud quod obiicitur, quod visibilia impediunt affectum; dicendum, quod visibilia possunt
+
+<!-- page 282 -->
+
+dupliciter considerari: vel ut res absolutae, vel ut signa et nutus ducentia in aliud[^20]. Primo modo si amentur et considerentur, retardant intellectum et affectum; secundo modo iuvant; et sic est in apparitione visibili, quia ibi consideratur creatura ut signum faciens aliud in intellectum venire[^21].
 
 *Ad 4.* Ad illud quod obiicitur: quare non est triplex genus missionis secundum triplex genus cognitionis? dicendum, quod etsi cognitio sit de ratione missionis, non tamen quaecumque vel cuiuslibet, sed inhabitantis. Et quia duplex est modus inhabitandi, ut praehabitum est[^22], ideo tantum est duplex modus mittendi, licet plures sint modi cognoscendi. — Vel aliter dicendum, quod Deus in via non cognoscitur nisi aut in effectu, aut in signo. Si in effectu, cum effectus ille sit gratia gratum faciens, quae in sola cadit mente, sic est missio invisibilis; si in signo, cum signum sit quod offert se sensui, sic est visibilis. Quia vero imaginaria est earum rerum, quarum imagines in interiori sensu exprimuntur, Deus autem non est talis, ideo de eo non est ponere huiusmodi cognitionem.
 

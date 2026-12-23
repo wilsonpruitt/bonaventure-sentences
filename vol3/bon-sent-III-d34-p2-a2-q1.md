@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 761 -->
 
 ### Articulus II. *De timore gratuito.*
@@ -73,9 +74,11 @@ Circa primum sic proceditur, et est quaestio de timore gratuito quantum ad divis
 
 Et propterea est *alius modus dicendi* [*opinio 2*], quod timor initialis et timor filialis sunt diversae species timoris, et diversus est utrobique modus timendi, et ad diversa intuetur homo secundum illos duos timores. Et huiusmodi signum est, quia unus evacuatur, et alter manet in patria, secundum quod Magister dicit in littera[^11]; quod quidem non esset, si essent idem in essentia. — Verumtamen adhuc istud videtur valde difficile bene intelligere [*non probatur*], quomodo secundum profectum[^12] hominis in statu gratiae habent esse in eo diversi habitus timoris formaliter differentes. — Et ideo neuter istorum modorum videtur plane ipsi intellectui satisfacere.
 
-Possumus igitur *viam mediam* eligere [*opinio 3 et via media*], ut dicamus, quod timor filialis et initialis non adeo differunt, sicut duae[^13] species formaliter differentes, cum unus quodam modo sit materialis respectu alterius et quodam modo claudatur in altero. Timor enim initialis timet poenam et offensam; timor vero filialis offensam quidem timet et attendit summi Patris reverentiam. Et sic unus quodam modo se habet ex additione ad alterum[^14]. Et ideo non differunt [*conclusio 1*] sicut duae species e diverso unum genus dividentes. Nec tamen est ibi differentia solum quantum ad statum, pro eo quod timor initialis principaliter aspicit offensam; timor vero filialis, etsi unum oculum habeat ad offensam, principaliorem tamen habet oculum ad Dei reverentiam. Et quia diversa habent principalia motiva; hinc est, quod sunt diversi modi timendi. Quia vero unum[^15] clauditur in altero et alteri substernitur; hinc est, quod proprie loquendo, non sunt alterius et alterius speciei. Possunt tamen dici diversi timores [*conclusio 2*], tum ratione status, tum ratione modorum timendi, tum etiam ratione principalium motivorum; sicut rationes ad primam partem inductae ostendunt, et ideo concedi possunt.
+Possumus igitur *viam mediam* eligere [*opinio 3 et via media*], ut dicamus, quod timor filialis et initialis non adeo differunt, sicut duae[^13] species formaliter differentes, cum unus quodam modo sit materialis respectu alterius et quodam modo claudatur in altero. Timor enim initialis timet poenam et offensam; timor vero filialis offensam quidem timet et attendit summi Patris reverentiam. Et sic unus quodam modo se habet ex additione ad alterum[^14]. Et ideo non differunt [*conclusio 1*] sicut duae species e diverso unum genus dividentes. Nec tamen est ibi differentia solum quantum ad statum, pro eo quod timor initialis principaliter aspicit offensam; timor vero filialis, etsi unum oculum habeat ad offensam, principaliorem tamen habet oculum ad Dei reverentiam. Et quia diversa habent principalia motiva; hinc est, quod sunt diversi modi timendi. Quia vero unum[^15] clauditur in altero et alteri substernitur; hinc est, quod proprie loquendo, non sunt alterius et alterius speciei. Possunt tamen dici diversi timores [*conclusio 2*], tum ratione status, tum ratione
 
 <!-- page 763 -->
+
+modorum timendi, tum etiam ratione principalium motivorum; sicut rationes ad primam partem inductae ostendunt, et ideo concedi possunt.
 
 **Ad argumenta:**
 
@@ -102,6 +105,7 @@ Possumus igitur *viam mediam* eligere [*opinio 3 et via media*], ut dicamus, quo
 ---
 
 ## English
+
 <!-- page 761 -->
 
 ### Article II. *On gratuitous fear.*

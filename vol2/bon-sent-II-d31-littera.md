@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 737 -->
 
 ### DISTINCTIO XXXI.
@@ -48,9 +49,11 @@ Hoc autem fides catholica respuit et tanquam veritati adversum damnat[^2]; quae 
 
 #### *Causam corruptionis carnis ostendit, ex qua peccatum fit in anima.*
 
-Caro enim propter[^6] peccatum corrupta fuit in Adam, adeo ut, cum ante peccatum vir et mulier sine incentivo libidinis et concupiscentiae fervore possent convenire, essetque thorus immaculatus, iam post peccatum non valeat fieri carnalis copula absque libidinosa concupiscentia, quae semper vitium est, et etiam culpa, nisi excusetur per bona coniugii. In concupiscentia igitur et libidine concipitur caro formanda in corpus prolis. Unde caro ipsa, quae concipitur in vitiosa concupiscentia, polluitur et corrumpitur; ex cuius contactu anima, cum infunditur, maculam trahit, qua polluitur et fit rea, id est vitium concupiscentiae, quod est originale peccatum.
+Caro enim propter[^6] peccatum corrupta fuit in Adam, adeo ut, cum ante peccatum vir et mulier sine incentivo libidinis et concupiscentiae fervore
 
 <!-- page 738 -->
+
+possent convenire, essetque thorus immaculatus, iam post peccatum non valeat fieri carnalis copula absque libidinosa concupiscentia, quae semper vitium est, et etiam culpa, nisi excusetur per bona coniugii. In concupiscentia igitur et libidine concipitur caro formanda in corpus prolis. Unde caro ipsa, quae concipitur in vitiosa concupiscentia, polluitur et corrumpitur; ex cuius contactu anima, cum infunditur, maculam trahit, qua polluitur et fit rea, id est vitium concupiscentiae, quod est originale peccatum.
 
 #### Cap. V.
 
@@ -68,7 +71,11 @@ Hic quaeri solet[^10], utrum causa peccati originalis, quae dicta est esse in ca
 
 #### *Quare dicitur originale peccatum.*
 
-Iam ostensum est[^13], quid sit originale peccatum, et qualiter a parentibus in filios, et per carnem in animam transeat. Ex quibus etiam innotescit, quare dicatur originale peccatum, ideo scilicet, quia ex vitiosa lege originis nostrae, in qua concipimur, scilicet carnis libidinosa concupiscentia, traducitur, ut supra dictum est. Non enim, quia ex carne tracta ab Adam concepti sumus, ideo peccatum traximus, quia et Christi corpus ex eadem carne formatum est, quae ab Adam descendit, sed eius conceptus est celebratus non lege peccati, id est concupiscentia carnis, unde et caro eius peccatrix non fuit, immo operatione Spiritus sancti. Noster vero conceptus non fit sine libidine, et ideo non est sine peccato. Quod evidenter Augustinus ostendit in libro de Fide ad Petrum[^14], sic dicens: « Quia, dum sibi invicem vir mulierque miscentur, sine libidine non est parentum concubitus; ob hoc filiorum ex eorum carne nascentium non potest sine peccato esse conceptus, ubi peccatum in parvulos non transmittit propagatio, sed libido; nec fecunditas humanae naturae facit, homines cum peccato nasci, sed foeditas libidinis, quam homines habent ex illius iustissima condemnatione peccati. Ideo beatus David propter originale peccatum, quo naturaliter obstricti sunt filii irae, dicit: *In iniquitatibus conceptus sum, et in peccatis concepit me mater mea* ». — Ex hoc itaque apparet, ex lege conceptionis traduci originale peccatum, quia nisi conceptio sic fieret in carne, anima ex carnis coniunctione concupiscentiae vitium non traheret.
+Iam ostensum est[^13], quid sit originale peccatum, et qualiter a parentibus in filios, et per carnem in animam transeat. Ex quibus etiam innotescit, quare dicatur originale peccatum, ideo scilicet, quia ex vitiosa lege originis nostrae, in qua concipimur, scilicet carnis libidinosa concupiscentia, traducitur, ut supra dictum est. Non enim, quia ex carne tracta ab Adam concepti sumus, ideo peccatum traximus, quia et Christi corpus ex eadem carne formatum est, quae ab Adam descendit, sed eius conceptus est celebratus non lege peccati, id est concupiscentia carnis, unde et caro eius peccatrix non fuit, immo operatione Spiritus sancti. Noster vero conceptus non fit sine libidine, et ideo non est sine peccato. Quod evidenter Augustinus ostendit in libro de Fide ad Petrum[^14], sic dicens: « Quia, dum sibi invicem vir mulierque miscentur, sine libidine non est parentum concubitus; ob hoc filiorum ex eorum carne
+
+<!-- page 739 -->
+
+nascentium non potest sine peccato esse conceptus, ubi peccatum in parvulos non transmittit propagatio, sed libido; nec fecunditas humanae naturae facit, homines cum peccato nasci, sed foeditas libidinis, quam homines habent ex illius iustissima condemnatione peccati. Ideo beatus David propter originale peccatum, quo naturaliter obstricti sunt filii irae, dicit: *In iniquitatibus conceptus sum, et in peccatis concepit me mater mea* ». — Ex hoc itaque apparet, ex lege conceptionis traduci originale peccatum, quia nisi conceptio sic fieret in carne, anima ex carnis coniunctione concupiscentiae vitium non traheret.
 
 Sed ad hoc opponitur hoc modo. In ipso conceptu, ubi dicitur transmitti peccatum, propagatur caro, nec tamen tunc infunditur anima secundum physicos, sed iam effigiato corpore; quod etiam Moyses in Exodo[^15] aperte significat, ubi ait de percussura mulieris praegnantis: *Si quis,* inquit, *percusserit mulierem praegnantem et abortum fecerit, si adhuc informe fuerit puerperium, mulctabitur pecunia; si autem formatum fuerit, reddat animam pro anima.* Formatum vero intelligitur propria anima animatum, et informe quod nondum habet animam. In ipso ergo conceptu, cum caro propagatur, nondum infunditur anima. Quomodo ergo ibi peccatum transmittitur, cum peccatum non possit esse ubi anima non est? — Ad quod dici potest, quia in illo conceptu dicitur peccatum transmitti, non quia peccatum originale ibi sit, sed quia caro ibi contrahit[^16] id, ex quo peccatum fit in anima, cum infunditur. Et utrumque vocatur conceptus, scilicet et cum caro propagatur formamque corporis humani recipit, et cum anima infunditur, quod aliquando etiam dicitur nativitas — unde, *quod natum est in ea*[^17] — proprie autem nativitas dicitur in lucem editio.
 

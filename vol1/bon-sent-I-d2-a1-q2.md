@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum in Deo ponenda sit personarum pluralitas"
 title_en: "Whether a plurality of persons is to be posited in God"
-printed_pages: [52, 53, 54]
-pdf_pages: [154, 155, 156]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 52–54"
+printed_pages: [53, 54]
+pdf_pages: [155, 156]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 53–54"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 16890-17108), fresh literal English translation, full apparatus from raw OCR (18 entries from p.52-54 footer blocks), [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); 2026-05-10 Bucket 1 PDF verification — p.53-54 footer entries confirmed against 600dpi PDF eyes-on (raw/vision/vol1/p-053.png + p-054.png); 2 corrections (fn14 ferme→fere; fn17 unitas→nulla resolved [?]), 1 [?] flag resolved"

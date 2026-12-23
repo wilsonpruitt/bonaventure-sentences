@@ -7,9 +7,9 @@ pars: 2
 type: divisio
 title_la: "Pars II, divisio textus"
 title_en: "Pars II, division of the text"
-printed_pages: [651]
-pdf_pages: [241]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 651"
+printed_pages: [651, 652]
+pdf_pages: [241, 242]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 651–652"
 has_scholion: false
 has_apparatus: true
 line_start: 23292
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 651 -->
 
 ## Commentarius in Distinctionem XXXVII.
@@ -52,6 +53,8 @@ Prima pars habet tres partes[^2]. In prima ostendit, quod immutabilitas et incir
 
 Ad intelligentiam huius partis duo principaliter quaeruntur.
 
+<!-- page 652 -->
+
 Primo quaeritur de incircumscriptibilitate sive illocalitate Dei.
 
 Secundo, de mutatione spiritus angelici per locum; haec enim duo prosequitur in littera.
@@ -77,6 +80,7 @@ Tertio, utrum pertranseat medium motu subito, vel successivo.
 ---
 
 ## English
+
 <!-- page 651 -->
 
 ## Commentary on Distinction XXXVII.
@@ -100,6 +104,8 @@ The first part has three parts[^2]. In the first he shows that immutability and 
 ### Treatment of the questions.
 
 For the understanding of this part two [matters] are principally asked.
+
+<!-- page 652 -->
 
 First it is asked concerning the incircumscriptibility or illocality of God.
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 407 -->
 
 ### Quaestio II. *Utrum necesse sit conteri de peccatis scienter commissis et postmodum oblitis.*
@@ -34,7 +35,11 @@ Et quod teneatur *conteri*, videtur:
 
 1. Quia, si aliquis peccet et post cadat in furiam ante poenitentiam[^1], non potest postmodum iustificari[^2]; et huius ratio est, quia non potest de peccatis poenitere: ergo si furiosus non excusatur, nec obliviosus.
 
-2. Item, primae ad Corinthios quarto[^4][^7]: *Nihil mihi conscius sum* etc.; Glossa: « Quia potest latere quod nescio »: ergo latentia peccati impedit iustificationem; sed hoc non esset, nisi de illo teneretur poenitere: ergo etc. Si tu dicas, quod in generali tenetur; hoc non solvit, quia in generali non latet, immo quilibet debet reputare, se fuisse peccatorem.
+2. Item, primae ad Corinthios quarto[^4][^7]: *Nihil mihi conscius sum* etc.; Glossa: « Quia potest latere quod nescio »: ergo latentia peccati impedit iustificationem; sed hoc non
+
+<!-- page 408 -->
+
+esset, nisi de illo teneretur poenitere: ergo etc. Si tu dicas, quod in generali tenetur; hoc non solvit, quia in generali non latet, immo quilibet debet reputare, se fuisse peccatorem.
 
 3. Item, quod teneatur in speciali, videtur: quia si non esset oblitus, teneretur poenitere in speciali: ergo esto, quod ex culpa inciderit in oblivionem et ex negligentia, si non reportat commodum de malitia[^3], adhuc tenetur.
 
@@ -47,8 +52,6 @@ Item, quaero, quid sit conteri sive poenitere in generali. Si sub conditione, ut
 2. Item, si facit homo quod in se est, Deus facit quod in se est: sed possibile est, istum facere quod in se est sine recordatione: ergo possibile est facere quod in se est sine poenitentia: ergo possibile est iustificari sine poenitentia: ergo non tenetur poenitere.
 
 3. Item, aliquis est paratus dolere de omnibus et non dolet vel poenitet de his, nisi quia non recordatur: ergo oblivio introducta est impedimentum: si ergo dolet de oblivione, removetur impedimentum: ergo iustificatur.
-
-<!-- page 408 -->
 
 4. Item, esto quod totum oblitus sit in generali et particulari, quia nunquam recordatur, se offendisse; talis non potest poenitere nec in generali nec in speciali, et tamen potest iustificari, quia est viator et potest demereri: ergo non oportet, quod de illis poeniteat.
 
@@ -67,6 +70,7 @@ Ultimum de generalitate patet: quia poenitere in generali non est per conditione
 ---
 
 ## English
+
 <!-- page 407 -->
 
 ### Question II. *Whether it is necessary to be contrite over sins knowingly committed and afterwards forgotten.*
@@ -77,7 +81,11 @@ And that he is bound to be *contrite* seems so:
 
 1. Because, if someone sins and afterwards falls into madness before penitence[^1], he cannot afterwards be justified[^2]; and the reason for this is that he cannot repent of his sins: therefore if the madman is not excused, neither is the forgetful man.
 
-2. Likewise, in the fourth chapter of First Corinthians[^4][^7]: *I am conscious to myself of nothing* etc.; the Gloss: « Because what I do not know can lie hidden »: therefore the latency of a sin impedes justification; but this would not be so unless one were bound to repent of it: therefore etc. If you say that one is bound in a general way, this does not resolve it, because in a general way it does not lie hidden — indeed everyone ought to reckon that he has been a sinner.
+2. Likewise, in the fourth chapter of First Corinthians[^4][^7]: *I am conscious to myself of nothing* etc.; the Gloss: « Because what I do not know can lie hidden »: therefore the latency of a sin impedes justification;
+
+<!-- page 408 -->
+
+but this would not be so unless one were bound to repent of it: therefore etc. If you say that one is bound in a general way, this does not resolve it, because in a general way it does not lie hidden — indeed everyone ought to reckon that he has been a sinner.
 
 3. Likewise, that one is bound in particular seems so: because if he had not forgotten, he would be bound to repent in particular: therefore granted that he should have fallen into forgetfulness through fault and through negligence, if he does not derive an advantage from his malice[^3], he is still bound.
 
@@ -90,8 +98,6 @@ Likewise, I ask what it is to be contrite or to repent in a general way. If unde
 2. Likewise, if a man does what is in him, God does what is in Him: but it is possible for this man to do what is in him without remembering: therefore it is possible to do what is in him without penitence: therefore it is possible to be justified without penitence: therefore he is not bound to repent.
 
 3. Likewise, someone is prepared to grieve over all things, and he does not grieve or repent of these except because he does not remember: therefore the forgetfulness that has come in is an impediment: if therefore he grieves over the forgetfulness, the impediment is removed: therefore he is justified.
-
-<!-- page 408 -->
 
 4. Likewise, granted that he has wholly forgotten both in a general and in a particular way, because he never remembers that he has offended; such a one cannot repent either in a general or in a particular way, and yet he can be justified, because he is a wayfarer and can earn demerit: therefore it is not required that he repent of those things.
 

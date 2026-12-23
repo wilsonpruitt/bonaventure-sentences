@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum ordo sit in caritate respectu diligibilium"
 title_en: "Whether there is an order in charity with respect to the things to be loved"
-printed_pages: [638, 639, 640]
-pdf_pages: [660, 661, 662]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 638–640"
+printed_pages: [638, 639, 640, 641]
+pdf_pages: [660, 661, 662, 663]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 638–641"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (/tmp/colcrop/vol3-p{638,639,640}-{L,R}-*.png), IA djvu OCR base (raw 44342–44570) for clean running prose, fresh literal English translation, full NOTAE AD COMMENTARIUM apparatus from PDF footers (28 entries: p.638 nn.1–12, p.639 nn.1–7, p.640 nn.1–9), scholion §I–III from PDF/OCR; no inline ambiguity flags (2026-06-11)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 638 -->
 
 ### ARTICULUS UNICUS. *De ordine caritatis.*
@@ -93,7 +94,11 @@ De hac (I.) quaestione: S. Thom., hic a. I; S. loc. cit. a. I; Qq. disp. de cari
 
 **II.** In conclusione et solutione obiectorum magistri satis conveniunt.
 
-**III.** Circa sequentem (2.) quaestionem nulla potest esse controversia respectu supernaturalis caritatis, cuius ratio motiva est ipsum divinum et infinitum bonum. Sed respectu naturalis dilectionis Dei, duplex fuit opinio, ut notat S. Thom. (hic n. 4.). Prima igitur opinio, quam sequuntur Ss. Thom. et Bonav. (hic ad I, infra q. 3. ad 3, et II. Sent. d. 3. p. II. a. 3. q. I.) ac Scot. (III. Sent. d. 27. q. unica n. 13.), docet, quod in statu naturae institutae sive ante lapsum «etiam amore amicitiae naturaliter Deus ab homine plus se ipso diligitur. Et quia caritas naturam perficit, ideo etiam secundum caritatem Deum super se ipsum diligit et super omnia alia particularia bona» (S. Thom., loc. cit.). Idem (ibid.) pro hac assertione affert hoc generale principium, quod «etiam naturali amore pars plus tendit ad conservationem sui totius quam sui ipsius. Unde etiam naturaliter animal opponit brachium ad defensionem capitis, ex quo pendet salus totius» (cfr. Sum. loc. cit. a. 3, et Durand., hic q. 2, qui diffuse de his disputat). — Alia vero opinio utitur hic distinctione inter amorem concupiscentiae et amorem benevolentiae sive amicitiae, et tenet, quod amore benevolentiae homo naturaliter plus diligat se quam Deum, quia magis appetit esse et conservari bonum proprium quam divinum; quod autem amore concupiscentiae possit amare plus Deum quam se, quatenus bonum divinum sit magis expetendum et delectabile quam proprium. Durandus insuper recenset et refutat alios, qui dicunt generaliter, «quod naturali dilectione homo debet diligere se ipsum plus quam Deum; sed per caritatem elevatur ad diligendum Deum plus quam se ipsum». — Notatu digna est doctrina in solut. ad I–II.
+**III.** Circa sequentem (2.) quaestionem nulla potest esse controversia respectu supernaturalis caritatis, cuius ratio motiva est ipsum divinum et infinitum bonum. Sed respectu naturalis dilectionis Dei, duplex fuit opinio, ut notat S. Thom. (hic n. 4.). Prima igitur opinio, quam sequuntur Ss. Thom. et Bonav. (hic ad I, infra q. 3. ad 3, et II. Sent. d. 3. p. II. a. 3. q. I.) ac Scot. (III. Sent. d. 27. q. unica n. 13.), docet, quod in statu naturae institutae sive ante lapsum «etiam amore amicitiae naturaliter Deus ab homine plus se ipso diligitur. Et quia caritas naturam perficit, ideo etiam secundum caritatem Deum super se ipsum diligit et super omnia alia particularia bona» (S. Thom., loc. cit.). Idem (ibid.) pro hac assertione affert hoc generale principium, quod «etiam naturali amore pars plus tendit ad conservationem sui totius quam sui ipsius. Unde etiam naturaliter animal opponit brachium ad defensionem capitis, ex quo pendet salus totius» (cfr. Sum. loc. cit. a. 3, et Durand., hic q. 2, qui diffuse de his disputat). — Alia vero opinio utitur hic distinctione inter amorem concupiscentiae et amorem benevolentiae sive amicitiae, et tenet, quod amore benevolentiae homo naturaliter plus diligat se quam Deum, quia
+
+<!-- page 641 -->
+
+magis appetit esse et conservari bonum proprium quam divinum; quod autem amore concupiscentiae possit amare plus Deum quam se, quatenus bonum divinum sit magis expetendum et delectabile quam proprium. Durandus insuper recenset et refutat alios, qui dicunt generaliter, «quod naturali dilectione homo debet diligere se ipsum plus quam Deum; sed per caritatem elevatur ad diligendum Deum plus quam se ipsum». — Notatu digna est doctrina in solut. ad I–II.
 
 De hac 2. quaestione praeter laudatos: B. Albert. (de hac et seqq. qq.), hic a. 3. — Petr. a Tar., hic a. I. — Richard. a Med., hic q. 2.
 

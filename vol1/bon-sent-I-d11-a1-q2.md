@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum Spiritus sanctus procedat a Patre et Filio tanquam ab uno principio"
 title_en: "Whether the Holy Spirit proceeds from the Father and the Son as from one principle"
-printed_pages: [214, 215, 216]
-pdf_pages: [316, 317, 318]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 214–216"
+printed_pages: [214, 215, 216, 217]
+pdf_pages: [316, 317, 318, 319]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 214–217"
 has_scholion: true
 has_apparatus: true
 line_start: 41341
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 214 -->
 
 ### Quaestio II. *Utrum Spiritus sanctus procedat a Patre et Filio tanquam ab uno principio.*
@@ -38,7 +39,11 @@ Secundo quaeritur, utrum Spiritus sanctus procedat a Patre et Filio, in quantum 
 
 3. Item, quod est a duobus, in quantum duo, aut est insufficienter a quolibet, aut ab altero superflue; sed Spiritus sanctus a nulla persona est insufficienter nec superflue, quia neutrum convenit naturae perfectae: ergo etc.
 
-4. Item, quod est a duobus in quantum duo, est compositum, si consubstantialiter[^2] est ab illis; ergo cum a duobus in quantum duo procedit unus, oportet quod illud unum habeat differentiam; sed Spiritus sanctus non est compositus: ergo etc.
+4. Item, quod est a duobus in quantum duo, est compositum, si consubstantialiter[^2] est ab illis; ergo cum a duobus in quantum duo procedit
+
+<!-- page 215 -->
+
+unus, oportet quod illud unum habeat differentiam; sed Spiritus sanctus non est compositus: ergo etc.
 
 5. Item, nihil unum procedit a duobus consimilibus[^3] in natura in quantum duo, nisi alter sit sicut principium activum, alter sicut principium passivum, sive alter ut pater, alter ut mater; sed hoc non est in divinis: ergo etc.
 
@@ -58,7 +63,11 @@ Secundo quaeritur, utrum Spiritus sanctus procedat a Patre et Filio, in quantum 
 
 **Ad argumenta in oppositum:**
 
-*Ad 1.* Ad illud quod obiicitur, quod *principaliter* procedit a Patre; dicendum, quod *principaliter* potest dici dupliciter: aut respectu secundarii; et sic importat ordinem prioris et posterioris, et sic ponit diversitatem, et hoc modo non accipitur hic; alio modo prout principalitas dicit quandam *auctoritatem*, sicut Pater dicitur operari per Filium. Unde unaquaeque[^13] creatura producitur a Patre per Filium, in quantum sunt unum; et sic intelligendum est in proposito.
+*Ad 1.* Ad illud quod obiicitur, quod *principaliter* procedit a Patre; dicendum, quod *principaliter* potest dici
+
+<!-- page 216 -->
+
+dupliciter: aut respectu secundarii; et sic importat ordinem prioris et posterioris, et sic ponit diversitatem, et hoc modo non accipitur hic; alio modo prout principalitas dicit quandam *auctoritatem*, sicut Pater dicitur operari per Filium. Unde unaquaeque[^13] creatura producitur a Patre per Filium, in quantum sunt unum; et sic intelligendum est in proposito.
 
 *Ad 2.* Ad illud quod obiicitur, quod nexus procedit a pluribus etc.; dicendum, quod ratio nexus *incipit* a distinctione et tendit sive perducit[^14] in unitatem: unde ultima et completiva ratio est unitas. Licet ergo nexus sit duorum et a duobus, si est perfectus nexus, est ab eis in quantum sunt unum, non in quantum sunt plures[^15].
 
@@ -74,7 +83,11 @@ Secundo quaeritur, utrum Spiritus sanctus procedat a Patre et Filio, in quantum 
 
 **I.** Pro intelligentia huius quaestionis notandum, quod Pater et Filius conveniunt in aliqua re notionali scil. *spiratione activa*, in qua Spiritus sanctus non convenit cum eis; unde ipsa ad relationem aliquo modo spectare debet, cum constet, in essentia tres personas omnino convenire. Ad eandem quaestionem accuratius explicandam S. Doctor redit infra d. 29. a. 2. q. 1. 2.
 
-**II.** In solut. ad 4. recurrit S. Doctor ad ea quae supra d. 7. q. 1. de duplici opinione circa potentiam generandi dixit; cfr. ibi Scholion, et infra d. 27. p. I. q. 2, et d. 28. per totam. Sibi constans Seraphicus, qui ibi utramque opinionem probabilem declaravit, etiam hoc loco secundum utramque positionem respondit.
+**II.** In solut. ad 4. recurrit S. Doctor ad ea quae supra d. 7. q. 1. de
+
+<!-- page 217 -->
+
+duplici opinione circa potentiam generandi dixit; cfr. ibi Scholion, et infra d. 27. p. I. q. 2, et d. 28. per totam. Sibi constans Seraphicus, qui ibi utramque opinionem probabilem declaravit, etiam hoc loco secundum utramque positionem respondit.
 
 **III.** Conclusio est, quod Pater et Filius producunt Spiritum sanctum, quatenus sunt unum *in fecunditate voluntatis*. Evidens enim est, quod non possint spirare, quatenus sunt unum *in essentia*, quia in essentia etiam cum Spiritu sancto unum sunt, quoad personam vero sunt duo, non unum; ergo producunt Spiritum sanctum, quatenus sunt unum *in notione*, i.e. in spiratione activa.
 

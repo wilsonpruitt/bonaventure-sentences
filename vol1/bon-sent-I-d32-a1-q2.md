@@ -48,13 +48,15 @@ Secundo quaeritur, in qua habitudine construatur ille ablativus, cum sic dicitur
 
 1. Omne quod diligit formaliter alio a se, habet diligere solum per participationem: ergo si Pater et Filius diligunt formaliter alio a se, ergo diligunt per participationem. Sed hoc est inconveniens: ergo etc.
 
-2. Item, si aliquis diligit aliquo formaliter, illo circumscripto, impossibile est intelligere amorem in eo sive ipsum amare: ergo si Pater et Filius[^3] diligunt se Spiritu sancto, impossibile est intelligere Patrem amare, non intellecto Spiritu sancto; sed hoc est falsum: ergo et primum.
+2. Item, si aliquis diligit aliquo formaliter, illo circumscripto, impossibile est intelligere amorem in eo sive ipsum amare: ergo si Pater et Filius[^3] diligunt se Spiritu
+
+<!-- page 560 -->
+
+sancto, impossibile est intelligere Patrem amare, non intellecto Spiritu sancto; sed hoc est falsum: ergo et primum.
 
 3. Item, nulla hypostasis est forma; sed amor, qui est Spiritus sanctus, est hypostasis: ergo non est forma, ergo nullus illo amore diligit formaliter.
 
 4. Item, nullum relativum potest esse forma sui correlativi — quia ex forma et formato fit unum, relativum autem distinguitur a correlativo — sed amor, qui est Spiritus sanctus, correlative se habet ad Patrem et Filium: ergo etc.
-
-<!-- page 560 -->
 
 5. Item, omnis forma est ante illud cuius est forma; ergo si Pater et Filius diligunt se[^4] Spiritu sancto formaliter, amor ille praecedit diligere Patris et Filii. Sed hoc falsum est, quia dilectio producitur: ergo etc.
 
@@ -68,15 +70,17 @@ Aliorum positio fuit, quod ablativus ille construitur in ratione formae. Dicunt 
 
 Patet igitur, quod prima positio dicit minus sufficienter; secunda dicit nimis abundanter, quia nimis exprimit. Et prima fuit Magistri Simonis Tornacensis; secunda fuit Magistri Gulielmi Antisiodorensis. Et licet neutra sit omnino sufficiens, tamen utraque habet in se aliquid veritatis. Nam prima dicit, quod Spiritus sanctus se habet ad Patrem et Filium per modum producti; et hoc quidem verum est. Secunda dicit, quod amor comparatur ad amantes ut in ratione formae; et hoc quidem verum est.
 
-Et ideo ex his duabus positionibus, quarum una est insufficiens et alia excedens, colligitur media positio sobria et sufficiens; videlicet quod ille ablativus construitur in ratione effectus formalis, si licet[^7] nominare effectum quod est ex principio. Et haec fuit positio Magistri Hugonis de sancto Victore[^8], qui hic clare vidit veritatem. Unde redarguit illos, qui reputant hanc quaestionem insolubilem. Unde dicit, quod, sicut cum dicitur: ego diligo te amore a me procedente, ibi est constructio in ratione effectus formalis; sic in proposito. In hoc tamen est differentia, quia amor a te procedens est in te requiescens ut uniens et inhaerens, quia est accidens; sed in divinis amor a Patre et Filio procedens est in eis requiescens ut uniens, non tamen ut inhaerens, quia non est accidens, sed substantia et hypostasis; et ideo adhuc minus habet rationem formae.
+Et ideo ex his duabus positionibus, quarum una est insufficiens et alia excedens, colligitur media positio sobria et sufficiens; videlicet quod ille ablativus construitur in ratione effectus formalis, si licet[^7] nominare effectum quod est ex principio. Et haec fuit positio Magistri Hugonis de sancto Victore[^8], qui hic clare vidit veritatem. Unde redarguit illos, qui reputant hanc quaestionem insolubilem. Unde dicit, quod, sicut cum dicitur: ego diligo te amore a me procedente, ibi est constructio in ratione effectus formalis; sic in proposito. In hoc tamen est differentia, quia amor a te procedens est in te requiescens ut uniens et inhaerens, quia est accidens;
+
+<!-- page 561 -->
+
+sed in divinis amor a Patre et Filio procedens est in eis requiescens ut uniens, non tamen ut inhaerens, quia non est accidens, sed substantia et hypostasis; et ideo adhuc minus habet rationem formae.
 
 Concedendae ergo sunt rationes ad hoc inductae, quia ablativus habet aliquo modo rationem formae. — Quod tamen ultimo obiicitur, non valet, quia omnis albedo est forma; sed aliquis amor est hypostasis.
 
 **Ad argumenta:**
 
 *Ad 1, 2.* Ad illud ergo quod in contrarium obiicitur: si formaliter alio diligunt, ergo per participationem; dicendum, quod *diligere* alio per essentiam facit participationem, sed alietas personalis non. Unde Hugo: «Animus humanus amor non est, sed ab ipso procedit amor, ideo se ipso non diligit; Pater vero amor est et Spiritus sanctus eius amor est, ideo diligit se ipso; diligit etiam Spiritu sancto»; et ideo patet, quod non per participationem. — Et ideo patet sequens; quia enim Pater se ipso diligit amore essentiali, ideo potest intelligi amare Pater, Spiritu sancto non intellecto; non sic autem est de amore notionali.
-
-<!-- page 561 -->
 
 *Ad 3, 4.* Rationes sequentes procedunt de forma, secundum quod habet perfectum actum formae. Formae enim est inhaerere, et ideo non est hypostasis; ideo etiam non distinguitur. Ibi vero ablativus cadit ab actu formae, qui est inhaerere, et tenet actum formae, qui est unire.
 
@@ -105,13 +109,15 @@ Second, it is asked in what relation that ablative is construed when it is said 
 
 1. Everything that loves formally by something other than itself has love only by participation: therefore if the Father and the Son love formally by something other than themselves, therefore they love by participation. But this is unfitting: therefore etc.
 
-2. Likewise, if anyone loves by something formally, that being taken away, it is impossible to understand love in him or his loving itself: therefore if the Father and the Son[^3] love each other by the Holy Spirit, it is impossible to understand the Father loving without the Holy Spirit being understood; but this is false: therefore so is the first.
+2. Likewise, if anyone loves by something formally, that being taken away, it is impossible to understand love in him or his loving itself:
+
+<!-- page 560 -->
+
+therefore if the Father and the Son[^3] love each other by the Holy Spirit, it is impossible to understand the Father loving without the Holy Spirit being understood; but this is false: therefore so is the first.
 
 3. Likewise, no hypostasis is a form; but the love which is the Holy Spirit is a hypostasis: therefore he is not a form, therefore no one loves formally by that love.
 
 4. Likewise, no relative can be the form of its correlative — because from form and what is formed there comes one thing, but a relative is distinguished from its correlative — but the love which is the Holy Spirit stands relatively to the Father and the Son: therefore etc.
-
-<!-- page 560 -->
 
 5. Likewise, every form is prior to that of which it is the form; therefore if the Father and the Son love each other[^4] formally by the Holy Spirit, that love precedes the loving of the Father and the Son. But this is false, because the love is produced: therefore etc.
 
@@ -125,15 +131,17 @@ The position of others was that that ablative is construed in the relation of fo
 
 It is plain, therefore, that the first position says less than is sufficient; the second says too abundantly, because it expresses too much. And the first was that of Master Simon of Tournai; the second was that of Master William of Auxerre. And although neither is entirely sufficient, yet each has in itself something of truth. For the first says that the Holy Spirit stands to the Father and the Son in the manner of something produced; and this indeed is true. The second says that love is compared to the lovers as in the relation of form; and this indeed is true.
 
-And therefore from these two positions, of which one is insufficient and the other excessive, there is gathered a middle position, sober and sufficient; namely, that that ablative is construed in the relation of a formal effect, if it is permitted[^7] to name as an effect what is from a principle. And this was the position of Master Hugh of St. Victor[^8], who here clearly saw the truth. Whence he reproves those who reckon this question insoluble. Whence he says that, just as when it is said: *I love thee with a love proceeding from me*, there is a construction in the relation of a formal effect, so it is in the proposition. In this, however, there is a difference, because love proceeding from thee is resting in thee as uniting and inhering, since it is an accident; but in divine matters love proceeding from the Father and the Son is resting in them as uniting, yet not as inhering, since it is not an accident, but a substance and a hypostasis; and therefore it has even less of the relation of form.
+And therefore from these two positions, of which one is insufficient and the other excessive, there is gathered a middle position, sober and sufficient; namely, that that ablative is construed in the relation of a formal effect, if it is permitted[^7] to name as an effect what is from a principle. And this was the position of Master Hugh of St. Victor[^8], who here clearly saw the truth. Whence he reproves those who reckon this question insoluble. Whence he says that, just as when it is said: *I love thee with a love proceeding from me*, there is a construction in the relation of a formal effect, so it is in the proposition. In this, however, there is a difference, because love proceeding from thee is resting in thee as uniting and inhering, since it is an accident;
+
+<!-- page 561 -->
+
+but in divine matters love proceeding from the Father and the Son is resting in them as uniting, yet not as inhering, since it is not an accident, but a substance and a hypostasis; and therefore it has even less of the relation of form.
 
 The reasons brought forward to this effect are therefore to be conceded, since the ablative has in some way the relation of form. — But what is objected last does not hold, because every whiteness is a form; but some love is a hypostasis.
 
 **To the arguments:**
 
 *To 1, 2.* To what is objected to the contrary: if they love formally by something other [than themselves], therefore by participation; it must be said that *to love* by something other through essence makes participation, but personal otherness does not. Whence Hugh: «The human soul is not love, but love proceeds from it, therefore it does not love by itself; but the Father is love, and the Holy Spirit is his love, therefore he loves by himself; he loves also by the Holy Spirit»; and therefore it is plain that not by participation. — And from this what follows is plain; for since the Father loves by himself by an essential love, therefore the Father can be understood to love without the Holy Spirit being understood; but it is not so concerning notional love.
-
-<!-- page 561 -->
 
 *To 3, 4.* The following reasons proceed from form, according as it has the perfect act of form. For it belongs to a form to inhere, and therefore it is not a hypostasis; therefore also it is not distinguished. But there the ablative falls away from the act of form which is to inhere, and holds the act of form which is to unite.
 

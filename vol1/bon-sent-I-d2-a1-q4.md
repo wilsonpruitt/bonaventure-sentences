@@ -8,9 +8,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum tres tantum sint divinae personae"
 title_en: "Whether there are only three divine persons"
-printed_pages: [56, 57, 58]
-pdf_pages: [158, 159, 160]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 56–58"
+printed_pages: [56, 57, 58, 59]
+pdf_pages: [158, 159, 160, 161]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 56–59"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — body verified Wave 9b 2026-05-10, apparatus rebuilt 2026-05-11 from raw OCR (lines 17360–17862) covering all three printed-page footer sequences (p.56/57/58), per-page restart convention, 26 entries total (6 + 11 + 9). Body restored: three p.58 paragraphs were missing (in-qua-rationum tail; *in quantitate continua* with Aristotle *de Caelo* citation; *in creatura* with trinitas-vestigii/imaginis) and page-break moved from before *Ratio congruitatis ex parte numeri* to before *in qua in unitate substantiae* per OCR pagination."
@@ -46,9 +46,11 @@ Quarto et ultimo quaeritur, utrum in divinis personis sit ponere trinitatem. Et 
 
 **1.** Ex prima suppositione ostenditur sic: si est ibi summa beatitudo: ergo summa concordia; ergo est summa germanitas, summa caritas. Sed si essent plures quam tres, non esset ibi summa germanitas; si pauciores, non esset ibi summa caritas: ergo sunt tres tantum. Probatio minoris. Si est ibi quarta persona, aut procedit ab una, aut a duabus, aut a tribus. Si ab una vel[^4] duabus tantum, tunc non perfecte et aequaliter convenit cum omnibus; si autem a tribus, tunc duae personae intermediae magis conveniunt ad invicem quam cum extremis, quia producuntur et producunt; et ita non est ibi perfectus nexus. — Item, si essent pauciores quam tres, non esset ibi perfecta caritas, quia perfectus amor et est liberalis et est communis: quia liberalis, ideo tendit in[^5] alterum; quia communis, ideo vult illum diligi ab altero et diligere alterum sicut se et a se: ergo est ibi dilectio et condilectio; hoc autem non potest esse minus quam in tribus.
 
+**2.** Ex secunda suppositione sic: si est ibi summa perfectio: ergo persona producens perfecte producit et quantum ad modum producendi, et quantum ad eum qui producitur. Sed non reperitur nisi duplex modus producendi nobilis; «omne enim agens aut agit per modum naturae, aut per modum voluntatis», sicut vult Philosophus[^6]; ergo his duobus modis et tantum
+
 <!-- page 57 -->
 
-**2.** Ex secunda suppositione sic: si est ibi summa perfectio: ergo persona producens perfecte producit et quantum ad modum producendi, et quantum ad eum qui producitur. Sed non reperitur nisi duplex modus producendi nobilis; «omne enim agens aut agit per modum naturae, aut per modum voluntatis», sicut vult Philosophus[^6]; ergo his duobus modis et tantum his producit; sed persona producta quolibet istorum modorum est perfectissima: ergo si ultra perfectionem omne quod est superfluit, et quod est citra deficit, necesse est, esse tantum duas personas emanantes et non plures nec pauciores, et unam, a qua emanant: ergo tantum tres.
+his producit; sed persona producta quolibet istorum modorum est perfectissima: ergo si ultra perfectionem omne quod est superfluit, et quod est citra deficit, necesse est, esse tantum duas personas emanantes et non plures nec pauciores, et unam, a qua emanant: ergo tantum tres.
 
 **3.** Item, ex tertia sic: si est ibi summa simplicitas, Pater totum dat cuilibet: ergo procedentes sive emanantes non distinguuntur penes ea quae accipiunt[^7], sed penes modum accipiendi vel emanandi; sed duo tantum sunt modi emanandi: ergo non possunt esse nisi duae personae emanantes et tertia producens: ergo etc.
 
@@ -90,7 +92,11 @@ Vel aliter et melius. Modus producendi per artem convenit cum modo producendi pe
 
 ### Scholion
 
-**I.** Quae hic de proprietatibus numerorum dicuntur, occurrunt etiam *Hexaem.* Serm. 4, nec non in illa *Expositione Psalmorum* (Psal. 129), quae inter Opera S. Bonav. impressa, sed auctori suo Michaeli Meldensi, Archiepiscopo Senonensi († 1199), a P. Fidele a Fanna (*Ratio novae collectionis* p. 180 seqq.) vindicata est. Haec antiquam doctrinam exhibent mathematicorum Graecorum, ut Euclidis (*Elementa* IX. 36), quos sequuntur S. Augustinus (*Gen. ad lit.* IV. c. 2), S. Isidorus (*Etymol.* III. c. 3. n. 11; *de Arithmet.* I. c. 20), aliique innumeri cum Petro Bungo (*de Numerorum Mysteriis*, Paris. 1617. p. 456) et Stephano Brulefero (*Comment. in hanc quaest.*).
+**I.** Quae hic de proprietatibus numerorum dicuntur, occurrunt etiam *Hexaem.* Serm. 4, nec non in illa *Expositione Psalmorum* (Psal. 129), quae inter Opera S. Bonav. impressa, sed auctori suo Michaeli Meldensi, Archiepiscopo Senonensi († 1199), a P. Fidele a Fanna (*Ratio novae collectionis* p. 180 seqq.) vindicata est. Haec antiquam doctrinam exhibent mathematicorum Graecorum, ut Euclidis (*Elementa* IX. 36), quos sequuntur S. Augustinus (*Gen. ad lit.* IV. c. 2), S. Isidorus (*Etymol.* III. c. 3. n. 11; *de Arithmet.* I. c. 20), aliique innumeri cum Petro Bungo (*de Numerorum Mysteriis*,
+
+<!-- page 59 -->
+
+Paris. 1617. p. 456) et Stephano Brulefero (*Comment. in hanc quaest.*).
 
 1. *Partes aliquotae* sive *aliquantae* alicuius numeri ab antiquis dicebantur illae, quae aliquoties sumptae reddunt praecise suum totum. Ita 5 et 2 sunt partes aliquotae numeri 10. *Pars non aliquota* est illa, quae aliquoties sumpta non potest reddere totum aliquem numerum, ut 3 respectu numeri 10. 2. Numerus perfectus secundum antiquos est ille, qui constat ex suis partibus aliquotis, simul sumptis; et in hoc sensu numerus ternarius est primus perfectus, quia constat ex parte aliquota (1) et non aliquota (2), quae simul iuncta faciunt tria. Dicitur *primus* numerus perfectus, quia binarius, licet constet ex suis partibus simul sumptis, i. e. duabus unitatibus, non dicitur numerus perfectus, quia *unum* proprie non dicebatur numerus.
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 113 -->
 
 ### Quaestio II. *Utrum cooperatio illa beatae Virginis fuerit naturalis, an miraculosa.*
@@ -37,9 +38,11 @@ Secundo quaeritur, utrum illa cooperatio beatae Virginis fuerit naturalis, vel m
 
 3. Item, si aliquis operatur secundum potentiam divinitus sibi collatam, operatio illa naturalis dicitur, non miraculosa, pro eo quod virtutes omnium naturales collatae sunt eis divinitus[^3], et operatio egrediens a potentia intrinseca naturalis est et exercetur naturaliter, nisi egrediatur voluntarie; sed potentia generativa collata fuit ei nec cooperabatur ipsi virtuti agenti voluntarie: ergo videtur, quod cooperaretur potentiae naturali.
 
-4. Item, minor est habilitas in mortuo ad opera, quae sunt hominis viventis, quam in Virgine respectu mulieris praegnantis; sed si Deus de mortuo faciat vivum, operationes subsequentes sunt sibi naturales, sicut in Lazaro, qui naturaliter comedebat et alia faciebat[^4]: ergo pari ratione, immo multo fortiori videtur, quod illa operatio Virginis naturalis fuerit, postquam collata fuit ei potentia generandi.
+4. Item, minor est habilitas in mortuo ad opera, quae sunt hominis viventis, quam in Virgine respectu mulieris praegnantis; sed si Deus de mortuo faciat vivum, operationes subsequentes sunt sibi naturales, sicut in Lazaro, qui naturaliter comedebat et alia faciebat[^4]: ergo pari ratione, immo multo
 
 <!-- page 114 -->
+
+fortiori videtur, quod illa operatio Virginis naturalis fuerit, postquam collata fuit ei potentia generandi.
 
 **Sed contra:**
 *(Fundamenta.)*

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 274 -->
 
 ### Articulus II. *De actione et transmutatione accidentium.*
@@ -33,11 +34,13 @@ Quantum ad secundum articulum, scilicet de actione et mutatione illorum accident
 
 Primo igitur quaeritur, utrum species illae sive accidentia possint converti in alimentum. Et quod sic, videtur:
 
-1. Per textum et Glossam, primae ad Corinthios undecimo[^1], ubi dicitur: *Unusquisque coenam suam praesumit ad manducandum; et alius quidem esurit, alius autem ebrius est*; et Glossa hoc exponit de divitibus, qui offerebant panem ad consecrandum in magna abundantia et aliis non dabant: ergo si panis et vinum non solum reficere poterant, verum etiam inebriare post consecrationem: ergo et in alimentum cedere.
-
-2. Item, sicut calor ignis ordinatur ad convertendum in cinerem illud quod offertur in pabulum, sic calor naturalis ad convertendum in carnem et sanguinem[^2]; sed species proiecta in ignem comburitur et convertitur in cinerem, agente exteriori calore: ergo pari ratione in sanguinem potest converti, agente calore interiori.
+1. Per textum et Glossam, primae ad Corinthios undecimo[^1], ubi dicitur: *Unusquisque coenam suam praesumit ad manducandum; et alius quidem esurit, alius autem ebrius est*;
 
 <!-- page 275 -->
+
+et Glossa hoc exponit de divitibus, qui offerebant panem ad consecrandum in magna abundantia et aliis non dabant: ergo si panis et vinum non solum reficere poterant, verum etiam inebriare post consecrationem: ergo et in alimentum cedere.
+
+2. Item, sicut calor ignis ordinatur ad convertendum in cinerem illud quod offertur in pabulum, sic calor naturalis ad convertendum in carnem et sanguinem[^2]; sed species proiecta in ignem comburitur et convertitur in cinerem, agente exteriori calore: ergo pari ratione in sanguinem potest converti, agente calore interiori.
 
 3. Item, sicut putrefactio ordinatur ad generationem vermis, sic digestio ad generationem humoris et carnis; sed species illae convertuntur in vermes, si putrefiant, sicut experimento patens esset, si quis probare vellet — et credo, quod per negligentiam aliquando contingit — ergo pari ratione in carnem.
 
@@ -101,11 +104,13 @@ As to the second article, namely concerning the action and change of those accid
 
 First, then, it is asked whether those species or accidents can be converted into nourishment. And that they can, it seems:
 
-1. By the text and the Gloss, on First Corinthians the eleventh[^1], where it is said: *Each one takes beforehand his own supper to eat; and one indeed is hungry, but another is drunk*; and the Gloss expounds this of the rich, who offered bread for consecrating in great abundance and did not give to others: therefore, if bread and wine could not only refresh but even inebriate after consecration: therefore they also pass into nourishment.
-
-2. Likewise, just as the heat of fire is ordered to converting into ash that which is offered as fuel, so natural heat is ordered to converting into flesh and blood[^2]; but a species cast into the fire is burned and converted into ash by an exterior heat acting: therefore by parity of reasoning it can be converted into blood by an interior heat acting.
+1. By the text and the Gloss, on First Corinthians the eleventh[^1], where it is said: *Each one takes beforehand his own supper to eat; and one indeed is hungry, but another is drunk*;
 
 <!-- page 275 -->
+
+and the Gloss expounds this of the rich, who offered bread for consecrating in great abundance and did not give to others: therefore, if bread and wine could not only refresh but even inebriate after consecration: therefore they also pass into nourishment.
+
+2. Likewise, just as the heat of fire is ordered to converting into ash that which is offered as fuel, so natural heat is ordered to converting into flesh and blood[^2]; but a species cast into the fire is burned and converted into ash by an exterior heat acting: therefore by parity of reasoning it can be converted into blood by an interior heat acting.
 
 3. Likewise, just as putrefaction is ordered to the generation of a worm, so digestion to the generation of humor and flesh; but those species are converted into worms, if they putrefy, as would be plainly evident by experiment, if anyone wished to test it — and I believe that through negligence it sometimes happens — therefore by parity of reasoning [they are converted] into flesh.
 

@@ -8,9 +8,9 @@ quaestio: 6
 type: quaestio
 title_la: "Utrum actus principalis pietatis consistat in religione respectu Dei, vel in compassione respectu proximi"
 title_en: "Whether the principal act of piety consists in religion with respect to God, or in compassion with respect to neighbor"
-printed_pages: [785, 786]
-pdf_pages: [807, 808]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 785–786"
+printed_pages: [784, 785, 786]
+pdf_pages: [806, 807, 808]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 784–786"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from 450 dpi PDF column bands (Vol III two-column PDF-priority inversion; raw 54475–54632), fresh literal English, 19-marker NOTAE AD COMMENTARIUM apparatus over the question's per-page footer bands (per-page restart; p.785 nn.1–11 → [^1]–[^11], p.786 nn.1–8 → [^12]–[^19]), has_scholion false — redirect to a1-q5 article-master scholion §II (the pietas dossier), confirmed by [^19] = Vide scholion ad praecedentem quaest. — LAST question of d.35 (2026-06-13)"
@@ -24,11 +24,14 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 785 -->
+
+<!-- page 784 -->
 
 ### Quaestio VI. *Utrum actus principalis pietatis consistat in religione respectu Dei, vel in compassione respectu proximi.*
 
 Sexto et ultimo quaeritur de actu et obiecto ipsius doni pietatis, et est quaestio, utrum actus principalis pietatis consistat in religione respectu Dei, vel in compassione respectu proximi. Et quod praecipue consistat in religione respectu Dei, ostenditur:
+
+<!-- page 785 -->
 
 1. *Primo* per illud Apostoli ad Titum secundo[^1]: *Abnegantes impietatem, sobrie et iuste et pie* etc.; ibi Glossa: «Abnegantes, id est fugientes impietatem vanae culturae, sobrie in nobis et iuste ad proximum et pie ad Deum vivamus»: ergo pietas proprie est ordinata respectu Dei.
 
@@ -73,11 +76,14 @@ Et secundum haec tria possent tria problemata formari circa donum pietatis et ci
 ---
 
 ## English
-<!-- page 785 -->
+
+<!-- page 784 -->
 
 ### Question VI. *Whether the principal act of piety consists in religion with respect to God, or in compassion with respect to neighbor.*
 
 Sixthly and lastly there is inquiry concerning the act and object of the gift of piety itself, and the question is whether the principal act of piety consists in religion with respect to God, or in compassion with respect to neighbor. And that it consists principally in religion with respect to God, is shown:
+
+<!-- page 785 -->
 
 1. *First,* by that [word] of the Apostle to Titus, chapter two[^1]: *Renouncing impiety, [let us live] soberly and justly and piously* etc.; there the Gloss [says]: "Renouncing, that is, fleeing the impiety of vain worship, let us live soberly in regard to ourselves, and justly toward neighbor, and piously toward God": therefore piety is properly ordered with respect to God.
 

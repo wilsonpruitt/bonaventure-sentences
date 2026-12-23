@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 421 -->
 
 ### Quaestio III. *Utrum ad iustificationem necessaria sit contritio.*
@@ -51,8 +52,6 @@ Tertio quaeritur, utrum ad iustificationem necessaria sit contritio. Et quod sic
 4. Item, cum quis iustificatus est, potest moveri motu omnis virtutis: cum ergo motus omnis virtutis sit gratiae cognatus, motus cuiuslibet virtutis informis disponit ad gratiam: non ergo necessaria est contritio.
 
 5. Item, possibile est, aliquem a Deo averti, nihil de ipso cogitando: ergo similiter possibile est, aliquem a peccato recedere, nihil cogitando de peccato: ergo absque contritione.
-
-<!-- page 422 -->
 
 > **Conclusio.** *Ad iustificationem impii est necessaria contritio, ut voluntas concordet gratiae ut advenienti et ut peccatum expellenti.*
 

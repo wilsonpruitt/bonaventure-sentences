@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 556 -->
 
 ### Articulus I. *De adiutorio homini collato, per quod posset resistere.*
@@ -45,8 +46,11 @@ Secundo quaeritur, utrum datum fuerit homini naturale adiutorium, per quod posse
 
 2. Item, si tunc poterat de potentia naturae tentationi resistere; et naturalia sunt eadem in nobis et in ipso: ergo tentationi resistere esset nobis per naturam possibile: ergo frustra frequentaremus dominicam orationem, petentes: *Et ne nos inducas in tentationem*[^6]. Quod si absurdum est dicere, patet etc.
 
+3. Item, si virtute propria posset homo absque omni gratia tentationi resistere, potuisset etiam victoriam de inimico obtinere; sed victoriae respondet corona: ergo absque omni gratia potuisset mereri et pervenire ad gloriam; quod si
+
 <!-- page 557 -->
-3. Item, si virtute propria posset homo absque omni gratia tentationi resistere, potuisset etiam victoriam de inimico obtinere; sed victoriae respondet corona: ergo absque omni gratia potuisset mereri et pervenire ad gloriam; quod si evidenter falsum est, restat etc.
+
+evidenter falsum est, restat etc.
 
 4. Item, tentationi resistere hoc est opus de se laudabile; sed faciens opus laudabile non potest non proficere: ergo si virtute propria habuit, unde posset stare, virtute propria habuit, unde posset proficere; quod est contra Magistrum in littera[^7], qui dicit, quod habuit unde posset stare, sed non habuit unde posset proficere.
 
@@ -66,7 +70,9 @@ Secundo quaeritur, utrum datum fuerit homini naturale adiutorium, per quod posse
 4. Et per hoc patet responsio ad sequens, quia Magister non loquitur de quocumque profectu, sed de profectu in merito, in quo non semper proficit homo, cum facit opus bonum bonitate morali, nisi adsit gratia Spiritus sancti, sicut melius infra[^14] patebit.
 
 ### Scholion
-**I.** Richard. a Med. (hic a. 1. q. 1.) cum aliis ita ponit quaestionem: « Utrum per liberum arbitrium *sine gratia gratum faciente* potuissent primi parentes malo resistere », et in responsione manifeste declarat, affirmativam solutionem intelligendam esse de libero arbitrio in statu *iustitiae originalis*, id est coniuncto cum dono supernaturali, quod nunc communiter appellatur *donum integritatis*. Idem addit: « Non credo tamen, quod per *pura naturalia* potuissent resistere omni motui vitioso ». In eodem sensu intelligendum esse S. Bonaventuram, satis apparet ex verbis in corp. positis, attento modo loquendi illa aetate usitato (cfr. infra d. 28. a. 1. q. 2. 3.). Eodem fere modo ac S. Bonav. loquitur S. Thom. in Commentar. (hic q. 1. a. 4.), sed clare se ipsum explicat S. l. II. q. 109. a. 8; cfr. S. c. Gent. III. c. 160. — Etiam <!-- page 558 -->Alex. Hal. (S. p. II. q. 91. m. 1. a. 2.) sententiam S. Bonaventurae sic explanat: « Nota, quod primus homo *duplicem* habuit gratiam in primo statu, hoc est, antequam habuerit gratiam *gratum facientem* [secundum opinionem, eundem non fuisse statim in gratia habituali creatum], scil. *gratis datam* (communiter dicta gratia eo modo, quo dictum est) et gratiam *superinfusam*, quae erat continua influentia virtutis a causa prima ». Hanc autem gratiam *gratis datam* idem paulo superius sic determinavit, quod « comprehendit quidquid est additum naturalibus, quae sunt de constitutione generali rerum, et quod est *additum* libero arbitrio, disponens et faciens ad eius rectitudinem ». — Alex. Hal. (loc. cit. a. 3. § 2.), B. Albert. (hic a. 2; S. p. II. tr. 14. q. 90. m. 3.), Petr. a Tar. (loc. cit. q. 1.), Richard. a Med. (loc. cit. q. 2.) insuper quaerunt, utrum primus homo in illo statu proficere potuerit per liberum arbitrium. Negative respondent, qui negant, eum statim gratia sanctificante ornatum fuisse; quod qui affirmant etiam illud concedunt.
+**I.** Richard. a Med. (hic a. 1. q. 1.) cum aliis ita ponit quaestionem: « Utrum per liberum arbitrium *sine gratia gratum faciente* potuissent primi parentes malo resistere », et in responsione manifeste declarat, affirmativam solutionem intelligendam esse de libero arbitrio in statu *iustitiae originalis*, id est coniuncto cum dono supernaturali, quod nunc communiter appellatur *donum integritatis*. Idem addit: « Non credo tamen, quod per *pura naturalia* potuissent resistere omni motui vitioso ». In eodem sensu intelligendum esse S. Bonaventuram, satis apparet ex verbis in corp. positis, attento modo loquendi illa aetate usitato (cfr. infra d. 28. a. 1. q. 2. 3.). Eodem fere modo ac S. Bonav. loquitur S. Thom. in Commentar. (hic q. 1. a. 4.), sed clare se ipsum explicat S. l. II. q. 109. a. 8; cfr. S. c. Gent. III. c. 160. — Etiam Alex. Hal. (S. p. II. q. 91. m. 1. a. 2.) sententiam S. Bonaventurae sic explanat: « Nota, quod primus homo *duplicem* habuit gratiam in primo statu, hoc est, antequam habuerit gratiam *gratum facientem* [secundum opinionem, eundem non fuisse statim in gratia habituali creatum], scil. *gratis datam* (communiter dicta gratia eo modo, quo dictum est) et gratiam *superinfusam*, quae erat continua influentia virtutis a causa prima ». Hanc autem gratiam *gratis datam* idem paulo superius sic determinavit, quod « comprehendit quidquid est additum naturalibus, quae sunt de constitutione generali rerum, et quod est *additum* libero arbitrio, disponens et faciens ad eius rectitudinem ». — Alex. Hal. (loc. cit. a. 3. § 2.), B. Albert. (hic a. 2; S. p. II. tr. 14. q. 90. m. 3.), Petr. a Tar. (loc. cit. q. 1.), Richard. a Med. (loc. cit. q. 2.) insuper quaerunt, utrum primus homo in illo statu proficere potuerit per liberum arbitrium. Negative respondent, qui negant, eum statim gratia sanctificante ornatum fuisse; quod qui affirmant etiam illud concedunt.
+
+<!-- page 558 -->
 
 **II.** Praeter citatos: B. Albert., hic a. 1; S. loc. cit. m. 2. — Petr. a Tar., hic q. 1. a. 2. — Aegid. R., hic q. 1. a. 4. — Henr. Gand., Quodl. 5. q. 21. — Dionys. Carth., hic q. 2.
 

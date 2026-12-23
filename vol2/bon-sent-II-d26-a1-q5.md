@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 641 -->
 
 ### Articulus unicus. *De gratiae quidditate.*
@@ -33,9 +34,11 @@ Quinto quaeritur, utrum gratia primo insit substantiae animae, vel potentiis. Et
 
 1. Nulla potentia animae est continue in suo actu; sed gratia est continue in suo actu, quia continue reddit hominem Deo acceptum et gratum: ergo gratia non est in potentiis animae.
 
-2. Item, gratia est vita animae, sicut dicunt Sanctorum auctoritates et etiam doctores[^1]; sed vivere, cum sit actus substantialis, non inest substantiae per potentias, sed potentiis per substantiam: ergo si primus actus gratiae est vivificare, videtur, quod prius respiciat substantiam quam potentias.
+2. Item, gratia est vita animae, sicut dicunt Sanctorum auctoritates et etiam doctores[^1]; sed vivere, cum sit actus substantialis, non inest substantiae per
 
 <!-- page 642 -->
+
+potentias, sed potentiis per substantiam: ergo si primus actus gratiae est vivificare, videtur, quod prius respiciat substantiam quam potentias.
 
 3. Item, accidens habet numerari per suum proprium subiectum[^2]: ergo si gratia primo est in potentiis, cum potentiae sint multae, necesse est, gratiam in anima multiplicari. Si ergo in una anima una tantum est gratia, videtur, quod gratia primo sit in substantia quam in potentia.
 

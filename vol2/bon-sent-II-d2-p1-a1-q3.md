@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 61 -->
 
 ### Quaestio III. *Utrum spiritualia habeant permanentem, vel successivam mensuram.*
@@ -51,9 +52,11 @@ Tertio quaeritur, utrum spiritualia habeant mensuram *permanentem*, aut *success
 
 1. Hieronymus ad Marcellam[^7]: «Tantum est, qui non novit *fuisse* vel *futurum*»: omnis ergo creatura in sui *esse* habet praeteritionem sive *fuisse* et *fore*: ergo habet in sui *duratione* successionem.
 
-2. Item, Anselmus in Proslogio[^8] tractans illud verbum: *Dominus regnabit in aeternum et ultra*, propter hoc dictum est, non quia post aeternitatem sit aliquid, sed quia Dei aeternitas, quae tota simul est, excedit aeternitatem creaturae, quae non omnino est tota simul; ista est sententia: ergo idem quod prius.
+2. Item, Anselmus in Proslogio[^8] tractans illud verbum: *Dominus regnabit in aeternum et ultra*, propter hoc dictum est, non quia post aeternitatem
 
 <!-- page 62 -->
+
+sit aliquid, sed quia Dei aeternitas, quae tota simul est, excedit aeternitatem creaturae, quae non omnino est tota simul; ista est sententia: ergo idem quod prius.
 
 3. Item, *ratione* videtur: unitas angelica deficit ab unitate divina, ergo simplicitas aeternitatis creatae a simplicitate aeternitatis increatae: si ergo hoc verum est, ergo habet compositionem aliquo modo. Sed compositio in duratione ponit prius et posterius: ergo etc.
 
@@ -77,9 +80,11 @@ Quidam enim dixerunt, quod aevum est totum simplex, sicut et illud quod mensurat
 
 Et ideo, cum Sanctorum auctoritates aliud videantur sonare, est aliorum positio probabilior et intelligibilior, quod in aevo est ponere *prius* et *posterius*, et est ponere aliquam *successionem*, aliam tamen successionem quam in tempore. In tempore enim est *successio* cum variatione, et *prius et posterius* cum inveteratione et renovatione. In aevo vero est *prius et posterius*, quod dicit durationis extensionem, quod tamen nullam dicit variationem nec innovationem. Et per hanc distinctionem ad omnia obiecta in contrarium facile est solvere, si quis eam intelligat.
 
-Quod si forte quaeratur: *quomodo* potest esse prius et posterius sine novitate circa esse; dicendum, quod sicut videmus, quod aliter egreditur rivulus[^12] a fonte, aliter radius a sole, sic in proposito videmus. Nam rivulus sic egreditur a fonte, quod nova aqua semper exit, non eadem; radius a sole continue egreditur, non quia semper novum aliquid emittatur, sed quia quod emissum est continuatur; unde solis influentia non est aliud quam continuatio dati. Similiter in *motu*, et in *esse* rei *mobilis* aliqua proprietas habita amittitur, vel non habita acquiritur; sed in *esse* rei *aeviternae* quod primo datum est per continuam Dei influentiam *continuatur*. Nulla enim aevi creatura est omnino actus, nec aliqua eius virtus, unde continue indiget divina virtute cooperante. Ideo, etsi *esse* totum habeat, tamen *continuationem esse* non habet totam simul, et ideo est ibi successio sine aliqua innovatione circa *esse* vel proprietatem absolutam; tamen ibi est vera continuatio, respectu cuius creatura habet *esse* quodam modo in potentia, ac per hoc habet successionem.
+Quod si forte quaeratur: *quomodo* potest esse prius et posterius sine novitate circa esse; dicendum, quod sicut videmus, quod aliter egreditur rivulus[^12] a fonte, aliter radius a sole, sic in proposito videmus. Nam rivulus sic egreditur a fonte, quod nova aqua semper exit, non eadem; radius a sole continue egreditur, non quia semper novum aliquid emittatur, sed quia quod emissum est continuatur; unde solis influentia non est aliud quam continuatio dati. Similiter in *motu*, et in *esse* rei *mobilis* aliqua proprietas habita amittitur, vel non habita acquiritur; sed in *esse* rei *aeviternae* quod primo datum est per continuam Dei influentiam *continuatur*. Nulla enim aevi creatura est omnino actus, nec aliqua eius virtus, unde continue indiget divina virtute cooperante. Ideo, etsi *esse* totum habeat, tamen *continuationem esse* non habet totam simul, et ideo est
 
 <!-- page 63 -->
+
+ibi successio sine aliqua innovatione circa *esse* vel proprietatem absolutam; tamen ibi est vera continuatio, respectu cuius creatura habet *esse* quodam modo in potentia, ac per hoc habet successionem.
 
 Solus igitur Deus, qui est actus purus, est actu infinitus, et totum *esse* et possessionem sui *esse* simul habet[^13]. His visis, satis de facili solvuntur obiecta.
 
@@ -129,9 +134,11 @@ Thirdly it is asked whether spiritual things have a *permanent* or a *successive
 
 1. Jerome to Marcella[^7]: «He alone is, who does not know *to have been* or *to be about to be*»: every creature, therefore, in its own *being* has a pastness, that is, a *having been* and a *going to be*: therefore it has in its own *duration* a succession.
 
-2. Likewise, Anselm in the *Proslogion*[^8], treating that word: *The Lord shall reign forever and beyond*, [says] this is said not because there is something after eternity, but because God's eternity, which is wholly at once, exceeds the eternity of the creature, which is not wholly at once; this is the sense: therefore the same as before.
+2. Likewise, Anselm in the *Proslogion*[^8], treating that word: *The Lord shall reign forever and beyond*, [says] this is said not because there is something after eternity,
 
 <!-- page 62 -->
+
+but because God's eternity, which is wholly at once, exceeds the eternity of the creature, which is not wholly at once; this is the sense: therefore the same as before.
 
 3. Likewise, it seems so *by reason*: angelic unity falls short of the divine unity, therefore the simplicity of created eternity [falls short] of the simplicity of uncreated eternity: if then this is true, then it has composition in some way. But composition in duration posits before and after: therefore, etc.
 

@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 340 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -40,11 +41,13 @@ Item quaeritur de hoc quod dicit Augustinus *Nihil prosunt lamenta, cum replican
 
 **Respondeo:** Dicendum, quod intelligit de replicatione *habituali,* quia nihil prosunt lamenta, cum est voluntas replicandi, quia deest poenitentiae fundamentum, et ideo lacrymae illae sunt fictae. — Vel *Aliter* dicendum, sicut dicit Magister, quod «nihil prosunt ad salutem». Nec est simile de baptismo, quia, quamvis ad salutem non prosit, quando peccata replicantur, prodest tamen propter impressionem characteris, et quia confertur fundamentum omnium Sacramentorum; ideo non est simile. De poenitentia autem, cum homo peccat, nihil manet, et ideo iterari potest et debet[^5].
 
-<!-- page 341 -->
-
 ### Dub. III
 
-Item quaeritur de hoc quod dicit Gregorius: *Qui commissa plangit, nec tamen deserit, poenae graviori se subiicit.* Videtur enim male dicere, quia *plangere commissa* non est peccatum; sed homo non subiicit se poenae graviori nisi propter culpam: ergo etc. — Item, *plangere bonum* est et poenale: ergo potius disponit ad gratiam quam ad poenam.
+Item quaeritur de hoc quod dicit Gregorius: *Qui commissa plangit, nec tamen deserit, poenae graviori se subiicit.*
+
+<!-- page 341 -->
+
+Videtur enim male dicere, quia *plangere commissa* non est peccatum; sed homo non subiicit se poenae graviori nisi propter culpam: ergo etc. — Item, *plangere bonum* est et poenale: ergo potius disponit ad gratiam quam ad poenam.
 
 **Respondeo:** Dicendum, quod hoc non dicit de quocumque fletu, sed hypocritarum, qui in lacrymis exterius praetendunt sanctitatem et in corde portant iniquitatem; et isti peccant dupliciter[^6], et quantum ad tales loquitur Gregorius. — *Aliter* potest dici, quod loquitur de eo qui flet ordinate et in detestationem culpae, quod poenae graviori se subiicit non propter *fletum,* sed propter *contemptum.* Fletus enim ille est ab aliquo dono Dei; et cum *iterat* peccatum, contemnit donum Dei. — *Praeterea,* in ipso fletu consideratur peccati enormitas; ideo, cum iteratur, augetur offensa propter actualem considerationem. Unde sicut habitus scientiae aggravat[^7], et tamen bonum est scire peccatum et cognoscere; ita considerare et plangere peccati enormitatem est bonum; et si quis post hoc peccat, aggravatur culpa *per accidens.*
 

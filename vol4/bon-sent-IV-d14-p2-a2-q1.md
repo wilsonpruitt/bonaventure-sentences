@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 335 -->
 
 ### Articulus II. *De effectu poenitentiae iteratae.*
@@ -35,7 +36,11 @@ Circa primum proceditur sic.
 
 1. Ad Romanos octavo[^1]: *Diligentibus Deum omnia cooperantur in bonum*; Glossa: « Etiam lapsus in mortale »; sed si resurgerent in minori caritate, non cooperaretur eis in bonum: ergo etc. Si dicas, quod casus reddit cautiores et diligentiores; contra: augmentata una virtute, augmentantur et omnes[^2]: ergo si aliquis est prudentior etc.
 
-2. Item, Dominus per Ezechielem, decimo octavo[^3], de peccatore poenitente: *Omnium iniquitatum eius non recordabor amplius*; sed si minorem reddit caritatem, recordatur: ergo etc. Si dicas, quod intelligitur de recordatione ad poenam aeternam; contra: diminutionem gratiae sequitur diminutio gloriae: ergo si in minori caritate resurgit, minorem gloriam habebit: ergo cum ablatio gloriae et diminutio boni aeterni sit poena: patet etc.
+2. Item, Dominus per Ezechielem, decimo octavo[^3], de peccatore poenitente: *Omnium iniquitatum eius non recordabor amplius*; sed si minorem reddit caritatem, recordatur: ergo etc. Si dicas, quod intelligitur de recordatione ad poenam aeternam; contra: diminutionem gratiae sequitur diminutio
+
+<!-- page 336 -->
+
+gloriae: ergo si in minori caritate resurgit, minorem gloriam habebit: ergo cum ablatio gloriae et diminutio boni aeterni sit poena: patet etc.
 
 3. Item, Augustinus ad Macedonium[^4], loquens de recidivantibus: « Deus facit, oriri super tales lumen suum, nec minus tribuit, quam ante tribuerat, largissima dona vitae ac salutis ». Si dicas: quantum est de se; contra: mensura gratiae est secundum donationem illius[^5]: ergo si prius magna et larga, et nunc; et sic etc.
 
@@ -54,8 +59,6 @@ Circa primum proceditur sic.
 4. Item, « quanto gradus altior, tanto casus gravior[^11] », et quanto gravior est casus, tanto minus est homo dispositus ad gratiam: ergo ex hoc, quod maiorem habuit caritatem, minus est dispositus: ergo potius resurget in minori quam in aequali.
 
 5. Item, iste nihil meretur propter caritatem, a qua cecidit, similiter nec per aliquid, quod habeat[^12]: ergo gratiae donatio omnino est a liberalitate Dei: ergo potest esse maior, minor et aequalis.
-
-<!-- page 336 -->
 
 > **Conclusio.** Probabilius est, quod resurgens per poenitentiam a peccato resurgat vel in maiori, vel in minori, vel in aequali gratia, secundum quod se melius praeparet et divina gratia dispenset.
 
@@ -99,7 +102,11 @@ As to the first, one proceeds thus.
 
 1. To the Romans the eighth[^1]: *To those who love God all things work together unto good*; the Gloss: "Even a lapse into mortal [sin]"; but if they rose again in less charity, it would not work together for them unto good: therefore etc. If you say that the fall renders [them] more cautious and more diligent; on the contrary: one virtue being augmented, all are augmented[^2]: therefore if someone is more prudent etc.
 
-2. Likewise, the Lord through Ezekiel, the eighteenth[^3], concerning the penitent sinner: *Of all his iniquities I will remember no more*; but if he restores less charity, he remembers: therefore etc. If you say that it is understood of remembering unto eternal punishment; on the contrary: a diminution of glory follows a diminution of grace: therefore if he rises again in less charity, he will have less glory: therefore since the removal of glory and the diminution of the eternal good is a punishment: it is clear etc.
+2. Likewise, the Lord through Ezekiel, the eighteenth[^3], concerning the penitent sinner: *Of all his iniquities I will remember no more*; but if he restores less charity, he remembers: therefore etc. If you say that it is understood of remembering unto eternal punishment; on the contrary: a diminution of glory follows a diminution of grace:
+
+<!-- page 336 -->
+
+therefore if he rises again in less charity, he will have less glory: therefore since the removal of glory and the diminution of the eternal good is a punishment: it is clear etc.
 
 3. Likewise, Augustine to Macedonius[^4], speaking of those who relapse: "God makes his light to rise upon such, nor does he grant less than he had granted before, the most ample gifts of life and health." If you say: as far as it is in itself; on the contrary: the measure of grace is according to his giving[^5]: therefore if [it was] great and ample before, [it is] also now; and so etc.
 
@@ -118,8 +125,6 @@ As to the first, one proceeds thus.
 4. Likewise, "the higher the degree, the graver the fall[^11]," and the graver the fall is, the less the man is disposed to grace: therefore from this, that he had greater charity, he is less disposed: therefore he will rather rise again in less than in equal [charity].
 
 5. Likewise, this [man] merits nothing on account of the charity from which he fell, likewise nor through anything which he may have[^12]: therefore the giving of grace is altogether from the liberality of God: therefore it can be greater, less, and equal.
-
-<!-- page 336 -->
 
 > **Conclusion.** It is more probable that one rising again through penance from sin rises again either in greater, or in less, or in equal grace, according as he better prepares himself and divine grace dispenses.
 

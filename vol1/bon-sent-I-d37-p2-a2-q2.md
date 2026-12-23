@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum Angelus moveatur per medium"
 title_en: "Whether the angel is moved through a medium"
-printed_pages: [660, 661]
-pdf_pages: [250, 251]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 660–661"
+printed_pages: [659, 660, 661]
+pdf_pages: [249, 250, 251]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 659–661"
 has_scholion: true
 has_apparatus: true
 line_start: 24152
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 660 -->
+<!-- page 659 -->
 
 ### Quaestio II.
 #### *Utrum Angelus moveatur per medium.*
@@ -46,6 +46,8 @@ Secundo quaeritur, utrum Angelus moveatur per medium, vel non. Et quod per mediu
 4. Item, quandocumque inter aliqua extrema cadit medium, quod habet naturalem ordinem ad extrema, impossibile est, quod agens virtutis finitae possit pervenire ab extremo in extremum sine medio, ut patet — quia inter album et nigrum est medius color, impossibile est, quod aliquod agens creatum faciat de albo nigrum quin faciat per colorem medium[^4] — sed inter caelum et terram naturali ordine sunt alia corpora media: ergo impossibile est, quod a caelo in terram fiat sive moveatur sine medii transitione.
 
 **Contra:**
+
+<!-- page 660 -->
 
 1. Augustinus *super Genesim ad litteram*, et Magister ponit in littera[^5]: *Deus movet creaturam spiritualem per tempora, non per loca:* ergo quamvis fiat de uno loco in alium, hoc non est per locum medium.
 
@@ -97,7 +99,7 @@ S. Bonav. hic loquitur tantum de motu Angelorum secundum modum eis naturalem, pr
 
 ## English
 
-<!-- page 660 -->
+<!-- page 659 -->
 
 ### Question II.
 #### *Whether the angel is moved through a medium.*
@@ -113,6 +115,8 @@ Secondly it is asked whether the angel is moved through a medium, or not. And th
 4. Likewise, whenever between any extremes there falls a medium which has a natural order to the extremes, it is impossible that an agent of finite power should arrive from one extreme to the other without the medium, as is plain — for between white and black there is an intermediate color, and it is impossible that any created agent should make black from white without making it through the intermediate color[^4] — but between heaven and earth there are by natural order other bodies as media: therefore it is impossible that anything should come from heaven to earth, or be moved, without traversing the medium.
 
 **On the contrary:**
+
+<!-- page 660 -->
 
 1. Augustine *On Genesis according to the letter*, and the Master places it in the *littera*[^5]: *God moves spiritual creature through times, not through places:* therefore, although he passes from one place to another, this is not through a middle place.
 
@@ -136,11 +140,11 @@ And therefore there were others who said that the angel can be moved both throug
 
 And since it is in some way intelligible that he be carried through a medium, and reason agrees and authority too; therefore it seems reasonable that this should be said. But that limb [of the alternative] which says that he could [be moved] without a medium, I judge ought to be rejected — not because I would assert it false, but because there is no authority at hand which says this, and reason does not compel, indeed does not grasp [it]. It is, however, possible that God may have given to those spiritual substances something which carnal intellects do not grasp. — Therefore the reasons proving that the angel is moved through a medium ought to be conceded.
 
-1. To that which is objected, that God does not move the angel through place; it must be said that force is to be done to the word according to Augustine's understanding: which appears from the *littera*. For he himself said that the spirit is not moved through places, because *the properties of place* — namely circumscription and dimension — it does not have, when transferred from place to place; but *the property of time*, which is some variation and innovation, the spirit truly and properly admits. For new affections succeed in spirits by nature and thoughts, and
+1. To that which is objected, that God does not move the angel through place; it must be said that force is to be done to the word according to Augustine's understanding: which appears from the *littera*. For he himself said that the spirit is not moved through places, because *the properties of place* — namely circumscription and dimension — it does not have, when transferred from place to place; but *the property of time*, which is some variation and innovation, the spirit truly and properly admits.
 
 <!-- page 661 -->
 
-further they are intensified and remitted, so that there can truly be partibility on the side of form or of property to be acquired.
+For new affections succeed in spirits by nature and thoughts, and further they are intensified and remitted, so that there can truly be partibility on the side of form or of property to be acquired.
 
 2. To that which is objected from the Philosopher, that an indivisible is not moved over a magnitude; it must be said that the Philosopher proves and concludes about an indivisible which has a situation in a magnitude, that it is indivisible and is situated in an indivisible. This cannot be moved over a magnitude, because if it is moved, it is moved to acquire a situation; and what is acquired through motion is acquired in such a way that part comes after part; and the situation of the indivisible cannot be acquired in such a way that part is acquired after part: and therefore it is true that such an indivisible cannot be moved over the magnitude itself. But the angel is such an indivisible as does not have a situation in an indivisible, nor is it to be said that the angel is in an indivisible place, as will be made plain: and therefore the demonstrations of the Philosopher do not have a place here.
 

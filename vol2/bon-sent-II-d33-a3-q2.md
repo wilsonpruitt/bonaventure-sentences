@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 795 -->
 
 ### QUAESTIO II.
@@ -38,9 +39,11 @@ Secundo quaeritur, utrum parvuli decedentes in solo originali puniantur aliquo d
 
 3. Item, anima parvuli, dum unitur carni, contrahit concupiscentiam[^3]; cum ergo separatur a corpore, remanet in ea infectio illa contracta, et ipsa potest exire in actum; hoc constat: ergo potest concupiscere. Sed concupiscentia semper est vel cum delectatione, vel cum poena: cum delectatione, si habet quod desiderat; cum poena, si non habet: ergo si animae parvulorum delectationibus erunt privatae, videtur, quod doloribus interius erunt afflictae.
 
-4. Item, parvuli decedentes cum originali, et antiqui Patres in limbo existentes, utrique privabantur visione divina: si ergo ampliori debebant poena puniri parvuli, qui habebant culpam, quam Patres, qui nullam habebant culpam; videtur, quod ex ipsa carentia visionis Dei aliquam tristitiam animae parvulorum habeant.
+4. Item, parvuli decedentes cum originali, et antiqui Patres in limbo existentes, utrique privabantur visione
 
 <!-- page 796 -->
+
+divina: si ergo ampliori debebant poena puniri parvuli, qui habebant culpam, quam Patres, qui nullam habebant culpam; videtur, quod ex ipsa carentia visionis Dei aliquam tristitiam animae parvulorum habeant.
 
 5. Item, maior dolor est alicui, quando privatur aliquo bono sine causa, quam quando privatur ex causa aliqua: ergo pari ratione maior debet esse dolor, quando privatur ex minori causa, quam quando privatur ex maiori. Si ergo animae parvulorum ex minori causa privantur visione divina quam animae adultorum, videtur, quod magis doleant interius.
 
@@ -106,9 +109,11 @@ Second it is asked, whether little children dying in original [sin] alone are pu
 
 3. Likewise, the soul of a little child, while it is united to the flesh, contracts concupiscence[^3]; when therefore it is separated from the body, that contracted infection remains in it, and it can go forth into act; this is established: therefore it can be concupiscent. But concupiscence is always either with delight, or with punishment: with delight, if it has what it desires; with punishment, if it does not have [it]: therefore if the souls of little children will be deprived of delights, it seems that they will be afflicted interiorly with sorrows.
 
-4. Likewise, little children dying with original [sin], and the ancient Fathers existing in limbo, both were deprived of the divine vision: if therefore little children, who had guilt, ought to be punished with a fuller punishment than the Fathers, who had no guilt; it seems that from the very lack of the vision of God the souls of little children have some sadness.
+4. Likewise, little children dying with original [sin], and the ancient Fathers existing in limbo, both were deprived of the divine vision:
 
 <!-- page 796 -->
+
+if therefore little children, who had guilt, ought to be punished with a fuller punishment than the Fathers, who had no guilt; it seems that from the very lack of the vision of God the souls of little children have some sadness.
 
 5. Likewise, there is greater sorrow for someone when he is deprived of some good without cause, than when he is deprived from some cause: therefore by parity of reason the sorrow ought to be greater when one is deprived from a lesser cause than when one is deprived from a greater. If therefore the souls of little children are deprived of the divine vision from a lesser cause than the souls of adults, it seems that they grieve more interiorly.
 

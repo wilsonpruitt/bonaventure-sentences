@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum dictio exclusiva solus vere addatur termino personali respectu praedicati communis."
 title_en: "Whether the exclusive word *solus* is truly added to a personal term in respect of a common predicate"
-printed_pages: [384, 385]
-pdf_pages: [486, 487]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 384–385"
+printed_pages: [385, 386]
+pdf_pages: [487, 488]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 385–386"
 has_scholion: false
 has_apparatus: true
 line_start: 66680
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 384 -->
+<!-- page 385 -->
 
 ### QUAESTIO II.
 
@@ -60,7 +60,7 @@ Secundo quaeritur, utrum dictio exclusiva vere addatur termino personali respect
 
 **Respondeo:** Dicendum[^6], quod hic est duplex positio. Quidam enim simpliciter et sine distinctione concedunt has et consimiles: *solus Pater est Deus*; et positio eorum est, quod dictio exclusiva addita uni relativorum non excludit reliquum. Et ratio huius positionis est, quia[^7] non excludit quod consequitur ad terminum et intelligitur in termino, ut addita *homini* non excludit *animal*. Sed unum relativorum intelligitur in altero et consequitur ad alterum: ergo addita uni non excludit alterum. Et si opponatur, quod *solus* excludit oppositum, dicunt, quod relativa et[^8] sunt differentiae oppositionis et entis: oppositionis, secundum quod ad idem; et
 
-<!-- page 385 -->
+<!-- page 386 -->
 
 sic addita uni excludit aliud; unde sequitur: *iste est tantum Pater, ergo non est Filius*. Secundum[^9] quod ad diversos comparantur, sunt differentiae entis; et sic posito uno, ponitur et reliquum; et ideo unum non excluditur ab alio, quia dictio exclusiva illud[^10] solum aliud excludit, quod non necessario concomitatur.
 

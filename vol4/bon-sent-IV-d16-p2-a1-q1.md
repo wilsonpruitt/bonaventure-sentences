@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum oporteat poenitere de originali peccato"
 title_en: "Whether one must repent of original sin"
-printed_pages: [403, 404]
-pdf_pages: [423, 424]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 403–404"
+printed_pages: [403, 404, 405]
+pdf_pages: [423, 424, 425]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 403–405"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from the Vol IV PDF (printed pp. 403–404) with the IA djvu OCR (raw lines 45770–45928) as base, fresh literal English translation, full apparatus from raw OCR (14 entries across the body footers + scholion notes), Art I opener folded in, scholion (I–II) rendered (2026-06-22)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 403 -->
 
 ### Pars II. *De partibus subiectivis poenitentiae.*
@@ -79,7 +80,11 @@ Rationes igitur probantes, quod non est necessaria poenitentia ad deletionem ori
 
 ### Scholion
 
-**I.** Praeeunte Alexandro Hal. (S. p. IV. q. 15. m. 1. a. 1.), S. Thom. (hic q. 1. a. 2. quaestiunc. 2; cfr. Suppl. q. 2. a. 2.) distinguit poenitentiam proprie dictam a large dicta, quae est omnis displicentia mali praeteriti. Prima, ut dicit, *nullo modo* potest esse de originali, secunda vero *debet* esse. Idem reapse docet S. Bonav., quidquid dicat Estius (hic § 6.), qui cum a S. Thoma discedere et insufficienter loqui asserit. Sed deceptus est falsa illa antiquarum editionum lectione: nec est necessarium, notata pag. 404, nota 5. Ceterum attento consideranti cohaerentiam totius sermonis iam patere debuit vera auctoris nostri sententia.
+**I.** Praeeunte Alexandro Hal. (S. p. IV. q. 15. m. 1. a. 1.), S. Thom. (hic q. 1. a. 2. quaestiunc. 2; cfr. Suppl. q. 2. a. 2.) distinguit poenitentiam proprie dictam a large dicta, quae est omnis displicentia mali praeteriti. Prima, ut dicit, *nullo modo* potest esse de originali, secunda vero *debet* esse. Idem reapse docet S. Bonav., quidquid dicat Estius (hic § 6.), qui cum a S. Thoma discedere et insufficienter
+
+<!-- page 405 -->
+
+loqui asserit. Sed deceptus est falsa illa antiquarum editionum lectione: nec est necessarium, notata pag. 404, nota 5. Ceterum attento consideranti cohaerentiam totius sermonis iam patere debuit vera auctoris nostri sententia.
 
 **II.** Seq. (2.) quaestio ab aliis doctoribus eodem sensu solvitur, sed plerumque, dum tractant de conditionibus ad baptismum ex parte baptizandi adulti requisitis. Cfr. Alex. Hal., loc. cit. q. 15. m. 1. a. 2. — Scot., in utroque Scripto supra d. 1. q. 3. — S. Thom., hic q. 1. a. 2. quaestiunc. 3. S. III. q. 68. — De hac 1. quaestione: Alex. Hal., loc. cit. et q. 17. m. 3. a. 1. 5. 6. — B. Albert., hic a. 48. — Petr. a Tar., loc. cit. a. 1. — Scot., hic q. 1. n. 6. — Petr. a Tar., hic a. 4. quaestiunc. 3. — Richard. a Med., d. 4. a. 1. q. 2. — Dionys. Carth., hic q. 1. 2.
 

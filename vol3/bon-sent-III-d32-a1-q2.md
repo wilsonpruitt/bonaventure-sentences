@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 699 -->
 
 ### Quaestio II. *Utrum Deus omnes creaturas diligat generaliter.*
@@ -31,11 +32,13 @@ Secundo quaeritur, utrum Deus omnes diligat generaliter. Et quod sic, videtur.
 
 1. *Sapientiae* undecimo: *Diligis omnia, Domine, et nihil odisti eorum quae fecisti.*[^1] Nihil hoc expressius dici potest.
 
-2. Item, *Genesis* primo[^2]: *Vidit Deus cuncta quae fecerat, et erant valde bona;* sed summum Bonum non potest non diligere bona: ergo Deus diligit omnem creaturam.
-
-3. Item, omne quod factum est, a Deo factum est, Deus autem nihil facit nisi volens; sed velle bonum, hoc est amare[^3]: ergo nihil procedit a Deo, quod non ametur ab ipso: si ergo omnia a Deo exeunt, videtur, quod omnia a Deo diligantur.
+2. Item, *Genesis* primo[^2]: *Vidit Deus cuncta quae fecerat, et erant valde bona;* sed summum Bonum non potest non diligere bona: ergo Deus diligit
 
 <!-- page 700 -->
+
+omnem creaturam.
+
+3. Item, omne quod factum est, a Deo factum est, Deus autem nihil facit nisi volens; sed velle bonum, hoc est amare[^3]: ergo nihil procedit a Deo, quod non ametur ab ipso: si ergo omnia a Deo exeunt, videtur, quod omnia a Deo diligantur.
 
 4. Item, amor est donum, in quo omnia alia donantur[^4]; sed nullum creatum est, quod non suscipiat influentiam divinae liberalitatis: si igitur huiusmodi influentiae communicatio non est nisi mediante dilectione, videtur, quod dilectio Dei sit respectu omnis creaturae.
 

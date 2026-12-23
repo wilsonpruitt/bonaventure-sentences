@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 470 -->
 
 ### Articulus I. *De fide simpliciter dicta sive formata.*
@@ -41,9 +42,11 @@ Circa primum sic proceditur et quaeritur, utrum fides sit virtus; et loquimur hi
 
 **Sed contra:** 1. «In eodem genere sunt extrema et medium», pro eo quod medium participat naturam[^p470-1] extremorum; sed fides est media inter opinionem et scientiam, sicut dicit magister Hugo in libro *de Sacramentis*[^p470-7], ubi dicit, quod «fides est certitudo de rebus absentibus, supra opinionem et infra scientiam constituta»: si igitur nec[^p470-2] opinio nec scientia est in genere virtutis, necessario sequi videtur, quod nec fides in genere virtutis contineatur.
 
-2. Item, «habitus distinguuntur per actus, et actus per obiecta»; in hoc autem distinguitur virtus et scientia secundum Philosophum[^p470-8], quod «virtus est in bonum, et scientia est in verum»; sed fides est in verum sub ratione veri: ergo fides non est in genere virtutis, sed magis in genere scientiae. Quod autem fides sit in verum sub ratione veri, patet, quoniam fidei est assentire primae Veritati propter se et super omnia.
+2. Item, «habitus distinguuntur per actus, et actus per obiecta»; in hoc autem distinguitur virtus et scientia secundum Philosophum[^p470-8], quod «virtus est in bonum, et scientia est in verum»; sed fides est in verum sub ratione veri: ergo fides non est in genere
 
 <!-- page 471 -->
+
+virtutis, sed magis in genere scientiae. Quod autem fides sit in verum sub ratione veri, patet, quoniam fidei est assentire primae Veritati propter se et super omnia.
 
 3. Item, vituperabile est homini habenti usum rationis *velle* aliquid sine ratione, ergo pari ratione vituperabile erit ei *credere* sine ratione; sed fides, qua credimus in Deum, non inquirit rationem[^p471-1]: ergo talis fides vituperabilis est. Sed nihil, quod est vituperabile, habet rationem virtutis: ergo ubi est fides, non potest esse virtus in nobis.
 
@@ -72,6 +75,7 @@ Et propterea dicendum est, quod aliter verum est obiectum fidei, aliter obiectum
 4. Ad illud quod obiicitur, quod quanto aliquid magis est rationabile, tanto magis consonat virtuti perfectae; dicendum, quod rationabile dicitur aliquid dupliciter: aut quia consonum est rationi elevatae et illustratae a lumine Veritatis supernae, aut quia consonum est rationi conversae ad cognitionem sensibilem[^p472-5]. Si primo modo dicatur rationabile, non habet instantiam. Si secundo modo dicatur rationabile, falsitatem habet, quoniam frequenter ratio ad sensibilia conversa iudicat esse vera quae sunt falsa, et esse bona quae sunt mala, et e converso. Unde multa[^p472-6] videntur sibi irrationabilia, quae sunt valde rationabilia, sicut patet: quia multa videntur irrationabilia philosophis, quae tamen videntur valde rationabilia Christianis, ut omnino continere et omnino mendicare et similia. Et quantum praecellit iudicium viri iudicium pueri, tantum praecellit iudicium viri christiani iudicium unius philosophi, et iudicium rationis sursum conversae iudicium rationis ad inferiora depressae. Et ideo hoc non impedit, fidem esse virtutem, quia credit aliqua, quae videntur esse irrationabilia homini animali — sunt enim rationabilia homini spirituali[^p472-7] — immo hoc facit ad rationem virtutis, ut credat sine ratione. Si enim crederet per rationem cogentem, illa credulitas non esset voluntaria, sed necessaria, et sic non esset virtuosa nec meritoria; sicut melius manifestabitur infra[^p472-8].
 
 ### Scholion
+
 <!-- page 473 -->
 
 **I.** In hac et duabus seqq. distinctionibus S. Bonav. agit de fide, et quidem omnino ad mentem Concilii Vaticani (c. 3. *de Fide*), immo hanc catholicam doctrinam optime explicat et illustrat; eadem etiam ac S. Thomas principia scientifica tenet, nec ab ipso nisi in paucis minoris momenti rebus aliquatenus discrepat, praesertim in quadam propositione infra d. 24. a. 2. q. 3. tractata. — De variis *sensibus* vocabuli *fides* vide hic dub. 2. — Plures *definitiones* fidei exhibentur hic dub. 1, et ea quam S. Paulus (Hebr. 11, 1.) dat, praeclare explicatur infra q. 5. Breviter hae notificationes in hac et seq. quaestione sic exprimuntur: Fides est habitus (sive virtus), per quem intellectus voluntarie captivatur in obsequium Christi et innititur primae Veritati propter ipsam et super omnia. Aliis verbis idem dicit definitio Concilii Vatic. (loc. cit.); «Hanc vero fidem, quae humanae salutis initium est, Ecclesia catholica profitetur virtutem esse supernaturalem, qua, Dei aspirante et adiuvante gratia, ab eo revelata vera esse credimus, non propter intrinsecam rerum veritatem naturali rationis lumine perspectam, sed propter auctoritatem ipsius Dei revelantis, qui nec falli nec fallere potest. Est enim fides, testante Apostolo (Hebr. 11, 1.), sperandarum substantia rerum, argumentum non apparentium». Eadem Synodus quasi ultimum fundamentum fidei assignat his verbis: «Cum homo a Deo tanquam Creatore et Domino suo totus dependeat, et ratio creata increatae Veritati penitus subiecta sit, plenum revelanti Deo intellectus et voluntatis obsequium fide praestare tenemur». Idem iam hic in corp. dicitur: *Iustum enim est, ut intellectus noster ita captivetur et subiaceat summae Veritati, sicut affectus noster debet subiacere summae Bonitati; nec potest esse anima recta, nisi intellectus summae Veritati propter se et super omnia assentiat, et affectus summae Bonitati adhaereat*.

@@ -6,9 +6,9 @@ distinctio: 39
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the text of the Master"
-printed_pages: [698, 699, 700]
-pdf_pages: [288, 289, 290]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 698–700"
+printed_pages: [698, 699]
+pdf_pages: [288, 289]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 698–699"
 line_start: 27875
 line_end: 28023
 has_apparatus: true

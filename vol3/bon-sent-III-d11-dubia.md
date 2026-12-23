@@ -32,9 +32,11 @@ In parte ista sunt quaestiones circa litteram, et primo quaeritur de illo verbo 
 
 **Respondeo:** Dicendum, quod auctoritas et vera est in se et ad propositum valet. In se quidem vera est, quia causa praedicati clauditur in subiecto. Si enim ipse est principium omnium creatorum, impossibile est, ipsum esse aliquid creatorum, tum ratione potentiae creandi, quae non potest competere creaturae; tum ratione generalitatis principiandi, quae non potest competere rei creatae. Nec valet ista instantia: *Ex ipso sunt omnia* etc., omnia scilicet facta; quia *omnia* pro universitate rerum distribuit, et *Deus* non est de universo, sed supra universum. Et ideo non sequitur, quod sit nihil[^2].
 
-Ad illud quod obiicitur, quod non *valet ad propositum*; dicendum, quod Christus nominat personam Verbi ut in duabus naturis; et quia nomen impositum est personae Filii Dei, quia[^3] Filio Dei repugnat, repugnat etiam Christo. Et ideo auctoritas inducta et aliae sequentes ad propositum quidem faciunt, sed hoc est *per accidens.* — Alio etiam modo faciunt ad propositum, quia auctoritates inductae sunt in littera[^4], quae sunt contra errorem Arianum; et quoniam praedictus sermo, simpliciter et sine determinatione prolatus, sermoni Arii est propinquus; ideo quasi *ex consequenti* auctoritates inductae obviant praedicto sermoni. Et propterea valent tam in se quam ad propositum[^5].
+Ad illud quod obiicitur, quod non *valet ad propositum*; dicendum, quod Christus nominat personam Verbi ut in duabus naturis; et quia nomen impositum est personae Filii Dei, quia[^3] Filio Dei repugnat, repugnat etiam Christo. Et ideo auctoritas inducta et aliae sequentes ad propositum quidem faciunt, sed hoc est *per accidens.* — Alio etiam modo faciunt ad propositum, quia auctoritates inductae sunt in littera[^4], quae sunt contra errorem Arianum; et quoniam praedictus sermo, simpliciter et sine determinatione prolatus, sermoni Arii est propinquus;
 
 <!-- page 258 -->
+
+ideo quasi *ex consequenti* auctoritates inductae obviant praedicto sermoni. Et propterea valent tam in se quam ad propositum[^5].
 
 ### Dub. II.
 
@@ -48,9 +50,11 @@ Item quaeritur de hoc quod dicit: *Nitens probare, Christum esse aliquid non div
 
 **Respondeo:** Dicendum, quod haec est vera: Christus est *aliquid divinum*; et haec est falsa: Christus est *aliquid non divinum.* Nec est simile de hoc nomine *divinus* et de hoc nomine *dominicus.* Nam etsi utrumque sit possessorium, tamen *dominicus* importat circa illud, de quo dicitur, possessionem per modum *passionis* — dicitur enim *dominicus* a domino habitus vel possessus[^13] — sed *divinum* non solum per modum *passionis*, sed etiam per modum *actionis*; quia *divinum* dicitur quod habet divinitatem, per quem modum consuevit dici persona divina. Et propter hoc conceditur ista tanquam vera: Christus est aliquid divinum, quia est persona divina. Et ideo Magister[^14] hanc negat: Christus est aliquid non divinum; et dicit, quod haec consequentia non tenet: Christus, secundum quod creatura, est aliquid non divinum, ergo Christus est aliquid non divinum; quia in prima removet negatio divinitatem a natura creata, sed in conclusione removet a persona aeterna.
 
-Si autem quaeratur, utrum haec sit concedenda: Christus est homo divinus; dicendum, quod non. Nam cum sic dicitur, *divinus* non potest dicere divinitatem per modum *informantis*, nec possessionem per modum *actionis*, sed solum per modum *passionis*, per quem modum dicit Dionysius[^15]: divinissimus Paulus, vel divinissimus Ioannes. Unde impropriae sunt tales locutiones de Christo. Et propterea Magister concedit earum oppositas, cum dicit: « Christus secundum hominem est aliqua substantia non divina », id est non informata divinitate, quia est substantia creata. Ideo sane concedit praemissas et negat conclusionem dicens, peccatum esse in tali illatione[^16].
+Si autem quaeratur, utrum haec sit concedenda: Christus est homo divinus; dicendum, quod
 
 <!-- page 259 -->
+
+non. Nam cum sic dicitur, *divinus* non potest dicere divinitatem per modum *informantis*, nec possessionem per modum *actionis*, sed solum per modum *passionis*, per quem modum dicit Dionysius[^15]: divinissimus Paulus, vel divinissimus Ioannes. Unde impropriae sunt tales locutiones de Christo. Et propterea Magister concedit earum oppositas, cum dicit: « Christus secundum hominem est aliqua substantia non divina », id est non informata divinitate, quia est substantia creata. Ideo sane concedit praemissas et negat conclusionem dicens, peccatum esse in tali illatione[^16].
 
 ### Dub. IV.
 

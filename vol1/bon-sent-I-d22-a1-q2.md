@@ -46,9 +46,11 @@ Secundo quaeritur, utrum Deus habeat unum solum nomen, an plura. Et quod plura, 
 
 5. Item, quamvis una sit prima veritas[^8], tamen articuli fidei sunt multi: si ergo fides de Deo multos articulos credit, et quod corde creditur ad iustitiam oportet ore confiteri ad salutem[^9], multos potest et debet articulos ore confiteri; sed multi articuli uno nomine non expresse et explicite exprimuntur: ergo oportet habere plura nomina.
 
-**Contra:** 1. Hilarius[^10]: «Non sermoni res, sed rei sermo est subiectus»: ergo cum in Deo sit omnimoda realis unitas, ergo et vocis et nominis.
+**Contra:** 1. Hilarius[^10]: «Non sermoni res, sed
 
 <!-- page 393 -->
+
+rei sermo est subiectus»: ergo cum in Deo sit omnimoda realis unitas, ergo et vocis et nominis.
 
 2. Item, omne quod est in Deo, est Deus, ergo quod significat aliquid quod est in Deo, est Deus; sed Deus unus est: ergo omnia[^11] divina nomina habent unum significatum; sed omnia talia sunt synonyma, nominibus autem synonymis non plus dicitur pluribus quam uno: ergo videtur, quod omnia alia ab uno sint praeter necessaria.
 
@@ -90,6 +92,8 @@ ut accipiatur res pro persona. Si autem pro natura, etsi non sit pluralitas in s
 
 ## English
 
+<!-- page 392 -->
+
 ### QUESTION II.
 
 #### *Whether God has one only name, or several.*
@@ -106,7 +110,11 @@ Secondly it is asked, whether God has one only name, or several. And that [he ha
 
 5. Likewise, although there is one first truth[^8], yet the articles of faith are many: if therefore faith concerning God believes many articles, and *what is believed in the heart unto justice must be confessed with the mouth unto salvation*[^9], one can and ought to confess many articles with the mouth; but many articles are not expressly and explicitly expressed by one name: therefore it is necessary to have several names.
 
-**On the contrary:** 1. Hilary[^10]: «It is not the thing that is subject to discourse, but discourse to the thing»: therefore since in God there is altogether real unity, therefore [there is unity] also of speech and of name.
+**On the contrary:** 1. Hilary[^10]: «It is not the thing that is subject to discourse,
+
+<!-- page 393 -->
+
+but discourse to the thing»: therefore since in God there is altogether real unity, therefore [there is unity] also of speech and of name.
 
 2. Likewise, everything which is in God, is God; therefore that which signifies something which is in God, is God; but God is one: therefore all[^11] divine names have one signified; but all such [names] are synonyms, and by synonymous names no more is said by several than by one: therefore it seems that all [names] other than one are beyond what is necessary.
 

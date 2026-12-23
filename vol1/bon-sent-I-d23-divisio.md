@@ -6,9 +6,9 @@ distinctio: 23
 type: divisio
 title_la: "Divisio textus distinctionis XXIII"
 title_en: "Division of the text of Distinction XXIII"
-printed_pages: [404, 405]
-pdf_pages: [506, 507]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 404–405"
+printed_pages: [404]
+pdf_pages: [506]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 404"
 has_scholion: false
 has_apparatus: true
 line_start: 69438
@@ -43,8 +43,6 @@ Ad intelligentiam eorum quae dicuntur in praesenti distinctione de his nominibus
 Primo quaeritur de translatione istorum nominum ad divina.
 
 Secundo de numeratione eorundem in divinis.
-
-<!-- page 405 -->
 
 Circa primum quaeruntur tria.
 

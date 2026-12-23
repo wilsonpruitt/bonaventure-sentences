@@ -6,9 +6,9 @@ distinctio: 22
 type: divisio
 title_la: "Divisio textus distinctionis XXII"
 title_en: "Division of the text of Distinction XXII"
-printed_pages: [389, 390]
-pdf_pages: [491, 492]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 389–390"
+printed_pages: [389]
+pdf_pages: [491]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 389"
 has_scholion: false
 has_apparatus: true
 line_start: 67263
@@ -45,8 +45,6 @@ Ad intelligentiam eorum quae in hac parte dicuntur de nominibus divinis, quatuor
 Primo quaeritur, utrum Deus sit nominabilis.
 
 Secundo, utrum uno[^5] solo nomine, vel pluribus debeat nominari.
-
-<!-- page 390 -->
 
 Tertio, supposito quod plura sint nomina divina, quaeritur, utrum omnia dicantur translative, aut[^6] etiam quaedam dicantur proprie.
 

@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 221 -->
 
 ### Quaestio II. *Utrum Spiritus sanctus a Patre plenius et principalius quam a Filio procedat.*
@@ -40,7 +41,11 @@ Secundo quaeritur, utrum plenius procedat a Patre quam a Filio. Et quod sic, vid
 
 3. Item, plenius procedit aliquid, a quo procedit *proprie* et *principaliter*, quam a quo nec principaliter nec proprie; sed Spiritus sanctus procedit a Patre proprie et principaliter, sicut dicitur in littera[^3] et Augustinus dicit: ergo etc.
 
-4. Item, plenius procedit aliquis ab eo, a quo habet quidquid habet, scilicet *substantiam* et *proprietatem*, quam a quo non habet; sed Spiritus sanctus habet a Patre quod sit, et quod procedat a Patre et Filio[^4]: a Filio autem non habet, quod procedat a Patre, quia tunc Filius daret aliquid Patri: ergo etc.
+4. Item, plenius procedit aliquis ab eo, a quo habet quidquid habet, scilicet *substantiam* et *proprietatem*, quam a quo non habet; sed Spiritus sanctus
+
+<!-- page 222 -->
+
+habet a Patre quod sit, et quod procedat a Patre et Filio[^4]: a Filio autem non habet, quod procedat a Patre, quia tunc Filius daret aliquid Patri: ergo etc.
 
 **Contra. Fundamenta:**
 
@@ -60,13 +65,15 @@ Secundo quaeritur, utrum plenius procedat a Patre quam a Filio. Et quod sic, vid
 
 *Ad 4.* Ad illud quod obiicitur, quod non habet Spiritus sanctus a Filio, quod procedat a Patre; dicendum ad hoc, quod *habere a se* vel *ab alio* non ponit gradum plenitudinis. Unde quamvis Filius divinitatem habeat a Patre, ita[^10] tamen est perfectus Deus ut Pater; et ideo non sequitur, quod plenius a Patre procedat, *quia* principalius. — Quod[^11] obiicitur: *plenius habet quod habet essentiam et proprietatem*; responderi potest interimendo minorem; habet enim Spiritus sanctus a Filio proprietatem, licet non habeat secundum omnem respectum; habet enim processionem a Filio, sed non *ut a Patre*.
 
-<!-- page 223 -->
-
 *Ad 3.* Ad illud quod obiicitur, quod Pater dat Filio auctoritatem; dicendum, quod dando auctoritatem super Spiritum sanctum, nihilominus ex ipso habet auctoritatem[^12], quia ex hoc debet Filius eam referre ad Patrem, quia habet a Patre; et inde est, quod in Filio est *auctoritas* et *subauctoritas*. Unde etiam principaliter producit Spiritum sanctum[^13], sed Pater principalius, quia in eo est tantum *auctoritas*, non *subauctoritas*. *Principalitas* autem dicitur *auctoritas* in divinis.
 
 ### Scholion
 
-**I.** Quo sensu hic intelligenda sint vocabula *plenius*, *principaliter*, *auctoritas*, *subauctoritas*, satis apparet ex ipsis verbis S. Doctoris, hic et infra dub. 3. positis. Negatur, quod Spiritus sanctus *plenius* procedat a Patre quam a Filio, quia hic terminus significat gradus perfectionis, vel saltem connotat compositionem in aliquo; affirmatur vero, quod *principalius* Pater producat Spiritum sanctum, in sensu et ex ratione in q. 1. expressis. Filius autem *principaliter* Spiritum sanctum producere asseritur, quia dat ei quidquid habet; unde dicitur habere *auctoritatem* respectu eiusdem, *subauctoritatem* vero respectu Patris, a quo omnia habet. Habere igitur *auctoritatem* et *principalitatem* nostro Doctori idem est. Unde in fine solut. ad 4. respondet «interimendo» i.e. ut falsam negando minorem. — Hunc modum dicendi, quod Pater principalius producat Filium [scil. Spiritum sanctum], S. Doctor, Magistrum aliosque antiquos theologos secutus, non reprobat. Immerito nonnulli moderni theologi cum Suarez hanc locutionem Seraphici tanquam erroneam reiiciunt. Attendere enim debuissent, ipsum S. Doctorem eam explicasse in sensu certe orthodoxo nec eam commendasse, sed sane explicatam solummodo tolerasse, uti apparet ex ultima propositione in corp. Ad 3. oppositum non respondetur explicite, quia iam solutum est in corp. Quo sensu dici possit, quod Spiritus sanctus *proprie* a Patre procedit, cfr. infra dub. 3.
+**I.** Quo sensu hic intelligenda sint vocabula *plenius*, *principaliter*, *auctoritas*, *subauctoritas*, satis apparet ex ipsis verbis S. Doctoris, hic et infra dub. 3. positis. Negatur, quod Spiritus sanctus *plenius* procedat a Patre quam a Filio, quia hic terminus significat gradus perfectionis, vel saltem connotat compositionem in aliquo; affirmatur vero, quod *principalius* Pater producat Spiritum sanctum, in sensu et ex ratione in q. 1. expressis. Filius autem *principaliter* Spiritum sanctum producere asseritur, quia dat ei quidquid habet; unde dicitur habere *auctoritatem* respectu eiusdem, *subauctoritatem* vero respectu Patris, a quo omnia habet. Habere igitur *auctoritatem* et *principalitatem* nostro Doctori idem est. Unde in fine solut. ad 4. respondet «interimendo» i.e. ut falsam negando minorem. — Hunc modum dicendi, quod Pater principalius producat Filium [scil. Spiritum sanctum], S. Doctor, Magistrum aliosque antiquos theologos secutus, non reprobat. Immerito nonnulli moderni theologi cum Suarez hanc locutionem Seraphici tanquam erroneam reiiciunt. Attendere enim debuissent, ipsum S.
+
+<!-- page 223 -->
+
+Doctorem eam explicasse in sensu certe orthodoxo nec eam commendasse, sed sane explicatam solummodo tolerasse, uti apparet ex ultima propositione in corp. Ad 3. oppositum non respondetur explicite, quia iam solutum est in corp. Quo sensu dici possit, quod Spiritus sanctus *proprie* a Patre procedit, cfr. infra dub. 3.
 
 **II.** Quoad conclusionem cfr. S. Thom., hic q. 1. a. 2; S. I. q. 36. a. 3. ad 2. — B. Albert., hic a. 3. i. — Petr. a Tar., hic q. 1. a. 2. — Richard. a Med., hic q. 2. — Aegid. R., 2. princ. q. 1. — Durand., hic q. 2.
 

@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 988 -->
 
 ### Articulus II. *De eodem peccato quoad conditiones proprias.*
@@ -73,9 +74,11 @@ Ultima tamen ratio videtur ostendere, quod nullo modo debeat dici irremissibile;
 
 *Ad 1, 2.* Ad illud autem quod primo obiicitur in contrarium de auctoritate Domini in Matthaeo, et etiam de Glossa; dicendum, quod tam textus quam Glossa intelligi habet quantum ad privationem remissionis secundum *consuetudinem*, non secundum *possibilitatem* et *aptitudinem*; unde quod Dominus comminatur, quod illud peccatum non remittetur, hoc intelligendum est, non quia remitti non possit, sed quia Deus paucis consuevit remittere. — Vel dicendum, sicut dicit Augustinus[^18], quod intelligitur de peccato in Spiritum sanctum, secundum quod includit impoenitentiam finalem, hoc est, in quo quis perseverat usque ad mortem.
 
+*Ad 3.* Ad illud quod tertio obiicitur de verbo Ieremiae, quod Deus nolebat orari pro desperatis; dicendum, quod hoc non erat, quia nullo modo possent ad bonum converti vel redire; hoc enim potuissent, si Deus vellet eos specialiter visitare;
+
 <!-- page 991 -->
 
-*Ad 3.* Ad illud quod tertio obiicitur de verbo Ieremiae, quod Deus nolebat orari pro desperatis; dicendum, quod hoc non erat, quia nullo modo possent ad bonum converti vel redire; hoc enim potuissent, si Deus vellet eos specialiter visitare; sed quia ipsi non merebantur, et Deus occulto suo iudicio nolebat eis manum misericordiae[^19] ampliare. Hinc est, quod praevidens et suum iudicium et eorum impoenitentiam, hoc Prophetae praedicebat; et ita ex hoc non habetur, quod illud peccatum non posset remitti, sed quia illud illis nolebat Deus remittere, et quod illi finaliter in impoenitentia remansuri erant, quamvis possent ab ea discedere.
+sed quia ipsi non merebantur, et Deus occulto suo iudicio nolebat eis manum misericordiae[^19] ampliare. Hinc est, quod praevidens et suum iudicium et eorum impoenitentiam, hoc Prophetae praedicebat; et ita ex hoc non habetur, quod illud peccatum non posset remitti, sed quia illud illis nolebat Deus remittere, et quod illi finaliter in impoenitentia remansuri erant, quamvis possent ab ea discedere.
 
 *Ad 4.* Ad illud quod obiicitur, quod tanta est huius peccati labes, quod poenitere non possit; dicendum, quod Augustinus[^20] illud verbum retractat et explanat, hoc non esse dictum per privationem omnimodae possibilitatis, cum Deus convertat desperatissimos, sed per privationem *facilitatis*; unde non solummodo consuevit aliquid dici impossibile, quod nullo modo potest fieri, sed etiam quod difficulter fit[^21].
 

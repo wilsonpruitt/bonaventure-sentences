@@ -73,13 +73,13 @@ Dico ergo, quod caritas amore amicitiae nullo modo est amabilis, quia non est be
 
 Et quod obiicitur, quod specialia[^17] non reflectuntur; dicendum, quod reflexio in forma aliquando venit ex natura[^18]; et sic est in generalibus; aliquando venit ratione eius, in quo est; et sic est in formis, quae sunt in potentiis natis supra se converti, et in quantum supra se convertuntur. Et quoniam potentia cognitiva se ipsam cognoscit, «et voluntas est instrumentum se ipsum movens[^19]», ideo per scientiam aliquis se et scientiam novit, et per caritatem se et ipsam diligit.
 
-<!-- page 298 -->
-
 Et si quaeratur[^20] ratio, quare potentia intellectiva nata est supra se redire et voluntas, alibi dicetur[^21]: sed modo tantum sufficiat, quia sunt simplices potentiae et in substantia simplici fundatae et organo non alligatae; et ideo patet, quod non est simile illud quod obiici consuevit: in sensibus alia est potentia, quae[^22] videt, et alia, quae videt, se videre: quod similiter debeat esse in intellectu.
 
 ### Scholion
 
 **I.** Primo in genere quaestio resolvitur affirmative et per duplicem conclusionem, scilicet respectu caritatis increatae et creatae. Deinde quoad habitum creatum accuratius determinatur, qua specie amoris triplicis sit diligendus.
+
+<!-- page 298 -->
 
 **II.** Solut. ad 1. praesupponit, quod *obiectum caritatis in genere sumtae est duplex*. Vel enim ipsum est capax beatitudinis, vel solummodo est medium, per quod possit quis adiuvari, ut beatificetur. Ad primum genus pertinent illa tria a S. Augustino enumerata, unde haec amore amicitiae diligi possunt; ad secundum genus omnis creatura pertinet, et sic omnis creatura ut medium ad summum bonum diligi potest. Cfr. supra d. 1. a. 1. q. 2. ad 1.
 

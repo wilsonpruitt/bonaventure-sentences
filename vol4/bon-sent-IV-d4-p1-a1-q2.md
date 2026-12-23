@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 96 -->
 
 ### Quaestio II. *Utrum baptismus deleat omnem poenam.*
@@ -57,9 +58,11 @@ Propter hoc est quaestio: cum bonus medicus intendat semper radicem morbi curare
 
 Ratio autem huius est, quia Deus ad hoc ipsum non ordinavit. Et ratio, quare non ordinavit, est, quia congruum fuit, quod huiusmodi poenalitates in nobis relinqueret, et hoc ad manifestandam aequitatem divini iudicii, ad demonstrandum meritum passionis Christi, ad promovendum meritum liberi arbitrii. — Ad manifestandam aequitatem divini iudicii, ut illa sententia, quam dictaverat de morte Adae et posterorum eius, immobilis permaneret: unde ab illa nemo evadit. — Ad ostendendum fructum passionis Christi: quia, si Dominus curaret naturam et fomitem, filius nasceretur immunis a culpa nec indigeret regenerari a Christo; ideo, ut omnes se ipsius passione noscant egere, data est virtus Sacramento a passione, sive ad hoc ordinatum est, ut poenas remittat personales, non naturales, quia remedium respicit personam, non naturam[^10] — ad amplificandum meritum liberi arbitrii; promovent enim ad bonum multiplex huiusmodi poenalitates.
 
+Dantur enim propter *humilitatem,* Iob sexto[^11]: *Sagittae Domini militant in me, quarum indignatio* etc. Propter *timoris incussionem,* Iob sexto: *Terrores Domini militant contra me.* Propter sui ipsius cognitionem, Isaiae vigesimo octavo: *Tantummodo sola vexatio dabit intellectum* etc. Propter *stimulationem ad bonum,*
+
 <!-- page 98 -->
 
-Dantur enim propter *humilitatem,* Iob sexto[^11]: *Sagittae Domini militant in me, quarum indignatio* etc. Propter *timoris incussionem,* Iob sexto: *Terrores Domini militant contra me.* Propter sui ipsius cognitionem, Isaiae vigesimo octavo: *Tantummodo sola vexatio dabit intellectum* etc. Propter *stimulationem ad bonum,* Michaeae secundo: *Surgite et ite, quia non habetis hic requiem.* Propter *exemplum non peccandi,* Zachariae decimo tertio: *Adam exemplum meum ab adolescentia mea.* In *exercitium virtutum,* Iudicum tertio[^12]: *Hae sunt gentes, quas reliquit Dominus, ut erudiret Israel.* Propter hoc, ut sint *signum adoptionis filiorum,* ad Hebraeos duodecimo: *Si extra disciplinam estis* etc. Propter hoc etiam, ut nemo hoc accipiat in *retributionis praemium,* ne scilicet homines propter hoc ad baptismum venirent. Si enim daretur ibi immortalitas, propter hoc plures accederent quam propter gratiam, «nec fides tunc haberet meritum, cui humana ratio praeberet experimentum[^13]». — Prima igitur ratio, quae dicit, quod remanet poena corporalis; concedenda est.
+Michaeae secundo: *Surgite et ite, quia non habetis hic requiem.* Propter *exemplum non peccandi,* Zachariae decimo tertio: *Adam exemplum meum ab adolescentia mea.* In *exercitium virtutum,* Iudicum tertio[^12]: *Hae sunt gentes, quas reliquit Dominus, ut erudiret Israel.* Propter hoc, ut sint *signum adoptionis filiorum,* ad Hebraeos duodecimo: *Si extra disciplinam estis* etc. Propter hoc etiam, ut nemo hoc accipiat in *retributionis praemium,* ne scilicet homines propter hoc ad baptismum venirent. Si enim daretur ibi immortalitas, propter hoc plures accederent quam propter gratiam, «nec fides tunc haberet meritum, cui humana ratio praeberet experimentum[^13]». — Prima igitur ratio, quae dicit, quod remanet poena corporalis; concedenda est.
 
 **Ad argumenta pro parte affirmativa:**
 

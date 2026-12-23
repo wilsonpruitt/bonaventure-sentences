@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 922 -->
 
 ### Quaestio II. *Utrum quantum quis intendit, tantum faciat.*
@@ -33,9 +34,11 @@ Secundo quaeritur, utrum quantum quis intendit[^1][^2], tantum faciat, ut sicut 
 
 2. Item, hoc videtur ratione[^3]. Omne agens per intentionem praefigit sibi finem, ad quem opus suum mensurat[^7]: ergo si omne opus morale est ab agente per intentionem, omnis operis moralis mensuratio attenditur in comparatione eius ad finem. Sed comparatio ad finem est intentio[^4]: ergo quantitas omnis operis moralis penes intentionem attenditur[^5].
 
-3. Item, secundum quantitatem caritatis attenditur meritum exterioris operis, et secundum magnitudinem libidinis attenditur magnitudo exterioris peccati. Si ergo caritas, ut dicit Bernardus[^8], respicit intentionem, et similiter libido, quae dicit quietationem in bono creato; ergo videtur, quod quantitas omnis operis moralis secundum intentionem mensuretur[^9].
+3. Item, secundum quantitatem caritatis attenditur meritum exterioris operis, et secundum magnitudinem libidinis attenditur magnitudo exterioris
 
 <!-- page 923 -->
+
+peccati. Si ergo caritas, ut dicit Bernardus[^8], respicit intentionem, et similiter libido, quae dicit quietationem in bono creato; ergo videtur, quod quantitas omnis operis moralis secundum intentionem mensuretur[^9].
 
 4. Item, si aliquod opus de natura sui generis est veniale peccatum, nihilominus ille qui facit illud, mortaliter peccat, si intendit peccare mortaliter; hoc autem non esset, nisi opus reciperet quantitatem in genere moris ab intentione: ergo etc.
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 354 -->
 
 ### Quaestio IV. *Utrum opera satisfactoria, facta extra caritatem, adveniente caritate, reviviscant sive vivificentur.*
@@ -34,9 +35,11 @@ Quarto quaeritur, utrum opera satisfactoria, facta extra caritatem, adveniente c
 
 2. Item, baptismus acceptus a ficto extra caritatem, adveniente caritate, incipit valere[^2]: ergo similiter, cum satisfactio sit opus sacramentale, poterit valere, adveniente caritate. Si dicas, quod non est simile, quia in baptismo imprimitur character; contra hoc est de restitutione, quae tunc valet ad salutem, cum advenit caritas, nec oportet iterari.
 
-3. Item, facilius est in natura vivificare quod non[^3] vixit, quam quod vixit et est mortuum sive mortificatum — primum enim est naturale, secundum supra naturam — ergo cum opera mortificata adveniente caritate, vivificentur, multo magis mortua, vel saltem aequaliter.
+3. Item, facilius est in natura vivificare quod non[^3] vixit, quam quod vixit et est mortuum sive mortificatum — primum enim est naturale, secundum supra
 
 <!-- page 355 -->
+
+naturam — ergo cum opera mortificata adveniente caritate, vivificentur, multo magis mortua, vel saltem aequaliter.
 
 4. Item, bonum *moris* magis propinquum est gratiae quam bonum *naturae*; sed *naturalia*[^4] vivificantur et gratia informantur: ergo et *bona in genere* prius facta.
 

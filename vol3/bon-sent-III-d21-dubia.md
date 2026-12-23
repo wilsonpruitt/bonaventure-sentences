@@ -35,13 +35,15 @@ In parte ista sunt quaestiones circa litteram, et primo quaeritur de hoc quod di
 
 ### Dub. II.
 
-Item quaeritur de hoc quod dicit: *Caro animam posuit, quando exspiravit.* Videtur enim, quod potius deberet dicere e converso, quod anima posuit carnem, quia plus habet virtutem anima super carnem, quam caro super animam. — Item, in resurrectione potius dicitur anima resumsisse carnem, quam caro animam: ergo in morte potius deberet dici anima[^p447-1] posuisse carnem, quam e converso.
+Item quaeritur de hoc quod dicit: *Caro animam posuit, quando exspiravit.* Videtur enim, quod
+
+<!-- page 447 -->
+
+potius deberet dicere e converso, quod anima posuit carnem, quia plus habet virtutem anima super carnem, quam caro super animam. — Item, in resurrectione potius dicitur anima resumsisse carnem, quam caro animam: ergo in morte potius deberet dici anima[^p447-1] posuisse carnem, quam e converso.
 
 **Respondeo:** Dicendum, quod magis dicitur de carne, quod posuerit animam, quam e converso, non quia caro virtutem habuit[^p447-2] super animam, sed quia, carne remanente, anima a carne discessit; et quia per animam intelligitur vita, quae magis habet rationem pretii; et quoniam etiam anima praesidebat carni: ideo magis de carne dicitur deponi, quam e converso.
 
 Et per hoc patet responsio ad obiecta. Non enim dicitur caro posuisse animam, quasi hoc[^p447-3] caro propria virtute fecerit; sed quia virtus divina aderat unita carni, sine cuius permissione anima non poterat deponi de carne[^p447-4].
-
-<!-- page 447 -->
 
 ### Dub. III.
 
@@ -65,13 +67,15 @@ In this part are questions concerning the text, and first there is inquiry conce
 
 ### Doubt II.
 
-Likewise there is inquiry concerning what he says: *The flesh laid down the soul, when it expired.* For it seems that he ought rather to say the opposite, namely that the soul laid down the flesh, because the soul has more power over the flesh than the flesh over the soul. — Likewise, in the resurrection the soul is rather said to have taken up the flesh again than the flesh the soul: therefore in death it ought rather to be said that the soul[^p447-1] laid down the flesh than the converse.
+Likewise there is inquiry concerning what he says: *The flesh laid down the soul, when it expired.*
+
+<!-- page 447 -->
+
+For it seems that he ought rather to say the opposite, namely that the soul laid down the flesh, because the soul has more power over the flesh than the flesh over the soul. — Likewise, in the resurrection the soul is rather said to have taken up the flesh again than the flesh the soul: therefore in death it ought rather to be said that the soul[^p447-1] laid down the flesh than the converse.
 
 **I respond:** It must be said that it is rather said of the flesh that it laid down the soul than the converse — not because the flesh had power[^p447-2] over the soul, but because, the flesh remaining, the soul departed from the flesh; and because by the soul life is understood, which has more the character of a thing of price; and because also the soul presided over the flesh: therefore it is rather said of the flesh that it is laid down than the converse.
 
 And by this the reply to the objections is made clear. For the flesh is not said to have laid down the soul as though it[^p447-3] did this by its own proper power; but because the divine power was present, united to the flesh, without whose permission the soul could not be laid down from the flesh.[^p447-4]
-
-<!-- page 447 -->
 
 ### Doubt III.
 

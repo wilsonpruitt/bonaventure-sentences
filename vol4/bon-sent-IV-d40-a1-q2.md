@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 849 -->
 
 ### Articulus Unicus. *De cognatione carnali sive consanguinitate.*
@@ -48,9 +49,11 @@ Secundo quaeritur, utrum consanguinitas matrimonio praebeat impedimentum. Et quo
 
 3. Item, quod est contra bonum prolis impedit matrimonium; sed contrahere cum consanguinea est contra bonum prolis: ergo etc. Probatio *minoris*: Gregorius dicit, et habetur in littera[^p849-5]: «Quaedam lex Romana permittit, ut duorum fratrum aut duarum sororum filius et filia sibi matrimonialiter copulentur; sed experimento didicimus, ex tali copula sobolem non posse succrescere».
 
-4. Item, matrimonium est vinculum honestatis, sicut supra[^p849-6] ostensum est; sed naturalis honestas refugit revelare ignominiam et turpitudinem propinqui: si ergo haec turpitudo revelatur in coitu; quicumque cognoscit propinquam, facit contra honestatem naturalem. Si ergo matrimonium honestum est; cum consanguinitas sit contra honestatem, consanguinitas impedit matrimonium.
+4. Item, matrimonium est vinculum honestatis, sicut supra[^p849-6] ostensum est; sed naturalis honestas refugit revelare ignominiam et turpitudinem propinqui: si ergo haec turpitudo revelatur in coitu; quicumque
 
 <!-- page 850 -->
+
+cognoscit propinquam, facit contra honestatem naturalem. Si ergo matrimonium honestum est; cum consanguinitas sit contra honestatem, consanguinitas impedit matrimonium.
 
 > **Conclusio.** Consanguinitas impedit matrimonium in aliquo propter dictamen legis naturae, in aliquo propter prohibitionem legis divinae, in aliquo propter statutum Ecclesiae.
 

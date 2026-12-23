@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 406 -->
 
 ### Articulus II. *De poenitentia post baptismum, quae est de mortalibus.*
@@ -53,13 +54,15 @@ Circa primum ostenditur, quod necesse est poenitere de peccatis commissis per ig
 
 2. Item, incognita bona non possumus amare[^5]: ergo nec incognita mala possumus odire nec detestari: ergo de his non est poenitentia.
 
-3. Item, nullo iure sumus certi, utrum offendimus Deum per ignorantiam; sed nullus tenetur agere aliquid ex praecepto, nisi ad quod habet certitudinem ex aliquo iure: ergo nullus tenetur poenitere de commissis per ignorantiam.
+3. Item, nullo iure sumus certi, utrum offendimus Deum per ignorantiam; sed nullus tenetur
+
+<!-- page 407 -->
+
+agere aliquid ex praecepto, nisi ad quod habet certitudinem ex aliquo iure: ergo nullus tenetur poenitere de commissis per ignorantiam.
 
 4. Item, de solis illis tenemur poenitere, de quibus tenemur confiteri; sed sola illa tenemur confiteri, quae possumus veraciter enarrare, et illa sola possumus veraciter enarrare, quae novimus; quia, si dubia vel ignorata asseramus, est mendacium[^6]: ergo cum ignoranter commissa nesciamus esse peccata, non possumus ea veraciter confiteri: ergo nec tenemur de his aliquo modo poenitere.
 
 > **Conclusio.** De peccatis commissis per ignorantiam necesse est adhibere diligentiam, ut sciantur, atque poenitere in generali, non autem in speciali.
-
-<!-- page 407 -->
 
 **Respondeo:** Dicendum, quod poenitere de aliquo est dupliciter, scilicet in *generali* et in *speciali*: in *generali*, quando homo dolet generaliter de omni offensa Dei, quam fecit; in *speciali*, quando dolet de hac vel illa. — Dico ergo, quod de peccatis commissis per ignorantiam debet poenitere in *generali* et dicere cum Propheta[^7]: *Delicta iuventutis meae et ignorantias meas* etc.; in *speciali* vero non tenetur poenitere, sed tenetur facere quod in se est, ut sciat et ut peccata recognoscat. Committuntur enim peccata per ignorantiam *iuris*; et tunc, cognito iure, scit, se peccasse, ut puta qui fornicatus est ignorans, illud esse peccatum. Committuntur etiam per ignorantiam *facti*, diligentia debita non adhibita; et tunc cognoscuntur, Domino revelante; unde tenetur orare, ut Dominus parcat ei, vel revelet.
 

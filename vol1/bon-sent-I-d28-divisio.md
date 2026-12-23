@@ -6,9 +6,9 @@ distinctio: 28
 type: divisio
 title_la: "Commentarius in Distinctionem XXVIII — De proprietate non personali, quae est innascibilitas. Divisio textus."
 title_en: "Commentary on Distinction XXVIII — On the non-personal property, which is unbegottenness. Division of the text."
-printed_pages: [495, 496]
-pdf_pages: [85, 86]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 495–496"
+printed_pages: [495]
+pdf_pages: [85]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 495"
 has_scholion: false
 has_apparatus: true
 word_count_latin: 492
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 495 -->
 
 ## Commentarius in Distinctionem XXVIII.
@@ -43,8 +44,6 @@ Item prima pars habet quatuor partes. In prima ostendit, quid sit significatum h
 
 *Sciendum quoque est, quod sicut solus Filius.* Haec est secunda pars huius partis[^4], in qua incidenter determinat de proprietate Filii sive Nati; et haec habet duas partes secundum duo, quae ibi tangit. Quia enim supra dictum fuerat, quod sapientia diceret commune, imago proprium, et ideo quia hoc posset generare dubium, quia invenimus e contrario aliquando, ideo primo ostendit, quod sapientia *nata* proprie dicitur de Filio. Secundo vero ostendit, quod imago aliquando accipitur essentialiter, ibi: *Illud etiam sciri oportet.*
 
-<!-- page 496 -->
-
 ### Tractatio quaestionum.
 
 Ad intelligentiam eorum quae dicuntur in praesenti distinctione, quatuor quaeruntur.
@@ -60,6 +59,7 @@ Quarto et ultimo quaeritur, utrum improcessibilitas dicat aliquam notionem in Pa
 ---
 
 ## English
+
 <!-- page 495 -->
 
 ## Commentary on Distinction XXVIII.
@@ -75,8 +75,6 @@ Above, the Master treated of the properties which are of the persons and persona
 Likewise the first part has four parts. In the first he shows what is the signification of this name *unbegotten* in itself, showing that it is proper to the person of the Father, distinct from paternity, and said according to relation. Second, he determines its signification in an equivalent expression, as in this name *not begotten*, and in this name *unbegettable*, there: *"Therefore it is wont to be asked whether, just as the only etc."* Third[^2], he determines the use of this name, showing that, although it does not arise from Scripture, it is nevertheless permitted to use it — although Ambrose seems to say the contrary, for he does this in order to refute heretics — and this he does there: *"This too must not be passed over in silence."* In the fourth, however, he determines[^3] a certain difficulty which arises from what has been previously determined, there: *"Furthermore, it is wont to be asked etc."*
 
 *"It must also be known, that just as only the Son."* This is the second part of this part[^4], in which he incidentally determines concerning the property of the Son, or of the Begotten One; and this has two parts according to the two points which he touches there. For since it had been said above that *wisdom* expresses what is common, *image* what is proper, and therefore — because this could give rise to a difficulty, since we sometimes find the contrary — he therefore first shows that *born* wisdom is properly said of the Son. Second, however, he shows that *image* is sometimes taken essentially, there: *"This too must be known."*
-
-<!-- page 496 -->
 
 ### Treatment of the questions.
 

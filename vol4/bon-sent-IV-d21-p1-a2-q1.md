@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum in purgatorio post hanc vitam fiat purgatio aliqua ab aliqua culpa, an solum a poena"
 title_en: "Whether in purgatory after this life there is any purgation from any fault, or only from pain"
-printed_pages: [550, 551, 552, 553]
-pdf_pages: [570, 571, 572, 573]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 550–553"
+printed_pages: [551, 552, 553]
+pdf_pages: [571, 572, 573]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 551–553"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF column bands (raw lines 60694–60970), fresh literal English translation, full apparatus from raw OCR (18 entries: 10 on p. 551 + 8 on p. 552), the Articulus II scholion (§I–§II) rendered IN FULL here, covering the article's q1 (this chunk) and sibling a2-q2 (2026-06-24)"
@@ -24,14 +24,13 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 550 -->
+
+<!-- page 551 -->
 
 ### Articulus II. *De purgatione, quae fit per purgatorium.*
 ### Quaestio I. *Utrum in purgatorio post hanc vitam fiat purgatio aliqua ab aliqua culpa, an solum a poena.*
 
 Consequenter quantum ad secundum articulum quaeritur de purgatione, quae fit per purgatorium. De qua duo quaeruntur. Primo quaeritur, utrum in purgatorio post hanc vitam fiat aliqua purgatio ab aliqua culpa, an solum a poena. Secundo, utrum purgatio illa fiat per ignem materialem.
-
-<!-- page 551 -->
 
 Quantum ergo ad primum ostenditur, quod fiat ibi purgatio a culpa:
 

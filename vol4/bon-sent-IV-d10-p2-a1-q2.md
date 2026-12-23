@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-### Quaestio II. *Utrum virtus transsubstantiandi sit nobilior virtute concipiendi Christum.*
-
 <!-- page 229 -->
+
+### Quaestio II. *Utrum virtus transsubstantiandi sit nobilior virtute concipiendi Christum.*
 
 Secundo quaeritur de virtute transsubstantiandi per comparationem ad virtutem concipiendi. Et quod virtus transsubstantiandi sit nobilior, ostenditur sic.
 

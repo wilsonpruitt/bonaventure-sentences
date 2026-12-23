@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1021 -->
 
 ### SECTIO II.
@@ -81,9 +82,11 @@ Tertii dicunt, quod sunt secundum *substantiam* et *qualitates* et *actus*. Sed 
 
 Et ideo aliter dicendum, quod elementa manent in corpore illo secundum *substantiam* et *qualitates* et *operationes*. Sed attendendum, quod quadruplex est operatio: una quantum ad *constitutionem*, et haec est mixtionis; alia quantum ad *conservationem*, et haec est ministerialis delatio caloris vitalis per corpus; tertia est pugnae *ordinans ad dissolutionem*; quarta exterioris impressionis, per quam alicuius elementi *operatio intenditur et pugna oritur*. Primae duae operationes manebunt; secundae duae non manebunt, quae[^p1022-10] ordinant ad dissolutionem; et ideo corpus erit indissolubile.
 
-Ratio autem, quare non manent, est triplex. Prima est temperata mixtio, confringens contrarietatem; secunda est elementarium appetituum quietatio; tertia est animae influentis conservatio. Et ratione primi non pugnant, ratione secundi non possunt pugnare, ratione tertii necesse habent quiescere[^p1023-1].
+Ratio autem, quare non manent, est triplex. Prima est temperata mixtio, confringens contrarietatem; secunda
 
 <!-- page 1023 -->
+
+est elementarium appetituum quietatio; tertia est animae influentis conservatio. Et ratione primi non pugnant, ratione secundi non possunt pugnare, ratione tertii necesse habent quiescere[^p1023-1].
 
 **Ad argumenta:**
 
@@ -112,6 +115,7 @@ De utraque huius articuli quaestione praeter locos citt. B. Albert., d. 44. a. 2
 ---
 
 ## English
+
 <!-- page 1021 -->
 
 ### SECTION II.
@@ -140,9 +144,11 @@ As to the first, then, one proceeds thus, and it is shown that it is not passibl
 
 3. Likewise, if it were to suffer inwardly, then at some time it would be corrupted; but the soul rejoices in its union to the body, and the joy of beatitude is perpetual and secure[^p1021-6]; but this would not be so, if it were dissoluble: therefore etc.
 
-4. Likewise, the glorified soul is the most perfect of all forms; but the case is such that some form is so noble that it wholly terminates the appetite of its matter, as the form of the fifth body[^p1021-7]: therefore much more strongly does the glorified soul terminate the appetite of its body. But a form terminating the appetite of matter makes it incorruptible: therefore etc.
+4. Likewise, the glorified soul is the most perfect of all forms; but the case is such that some form is so noble that it wholly terminates the appetite of its matter, as the form of the fifth body[^p1021-7]: therefore much more strongly does the glorified soul terminate the appetite of its body. But a form terminating the appetite of matter makes it incorruptible:
 
 <!-- page 1022 -->
+
+therefore etc.
 
 **On the contrary:** 1. Everything composed of contraries is corruptible and passible; but the glorified body is of this sort: therefore etc. — If you say that the contraries do not remain, because contraries are not according to substance but according to qualities, and they remain according to substance, not according to qualities; on the contrary: «From glorified bodies, as Augustine says[^p1022-1], the vices will be taken away, and the nature will be preserved»; but the elemental qualities are natural to them: therefore they will remain. — If you say that they remain according to essence, not according to act; on the contrary: each thing is nobler when it is joined to act than when it is not: therefore etc. — If you say that that act belongs to imperfection; on the contrary: it is impossible for several elements to come to the constitution of one body except through mixture, therefore it is necessary that the elements be mixed; but where there is mixture, there is necessarily mutual action and passion and a breaking of the qualities; and where these are, the elements are in their acts[^p1022-2]: therefore etc.
 
@@ -166,9 +172,11 @@ A third group say that they are there according to *substance* and *qualities* a
 
 And therefore it must be said otherwise, that the elements remain in that body according to *substance* and *qualities* and *operations*. But it must be noted that operation is fourfold: one as regards *constitution*, and this is the operation of mixture; another as regards *conservation*, and this is the ministerial conveying of vital heat through the body; the third is that of conflict, *ordering toward dissolution*; the fourth is that of external impression, through which *the operation of some element is intensified and conflict arises*. The first two operations will remain; the second two will not remain, which[^p1022-10] order toward dissolution; and therefore the body will be indissoluble.
 
-But the reason why they do not remain is threefold. The first is the tempered mixture, breaking contrariety; the second is the quieting of the elemental appetites; the third is the conservation of the soul flowing in. And by reason of the first they do not fight, by reason of the second they cannot fight, by reason of the third they must be at rest[^p1023-1].
+But the reason why they do not remain is threefold. The first is the tempered mixture, breaking contrariety;
 
 <!-- page 1023 -->
+
+the second is the quieting of the elemental appetites; the third is the conservation of the soul flowing in. And by reason of the first they do not fight, by reason of the second they cannot fight, by reason of the third they must be at rest[^p1023-1].
 
 **To the arguments:**
 

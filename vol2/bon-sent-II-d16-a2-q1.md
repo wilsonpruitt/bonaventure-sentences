@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 399 -->
 
 ### Articulus II. *De imagine secundum considerationem relatam.*
@@ -36,11 +37,13 @@ Secundo, utrum principalius in viro quam in femina.
 
 Tertio, utrum principalius reperiatur in cognitiva quam in affectiva[^1].
 
-<!-- page 400 -->
-
 ### Quaestio I. *Utrum imaginis ratio principalius reperiatur in Angelo quam in anima.*
 
-Circa primum sic proceditur et quaeritur, utrum ratio imaginis principalius reperiatur in Angelo quam in anima. Et quod sic, videtur.
+Circa primum sic proceditur et quaeritur, utrum ratio imaginis principalius reperiatur in Angelo
+
+<!-- page 400 -->
+
+quam in anima. Et quod sic, videtur.
 
 *Argumenta pro parte affirmativa.*
 

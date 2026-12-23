@@ -44,9 +44,11 @@ Tertio quaeritur, utrum catholice possimus dicere plures deos. Et quod sic, oste
 
 4. Item, ad numerationem alicuius veram non plura requiruntur quam vera multiplicatio suppositorum et formae; sed haec est in Deo, quia tres sunt personae divinae; *persona* dicit suppositum, *divinae*[^3] formam: ergo etc.
 
-5. Item, cum omne generale contingat specificari, et *persona* sit nomen generale, videtur quod possit specificari, cum dicitur: *tres personae*, ut dicatur adhuc specialius qui tres; sed hoc non potest esse, nisi addatur nomen commune tribus, nec est aliud dare quam hoc nomen *Deus*: ergo etc.[^4]
+5. Item, cum omne generale contingat specificari, et *persona*
 
 <!-- page 415 -->
+
+sit nomen generale, videtur quod possit specificari, cum dicitur: *tres personae*, ut dicatur adhuc specialius qui tres; sed hoc non potest esse, nisi addatur nomen commune tribus, nec est aliud dare quam hoc nomen *Deus*: ergo etc.[^4]
 
 **Contra:** 1. Quod non dicatur catholice, patet ex mandatis, Deuteronomii sexto[^5]: *Audi Israel, Deus tuus Deus unus est*. Item in Symbolo[^6]: «Non tres dii, sed unus est Deus».
 

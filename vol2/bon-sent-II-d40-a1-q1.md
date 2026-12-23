@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 920 -->
 
 ### Articulus I. *De bonitate, quam opera ab intentione recipiunt.*
@@ -53,9 +54,11 @@ Circa primum sic proceditur et quaeritur, utrum qualitas operum semper respondea
 
 **Sed contra:** 1. Hugo de sancto Victore[^8]: « Amor transformat amantem in amatum »; hoc autem non dicitur e converso: ergo qualiscumque sit intentio, si voluntas velit malum, necesse est, eam effici malam: ergo non videtur, quod qualitas operis correspondeat qualitati intentionis.
 
-2. *Item*, Philosophus[^9] dicit, quod « aliqua sunt quae mox nominata coniuncta sunt malo », et talia dicunt theologi esse mala secundum se: si igitur in talibus actibus inseparabiliter adhaeret malitia, videtur, quod huiusmodi actus non possint fieri boni ex intentione nostra.
+2. *Item*, Philosophus[^9] dicit, quod « aliqua sunt quae mox nominata coniuncta
 
 <!-- page 921 -->
+
+sunt malo », et talia dicunt theologi esse mala secundum se: si igitur in talibus actibus inseparabiliter adhaeret malitia, videtur, quod huiusmodi actus non possint fieri boni ex intentione nostra.
 
 3. *Item*, aliquid est malum, quod est contra Dei mandatum; sed intentio nostra non potest divinum mandatum infringere: ergo non potest facere, quod homo faciendo contra Dei mandatum non peccet: igitur quantumcumque bonum intendat, si contra Dei mandatum faciat, non erit bonum, sed malum: ergo non est generaliter verum, quod qualitas operis a qualitate intentionis causetur.
 
@@ -73,7 +76,11 @@ Quaelibet autem harum opinionum verum dicit, si recte intelligatur. Intentionis 
 
 Alio modo dicitur intentio bona, quia illud quod finaliter intendit, est bonum, et mala, quia illud quod finaliter intendit, est malum. Et hoc modo non est generaliter verum, quod qualitas operis causetur a qualitate intentionis; et hoc dico quantum ad qualitatem, quae est bonitas. Si quis enim mentitur, utpote ad liberationem innocentis, vel furatur, ut pascat pauperem, non dicitur bene facere, sicut dicit Augustinus[^16], et etiam Apostolus: *Non sunt facienda mala, ut eveniant bona.* — Quantum autem ad qualitatem malitiae, non habet instantiam; immo necessario malitia operis correspondet intentioni male intendenti. Qualecumque enim sit opus, dum faciat illud homo mala intentione, Deus, *qui scrutatur corda*[^17], malum reputat. Cum enim ad bonitatem operis necessario requiratur intentio boni finis, sola illa desistente, opus iudicatur esse malum; non tamen, illa sola assistente, iudicatur esse bonum, quia plura exiguntur ad construendum quam ad destruendum.
 
-Ex his patet responsio ad quaestionem propositam, et etiam ad obiecta pro magna parte. Nam obiecta, quae probant, quod veritas[^19] operis non correspondet bonitati intentionis, loquuntur de bonitate intentionis, prout respicit ipsum finem; et sic verum concludunt, quia ad hoc, quod opus sit bonum, non sufficit, quod homo intendat bonum, sed etiam exigitur, quod recta via tendat ad bonum. — Argumenta vero ad oppositum pro magna parte procedunt alia via, videlicet prout intentio dicitur esse bona, non solum quia intentum est bonum, sed etiam quia ordinatio est bona.
+Ex his patet responsio ad quaestionem propositam, et etiam ad obiecta pro magna parte. Nam obiecta, quae probant, quod veritas[^19] operis non correspondet
+
+<!-- page 922 -->
+
+bonitati intentionis, loquuntur de bonitate intentionis, prout respicit ipsum finem; et sic verum concludunt, quia ad hoc, quod opus sit bonum, non sufficit, quod homo intendat bonum, sed etiam exigitur, quod recta via tendat ad bonum. — Argumenta vero ad oppositum pro magna parte procedunt alia via, videlicet prout intentio dicitur esse bona, non solum quia intentum est bonum, sed etiam quia ordinatio est bona.
 
 *Ad 1, 2, 3.* Et sic intelligitur auctoritas Ambrosii, qua dicitur: « Affectus tuus operi tuo nomen imponit », et ratio secunda et tertia. Nam voluntas non dicitur esse bona in se nec etiam bona arbor ex bonitate intentionis, nisi secundum quod intentio dicitur esse bona, quia bono modo ad bonum finem tendit.
 
@@ -82,8 +89,6 @@ Ex his patet responsio ad quaestionem propositam, et etiam ad obiecta pro magna 
 *Ad 5.* Ad illud quod obiicitur, quod intentio potius debet influere in opus, quam e converso; dicendum, quod opus non facit intentionem malam aliquid influendo, sed potius deficiendo. Quia enim opus de se inordinatum est, et intentio non potest illud ordinare; hinc est, quod dum illi operi se applicat, se ipsam deordinat.
 
 *Ad 6.* Ad illud quod obiicitur, quod privatio intentionis privat malitiam ab actu; dicendum, quod non est simile, pro eo quod privatio intentionis dicitur privare malitiam ab actu, non quia aliquid intentionis conferat ipsi actui, sed potius, quia trahit actum illum extra genus moris; quia non est opus morale, nisi quod fit ex intentione. Et ideo consimilis est modus arguendi in ista ratione et in praecedenti, qua arguebatur ex comparatione mali ad bonum. Non enim valet: sufficit ad destruendum: ergo sufficit ad ponendum.
-
-<!-- page 922 -->
 
 ### Scholion
 **I.** Quaestio est de bonitate, quam intentio vel bona voluntas communicare possit operibus sive actibus exterioribus. De bonitate, quam voluntas ipsa habet ex fine, cfr. supra d. 38. a. I. q. I. — Duae opiniones, quas S. Bonav. ex Magistro hic refert, apta distinctione conciliantur. Nam manifestum est, quod si intentio sumitur pro motu voluntatis ordinantis opus in finem, ille motus non potest esse bonus, « nisi ordo sit rectus, nec ordo rectus, nisi extrema convenienter ordinentur » (Petr. a Tar., hic q. 1. a. 1.). Alex. Hal., 96. m. 3. a. I. § 2. — Scot., hic q. unica n. 3. 4. — S. Thom., hic a. 2; S. I. II. q. 19. a. 7, q. 20. a. 2. — B. Albert., S. p. II. tr. 22. q. 138. m. 1. 2. — Petr. a Tar., loc. cit. — Richard. a Med., hic a. I. q. I. — Aegid. R., hic q. I. a. I. — Dionys. Carth., de hac et seqq. qq. hic q. 1. — Biel, hic q. unica.

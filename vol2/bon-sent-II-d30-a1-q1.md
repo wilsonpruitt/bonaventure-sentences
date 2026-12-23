@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 714 -->
 
 ### Articulus I. *De originalis peccati entitate.*
@@ -42,7 +43,11 @@ Circa primum sic proceditur et quaeritur, utrum corruptio, quam videmus in human
 
 5. Ex ordine divinae bonitatis arguitur sic. A summa bonitate nihil procedit, quod sit magis propinquum ad malum quam ad bonum, cum *universa propter semetipsam* summa bonitas *operetur*[^5]; sed *sensus et cogitationes hominum prona sunt in malum ab adolescentia sua*, secundum quod dicit sacra Scriptura: ergo in illa corruptione, in qua est, non fuit humana natura a summa bonitate producta.
 
-6. Item, nihil quod procedit a summa bonitate, est dignum maledictione; sed multae sunt in nobis passiones maledictione dignae, propter quas tam Iob[^6] quam Ieremias maledixit diei suae, in qua natus est, et in Lege maledicebantur steriles mulieres: ergo non videtur, quod humana natura in ea corruptione, in qua nunc est, creata sit a summa bonitate. — Videtur igitur, quod in hanc corruptionem et statum devenerit merito culpae, cum hoc sit contra ordinem bonitatis, sapientiae et iustitiae, contra quem ordinem inconveniens est Deum aliquid facere.
+6. Item, nihil quod procedit a summa bonitate, est dignum maledictione; sed multae sunt in nobis passiones maledictione dignae, propter quas tam Iob[^6] quam Ieremias maledixit diei suae, in qua natus
+
+<!-- page 715 -->
+
+est, et in Lege maledicebantur steriles mulieres: ergo non videtur, quod humana natura in ea corruptione, in qua nunc est, creata sit a summa bonitate. — Videtur igitur, quod in hanc corruptionem et statum devenerit merito culpae, cum hoc sit contra ordinem bonitatis, sapientiae et iustitiae, contra quem ordinem inconveniens est Deum aliquid facere.
 
 **Sed contra:** 1. Primo ostenditur, quod hoc non repugnet ordini divinae iustitiae, quia non est maioris innocentiae homo, quam sit ovis vel agnus; sed ovis mortalis et passibilis producta fuit a Deo, ita quod in nullo ex hoc derogatur divinae iustitiae[^7]: ergo pari ratione videtur, quod si talem produxisset hominem, qualis nunc est, non videretur in aliquo derogari eidem.
 
@@ -60,7 +65,11 @@ Circa primum sic proceditur et quaeritur, utrum corruptio, quam videmus in human
 
 > Humana natura in has corruptiones deiecta est merito primae praevaricationis, non instituta a primordio suae conditionis.
 
-**Respondeo:** Dicendum, quod absque dubio natura humana in has corruptiones[^13] deiecta est merito primae praevaricationis, non instituta a primordio suae conditionis. Hoc enim fidei veritas praedicat, sacrae Scripturae auctoritas confirmat, rationis probabilitas manifestat. *Fides* hoc clamat et dicit, Filium Dei passum esse, ut nos a morte eriperet, in quam nos induxerat primus parens. *Sacrae Scripturae auctoritas* confirmat, quae dicit Genesis secundo[^14], qualiter homo per culpam inobedientiae poenam mortalitatis incurrerit. *Ratio* autem hoc manifestat, sicut prius in opponendo monstratum est, tam ex ordine, qui respicit divinam iustitiam, quam ex ordine, qui respicit sapientiam, quam etiam ex ordine, qui respicit bonitatem summam.
+**Respondeo:** Dicendum, quod absque dubio natura humana in has corruptiones[^13] deiecta est merito primae praevaricationis, non instituta a primordio suae conditionis. Hoc enim fidei veritas praedicat, sacrae Scripturae auctoritas confirmat, rationis probabilitas manifestat. *Fides* hoc clamat et dicit, Filium Dei passum esse, ut nos a morte eriperet, in quam nos induxerat primus parens. *Sacrae Scripturae auctoritas* confirmat,
+
+<!-- page 716 -->
+
+quae dicit Genesis secundo[^14], qualiter homo per culpam inobedientiae poenam mortalitatis incurrerit. *Ratio* autem hoc manifestat, sicut prius in opponendo monstratum est, tam ex ordine, qui respicit divinam iustitiam, quam ex ordine, qui respicit sapientiam, quam etiam ex ordine, qui respicit bonitatem summam.
 
 Attendendum est tamen, quod ratio in inquirendo dupliciter potest procedere: aut prout est *adiuta radio fidei*, et sic procedit aspiciendo ad causas superiores; aut prout *iudicio proprio relicta est*, et sic procedit inspiciendo ad naturas et causas inferiores; acquirit enim scientiam per viam sensus et experientiae[^15]. Primo modo ratiocinantur doctores catholici et fideles circa ea quae sunt fidei, et secundum hunc modum ratiocinandi[^16] multum est hoc consonum rationi, quod Deus in tanta miseria et calamitate, in qua nunc est, hominem a principio non fecerit; immo dicere contrarium magnae impietatis videtur esse piae et sanae menti. Secundo modo ratiocinando processerunt philosophi, qui non aspexerunt in hominis conditione suum principalem Auctorem, sed aspexerunt principia componentia et operationes, quas habet per virtutem naturae; et secundum hunc modum ratio potius discordat veritati catholicae, quam concordet. Et haec est ratio, quare philosophi, qui fuerunt tantae veritatis indagatores, non pervenerunt ad lapsus humani cognitionem, quia eis videbatur esse valde rationabile, hominem sic fuisse conditum[^17]; cum tamen catholicis doctoribus non solum fide, sed etiam rationum evidentia certitudinaliter eius contrarium appareat esse verum. — Unde et rationes, quae hoc ostendunt, sunt concedendae.
 
@@ -72,7 +81,11 @@ Attendendum est tamen, quod ratio in inquirendo dupliciter potest procedere: aut
 
 4. Et per hoc manifesta est responsio ad sequens obiectum, quod obiicit de diversitate motuum orbium caelestium. Etsi enim videatur ibi esse contrarietas, non tamen est ibi contrarietas, immo ordinatio recta, pro eo quod sphaera superior semper movet inferiorem, et nunquam inferior superiorem. Nunc autem in nobis non est sic, pro eo quod videmus *aliam legem in membris nostris, repugnantem legi mentis nostrae et captivantem nos in servitutem peccati*[^22].
 
-5. Ad illud quod obiicitur, quod virtus est difficillimorum operativa; dicendum, quod quaedam est difficultas, quae venit *ex genere operis*, quaedam vero, quae venit *ex defectu operantis*. Prima difficultas est de essentia virtutis. Virtus enim, in quantum virtus, circa magna consistit et ardua; haec autem difficultas in primo homine fuit sic. Homo enim ita perfecte Deo obedivisset et ita perfecte Deo adhaesisset, sicut perfectio virtutis obedientiae et amicitiae hoc requirit; et sic de aliis virtutibus[^23]. — Est et alia difficultas, quae venit *ex defectu operantis*; et ista quidem non est de essentia virtutis, immo accidit virtuti, secundum quod virtus est; et ideo ad hoc, quod homo esset virtuosus, non oportuit hanc difficultatem reperire[^24] in homine in primordio. Et quod illud sit verum, hoc planum est. Quanto enim aliquis magis proficit in virtute, tanto magis operatur cum minori difficultate ex parte sua; si igitur haec difficultas esset de virtutis essentia, secundum quod homo proficeret, minueretur in eo virtutis excellentia; quod falsum esse nemo dubitat.
+5. Ad illud quod obiicitur, quod virtus est difficillimorum operativa; dicendum, quod quaedam est difficultas, quae venit *ex genere operis*, quaedam vero, quae venit *ex defectu operantis*. Prima difficultas est de essentia virtutis. Virtus enim, in quantum
+
+<!-- page 717 -->
+
+virtus, circa magna consistit et ardua; haec autem difficultas in primo homine fuit sic. Homo enim ita perfecte Deo obedivisset et ita perfecte Deo adhaesisset, sicut perfectio virtutis obedientiae et amicitiae hoc requirit; et sic de aliis virtutibus[^23]. — Est et alia difficultas, quae venit *ex defectu operantis*; et ista quidem non est de essentia virtutis, immo accidit virtuti, secundum quod virtus est; et ideo ad hoc, quod homo esset virtuosus, non oportuit hanc difficultatem reperire[^24] in homine in primordio. Et quod illud sit verum, hoc planum est. Quanto enim aliquis magis proficit in virtute, tanto magis operatur cum minori difficultate ex parte sua; si igitur haec difficultas esset de virtutis essentia, secundum quod homo proficeret, minueretur in eo virtutis excellentia; quod falsum esse nemo dubitat.
 
 6. Ad illud autem quod obiicitur de via perveniendi ad salutem secundum sacrae Scripturae instructionem, dicendum, quod Scriptura sacra tradita est homini *lapso* et documenta tradit, per quae perducatur ad patriam, secundum quod competit statui praesenti. Ideo ex his non potest argui, quod talis debuerit homo fieri, ut per hanc viam deveniret; tales enim viae[^25] sunt valde asperae. Si autem homo non peccasset, non cum asperitate, sed cum omni lenitate pervenisset ad suum finem. Et est simile: quia sanitas conservatur per bona cibaria et suavia, sed non recuperatur nisi per potiones amaras.
 

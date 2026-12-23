@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 847 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -35,11 +36,13 @@ format_version: 1
 
 In parte ista sunt dubitationes circa litteram, et primo de illo verbo Augustini: *Ad eorum damnationem, quos iuste praedestinavit ad poenam*. Videtur enim improprie loqui, quia supra quadragesima distinctione dicitur, quod praedestinatio est de bonis salutaribus. Item, Damascenus: «*Non ad puniendum plasmavit nos Deus*»: ergo male dicit. — Iuxta hoc quaeritur, cum Deus sit summe iustus, sicut summe misericors: quare magis dicitur proprium Dei misereri, quam condemnare sive punire.
 
-<!-- page 848 -->
-
 **Respondeo:** Dicendum, quod Damascenus distinguit voluntatem Dei in antecedentem et consequentem. Potest igitur praeparatio esse quantum ad utramque; et sic est praeparatio bonorum, et hoc modo est praeparatio simpliciter et praedestinatio proprie dicta. Alio modo praeparatio accipitur large, secundum quamcumque voluntatem; et sic est malorum et est praedestinatio large. Magister autem et Damascenus supra acceperunt proprie, sed Augustinus accipit communiter; et sic patet contrarii solutio.
 
-Ad illud quod quaeritur de opere misericordiae, dicendum, quod magis est proprium Dei misereri, quia ad opus misericordiae non requiritur nisi Dei benignitas; sed ad hoc, quod severitatem iustitiae faciat, praesupponitur nostra iniquitas; et ideo illud magis appropriatur ipsi Deo quam hoc.
+Ad illud quod quaeritur de opere misericordiae, dicendum, quod magis est proprium Dei misereri, quia ad opus misericordiae non requiritur
+
+<!-- page 848 -->
+
+nisi Dei benignitas; sed ad hoc, quod severitatem iustitiae faciat, praesupponitur nostra iniquitas; et ideo illud magis appropriatur ipsi Deo quam hoc.
 
 #### DUB. II.
 
@@ -68,6 +71,7 @@ Item quaeritur de hoc quod dicit, quod *praecepit et in nova et in veteri Lege, 
 ---
 
 ## English
+
 <!-- page 847 -->
 
 ### DOUBTS ON THE LETTER OF THE MASTER.
@@ -76,11 +80,13 @@ Item quaeritur de hoc quod dicit, quod *praecepit et in nova et in veteri Lege, 
 
 In this part there are doubts concerning the letter, and first concerning that saying of Augustine: *Unto the damnation of those whom he justly predestined to punishment*. For this seems to speak improperly, since above at the fortieth distinction it is said that predestination is concerning saving goods. Likewise, Damascene: «*Not for punishing did God fashion us*»: therefore he speaks ill. — Alongside this it is asked, since God is most just, just as he is most merciful: why is it rather said to be proper to God to be merciful, than to condemn or to punish.
 
-<!-- page 848 -->
-
 **I respond:** It must be said that Damascene distinguishes the will of God into antecedent and consequent. Therefore the preparation can be as to either; and so there is a preparation of goods, and in this mode there is preparation properly and predestination strictly so called. In another mode preparation is taken broadly, according to any will whatever; and so there is [a preparation] of evils, and there is predestination broadly. The Master, however, and Damascene above took it properly, but Augustine takes it commonly; and so the solution of the contrary [argument] is plain.
 
-To that which is asked concerning the work of mercy, it must be said that it is rather proper to God to be merciful, because the work of mercy requires nothing but God's kindness; but for this — that he should exercise the severity of justice — our iniquity is presupposed; and therefore the former is more appropriated to God himself than the latter.
+To that which is asked concerning the work of mercy, it must be said that it is rather proper to God to be merciful, because the work of mercy requires nothing but God's kindness; but for this — that he should exercise the severity of justice — our iniquity is presupposed;
+
+<!-- page 848 -->
+
+and therefore the former is more appropriated to God himself than the latter.
 
 #### Doubt II.
 

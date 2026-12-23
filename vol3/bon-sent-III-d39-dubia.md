@@ -41,11 +41,7 @@ Iuxta hoc quaeritur: penes quid accipitur numerus istorum trium comitum?
 
 Ad illud vero quod obiicitur, quod ubi est unum, videlicet iudicium, ibi sunt reliqua, ergo alia sunt superflua; dicendum, quod illa ratio non valet. Deficit enim talis modus loquendi in his quae se habent per *connexionem;* quia enim virtutes connexae sunt, si una habetur, habentur et omnes; et tamen non sequitur, quod si una habetur, quod ceterae superfluant[^3]. — Alibi etiam deficit, videlicet cum aliqua se habent per *additionem.* Posito enim posteriori, ponitur et prius, sicut posita rationali potentia in homine, ponitur sensibilis et vegetabilis[^4]; et tamen, ex quo rationalis habetur, non propter hoc aliae superfluunt. Sic et in proposito intelligendum est. Quoddam enim iuramentum fit *iuste*, quod tamen non fit *vere;* et aliquod fit *iuste* et *vere*, et tamen non *discrete*, quia sine praemeditatione. Et ideo ratio illa non valet.
 
-Ad illud, quod quaeritur: quare magis iuramentum habet istos comites quam alius actus noster? dicendum, quod hoc est, quia iuramentum est in assertione nostri sermonis; sermo autem noster dubietatem habet, secundum quod dicitur Sapientiae nono[^5]: *Cogitationes mortalium timidae, et incertae providentiae nostrae.* Ideo ad hoc, quod sermo noster per divinam Veritatem confirmetur directe et
-
-<!-- page 882 -->
-
-convenienter, indiget comitibus ipsum regentibus, ne inveniatur dissimilis Veritati invocatae[^6].
+Ad illud, quod quaeritur: quare magis iuramentum habet istos comites quam alius actus noster? dicendum, quod hoc est, quia iuramentum est in assertione nostri sermonis; sermo autem noster dubietatem habet, secundum quod dicitur Sapientiae nono[^5]: *Cogitationes mortalium timidae, et incertae providentiae nostrae.* Ideo ad hoc, quod sermo noster per divinam Veritatem confirmetur directe et convenienter, indiget comitibus ipsum regentibus, ne inveniatur dissimilis Veritati invocatae[^6].
 
 ### Dub. II.
 
@@ -55,7 +51,11 @@ Item quaeritur de hoc quod dicit, quod *magis tenetur qui iurat per Deum, quam q
 
 Ad illud vero quod obiicitur, quod iurando per creaturam iurat homo per Deum; dicendum, quod cum quis iurat per creaturam, intentio fertur ad Deum, sed hoc tantum *habitualiter*[^12]; cum vero quis iurat per Deum, non tantum fertur *habitualiter*, sed etiam *actualiter.* Et quia amplior est conversio *actualis* quam *habitualis*, hinc est, quod secundum ipsam maior attenditur obligatio, et maioris culpae est ipsa transgressio.
 
-Ad illud, quod obiicitur de iuramento facto per Evangelium, quod est solemnius; responderi potest dupliciter: primo, quia non tantum fit iuramentum per Evangelia, sed per Evangelia Dei; ita quod non tantummodo conversio fit ad ipsum *habitualis* ratione sui effectus, sed etiam *actualis* in se et ad assumtam humanitatem et ad propalatam veritatem; et ideo tale iuramentum rationabiliter debet fieri cum maiori solemnitate et ampliorem inducit obligationem. — Alio modo potest dici, quod hoc accidit propter solemnitatem superadditam, quam omnes in forma illa observant.
+Ad illud, quod obiicitur de iuramento facto per
+
+<!-- page 882 -->
+
+Evangelium, quod est solemnius; responderi potest dupliciter: primo, quia non tantum fit iuramentum per Evangelia, sed per Evangelia Dei; ita quod non tantummodo conversio fit ad ipsum *habitualis* ratione sui effectus, sed etiam *actualis* in se et ad assumtam humanitatem et ad propalatam veritatem; et ideo tale iuramentum rationabiliter debet fieri cum maiori solemnitate et ampliorem inducit obligationem. — Alio modo potest dici, quod hoc accidit propter solemnitatem superadditam, quam omnes in forma illa observant.
 
 Ad illud quod obiicitur, quod plus est contemnere duo quam unum; dicendum, quod creatura comparatione Creatoris nihil est, unde quasi nihil addit supra divinam excellentiam[^13], et per hoc nec contemptus eius super contemptum Dei. *Praeterea*, non adeo contemnitur Deus in creatura, sicut contemnitur in se ipso.
 
@@ -95,11 +95,7 @@ In connection with this it is asked: with respect to what is the number of these
 
 But to that which is objected, that where one is present, namely judgment, there are the rest, and therefore the others are superfluous; it must be said that that reasoning is invalid. For such a manner of speaking fails in things that are related by *connection;* for since the virtues are connected, if one is had, all are had; and yet it does not follow that, if one is had, the rest are superfluous[^3]. — In another case too it fails, namely when some things are related by *addition.* For when the posterior is posited, the prior is posited too, just as, when the rational power is posited in man, the sensible and the vegetable are posited[^4]; and yet, from the fact that the rational is had, the others are not on that account superfluous. So too it must be understood in the matter at hand. For a certain oath is made *justly*, which nevertheless is not made *truly;* and another is made *justly* and *truly*, and yet not *discreetly*, because without premeditation. And therefore that reasoning is invalid.
 
-To that which is asked: why does an oath rather have these companions than any other act of ours? it must be said that this is because an oath is in the assertion of our speech; but our speech has uncertainty, according to what is said in Wisdom 9[^5]: *The thoughts of mortals are fearful, and our foresight is uncertain.* Therefore, in order that our speech may be confirmed by the divine Truth directly and
-
-<!-- page 882 -->
-
-fittingly, it needs companions governing it, lest it be found unlike the Truth invoked[^6].
+To that which is asked: why does an oath rather have these companions than any other act of ours? it must be said that this is because an oath is in the assertion of our speech; but our speech has uncertainty, according to what is said in Wisdom 9[^5]: *The thoughts of mortals are fearful, and our foresight is uncertain.* Therefore, in order that our speech may be confirmed by the divine Truth directly and fittingly, it needs companions governing it, lest it be found unlike the Truth invoked[^6].
 
 ### Doubt II.
 
@@ -109,7 +105,11 @@ Likewise it is asked about that which he says, that *he is more bound who swears
 
 But to that which is objected, that in swearing by a creature a man swears by God; it must be said that when one swears by a creature, the intention is borne to God, but only *habitually*[^12]; whereas when one swears by God, it is borne not only *habitually*, but also *actually.* And since the *actual* turning is fuller than the *habitual*, hence it is that according to it a greater obligation is reckoned, and the transgression itself is of greater fault.
 
-To that which is objected concerning the oath made by the Gospel, which is more solemn; it can be answered in two ways: first, because an oath is made not only by the Gospels, but by the Gospels of God; so that not only is a *habitual* turning made to him by reason of its effect, but also an *actual* one in itself and toward the assumed humanity and toward the manifested truth; and therefore such an oath ought reasonably to be made with greater solemnity and induces a fuller obligation. — In another way it can be said that this happens on account of the superadded solemnity which all observe in that form.
+To that which is objected concerning the oath made by the Gospel,
+
+<!-- page 882 -->
+
+which is more solemn; it can be answered in two ways: first, because an oath is made not only by the Gospels, but by the Gospels of God; so that not only is a *habitual* turning made to him by reason of its effect, but also an *actual* one in itself and toward the assumed humanity and toward the manifested truth; and therefore such an oath ought reasonably to be made with greater solemnity and induces a fuller obligation. — In another way it can be said that this happens on account of the superadded solemnity which all observe in that form.
 
 To that which is objected, that it is greater to despise two than one; it must be said that a creature in comparison with the Creator is nothing, whence it adds, as it were, nothing above the divine excellence[^13], and through this neither does contempt of it exceed contempt of God. *Furthermore*, God is not despised in a creature so much as he is despised in himself.
 

@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum eadem gratia conferatur in baptismo et in confirmatione"
 title_en: "Whether the same grace is conferred in baptism and in confirmation"
-printed_pages: [170, 171]
-pdf_pages: [190, 191]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 170–171"
+printed_pages: [169, 170, 171]
+pdf_pages: [189, 190, 191]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 169–171"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF bands (pp.170–171, raw lines 19368–19549), fresh literal English translation, full apparatus from PDF footers (12 entries), no scholion (article scholion owned by a2-q1) (2026-06-20)"
@@ -23,13 +23,16 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 170 -->
+
+<!-- page 169 -->
 
 ### Quaestio II. *Utrum eadem gratia conferatur in baptismo et in confirmatione.*
 
 Secundo quaeritur circa hoc, utrum eadem gratia conferatur in baptismo et confirmatione. Et quod alia, videtur:
 
 1. Quia baptismus et eius effectus praecedit Sacramentum confirmationis tempore et natura; sed quod praecedit alterum tempore et natura differt ab eo essentialiter: ergo differens gratia confertur in hoc Sacramento et in illo.
+
+<!-- page 170 -->
 
 2. Item, signa sunt similia et proportionabilia signatis: sed aliud signum est in baptismo et alius in confirmatione character[^1]: ergo alius effectus et alia gratia.
 
@@ -55,11 +58,13 @@ Alia positio est, quod gratia haec et baptismalis, etsi sint gratum facientes, *
 
 Tertio modo potest dici, quod gratia gratum faciens in anima est una, quia una est anima, quae gratificatur et uni[^8]; et rursus, tota gratia tollitur unico peccato. — Propter hoc dicendum aliter, sicut in *virtutibus gratuitis,* quod est ibi *gratia* et *habitus substratus,* et *gratia una* in omnibus, sed *habitus substrati alii* et *alii;* sic in sacramentali etiam gratia et est *gratia gratum faciens* et *effectus specialis,* quem habet virtute Sacramenti. Et in quantum *gratum faciens, una est,* sed ratione *effectuum distinguitur*[^9]; et quia Sacramentum significat gratiam ut in tali effectu, ideo signa et Sacramenta sunt diversa. — Concedendum est ergo, quod gratiae baptismali *superadditur* gratia confirmationis, quae habet alium effectum, scilicet ablationem pusillanimitatis; et hoc probant tres primae rationes. Concedendum est etiam, quod *cedit in unam,* sicut probant tres sequentes rationes. — Quamvis enim *gratia* per essentiam sit eadem, tamen *effectus,* ad quem ordinatur, est alius et alius; et ideo non est repugnantia inter rationes illas. Gratia enim in anima una est gratum faciens, sed effectus sunt multi et varii; et quoniam signa sacramentalia ordinantur ad gratiam secundum *effectus curationis:* ideo sunt varia signa et Sacramenta. et non solum signa *exteriora* et visibilia, sed etiam *interiora,* ut puta sunt characteres, qui sunt signacula distinctiva[^10].
 
-<!-- page 171 -->
-
 **[Solutio oppositorum.]**
 
-1. Ad illud tamen quod obiicitur, quod non sunt duo accidentia eiusdem speciei in eodem subiecto; dici potest, quod[^11], in quantum sunt sacramentalia, non sunt eiusdem speciei, sed diversae.
+1. Ad illud tamen quod obiicitur, quod non sunt duo accidentia eiusdem speciei in eodem subiecto; dici potest, quod[^11], in quantum sunt sacramentalia, non sunt eiusdem
+
+<!-- page 171 -->
+
+speciei, sed diversae.
 
 2. Ad illud quod obiicitur, quod eadem est virtus debilis et roborata; dicendum, quod non solum differunt per *debile* et *roboratum* gratia baptismalis et confirmationis, sed etiam per *morbum,* contra quem sunt et quem curant.
 

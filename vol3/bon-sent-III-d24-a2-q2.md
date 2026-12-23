@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 520 -->
 
 ### Quaestio II. *Utrum fides sit de his, de quibus habetur opinio probabilis.*
@@ -52,9 +53,11 @@ Secundo quaeritur, utrum fides sit de his, de quibus habetur opinio probabilis. 
 
 **Respondeo:** Dicendum, quod opinio probabilis dupliciter consuevit accipi: uno modo dicitur opinio «acceptio unius partis cum formidine alterius»; alio modo dicitur opinio acceptio animae generata ex rationibus probabilibus, secundum quod consuevit dici, quod syllogismus dialecticus generat opinionem, syllogismus vero demonstrativus generat scientiam[^p520-9].
 
+Si igitur opinio dicatur primo modo, prout habet secum annexam formidinem et vacillationem, sic non potest simul stare cum habitu fidei circa eandem materiam, pro eo quod fides facit plene consentire in
+
 <!-- page 521 -->
 
-Si igitur opinio dicatur primo modo, prout habet secum annexam formidinem et vacillationem, sic non potest simul stare cum habitu fidei circa eandem materiam, pro eo quod fides facit plene consentire in alteram partem, ita quod omnino reputat eius oppositum falsum et erroneum, nec propter aliquam rationem supervenientem posset ad oppositum inclinari; et ideo, quia tollit fluctuationem opinionis, isto modo dicendi opinionem opinio simul cum fide non potest se compati[^p521-1]. — Si autem opinio dicatur secundo modo, scilicet acceptio derelicta ex rationibus probabilibus; sic dicendum est, quod circa idem simul et semel potest esse opinio et fides, quoniam multi fideles habent ad ea quae credunt, multas verisimiles rationes et multas probabiles, quae habent generare opinionem quantum ad secundum modum dicendi opinionem; et illa quidem acceptio generata fidei non repugnat, immo subservit et famulatur. Est enim in fidei fomentum quantum ad infirmos et in oblectamentum quantum ad perfectos.
+alteram partem, ita quod omnino reputat eius oppositum falsum et erroneum, nec propter aliquam rationem supervenientem posset ad oppositum inclinari; et ideo, quia tollit fluctuationem opinionis, isto modo dicendi opinionem opinio simul cum fide non potest se compati[^p521-1]. — Si autem opinio dicatur secundo modo, scilicet acceptio derelicta ex rationibus probabilibus; sic dicendum est, quod circa idem simul et semel potest esse opinio et fides, quoniam multi fideles habent ad ea quae credunt, multas verisimiles rationes et multas probabiles, quae habent generare opinionem quantum ad secundum modum dicendi opinionem; et illa quidem acceptio generata fidei non repugnat, immo subservit et famulatur. Est enim in fidei fomentum quantum ad infirmos et in oblectamentum quantum ad perfectos.
 
 Ex his patet responsio ad quaestionem propositam, patet etiam responsio ad obiecta. Opinio enim probabilis secundum unum modum dicendi potest stare simul cum fide, sicut rationes ad primam partem ostendunt; immo multum confert fidei probabilitas rationum, sicut dictum fuit in principio primi libri[^p521-2]. Secundum alium modum dicendi, in quantum sonat in imperfectionem, videlicet prout dicit vacillationem et innitentiam ipsius assensus super probabilitatem rationis principaliter, sic habet repugnantiam cum fide; et sic procedunt rationes ad secundam partem, maxime duae ultimae, quarum una sumta est ex ipsius opinionis incertitudine, altera vero ex ipsius opinionis fulcimento, quia principaliter innititur rationi probanti[^p521-3].
 

@@ -24,9 +24,9 @@ format_version: 1
 
 ## Latin
 
-> **On the footnote numbering.** Quaracchi restarts its footer numbering on every printed page, so this chunk carries three independent sequences: notes 1–2 of page 936, notes 1–5 of page 937 and notes 1–5 of page 938. They are given page-qualified labels below so that no two definitions collide.
-
 <!-- page 936 -->
+
+> **On the footnote numbering.** Quaracchi restarts its footer numbering on every printed page, so this chunk carries three independent sequences: notes 1–2 of page 936, notes 1–5 of page 937 and notes 1–5 of page 938. They are given page-qualified labels below so that no two definitions collide.
 
 ### Cap. I. *De diversis animarum receptaculis post mortem.*
 

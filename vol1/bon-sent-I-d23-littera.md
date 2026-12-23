@@ -6,9 +6,9 @@ distinctio: 23
 type: littera
 title_la: "Distinctio XXIII littera Magistri"
 title_en: "Lombard's text on Distinction XXIII"
-printed_pages: [402, 403, 404]
-pdf_pages: [504, 505, 506]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 402–404 (Petri Lombardi Sententiarum Lib. I, Dist. XXIII, capp. I–VI)"
+printed_pages: [401, 402, 403]
+pdf_pages: [503, 504, 505]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 401–403 (Petri Lombardi Sententiarum Lib. I, Dist. XXIII, capp. I–VI)"
 has_scholion: false
 has_apparatus: true
 line_start: 69043
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 402 -->
+<!-- page 401 -->
 
 ### DISTINCTIO XXIII.
 
@@ -40,13 +40,11 @@ Ideo oritur hic quaestio difficilis quidem, sed non inutilis, qua quaeritur, cur
 
 #### Cap. II. *Qua necessitate dictum sit tres personae a Latinis, et a Graecis tres hypostases vel substantiae.*
 
+<!-- page 402 -->
+
 Qua necessitate non solum Latinus sermo, sed etiam Graecus eadem pene super hac re laborans nominum penuria coarctatur. Unde Augustinus, quid a Graecis vel a Latinis necessitate de ineffabili Trinitate dictum sit, aperiens, in septimo libro *de Trinitate*[^9] ait: «Loquendi causa de ineffabilibus, ut fari aliquo modo dictum est a Graecis una essentia, tres substantiae, id est una usia, tres hypostases. Aliter enim Graeci accipiunt substantiam quam Latini. A Latinis autem dictum est una essentia vel substantia, tres personae, quia non aliter in sermone nostro, id est Latino, essentia quam substantia solet intelligi. Et ut intelligatur saltem in aenigmate, placuit ita dici, ut diceretur aliquid, cum quaereretur, quid tria sint, quae tria esse[^10] fides vera pronuntiat, cum et Patrem non dicit esse Filium, et Spiritum sanctum, scilicet Donum Dei, nec Patrem dicit esse nec Filium. Cum ergo quaeritur, quid tria vel quid tres, conferimus nos ad inveniendum aliquod nomen, quo complectamur haec tria. Neque occurrit animo, quia supereminentia divinitatis usitati eloquii facultatem excedit. Verius enim cogitatur Deus quam dicitur et verius est quam cogitatur».
 
-«Pater ergo et Filius et Spiritus sanctus, quoniam tres sunt, quid tres sint quaeramus, et quid commune habeant. Non enim possunt dici tres patres, quia tantum Pater ibi Pater est, nec tres filii, cum nec Pater
-
-<!-- page 403 -->
-
-ibi sit Filius nec Spiritus sanctus, nec tres spiritus sancti, quia Spiritus sanctus propria significatione, qua etiam[^11] *Donum Dei* dicitur, nec Pater est nec Filius. Quid ergo tres? Si tres personae esse dicuntur, commune est eis id quod persona est». «Certe enim, quia Pater est persona, et Filius est persona, et Spiritus sanctus est persona, ideo dicuntur tres personae». «Propterea ergo dicimus tres personas, quia commune est eis id quod persona est[^12]». Ex praedictis aperte intelligi potest, qua necessitate dictum sit a Latinis tres personae, cum persona secundum substantiam dicatur. Unde et tribus commune est id quod persona est.
+«Pater ergo et Filius et Spiritus sanctus, quoniam tres sunt, quid tres sint quaeramus, et quid commune habeant. Non enim possunt dici tres patres, quia tantum Pater ibi Pater est, nec tres filii, cum nec Pater ibi sit Filius nec Spiritus sanctus, nec tres spiritus sancti, quia Spiritus sanctus propria significatione, qua etiam[^11] *Donum Dei* dicitur, nec Pater est nec Filius. Quid ergo tres? Si tres personae esse dicuntur, commune est eis id quod persona est». «Certe enim, quia Pater est persona, et Filius est persona, et Spiritus sanctus est persona, ideo dicuntur tres personae». «Propterea ergo dicimus tres personas, quia commune est eis id quod persona est[^12]». Ex praedictis aperte intelligi potest, qua necessitate dictum sit a Latinis tres personae, cum persona secundum substantiam dicatur. Unde et tribus commune est id quod persona est.
 
 #### Cap. III. *Quare non dicimus Patrem et Filium et Spiritum sanctum esse tres deos, ut tres personas.*
 
@@ -56,7 +54,7 @@ Sed quaeritur hic, cum dicamus, Patrem et Filium et Spiritum sanctum esse tres p
 
 Verum et hic alia emergit quaestio, quam Augustinus consequenter annectit dicens[^16]: «Cur, inquit, et tres essentias non licet dicere, quod similiter Scriptura sicut non dicit, ita non contradicit? At si dicis, quod propter unitatem Trinitatis non dicuntur tres essentiae, sed una essentia; quaero, cur non propter eandem unitatem Trinitatis dicantur una persona, et non tres personae. Ut enim est illis commune nomen essentiae, ita ut singulus quisque dicatur essentia, sic illis commune est personae vocabulum». «Quid igitur restat, nisi ut fateamur, loquendi necessitate a Graecis et Latinis parta haec vocabula adversus insidias vel errores haereticorum? Cumque conaretur humana inopia loquendo proferre ad hominum sensus, quod in secretario mentis de Deo tenet sive per piam fidem sive per qualemcumque intelligentiam, timuit dicere tres essentias, ne intelligeretur in illa summa aequalitate ulla diversitas. Rursus non poterat dicere, non esse tria quaedam; quod quia dixit Sabellius, in haeresim lapsus est. Quaesivit ergo, quid tria diceret, et dixit tres personas sive tres substantias secundum Graecos».
 
-<!-- page 404 -->
+<!-- page 403 -->
 
 «Quod enim de personis secundum nostram, hoc Graecorum de substantiis secundum Graecorum consuetudinem oportet intelligi. Sic enim dicunt illi tres substantias, unam essentiam, id est tres hypostases, unam usiam; quemadmodum nos dicimus tres personas, unam essentiam vel substantiam[^17]»; «quamquam et illi, si vellent, sicut dicunt tres substantias, tres hypostases, possent dicere tres personas, tria prosopa. Illud autem maluerunt dicere, quia fortasse secundum linguae suae consuetudinem aptius dicitur».
 

@@ -9,11 +9,11 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum anima rationalis sit tota in toto corpore, et tota in qualibet parte ipsius"
 title_en: "Whether the rational soul is whole in the whole body, and whole in every part of it"
-printed_pages: [170, 171, 172]
-pdf_pages: [272, 273, 274]
+printed_pages: [170, 171, 172, 173]
+pdf_pages: [272, 273, 274, 275]
 line_start: 34635
 line_end: 35075
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 170–172"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 170–173"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 34635-35075), fresh literal English translation, full apparatus from raw OCR (37 entries from p.170-172 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch) — 2026-05-12 [?]-flag polish pass: 2 resolved via 600dpi PDF, 0 accepted-illegible"
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 170 -->
 
 ### Quaestio III. *Utrum anima rationalis sit tota in toto corpore, et tota in qualibet parte ipsius.*
@@ -90,13 +91,18 @@ lis forma, quia totum perficit, est in toto et qualibet parte: quia vero non ext
 
 **I.** Propositio in arg. 1. ad opp., quod forma aliqua denominat partes et totum, vera est, quando agitur de rebus organizatione carentibus, quarum partes sunt proinde omnino homogeneae; sed falsissime applicatur ad corpora organizata, sicut fit in illo sophismate Buridani ad probandum digitum hominis esse hominem. Triplici illa distinctione formarum S. Doctor ad 1. istam difficultatem iam solvit.
 
-**II.** Pro intelligentia solutionis ad 5. hoc notandum. Anima vocatur perfectio totius corporis et corpus perfectibile, quia secundum Aristotelem anima, ut forma substantialis, est actus corporis, unde « super totum potest », i. e. per substantiam suam potest totum corpus vivificare et per potentiam movere. Hoc tamen non excludit, quod magis influat in organa principaliora, uti explicatur in solut. ad 7. Verba: « Ideo nullo minori, quam sit totum corpus, definitur eius substantia », sensum habent, quod anima sit in toto corpore modo definitivo, ut nunc dicitur, non circumscriptivo. Esse in loco circumscriptive dicitur, quando totum locatum est in toto loco, et pars locati in parte loci; quando vero aliquid determinatur quidem ad aliquem locum, ut naturaliter non possit simul esse in alio, et insuper, ut sit totum in toto et totum in qualibet parte loci, tunc dicitur esse definitive in loco.
+**II.** Pro intelligentia solutionis ad 5. hoc notandum. Anima vocatur perfectio totius corporis et corpus perfectibile, quia secundum Aristotelem anima, ut forma substantialis, est actus corporis, unde « super totum potest », i. e. per substantiam suam potest totum corpus vivificare et per potentiam movere. Hoc tamen non excludit, quod magis influat in organa principaliora, uti explicatur in solut. ad 7. Verba: « Ideo nullo minori, quam sit totum corpus, definitur eius substantia », sensum habent, quod anima sit in toto corpore modo definitivo, ut nunc dicitur, non circumscriptivo. Esse in loco circumscriptive dicitur, quando totum locatum est in toto loco, et pars locati in parte loci; quando vero aliquid determinatur quidem ad aliquem locum, ut naturaliter non possit simul esse in alio, et
+
+<!-- page 173 -->
+
+insuper, ut sit totum in toto et totum in qualibet parte loci, tunc dicitur esse definitive in loco.
 
 **III.** Circa conclusionem omnibus communem cfr. Alex. Hal., S. p. II. q. 64. — Scot., De rer. princ. q. 12. a. 3. — S. Thom., hic q. 5. a. 3; S. I. q. 76. a. 8; S. c. Gent. II. c. 72. — B. Albert., hic a. 26. — Petr. a Tar., hic q. 6. a. 2. — Richard. a Med., hic a. 1. q. 1. — Ægid. R., hic 2. princ. q. 3. — Durand., hic q. 3. — Dionys. Carth., hic q. 7. post medium. — Biel, II Sent. d. 16. q. unic. dub. 1.
 
 ---
 
 ## English
+
 <!-- page 170 -->
 
 ### Question III. *Whether the rational soul is whole in the whole body, and whole in every part of it.*
@@ -161,7 +167,11 @@ form, because it perfects the whole, is in the whole and in every part: but beca
 
 **I.** The proposition in arg. 1 to the contrary, that some form denominates the parts and the whole, is true when it concerns things lacking organization, whose parts are accordingly altogether homogeneous; but it is most falsely applied to organized bodies, as occurs in that sophism of Buridan for proving that a man's finger is a man. By that threefold distinction of forms the Holy Doctor has already solved this difficulty in [the reply] to 1.
 
-**II.** For the understanding of the solution to 5, this is to be noted. The soul is called the perfection of the whole body, and the body the perfectible, because according to Aristotle the soul, as substantial form, is the act of the body, whence « it has power over the whole », i.e. by its substance it can vivify the whole body and by its power move it. This, however, does not exclude that it influences more in the more principal organs, as is explained in the solution to 7. The words: « Therefore by nothing less than the whole body is its substance bounded » have the sense that the soul is in the whole body in a definitive mode, as it is now said, not circumscriptive. To be in a place circumscriptively is said when the whole located thing is in the whole place, and a part of the located in a part of the place; but when something is determined indeed to some place, such that it cannot naturally be at the same time in another, and moreover, so as to be whole in the whole and whole in every part of the place, then it is said to be definitively in the place.
+**II.** For the understanding of the solution to 5, this is to be noted. The soul is called the perfection of the whole body, and the body the perfectible, because according to Aristotle the soul, as substantial form, is the act of the body, whence « it has power over the whole », i.e. by its substance it can vivify the whole body and by its power move it. This, however, does not exclude that it influences more in the more principal organs, as is explained in the solution to 7. The words: « Therefore by nothing less than the whole body is its substance bounded » have the sense that the soul is in the whole body in a definitive mode, as it is now said, not circumscriptive. To be in a place circumscriptively is said when the whole located thing is in the whole place, and a part of the located in a part of the place; but when something is determined indeed to some place, such that it cannot naturally be at the same time in another, and moreover,
+
+<!-- page 173 -->
+
+so as to be whole in the whole and whole in every part of the place, then it is said to be definitively in the place.
 
 **III.** Concerning the conclusion common to all, cf. Alex. Hal., *S.* p. II. q. 64. — Scot., *De rer. princ.* q. 12. a. 3. — S. Thom., *hic* q. 5. a. 3; *S.* I. q. 76. a. 8; *S. c. Gent.* II. c. 72. — B. Albert., *hic* a. 26. — Petr. a Tar., *hic* q. 6. a. 2. — Richard. a Med., *hic* a. 1. q. 1. — Ægid. R., *hic* 2. princ. q. 3. — Durand., *hic* q. 3. — Dionys. Carth., *hic* q. 7. post medium. — Biel, *II Sent.* d. 16. q. unic. dub. 1.
 

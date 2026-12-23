@@ -41,9 +41,11 @@ Item quaeritur de hoc quod dicit, quod *se ipso etiam minor est Filius*. Videtur
 
 ### Dubium III.
 
-Item quaeritur de hoc quod dicit, quod *minoratus est paulo minus ab Angelis*. Videtur enim falsum, quia super illud ad Hebraeos secundo[^7]: *Eum qui modico quam Angeli minoratus est*, dicit Glossa: « Natura humanae mentis, qualem Christus assumsit, quae nullo peccato potuit depravari, solus Deus maior est ». Item, beata Virgo, quae est pure creatura, est super omnes Angelos exaltata: ergo etc.
+Item quaeritur de hoc quod dicit, quod *minoratus est paulo minus ab Angelis*. Videtur enim falsum, quia super illud ad Hebraeos secundo[^7]: *Eum qui modico quam Angeli minoratus est*,
 
 <!-- page 286 -->
+
+dicit Glossa: « Natura humanae mentis, qualem Christus assumsit, quae nullo peccato potuit depravari, solus Deus maior est ». Item, beata Virgo, quae est pure creatura, est super omnes Angelos exaltata: ergo etc.
 
 **Respondeo:** Dicendum, quod est loqui de Christo in comparatione ad Angelos quantum ad quatuor, scilicet *quantum ad gratiam* et *quantum ad naturam mentis* et *quantum ad naturam corporis* et *quantum ad statum passibilitatis*. Quantum ad gratiam est simpliciter maior; quantum ad naturam mentis saltem non fuit minor, quia, sicut dicit Glossa[^8]: « Minor Angelis fuit corpore, non mente »; quantum ad naturam corporis minor fuit; quantum autem ad statum[^9] passibilitatis fuit minor et modico minoratus, quia status passibilitatis in statum gloriae et honoris paulo post convertendus erat[^10].
 

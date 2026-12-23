@@ -8,11 +8,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum matrimonium sit coniunctio maris et feminae"
 title_en: "Whether marriage is the union of male and female"
-printed_pages: [675, 676, 677]
-pdf_pages: [695, 696, 697]
+printed_pages: [675, 676]
+pdf_pages: [695, 696]
 line_start: 73132
 line_end: 73309
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 675–677"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 675–676"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from 450 dpi PDF column bands (col-split L2120/R1780) corrected against IA djvu OCR (raw L73132–L73309), fresh literal English, full apparatus from page footers (10 entries: p.675 nn.2–6, p.676 nn.1–5; p.675 n.1 belongs to the d.27 divisio), Article I scholion (§§ I–II, both Art I qq.; §II register-tail continues on p.677) held whole here (2026-07-05)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 675 -->
 
 ### ARTICULUS I.
@@ -50,6 +51,7 @@ Quantum ad primum quaeritur, utrum matrimonium sit coniunctio maris et feminae. 
 3. Item, omne Sacramentum est signum sensibile; sed nulla relatio est signum sensibile, coniunctio autem maris et feminae est relatio: ergo coniunctio talis non est signum, ergo nec Sacramentum; ergo *a simplici conversa*[^p675-6], nullum Sacramentum est coniunctio, ergo nec matrimonium.
 
 <!-- page 676 -->
+
 4. Item, si matrimonium est coniunctio, aut ergo *corporum*, aut *animorum*. Non *animorum*, quia tunc matrimonium esset in patria; non *corporum*, quia tunc inter Mariam et Ioseph non fuisset coniugium.
 
 5. Item, sive sit coniunctio *corporum* secundum commixtionem, sive *animorum* secundum consensum; contingit, talem coniunctionem removeri per odium: ergo et matrimonium solvi et destrui. Sed hoc falsum est, ut iam patebit[^p676-1]: ergo matrimonium non est coniunctio.
@@ -75,7 +77,7 @@ Quantum ad primum quaeritur, utrum matrimonium sit coniunctio maris et feminae. 
 De 1. quaestione praeter citatos locos: Scot., hic q. 1. et supra d. 16. q. unica n. 17. — B. Albert., loc. cit. et a. 1. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., supra d. 26. a. 4.[?] q. 1. — Dionys. Carth., hic q. 1.
 
 **II.** De nomine *matrimonii* etiam alii coaevi magistri referunt easdem vel similes etymologias, plerumque parum solidas.
-<!-- page 677 -->
+
 — Cfr. S. Thom., locc. citt. quaestiunc. 2. et a. 2. — B. Albert., hic a. 1. — Petr. a Tar., loc. cit. a. 2. — Richard. a Med., hic a. 1. q. 1.
 
 ---
@@ -105,6 +107,7 @@ Concerning the first point it is asked whether marriage is the union (*coniuncti
 3. Likewise, every Sacrament is a sensible sign; but no relation is a sensible sign, and the union of male and female is a relation: therefore such a union is not a sign, therefore neither a Sacrament; therefore, *by simple conversion*[^p675-6], no Sacrament is a union, therefore neither is marriage.
 
 <!-- page 676 -->
+
 4. Likewise, if marriage is a union, then it is either *of bodies* or *of souls*. Not *of souls*, because then marriage would exist in the fatherland [heaven]; not *of bodies*, because then between Mary and Joseph there would have been no marriage.
 
 5. Likewise, whether it be a union *of bodies* according to commingling, or *of souls* according to consent; it happens that such a union is removed through hatred: therefore marriage too [would be] dissolved and destroyed. But this is false, as will presently be shown[^p676-1]: therefore marriage is not a union.
@@ -130,7 +133,7 @@ Concerning the first point it is asked whether marriage is the union (*coniuncti
 On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 16, q. unica, n. 17. — B. Albert, loc. cit. and a. 1. — Peter of Tarentaise, here q. 1, a. 1. — Richard of Mediavilla, above, d. 26, a. 4[?], q. 1. — Dionysius the Carthusian, here q. 1.
 
 **II.** Concerning the name *matrimony*, other contemporary masters too report the same or similar etymologies, for the most part not very solid.
-<!-- page 677 -->
+
 — Cf. St. Thomas, in the places cited, quaestiuncula 2 and a. 2. — B. Albert, here a. 1. — Peter of Tarentaise, loc. cit., a. 2. — Richard of Mediavilla, here a. 1, q. 1.
 
 ---

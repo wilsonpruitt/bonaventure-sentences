@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 39 -->
 
 ### Quaestio II. *Utrum maior sit congruitas ad unionem in humana natura quam in Angelo, an e converso.*
@@ -36,9 +37,11 @@ Secundo quaeritur, utrum maior sit congruitas ad unionem in humana natura quam i
 
 3. Item, natura angelica passa est ruinam et in malum culpae et in malum poenae: ergo si divina misericordia condescendit miseriae, cum[^3] maiorem abundantiam miseriae contingat reperire in angelica natura quam in humana; videtur, quod maior sit in ea congruitas ad unionem quam in humana.
 
-4. Item, natura assumta principium est nostrae reparationis: si ergo conveniens est, ut reparatio fiat per ea, per quae fuit destructio; cum angelus fuerit principium totius praevaricationis, videtur, quod Angelus debuerit assumi ad complendum mysterium[^4] redemptionis: et ita maior fuit congruitas in natura angelica quam humana.
+4. Item, natura assumta principium est nostrae reparationis: si ergo conveniens est, ut reparatio fiat
 
 <!-- page 40 -->
+
+per ea, per quae fuit destructio; cum angelus fuerit principium totius praevaricationis, videtur, quod Angelus debuerit assumi ad complendum mysterium[^4] redemptionis: et ita maior fuit congruitas in natura angelica quam humana.
 
 **Sed contra:**
 
@@ -64,9 +67,11 @@ Secunda ratio est propter maiorem divini exemplaris repraesentationem, ratione c
 
 Tertia ratio est propter multiplicem hominis compositionem. Quia enim homo compositus est ex natura corporali et spirituali, et quodam modo communicat cum omni creatura, sicut dicit Gregorius[^11]; hinc est, quod cum humana natura assumitur et deificatur, quodam modo omnis natura in ea exaltatur, dum in suo simili Deitati unitur. Et hinc est, quod assumtio humanae naturae plus facit ad totius universi perfectionem quam angelicae. — Et ideo maior est in ea congruitas ad unionem etiam secundum suam institutionem.
 
-Similiter et secundum reparationem maior congruitas in ea reperitur ad unionem triplici ex causa, scilicet quia homo magis indigebat, et minus indignus erat, et amplius ei proderat, ut Filius Dei assumeret naturam suam. — Magis indigebat, quia totus lapsus fuerat[^12]; minus indignus erat, quia per alium corruerat; amplius ei proderat, quia adhuc in malo obstinatus non erat. — Quoniam igitur divina misericordia ista tria pensat in beneficiis, quae impendit; hinc est, quod Deus, qui est dives in misericordia, propter nimiam caritatem, qua dilexit nos[^13], magis assumsit humanam naturam quam angelicam, quia maior reperiebatur in ea congruentia ad suscipiendum tantum beneficium divinae misericordiae, ut per illud relevaretur a miseria. — Haec autem ratio, quae sumta est ad humani generis reparationem, efficacior et principalior est quam praecedens, quia, sicut supra[^14] ostensum fuit, praecipua incarnationis ratio fuit humani generis reparatio.
+Similiter et secundum reparationem maior congruitas in ea reperitur ad unionem triplici ex causa, scilicet quia homo magis indigebat, et minus indignus erat, et amplius ei proderat, ut Filius Dei assumeret naturam suam. — Magis indigebat, quia totus lapsus fuerat[^12]; minus indignus erat, quia per alium corruerat; amplius ei proderat, quia adhuc in malo obstinatus non erat. — Quoniam igitur divina misericordia ista tria pensat in beneficiis, quae impendit; hinc est, quod Deus, qui est dives in misericordia, propter nimiam caritatem, qua dilexit nos[^13], magis assumsit humanam naturam quam angelicam, quia maior reperiebatur in ea congruentia ad
 
 <!-- page 41 -->
+
+suscipiendum tantum beneficium divinae misericordiae, ut per illud relevaretur a miseria. — Haec autem ratio, quae sumta est ad humani generis reparationem, efficacior et principalior est quam praecedens, quia, sicut supra[^14] ostensum fuit, praecipua incarnationis ratio fuit humani generis reparatio.
 
 *Ad 1.* Ad illud ergo quod primo obiicitur, quod Angelus ratione spiritualitatis plus convenit cum Deo quam homo; dicendum, quod etsi plus convenit intensive, non tamen plus convenit extensive. Homo enim convenit in spiritualitate ratione animae, et corpus superadditum facit ad conformitatis maioritatem; et sic utroque, videlicet spiritu et corpore, maior fit repraesentatio exemplaritatis divinae[^15]. Praeterea, praecipua ratio congruentiae respectu unionis non attenditur respectu maioris convenientiae in spiritualitate, sed potius ratione maioris idoneitatis ad suscipiendum beneficium divinae misericordiae.
 

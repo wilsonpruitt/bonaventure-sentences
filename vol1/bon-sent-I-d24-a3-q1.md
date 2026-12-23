@@ -44,7 +44,11 @@ Quod autem importent unitatem, videtur:
 
 1. Primo per etymologiam: trinitas enim dicitur quasi trium unitas[^2], similiter et trinus.
 
-2. Item, hoc videtur, quia in divinis recipitur hoc nomen *trinitas*, sed non hoc nomen *ternarius*; sed haec duo eandem pluralitatem important: ergo hoc[^3] non est ratione pluralitatis: ergo hoc nomen *trinitas* ultra pluralitatem aliquid importat, et non nisi unitatem: ergo etc.
+2. Item, hoc videtur, quia in divinis recipitur hoc nomen *trinitas*, sed non hoc nomen *ternarius*; sed haec duo eandem pluralitatem important: ergo hoc[^3] non est ratione pluralitatis: ergo hoc
+
+<!-- page 429 -->
+
+nomen *trinitas* ultra pluralitatem aliquid importat, et non nisi unitatem: ergo etc.
 
 3. Item, in divinis recipitur hoc nomen *trinus*, sed non recipitur hoc nomen *triplex* — non enim dicitur Deus triplex, sicut dicit Magister in littera[^4], sed fides communiter dicit Deum trinum — ergo aliquid dicit ultra hoc, quod est triplex; sed non pluralitatem: ergo unitatem.
 
@@ -61,8 +65,6 @@ Quod autem importent unitatem, videtur:
 > *Qui supra caeli residens cacumen*
 > *Totius mundi machinam gubernat,*
 > *Trinus et unus*[^9].
-
-<!-- page 429 -->
 
 > **Conclusio.** *Nomen* trinus *vel* trinitas *importat cum pluralitate personarum etiam unitatem essentiae, non autem collectivam.*
 

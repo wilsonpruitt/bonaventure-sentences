@@ -6,11 +6,11 @@ distinctio: 5
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the Master's text"
-printed_pages: [119, 120, 121, 122]
-pdf_pages: [221, 222, 223, 224]
+printed_pages: [119, 120, 121, 122, 123]
+pdf_pages: [221, 222, 223, 224, 225]
 line_start: 26999
 line_end: 27495
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 119–122"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 119–123"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 26999-27495), fresh literal English translation, full apparatus from raw OCR (36 entries from p.119-122 footer blocks); 2 [?] flags in Dub. VII resolved via 600dpi PDF eyes-on of printed p.121 — sentence-tail *et hoc patet per sequens* (2026-05-12 d.1-d.10 polish pass)"
@@ -112,7 +112,11 @@ Item quaeritur de hoc quod dicit, quod *Filius est de substantia Patris homoousi
 
 Item quaeritur de hoc quod dicit, quod *Filius et Spiritus sanctus non est de nihilo*. Videtur enim falsum, quia illud quod de nulla praeiacente materia est, de nihilo est; sed Filius et Spiritus sanctus sunt huiusmodi: ergo etc. Si tu dicas, quod Filius et Spiritus sanctus sunt de aliquo, ut de Patre; quaeritur tunc, utrum Pater sit ex nihilo; et videtur quod sic, quia *non aliquid* et *nihil* convertuntur; sed Pater non est ex[^33] aliquo: ergo est ex nihilo. Item, quia Pater non habet principium effectivum, ideo dicitur esse *a nullo*: ergo[^34] cum non habeat materiam, debet dici *de nihilo*. Si conceditur de Patre; contra: omne quod habet esse de nihilo, est creatum[^35]: ergo etc.
 
-**Respondeo:** Dicendum, quod cum dicitur *aliquid esse de nihilo*, secundum Anselmum in *Monologio*[^36] tripliciter potest intelligi. Uno modo, ut *nihil* accipiatur simpliciter privative, ut cum dicitur de tacente: *iste loquitur de nihilo*; alio modo positive, ut si ita dicatur vel intelligatur aliquid fieri ex nihilo, sicut *cultellus de ferro*; tertio modo partim positive, partim privative, ut si dicatur aliquid fieri *ex nihilo*, quia post nihil est aliquid, sicut dicitur: *de paupere fit dives*.
+**Respondeo:** Dicendum, quod cum dicitur *aliquid esse de nihilo*, secundum Anselmum in *Monologio*[^36] tripliciter potest intelligi. Uno modo, ut *nihil*
+
+<!-- page 123 -->
+
+accipiatur simpliciter privative, ut cum dicitur de tacente: *iste loquitur de nihilo*; alio modo positive, ut si ita dicatur vel intelligatur aliquid fieri ex nihilo, sicut *cultellus de ferro*; tertio modo partim positive, partim privative, ut si dicatur aliquid fieri *ex nihilo*, quia post nihil est aliquid, sicut dicitur: *de paupere fit dives*.
 
 Dicendum ergo, quod secundum primum sensum Deus potest dici *de nihilo* esse, sive Pater sive divina essentia; tamen hic modus non est usitatus. Quantum ad secundum modum, omnino nihil fit ex nihilo, quia nihil nullius est materia. Quantum ad tertium modum, secundum quem loquitur Augustinus, quod sola creatura fit *de nihilo* sive est *de nihilo*, quia *de* notat ibi ordinem, ut habeat esse post non esse — hoc quod est *de nihilo* privat materiam praeiacentem. Quamvis ergo Pater et Filius et Spiritus sanctus non habeant materiam praeiacentem, quia tamen non habent esse post non esse, ideo non dicuntur esse *ex nihilo*. Et ideo non valet primum argumentum, quia procedit ab insufficienti.
 
@@ -208,7 +212,11 @@ Likewise it is asked about that which he says, that *«the Son is of the substan
 
 Likewise it is asked about that which he says, that *«the Son and the Holy Spirit are not from nothing»*. For this seems false, because that which is from no pre-existing matter is *from nothing*; but the Son and the Holy Spirit are such: therefore, etc. If you say that the Son and the Holy Spirit are from something — namely from the Father — it is then asked whether the Father is from nothing; and it seems so, because *not-something* and *nothing* are convertible; but the Father is not from[^33] something: therefore He is from nothing. Likewise, because the Father has no effective principle, He is therefore said to be *from no one*: therefore[^34], since He has no matter, He must be said to be *from nothing*. If this is conceded of the Father — on the contrary: everything that has being from nothing is *created*[^35]: therefore, etc.
 
-**I respond:** It must be said that when it is said that *something is from nothing*, according to Anselm in the *Monologion*[^36] it can be understood in three ways. In one way, that *nothing* be taken simply *privatively*, as when it is said of one silent: *«he speaks of nothing»*; in another way *positively*, as if it be so said or understood that something is made from nothing — as *a knife from iron*; in a third way *partly positively, partly privatively*, as when it is said that something is made *from nothing* because *after nothing is something* — as is said: *«from a poor man comes a rich man»*.
+**I respond:** It must be said that when it is said that *something is from nothing*, according to Anselm in the *Monologion*[^36] it can be understood in three ways. In one way,
+
+<!-- page 123 -->
+
+that *nothing* be taken simply *privatively*, as when it is said of one silent: *«he speaks of nothing»*; in another way *positively*, as if it be so said or understood that something is made from nothing — as *a knife from iron*; in a third way *partly positively, partly privatively*, as when it is said that something is made *from nothing* because *after nothing is something* — as is said: *«from a poor man comes a rich man»*.
 
 It must therefore be said that according to the first sense God can be said to be *from nothing* — whether the Father or the divine essence; yet this mode is not customary. As to the second mode, nothing at all is made from nothing, because nothing is the matter of nothing. As to the third mode — according to which Augustine speaks, that only the creature is made *from nothing* or is *from nothing*, because *from* there denotes order, that it has being after non-being — this *from nothing* removes pre-existing matter. Although, then, the Father and the Son and the Holy Spirit do not have pre-existing matter, yet because they do not have being after non-being, they are not said to be *from nothing*. And therefore the first argument has no force, because it proceeds from the insufficient.
 

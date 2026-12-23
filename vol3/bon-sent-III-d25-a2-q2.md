@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 547 -->
 
 ### Quaestio II. *Utrum fides profecerit quoad illuminationis plenitudinem.*
@@ -60,9 +61,11 @@ fuit ipsius veritatis umbratilis praefiguratio[^p548-1]: ergo secundum tempus no
 
 2. Ad illud quod obiicitur, quod maior est illuminatio, quae manifestat magis occulta; dicendum, quod illud habet veritatem ceteris paribus; sed aliqua illuminatio adeo potest illuminare ad videndam rem manifestam, quod excedit illam quae illuminat ad cognoscendam rem occultam, sicut visio patriae excedit fidem. — Potest etiam aliter dici, quod occultum aliquid dicitur dupliciter: vel a parte cognoscentis, vel a parte rei cognitae. Cum ergo dicitur, quod maior est illuminatio, quae facit cognoscere magis occultum; si intelligatur a parte cognoscentis et a parte rei cognitae, tunc habet veritatem, utpote si illud quod erat occultum, faciat magis manifestum. Et hoc modo non habet veritatem in proposito[^p548-7], quia fides praecedentium adventum Christi non faciebat de magis occulto magis manifestum, immo quod erat occultum in se remanebat occultum ipsi cognoscenti.
 
+3. Ad illud quod obiicitur, quod maior est illuminatio, quae facit praecognoscere futura, quam quae facit rememorari praeterita; dicendum, quod illud verum est de illis praeteritis, quae subiacent humanae considerationi; de his autem, quae sunt supra rationem, veritatem
+
 <!-- page 549 -->
 
-3. Ad illud quod obiicitur, quod maior est illuminatio, quae facit praecognoscere futura, quam quae facit rememorari praeterita; dicendum, quod illud verum est de illis praeteritis, quae subiacent humanae considerationi; de his autem, quae sunt supra rationem, veritatem non habet. De talibus enim consuevit dici, quod non solum est prophetia futurorum, sed etiam praeteritorum, sicut prophetavit Moyses[^p549-1], cum dixit: *In principio creavit Deus caelum et terram*; et Elisabeth Lucae primo: *Beata quae credidisti* etc.; et respectu talium est fides. Per fidem enim creditur, quod Deus fuit passus et mortuus et quod resurrexit tertia die; et hoc excedit naturale iudicium, nec ad huius cognitionem pervenire potest homo per ea quae sensu cognovit, sed per ea quae Deus inspiravit. Unde quamvis fides nostra sit praeteritorum, potius debet dici divina illuminatio, quam dicatur praeteritorum rememoratio.
+non habet. De talibus enim consuevit dici, quod non solum est prophetia futurorum, sed etiam praeteritorum, sicut prophetavit Moyses[^p549-1], cum dixit: *In principio creavit Deus caelum et terram*; et Elisabeth Lucae primo: *Beata quae credidisti* etc.; et respectu talium est fides. Per fidem enim creditur, quod Deus fuit passus et mortuus et quod resurrexit tertia die; et hoc excedit naturale iudicium, nec ad huius cognitionem pervenire potest homo per ea quae sensu cognovit, sed per ea quae Deus inspiravit. Unde quamvis fides nostra sit praeteritorum, potius debet dici divina illuminatio, quam dicatur praeteritorum rememoratio.
 
 4. Ad illud quod obiicitur, quod illuminatio praecedentium magis communicatur quam illuminatio sequentium; dicendum, quod hoc accidit, sicut lucerna posita super candelabrum magis illuminat, quam si multae ponerentur sub modio[^p549-2]. Per hunc modum patientia Iob et Tobiae plures movet et dirigit ad veritatem quam patientia multorum aliorum, quorum virtus plus claruit apud Deum. Et secundum istum modum illuminatio Patrum praecedentium magis derivatur quam illuminatio sequentium, quia sequentes a prioribus accipiunt exemplum bene vivendi et credendi, non e converso; sicut discipulus doctrinam accipit a magistro; qui si bonus est, potest dicere cum David[^p549-3]: *Super omnes docentes me intellexi* etc.
 

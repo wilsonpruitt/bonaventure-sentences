@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 527 -->
 
 ### Quaestio II. *De definitione articuli, quam ponit Isidorus.*
@@ -44,9 +45,9 @@ Contra *secundam* partem definitionis opponitur sic.
 
 6. Item, articulus communis est respectu fidei bonorum et malorum; sed mali, quamvis percipiant primam Veritatem, non tamen tendunt in ipsam[^p527-6]: ergo tendere in divinam Veritatem non est commune omni articulo.
 
-7. Item, aliqui philosophi habuerunt cognitionem de Deo cum quadam dilectione, ergo[^p527-7] habuerunt simul divinae Veritatis perceptionem cum quadam tendentia in ipsam; et tamen nec fidem nec fidei articulos habuerunt: ergo non videtur, quod praedicta notificatio de articulo recte assignetur.
-
 <!-- page 528 -->
+
+7. Item, aliqui philosophi habuerunt cognitionem de Deo cum quadam dilectione, ergo[^p527-7] habuerunt simul divinae Veritatis perceptionem cum quadam tendentia in ipsam; et tamen nec fidem nec fidei articulos habuerunt: ergo non videtur, quod praedicta notificatio de articulo recte assignetur.
 
 8. Item, cum unius rei una sit definitio[^p528-1], videtur, quod ad notificationem articuli sufficiat notificatio sive definitio Richardi: superfluit ergo ista Isidori. — Quaeritur ergo, quae sit diversitas inter utramque.
 

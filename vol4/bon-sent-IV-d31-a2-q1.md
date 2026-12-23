@@ -8,11 +8,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum coitus propter prolem possit esse sine omni culpa"
 title_en: "Whether intercourse for the sake of offspring can be without all fault"
-printed_pages: [721, 722, 723]
-pdf_pages: [741, 742, 743]
+printed_pages: [721, 722, 723, 724]
+pdf_pages: [741, 742, 743, 744]
 line_start: 77695
 line_end: 78000
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 721–723"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 721–724"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from vol4 PDF bands (raw L77695–78000), literal English, full apparatus (16 entries), Art II scholion (§I–III) (2026-07-11)"

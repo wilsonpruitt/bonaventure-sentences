@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 684 -->
 
 ### Quaestio II. *Utrum liberum arbitrium, omni gratia destitutum, possit alicui tentationi resistere.*
@@ -48,9 +49,11 @@ Secundo quaeritur, utrum liberum arbitrium, omni gratia destitutum, possit alicu
 
 1. Matthaei sexto[^6]: *Et ne nos inducas in tentationem,* dicitur in oratione dominica; sed nullus ab altero postulat quod potest per se ipsum: si ergo homo hoc sapienter petit a Deo, videtur, quod hoc non possit homo per liberum arbitrium absque aliquo dono gratuito.
 
-2. Item, Augustinus, definiens liberum arbitrium, sicut habitum est supra distinctione vigesima quarta[^7], dicit, quod liberum arbitrium «est facultas voluntatis et rationis, qua bonum eligitur, gratia assistente, et malum, gratia desistente». Si igitur haec ratio recta est; nisi adsit divina gratia, semper liberum arbitrium malum eliget: ergo nulli tentationi resistet.
+2. Item, Augustinus, definiens liberum arbitrium, sicut habitum est supra distinctione vigesima quarta[^7], dicit, quod liberum arbitrium «est facultas voluntatis et
 
 <!-- page 685 -->
+
+rationis, qua bonum eligitur, gratia assistente, et malum, gratia desistente». Si igitur haec ratio recta est; nisi adsit divina gratia, semper liberum arbitrium malum eliget: ergo nulli tentationi resistet.
 
 3. Item, super illud ad Romanos septimo[^8]: *Velle adiacet mihi* etc., Glossa: «Naturale est quodam modo velle bonum per rationem; sed tale est hoc velle, quod semper vi carnis superatur»: ergo videtur, quod absque adiutorio gratiae semper, cum tentatur, consentiat homo culpae.
 

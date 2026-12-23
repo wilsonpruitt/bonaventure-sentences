@@ -9,9 +9,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum in poena purgatorii sit minor certitudo de gloria quam in via"
 title_en: "Whether in the pain of purgatory there is a lesser certitude of glory than in this life"
-printed_pages: [521, 522, 523, 524]
-pdf_pages: [541, 542, 543, 544]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 521–524"
+printed_pages: [522, 523, 524]
+pdf_pages: [542, 543, 544]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 522–524"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF column bands (raw lines 57813–57975), fresh literal English translation, full apparatus from raw OCR (15 entries across pp. 521–524), scholion rendered with q1 (Articulus Unicus §V addresses this question); cross-ref note only (2026-06-23)"
@@ -25,7 +25,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 521 -->
+
+<!-- page 522 -->
 
 ### Quaestio IV. *Utrum in poena purgatorii sit minor certitudo de gloria quam in via.*
 
@@ -44,9 +45,11 @@ Quarto quaeritur, utrum in illa poena sit minor certitudo de gloria quam in via.
 
 2. Item, maior est certitudo in eo, in quo nulla est dubitatio, quam in eo, in quo cadit dubitatio, — haec est per se vera — sed in eo qui est in purgatorio, non cadit dubitatio de gloria habenda: ergo est ibi maior certitudo. Probatio minoris: si potest dubitare, se perventurum; et qui potest dubitare, potest consequenter opinari; et qui potest opinari, potest credere et errare circa utramque partem[^4]: ergo cum anima talis non possit errare, non videtur, quod possit dubitare.
 
-<!-- page 522 -->
+3. Item, si venit ex hoc titubatio, aut ex subreptione, aut ex scientia certa: non ex subreptione, quia hoc competit animae ratione coniunctionis suae cum carne, a qua opprimitur et non omnino est domina actuum suorum. Non ex certa scientia; probatio: anima, quae est in purgatorio, certa fide cognoscit, quod in inferno vermis non moritur[^5]; certa fide cognoscit, quod anima in inferno non melioratur; certa fide cognoscit, quod in inferno desperatione
 
-3. Item, si venit ex hoc titubatio, aut ex subreptione, aut ex scientia certa: non ex subreptione, quia hoc competit animae ratione coniunctionis suae cum carne, a qua opprimitur et non omnino est domina actuum suorum. Non ex certa scientia; probatio: anima, quae est in purgatorio, certa fide cognoscit, quod in inferno vermis non moritur[^5]; certa fide cognoscit, quod anima in inferno non melioratur; certa fide cognoscit, quod in inferno desperatione cruciatur; sed constat, quod opposita videt in se: ergo ex deliberatione non potest de his dubitare, quin cadat a vera fide. Sed non potest fieri infidelis: ergo non potest ex certa scientia dubitare; nec ex subreptione dubitat: ergo nullo modo: ergo etc.
+<!-- page 523 -->
+
+cruciatur; sed constat, quod opposita videt in se: ergo ex deliberatione non potest de his dubitare, quin cadat a vera fide. Sed non potest fieri infidelis: ergo non potest ex certa scientia dubitare; nec ex subreptione dubitat: ergo nullo modo: ergo etc.
 
 4. Item, cum anima a carne separatur, se ipsam nudam intuetur: ergo videt quod habet in se, ergo novit, utrum habeat culpam mortalem, an gratiam; et certa est, quod si habet gratiam, non potest ad infernum descendere: ergo videtur, quod nullo iudicio dubitet: ergo multo maior certitudo est de gloria in purgatorio quam in praesenti saeculo.
 
@@ -56,11 +59,7 @@ Quarto quaeritur, utrum in illa poena sit minor certitudo de gloria quam in via.
 
 **Respondeo:** Ad praedictorum intelligentiam est notandum secundum quosdam, quod pro acerbitate poenarum[^6] ita absorbetur spiritus, ut ubi sit ignoret et ex hoc dubitet, utrum sit in inferno, an extra. Sicut enim anima ex dulcedine extra se rapitur, ut nesciat, utrum in corpore, an extra corpus[^7] hoc videat; sic suo modo dicunt in poenis se habere. Et pro statu illo dicunt minorem certitudinem secundum actum esse, licet non sit minor secundum habitum, immo quodam modo maior.
 
-Sed certe non videtur hoc rationabiliter sustineri: primum, quia, etsi spiritus carni coniunctus possit ab huiusmodi poenis adeo absorberi, ut usum rationis amittat, spiritus tamen separatus, qui immortalis est, non videtur adeo absorberi, cum fortior sit ad sustinendam magnam poenam in se quam in corpore parvam. — Et quod illud verum sit, patet per verba Gregorii in quarto Dialogorum[^8], ubi dicit, quod quidam in purgatorio existentes in gravibus poenis petierunt adiutorium pro liberatione: ergo sciebant se aliquando liberandos. — Patet etiam per illud quod dicitur in homilia de divite et Lazaro[^9], ubi dicit, quod « damnati supra se electos considerant usque in diem iudicii ». Si ergo poena illa infernalis improportionaliter gravior est quam purgatoria; et illa non absorbet usum rationis in damnatis, qui sunt oppressi verme et desperatione et culpa: quanto magis nec ista poena absorbebit spiritus iustorum,
-
-<!-- page 523 -->
-
-qui fortificati sunt bona conscientia et spe et divina gratia? Certe non videtur.
+Sed certe non videtur hoc rationabiliter sustineri: primum, quia, etsi spiritus carni coniunctus possit ab huiusmodi poenis adeo absorberi, ut usum rationis amittat, spiritus tamen separatus, qui immortalis est, non videtur adeo absorberi, cum fortior sit ad sustinendam magnam poenam in se quam in corpore parvam. — Et quod illud verum sit, patet per verba Gregorii in quarto Dialogorum[^8], ubi dicit, quod quidam in purgatorio existentes in gravibus poenis petierunt adiutorium pro liberatione: ergo sciebant se aliquando liberandos. — Patet etiam per illud quod dicitur in homilia de divite et Lazaro[^9], ubi dicit, quod « damnati supra se electos considerant usque in diem iudicii ». Si ergo poena illa infernalis improportionaliter gravior est quam purgatoria; et illa non absorbet usum rationis in damnatis, qui sunt oppressi verme et desperatione et culpa: quanto magis nec ista poena absorbebit spiritus iustorum, qui fortificati sunt bona conscientia et spe et divina gratia? Certe non videtur.
 
 Ideo dicendum, quod animae in purgatorio maiorem habent certitudinem de gloria quam etiam illae quae in via sunt, sicut habebant animae in limbo; et ista certitudo media est inter certitudinem viae et patriae. In patria enim est certitudo tentionis evacuans exspectationem et timorem; in via vero certitudo est exspectationis mixta[^10] timori, quia quilibet labi potest, dum est viator; in purgatorio est medio modo, scilicet certitudo exspectationis, quia nondum obtinuit, sed est evacuatio timoris propter confirmationem liberi arbitrii, qua deinceps scit se peccare non posse. — Et sic patet, quod est maior certitudo, dum evacuatur timor delapsus; et illa evacuatio non est per animae maiorem perfectionem, sed per status mutationem.
 

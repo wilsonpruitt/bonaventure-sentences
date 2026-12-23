@@ -62,9 +62,11 @@ etiam Augustinus in quinto de Civitate Dei[^2] dicit, quod fatum est « vis posi
 
 > *Haereticum est dicere, luminaria causare mores hominum et eventus necessario et sufficienter; concedi autem potest, quod remote et contingenter disponant ad varietatem morum.*
 
-**Respondeo:** Dicendum, quod mores hominum et eventus futurorum a sideribus causari dupliciter ***Distinctio.*** potest intelligi: aut *necessario et sufficienter,* aut *dispositive et contingenter.* Si primo modo dicatur, sic non tantum est falsum, immo est haereticum et diabolicum figmentum, quia repugnat ***Conclusio quoad 1. membrum distinctionis.*** *christianae religioni,* repugnat *sensui* et repugnat etiam *rationi.*
+**Respondeo:** Dicendum, quod mores hominum et eventus futurorum a sideribus causari dupliciter ***Distinctio.*** potest intelligi: aut *necessario et sufficienter,*
 
 <!-- page 363 -->
+
+aut *dispositive et contingenter.* Si primo modo dicatur, sic non tantum est falsum, immo est haereticum et diabolicum figmentum, quia repugnat ***Conclusio quoad 1. membrum distinctionis.*** *christianae religioni,* repugnat *sensui* et repugnat etiam *rationi.*
 
 ***Ratio 1.*** *Christianae religioni* repugnat, dum est contra *veritatem fidei* et *honestatem morum. Veritas* enim *fidei* in hoc errore salvari non potest; dum enim ponit, omnia a sideribus necessario evenire, tollit meritum, et per consequens praemium, tollit etiam gratiam, et per consequens gloriam. — *Honestas* etiam *morum* per hunc errorem praeiudicium patitur, dum culpa peccantis in sidera refunditur, et licentia malefaciendi sine reprehensione conceditur, et homo ad adorandum et colendum sidera incurvatur. Et iste est finis huius erroris pessimi, quia ad idololatriam perducit. Et in hoc patet, hoc esse commentum diaboli, qui maxime ad hoc intendit hominem pertrahere[^11], ut faciat se adorari et coli.
 

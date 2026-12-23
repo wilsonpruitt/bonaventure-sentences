@@ -9,11 +9,11 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum solus Deus immutabilis sit"
 title_en: "Whether God alone is unchangeable"
-printed_pages: [158, 159, 160, 161]
-pdf_pages: [260, 261, 262, 263]
+printed_pages: [158, 159, 160, 161, 162]
+pdf_pages: [260, 261, 262, 263, 264]
 line_start: 32878
 line_end: 33451
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 158–161"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 158–162"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 32878-33451), fresh literal English translation, full apparatus from raw OCR (38 entries from p.158-161 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch)"
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 158 -->
 
 ### Quaestio II. *Utrum solus Deus immutabilis sit.*
@@ -111,6 +112,8 @@ Alio modo dicitur gratia adiutorium respectu perfecti esse, et quia perfectio es
 10. Et ex hoc patet ultimo obiectum: quia gratia dicitur adiutorium respectu eius quod est supra posse naturae; et quia conservatio principiorum est supra posse naturae, non autem egressus actionum, immo infra, ideo patet etc.
 
 ### Scholion
+
+<!-- page 162 -->
 
 **I.** Triplex illa distinctio mutationis, cui correspondet triplex immutabilitas, sumta est ex Damasceno (de Fide orthod. l. c. 3.). Prima mutatio, quae a S. Doctore vocatur *variatio*, tunc fit, quando subiectum de aliquo accidente mutatur in aliud accidens; haec nunc communiter vocatur *motus* sive *mutatio accidentalis*. Secunda est *corruptio* sive mutatio ab esse substantiali formae in materia ad non esse eiusdem, manet tamen materia in potentia ad actum. Tertia est *annihilatio*, a S. Bonav. vocata *versio*, qua fit de ente simpliciter non ens; cfr. II. Sent. d. 1. p. I. a. 3. q. 2. in corp. Aristoteles (V. Phys. c. 1.), omittendo hoc ultimum membrum, mutationes sic distinguit: ex subiecto in subiectum (alteratio, augmentatio), ex subiecto in non-subiectum (corruptio), ex non-subiecto in subiectum (generatio).
 

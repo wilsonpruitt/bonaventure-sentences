@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 265 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -42,15 +43,17 @@ Item quaeritur de hoc quod dicit, quod vinum refertur ad animam etc. Videtur eni
 
 Item quaeritur de hoc quod dicit Ambrosius, quod caro Christi pro salute corporis offertur. Secundum hoc enim videtur, quod istud Sacramentum sanet corporaliter; et hoc etiam videtur Apostolus dicere primae ad Corinthios undecimo[^7]: *Ideo inter vos multi infirmi et imbecilles, et dormiunt multi;* loquitur de indigne accipientibus. Sed contra: est cibus spiritualis et remedium contra peccatum: ergo non videtur, quod sanitatem corporis tribuat. — Item, si tribuat sanitatem corporalem, ergo videtur, quod, corpore existente sano, non deberent homines recipere nisi sanguinem; quod non est dicendum.
 
-<!-- page 266 -->
-
 **Respondeo:** Dicendum, quod Ambrosius loquitur de salute corporum, non quae est in via, sed quae erit in patria, quae annexa est spirituali; et Apostolus de infirmitate loquitur spirituali. — Si quis autem de corporali velit intelligere, hoc solum referendum et intelligendum est per accidens et valde ex consequenti; non enim[^8] ad hoc nec propter hoc est institutum.
 
 ### Dub. IV
 
 Item quaeritur de hoc quod dicit, quod aqua est admiscenda; utrum sufficiat, si admiscetur in dolio. Et videtur, quod sic, quia ante inceptionem Missae misceri potest et admixta transferri in vinum. Sed contra hoc est, quia talis admixtio nihil faceret ad Sacramentum.
 
-**Respondeo:** Dicendum, quod admixtio aquae cum vino est sacramentalis — unde solius est sacerdotis — et est ad significationem; et ideo tunc debet poni, quando iam inchoantur sacra mysteria; et in Missa solemni poni debet post offertorium, in Missa autem privata in principio, propter periculum oblivionis; et propterea, ut forte diuturno tempore bene commisceatur, securius est ponere statim, cum ponitur vinum in principio Missae[^9]. — Quod ergo obiicit de lymphatione in dolio, dicendum, quod illa non est sacramentalis; et ideo nihil facit ad Sacramentum[^10].
+**Respondeo:** Dicendum, quod admixtio aquae cum vino est sacramentalis — unde solius est sacerdotis — et est ad significationem; et ideo tunc debet poni, quando iam inchoantur sacra mysteria; et in Missa solemni poni debet post offertorium, in Missa autem privata in principio, propter periculum oblivionis; et propterea, ut forte diuturno tempore
+
+<!-- page 266 -->
+
+bene commisceatur, securius est ponere statim, cum ponitur vinum in principio Missae[^9]. — Quod ergo obiicit de lymphatione in dolio, dicendum, quod illa non est sacramentalis; et ideo nihil facit ad Sacramentum[^10].
 
 ### Dub. V
 

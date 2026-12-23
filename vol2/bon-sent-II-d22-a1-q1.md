@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Quo genere peccati mulier peccaverit"
 title_en: "By what kind of sin the woman sinned"
-printed_pages: [515, 516, 517]
-pdf_pages: [537, 538, 539]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 515–517"
+printed_pages: [515, 516, 517, 518]
+pdf_pages: [537, 538, 539, 540]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 515–518"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (pp. 515–517, IA djvu OCR base for clean running prose; PDF-priority for Respondeo/Solutio/footers per Vol II override), fresh literal English translation, full apparatus from raw OCR (26 entries: p.515 footers ¹–⁵ + p.516 footers ¹–¹³ + p.517 footers ¹–⁸), scholion I–III from PDF (2026-05-29)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 515 -->
 
 ### Articulus I. *De culpa primorum parentum quoad inordinationem affectus.*
@@ -55,9 +56,11 @@ Si forte tu dicas, quod pluribus generibus peccatorum simul et semel peccaverit;
 
 > **Conclusio.** Peccatum mulieris inchoatum fuit in superbia, progressum habuit in quadam avaritia, consummationem habuit in gula et inobedientia.
 
-**Respondeo:** Dicendum, quod sicut innuit textus[^18] et expresse dicit Apostolus, principale peccatum hominis, per quod lapsus est, fuit inobedientia, et per quod derivatur mors in omnes posteros. Unde et ad hoc diabolus ipsum inducere intendebat: quod patet per principium suae interrogationis: *Cur praecepit vobis Deus*[^19] etc. — Sed quoniam «nemo operatur ad malum aspiciens nec appetit malum nisi sub specie boni»; ideo clare deprehendens diabolus, quod non posset mulierem in peccatum praecipitare, nisi proponeret aliquod appetibile; illa in tentando proposuit fallaciter, ad quae omnis homo secundum veritatem tendit naturaliter.
+**Respondeo:** Dicendum, quod sicut innuit textus[^18] et expresse dicit Apostolus, principale peccatum hominis, per quod lapsus est, fuit inobedientia, et per quod derivatur mors in omnes posteros. Unde et ad hoc diabolus ipsum inducere intendebat: quod patet per principium suae interrogationis: *Cur praecepit vobis Deus*[^19]
 
 <!-- page 517 -->
+
+etc. — Sed quoniam «nemo operatur ad malum aspiciens nec appetit malum nisi sub specie boni»; ideo clare deprehendens diabolus, quod non posset mulierem in peccatum praecipitare, nisi proponeret aliquod appetibile; illa in tentando proposuit fallaciter, ad quae omnis homo secundum veritatem tendit naturaliter.
 
 Naturaliter enim omnis homo beatitudinem appetit[^20], quae est bonum gloriosum et copiosum et deliciosum; ideo omnis homo naturaliter appetit excellentiam et sufficientiam et laetitiam; et in ordinato appetitu eorum consistit iustitia, in immoderato vero consistit culpa. Nam superbia non est aliud quam immoderatus appetitus excellentiae; avaritia non est aliud quam immoderatus appetitus sufficientiae; gula non est aliud quam immoderatus appetitus cibi reficientis suaviter.
 
@@ -71,6 +74,8 @@ Ad illud igitur solum restat respondere, quod obiectum est de infidelitate; non 
 **I.** Pro dilucidatione huius quaestionis servire potest quod supra d. 8. a. 1. q. 1. 2. et a. 2. q. 1. dictum est de peccato superbiae, commisso ab angelis lapsis. In substantia doctrinae doctores communius consentiunt. Attamen Scot. (I. Sent. d. 21. q. 2. n. 2, et Report. hic q. unica) censet, peccatum Adae non fuisse immoderatum amorem sui (sicut fuit in daemonibus), sed immoderatum amorem amicitiae uxoris; aliter autem iudicandum esse de peccato Evae. — Quoad solut. ad obiect. notandum est, etiam S. Thomam (hic q. 1. a. 1. ad 1.) excusare protoparentes a peccato infidelitatis.
 
 **II.** Alex. Hal., S. p. II. q. 104. m. 1. 2. — S. Thom., hic q. 1. a. 1; S. I. II. q. 163. a. 1; de Malo q. 7. a. 7. ad 12. 13. — B. Albert., hic a. 1; S. p. II. tr. 14. q. 87. m. 2. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., hic q. 1. a. 1. — Biel, de hac et seq. q., hic q. 1.
+
+<!-- page 518 -->
 
 **III.** De sequente quaest. praecise pauci antiqui explicite tractant, sed hoc loco solvunt simile dubium, scil. utrum protoparentes appetierint esse aequales Deo. Tamen de hac quaestione agunt: Alex. Hal., loc. cit. m. 1. — B. Albert., hic a. 1. — Richard. a Med., hic a. 1. q. 2. — Aegid. R., hic q. 1. a. 2.
 

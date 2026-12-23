@@ -56,8 +56,6 @@ Sexto et ultimo quaeritur, utrum in ideis sit ponere numerum ordinatum. Et quod 
 
 **Respondeo:** Dicendum[^8], sicut tactum est in opponendo, non est ordo in ideis sive rationibus cognoscendi ad invicem, nec secundum rem, nec secundum rationem. Habent quippe ordinem ideae ad ideata, sed ad invicem non, quoniam nec una prior altera, nec posterior, nec est una ab alia, nec nobilior est; et ideo non ponitur ibi ordo. — Et ratio huius est, quia ideae dicunt respectum ad res cognitas de ratione sui nominis[^9]. Et quia illae sunt plures, ideo ideae ex primo respectu nominis plures sunt. Sed ordo dicit novum respectum et novam habitudinem, cum una idea comparatur ad aliam. Et quoniam, illo[^10] respectu circumscripto, qui est ad ideata, in Deo ideae simpliciter sunt unum nec habent ordinem ad invicem; ideo non est concedendum, quod ideae habeant pluralitatem cum ordine ad invicem.
 
-<!-- page 614 -->
-
 **Ad argumenta:**
 
 1. *Ad illud quod obiicitur*, quod alia est idea, quia homo alius: ergo nobilior, quia homo nobilior equo; dicendum, quod non est simile. Similitudo enim, eo quod ad alterum comparatur, habet distingui, sed non habet nobilitari ab illo, nisi aliquid recipiat ab illo ad quod comparatur. Et quoniam idea hominis nihil recipit ab homine, nec idea equi ab equo: ideo una non dicitur altera nobilior.
@@ -67,6 +65,8 @@ Sexto et ultimo quaeritur, utrum in ideis sit ponere numerum ordinatum. Et quod 
 3. *Ad illud quod obiicitur*, quod ubi est pluralitas sine ordine, est confusio et inordinatio; dicendum, quod falsum est, quia potest ibi esse simultas; et sic est in ideis. — Vel dicendum, quod illud habet locum, ubi est pluralitas realis; non talis est in ideis, quia omnes unum sunt; et ideo non potest esse inordinatio.
 
 ### Scholion
+
+<!-- page 614 -->
 
 **I.** Responsio ad hanc quaestionem et solutio ad 1. et 2. elicitur ex hoc principio, quod ideae nec nobilitatem nec ordinem nec alias proprietates habeant ab ideatis, sed tantum distinctionem (cfr. hic q. 4. *ad* 3. 4.). Quod autem ideae accipiant distinctionem ab ideatis, inde provenit, quia ideae respectum important ad distincta ideata. Fundamentum autem illorum respectuum est ipsa infinita divinae essentiae perfectio, quae eminenter omnia continet et ut prima et summa veritas exprimit.
 
@@ -103,15 +103,17 @@ Sixth and last, it is asked whether in the ideas an ordered number is to be posi
 
 **I respond:** It must be said[^8], as was touched upon in [the arguments] on the opposite side, that there is no order in the ideas or accounts of knowing among themselves, neither according to thing nor according to reason. The ideas indeed have an order to the ideated, but not among themselves, since neither is one prior to another, nor posterior, nor is one from another, nor is [one] more noble; and therefore no order is posited there. — And the reason of this is that ideas, of the very account of their name, bespeak a respect to things known[^9]. And because those [things] are several, therefore the ideas, from the first respect of their name, are several. But order bespeaks a new respect and a new disposition, when one idea is compared to another. And since, when that[^10] respect is set aside which is toward the ideated, in God the ideas are simply one and have no order among themselves; therefore it is not to be conceded that the ideas have plurality with order among themselves.
 
-<!-- page 614 -->
-
 **To the arguments:**
 
 1. *To that which is objected*, that the idea is other, since man is other: therefore nobler, since man is nobler than horse; it must be said that the case is not similar. For likeness, since it is compared to another, has [to be] distinguished, but is not [thereby] ennobled by it, unless it receive something from that to which it is compared. And since the idea of man receives nothing from man, nor the idea of horse from horse: therefore the one is not called more noble than the other.
 
 2. *To that which is objected*, that God knows ordered things; it must be said that, although he knows ordered things, yet he knows them at once and equally nobly; and therefore, just as distinction was posited in the ideas, since by them he distinctly knew, so simultaneity and equal nobility ought to be posited, since he knows at once and equally nobly; and so order ought not to be posited. For just as, although God knows white things, the ideas are not white in God, so although he knows ordered things, it is not necessary that they be ordered in God.
 
-3. *To that which is objected*, that where there is plurality without order, there is confusion and disorder; it must be said that this is false, since there can be simultaneity there; and so it is in the ideas. — Or it may be said that that [rule] holds where there is real plurality; such is not [the case] in the ideas, since all are one; and therefore there cannot be disorder.
+3. *To that which is objected*, that where there is plurality without order, there is confusion and disorder; it must be said that this is false, since there can be simultaneity there; and so it is in the ideas. — Or it may be said that that [rule] holds where there is real plurality; such is not [the case] in the ideas, since all are one;
+
+<!-- page 614 -->
+
+and therefore there cannot be disorder.
 
 ### Scholion
 

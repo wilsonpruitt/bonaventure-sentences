@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk. This quaestio opens lower on p.872, beneath the tail of the preceding quaestio, and begins a fresh per-page footer band (nothing is carried over from a2-q2).
-
 <!-- page 872 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk. This quaestio opens lower on p.872, beneath the tail of the preceding quaestio, and begins a fresh per-page footer band (nothing is carried over from a2-q2).
 
 ### Quaestio III. *Utrum liceat recipere iuramentum ab idololatris factum.*
 

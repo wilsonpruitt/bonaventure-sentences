@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 448 -->
 
 ### Quaestio II. *Utrum animae omnium fuerint simul productae.*
@@ -52,9 +53,11 @@ Secundo quaeritur, utrum animae omnium fuerint simul productae. Et quod sic, vid
 
 3. Item, hoc videtur ratione. Si animae essent creatae ante corpus, aut haberent usum rationis, aut non. Si non; quaero, quid impediret? et cum non sit dare, restat, quod si simul conditae fuerunt, statim habuerunt usum rationis; et si hoc, ergo meruerunt, vel demeruerunt, quorum utrumque est contra Apostolum ad Romanos nono[^7]: *Antequam aliquid boni vel mali egissent etc.*
 
+4. Item, si animae fuerunt simul creatae, aut volunt venire ad corpus, aut non. Si volunt, cum corpora illa sint infecta et poenalia: ergo sunt impiae et stultae, cum veniant voluntarie ad contrahendam culpam et poenam. Si nolunt, et mittuntur in corpora:
+
 <!-- page 449 -->
 
-4. Item, si animae fuerunt simul creatae, aut volunt venire ad corpus, aut non. Si volunt, cum corpora illa sint infecta et poenalia: ergo sunt impiae et stultae, cum veniant voluntarie ad contrahendam culpam et poenam. Si nolunt, et mittuntur in corpora: ergo cum sint innocentes, fit eis iniuria, dum ante infligitur poena, quam commisissent culpam[^8].
+ergo cum sint innocentes, fit eis iniuria, dum ante infligitur poena, quam commisissent culpam[^8].
 
 5. Item, anima quamdiu est in corpore, mole corporis gravatur[^9]: ergo melius est ei et perfectius est esse extra carnem quam in carne; sed non est ordo, sed perversio, procedere ad statum minus perfectum a statu magis perfecto. Si ergo Deus et natura ordinate facit quidquid facit, nec ordine naturae nec ordine divinae providentiae decet, animas simul creari et postmodum corporibus uniri. — Ad hoc etiam faciunt rationes, quae supra[^10] adductae sunt de anima Adae, ubi ostenditur, quod anima creata fuerit in corpore, et non ante.
 

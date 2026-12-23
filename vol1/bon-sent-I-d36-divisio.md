@@ -6,9 +6,9 @@ distinctio: 36
 type: divisio
 title_la: "Commentarius in Distinctionem XXXVI. Divisio textus."
 title_en: "Commentary on Distinction XXXVI. Division of the text."
-printed_pages: [619, 622]
-pdf_pages: [209, 212]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 619, 622"
+printed_pages: [619]
+pdf_pages: [209]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 619"
 has_scholion: false
 has_apparatus: true
 line_start: 20165
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 619 -->
 
 ## Commentarius in Distinctionem XXXVI.
@@ -59,8 +60,6 @@ Primo quaeritur, utrum res fuerint in Deo ab aeterno.
 
 Secundo, utrum sint in Deo ratione essentiae, vel personae.
 
-<!-- page 622 -->
-
 ### Articulus II. *De modo, quo res existunt in Deo.*
 
 Consequenter quantum ad secundum articulum quaeritur de modo existentiae rerum in Deo, et circa hoc quaeruntur duo.
@@ -72,6 +71,7 @@ Secundo quaeritur, utrum res verius sint in Deo quam in universo sive in proprio
 ---
 
 ## English
+
 <!-- page 619 -->
 
 ## Commentary on Distinction XXXVI.
@@ -103,8 +103,6 @@ With regard, therefore, to the first article, two [questions] are asked.
 First it is asked, whether things were in God from eternity.
 
 Second, whether they are in God by reason of the essence, or of the person.
-
-<!-- page 622 -->
 
 ### Article II. *On the mode in which things exist in God.*
 

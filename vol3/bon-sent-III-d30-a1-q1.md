@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 656 -->
 
 ### Articulus unicus. *De caritate quantum ad perfectionem meriti.*
@@ -34,9 +35,11 @@ Circa primum sic proceditur et quaeritur, utrum cum quantulacumque caritate poss
 
 1. Super illud Psalmi[^1]: *Bonum mihi lex oris tui* etc.; dicit Augustinus: « Plus diligit caritas Deum, quam cupiditas millia auri et argenti ». Hoc est verum de quantulacumque caritate; et si hoc, quantulacumque caritas excedit omnem cupiditatem sua virtute: si ergo magnitudo tentationis attenditur secundum magnitudinem cupiditatis, videtur, quod per quantulamcumque caritatem possumus maximae tentationi resistere.
 
-2. Item, Gregorius[^2]: « Debilis est hostis, qui non vincit nisi volentem »; sed quantulamcumque habet homo caritatem, habet quo potens est non velle vinci: ergo si per nolle vinci resistit omni tentationi et tentatori, videtur, quod per quantulamcumque caritatem possit homo superare omnem tentationem.
+2. Item, Gregorius[^2]: « Debilis est hostis, qui non vincit nisi volentem »; sed quantulamcumque
 
 <!-- page 657 -->
+
+habet homo caritatem, habet quo potens est non velle vinci: ergo si per nolle vinci resistit omni tentationi et tentatori, videtur, quod per quantulamcumque caritatem possit homo superare omnem tentationem.
 
 3. Item, potentior est caritas in bonum, quam sit culpa in malum[^3]; sed peccatum mortale quantumcumque parvum sufficit ad expellendam magnam gratiam: ergo caritas, quantumcumque parva sit, sufficiens est resistere tentationi maximae.
 

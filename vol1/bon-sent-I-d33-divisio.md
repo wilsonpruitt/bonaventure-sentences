@@ -6,9 +6,9 @@ distinctio: 33
 type: divisio
 title_la: "Commentarius in Distinctionem XXXIII — De diversis comparationibus proprietatis. Divisio textus."
 title_en: "Commentary on Distinction XXXIII — On the various comparisons of property. Division of the text."
-printed_pages: [569, 570]
-pdf_pages: [159, 160]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 569–570"
+printed_pages: [570, 571]
+pdf_pages: [160, 161]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 570–571"
 has_scholion: false
 has_apparatus: true
 line_start: 15352
@@ -25,7 +25,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 569 -->
+
+<!-- page 570 -->
 
 ## Commentarius in Distinctionem XXXIII.
 
@@ -49,7 +50,7 @@ Prima pars habet quatuor partes[^5]. In prima ponit obiectionem, quod proprietat
 
 *Verumtamen nondum desistunt impatientiae spiritu* etc. Haec est ultima pars, in qua respondet Magister auctoritatibus, quas inducunt; et habet haec pars duas partes secundum duas auctoritates Augustini, quas inducunt: et prima sumta est ab expositione Psalmi, secunda vero sumta est ab Augustino, *de Trinitate* septimo. Prima pars ponitur ibi: *Verumtamen nondum desistunt* etc; secunda ponitur ibi: *Item illis verbis Augustini*. Et quaelibet harum potest subdividi, quia primo ponit auctoritatem sive rationem, secundo vero dissolvit.
 
-<!-- page 570 -->
+<!-- page 571 -->
 
 ### Tractatio quaestionum.
 
@@ -66,7 +67,8 @@ Quarto, de comparatione eiusdem proprietatis ad ipsam.
 ---
 
 ## English
-<!-- page 569 -->
+
+<!-- page 570 -->
 
 ## Commentary on Distinction XXXIII.
 
@@ -88,7 +90,7 @@ The first part has four divisions[^5]. In the first he sets down the objection, 
 
 *"Yet they still do not desist, [being driven] by the spirit of impatience"* etc. This is the last part, in which the Master answers the authorities which they bring forward; and this part has two divisions according to the two authorities of Augustine which they bring forward: and the first is taken from the exposition of a Psalm, the second is taken from Augustine, *On the Trinity*, [book] seven. The first part is set down there: *"Yet they still do not desist"* etc.; the second is set down there: *"Likewise from those words of Augustine"*. And each of these can be subdivided, because first he sets down the authority or reason, and secondly he resolves it.
 
-<!-- page 570 -->
+<!-- page 571 -->
 
 ### Treatment of the questions.
 

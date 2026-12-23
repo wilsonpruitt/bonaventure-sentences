@@ -9,11 +9,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum veritas sit proprietas divini esse"
 title_en: "Whether truth is a property of the divine being"
-printed_pages: [150, 151, 152]
-pdf_pages: [252, 253, 254]
+printed_pages: [150, 151, 152, 153]
+pdf_pages: [252, 253, 254, 255]
 line_start: 31620
 line_end: 32053
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 150–152"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 150–153"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 31620-32053), fresh literal English translation, full apparatus from raw OCR (22 entries from p.150-152 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch)"
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 150 -->
 
 ### Articulus I. *De veritate Dei.*
@@ -97,7 +98,11 @@ Et notandum, quod dupliciter est loqui de his nominibus: uno modo ratione eius q
 
 **II.** Alibi S. Bonav. cum sententia communi distinguit veritatem tripliciter, scil. sumtam vel formaliter, quae est veritas in intellectu, vel radicaliter sive causaliter, quae est in rebus, vel prout est in oratione tanquam in signo. Cfr. infra d. 31. p. II. a. 1. q. 1; supra d. 3. p. I. dub. 7; II. Sent. d. 30. a. 3. q. 2; *Hexaem.* Serm. 5. *De veritate signi*, infra d. 46. a. 1. q. 1. — S. Thom., I. Sent. d. 19. q. 5; *de Verit.* q. 1. a. 1. et seqq.; S. I. q. 16. a. 1. 2. 3. 5. — Hoc loco et in Prolog. ad Comment. in Ecclesiast. circa finem agit solummodo de veritate in rebus, sive prout veritas est proprietas entis. Haec veritas in rebus iterum triplici modo considerari potest: primo quidem respectu subiecti; et sic veritas est indivisio actus et potentiae, vel cum Avicenna in XI. *Metaph.* c. 2: *Veritas cuiuslibet rei est proprietas sui esse, quod stabilitum est rei*; sive veritas est illa res, quae est in actu; et sub hoc respectu definitur: *indivisio esse et quod est*. — Secundo consideratur respectu sui principii, quod est exemplar divinum, cui res assimilantur; et sub hoc respectu definitur secundum Augustinum in libr. *de Vera Religione* c. 36. n. 66: *Veritas est summa similitudo principii, quae sine ulla dissimilitudine est, unde falsitas oritur*. — Tertio modo consideratur respectu ad effectum consequentem, quatenus obiectum in intellectu causat veritatem; et sic est ratio cognoscendi rem eamque distinguendi, et sub hoc respectu definitur ab Augustino (loc. cit.): *Veritas est quae ostendit id quod est*; et ab Hilario: *Veritas est declarativum esse*. Cfr. supra d. 3. p. I. dub. 7; Alex. Hal., p. I. q. 15. m. 3; S. Thom., *de Veritate* q. 1. a. 1. — Alia distinctio veritatis contra falsitatem et contra permixtionem patet ex textu.
 
-**III.** Quoad ordinem argumentorum pro et contra notandum, quod prima propositio, quae agit de veritate, quatenus distinguitur contra falsitatem, probatur tribus prioribus argumentis pro parte negativa. Secunda vero, quae est de veritate, quatenus distinguitur contra permixtionem, probatur 3. et 6. argumento pro parte affirmativa. Cetera argumenta per distinctionem in recto sensu explicantur. — Attentione digna sunt, quae hic in corp. et in solut. ad 1. 2. et ad ult. de veritate creata dicuntur, scil. quod nulla veritas creata sit veritas per essentiam, sed per participationem, et quod nihilominus suo modo est ratio cognoscendi distincta a veritate increata. Quod dictum est contra rigidos Ontologistas.
+**III.** Quoad ordinem argumentorum pro et contra notandum, quod prima propositio, quae agit de veritate, quatenus distinguitur contra falsitatem, probatur tribus prioribus argumentis pro parte negativa. Secunda vero, quae est de veritate, quatenus distinguitur contra permixtionem, probatur 3. et 6. argumento pro parte affirmativa. Cetera argumenta per distinctionem in recto sensu explicantur. — Attentione digna sunt, quae hic in corp. et in solut. ad 1. 2. et ad ult. de veritate creata dicuntur, scil. quod nulla veritas creata sit veritas per essentiam, sed per
+
+<!-- page 153 -->
+
+participationem, et quod nihilominus suo modo est ratio cognoscendi distincta a veritate increata. Quod dictum est contra rigidos Ontologistas.
 
 **IV.** Quoad 1. et 2. concl. cfr. Alex. Hal., S. p. I. q. 15. m. 5; et q. 17. m. 4. — Pro explicatione loci sumti ex Anselmo (4. fundam.) cfr. S. Thom. (S. I. q. 16. a. 6.) et praecipue Richard. (hic q. 2. ad 4.), qui in extenso et bene rem tractat, licet alia via incedat ac S. Bonav. — De differentia inter *esse divinum* et *esse creatum* cfr. hic dub. 8.
 
@@ -106,6 +111,8 @@ Et notandum, quod dupliciter est loqui de his nominibus: uno modo ratione eius q
 ---
 
 ## English
+
+<!-- page 150 -->
 
 ### Article I. *On the truth of God.*
 ### Question I. *Whether truth is a property of the divine being.*
@@ -129,6 +136,8 @@ That truth is a property of the divine being is shown by authorities and reasons
 **On the contrary:**
 
 1. If truth is a property of God, then truth is either complex or incomplex. Not complex; for such is with composition, but in God there is no composition. Not incomplex; for this is convertible with being[^9]: therefore since entity is not a property of God, by parity of reason neither will truth be.
+
+<!-- page 151 -->
 
 2. *Likewise*, the true is equally common as the good, and in a certain way more so[^10]; but goodness is not a property of God: therefore by parity of reason neither is truth.
 
@@ -174,7 +183,11 @@ And it should be noted that there is a twofold way of speaking about these names
 
 **II.** Elsewhere St. Bonaventure with the common opinion distinguishes truth in three ways, namely as taken either formally (which is truth in the intellect), or radically or causally (which is in things), or as it is in speech as in a sign. Cf. below d. 31, p. II, a. 1, q. 1; above d. 3, p. I, dub. 7; II Sent. d. 30, a. 3, q. 2; *Hexaemeron* Serm. 5. *On the truth of the sign*, see below d. 46, a. 1, q. 1. — St. Thomas, I Sent. d. 19, q. 5; *On Truth* q. 1, a. 1, and following; *Summa* I, q. 16, a. 1, 2, 3, 5. — In this place and in the Prologue to the Commentary on Ecclesiastes near the end, he treats only of truth in things, or as truth is a property of being. This truth in things can again be considered in three ways: first indeed with respect to the subject; and thus truth is the indivision of act and potency, or with Avicenna in *Metaphysics* XI, c. 2: *The truth of each thing is the property of its being, which has been established for the thing*; or truth is that thing which is in act; and under this respect it is defined as: *the indivision of being and of that which is*. — Secondly, it is considered with respect to its principle, which is the divine exemplar, to which things are assimilated; and under this respect it is defined according to Augustine in *On True Religion* c. 36, n. 66: *Truth is the supreme likeness of the principle, which is without any unlikeness, whence falsity arises*. — In the third way, it is considered with respect to the consequent effect, insofar as the object in the intellect causes truth; and so it is the ground of knowing the thing and distinguishing it, and under this respect it is defined by Augustine (loc. cit.): *Truth is that which shows that which is*; and by Hilary: *Truth is declarative being*. Cf. above d. 3, p. I, dub. 7; Alex. of Hales, p. I, q. 15, m. 3; St. Thomas, *On Truth* q. 1, a. 1. — Another distinction of truth — against falsity and against admixture — is clear from the text.
 
-**III.** As to the order of the arguments for and against, it should be noted that the first proposition, which treats of truth insofar as it is distinguished against falsity, is proved by the first three arguments for the negative side. But the second, which is about truth insofar as it is distinguished against admixture, is proved by the 3rd and 6th argument for the affirmative side. The remaining arguments are explained by the distinction in their proper sense. — Worthy of attention are the things which are said here in the body and in the solution to 1, 2, and to the last, concerning created truth, namely that no created truth is truth by essence, but by participation, and that nonetheless in its own way it is a ground of knowing distinct from uncreated truth. Which is said against the rigid Ontologists.
+**III.** As to the order of the arguments for and against, it should be noted that the first proposition, which treats of truth insofar as it is distinguished against falsity, is proved by the first three arguments for the negative side. But the second, which is about truth insofar as it is distinguished against admixture, is proved by the 3rd and 6th argument for the affirmative side. The remaining arguments are explained by the distinction in their proper sense. — Worthy of attention are the things which are said here in the body and in the solution to 1, 2, and to the last, concerning created truth, namely that no created truth is truth by essence,
+
+<!-- page 153 -->
+
+but by participation, and that nonetheless in its own way it is a ground of knowing distinct from uncreated truth. Which is said against the rigid Ontologists.
 
 **IV.** As to the 1st and 2nd conclusions, cf. Alex. of Hales, *Summa* p. I, q. 15, m. 5; and q. 17, m. 4. — For the explanation of the passage taken from Anselm (4th fundamental), cf. St. Thomas (*Summa* I, q. 16, a. 6) and especially Richard (here q. 2, ad 4), who treats the matter in extenso and well, although he proceeds by another route than St. Bonaventure. — On the difference between *divine being* and *created being*, cf. here dub. 8.
 

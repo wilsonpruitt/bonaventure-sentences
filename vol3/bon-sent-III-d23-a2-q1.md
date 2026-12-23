@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum fides informis sit in genere virtutis, an non"
 title_en: "Whether unformed faith is in the genus of virtue, or not"
-printed_pages: [487, 488, 489]
-pdf_pages: [509, 510, 511]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 487–489"
+printed_pages: [487, 488, 489, 490]
+pdf_pages: [509, 510, 511, 512]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 487–490"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (vol3 p.487-489 L/R bands) with IA djvu OCR base (raw 33902–34082), fresh literal English translation, full per-page-restart apparatus from raw OCR (17 entries: p.487 ×1, p.488 ×10, p.489 ×6), scholion (I–III) from OCR, ARTICULUS II opener folded into q1 (2026-06-10)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 487 -->
 
 ### Articulus II. *De fide informi.*
@@ -93,7 +94,11 @@ dat vera non apparentia et vitet erronea et phantastica; sicut apparet in multis
 
 De hac I. quaestione: Alex. Hal., S. p. III. q. 64. m. 3. — Scot., hic q. unica n. 14. seq. — S. Thom., hic q. 3. a. 1. quaestiunc. 2. 3; S. loc. cit.; de Verit. q. 14. a. 6. — B. Albert., hic a. 5. — Petr. a Tar., hic q. 4. a. 2. quaestiunc. 1. — Richard. a Med., hic a. 4. q. 2. — Durand., hic q. 6. — Dionys. Carth., de hac et seqq. qq. hic q. 3. — Biel, de hac et seqq. qq. hic q. 2.
 
-**II.** Quoad seq. (2.) quaestionem notandum est id quod in Concilio Arausic. II. (an. 529) can. 5. contra Semipelagianos, *initium fidei* et *pium affectum* naturalibus viribus attribuentes, decretum est quoad « *initium fidei ipsumque credulitatis affectum* », scilicet quod fides, etiam sic considerata, est « per gratiae donum, id est per inspirationem Spiritus sancti corrigentem voluntatem ab infidelitate ad fidem » etc. Eo magis quoad intellectum in ipso formali actu fidei tenendum est, « quod nemo evangelicae praedicationi consentire potest, sicut oportet ad salutem consequendam, absque illuminatione et inspiratione Spiritus sancti » (Vatic. c. 3.). — Non defuerunt Scholastici, praesertim ex schola Scoti, qui illum *pium affectum* voluntatis voluerunt esse quidem supernaturalem, sed secundum modum, non secundum substantiam, quod communius non approbatur, nec principiis S. Bonaventurae est conforme. — Notanda est hic duplex distinctio inter obiectum materiale fidei et formale, inter fidem simpliciter acquisitam virtutisque expertem et infusam. Idem docet S. Thomas. — Quoad solutionem ad 1. cfr. infra d. 24. dub. 2.
+**II.** Quoad seq. (2.) quaestionem notandum est id quod in Concilio Arausic. II. (an. 529) can. 5. contra Semipelagianos, *initium fidei* et *pium affectum* naturalibus viribus attribuentes, decretum est quoad « *initium fidei ipsumque credulitatis affectum* », scilicet quod fides,
+
+<!-- page 490 -->
+
+etiam sic considerata, est « per gratiae donum, id est per inspirationem Spiritus sancti corrigentem voluntatem ab infidelitate ad fidem » etc. Eo magis quoad intellectum in ipso formali actu fidei tenendum est, « quod nemo evangelicae praedicationi consentire potest, sicut oportet ad salutem consequendam, absque illuminatione et inspiratione Spiritus sancti » (Vatic. c. 3.). — Non defuerunt Scholastici, praesertim ex schola Scoti, qui illum *pium affectum* voluntatis voluerunt esse quidem supernaturalem, sed secundum modum, non secundum substantiam, quod communius non approbatur, nec principiis S. Bonaventurae est conforme. — Notanda est hic duplex distinctio inter obiectum materiale fidei et formale, inter fidem simpliciter acquisitam virtutisque expertem et infusam. Idem docet S. Thomas. — Quoad solutionem ad 1. cfr. infra d. 24. dub. 2.
 
 De eadem 2. quaestione: Alex. Hal., loc. cit. m. 2. — S. Thom., hic q. 3. a. 2; S. II. II. q. 6. a. 1. — B. Albert., hic a. 5. ad 3. — Petr. a Tar., loc. cit. quaestiunc. 2. — Richard. a Med., hic a. 7. q. 2.
 

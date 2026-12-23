@@ -51,15 +51,17 @@ Tertio quaeritur, quare aeternitas approprietur Patri, species Imagini et usus M
 
 > *Congrue appropriatur aeternitas Patri propter carentiam principii; usus, ut dicit generaliter actum voluntatis, Spiritui sancto propter modum emanationis, id est secundum voluntatem; Filio autem species, quia species dicit similitudinem, rationem cognoscendi, et pulcritudinem: quae omnia illi congruunt, quia emanat per modum naturae.*
 
-**Respondeo:** Dicendum, quod ista appropriatio Hilarii fuit ad explicandam personarum originem sive emanationem. Quoniam igitur persona Patris emanatione et origine caret, ideo illud debuit ei appropriari, quod importat privationem principii. Tale autem est hoc nomen *aeternitas*. Aeternum enim est quod principio caret[^6]. Et licet de suo nomine non dicat nisi privationem initii durationis, per appropriationem tamen dicit privationem omnis principii.
+**Respondeo:** Dicendum, quod ista appropriatio Hilarii fuit ad explicandam personarum originem sive emanationem. Quoniam igitur persona Patris emanatione et origine caret, ideo illud debuit ei appropriari, quod importat privationem principii. Tale
+
+<!-- page 544 -->
+
+autem est hoc nomen *aeternitas*. Aeternum enim est quod principio caret[^6]. Et licet de suo nomine non dicat nisi privationem initii durationis, per appropriationem tamen dicit privationem omnis principii.
 
 1. Et sic patet prima obiectio.
 
 Spiritus vero sanctus procedit per modum voluntatis et amoris; et ita debuit ei appropriari nomen, quod actum exprimit voluntatis; hoc autem est hoc nomen *usus*. «Nam uti est assumere aliquid in facultatem voluntatis»[^7], sive ad utendum sive ad fruendum. Quoniam ergo assumtio ad fruendum est per amorem, similiter ad utendum, quia amor est pondus et ordo[^8]: ideo *usus* recte appropriatur Spiritui sancto.
 
 5. Et sic patet ultimo quaesitum, scilicet quod *usus* accipitur hic, non prout dividitur contra fruitionem, sed prout dicit amoris complexum et[^9] actum liberum.
-
-<!-- page 544 -->
 
 Filius vero emanat per modum naturae; et quia emanat per modum naturae[^10], ideo emanat per modum perfectae et expressae similitudinis. Nam natura producit sibi simile et aequale. Et quia habet rationem expressae similitudinis, ideo et cognitionis, quia expressa similitudo est ratio cognoscendi[^11]. Et quia per modum perfectae similitudinis et rationis habet in se rationem et exemplar omnium, inde est, quod habet rationem perfectae pulcritudinis. Quia enim est perfecta et expressa similitudo, ideo pulcher est in comparatione ad eum quem exprimit. Quia vero rationem cognoscendi habet, et non unius tantum, sed totius universitatis; ideo «pulcrum *pulcherrimus* ipse mundum mente gerens»[^12], pulcritudinem habet in comparatione ad omnem pulcritudinem exemplatam. Ex his duobus relinquitur perfectissima pulcritudo. Sicut enim dicit Augustinus[^13]: «Pulcritudo non est aliud quam aequalitas numerosa». Quoniam igitur in comparatione ad Patrem habet pulcritudinem aequalitatis, quia perfecte exprimit, sicut pulcra imago; in comparatione vero ad res habet omnes rationes, secundum quod dicit Augustinus[^14], quod «est ars plena omnium rationum viventium»: ideo patet, quod in Filio recte reperitur ratio omnis pulcritudinis. — Eo igitur quo Filius per modum naturae emanat, habet rationem perfectae et expressae similitudinis; eo quod habet rationem perfectae similitudinis, habet rationem cognitionis; et ratione utriusque habet rationem pulcritudinis. Quoniam igitur nomen *speciei* importat similitudinem et importat cognoscendi rationem, importat etiam pulcritudinem — ut «species quidem Priami digna est imperio»[^15] — ideo elegantissime appropriatur Filio.
 
@@ -105,7 +107,11 @@ Thirdly, it is asked why eternity is appropriated to the Father, *species* (beau
 
 > *Eternity is fittingly appropriated to the Father on account of his lack of a principle; use, as it generally signifies the act of will, [is appropriated] to the Holy Spirit on account of the mode of emanation, that is, according to will; but species [is appropriated] to the Son, since species expresses likeness, the ground of knowing, and beauty: all of which fit him, since he emanates by way of nature.*
 
-**I respond:** It must be said that this appropriation of Hilary was made for the sake of explaining the origin or emanation of the persons. Since therefore the person of the Father lacks emanation and origin, that ought to be appropriated to him which imports the privation of a principle. And such is this name *eternity*. For the eternal is what lacks a principle[^6]. And although by its own meaning it expresses only the privation of a beginning of duration, by appropriation it nonetheless expresses the privation of every principle.
+**I respond:** It must be said that this appropriation of Hilary was made for the sake of explaining the origin or emanation of the persons. Since therefore the person of the Father lacks emanation and origin, that ought to be appropriated to him which imports the privation of a principle.
+
+<!-- page 544 -->
+
+And such is this name *eternity*. For the eternal is what lacks a principle[^6]. And although by its own meaning it expresses only the privation of a beginning of duration, by appropriation it nonetheless expresses the privation of every principle.
 
 1. And thus the first objection is answered.
 
@@ -113,17 +119,15 @@ Now the Holy Spirit proceeds by way of will and love; and so there had to be app
 
 5. And thus the last [point] inquired about is plain, namely that *use* is taken here, not as it is divided over against *enjoyment*, but as it expresses the embrace of love and[^9] the free act.
 
-<!-- page 544 -->
-
 But the Son emanates by way of nature; and since he emanates by way of nature[^10], therefore he emanates by way of perfect and expressed likeness. For nature produces what is like and equal to itself. And since he has the account of an expressed likeness, therefore [he has] also [the account] of cognition, since an expressed likeness is the ground of knowing[^11]. And since by way of perfect likeness and ground he has in himself the account and exemplar of all things, hence it is that he has the account of perfect beauty. For since he is a perfect and expressed likeness, therefore he is *beautiful* in comparison to him whom he expresses. Since indeed he has the ground of knowing, and not only of one [thing] but of the whole universe, therefore "the most beautiful, bearing the world beautifully in his mind"[^12], he has beauty in comparison to all exemplified beauty. From these two there results most perfect beauty. For as Augustine says[^13]: "Beauty is nothing other than numerical equality." Since therefore in comparison to the Father he has the beauty of equality, since he expresses [him] perfectly, as a beautiful image; but in comparison to things he has all the accounts [or "reasons"], according as Augustine says[^14] that "he is the art full of all the living reasons": therefore it is plain that in the Son the account of every beauty is rightly found. — Therefore by the same fact that the Son emanates by way of nature, he has the account of perfect and expressed likeness; by the fact that he has the account of perfect likeness, he has the account of cognition; and by reason of both he has the account of beauty. Since therefore the name *species* imports likeness, and imports the ground of knowing, it imports also beauty — as in "the species (beauty) of Priam, indeed, is worthy of empire"[^15] — therefore [*species*] is most elegantly appropriated to the Son.
 
 2. 4. It is plain therefore why Hilary appropriates that name to the Son rather than another, and why too he defines an image by that name rather than by any other.
 
-To that, then, which is objected, that the beauty of an image is referred to the prototype, it must be said that this is true, but yet *honor* is referred [to the prototype] in one way, and *beauty* in another: for the honor of an image or picture is so referred to the prototype that in the [image] itself there is not honor in itself, as is plain if the icon of blessed Nicholas is honored[^16]; but beauty is so referred to the prototype that nonetheless beauty is in the image [as well], not only in him whose image it is. And there can be found there a twofold account of beauty, although in him whose [image] it is, only one is found. Which is plain, since an image is called *beautiful* when it is well drawn, and is also called *beautiful* when it well represents him toward whom it is. And that this is another account of beauty is plain, since it happens that the one is without the other: just as an image of the devil is said to be *beautiful* when
+To that, then, which is objected, that the beauty of an image is referred to the prototype, it must be said that this is true, but yet *honor* is referred [to the prototype] in one way, and *beauty* in another: for the honor of an image or picture is so referred to the prototype that in the [image] itself there is not honor in itself, as is plain if the icon of blessed Nicholas is honored[^16]; but beauty is so referred to the prototype that nonetheless beauty is in the image [as well], not only in him whose image it is. And there can be found there a twofold account of beauty, although in him whose [image] it is, only one is found. Which is plain, since an image is called *beautiful* when it is well drawn, and is also called *beautiful* when it well represents him toward whom it is. And that this is another account of beauty is plain, since it happens that the one is without the other: just as an image of the devil is said to be *beautiful* when it well represents the foulness of the devil, and is then itself foul.
 
 <!-- page 545 -->
 
-it well represents the foulness of the devil, and is then itself foul. And therefore Hilary, when appropriating *species* or beauty to the Son, appropriates it more under the name of *image* than under the name of *son*.
+And therefore Hilary, when appropriating *species* or beauty to the Son, appropriates it more under the name of *image* than under the name of *son*.
 
 3. To that which is objected, that *the good* and *the beautiful* are the same: it must be said that Dionysius does not mean that they are one in account, but that they are one in reality. But since they differ in account, therefore the one can be appropriated to someone, while the other is not appropriated.
 

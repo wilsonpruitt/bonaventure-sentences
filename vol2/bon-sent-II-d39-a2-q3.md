@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 913 -->
 
 ### Quaestio III. *Utrum synderesis possit depravari per peccatum.*
@@ -39,9 +40,11 @@ Tertio quaeritur de synderesi quantum ad abusum. Et est quaestio, utrum synderes
 
 5. Item, «opposita sunt nata fieri circa idem[^5]»; sed donum sapientiae et beatitudo *luctus* consistit circa synderesim, cum donum sapientiae consistat circa animae supremum, et synderesis postulet *pro nobis gemitibus inenarrabilibus*. Si igitur dono sapientiae et beatitudini *luctus* culpa opponitur, videtur, quod culpa habeat esse circa illam potentiam.
 
-6. Item, synderesis aut est de bonis *maximis*, aut de bonis *mediis*, aut de bonis *minimis*[^6]. Si de maximis: ergo est gratia, vel virtus; quorum utrumque est falsum, cum synderesis simul maneat cum peccato. Si est de bonis *mediis*; sed his contingit male uti: ergo synderesi contingit male uti. Sed malus usus est culpa: ergo circa actum synderesis contingit esse culpam. De *minimis* non est dubium, quod non est, cum minima sint bona corporis.
+6. Item, synderesis aut est de bonis *maximis*, aut de bonis *mediis*, aut de bonis *minimis*[^6]. Si de maximis: ergo est gratia, vel virtus; quorum utrumque est
 
 <!-- page 914 -->
+
+falsum, cum synderesis simul maneat cum peccato. Si est de bonis *mediis*; sed his contingit male uti: ergo synderesi contingit male uti. Sed malus usus est culpa: ergo circa actum synderesis contingit esse culpam. De *minimis* non est dubium, quod non est, cum minima sint bona corporis.
 
 **Sed contra:** 1. Glossa super Ezechielis primum[^7]: «Synderesim proprie aquilae deputant, non se miscentem tribus, sed ipsa errantia corrigentem». Si ergo non se commiscet tribus, sed potius corrigit; videtur, quod secundum actum eius non consistat peccatum.
 

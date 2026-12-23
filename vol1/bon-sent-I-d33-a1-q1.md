@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum proprietas sit persona"
 title_en: "Whether property is a person"
-printed_pages: [570, 571, 572, 573]
-pdf_pages: [160, 161, 162, 163]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 570–573"
+printed_pages: [571, 572, 573, 574]
+pdf_pages: [161, 162, 163, 164]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 571–574"
 has_scholion: true
 has_apparatus: true
 line_start: 15451
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 570 -->
+<!-- page 571 -->
 
 ### Articulus Unicus.
 #### *De diversis comparationibus proprietatis.*
@@ -51,7 +51,7 @@ Ex his tribus suppositionibus arguebat Porretanus, quod persona non est propriet
 
 5. Item, hoc ipsum ostenditur ratione, quia omne quod advenit alicui et recedit sine sui mutatione, non praedicat aliquid, quod sit in illo, sed solum[^4] assistens; sed relatio est huiusmodi, ut patet in dextro et sinistro: ergo etc. Cum ergo proprietates sint relationes, non sunt personae nec in personis, sed assistunt.
 
-<!-- page 571 -->
+<!-- page 572 -->
 
 **Contra:**
 
@@ -73,13 +73,13 @@ Ex his concluditur, quod proprietates non sunt tantum personae, sed etiam in per
 
 **Respondeo:** Dicendum, quod de comparatione proprietatis ad personam triplex fuit opinio.
 
-<!-- page 572 -->
-
 Prima positio fuit, quod proprietates non sunt personae nec in personis, sed assistunt personis, sicut relationes. Et ratio, quae movit istos, fuit personarum pluralitas et divina simplicitas. Quia enim personae plures sunt, plures habent proprietates, quae vere differentes sunt[^10]. Et quia differentes sunt, si essent in persona, auferrent ei simplicitatem. Quae cum non possit auferri a divinis, posuerunt, proprietates esse assistentes personis, non esse personas. Et huic videtur consonare natura relationis, quae non videtur esse in substantia[^11] nec praedicare aliquid in subiecto[^12], sed dicere respectum ad aliud. Et haec positio, etsi rationabilis aliquo modo fuit, tamen stare non potest, quia ponebat, relationes in divinis nec Deum esse nec creaturam. Unde etsi in principio sui modicum contineret errorem, ducebat tamen ad magnum[^13]; et ideo retractata fuit in Concilio Rhemensi, et magister Gilbertus Porretanus ore proprio retractavit.
 
-Ideo fuit secunda opinio[^14], multum differens ab ista, videlicet, quod proprietates omnino sunt personae nec differunt nisi solummodo in modo loquendi, et tantum sunt tres proprietates, sicut sunt tres personae. Et ista positio fundata est similiter super divinam simplicitatem. Quia enim personae sunt simplicissimae, se ipsis distinguuntur, et ipsae sunt suae proprietates nec habent alias differentes re, sed solo modo loquendi. Et ista positio fuit magistri Praepositivi, et magis est probabilis quam praecedens. Attamen ipsa improbata est supra, distinctione vigesima sexta[^15], quia una persona plures habet relationes, quae sunt verae relationes; et plures personae habent unam proprietatem et una persona alio et alio modo se habet ad Filium et ad Spiritum sanctum, etiam secundum rem. Ex quo necessario sequitur, quod realiter aliquo modo differt proprietas a persona, et non solum in modo loquendi, sicut dicebat magister Praepositivus.
+Ideo fuit secunda opinio[^14], multum differens ab ista, videlicet, quod proprietates omnino sunt personae nec differunt nisi solummodo in modo loquendi, et tantum sunt tres proprietates, sicut sunt tres personae. Et ista positio fundata est similiter super divinam simplicitatem. Quia enim personae sunt simplicissimae, se ipsis distinguuntur, et ipsae sunt suae proprietates nec habent alias differentes re, sed solo modo loquendi. Et ista positio fuit magistri Praepositivi, et magis est probabilis quam praecedens. Attamen ipsa improbata est supra, distinctione vigesima sexta[^15], quia una persona plures habet relationes,
 
 <!-- page 573 -->
+
+quae sunt verae relationes; et plures personae habent unam proprietatem et una persona alio et alio modo se habet ad Filium et ad Spiritum sanctum, etiam secundum rem. Ex quo necessario sequitur, quod realiter aliquo modo differt proprietas a persona, et non solum in modo loquendi, sicut dicebat magister Praepositivus.
 
 Et propter hoc intelligendum, quod utraque praedictarum positionum aliquid veri dixit et in aliquo defecit. Nam prima, quae dicebat, quod proprietates aliquo modo differunt a personis, verum dixit; sed in hoc male, quod dixit *simpliciter* differre. Sequens, quae dixit, quod proprietates sunt personae, verum dixit; sed in hoc excessit, quod dixit, quod *nullo modo* differunt a personis.
 
@@ -99,6 +99,8 @@ Ideo ex his duabus positionibus conflatur[^16] una vera et communis positio, qua
 
 ### Scholion
 
+<!-- page 574 -->
+
 **I.** Quod sint proprietates in divinis, iam supra (d. 26. q. 1.) probatum est, et simul aliquid dictum est de natura earum et de duabus extremis falsisque opinionibus Gilberti Porretani et Praepositivi. In hac quaestione natura proprietatum accuratius determinatur. — Gilbertus, Episcopus Pictaviensis († 1154), in philosophia immoderato realismo addictus, ex sententia Boethii (in 1. *ad opposit.*), quod *relatio habeat tantum esse in comparatione*, id est in ordine ad terminum, inferre voluit, relationes non esse personas, nec reduci per identitatem ad essentiam; item, ipsas non esse nec in personis nec in essentia (scilicet denominative, et secundum nostrum modum intelligendi quasi per informationem), sed eas esse tantum *assistentes*, utpote respectus ad aliud. Ut ipsius sententia melius intelligatur, haec ex B. Alberto (S. p. I. tr. 13. q. 52.) transcribimus: *Distinguunt (Porretani) inter subsistens, existens, insistens et assistens. Subsistens dicunt esse quod sibi ad esse sufficit et alio non indiget; sic est divina essentia. Existens autem dicunt esse quod alio quodam ut causa indiget, ex quo sit, sicut causatum et creatum. Insistens autem dicunt esse quod ad aliud fluit ut ad subiectum, in quo insit. Assistens vero dicunt quod non inest, sed per habitudinem alicuius extrinseci dicit respectum unius ad alterum, sicut relativa, quorum esse est ad aliud. Et tales respectus dicunt esse in his nominibus dominus et creator.* — Argumenta pro hac sententia principalia habes hic 1–3. ad oppos. Hunc errorem confixit Concilium Rhemense, an. 1148 ab Eugenio III. celebratum, his verbis: «Credimus et confitemur, solum Deum Patrem et Filium et Spiritum S. aeternum esse, nec aliquas omnino res, sive relationes, sive proprietates, sive singularitates vel unitates dicantur, vel alia huiusmodi adesse Deo, quae sint ab aeterno et non sint Deus». — *Praepositivus* e contrario ex eodem principio divinae simplicitatis intulit aliam extremam opinionem, scilicet proprietates esse quidem personas, sed non esse in personis, cum non differant a personis nisi modo dicendi. Hic error refutatur argg. 3. 5. in fundam. et in corp. — Media igitur et vera sententia statuit, tum quod proprietates sunt personae per identitatem, tum quod sunt in personis propter quandam distinctionem, ab intellectu nostro necessario et saltem cum fundamento ex parte rei faciendam. De natura huius distinctionis doctores in modo loquendi differunt, de quo vide supra d. 26. q. 1. *Scholion*, et hic solut. ad 1.
 
 **II.** Quoad solut. ad 2. cfr. supra d. 27. p. I. q. 3, ubi negatur, quod in proprietatibus sit vera abstractio. Optima hic et ibi ad 3. additur ratio huius assertionis, scil. quod abstractio respicit subiectum, in quo est relatio; et sub hoc respectu relatio (ut *in quo*) transit in substantiam et identificatur cum ipsa. Relatio vero ut *ad* (sive quoad respectum ad terminum) manet quidem et distinctio relativa inter personas est realis, sed hoc non est ratione *abstractionis*. Nihil enim in divinis abstrahitur, quod realiter differt, nihilque realiter differt, quod abstrahitur. — Obiect. 3, quod nullatenus relatio praedicari possit de essentia divina, non exiguam difficultatem continet, quam Seraphicus solvit ex hoc principio, quod relationis conceptus, a creaturis ad Deum a nobis translatus, purificari debeat ab omnibus quas habet in creatis imperfectionibus, et ab omnibus quae repugnant simplicitati divinae. Paulo aliter, sed in eodem sensu, S. Thom. (S. I. q. 28. a. 2. ad 3.) eandem difficultatem solvit. — Solut. ad 4. bene explicat definitionem relationis a Boethio factam; cfr. S. Thom. loc. cit. a. 3.
@@ -109,7 +111,7 @@ Ideo ex his duabus positionibus conflatur[^16] una vera et communis positio, qua
 
 ## English
 
-<!-- page 570 -->
+<!-- page 571 -->
 
 ### Article Unique.
 #### *On the various comparisons of property.*
@@ -131,7 +133,7 @@ From these three suppositions Porretanus argued that the person is not the prope
 
 5. Likewise, this same point is shown by reason, since whatever comes to something and recedes without its own change does not predicate something which is in it, but only[^4] something standing alongside; but relation is of this kind, as is clear in right and left: therefore etc. Therefore since the properties are relations, they are not persons nor in the persons, but stand alongside.
 
-<!-- page 571 -->
+<!-- page 572 -->
 
 **On the contrary:**
 
@@ -153,13 +155,13 @@ From these it is concluded that the properties are not only persons, but also in
 
 **I respond:** It must be said, that concerning the comparison of property to person there has been a threefold opinion.
 
-<!-- page 572 -->
-
 The first position was, that the properties are not persons nor in the persons, but stand alongside the persons, like relations. And the reason which moved them was the plurality of persons and the divine simplicity. For since the persons are several, they have several properties, which are truly different[^10]. And since they are different, if they were in the person, they would take from it simplicity. Since this cannot be taken from the divine [persons], they posited that the properties are standing-alongside [assistant] to the persons, are not persons. And to this the nature of relation seems to consort, which does not seem to be in substance[^11] nor to predicate something in a subject[^12], but to express a respect to another. And this position, although it was reasonable in some way, nevertheless cannot stand, because it posited that relations in the divine are neither God nor creature. Whence even though in its beginning it contained little error, nevertheless it led to a great one[^13]; and therefore it was retracted at the Council of Reims, and master Gilbert Porretanus retracted it with his own mouth.
 
-Therefore there was a second opinion[^14], much differing from this, namely, that the properties are altogether persons and do not differ except only in the mode of speaking, and there are only three properties, just as there are three persons. And this position is founded likewise upon the divine simplicity. For since the persons are most simple, they are distinguished by themselves, and they are themselves their own properties and do not have others differing in reality, but only in the mode of speaking. And this position was that of master Praepositivus, and is more probable than the preceding. Nevertheless it itself was disproved above, in the twenty-sixth distinction[^15], because one person has several relations, which are true relations; and several persons have one property, and one person has himself in one and another way to the Son and to the Holy Spirit, even according to the thing. From which it necessarily follows that really in some way property differs from person, and not only in the mode of speaking, as master Praepositivus said.
+Therefore there was a second opinion[^14], much differing from this, namely, that the properties are altogether persons and do not differ except only in the mode of speaking, and there are only three properties, just as there are three persons. And this position is founded likewise upon the divine simplicity. For since the persons are most simple, they are distinguished by themselves, and they are themselves their own properties and do not have others differing in reality, but only in the mode of speaking. And this position was that of master Praepositivus, and is more probable than the preceding. Nevertheless it itself was disproved above, in the twenty-sixth distinction[^15], because one person has several relations, which are true relations;
 
 <!-- page 573 -->
+
+and several persons have one property, and one person has himself in one and another way to the Son and to the Holy Spirit, even according to the thing. From which it necessarily follows that really in some way property differs from person, and not only in the mode of speaking, as master Praepositivus said.
 
 And on this account it must be understood that each of the foregoing positions said something true and failed in something. For the first, which said that the properties differ in some way from the persons, said truly; but in this badly, that it said they differed *simply*. The next, which said that the properties are persons, said truly; but in this it went too far, that it said that they differ *in no way* from the persons.
 
@@ -176,6 +178,8 @@ Therefore from these two positions there is welded together[^16] one true and co
 4. *To that which is objected* afterward, that all relations are standing-alongside; it must be said, that they are said by Boethius *to be in comparison*, not because they are not in the thing, but because, since they are in the thing, they are not in it absolutely, but in comparison to another; with this changed and corrupted, the relation likewise comes to be corrupted and to cease, on account of this, that it is not in the subject absolutely, but to another; nonetheless it is in the subject.
 
 5. From this is clear the response to that which is objected. For that does not have truth except in absolute being, not relative. And that[^23] is drawn from the reasoning and the words of Boethius: from the reasoning, since when I say, this is to be ordered to something, I do not say *nothing* of that of which it is said, and when, of something which does not have an order, [the case] becomes one having an order, since that to which it would be ordered did not yet exist — and therefore the order was in potency in this, not by reason of itself, but by reason of that to which it is — as far as it [depended] on its own side, it was in act; and therefore, with no change made in itself, but in the object, it is brought into being and ceases. And this is clear from the words of Boethius, since Boethius does not deny *simply* that relation does not consist in that which is to be, but [says it does] not *wholly* consist [therein]. Whence he says[^24]: "A relative predication cannot of itself add anything to the thing of which it is said, or diminish, or change, [a thing] which does not *wholly* consist in that which is to be." From this he hints that it does in some way consist [there]; and therefore neither in creatures nor in God is it true to say that the relation is not in something; but it is true to say that it is not *wholly* in something absolutely.
+
+<!-- page 574 -->
 
 ### Scholion
 

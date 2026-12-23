@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 727 -->
 
 ## Commentarius in Distinctionem XLI.
@@ -42,7 +43,11 @@ Supra egit Magister de causalitate activa praedestinationis et reprobationis. In
 
 Prima pars quatuor habet partes. In prima Magister determinat veritatem ostendens, quod reprobatio habet causam meritoriam quantum ad connotatum, quod est obduratio; non sic praedestinatio quantum ad connotatum, quod est gratificatio. In secunda vero Magister removet quandam opinionem, quae posset hominem ducere in errorem, ibi: *Opinati sunt tamen quidam.* In tertia removet eius defensionem, ibi: *His tamen videtur adversari* etc. In quarta removet praesumptuosam in hac quaestione inquisitionem ostendens, aliquos volentes reddere rationem de hoc profundo divinae praedestinationis lapsos esse in profundum erroris, ibi: *Multi vero de isto profundo quaerentes reddere rationem* etc.
 
-*Praeterea considerari oportet, utrum ea omnia quae semel scit etc.* Haec est secunda pars, in qua determinat Magister quaestionem, utrum Deus desinat aliquid scire vel praescire; et similiter est quaestio, utrum desinat aliquem praedestinare; et haec pars habet duas. In prima determinat de praescientia, quod contingit desinere aliquid praescire. In <!-- page 728 -->secunda vero determinat de scientia, ibi: *De scientia autem aliter dicimus,* ubi dicit, quod Deus nihil desinit scire; et in utraque parte primo movet quaestionem, secundo determinat.
+*Praeterea considerari oportet, utrum ea omnia quae semel scit etc.* Haec est secunda pars, in qua determinat Magister quaestionem, utrum Deus desinat aliquid scire vel praescire; et similiter est quaestio,
+
+<!-- page 728 -->
+
+utrum desinat aliquem praedestinare; et haec pars habet duas. In prima determinat de praescientia, quod contingit desinere aliquid praescire. In secunda vero determinat de scientia, ibi: *De scientia autem aliter dicimus,* ubi dicit, quod Deus nihil desinit scire; et in utraque parte primo movet quaestionem, secundo determinat.
 
 ### Tractatio quaestionum.
 
@@ -61,6 +66,7 @@ Secundo, utrum habeant in Deo rationem motivam.
 ---
 
 ## English
+
 <!-- page 727 -->
 
 ## Commentary on Distinction XLI.
@@ -75,7 +81,11 @@ Above the Master treated of the active causality of predestination and reprobati
 
 The first part has four parts. In the first the Master determines the truth by showing that reprobation has a meritorious cause as to its connoted [object], which is hardening; not so predestination as to its connoted [object], which is justification by grace. In the second the Master removes a certain opinion which could lead a man into error, there: *"Yet some have held."* In the third he removes its defense, there: *"To these things, however, it seems to be opposed,"* etc. In the fourth he removes a presumptuous inquiry into this question, showing that certain men, wishing to render a reason concerning this depth of the divine predestination, have fallen into the depth of error, there: *"But many, seeking concerning this depth to render a reason,"* etc.
 
-*"Furthermore it must be considered whether all those things which he once knows, etc."* This is the second part, in which the Master determines the question whether God ceases to know or foreknow anything; and there is likewise the question whether he ceases to predestine anyone; and this part has two [parts]. In the first he determines concerning foreknowledge, that it can happen that something cease to be foreknown. In <!-- page 728 -->the second he determines concerning knowledge, there: *"But concerning knowledge we say otherwise,"* where he says that God ceases to know nothing; and in each part he first raises the question, second determines [it].
+*"Furthermore it must be considered whether all those things which he once knows, etc."* This is the second part, in which the Master determines the question whether God ceases to know or foreknow anything; and there is likewise the question whether he ceases to predestine anyone; and this part has two [parts].
+
+<!-- page 728 -->
+
+In the first he determines concerning foreknowledge, that it can happen that something cease to be foreknown. In the second he determines concerning knowledge, there: *"But concerning knowledge we say otherwise,"* where he says that God ceases to know nothing; and in each part he first raises the question, second determines [it].
 
 ### Treatment of the questions.
 

@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 19 -->
 
 ### Quaestio IV. *De Sacramentorum efficacia.*
@@ -83,9 +84,11 @@ Quarto quaeritur, utrum Sacramenta sint gratiae effectiva. Et quod sic, videtur:
 
 2. Item, illa virtus est *bonum*, constat; aut ergo est bonum *magnum*, aut *mediocre*, aut *parvum*, sicut dividit Augustinus[^23]. Non de *maioribus*, quia tunc esset gratia; nec virtus gratuita, quae est in sola anima; non *mediocre*, quia talia sunt potentiae animae: ergo est bonum *infimum*. Sed hoc est bonum *corporale*: ergo illa virtus non est *spiritualis* et non influit in animam.
 
-3. Item, nullum *corporale* recipitur in *spirituali corporaliter*, sed solum *spiritualiter*[^24]: ergo similiter nullum *spirituale* recipitur in corpore *spiritualiter*, sed *corporaliter*: ergo illa virtus, cum sit in Sacramentis, est ibi *corporaliter*, et ita non est potens influere in animam: ergo frustra est ibi.
+3. Item, nullum *corporale* recipitur in *spirituali corporaliter*, sed solum *spiritualiter*[^24]: ergo similiter nullum *spirituale* recipitur in corpore *spiritualiter*, sed *corporaliter*: ergo
 
 <!-- page 21 -->
+
+illa virtus, cum sit in Sacramentis, est ibi *corporaliter*, et ita non est potens influere in animam: ergo frustra est ibi.
 
 4. Item, « omne quod recipitur in aliquo, est ibi per modum recipientis et non recepti », sicut dicit Boethius[^25]: ergo illa virtus recipitur in Sacramento corporali per modum corporis: ergo etc. — *Si dicas*, quod verum est, loquendo naturaliter; sed illa virtus est ibi mirabiliter, et supra naturam; *contra*: quantumcumque sit ibi supra[^26] naturam et qualitercumque, tamen est ignobilior ipsa anima; non ergo influit in ipsam: ergo si non ponitur ob aliud, manifestum est etc.
 
@@ -135,6 +138,7 @@ Ad illud quod quaeritur, utrum sit in Sacramentis ponere virtutem creatam; dicun
 1. Quod ergo quaeritur, utrum substantia, aut[^45] accidens; dicunt, quod *accidens*. — Quod iterum quaeritur, utrum accidens *corporale*, aut *spirituale*; dicunt, quod *spirituale*. — Quod obiicitur postea, quod accidens spirituale non est in subiecto corporali; dicunt, quod verum est naturaliter, sed ipsum Sacramentum habet illam virtutem supra naturam secundum ordinem divinae misericordiae, sicut
 
 <!-- page 23 -->
+
 virtus est in igne purgatorio secundum ordinem divinae iustitiae supra naturam ignis. Et quod amplius est ex parte hac, quia Sacramentum non est subiectum naturale sive secundum naturam; et ideo non est mirum, si habeat virtutem supra naturam.
 
 2. Ad illud quod quaeritur, utrum sit bonum maximum etc.; dicunt, quod virtus illa ponenda est inter bona *mediocria*, quia est infra gratiam et supra corpus. — *Si obiicias*, quod tale bonum est animae potentiae; dicunt, quod Augustinus non excludit propter hoc, quin alia sint; sed illud dicit exemplando vel arctando bonum ad subiectum humanum[^46]. — *Si vero obiicias*, quod non aget vel influet in potentias animae, cum sit *mediocre*, et influxus sit a superiori; dicunt, quod non influit in potentias ratione potentiarum, sed ratione ipsarum deficientium per culpam.
@@ -151,6 +155,7 @@ Est etiam aliorum magnorum circa hoc opinio dicentium, quod in Sacramentis non s
 Et *si tu quaeras*, utrum habeant virtutem aliquam *creatam* super[^53] increatam; respondent, quod praeter virtutem increatam est dicere aliquam virtutem habere Sacramentum, sed *extenso nomine virtutis*. Si enim *virtus* dicat aliquam qualitatem vel naturam sive essentiam advenientem Sacramento, sicut virtus *proprie* dicitur, sic secundum eos non est dicendum, quod habeat *virtutem*[^54]; sed *extenditur* nomen virtutis ad *aliquam ordinationem*, ut quando aliquid habet efficacem ordinationem ad aliquid, dicitur habere virtutem respectu illius. — *Et* ponunt hoc exemplum: rex statuit, ut qui habent tale signum, habeant centum libras[^55]. Post istam institutionem signum illud non habet aliquam proprietatem *absolutam*, quam non haberet prius; *ad aliquid* tamen est *ordinatum*, ad quod non erat prius; et quia habet *efficacem ordinationem*, dicitur *habere virtutem*, ut faciat aliquem habere centum marcas; et dicitur illud signum valere centum marcas, et tamen nihil plus habet de bonitate nunc quam prius. — *Si ergo quaeras*, quid sit illa virtus in illo signo; dicetur, quod non est aliquid *absolutum*, sed *ad aliquid*[^56]. — Sic dicunt, quod Sacramenta sunt talia signa a Deo instituta, ut qui ea susceperit debito modo habeat tantum de gratia vel habeat gratiam ad hunc actum; illa, inquam, *ordina-*
 
 <!-- page 24 -->
+
 *tio* est in ipso Sacramento, spiritualem et a Deo collatam sibi[^57]. Et rationes illius disponunt hominem, ut habeat gratiam, quia efficaciter ordinat ad habendam et suscipiendam gratiam.
 
 *Pactio divina.* Rursus dicunt, quod ex tali pactione Dominus astrinxit se quodam modo ad dandum gratiam suscipienti Sacramentum; astringit enim quodam modo Deum ad conferendum, et ideo[^58] dicitur *habere virtutem* ad efficiendum et etiam disponendum. Et sicut extenditur *nomen virtutis*, ita *verbum efficiendi*, vel *disponendi*, quia nec efficit nec disponit *influendo*, sed *efficaciter ordinando*. Et sicut haec extenduntur, ita et *nomen causae*, quia non dicitur causa, secundum quod est *principium operandi*, sed secundum quod est *ratio ordinandi*.

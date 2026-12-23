@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Ad quid fuerit institutus baptismus Ioannis"
 title_en: "For what end John's baptism was instituted"
-printed_pages: [55, 56]
-pdf_pages: [75, 76]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 55–56"
+printed_pages: [55, 56, 57]
+pdf_pages: [75, 76, 77]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 55–57"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (raw lines 6551–6710, printed pp. 55–56), fresh literal English, full apparatus from PDF footers (14 entries) leading with picked-up p.55 notes 5–7, no scholion (article scholion in a2-q1) (2026-06-18)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 55 -->
 
 ### Quaestio II. *Ad quid fuerit institutus baptismus Ioannis.*
@@ -64,7 +65,11 @@ Concedendum est igitur, quod fuit institutum ad significandum, non ad efficiendu
 
 **Ad argumenta:**
 
-*Ad 1.* Quod obiicitur de illo verbo: *praedicans* etc.; Glossa[^13] exponit sic: « *Poenitentiae baptismum* dicit *in remissionem peccatorum*, et hunc tantum praedicavit, non dedit ». Unde baptismus ille poenitentiae non erat baptismus Ioannis, quem ipse dabat, sed baptismus Christi, quem Ioannes praedicabat.
+*Ad 1.* Quod obiicitur de illo verbo: *praedicans* etc.; Glossa[^13] exponit sic: « *Poenitentiae baptismum* dicit *in remissionem peccatorum*,
+
+<!-- page 57 -->
+
+et hunc tantum praedicavit, non dedit ». Unde baptismus ille poenitentiae non erat baptismus Ioannis, quem ipse dabat, sed baptismus Christi, quem Ioannes praedicabat.
 
 *Ad 2.* Ad illud quod obiicitur, quod expressius signum est quam legalia; dicendum quod circumcisio instituta fuit in remedium, non tantum in signum[^14], sed baptismus Ioannis tantum in signum, non in remedium; quodsi esset in remedium, utique esset efficacius remedium, sicut erat expressius signum.
 

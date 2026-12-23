@@ -74,15 +74,17 @@ Item quaeritur de hoc quod dicit: *Ex quo aliquid factum est vel dictum, non con
 
 #### DUB. VII.
 
-Item quaeritur de hoc quod dicit: *Sicut praedestinationis effectus illa gratia est, qua in praesenti iustificamur* etc. Ex hoc ostenditur, quod praedestinatio sit causa gratiae. Quaeritur ergo: in quo genere causae? Cum enim sit scientia, videtur dicere causam exemplarem. Et iterum, hoc non videtur sufficere, quia exemplar non necessario infert exemplatum, sed praescientia ponit. Et iterum, si est causa, aut universalis, aut particularis[^17]: non universalis, quia tunc indigeret alia particulari adiuvante; non particularis, quia tunc determinata esset ad unum effectum tantum. Et iterum, aut necessaria, aut contingens: non necessaria, quoniam per voluntatem operatur; non contingens, quoniam haec est fallibilis et incerta.
+Item quaeritur de hoc quod dicit: *Sicut praedestinationis effectus illa gratia est, qua in praesenti iustificamur* etc. Ex hoc ostenditur, quod praedestinatio sit causa gratiae. Quaeritur ergo: in quo genere causae? Cum enim sit scientia, videtur dicere causam
+
+<!-- page 724 -->
+
+exemplarem. Et iterum, hoc non videtur sufficere, quia exemplar non necessario infert exemplatum, sed praescientia ponit. Et iterum, si est causa, aut universalis, aut particularis[^17]: non universalis, quia tunc indigeret alia particulari adiuvante; non particularis, quia tunc determinata esset ad unum effectum tantum. Et iterum, aut necessaria, aut contingens: non necessaria, quoniam per voluntatem operatur; non contingens, quoniam haec est fallibilis et incerta.
 
 **Respondeo:** Dicendum, quod praedestinatio est causa gratiae, sicut dicit[^18], et tota causa, sed non causa salutis, ut excludatur cooperans et disponens. *Adiutores enim Christi sumus*[^19], et nullus salvatur invitus. — Quod ergo quaeritur, in quo genere causae sit; dicendum, quod praedestinatio claudit in se scientiam et beneplacitum voluntatis et dispositionem voluntatis, per quam placuit Deo nos salvare, quae est summa bonitas manifestanda. Ratione primi dicit causam in genere *formae*[^20], ratione secundi in genere *efficientis*, ratione tertii in genere *finis*.
 
 Quod quaeritur, utrum *necessaria*, vel *contingens*; *universalis*, vel *particularis*; dicendum, quod de omnibus istis modis causandi habet quod est perfectionis, non quod est imperfectionis. Nam de proprietate[^21] universalis habet extensionem ad multa; de proprietate particularis sufficientiam ad singula; de proprietate causae necessariae immutabilitatem; de proprietate contingentis habet arbitrii libertatem, quia potest facere et non facere. Conditiones autem imperfectionis non habet, quia nec habet insufficientiam, sicut causa universalis; nec limitationem, sicut causa particularis; nec inevitabilitatem, sicut causa necessaria; nec vertibilitatem, sicut causa contingens[^22].
 
 #### DUB. VIII.
-
-<!-- page 724 -->
 
 Item quaeritur de hoc quod dicit, quod *praedestinationis effectus est gratiae appositio*. Videtur enim male dicere, quia causa et effectus sunt correlativa; cum ergo relativa simul sint natura[^23], quandocumque est praedestinatio, est gratiae appositio: ergo nullus est praedestinatus, nisi qui habet gratiam. Sed contra hoc est, quia praedestinatio est non entium, sicut dicit Augustinus in libro *de Fide ad Petrum*[^24].
 
@@ -142,15 +144,17 @@ Likewise it is asked concerning what he says: *Once something has been done or s
 
 #### DOUBT VII.
 
-Likewise it is asked concerning what he says: *Just as the effect of predestination is that grace by which we are justified in the present* etc. From this it is shown that predestination is the cause of grace. It is asked therefore: in what genus of cause? For since it is knowledge, it would seem to state an exemplary cause. And again, this does not seem to suffice, because an exemplar does not necessarily entail what is exemplified, but foreknowledge does posit [it]. And again, if it is a cause, [it is] either universal or particular[^17]: not universal, because then it would need another particular [cause] helping; not particular, because then it would be determined to one effect only. And again, [it is] either necessary or contingent: not necessary, since it operates through the will; not contingent, since this [latter] is fallible and uncertain.
+Likewise it is asked concerning what he says: *Just as the effect of predestination is that grace by which we are justified in the present* etc. From this it is shown that predestination is the cause of grace. It is asked therefore: in what genus of cause? For since it is knowledge, it would seem to state an exemplary cause.
+
+<!-- page 724 -->
+
+And again, this does not seem to suffice, because an exemplar does not necessarily entail what is exemplified, but foreknowledge does posit [it]. And again, if it is a cause, [it is] either universal or particular[^17]: not universal, because then it would need another particular [cause] helping; not particular, because then it would be determined to one effect only. And again, [it is] either necessary or contingent: not necessary, since it operates through the will; not contingent, since this [latter] is fallible and uncertain.
 
 **I respond:** It must be said that predestination is the cause of grace, as he says[^18], and the whole cause; but not the cause of salvation, that the cooperating and disposing [causes] may be excluded. For *we are helpers of Christ*[^19], and no one is saved unwillingly. — As for the question, in what genus of cause it is; it must be said that predestination encloses in itself knowledge and the good-pleasure of the will and the disposition of the will, by which it pleased God to save us, which is the highest goodness to be manifested. By reason of the first it states a cause in the genus of *form*[^20], by reason of the second in the genus of *efficient* [cause], by reason of the third in the genus of *end*.
 
 As for the question, whether *necessary* or *contingent*, *universal* or *particular*; it must be said that of all these modes of causing it has what is of perfection, not what is of imperfection. For from the property[^21] of the universal it has extension to many; from the property of the particular, sufficiency for individuals; from the property of the necessary cause, immutability; from the property of the contingent it has freedom of choice, because it can act and not act. But it does not have the conditions of imperfection, because it neither has insufficiency, like a universal cause; nor limitation, like a particular cause; nor inevitability, like a necessary cause; nor vertibility, like a contingent cause[^22].
 
 #### DOUBT VIII.
-
-<!-- page 724 -->
 
 Likewise it is asked concerning what he says, that *the effect of predestination is the bestowal of grace*. For he seems to speak ill, because cause and effect are correlative; therefore since relatives are simultaneous in nature[^23], whenever there is predestination there is the bestowal of grace: therefore no one is predestined except one who has grace. But against this is [the fact] that predestination is of non-existents, as Augustine says in the book *On Faith to Peter*[^24].
 

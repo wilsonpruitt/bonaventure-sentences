@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 743 -->
 
 ### Quaestio II. *Ratione cuius partis primo insit animae peccatum originale.*
@@ -66,11 +67,13 @@ Unde sicut supra[^11] dictum fuit de *gratia*, quod ipsa respicit *substantiam*,
 
 Hoc igitur supposito, quod originale insit animae primo ratione *potentiae*, intelligendum est, quod dupliciter est loqui de originali peccato: aut prout est *culpa* reddens animam Deo odiosam; aut prout est *vitium* deordinans ipsam potentiam[^13]. Primo modo accipiendo, proprie inest animae secundum *liberum arbitrium*, et maxime secundum voluntatem. Ipsum enim solum est, secundum quod anima culpatur, vel laudatur, cum est *in actu*, et secundum quod est culpabilis vel laudabilis *a suo ortu*. Secundo modo accipiendo, scilicet prout dicit vitium deordinans potentiam, sic, quia fomentum istius deordinationis ortum habet a carne, et rationalis motiva curvari habet per appetitum sive concupiscentiam sensitivae, quae ad illicitum impellit et movet; sic dicendum est, quod peccatum originale sive vitium, quod nascendo contrahimus, inest animae primo ratione partis sensitivae. — Et sic patet responsio ad quaestionem propositam; patet etiam in parte responsio ad obiecta. Concedo enim, quod originale, prout est vitium in nobis, primo inchoat[^14] a parte sensitiva, quia modus corrumpendi e contrario est in nobis, quam fuerit in Adam. Ibi enim *persona* corrupit naturam, et ratio partem sensibilem, et voluntas carnem; et sic, cum e contrario sit in nobis[^15], originalis corruptio ascendit ad partem rationalem mediante portione sensibili, secundum quod est vitiositas; licet, secundum quod est culpa, habeat esse in sola parte rationali, in qua est libertas arbitrii. Unde quatuor rationes mediae verum concludunt et concedendae sunt.
 
-1. Ad illud vero quod primo obiicitur de parte animae vegetativa, dicendum, quod unio ad corpus non est tota causa contrahendi originale, sed *unio* cum *possibilitate ad deordinationem*. Non enim corrumpitur per originale, secundum quod est vitium, nisi quod est ad iustitiam aliquo modo ordinabile. Et quoniam vegetativa plus tenet modum agendi naturalem quam voluntarium; hinc est, quod originale non sic respicit vegetativam, sicut respicit sensitivam, in qua potest esse appetitus et delectatio coniuncta.
-
-2. Ad illud vero quod obiicitur de vi generativa, iam patet responsio, quia in ea viget corruptio, non solum quia sit potentia animae vegetabilis, sed etiam quia ratione sensus adiuncti potest delectatione et concupiscentia deordinari.
+1. Ad illud vero quod primo obiicitur de parte animae vegetativa, dicendum, quod unio ad corpus non est tota causa contrahendi originale, sed *unio* cum *possibilitate ad deordinationem*. Non enim corrumpitur per originale, secundum quod est vitium, nisi quod est ad iustitiam aliquo modo ordinabile. Et quoniam vegetativa plus tenet modum agendi naturalem
 
 <!-- page 745 -->
+
+quam voluntarium; hinc est, quod originale non sic respicit vegetativam, sicut respicit sensitivam, in qua potest esse appetitus et delectatio coniuncta.
+
+2. Ad illud vero quod obiicitur de vi generativa, iam patet responsio, quia in ea viget corruptio, non solum quia sit potentia animae vegetabilis, sed etiam quia ratione sensus adiuncti potest delectatione et concupiscentia deordinari.
 
 7. Ad illud vero quod ultimo obiicitur, quod primo sit originale peccatum in animae substantia, et per unionem; dicendum, quod, sicut tactum est, unio non est tota causa, sed requiritur ibi cum hoc possibilitas ad deordinationem peccati; talis autem non est in substantia, sed in potentia, ut praedictum est supra.
 

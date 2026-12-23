@@ -90,6 +90,8 @@ quod verum est; sed quod ipse obiicit, quod ordo attenditur penes intentionem; d
 
 ## English
 
+<!-- page 830 -->
+
 ### QUESTION II.
 ### *Whether mode, species, and order are corrupted by sin equally.*
 
@@ -97,7 +99,11 @@ Secondly it is asked, whether these three are corrupted equally by every sin. An
 
 *Fundamenta.*
 
-1. First, by Augustine in the book *On the Nature of the Good*[^1]: « Where these are great, the good is great; where small, [it is] small »: therefore according to these three is reckoned the intensity and diminution in every good: therefore if the same good cannot be greater and lesser than itself, it is necessary that, when these three are deprived, they be deprived equally.
+1. First, by Augustine in the book *On the Nature of the Good*[^1]: « Where these are great, the good is great; where small, [it is] small »:
+
+<!-- page 831 -->
+
+therefore according to these three is reckoned the intensity and diminution in every good: therefore if the same good cannot be greater and lesser than itself, it is necessary that, when these three are deprived, they be deprived equally.
 
 2. Likewise, these three are a vestige of the supreme Trinity, where there is perfect equality and consubstantiality: therefore just as these three are consubstantial, so that[^2] one cannot exist without the other, so also they are equal: therefore as much as is diminished from one, it is necessary that as much be diminished from the rest.
 

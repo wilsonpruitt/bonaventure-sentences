@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum contritio possit intendi"
 title_en: "Whether contrition can be intensified"
-printed_pages: [391, 392]
-pdf_pages: [411, 412]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 391–392"
+printed_pages: [393, 394, 395]
+pdf_pages: [413, 414, 415]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 393–395"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 44752–44917), cascade-shattered Respondeo/Solutio/scholion cross-read against 450 dpi PDF column bands (printed 391–392), fresh literal English translation, full apparatus from raw OCR (10 entries), scholion (I–II) covering q1–q2 rendered in full (2026-06-22)"
@@ -25,13 +25,14 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 391 -->
+
+<!-- page 393 -->
 
 ### Articulus IV. *De contritione quoad intensionem.*
 
 Consequenter quantum ad quartum articulum quaeritur de contritionis intensione; et circa hoc quaeruntur duo. Primo quaeritur, utrum contritio possit intendi. Secundo, utrum oporteat intensius conteri de uno peccato quam de alio.
 
-<!-- page 392 -->
+<!-- page 394 -->
 
 ### Quaestio I. *Utrum contritio possit intendi.*
 
@@ -65,7 +66,11 @@ Unde notandum, quod quemadmodum caritas dicitur intendi quantum ad *fervorem*, e
 
 **Ad argumenta:**
 
-1. Ad illud quod obiicitur, quod est divisio in minima; dicendum, quod contritio et habet respectum ad obiectum, supra quod dirigitur, et ad virtutem, a qua oritur, sive dicatur habitus, sive liberum arbitrium. Secundum comparationem ad obiectum, quia omne mortale expellit et quasi in pulverem redigit, non habet intendi. Habet etiam comparationem ad vim, a qua exit; et secundum illam viam habet intendi; et in prima via ratio procedit, et ideo non concludit.
+1. Ad illud quod obiicitur, quod est divisio in minima; dicendum, quod contritio et habet respectum ad obiectum, supra quod dirigitur, et ad virtutem, a qua oritur,
+
+<!-- page 395 -->
+
+sive dicatur habitus, sive liberum arbitrium. Secundum comparationem ad obiectum, quia omne mortale expellit et quasi in pulverem redigit, non habet intendi. Habet etiam comparationem ad vim, a qua exit; et secundum illam viam habet intendi; et in prima via ratio procedit, et ideo non concludit.
 
 2. Ad illud quod obiicitur, quod est virtutis infinitae; dicendum, quod contritio non delet nisi virtute gratiae; gratia autem est donum, per quod inhabitat in nobis ille, cuius virtus est infinita; et illa est, quae potest in infinitum effectum, et illi virtuti attribuitur expulsio primo et per se et contritioni per illam. Et ideo non sequitur, quod contritio sit infinita; sed quod coniuncta est cum virtute, cuius operatio est infinita.
 
@@ -82,13 +87,14 @@ Unde notandum, quod quemadmodum caritas dicitur intendi quantum ad *fervorem*, e
 ---
 
 ## English
-<!-- page 391 -->
+
+<!-- page 393 -->
 
 ### Article IV. *On contrition with respect to intensity.*
 
 Next, concerning the fourth article, inquiry is made about the intensity of contrition; and concerning this two things are asked. First it is asked whether contrition can be intensified. Second, whether one ought to be more intensely contrite over one sin than over another.
 
-<!-- page 392 -->
+<!-- page 394 -->
 
 ### Question I. *Whether contrition can be intensified.*
 
@@ -122,7 +128,11 @@ Hence it must be noted that, just as charity is said to be intensified with resp
 
 **To the arguments:**
 
-1. To the objection that it is a division into the least [parts]; it must be said that contrition has a relation both to the object, upon which it is directed, and to the power from which it arises, whether this be called a habit, or free choice. According to its comparison to the object, since it expels everything mortal and as it were reduces it to dust, it cannot be intensified. It also has a comparison to the power from which it proceeds; and according to that way it can be intensified; and along the first way the argument proceeds, and therefore it does not conclude.
+1. To the objection that it is a division into the least [parts]; it must be said that contrition has a relation both to the object, upon which it is directed, and to the power from which it arises,
+
+<!-- page 395 -->
+
+whether this be called a habit, or free choice. According to its comparison to the object, since it expels everything mortal and as it were reduces it to dust, it cannot be intensified. It also has a comparison to the power from which it proceeds; and according to that way it can be intensified; and along the first way the argument proceeds, and therefore it does not conclude.
 
 2. To the objection that it belongs to an infinite power; it must be said that contrition does not blot out [sin] except by the power of grace; and grace is a gift through which He dwells in us whose power is infinite; and it is that [power] which can [produce] an infinite effect, and to that power expulsion is attributed primarily and *per se*, and to contrition through it. And therefore it does not follow that contrition is infinite; but [only] that it is conjoined with a power whose operation is infinite.
 

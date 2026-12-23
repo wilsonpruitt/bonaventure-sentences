@@ -6,9 +6,9 @@ distinctio: 40
 type: littera
 title_la: "De duobus praeceptis duplicem concupiscentiam prohibentibus, ac de Legis et Evangelii distantia"
 title_en: "On the two precepts forbidding a twofold concupiscence, and on the difference between the Law and the Gospel"
-printed_pages: [883, 884]
-pdf_pages: [905, 906]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 883–884"
+printed_pages: [883]
+pdf_pages: [905]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), p. 883"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF (p.883; Vol III PDF-priority inversion over cascade-bled OCR raw lines 61234-61302), fresh literal English translation, full apparatus from p.883 NOTAE AD LIBR. SENTENTIARUM footer band (7 entries, continuous 1-7); d.39-dubia Dub.V/VI column-bleed at p.883 top-left excluded; 0 inline ambiguity flags (2026-06-13)"

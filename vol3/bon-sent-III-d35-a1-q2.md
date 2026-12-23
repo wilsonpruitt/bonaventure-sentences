@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 775 -->
 
 ### Quaestio II. *Utrum actus praecipuus doni scientiae consistat in actione, vel in speculatione.*
@@ -38,9 +39,11 @@ Et quod consistat in actione, videtur:
 
 3. Item, fides sine operibus mortua est[^6], ergo pari ratione et scientia; sed ipsa scientia, quae est donum Spiritus sancti, non est mortua, sed gratuita: ergo videtur, quod actus eius praecipuus consistat circa agenda.
 
-4. Item, donum scientiae comparatur ad pietatem, sicut dirigens ad exsequens; sed pietatis, secundum quod dicit Gregorius in Moralibus[^7], est opera misericordiae exhibere: ergo actus scientiae est circa talia opera dirigere: ergo actus eius consistit in agendis.
+4. Item, donum scientiae comparatur ad pietatem, sicut dirigens ad exsequens; sed pietatis, secundum quod dicit Gregorius in Moralibus[^7], est opera
 
 <!-- page 776 -->
+
+misericordiae exhibere: ergo actus scientiae est circa talia opera dirigere: ergo actus eius consistit in agendis.
 
 5. Item, actus doni scientiae, secundum quod dicit Magister in littera[^8], «est conversari *in medio nationis pravae et perversae*»; sed bona conversatio respicit actiones exteriores: ergo actus doni scientiae circa agenda versatur praecipue.
 
@@ -77,6 +80,7 @@ Ad illud quod ultimo quaeritur de diversitate actuum, iam patet responsio per ea
 ---
 
 ## English
+
 <!-- page 775 -->
 
 ### Question II. *Whether the chief act of the gift of knowledge consists in action or in speculation.*
@@ -91,9 +95,11 @@ And that it consists in action seems [so]:
 
 3. Likewise, faith without works is dead[^6], therefore by parity of reasoning so too is knowledge; but knowledge itself, which is a gift of the Holy Spirit, is not dead, but gratuitous: therefore it seems that its chief act consists concerning things to be done.
 
-4. Likewise, the gift of knowledge is compared to piety as the directing to the executing; but it belongs to piety, according as Gregory says in the *Morals*[^7], to exhibit works of mercy: therefore the act of knowledge is to direct concerning such works: therefore its act consists in things to be done.
+4. Likewise, the gift of knowledge is compared to piety as the directing to the executing; but it belongs to piety, according as Gregory says in the *Morals*[^7],
 
 <!-- page 776 -->
+
+to exhibit works of mercy: therefore the act of knowledge is to direct concerning such works: therefore its act consists in things to be done.
 
 5. Likewise, the act of the gift of knowledge, according as the Master says in the [his] text[^8], "is to converse *in the midst of a depraved and perverse nation*"; but good conversation regards exterior actions: therefore the act of the gift of knowledge is occupied chiefly concerning things to be done.
 

@@ -22,15 +22,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 411 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
 ### Dub. I
 
-In parte ista sunt dubitationes circa litteram, et primo quaeritur de ista divisione, quam ponit Magister in littera, quod tribus modis agitur poenitentia, utrum sit *poenitentiae-virtutis,* an *poenitentiae-Sacramenti.* Et videtur, quod non virtutis, quia haec simplex est et species specialissima[^1]. — Item, quod nec Sacramenti: quia, multiplicato superiori, multiplicatur inferius[^2]: ergo secundum hoc videtur, quod poenitentia secundum tres differentias sit triplex Sacramentum. *Praeterea,* «omne Sacramentum, ut dicit Ambrosius, simplex est».
+In parte ista sunt dubitationes circa litteram, et primo quaeritur de ista divisione, quam ponit Magister in littera, quod tribus modis agitur poenitentia, utrum sit *poenitentiae-virtutis,* an *poenitentiae-Sacramenti.* Et videtur, quod non virtutis, quia haec simplex est et species specialissima[^1]. — Item,
 
 <!-- page 412 -->
+
+quod nec Sacramenti: quia, multiplicato superiori, multiplicatur inferius[^2]: ergo secundum hoc videtur, quod poenitentia secundum tres differentias sit triplex Sacramentum. *Praeterea,* «omne Sacramentum, ut dicit Ambrosius, simplex est».
 
 **Respondeo:** Dicendum, quod poenitentia, quae est ante baptismum, est *poenitentia-virtus,* non *poenitentia-Sacramentum;* et poenitentia, quae est post baptismum, est *poenitentia-Sacramentum;* et ideo poenitentia in hac divisione accipitur communiter ad *virtutem* et *Sacramentum;* nec est dictum aequivoce, sed analogice per reductionem ad unam naturam[^3]. — Ulterius notandum, quod partes istae non sunt diversificantes poenitentiam *essentialiter,* sed *secundum statum;* et ideo non est divisio in partes *essentiales,* nec oportet ex hoc Sacramentum multiplicari nec esse compositum. Et sic patet illud[^4].
 
@@ -48,9 +51,11 @@ Item quaeritur de hoc quod dicit: *Cum dicimus: Dimitte nobis debita nostra* etc
 
 ### Dub. IV
 
-Item quaeritur de hoc quod dicit: *Delet omnino haec oratio minima et quotidiana* etc. Videtur enim ex hoc dicere Augustinus[^10], quod oratio dominicalis deleat peccata. *Sed contra:* solius gratiae est delere peccata: ergo etc. — Si tu dicas, quantum ad poenam; *contra:* non est par poena venialis et mortalis; sed ista est satisfactio pro venialibus: non ergo pro mortalibus.
+Item quaeritur de hoc quod dicit: *Delet omnino haec oratio minima et quotidiana* etc. Videtur enim ex hoc dicere Augustinus[^10], quod oratio dominicalis deleat peccata. *Sed contra:* solius gratiae est delere peccata: ergo etc. — Si tu
 
 <!-- page 413 -->
+
+dicas, quantum ad poenam; *contra:* non est par poena venialis et mortalis; sed ista est satisfactio pro venialibus: non ergo pro mortalibus.
 
 **Respondeo:** Dicendum, quod ipse loquitur de deletione quantum ad poenam. Valet enim haec oratio contra poenam venialis et mortalis; sed plus contra poenam debitam alicui veniali, quae tota potest remitti in hac oratione, si dicatur devote. Ad[^11] poenam mortalis valet, sed non tantum, quia non totum remittit; valet tamen aliquantulum, immo multum, non tantum ratione orationis, sed ratione eleemosynae implicitae; et ista est eleemosyna praecipua, scilicet remittere peccatum proximo; et ideo dicit[^12]: «Si veraciter dicitur: *Dimitte nobis, sicut et nos dimittimus*».
 

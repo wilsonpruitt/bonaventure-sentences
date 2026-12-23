@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk. The first three are picked up from the p.863 footer band (which opens beneath a1-q1's scholion).
-
 <!-- page 863 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk. The first three are picked up from the p.863 footer band (which opens beneath a1-q1's scholion).
 
 ### Quaestio II. *Utrum omne periurium sit peccatum.*
 
@@ -74,6 +74,8 @@ peierat pro vita corporis servanda, quia magis dilexit corpus quam animam, ieiun
 
 ## English
 
+<!-- page 863 -->
+
 ### Question II. *Whether all perjury is a sin.*
 
 Secondly it is asked whether all perjury is a sin; and it is shown that someone can perjure himself without sin.
@@ -84,7 +86,11 @@ Secondly it is asked whether all perjury is a sin; and it is shown that someone 
 
 3. Likewise, just as sin is opposed to goodness, so perjury is opposed to truth; but truth pertains to the *intellect*, goodness to the *affection*[^3]; so too the false and the evil differ: since therefore vice and sin name what is opposed to virtue and goodness, which hold by the side of the *affection*, and perjury is opposed to truth, which holds by the side of the *intellect*, it does not seem that any perjury is a sin.
 
-4. Likewise, it is possible that someone be compelled to swear what is false; but necessity has no law, indeed necessity makes licit things which are otherwise illicit, as is plain of the one who steals and is in extreme necessity[^4]: therefore it seems that at least in such a case perjury is licit, and so it is not essential to it to be a sin.
+4.
+
+<!-- page 864 -->
+
+Likewise, it is possible that someone be compelled to swear what is false; but necessity has no law, indeed necessity makes licit things which are otherwise illicit, as is plain of the one who steals and is in extreme necessity[^4]: therefore it seems that at least in such a case perjury is licit, and so it is not essential to it to be a sin.
 
 **On the contrary:**
 1. Perjury is a graver vice and more deformed than a simple lie; but «it is necessary that every lie be a sin» according as Augustine says, and as was had in the preceding[^5]: it seems therefore that it is similar concerning perjury itself, indeed, much more strongly.
@@ -107,11 +113,11 @@ Secondly it is asked whether all perjury is a sin; and it is shown that someone 
 
 3. To that which is objected, that perjury is opposed to truth, which is in the intellect; it must be said that, according as cognition is twofold, *speculative* and *practical*, so it happens in two ways to speak of truth itself: either as it is the rule of mere *speculation*, or as it is the rule of *utterance* and *action* itself. For the truth of faith and of prudence dictates how one must speak, and what must be done. When therefore it is said that a lie and perjury are opposed to truth, this is not understood of truth in the *first* way, but of truth in the *second* way. And this truth said in the *second* way is joined to goodness and holds the character of a virtue, and its act is under precept, according as it is said to the Ephesians the fourth[^11]: *Speak, every one, the truth with his neighbor*. But he objects concerning truth as it consists in mere speculation; therefore that reasoning is not valid.
 
-4. To that which is objected concerning the one who perjures himself, compelled by necessity, that he does not sin; it must be said that it is false. For there is a necessity of *nature* and a necessity of *coercion*. Necessity of nature, I say, has no law and can excuse *from the whole*; but necessity of *coercion* does not excuse *from the whole* in those things which are of themselves evil, but excuses only *from so much*, because the will cannot be sufficiently coerced[^12]. And therefore, because perjury is of itself an evil, however much one is compelled to it, he is not *altogether* excused from sin, but rather a penalty is imposed on him by the canon. For the canon[^13] says, that «if anyone
+4. To that which is objected concerning the one who perjures himself, compelled by necessity, that he does not sin; it must be said that it is false. For there is a necessity of *nature* and a necessity of *coercion*. Necessity of nature, I say, has no law and can excuse *from the whole*; but necessity of *coercion* does not excuse *from the whole* in those things which are of themselves evil, but excuses only *from so much*, because the will cannot be sufficiently coerced[^12]. And therefore, because perjury is of itself an evil, however much one is compelled to it, he is not *altogether* excused from sin, but rather a penalty is imposed on him by the canon.
 
 <!-- page 865 -->
 
-perjures himself for the saving of the life of the body, because he loved the body more than the soul, let him fast three Lents». Nor is the case alike concerning theft; because theft is not evil except on account of the appropriation of things; but extreme necessity makes all things common, whereas no necessity removes the deformity of perjury, because by no necessity is it licit to take the name of God in vain: and so the case is not alike on the one side and the other. — But concerning the obligation of a coerced oath it will be determined more fully below[^14].
+For the canon[^13] says, that «if anyone perjures himself for the saving of the life of the body, because he loved the body more than the soul, let him fast three Lents». Nor is the case alike concerning theft; because theft is not evil except on account of the appropriation of things; but extreme necessity makes all things common, whereas no necessity removes the deformity of perjury, because by no necessity is it licit to take the name of God in vain: and so the case is not alike on the one side and the other. — But concerning the obligation of a coerced oath it will be determined more fully below[^14].
 
 ---
 

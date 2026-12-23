@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 539 -->
 
 ### Quaestio II. *Utrum eis qui praecesserunt adventum Christi, suffecerit ad salutem credere ea tantum, quae spectant ad Divinitatem.*
@@ -81,6 +82,8 @@ ipsum quidem non esse mali auctorem, eorum tamen, qui in malis suis misericordia
 5. Ad illud quod obiicitur, quod omni tempore suffecit implere quod fuit de dictamine Legis illius, quae erat in illo statu; dicendum, quod hoc est verum, secundum quod hoc intelligitur de Lege *naturae* vel de Lege *Scripturae*, secundum quod est adiuta a dono gratiae. Sine enim dono gratiae in nulla Lege contingit ad salutem pervenire[^p541-6]. Quamvis autem Lex naturae, destituta auxilio gratiae, non possit aliquid dictare de ipso Mediatore; prout tamen est adiuta per gratiam, dum sentiebat infirmitatem suam et miseriam et advertebat Dei iustitiam et misericordiam, satis dictare poterat, quod homo reparatore indigebat, et quod divina bonitas dare disponebat. Unde semper fuerunt aliqui famosi Dei cultores ab initio mundi, qui haec profiterentur suis oblationibus, ad quorum aspectum et exemplum alii poterant erudiri.
 
 6. Ad illud quod ultimo obiicitur, quod non poterant illud scire per inventionem et doctrinam; iam patet responsio: quia divina gratia omnibus praesto erat, et natura ad hoc manuducere poterat ex consideratione suae miseriae et curvitatis et ex eruditione quadam generali, quam accipere poterant a viris, qui erant in cultu Dei famosi. Unde cum non esset tunc prophetia nec revelatio aperta; non tenebantur omnino ad fidem explicitam. Indubitanter tamen verum est, quod eis praesto erat notitia Mediatoris, quanta opportuna erat secundum exigentiam temporis, tum ex dictamine naturae tum ex aliena instructione tum etiam ex Dei inspiratione, qui se offert omnibus qui eum requirunt humiliter[^p541-7].
+
+<!-- page 542 -->
 
 ### Scholion
 **I.** In hac et seq. quaestione nec non in toto 2. articulo multa dicuntur de explicatione fidei; quae, ut facilius intelligantur, opportunum videtur commemorare quasdam communiter receptas distinctiones. Sicut «occultum aliquid dicitur dupliciter: vel a parte cognoscentis, vel a parte rei cognitae» (infra a. 2. q. 2. ad 2.); ita etiam explicatio fidei considerari potest vel ex parte credentis, vel ex parte obiecti crediti sive articulorum. De explicatione fidei sumta in sensu secundo quaeritur infra a. 2. q. 1, utrum scilicet fides creverit quoad credendorum multitudinem; de eadem in primo sensu agitur infra a. 2. q. 2. 3. et etiam, licet alia ratione, in hac et seq. quaestione. Porro duplici modo aliquis potest fidem habere implicite: vel ita, ut implicetur cognitio alicuius articuli in alio articulo explicite cognito, quemadmodum in principiis universalibus scientiae implicantur conclusiones; vel ita, ut habeat scientiam implicatam in cognitione alterius scientis, ut discipulus respectu magistri, a quo per doctrinam potest scientiam accipere. Et bene observat S. Thom. (hic q. 1. a. 1. quaestiunc. 4. ad 1.), quod in hoc «non est simile de scientia et fide, quia non sunt nobis innata aliqua principia naturalia, ad quae possint reduci articuli fidei, sed tota determinatio fidei est in nobis per doctrinam; et ideo oportet in cognitione hominis habere fidem implicitam». Hoc principio respectu fidei simplicium utitur S. Bonav., hic in corp., et q. 3. praesertim ad 6.

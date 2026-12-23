@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 111 -->
 
 ### Articulus II. *De sanctificatione parvulorum in baptismo.*
@@ -65,9 +66,11 @@ Circa primum sic proceditur. Quod parvulus non possit iustificari, videtur:
 
 **Respondeo:** Dicendum, quod parvuli recipiunt rem Sacramenti, quae est remissio culpae originalis; et hoc merito passionis Christi et alienae fidei et virtute Sacramenti. — Et ratio huius est tum ratione divinae *misericordiae*, tum ratione suae *impotentiae*, tum ratione talis *culpae*. Quia enim per actum alterius fuit culpa contracta, et ipsi non poterant se adiuvare; misericors Deus congruum reputavit, eis per alium subveniri. — Quia enim pro illa culpa nullus satisfacere poterat purus homo, ideo subvenit Deus toti humano generi per passionem Christi. — Et rursus, quia passio effectum non habet nisi in his qui volunt fieri membra Christi et consentiunt; et hoc non poterat parvulus velle: ideo subvenit ei voluntas et fides aliena. — Sed quia fides subvenit profitendo, et hoc est in Sacramento, ubi est professio mortis Christi in signo[^8]; ideo subvenit per Sacramentum. — Tria igitur sunt disponentia parvulum ad salutem: et primum est passio Christi, secundum fides aliena, tertium vero et immediatum est virtus Sacramenti, quae characterem imprimit, qui ad gratiam disponit[^9]. — Et per hoc patent obiecta.
 
-**Ad 1. 2. 3.** Nam primum intelligitur de iustificatione a culpa *acta*, non *contracta*[^10]; secundum
+**Ad 1. 2. 3.** Nam primum intelligitur de iustificatione a culpa *acta*, non *contracta*[^10]; secundum dicitur: *Per similitudinem in minori*, id est per simile et minus, probare intendit. Sicut enim per Adam, purum hominem, peccatum est et mors, ita per Christum, hominem et Deum, potest esse iustitia et vita etc. — Tertium similiter patet,
+
 <!-- page 113 -->
-dicitur: *Per similitudinem in minori*, id est per simile et minus, probare intendit. Sicut enim per Adam, purum hominem, peccatum est et mors, ita per Christum, hominem et Deum, potest esse iustitia et vita etc. — Tertium similiter patet, quia parvulus non disponitur secundum actum suum, sed alienum, quia divina misericordia alienam voluntatem in propriam reputat[^Adtert].
+
+quia parvulus non disponitur secundum actum suum, sed alienum, quia divina misericordia alienam voluntatem in propriam reputat[^Adtert].
 
 **4.** Ad quartum dicendum, quod Sacramentum, quantum est de se, semper significat et sanctificat; sed tamen in parvulo non habet effectum significandi, sed sanctificandi, quia non est capax doctrinae, est tamen capax gratiae — sicut et culpae — et hoc est ex largitate divinae misericordiae; quamvis enim non significet parvulo, tamen aliis significat gratiam, quam tribuit parvulo.
 

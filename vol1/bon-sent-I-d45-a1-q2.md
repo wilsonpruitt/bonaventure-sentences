@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 800 -->
 
 ### Quaestio II. *Utrum Deus dicatur omnivolens, sicut omnisciens et omnipotens.*
@@ -49,11 +50,13 @@ Secundo, supposito quod in Deo sit ponere voluntatem, quaeritur, utrum ipsum[^1]
 
 3. Item, si posse malum esset posse, Deus non esset omnipotens, quia non potest mala; cum ergo velle malum sit velle et Deus non velit mala, Deus non est *omnivolens*. Probatio minoris. Malum non est malum, nisi quia voluntarium, quia, secundum Augustinum[^6] « peccatum adeo est voluntarium » etc., ergo ratio voluntatis salvatur in malo, similiter et actus voluntatis in volendo malum; ergo etc.
 
-4. Item, velle malum aut est velle, aut est nolle. Si velle, habeo propositum; si nolle; sed nolle malum est bonum; ergo velle malum[^7] est bonum; ergo si Deus vult omne bonum, Deus vult malum, quod est falsum. Restat ergo, quod velle malum est velle; et Deus non vult malum: ergo Deus non est omnivolens. — Sed istud argumentum est sophisticum, quia similiter posset obiici de potentia. — Et ideo quaeritur, unde est hoc, quod velle malum est velle, sed posse malum non est potentiae, sed impotentiae.
-
-Iuxta hoc quaeritur de comparatione *potentiae*, *sapientiae* et *voluntatis* ad sua obiecta secundum ambitum.
+4. Item, velle malum aut est velle, aut est nolle. Si velle, habeo propositum; si nolle; sed nolle malum est bonum; ergo velle malum[^7] est bonum; ergo si Deus vult omne bonum, Deus vult malum, quod est falsum. Restat ergo, quod velle malum est velle; et Deus non vult malum: ergo Deus non est omnivolens. — Sed istud argumentum est sophisticum, quia similiter posset obiici de potentia. — Et ideo quaeritur, unde est hoc, quod velle malum est velle,
 
 <!-- page 801 -->
+
+sed posse malum non est potentiae, sed impotentiae.
+
+Iuxta hoc quaeritur de comparatione *potentiae*, *sapientiae* et *voluntatis* ad sua obiecta secundum ambitum.
 
 ### Conclusio.
 
@@ -92,6 +95,7 @@ Ex his patet illud, quod consuevit quaeri: utrum *voluntas* et *potentia* et *sa
 ---
 
 ## English
+
 <!-- page 800 -->
 
 ### Question II. *Whether God is called all-willing, just as [he is called] all-knowing and all-powerful.*
@@ -114,11 +118,13 @@ Secondly, granted that in God a will is to be posited, it is asked whether one i
 
 3. Likewise, if to be-able-for-evil were a [genuine] ability, God would not be all-powerful, because he cannot do evils; since therefore to will evil is to will, and God does not will evils, God is not *all-willing*. Proof of the minor: evil is not evil except because [it is] voluntary, because, according to Augustine[^6], « sin is voluntary to such a degree » etc., therefore the formal character of will is preserved in [the case of] evil, and likewise the act of will in willing evil; therefore, etc.
 
-4. Likewise, to will evil is either to will, or to nill [not-will]. If [it is] to will, I have my conclusion; if to nill — but to nill evil is good; therefore to will evil[^7] is good; therefore if God wills every good, God wills evil, which is false. It remains therefore that to will evil is [genuinely] to will; and God does not will evil: therefore God is not all-willing. — But this argument is sophistical, since the same could be raised about power. — And therefore it is asked, whence is it that to will evil is [genuinely] to will, but to be-able-for-evil is not [an act] of power but of impotence.
-
-Alongside this, an inquiry is raised concerning the comparison of *power*, *wisdom*, and *will* with respect to their objects, as to their range.
+4. Likewise, to will evil is either to will, or to nill [not-will]. If [it is] to will, I have my conclusion; if to nill — but to nill evil is good; therefore to will evil[^7] is good; therefore if God wills every good, God wills evil, which is false. It remains therefore that to will evil is [genuinely] to will; and God does not will evil: therefore God is not all-willing. — But this argument is sophistical, since the same could be raised about power. — And therefore it is asked, whence is it that to will evil is [genuinely] to will,
 
 <!-- page 801 -->
+
+but to be-able-for-evil is not [an act] of power but of impotence.
+
+Alongside this, an inquiry is raised concerning the comparison of *power*, *wisdom*, and *will* with respect to their objects, as to their range.
 
 ### Conclusion.
 

@@ -48,7 +48,11 @@ Et quod persona dicatur secundum substantiam, videtur:
 
 6. Item, hoc videtur per eius absolutionem, quoniam omne nomen, quod dicitur ad se, dicit substantiam in divinis, quia tale non secundum relationem dicitur; sed hoc nomen *persona* est huiusmodi. Hoc patet; et Augustinus dicit septimo *de Trinitate*[^6]: «Ad se quippe dicitur persona, ut *bonus* et *magnus*»: ergo etc.
 
-7. Item, hoc videtur per Ecclesiae responsionem: quia omne nomen, quod convenienter respondetur ad quaestionem factam *per quid*, indicat substantiam, quia *quid* quaerit substantiam[^7]; sed hoc nomen *persona* ab Ecclesia haereticis responsum est quaerentibus, quid tres, sicut dicit[^8] Augustinus et Magister: ergo indicat substantiam.
+7. Item, hoc videtur per Ecclesiae responsionem: quia omne nomen, quod convenienter respondetur ad quaestionem factam *per quid*,
+
+<!-- page 436 -->
+
+indicat substantiam, quia *quid* quaerit substantiam[^7]; sed hoc nomen *persona* ab Ecclesia haereticis responsum est quaerentibus, quid tres, sicut dicit[^8] Augustinus et Magister: ergo indicat substantiam.
 
 8. Item, hoc videtur relationis abstractione. Intelligamus, quod nulla relatio sit in divinis, et quod in una sola hypostasi sit divina natura, sicut intelligunt gentiles; tunc constat[^9], quod adhuc est intelligere naturam intellectualem et habentem illam: ergo et personam et naturam: ergo si, circumscripta omni relatione, salvus est intellectus personae, persona non dicitur secundum relationem. Et dicitur secundum relationem vel secundum substantiam: ergo dicitur secundum substantiam.
 
@@ -62,21 +66,21 @@ Et quod persona dicatur secundum substantiam, videtur:
 
 4. Item, omne nomen de se importans distinctionem dicitur secundum relationem; sed nomen personae de se importat distinctionem, quia persona est hypostasis proprietate distincta; et Boethius[^13] dicit, quod «est individua», et individuatio non est aliud quam distinctio: ergo etc.
 
-<!-- page 436 -->
-
 > **Conclusio.** *Persona in divinis dicitur tum secundum substantiam, tum secundum relationem; de generali intellectu dicitur principalius secundum substantiam quam secundum relationem; de speciali vero intellectu dicitur in Deo secundum relationem.*
 
 **Respondeo:** Dicendum, quod aliqui voluerunt solvere distinguendo significationem *personae* secundum diversitatem numeri, ut in singulari diceretur secundum substantiam, in plurali secundum relationem[^14]. *(Opinio quorundam.)* — Sed haec solutio neque valet in se, neque ad propositum. *(Non probatur.)* In se quidem non valet, quia omne plurale geminat suum singulare[^15], ergo non mutat significationem. Ad propositum non valet, quia dicitur in singulari: *alia persona Patris, alia Filii*, quod dici non posset, si esset terminus substantialis, cum non sit *alia substantia Patris, alia Filii*.
 
 Alii voluerunt solvere per distinctionem significationis secundum diversa tempora, videlicet, quod ante responsionem Ecclesiae diceretur substantialiter et secundum substantiam, post responsionem diceretur secundum relationem. *(Opinio aliorum.)* — Sed haec solutio in se non valet nec ad propositum. *(Improbatur.)* In se non valet, quia Ecclesia aliqua ratione respondit[^16] magis illud nomen quam aliud substantiale; et tunc non imposuit significationem: ergo responsio Ecclesiae nihil facit ad mutationem significationis. Ad propositum non valet, quia secundum significationem, quam habet post responsionem Ecclesiae, loquuntur doctores, et currunt rationes ad utramque partem.
 
-Et propterea est intelligendum, quod *persona* dicitur *rationalis naturae suppositum proprietate distinctum*, secundum omnes, qui intelligunt eius significationem specialem; sed suppositum rationalis naturae constat esse substantiam, proprietatem distinguentem constat esse relationem. *(Sententia.)* Cum ergo persona utrumque importet, scilicet suppositum et proprietatem, necesse est dici secundum substantiam et secundum relationem. Et cum dicatur secundum substantiam et secundum relationem, principalius dicitur secundum substantiam, quantum est de generali et primo nominis intellectu. Persona enim dicit suppositum certum substantiae, sive in Deo, sive in creaturis. Et huic consonat ipse[^17] modus dicendi a parte nominis.
+Et propterea est intelligendum, quod *persona* dicitur *rationalis naturae suppositum proprietate distinctum*, secundum omnes, qui intelligunt eius significationem specialem; sed suppositum rationalis naturae constat esse substantiam, proprietatem distinguentem constat esse relationem. *(Sententia.)* Cum ergo persona
+
+<!-- page 437 -->
+
+utrumque importet, scilicet suppositum et proprietatem, necesse est dici secundum substantiam et secundum relationem. Et cum dicatur secundum substantiam et secundum relationem, principalius dicitur secundum substantiam, quantum est de generali et primo nominis intellectu. Persona enim dicit suppositum certum substantiae, sive in Deo, sive in creaturis. Et huic consonat ipse[^17] modus dicendi a parte nominis.
 
 Sed quantum est ex speciali et ultimo nominis intellectu, quia dicit suppositum distinctum proprietate, quae est relatio, dicitur in Deo secundum relationem. Et hinc est, quod Sancti et doctores dicunt, nomen personae secundum substantiam dici, licet etiam secundum relationem dicatur.
 
 Sed obiiciet aliquis: cum isti modi, scilicet *dici secundum substantiam*, et *dici secundum relationem*, dividant nomina divina[^18] ex opposito, ut videtur; aut non poterunt inveniri in eodem, aut illud nomen implicat in se opposita. — Et propterea intelligendum, quod, sicut dicit Richardus de sancto Victore[^19], *dici secundum substantiam* est dupliciter: aut indicando substantiam secundum naturam communem, et sic dicitur *homo* secundum substantiam; aut indicando substantiam ut suppositum certum, ut *quidam homo*. Primo modo dicere substantiam est dicere *quid*, secundo modo est dicere *aliquem*. Dico ergo, quod nomen essentiae vel substantiae dicitur secundum substantiam, quia indicat naturam communem; sed persona dicitur secundum substantiam, quia indicat suppositum certum et distinctum. Natura autem communis non multiplicatur nec refertur; et ideo quod dicit substantiam secundum naturam communem, ita dicitur ad se, quod nullo modo potest dici secundum relationem; et hoc quidem modo dividitur ex opposito. Suppositum autem sive hypostasis natum est plurificari et ad aliud comparari et ita referri. Et quod sic dicitur secundum substantiam, nihil impedit ratione relationis superadditae dici secundum relationem; et hoc vult dicere Richardus de sancto Victore.
-
-<!-- page 437 -->
 
 Patet ergo responsio ad obiecta omnia secundum utramque partem. Concedendum est enim, nomen personae secundum substantiam dici, ut explicatum est, sicut dicunt Sancti et rationes probant; ita enim intelligunt dici secundum substantiam. Concedendum est nihilominus, dici secundum relationem, licet non ita principaliter, sicut probant rationes sequentes, quoniam multitudo relationum plurificat ipsam personam.
 

@@ -44,9 +44,11 @@ Item quaeritur de hoc quod dicit, quod Pater non est sapiens sapientia genita, s
 
 Iuxta hoc quaeritur, quare non dicitur *potentia de potentia*, sicut *sapientia de sapientia*?
 
-**Respondeo:** Dicendum, quod *sapientia* est de nominibus mediis[^6], quae sunt nata supponere pro persona. Et ideo sicut dicitur *Deus de Deo*, et *Deus genitus* et *ingenitus*, ita dicitur etiam *sapientia*; non tamen ita proprie, quia nomen abstractum est quodam modo. Magis tamen dicitur *sapientia de sapientia* quam *aeternitas de aeternitate*, quia aeternitas significat in maiori abstractione quam sapientia, et ideo magis abstrahit a ratione originis. Secundum hoc etiam est concedendum, quod possit dici *sapientia procedens*, licet adhuc minus proprie. Nec valet illud argumentum; quamvis enim sapientia non sit appropriabilis Spiritui sancto[^7], tamen per determinationem adiunctam potest trahi.
+**Respondeo:** Dicendum, quod *sapientia* est de nominibus mediis[^6], quae sunt nata supponere pro persona. Et ideo sicut dicitur *Deus de Deo*, et *Deus genitus* et *ingenitus*, ita dicitur etiam *sapientia*; non tamen ita proprie, quia nomen abstractum est quodam
 
 <!-- page 566 -->
+
+modo. Magis tamen dicitur *sapientia de sapientia* quam *aeternitas de aeternitate*, quia aeternitas significat in maiori abstractione quam sapientia, et ideo magis abstrahit a ratione originis. Secundum hoc etiam est concedendum, quod possit dici *sapientia procedens*, licet adhuc minus proprie. Nec valet illud argumentum; quamvis enim sapientia non sit appropriabilis Spiritui sancto[^7], tamen per determinationem adiunctam potest trahi.
 
 Ad illud[^8] — quare non dicitur *potentia de potentia*? — dicendum, quod non ita proprie dicitur sicut *sapientia de sapientia*. Quoniam sapientia appropriatur Filio, qui est ab alio et ab alio habet omne quod habet, ergo et sapientiam ab illo[^9] habet: ideo *sapientia genita* ex sua appropriatione praesupponit *sapientiam ingenitam*. Sed potentia appropriatur Patri, qui non est ab alio; ideo non sic dicitur *potentia de potentia*, vel *potentia genita*.
 
@@ -66,9 +68,11 @@ Item quaeritur de hac responsione Magistri, quod sapientia genita est sapiens *d
 
 Item quaeritur de hoc quod dicit, quod *uterque est una sapientia, et tamen solus Pater est sapientia ingenita.* Videtur enim dicere duo opposita, quia istae duae proprietates[^14] sapientiam contrahunt, et cum sint proprietates distinctae, distinguunt — et hoc patet, quia *solus Pater est sapientia ingenita* — quod si sapientia distinguitur, ergo est alia et alia sapientia, ergo non una. Item, videtur falsum dicere, cum dicit, quod *solus Pater est sapientia ingenita*. Aut enim dicitur sapientia essentialiter, aut personaliter: si personaliter; ergo non una sapientia est genita et ingenita, cum Pater et Filius non sint una persona; si vero essentialiter, non ergo solus Pater est sapientia ingenita.
 
-**Respondeo:** Dicendum, quod in hoc nomine *sapientia* duo est considerare, scilicet significatum et suppositum. Et quantum ad significatum dicit essentiam; sed[^15] suppositum est persona. Et illae determinationes *genita* et *ingenita* non respiciunt significatum, sed suppositum, et ita distinguunt suppositum, manente unitate in significato sive forma; et sapientia genita et ingenita est alia et alia, scilicet persona, sed non est alia et alia sapientia, sicut non est alia essentia. Et ideo Magister bonum exemplum ponit in hoc termino *Deus*, quod significat essentiam et supponit personam. — Quando ergo quaeritur, utrum dicatur essentialiter, an personaliter; dicendum, quod quantum ad significatum dicitur essentialiter, sed quantum ad suppositum dicitur personaliter; et ideo nulla est controversia.
+**Respondeo:** Dicendum, quod in hoc nomine *sapientia* duo est considerare, scilicet significatum et suppositum. Et quantum ad significatum dicit essentiam; sed[^15] suppositum est persona. Et illae determinationes *genita* et *ingenita* non respiciunt significatum, sed suppositum, et ita distinguunt suppositum, manente unitate in significato sive forma; et sapientia genita et ingenita est alia et alia, scilicet persona, sed non est alia et alia sapientia, sicut non est alia essentia. Et ideo Magister bonum
 
 <!-- page 567 -->
+
+exemplum ponit in hoc termino *Deus*, quod significat essentiam et supponit personam. — Quando ergo quaeritur, utrum dicatur essentialiter, an personaliter; dicendum, quod quantum ad significatum dicitur essentialiter, sed quantum ad suppositum dicitur personaliter; et ideo nulla est controversia.
 
 #### DUB. VI.
 
@@ -102,9 +106,11 @@ Likewise it is asked concerning what he says, that the Father is not wise by *be
 
 Alongside this it is asked, why is it not said *power from power*, as *wisdom from wisdom*?
 
-**I respond:** It must be said that *wisdom* is among the middle nouns[^6], which are apt to supposit for the person. And therefore, just as one says *God from God*, and *God begotten* and *unbegotten*, so also is *wisdom* said; not, however, so properly, because it is in some way an abstract noun. Yet *wisdom from wisdom* is said more [properly] than *eternity from eternity*, because *eternity* signifies in greater abstraction than *wisdom*, and therefore abstracts more from the account of origin. According to this, also, it is to be conceded that one can say *proceeding wisdom*, though still less properly. Nor does that argument hold; for although wisdom is not appropriable to the Holy Spirit[^7], yet by an added determination it can be drawn over [to him].
+**I respond:** It must be said that *wisdom* is among the middle nouns[^6], which are apt to supposit for the person. And therefore, just as one says *God from God*, and *God begotten* and *unbegotten*, so also is *wisdom* said; not, however, so properly, because it is in some way an abstract noun.
 
 <!-- page 566 -->
+
+Yet *wisdom from wisdom* is said more [properly] than *eternity from eternity*, because *eternity* signifies in greater abstraction than *wisdom*, and therefore abstracts more from the account of origin. According to this, also, it is to be conceded that one can say *proceeding wisdom*, though still less properly. Nor does that argument hold; for although wisdom is not appropriable to the Holy Spirit[^7], yet by an added determination it can be drawn over [to him].
 
 To that[^8] — why is *power from power* not said? — it must be said that it is not so properly said as *wisdom from wisdom*. For wisdom is appropriated to the Son, who is from another and from another has all that he has, therefore he has wisdom also from him[^9]: thus *begotten wisdom* by its appropriation presupposes *unbegotten wisdom*. But power is appropriated to the Father, who is not from another; therefore *power from power*, or *begotten power*, is not said in this way.
 
@@ -124,9 +130,11 @@ Likewise it is asked concerning this response of the Master, that begotten wisdo
 
 Likewise it is asked concerning what he says, that *each is one wisdom, and yet the Father alone is unbegotten wisdom.* For he seems to say two opposites, because these two properties[^14] contract wisdom, and since they are distinct properties, they distinguish [it] — and this is plain, because *the Father alone is unbegotten wisdom* — but if wisdom is distinguished, then there is one and another wisdom, therefore not one. Likewise, he seems to say what is false, when he says that *the Father alone is unbegotten wisdom*. For *wisdom* is said either essentially or personally: if personally, then there is not one wisdom which is begotten and unbegotten, since the Father and the Son are not one person; if however essentially, then the Father is not the only one [who is] unbegotten wisdom.
 
-**I respond:** It must be said that in this name *wisdom* two things are to be considered, namely the *significate* and the *supposit*. And as to the significate it says *essence*; but[^15] the supposit is *person*. And those determinations *begotten* and *unbegotten* do not regard the significate, but the supposit, and so they distinguish the supposit, while unity remains in the significate or form; and begotten and unbegotten wisdom is one and another, namely [one and another] *person*, but it is not one and another wisdom, just as it is not one and another essence. And therefore the Master sets down a good example in this term *God*, which signifies the essence and supposits for the person. — When therefore it is asked whether it is said essentially or personally, it must be said that as to the significate it is said essentially, but as to the supposit it is said personally; and so there is no controversy.
+**I respond:** It must be said that in this name *wisdom* two things are to be considered, namely the *significate* and the *supposit*. And as to the significate it says *essence*; but[^15] the supposit is *person*. And those determinations *begotten* and *unbegotten* do not regard the significate, but the supposit, and so they distinguish the supposit, while unity remains in the significate or form; and begotten and unbegotten wisdom is one and another, namely [one and another] *person*, but it is not one and another wisdom, just as it is not one and another essence.
 
 <!-- page 567 -->
+
+And therefore the Master sets down a good example in this term *God*, which signifies the essence and supposits for the person. — When therefore it is asked whether it is said essentially or personally, it must be said that as to the significate it is said essentially, but as to the supposit it is said personally; and so there is no controversy.
 
 #### DOUBT VI.
 

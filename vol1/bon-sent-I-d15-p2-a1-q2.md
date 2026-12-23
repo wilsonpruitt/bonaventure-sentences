@@ -41,7 +41,11 @@ Secundo quaeritur, utrum secundum eadem dona gratiae dicantur mitti Filius et Sp
 
 2. Item, hoc ipsum videtur per simile, quia sicut se habet missio visibilis Filii ad missionem visibilem Spiritus sancti, ita etiam et invisibilis; sed missio visibilis Filii et Spiritus sancti est secundum alium et alium effectum et signum in creatura: ergo invisibilis secundum aliud et aliud donum.
 
-3. Item, missio est ad cognoscendam emanationem et discernendam[^2]; si ergo Filius discernitur ab effectu, in quo mittitur, et Spiritus sanctus; et huiusmodi sunt dona gratiae: ergo quantum ad aliud donum mittitur Filius, quantum ad aliud Spiritus sanctus.
+3. Item, missio est ad cognoscendam emanationem et discernendam[^2]; si ergo Filius discernitur ab effectu, in quo mittitur, et Spiritus sanctus; et huiusmodi
+
+<!-- page 272 -->
+
+sunt dona gratiae: ergo quantum ad aliud donum mittitur Filius, quantum ad aliud Spiritus sanctus.
 
 4. Item, non est idem appropriatum Filio et Spiritui sancto, sed aliud in creaturis[^3]: ergo cum Filius dicatur mitti in effectu sibi appropriato, in alio effectu vel dono mittitur Filius quam Spiritus sanctus.
 
@@ -59,11 +63,7 @@ Secundo quaeritur, utrum secundum eadem dona gratiae dicantur mitti Filius et Sp
 
 > Missiones Filii et Spiritus sancti in se et quoad radicem donorum sunt indivisae; distinguuntur tantum quoad habitus et actus consequentes.
 
-**Respondeo:** Dicendum, quod in missione invisibili est donorum collatio, in quibus est manifestatio
-
-<!-- page 272 -->
-
-et inhabitatio. Et secundum hoc intelligendum est, quod est loqui de donis Dei quantum ad *radicem*, vel quantum ad *habitum*, vel quantum ad *actum consequentem*.
+**Respondeo:** Dicendum, quod in missione invisibili est donorum collatio, in quibus est manifestatio et inhabitatio. Et secundum hoc intelligendum est, quod est loqui de donis Dei quantum ad *radicem*, vel quantum ad *habitum*, vel quantum ad *actum consequentem*.
 
 Loquendo autem quantum ad *radicem*, sic — quia[^8] una est gratia gratum faciens, per quam inhabitat Filius et Spiritus sanctus, quae est radix donorum gratuitorum — sic dantur vel mittuntur eodem dono.
 
@@ -95,7 +95,11 @@ Second it is asked whether the Son and the Holy Spirit are said to be sent accor
 
 2. Likewise, the same seems [clear] from a parallel: for as the visible mission of the Son is to the visible mission of the Holy Spirit, so also the invisible; but the visible mission of the Son and of the Holy Spirit are according to one and another effect and sign in the creature: therefore the invisible [are] according to one and another gift.
 
-3. Likewise, mission is for knowing emanation, and for distinguishing[^2] [it]; if therefore the Son is distinguished from the effect in which he is sent — and the Holy Spirit also — and these are gifts of grace: therefore the Son is sent according to one gift, and the Holy Spirit according to another.
+3. Likewise, mission is for knowing emanation, and for distinguishing[^2] [it]; if therefore the Son is distinguished from the effect in which he is sent — and the Holy Spirit also — and these are gifts of grace:
+
+<!-- page 272 -->
+
+therefore the Son is sent according to one gift, and the Holy Spirit according to another.
 
 4. Likewise, what is appropriated to the Son and to the Holy Spirit is not the same, but other in creatures[^3]: therefore since the Son is said to be sent in an effect appropriated to him, the Son is sent in another effect or gift than the Holy Spirit.
 
@@ -113,11 +117,7 @@ Second it is asked whether the Son and the Holy Spirit are said to be sent accor
 
 > The missions of the Son and of the Holy Spirit are indivisible in themselves and as to the *root* of the gifts; they are distinguished only as to the *habits* and the *consequent acts*.
 
-**I respond:** It must be said that in the invisible mission there is a bestowal of gifts, in which there is manifestation
-
-<!-- page 272 -->
-
-and indwelling. And accordingly it must be understood that one can speak of the gifts of God either with respect to the *root*, or with respect to the *habit*, or with respect to the *consequent act*.
+**I respond:** It must be said that in the invisible mission there is a bestowal of gifts, in which there is manifestation and indwelling. And accordingly it must be understood that one can speak of the gifts of God either with respect to the *root*, or with respect to the *habit*, or with respect to the *consequent act*.
 
 Speaking with respect to the *root*: since[^8] there is one *grace that makes pleasing* by which the Son and the Holy Spirit indwell, which is the root of the gratuitous gifts — accordingly they are given or sent by the same gift.
 

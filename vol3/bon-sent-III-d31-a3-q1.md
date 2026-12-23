@@ -24,9 +24,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. **Quaracchi restarts footnote numbering on each printed page**, so the markers reset per page; they are rendered continuously here as 1, 2, …. Entries 1–9 are p.688 nn.1–9; entries 10–16 are p.689 footer notes. Page 690 carries no footnote apparatus (the Solutio tail and the SCHOLION fill it).
-
 <!-- page 688 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. **Quaracchi restarts footnote numbering on each printed page**, so the markers reset per page; they are rendered continuously here as 1, 2, …. Entries 1–9 are p.688 nn.1–9; entries 10–16 are p.689 footer notes. Page 690 carries no footnote apparatus (the Solutio tail and the SCHOLION fill it).
 
 ### Articulus III. *De duratione caritatis per comparationem ad praemium.*
 

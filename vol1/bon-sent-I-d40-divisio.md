@@ -6,9 +6,9 @@ distinctio: 40
 type: divisio
 title_la: "Commentarius in Distinctionem XL. Divisio textus."
 title_en: "Commentary on Distinction XL. Division of the text."
-printed_pages: [701, 702]
-pdf_pages: [291, 292]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 701–702"
+printed_pages: [701]
+pdf_pages: [291]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 701"
 has_scholion: false
 has_apparatus: false
 line_start: 28213
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 701 -->
 
 ## Commentarius in Distinctionem XL.
@@ -53,11 +54,7 @@ Secundo de electione.
 
 Tertio de reprobatione.
 
-Primus articulus duos habet:
-
-<!-- page 702 -->
-
-Primo enim quaeritur de praedestinatione quantum ad entitatem.
+Primus articulus duos habet: Primo enim quaeritur de praedestinatione quantum ad entitatem.
 
 Secundo, quantum ad necessitatem.
 
@@ -70,6 +67,7 @@ Secundo, quid sit praedestinatio secundum rem.
 ---
 
 ## English
+
 <!-- page 701 -->
 
 ## Commentary on Distinction XL.
@@ -98,11 +96,7 @@ Second concerning election.
 
 Third concerning reprobation.
 
-The first article has two [questions]:
-
-<!-- page 702 -->
-
-For first it is asked concerning predestination as to entity.
+The first article has two [questions]: For first it is asked concerning predestination as to entity.
 
 Second, as to necessity.
 

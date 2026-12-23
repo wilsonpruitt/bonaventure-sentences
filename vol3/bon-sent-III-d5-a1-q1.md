@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 121 -->
 
 ### ARTICULUS I. *De ipsa assumtione ex parte assumentis.*
@@ -57,9 +58,11 @@ Circa primum sic proceditur et quaeritur, utrum assumere sit actus conveniens di
 
 **Respondeo:** Ad praedictorum intelligentiam est notandum, quod tam per verbum *uniendi* quam per verbum *assumendi* importatur unio divinae naturae ad humanam, differenter tamen quantum ad modum significandi (*Differunt dupliciter unire et assumere.*): quia verbum *uniendi* dicitur ab unione, quae magis importat *relationem* quam actionem; verbum autem *assumendi* dicitur ab assumtione, quae principalius importat *actionem.* Unde quamvis concedatur, quod divina natura *uniat* sibi humanam, et eidem etiam *uniatur*; nullo modo tamen conceditur, quod divina natura *assumatur* (*Notandum.*). — Alia etiam est differentia: quia *unire*, quantum est de se, non dicit terminum relationis vel actionis *determinate*; potest enim aliquis aliquid unire *sibi* et *alii.* *Assumere* autem importat *terminum intrinsecum* tam actionis quam relationis; *assumere* enim hoc[^9] est *ad se sumere.*
 
-Cum igitur vocabulum *assumendi* importet simul *relationem* et *actionem*, terminus ille, interius intellectus, potest referri ad *utrumque*, vel ad *alterum* tantum, videlicet ad *relationem* (*Distinctio.*). Si ad *utrumque* referatur; cum *actio illa* terminetur ad unitatem aliquam, tunc *assumere* dictum de aliquo significat non solum *unionem*, sed etiam illam unionem *terminari ad unitatem assumentis.* Et quoniam illa unio non terminatur ad unitatem *naturae*, sed potius ad unitatem *personae*; ideo secundum istum intellectum *assumere* non convenit divinae naturae (*Conclusio 1.*). Divina enim natura non assumsit humanam in unitatem naturae; et ideo isto modo non conceditur, quod eam assumserit divina natura, hoc est *ad se* sive ad propriam unitatem sumserit. — Si autem terminus ille habeat respectum ad *relationem unionis*[^1b]; tunc conceditur, quod divina natura humanam assumserit, hoc est sibi unierit (*Conclusio 2.*). Univit enim sibi humanam naturam, quamvis non *in se ipsa*, sed *in una persona.* — Et isto modo procedunt rationes et auctoritates, quae ad hoc inducuntur; et ideo sunt concedendae.
+Cum igitur vocabulum *assumendi* importet simul *relationem* et *actionem*, terminus ille, interius intellectus, potest referri ad *utrumque*, vel ad *alterum* tantum, videlicet ad *relationem* (*Distinctio.*). Si ad *utrumque* referatur; cum *actio illa* terminetur ad unitatem
 
 <!-- page 123 -->
+
+aliquam, tunc *assumere* dictum de aliquo significat non solum *unionem*, sed etiam illam unionem *terminari ad unitatem assumentis.* Et quoniam illa unio non terminatur ad unitatem *naturae*, sed potius ad unitatem *personae*; ideo secundum istum intellectum *assumere* non convenit divinae naturae (*Conclusio 1.*). Divina enim natura non assumsit humanam in unitatem naturae; et ideo isto modo non conceditur, quod eam assumserit divina natura, hoc est *ad se* sive ad propriam unitatem sumserit. — Si autem terminus ille habeat respectum ad *relationem unionis*[^1b]; tunc conceditur, quod divina natura humanam assumserit, hoc est sibi unierit (*Conclusio 2.*). Univit enim sibi humanam naturam, quamvis non *in se ipsa*, sed *in una persona.* — Et isto modo procedunt rationes et auctoritates, quae ad hoc inducuntur; et ideo sunt concedendae.
 
 1. Ad illud vero quod obiicitur, quod solus Filius suscepit humanam naturam; dicendum, quod *solum*[^2b] non excludit ibi *naturam*, quae est in persona et praedicatur de persona, sed excludit *alias duas personas*, scilicet Patrem et Spiritum sanctum (*Solutio oppositorum.*). — Praeterea, auctoritas illa non dicit *simpliciter*, quod solus Filius susceperit, sed quod solus Filius suscepit *in unitatem propriam*[^3b] (*Aliter.*); et tunc non est instantia de natura, quia, ut dictum est, natura divina non suscepit humanam in unitatem naturae, sed in unitatem personae[^4b].
 

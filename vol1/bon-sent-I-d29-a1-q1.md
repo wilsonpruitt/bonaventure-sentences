@@ -46,7 +46,11 @@ Quod autem accipiatur notionaliter, ostenditur sic.
 
 2. Item, in creaturis idem est principium et initium, sicut patet per Philosophum[^5], ergo ubi non recipitur initium, nec principium; sed omnes personae in divinis sunt sine initio, ergo et sine principio: ergo principium non dicit respectum personae ad personam: ergo non accipitur personaliter sive notionaliter.
 
-3. Item, idem est causa et principium re, differens ratione, quia principium dicitur quantum ad fieri, causa quantum ad esse[^6]: ergo si maioris nobilitatis est esse quam fieri, proprius debet ibi accipi ratio causae quam principii; sed non recipitur, quod una persona sit causa, et alia sit effectus: ergo nec debet ibi recipi intentio principii.
+3. Item, idem est causa et principium re, differens ratione, quia principium dicitur quantum ad fieri, causa quantum ad esse[^6]: ergo si maioris nobilitatis est esse quam fieri, proprius debet ibi accipi ratio causae
+
+<!-- page 509 -->
+
+quam principii; sed non recipitur, quod una persona sit causa, et alia sit effectus: ergo nec debet ibi recipi intentio principii.
 
 4. Item, *Deus est alpha et omega, principium et finis*[^7], et utrumque est aequalis nobilitatis; sed intentio finis ita dicitur de Deo essentialiter, quod nullo modo personaliter — Deus enim est ita finis creaturae, quod non est finis personae — ergo similiter videtur, quod ita sit principium creaturae, quod nullo modo sit principium personae.
 
@@ -55,8 +59,6 @@ Quod autem accipiatur notionaliter, ostenditur sic.
 **Respondeo:** Dicendum, quod in divinis est vera origo sive emanatio, et non tantum vera, sed etiam completissima. Ad hoc autem, quod sit perfectissima[^8], necesse est, quod emanans habeat cum producente aequalitatem omnimodam ac unitatem in substantia, quia nihil potest aequari Deo nisi Deus. Si ergo emanatio et origo debet[^9] exprimi convenienter et catholice, debent recipi nomina dicentia originis veritatem, et non recipi nomina importantia imperfectionem vel diversitatem vel inaequalitatem.
 
 Quoniam ergo *principium* et *principiatum* dicunt originis veritatem, ideo utrumque recipitur in divinis, maxime autem intentio principii. Sed quoniam *posterius* dicit imperfectionem, et *initium* similiter, quia dicit imperfectam durationem, scilicet inceptionem; et intentio causae importat diversitatem, quia causa est, *cuius esse sequitur aliud*[^10]; et intentio finis inaequalitatem, quia finis melior est his quae sunt ad finem: ideo nec intentio prioris et posterioris, nec initii et initiati, nec causae et effectus, nec finis et eius quod est ad finem, recipitur in persona respectu personae. Sed intentio producentis et producti, quia possibile est, quod productus sit summe perfectus et[^11] aequetur producenti, ideo recipitur in divinis, similiter et intentio principii.
-
-<!-- page 509 -->
 
 **Ad opposita:**
 

@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum Spiritus sanctus detur ab aliquo viro sancto"
 title_en: "Whether the Holy Spirit is given by any holy man"
-printed_pages: [230, 231, 232, 233]
-pdf_pages: [332, 333, 334, 335]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 230–233"
+printed_pages: [250, 251, 252, 253]
+pdf_pages: [352, 353, 354, 355]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 250–253"
 line_start: 46571
 line_end: 47035
 word_count_latin: 2541
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 230 -->
+<!-- page 250 -->
 
 ### Articulus II.
 ### Quaestio II. *Utrum Spiritus sanctus detur ab aliquo viro sancto.*
@@ -43,9 +43,11 @@ Spiritum sanctum dari non est aliud quam gratiam gratum facientem dari; sed oste
 
 2. Item, hoc ipsum videtur *a simili*: quia gratia est lumen spirituale; sed ita videmus in lumine corporali, quod aliquid est luminis dativum, aliquid receptivum, aliquid dativum et receptivum: ergo si lumen spirituale est aeque potens, pari ratione videtur de ipso. Sed dativum, cum sit Deus, non potest esse receptivum, quia nihil recipit ab aliquo: ergo hoc est reperiri in creatura, quod recipiat lumen spirituale, quod est gratia, et det ipsum; et sic etc.[^3]
 
-3. Item, duo sunt, quae faciunt creaturam habere posse producendi sibi simile, scilicet corruptibilitas, ob quam indiget conservari in alio, et perfectio in natura, ob quam potest in actum perfectum, qui est producere sibi similem.[^4] «Perfectum enim dicitur unumquodque, cum potest generare tale, quale ipsum est».[^5] Si ergo gratia est forma, quae citissime corrumpitur, et forma magnae perfectionis: ergo debet habere virtutem producendi sibi similem; sed non in subiecto in quo est: ergo in alio.
+3. Item, duo sunt, quae faciunt creaturam habere posse producendi sibi simile, scilicet corruptibilitas, ob
 
-<!-- page 231 -->
+<!-- page 251 -->
+
+quam indiget conservari in alio, et perfectio in natura, ob quam potest in actum perfectum, qui est producere sibi similem.[^4] «Perfectum enim dicitur unumquodque, cum potest generare tale, quale ipsum est».[^5] Si ergo gratia est forma, quae citissime corrumpitur, et forma magnae perfectionis: ergo debet habere virtutem producendi sibi similem; sed non in subiecto in quo est: ergo in alio.
 
 4. Item, quod potest perfecte expellere contrarium potest perfecte aggenerare[^6] habitum contrarium, quia contrarium non expellitur perfecte nisi per contrarium; sed gratia potest perfecte expellere culpam: ergo gratia in homine potest ex se generare gratiam; sed non in habente, ergo in alio.
 
@@ -85,7 +87,7 @@ E converso ostenditur, quod donum Spiritus sancti dari ab homine sit *falsum*, s
 
 6. Item, iustum est in eo sperare, qui potest dare meritum salutis; sed si homo posset dare gratiam, posset dare meritum salutis: ergo iustum esset
 
-<!-- page 232 -->
+<!-- page 252 -->
 
 sperare in homine; sed homo est *vanitas*[^18]: ergo donatio talis daret fiduciam vanitatis.
 
@@ -125,7 +127,7 @@ Vel dic, quod illa non est tota causa, maxime in his quae non dicunt substantiam
 
 6. Et sic patet etiam sequens de humiliatione in poena. Non enim est simile de humiliatione illa, quia ibi anima perversa, *manens* in sua perversitate, ratione illius subiicitur inferiori per naturam, vel quia habet reliquias perversitatis; sed in gratiae donatione anima perversa a perversitate mutatur et ad Deum immediate ordinatur.
 
-<!-- page 233 -->
+<!-- page 253 -->
 
 7. Ad illud quod obiicitur, quod agens perfectum dat potentiam agendi simile; dicendum, quod verum est, si patiens congruenter[^27] posset suscipere; sed, sicut ostensum est, ex parte hominis non est possibile, ut talis potentia ab eo recipiatur, propter talis formae nobilitatem, quae non potest esse nisi a nobilissimo agente.
 

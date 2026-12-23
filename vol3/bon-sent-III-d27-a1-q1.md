@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 589 -->
 
 ### Articulus I. *De ipsa caritate quantum ad habitum.*
@@ -32,9 +33,9 @@ Circa primum de quatuor sic proceditur et quaeritur, utrum caritas sit habitus a
 
 1. Et primo auctoritate Apostoli primae ad Corinthios decimo tertio[^p589-4], ubi Apostolus dicit: *Caritas patiens est, benigna est* etc., et enumerat ibi quindecim opera virtutum; sed quidquid habet in se actus omnium virtutum, est commune et universale ad omnes virtutes; habitus autem caritatis est huiusmodi, secundum quod in praecedenti auctoritate habetur: ergo omnibus virtutibus est communis.
 
-2. Item, Hieronymus[^p589-5]: « Ut breviter complectar omnem definitionem virtutis, virtus est caritas, qua diligitur omne diligendum »: ergo cum definitio et definitum sint aequalis ambitus, et virtus sit generalis ad omnes virtutes; videtur similiter, quod et caritas.
-
 <!-- page 590 -->
+
+2. Item, Hieronymus[^p589-5]: « Ut breviter complectar omnem definitionem virtutis, virtus est caritas, qua diligitur omne diligendum »: ergo cum definitio et definitum sint aequalis ambitus, et virtus sit generalis ad omnes virtutes; videtur similiter, quod et caritas.
 
 3. Item, Augustinus *de Civitate Dei*[^p590-1] et Bernardus *de Diligendo Deo* dicunt, quod « virtus non est aliud quam ordo amoris vel amor ordinatus »; ergo cum amor ordinatus nihil aliud sit quam caritas, et omnis virtus nihil aliud sit quam amor ordinatus; omnis virtus est caritas: ergo caritas non est ab aliis virtutibus distincta.
 
@@ -85,11 +86,11 @@ Tertius vero modus dicendi communis et usitatus rationi et auctoritatibus satis 
 
 4. Ad illud quod obiicitur, quod praeceptum caritatis comprehendit omnia praecepta; dicendum, quod non comprehendit ea per omnimodam *identitatem*, sed per quandam *reductionem*; omnia enim praecepta reducuntur ad illam et in illa consummantur; et ideo ex hoc non potest concludi, quod habitus caritatis sit aliis communis nisi solum per *radicationem*, secundum quod dicit Gregorius[^p592-8], quod praecepta sunt multa per diversitatem operis et unum in radice dilectionis, « quia quidquid praecipitur, in sola caritate radicatur ». Hoc autem non est, quia solius caritatis sit exsequi praecepta iniuncta, sed quia aliae virtutes sine caritate non exsequuntur divina praecepta secundum acceptionem divinam.
 
-5. Ad illud quod obiicitur, quod obiectum caritatis commune est obiectis aliarum virtutum; respondendum est *per interemptionem*[^p592-9], quia obiectum caritatis non est quodcumque bonum, sed bonum summum et bonum sub ratione boni; et ita obiectum caritatis distinguitur *secundum substantiam* ab obiectis virtutum cardinalium, quae habent obiectum creatum; ab obiecto vero aliarum virtutum
+5. Ad illud quod obiicitur, quod obiectum caritatis commune est obiectis aliarum virtutum; respondendum est *per interemptionem*[^p592-9], quia obiectum caritatis non est quodcumque
 
 <!-- page 593 -->
 
-theologicarum *secundum substantiam* non distinguitur, sed *secundum rationem movendi*, quae quidem ratio movendi facit diversitatem in actu et habitu et potentia substantiae motae, sicut patet: quia, quamvis unum et idem sit verum et bonum, tamen cognitio et affectio, et potentia cognitiva et affectiva, et habitus scientiae et virtutis habent ad invicem differentiam.
+bonum, sed bonum summum et bonum sub ratione boni; et ita obiectum caritatis distinguitur *secundum substantiam* ab obiectis virtutum cardinalium, quae habent obiectum creatum; ab obiecto vero aliarum virtutum theologicarum *secundum substantiam* non distinguitur, sed *secundum rationem movendi*, quae quidem ratio movendi facit diversitatem in actu et habitu et potentia substantiae motae, sicut patet: quia, quamvis unum et idem sit verum et bonum, tamen cognitio et affectio, et potentia cognitiva et affectiva, et habitus scientiae et virtutis habent ad invicem differentiam.
 
 6. Ad illud quod obiicitur, quod caritas sufficit ad praemium et meritum; dicendum, quod caritas dicitur sufficere ad meritum et ad praemium propter connexionem aliarum virtutum et dotum. Qui enim habet caritatem habet alias virtutes, et qui habet dotem sibi correspondentem habet alias dotes, et ita sufficientiam in merito et praemio, non ratione caritatis tantum, sed[^p593-1] ratione aliarum virtutum annexarum. Et ideo ex hoc non potest concludi, quod aliae virtutes superfluant, vel quod caritas sola sit virtus ab aliis non distincta, pro eo quod non habet sufficientiam per se sola, sed prout est cum aliis coniuncta[^p593-2]. Et per hoc patet, quod non potest aliquis sufficienter mereri, nisi speret et credat; nunquam autem potest aliquis esse expeditus et habilitatus ad credendum et sperandum nisi mediante fide et spe; similiter circa dotes praemii intelligendum est.
 

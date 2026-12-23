@@ -8,9 +8,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum divina potentia possit in effectum actu infinitum"
 title_en: "Whether the divine power extends to an actually infinite effect"
-printed_pages: [771, 772, 773]
-pdf_pages: [361, 362, 363]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 771–773"
+printed_pages: [771, 772, 773, 774]
+pdf_pages: [361, 362, 363, 364]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 771–774"
 has_scholion: true
 has_apparatus: true
 line_start: 34912
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 771 -->
 
 ### Quaestio III. *Utrum divina potentia possit in effectum actu infinitum.*
@@ -97,6 +98,8 @@ Potest tamen dici, sicut tactum est, quod virtus Patris manifestatur in producti
 Concedendum ergo, quod impossibile est, esse aliquid actu infinitum nisi solum Deum et eius potentiam. Et hoc est quod dicit Hugo de sancto Victore[^25]: «Sicut aeternitatem Dei non aequat tempus, nec immensitatem locus; sic nec sapientiam sensus, nec bonitatem virtus, nec potentiam opus». Unde quando dicitur, quod Deus potest facere infinita, notatur infinitas circa potentiam[^26], non circa opus. Unde aliqui distinxerunt hanc: *continuum potest dividi in infinitum*, quia illa determinatio[^27] potest determinare hoc verbum *potest*, vel hoc verbum *dividi*. Tamen quocumque modo distinguatur, semper intelligendum est, infinitatem actualem esse proprium solius Dei.
 
 ### Scholion
+
+<!-- page 774 -->
 
 **I.** Apud omnes constat, non posse creari infinitum secundum essentiam. Quod autem infinitum in aliquo genere, sive secundum quantitatem vel continuam (magnitudinem) vel discretam (numerum), sive secundum intensionem, sive secundum durationem creari possit, Nominales ut probabile propugnare volebant, quibus quoad durationem etiam quidam ex schola S. Thomae et Scoti assentiebantur. Sed S. Bonaventura cum magis probatis Scholasticis multis rationibus contrariam sententiam invicte comprobat. — Responsio et solut. ad 2. 3. 4. plura attentione digna continet.
 
@@ -175,6 +178,8 @@ It can nevertheless be said, as has been touched on, that the virtue of the Fath
 It must be granted, therefore, that it is impossible that anything be actually infinite save only God and His power. And this is what Hugh of St. Victor says[^25]: «As time does not equal the eternity of God, nor place His immensity, so neither does sense equal His wisdom, nor virtue His goodness, nor work His power». Whence when it is said that God can make infinites, infinity is noted with respect to the power[^26], not with respect to the work. Whence some have distinguished thus: *the continuum can be divided to infinity*, since that determination[^27] can determine either the verb *can*, or the verb *be-divided*. Yet in whatever way it be distinguished, it must always be understood that actual infinity is proper to God alone.
 
 ### Scholion
+
+<!-- page 774 -->
 
 **I.** It stands agreed among all that what is infinite according to essence cannot be created. But whether what is infinite in some genus — whether according to quantity, either continuous (magnitude) or discrete (number), or according to intensity, or according to duration — can be created, the Nominalists wished to defend as probable; to whom, as regards duration, even certain from the school of St. Thomas and Scotus assented. But St. Bonaventure, with the more approved Scholastics, by many reasons invincibly proves the contrary sentence. — The response and solutions to objections 2, 3, 4 contain much worthy of attention.
 

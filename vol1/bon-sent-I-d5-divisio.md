@@ -38,9 +38,9 @@ In praecedenti distinctione movit Magister quaestionem de comparatione generatio
 
 In *prima parte* movet quaestionem ex comparatione generationis ad essentiam in ratione *termini*, videlicet utrum essentia generetur; in *secunda* in ratione *principii*, utrum essentia generet etc., ibi: *Ita etiam non est dicendum, quod divina essentia genuit Filium* etc.
 
-Item prima pars habet quatuor partes. In *prima* parte proponit problemata, videlicet utrum essentia generet vel generetur. In *secunda* adducit rationes tres probantes, quod essentia non generatur a Patre, ibi: *Ideo non est dicendum, quod Pater genuit* etc. In *tertia* adducit rationes in contrarium, ibi: *Huic autem videtur contrarium* etc. In *quarta et ultima* solvit et exponit, ibi: *Ad quod respondemus*.
-
 <!-- page 111 -->
+
+Item prima pars habet quatuor partes. In *prima* parte proponit problemata, videlicet utrum essentia generet vel generetur. In *secunda* adducit rationes tres probantes, quod essentia non generatur a Patre, ibi: *Ideo non est dicendum, quod Pater genuit* etc. In *tertia* adducit rationes in contrarium, ibi: *Huic autem videtur contrarium* etc. In *quarta et ultima* solvit et exponit, ibi: *Ad quod respondemus*.
 
 *Ita etiam non est dicendum*[^1]. Haec est secunda pars istius distinctionis, in qua Magister determinat secundam partem quaestionis, quae est de comparatione generationis ad essentiam in ratione *principii*, et habet haec pars tres partes. In *prima* determinat istam quaestionem dicens, quod essentia non generat[^2]; et hoc confirmat per rationem ducentem ad impossibile. In *secunda* vero adducit auctoritates, quae sunt directe contrariae praedictae solutioni, ibi: *Praedictis videtur esse contrarium*. In *tertia* vero adducit auctoritates, ex quibus potest elici contrarietas, ibi: *Dicitur quoque, et frequenter* etc.
 

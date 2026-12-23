@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 409 -->
 
 ### Articulus II. *De persona redemptoris et mediatoris.*
@@ -62,9 +63,11 @@ Secundo quaeritur, secundum quam naturam Christus sit mediator. Et quod secundum
 
 Si enim quaeratur, qualiter sit *medius*; responderi potest, quod medium inter duas naturas potest aliquid dici tripliciter: aut ita, quod in eo concurrant duae naturae, sicut in *natura*[^p410-9] *tertia*; aut ita, quod in eo concurrant duae naturae, sicut in *persona*; aut ita, quod in eo concurrant *proprietates* duabus naturis conformes. — *Primo* modo accipiendo *medium*, nihil potest esse medium inter humanam naturam et divinam, nec Christus nec aliud, quia non potest ex humana natura et divina constitui aliquod tertium. *Secundo* modo accipiendo *medium*, sic Christus est medium inter humanam naturam et divinam, in quantum est una persona in duabus naturis, non ratione humanae naturae tantum, nec ratione divinae, sed ratione utriusque[^p410-10]. *Tertio* modo accipiendo *medium*, Christus est medium inter Deum et homines secundum *humanitatem*, in quantum habet *mortalitatem* simul et *beatitudinem*: mortalitatem, inquam, in qua communicat cum hominibus; beatitudinem, inquam, in qua communicat cum Deo[^p410-11].
 
+Si vero quaeratur, qualiter et secundum quam naturam Christus sit *mediator*; cum *mediator* dicat officium reconciliationis, et *mediator* debeat differre ab illis quos reconciliat, et Christus secundum divinam naturam sit ille cui fit reconciliatio, dicendum, quod non potest esse mediator secundum divinam naturam, sed secundum humanam, in qua potest reconciliare secundum diversas *proprietates*, in quibus communicat cum Deo et cum homine[^p411-1]. Habebat enim *iustitiam* et innocentiam, in qua communicat cum Deo, et *mortalitatem*, in qua communicat cum homine; et dum mors coniungitur iustitiae, in eodem confoederatur homo peccator et
+
 <!-- page 411 -->
 
-Si vero quaeratur, qualiter et secundum quam naturam Christus sit *mediator*; cum *mediator* dicat officium reconciliationis, et *mediator* debeat differre ab illis quos reconciliat, et Christus secundum divinam naturam sit ille cui fit reconciliatio, dicendum, quod non potest esse mediator secundum divinam naturam, sed secundum humanam, in qua potest reconciliare secundum diversas *proprietates*, in quibus communicat cum Deo et cum homine[^p411-1]. Habebat enim *iustitiam* et innocentiam, in qua communicat cum Deo, et *mortalitatem*, in qua communicat cum homine; et dum mors coniungitur iustitiae, in eodem confoederatur homo peccator et mortalis Deo iusto et immortali. *Reconciliati* enim *sumus Deo per mortem* hominis innocentis[^p411-2]. — Concedendae sunt igitur rationes ostendentes, quod Christus est mediator secundum humanam naturam.
+mortalis Deo iusto et immortali. *Reconciliati* enim *sumus Deo per mortem* hominis innocentis[^p411-2]. — Concedendae sunt igitur rationes ostendentes, quod Christus est mediator secundum humanam naturam.
 
 **Ad oppositorum:**
 

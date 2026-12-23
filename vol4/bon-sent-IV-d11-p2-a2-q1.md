@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 260 -->
 
 ### Articulus II. *De modo, quo Christus confecit.*
@@ -36,9 +37,11 @@ Quaeritur ergo primum, utrum confecerit in azymo, an in fermentato. Et quod in a
 
 1. Matthaei vigesimo sexto[^1]: *Prima autem die azymorum* etc.
 
-2. Item, Marci decimo quarto[^2]: *Et primo die azymorum*; et Lucae vigesimo secundo: *Venit autem dies azymorum, in quo necesse erat occidi pascha*; sed isto die non reperiebatur fermentatum in omnibus finibus Israel: cum ergo existens in domo Iudaeorum comederit pascha, non potuit conficere nisi in azymo.
+2. Item, Marci decimo quarto[^2]: *Et primo die azymorum*; et Lucae vigesimo secundo: *Venit autem dies azymorum, in quo necesse erat occidi pascha*; sed isto die non reperiebatur fermentatum in
 
 <!-- page 261 -->
+
+omnibus finibus Israel: cum ergo existens in domo Iudaeorum comederit pascha, non potuit conficere nisi in azymo.
 
 3. Item, *ratione* videtur: quia Dominus non venit solvere Legem, sed adimplere[^3] mandata Legis; sed praeceptum erat, Exodi duodecimo et Deuteronomii decimo sexto, quod comederent pascha cum azymis: ergo comedit azyma. Sed de illo pane confecit, quem in Coena comederat: ergo etc.
 
@@ -84,6 +87,8 @@ Ad illud quod quaeritur de controversia Graecorum et Latinorum[^16], dicendum, q
 
 ## English
 
+<!-- page 260 -->
+
 ### Article II. *On the manner in which Christ confected [the Eucharist].*
 
 Consequently, as regards the second article, it is asked about the manner in which Christ confected. And concerning this, two things are asked: First, it is asked about the manner of confecting as regards the exterior sign; Second, as regards the interior content.
@@ -94,7 +99,11 @@ It is asked, then, first, whether he confected in unleavened or in leavened brea
 
 1. Matthew twenty-six[^1]: *Now on the first day of unleavened bread* etc.
 
-2. Likewise, Mark fourteen[^2]: *And on the first day of unleavened bread*; and Luke twenty-two: *Now the day of unleavened bread came, on which it was necessary that the passover be killed*; but on that day no leaven was to be found in all the borders of Israel: since therefore, being in the house of the Jews, he ate the passover, he could not confect except in unleavened bread.
+2. Likewise, Mark fourteen[^2]: *And on the first day of unleavened bread*; and Luke twenty-two: *Now the day of unleavened bread came, on which it was necessary that the passover be killed*; but on that day no leaven was to be found in all the borders of Israel:
+
+<!-- page 261 -->
+
+since therefore, being in the house of the Jews, he ate the passover, he could not confect except in unleavened bread.
 
 3. Likewise, *by reason* it seems so: because the Lord came not to abolish the Law, but to fulfill[^3] the commandments of the Law; but it was commanded, Exodus twelve and Deuteronomy sixteen, that they should eat the passover with unleavened bread: therefore he ate unleavened bread. But he confected of that bread which he had eaten at the Supper: therefore, etc.
 

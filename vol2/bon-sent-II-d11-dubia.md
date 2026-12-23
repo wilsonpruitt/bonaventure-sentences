@@ -21,6 +21,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 289 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -33,9 +34,11 @@ In parte ista sunt dubitationes circa litteram, et primo quaeritur de hoc quod d
 
 ### Dub. II.
 
-Item quaeritur de hoc quod dicit: *Constat, omnes Angelos in cognitionem divinorum mysteriorum secundum processum temporis profecisse.* Hoc enim videtur esse contra Gregorium, qui dicit in Dialogo[^4]: « Quid est quod non videant, qui videntem omnia vident »? Si ergo viderunt quasi a principio temporis exemplar divinum, videtur, quod in nullius cognitione defecerunt. *Si tu dicas,* quod intelligit de omnibus, quae sunt de necessitate salutis, sicut dicit Magister in littera[^5]; *obiicitur* contra hoc, quia unum solum est illud quod est de essentia salutis: ergo non deberet dicere ratione illius, quod *omnia* sciant, quasi beatitudo esset in multis. *Praeterea,* si illud exemplar divinum est ratio omnium, et qui cognoscit rationem rei cognoscit ipsam rem; videtur, quod Angelus omnes res creatas cognoscat, dum illud unum cognoscit. — Et si profecerunt secundum processum temporis, ergo videtur, quod eorum cognitio subiaceat transmutationi temporali; et ita non videntur esse beati.
+Item quaeritur de hoc quod dicit: *Constat, omnes Angelos in cognitionem divinorum mysteriorum secundum processum temporis profecisse.* Hoc enim videtur esse contra Gregorium, qui dicit in Dialogo[^4]: « Quid est quod non videant, qui videntem omnia vident »? Si ergo viderunt quasi a principio temporis exemplar divinum, videtur, quod in nullius cognitione defecerunt. *Si tu dicas,* quod intelligit de omnibus, quae sunt de necessitate salutis, sicut dicit Magister in littera[^5]; *obiicitur* contra hoc, quia unum solum est illud quod est de essentia salutis: ergo non deberet dicere ratione illius, quod *omnia* sciant, quasi beatitudo esset in multis. *Praeterea,* si illud exemplar divinum est ratio omnium, et qui cognoscit rationem rei cognoscit ipsam rem; videtur, quod Angelus omnes res creatas cognoscat, dum illud unum cognoscit. — Et si profecerunt secundum
 
 <!-- page 290 -->
+
+processum temporis, ergo videtur, quod eorum cognitio subiaceat transmutationi temporali; et ita non videntur esse beati.
 
 **Respondeo:** Dicendum, quod cognitio in Angelis quaedam est *a natura,* quaedam est a *gratia.* *Distinctio.* Cognitio vero, quae est *a natura,* duplex est. *Subdistinctio 1.* Quaedam enim dicitur esse *a natura,* quia *naturaliter inserta,* ut cognitio eorum quae sunt de prima mundi constitutione; et quantum ad hanc Angeli non proficiunt nec deficiunt, quia quantum ad hanc habuerunt plene species omnium. Alio modo cognitio *a natura* dicitur cognitio, quae est *per naturalem potentiam,* sive sit innata sive acquisita; et quantum ad hanc profecerunt Angeli secundum processum temporis per multiplicem experientiam et conversionem super his quae de novo fiunt. — *Subdistinctio 2.* Similiter cognitio a *gratia* duplex est: quaedam a gratia *fixa,* quaedam a gratia *influente*[^6]. Sicut enim in membris corporalibus ponuntur quaedam *virtutes influentes,* quaedam *fixae,* sive vita quaedam influens, quaedam fixa; sic intelligendum est et in spiritualibus membris sive spiritibus angelicis. *Gratia fixa* dicitur esse gratia confirmationis. Cognitio procedens ab hac gratia est visio aeternae lucis, in qua nec proficiunt Angeli nec decrescunt. Cognitio vero, quae est a *gratia influente,* est cognitio revelationis, quae ideo vocatur *influens,* quia non semper revelat Deus mysteria, sed pro loco et tempore; et secundum hanc intelligit Magister Angelos profecisse, non quia apertius viderint Verbum, sed quia revelatio aliqua facta est eis a Verbo.
 

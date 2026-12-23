@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 298 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -52,11 +53,13 @@ Item quaeritur de hoc quod dicit, quod *semel immolatus est Christus.* Si enim s
 
 ### Dub. IV
 
-Item quaeritur de hoc quod dicit Augustinus, quod *quotidie peccamus peccatis, sine quibus haec mortalis infirmitas duci non potest.* Videtur enim male dicere: quia «nullus peccat in eo quod vitare non potest[^13]»: ergo talia non videntur esse peccata.
-
-**Respondeo:** Dicendum, quod ad hoc potest dupliciter responderi: uno modo, quod quamvis non possint vitari *generaliter* et universaliter, possunt tamen vitari *particulariter* hoc et illud; et ponitur exemplum in navi, in quam ingreditur aqua[^14]. — Sed quomodo possunt vitari motus, qui veniunt ex surreptione, etiam in *particulari*, difficile est dicere.
+Item quaeritur de hoc quod dicit Augustinus, quod *quotidie peccamus peccatis, sine quibus haec mortalis infirmitas duci non potest.* Videtur enim male dicere: quia «nullus peccat in eo quod vitare non
 
 <!-- page 300 -->
+
+potest[^13]»: ergo talia non videntur esse peccata.
+
+**Respondeo:** Dicendum, quod ad hoc potest dupliciter responderi: uno modo, quod quamvis non possint vitari *generaliter* et universaliter, possunt tamen vitari *particulariter* hoc et illud; et ponitur exemplum in navi, in quam ingreditur aqua[^14]. — Sed quomodo possunt vitari motus, qui veniunt ex surreptione, etiam in *particulari*, difficile est dicere.
 
 — Et ideo alius modus est dicendi, quod est distinguendum in *necessitate* et in *peccato.* Est enim necessitas ex *naturae institutione*, et est necessitas ex *corruptione.* Prima est *data*; secunda est, quam incurrit homo *ex culpa.* Prima necessitas omnino excludit culpam; secunda vero excludit culpam *actualem mortalem*, non tamen *venialem.* Unde, sicut vult Augustinus de Perfectione iustitiae hominis[^15], «quia homo noluit vitare peccatum, cum potuit; inflictum est ei *non posse*, cum velit».
 

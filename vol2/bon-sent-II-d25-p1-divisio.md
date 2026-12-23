@@ -7,9 +7,9 @@ pars: 1
 type: divisio
 title_la: "Commentarius in Distinctionem XXV, Pars I — Divisio textus et tractatio quaestionum"
 title_en: "Commentary on Distinction XXV, Part I — Division of the text and treatment of the questions"
-printed_pages: [591, 592]
-pdf_pages: [613, 614]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 591–592"
+printed_pages: [591]
+pdf_pages: [613]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), p. 591"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (printed pp. 591–592, raw lines 41383–41447), fresh literal English translation, apparatus from raw OCR footers (1 entry: NOTAE AD COMMENTARIUM), no scholion (2026-05-29)"
@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 591 -->
 
 ## COMMENTARIUS IN DISTINCTIONEM XXV.
@@ -39,8 +40,6 @@ Supra egit Magister de libero arbitrio in comparatione ad alias potentias; hic v
 ### TRACTATIO QUAESTIONUM.
 
 Ad intelligentiam huius partis incidit hic quaestio, quid sit liberum arbitrium secundum rem. Et quoniam eius quidditas et natura cognoscitur in assignando convenientiam et differentiam ipsius ad voluntatem et rationem, ideo de ipso quaerendum est in comparatione ad rationem et voluntatem. Ad huius autem comparationis dilucidationem circa sex contingit dubitare et quaerere.
-
-<!-- page 592 -->
 
 Primo enim quaeritur, utrum liberum arbitrium sit in solis habentibus rationem et voluntatem.
 

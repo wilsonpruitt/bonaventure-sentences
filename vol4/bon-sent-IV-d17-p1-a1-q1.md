@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 418 -->
 
 ### Articulus I. *De his quae necessaria sunt ad iustificationem impii absolute.*
@@ -33,7 +34,11 @@ Circa primum, quod necessaria sit gratiae infusio, videtur.
 
 1. Ad Romanos tertio[^1]: *Iustificati per gratiam ipsius* etc.
 
-2. Item, ratione videtur: quia peccatum est privatio; sed non removetur privatio nisi per collationem habitus: ergo confertur in deletione peccati aliquis habitus. Sed peccatum Deo displicebat et displicere faciebat: ergo ab oppositis, habitus ille Deo placet et placere facit; sed hunc dicimus gratiam gratum facientem[^2]: ergo etc.
+2. Item, ratione videtur: quia peccatum est privatio; sed non removetur privatio nisi per collationem habitus: ergo confertur in deletione peccati aliquis habitus. Sed peccatum Deo displicebat et
+
+<!-- page 419 -->
+
+displicere faciebat: ergo ab oppositis, habitus ille Deo placet et placere facit; sed hunc dicimus gratiam gratum facientem[^2]: ergo etc.
 
 3. Item, per peccatum separatur homo a Deo, ergo ab oppositis, in iustificatione unitur Deo; sed unio in Deo non est sine dispositione uniente, quia tunc[^3] peccator inimicus Deo haberet ante gratiam Deum: ergo etc.
 
@@ -51,11 +56,7 @@ Circa primum, quod necessaria sit gratiae infusio, videtur.
 
 > **Conclusio.** Deus decrevit culpam delere per gratiam, quae non tantum restituat innocentiam, sed etiam naturam debilitatam habilitet ad bonum.
 
-**Respondeo:** Dicendum: quia in omni opere Domini est misericordia et veritas[^9], hoc maxime in nobili opere oportet esse, scilicet in opere iustificationis. Quoniam igitur homo peccavit et nihil ante gratiae infusionem apud Deum meruit, Deus iusto
-
-<!-- page 419 -->
-
-iudicio non omnino effectum culpae tollit, immo poenam relinquit; et ideo in priorem statum hominem non statim restituit. Et quoniam misericors est, ideo etiam amplius bonum reddit, quia magis indiget; ideo non tantum restituit *innocentiam*, sed etiam dat *gratiam*. Ideo, quamvis delere posset Deus sine medio culpam, decrevit tamen delere per gratiam, quae non tantum faceret *innocentem*, immo etiam naturam debilitatam *habilitaret ad bonum*. Unde concedendae sunt rationes ad hoc.
+**Respondeo:** Dicendum: quia in omni opere Domini est misericordia et veritas[^9], hoc maxime in nobili opere oportet esse, scilicet in opere iustificationis. Quoniam igitur homo peccavit et nihil ante gratiae infusionem apud Deum meruit, Deus iusto iudicio non omnino effectum culpae tollit, immo poenam relinquit; et ideo in priorem statum hominem non statim restituit. Et quoniam misericors est, ideo etiam amplius bonum reddit, quia magis indiget; ideo non tantum restituit *innocentiam*, sed etiam dat *gratiam*. Ideo, quamvis delere posset Deus sine medio culpam, decrevit tamen delere per gratiam, quae non tantum faceret *innocentem*, immo etiam naturam debilitatam *habilitaret ad bonum*. Unde concedendae sunt rationes ad hoc.
 
 1. Ad illud quod obiicitur in contrarium, quod Deus solus delet; dicendum, quod verum est *effective*, sed *formaliter* delet ipsa gratia; Deus autem nullius est forma perfectiva[^10].
 
@@ -93,7 +94,11 @@ Concerning the first, that an infusion of grace is necessary, it seems [so].
 
 1. To the Romans, the third chapter[^1]: *Justified through his grace* etc.
 
-2. Likewise, it seems so by reason: because sin is a privation; but a privation is not removed except through the conferring of a habit: therefore in the deletion of sin some habit is conferred. But sin was displeasing to God and made [one] displeasing: therefore from opposites, that habit is pleasing to God and makes [one] pleasing; but this we call grace making [one] pleasing[^2]: therefore etc.
+2. Likewise, it seems so by reason: because sin is a privation; but a privation is not removed except through the conferring of a habit: therefore in the deletion of sin some habit is conferred. But sin was displeasing to God and made [one] displeasing:
+
+<!-- page 419 -->
+
+therefore from opposites, that habit is pleasing to God and makes [one] pleasing; but this we call grace making [one] pleasing[^2]: therefore etc.
 
 3. Likewise, through sin man is separated from God, therefore from opposites, in justification he is united to God; but union in God is not without a disposition uniting [him], because then[^3] the sinner, an enemy to God, would have God before grace: therefore etc.
 
@@ -111,11 +116,7 @@ Concerning the first, that an infusion of grace is necessary, it seems [so].
 
 > **Conclusion.** God decreed to delete guilt through grace, which not only restores innocence, but also fits the weakened nature for good.
 
-**I respond:** It must be said: since in every work of the Lord there is mercy and truth[^9], this most of all ought to be in a noble work, namely in the work of justification. Since therefore man sinned and merited nothing before the infusion of grace in God's sight, God by a just
-
-<!-- page 419 -->
-
-judgment does not wholly take away the effect of guilt, but rather leaves the penalty; and therefore he does not at once restore man to his former state. And since he is merciful, therefore he also renders a greater good, because [man] is in greater need; therefore he not only restores *innocence*, but also gives *grace*. Therefore, although God could delete guilt without a medium, he nevertheless decreed to delete [it] through grace, which would not only make [one] *innocent*, but also would *fit* the weakened nature *for good*. Hence the reasons for this are to be granted.
+**I respond:** It must be said: since in every work of the Lord there is mercy and truth[^9], this most of all ought to be in a noble work, namely in the work of justification. Since therefore man sinned and merited nothing before the infusion of grace in God's sight, God by a just judgment does not wholly take away the effect of guilt, but rather leaves the penalty; and therefore he does not at once restore man to his former state. And since he is merciful, therefore he also renders a greater good, because [man] is in greater need; therefore he not only restores *innocence*, but also gives *grace*. Therefore, although God could delete guilt without a medium, he nevertheless decreed to delete [it] through grace, which would not only make [one] *innocent*, but also would *fit* the weakened nature *for good*. Hence the reasons for this are to be granted.
 
 1. To that which is objected to the contrary, that God alone deletes; it must be said that it is true *effectively*, but grace itself deletes *formally*; God, however, is the perfective form of nothing[^10].
 

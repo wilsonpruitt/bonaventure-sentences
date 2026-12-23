@@ -62,11 +62,11 @@ et multo fortius nihil tollit *humanitati*, cum humanitas dicatur per illam unio
 
 **Ad obiecta pro parte affirmativa:**
 
-*Ad 1.* Ad illud quod obiicitur de hac: Christus, secundum quod iste homo, est persona (*Solutio oppositorum*): dicendum, quod haec est distinguenda, ergo etc.; quia *iste* (*Notanda distinctio*)
+*Ad 1.* Ad illud quod obiicitur de hac: Christus, secundum quod iste homo, est persona (*Solutio oppositorum*): dicendum, quod haec est distinguenda, ergo etc.; quia *iste* (*Notanda distinctio*) potest demonstrare naturam humanam *in atomo*[^p228-10], scilicet compositum ex illa anima et illo corpore; et hoc modo falsum est, Christum, secundum quod est iste homo, esse personam. Nec valet quod obiicit, quod pronomen demonstrat certam personam; persona enim ibi tantum valet quantum *suppositum*, unde convenienter dicitur: ista albedo. Si autem hoc quod est *iste* demonstrat personam, tunc est vera, et est sensus: Christus, secundum quod est iste, qui est homo, est persona. Sed tunc non sequitur: ergo secundum quod homo, immo est sophisma *secundum accidens*[^p228-11]. — (*Aliter.*) Generaliter autem posset
 
 <!-- page 229 -->
 
-potest demonstrare naturam humanam *in atomo*[^p228-10], scilicet compositum ex illa anima et illo corpore; et hoc modo falsum est, Christum, secundum quod est iste homo, esse personam. Nec valet quod obiicit, quod pronomen demonstrat certam personam; persona enim ibi tantum valet quantum *suppositum*, unde convenienter dicitur: ista albedo. Si autem hoc quod est *iste* demonstrat personam, tunc est vera, et est sensus: Christus, secundum quod est iste, qui est homo, est persona. Sed tunc non sequitur: ergo secundum quod homo, immo est sophisma *secundum accidens*[^p228-11]. — (*Aliter.*) Generaliter autem posset resisti illi modo arguendi. Non enim sequitur: Petrus est individuum, secundum quod hic homo: ergo est individuum, secundum quod homo.
+resisti illi modo arguendi. Non enim sequitur: Petrus est individuum, secundum quod hic homo: ergo est individuum, secundum quod homo.
 
 *Ad 2.* Ad illud quod obiicitur, quod Christus, secundum quod homo, est res completa omni completione; dicendum, quod verum est de completione *absoluta* (*Notandum*), de completione autem *respectiva*, quae est dignitas superexcellentiae, veritatem non habet; nam humana natura in Christo non est nobilissimum eius, sicut in aliis hominibus. Nec ex hoc sequitur, quod minor sit dignitas in Christo, secundum quod homo, quam in aliis hominibus, propter hoc, quia illa dignitas recompensatur per dignitatem improportionabiliter nobiliorem. Multo enim nobilius est esse personam personalitate aeterna quam personalitate creata[^p229-1].
 

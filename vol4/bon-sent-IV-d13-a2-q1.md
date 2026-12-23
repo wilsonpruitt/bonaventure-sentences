@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum corpus Christi traiciatur in ventrem muris"
 title_en: "Whether the body of Christ passes into the belly of a mouse"
-printed_pages: [308, 309]
-pdf_pages: [328, 329]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 308–309"
+printed_pages: [307, 308, 309]
+pdf_pages: [327, 328, 329]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 307–309"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from Vol IV PDF column bands (printed pp. 308–309; colcrop.py vol4 split_x=1880) per the Vol II/IV PDF-priority override, with raw IA djvu OCR (raw lines 35325–35554) as base for clean running prose and footnote-marker spacing, fresh literal English translation, full apparatus (13 entries: p.308 nn.1–9 + p.309 nn.1–4), article-level scholion (I–II) from PDF bands (2026-06-21)"
@@ -23,7 +23,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 308 -->
+
+<!-- page 307 -->
 
 ### Articulus II. *De sumente eucharistiam.*
 
@@ -34,6 +35,8 @@ Consequenter quantum ad secundum articulum quaeritur de sumente. Et circa hoc du
 Et quod mus traiiciat in ventrem, videtur:
 
 1. Quia qui sumit aliquid sumit et illud quod inseparabiliter est unitum; sed mus sumit species, et in illis speciebus est corpus Christi inseparabiliter: ergo etc.
+
+<!-- page 308 -->
 
 2. Item, Deus magis refugit peccatum quam creaturam quamlibet; sed corpus Christi traiicitur in ventrem peccatoris[^1], si peccator sumit: ergo et muris.
 
@@ -88,6 +91,8 @@ Consequently, as regards the second article, inquiry is made concerning the one 
 And that a mouse passes [it] into its belly, it seems:
 
 1. Because he who receives anything receives also that which is inseparably united [to it]; but a mouse receives the species, and in those species the body of Christ is inseparably [present]: therefore, etc.
+
+<!-- page 308 -->
 
 2. Likewise, God shrinks from sin more than from any creature whatever; but the body of Christ passes into the belly of a sinner[^1], if the sinner receives [it]: therefore also into [the belly] of a mouse.
 

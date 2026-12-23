@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 74 -->
 
 ### Quaestio II. *Utrum in prima sanctificatione in Virgine fuerit exstincta fomitis concupiscentia.*
@@ -43,11 +44,13 @@ Secundo quaeritur, utrum in prima sanctificatione in Virgine fuerit fomitis conc
 
 2. Item, Magister in littera[^5]: « Mariam quoque totam Spiritus sanctus praeveniens purgavit et a fomite peccati liberavit, vel fomitem ipsum penitus exstinguendo, vel extenuando »; hoc dicit de sanctificatione secunda: ergo ante ipsam non fuit fomes exstinctus.
 
-3. Item, Bernardus in quadam homilia[^6]: « In proposito Virginis erat omnium hominum frequentiam fugere, ne perturbaretur oranti silentium, aut virginalis castitas tentaretur »: ergo videtur, quod occasione accepta ab extrinseco, excitari poterat in ea concupiscentia prava: ergo non fuit omnino exstinctus.
-
-4. Item, si omnino fuisset in ea exstinctus fomes concupiscentiae, igitur secunda sanctificatio non fuisset opportuna: si igitur opportuna fuit, videtur, quod aliquid remanserit in ea fomitis concupiscentiae.
+3. Item, Bernardus in quadam homilia[^6]: « In proposito Virginis erat omnium hominum frequentiam
 
 <!-- page 75 -->
+
+fugere, ne perturbaretur oranti silentium, aut virginalis castitas tentaretur »: ergo videtur, quod occasione accepta ab extrinseco, excitari poterat in ea concupiscentia prava: ergo non fuit omnino exstinctus.
+
+4. Item, si omnino fuisset in ea exstinctus fomes concupiscentiae, igitur secunda sanctificatio non fuisset opportuna: si igitur opportuna fuit, videtur, quod aliquid remanserit in ea fomitis concupiscentiae.
 
 ### Conclusio
 

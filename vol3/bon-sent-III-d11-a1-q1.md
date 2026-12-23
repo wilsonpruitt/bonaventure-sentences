@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 243 -->
 
 ### ARTICULUS I. *De Christi praedestinatione.*
@@ -48,7 +49,11 @@ Circa primum sic proceditur et quaeritur[^1], utrum praedestinatio Christi sit n
 
 3. *Item*, praedestinatio est in nobis non tantum ratione naturae, verum etiam ratione personae; sed in Christo est praedestinatio ratione naturae assumtae, non ratione personae, cum illa sit aeterna[^9]: ergo etc.
 
-4. *Item*, ille homo Christus praedestinatus fuit esse Deus sive Dei filius, secundum quod dicitur ad Romanos primo[^10]: *Qui praedestinatus est filius* <!-- page 244 -->*Dei in virtute* etc. — unde et *datus est ei spiritus non ad mensuram* — nos autem praedestinati sumus ad gratiam creatam et finitam: ergo si creatum et finitum non univocatur in aliquo cum increato et infinito, necessario sequitur, quod praedestinatio secundum aliam et aliam rationem dicatur de nobis et de Christo.
+4. *Item*, ille homo Christus praedestinatus fuit esse Deus sive Dei filius, secundum quod dicitur ad Romanos primo[^10]: *Qui praedestinatus est filius*
+
+<!-- page 244 -->
+
+*Dei in virtute* etc. — unde et *datus est ei spiritus non ad mensuram* — nos autem praedestinati sumus ad gratiam creatam et finitam: ergo si creatum et finitum non univocatur in aliquo cum increato et infinito, necessario sequitur, quod praedestinatio secundum aliam et aliam rationem dicatur de nobis et de Christo.
 
 ### CONCLUSIO.
 
@@ -62,9 +67,15 @@ Quantum vero ad duo intermedia partim est convenientia, partim differentia. In n
 
 ### SCHOLION
 
-**I.** Iam supra d. 7. a. 2. q. 1–3. plura dicta sunt de praedestinatione respectu Christi; ad quem locum lectorem remittimus. — Haec 1. quaestio dilucide et aptis distinctionibus totam rem explanat. Iisdem distinctionibus utitur S. Thom. in Comment. (III. Sent. d. 10. q. 3. quaestiunc. 2.) et easdem conclusiones habet. Generalim autem dicit, praedestinationem Christi ac nostram non esse eiusdem rationis, sed convenire tantum secundum *analogiam*. Pro quo addit hanc rationem, quod ratio *specifica* cuiuslibet motus accipitur penes terminum *ad quem*, qui in Christo est unio in persona, quae non nisi secundum analogiam quandam convenit cum unione per operationem (gratiam et gloriam), quae est terminus *ad quem* in ceteris praedestinatis. <!-- page 245 -->— De hac 1. quaestione: Alex. Hal., S. p. III. q. 3. m. 6. — B. Albert., III. Sent. d. 10. a. 19. — Petr. a Tar., III. Sent. d. 10. q. 3. a. 2. — Richard. a Med., III. Sent. d. 10. a. 4. q. 1. — Aegid. R., III. Sent. d. 10. q. 3. dub. lat. 1. — Dionys. Carth., III. Sent. d. 7. q. 3, breviter tangit quaestiones huius art.
+**I.** Iam supra d. 7. a. 2. q. 1–3. plura dicta sunt de praedestinatione respectu Christi; ad quem locum lectorem remittimus. — Haec 1. quaestio dilucide et aptis distinctionibus totam rem explanat. Iisdem distinctionibus utitur S. Thom. in Comment. (III. Sent. d. 10. q. 3. quaestiunc. 2.) et easdem conclusiones habet. Generalim autem dicit, praedestinationem Christi ac nostram non esse eiusdem rationis, sed convenire tantum secundum *analogiam*. Pro quo addit hanc rationem, quod ratio *specifica* cuiuslibet motus accipitur penes terminum *ad quem*, qui in Christo est unio in persona, quae non nisi secundum analogiam quandam convenit cum unione per operationem (gratiam et gloriam), quae est terminus *ad quem* in ceteris praedestinatis.
 
-**II.** Sequentem (2.) quaestionem S. Thom. (S. III. q. 24. a. 3.) eadem conclusione solvit, sed eam verbis aliquatenus differentibus explicat. Alii explicite ipsam non tractant; sed nonnulli in sequenti (3.) quaestione eam tangunt.
+— De hac 1. quaestione: Alex. Hal., S. p. III. q. 3. m. 6. — B. Albert., III. Sent. d. 10. a. 19. — Petr. a Tar., III. Sent. d. 10. q. 3. a. 2. — Richard. a Med., III. Sent. d. 10. a. 4. q. 1. — Aegid. R., III. Sent. d. 10. q. 3. dub. lat. 1. — Dionys. Carth., III. Sent. d. 7. q. 3, breviter tangit quaestiones huius art.
+
+**II.** Sequentem (2.) quaestionem S. Thom. (S. III. q. 24. a. 3.) eadem conclusione solvit, sed eam verbis aliquatenus differentibus explicat. Alii explicite
+
+<!-- page 245 -->
+
+ipsam non tractant; sed nonnulli in sequenti (3.) quaestione eam tangunt.
 
 **III.** Tertia huius articuli quaestio communiter in hoc sensu solvitur, quod praedestinatio Christi non nisi ratione *termini* possit esse causa nostrae praedestinationis; neque sub hoc respectu potest esse causa efficiens *principalis*, quae soli Deo convenit, sicut nec causa finalis *principalis*. Tamen « Deus praeordinavit nostram salutem ab aeterno praedestinando, ut per Iesum Christum compleretur » (S. Thom., S. III. q. 24. a. 4.). — De hac quaestione: Alex. Hal., loc. c. m. 5. — S. Thom., Comment. loc. cit. quaestiunc. 3. — B. Albert., loc. cit. a. 20. — Petr. a Tar., loc. cit. quaestiunc. 2. — Richard. a Med., loc. cit. q. 2. — Aegid. R., loc. cit. dub. lat. 2. — Durand., III. Sent. d. 10. q. 3.
 
@@ -92,7 +103,11 @@ Concerning the first matter one proceeds thus, and it is asked[^1] whether Chris
 
 3. *Likewise*, predestination is in us not only by reason of nature, but also by reason of person; but in Christ predestination is by reason of the assumed nature, not by reason of person, since that [person] is eternal[^9]: therefore etc.
 
-4. *Likewise*, that man Christ was predestined to be God, or the Son of God, according to what is said in Romans, chapter one[^10]: *Who was predestined the Son* <!-- page 244 -->*of God in power* etc. — whence also *the Spirit was given to him not by measure* — but we are predestined to created and finite grace: therefore if the created and finite is not univocated in anything with the uncreated and infinite, it necessarily follows that predestination is said of us and of Christ according to one account and another.
+4. *Likewise*, that man Christ was predestined to be God, or the Son of God, according to what is said in Romans, chapter one[^10]: *Who was predestined the Son*
+
+<!-- page 244 -->
+
+*of God in power* etc. — whence also *the Spirit was given to him not by measure* — but we are predestined to created and finite grace: therefore if the created and finite is not univocated in anything with the uncreated and infinite, it necessarily follows that predestination is said of us and of Christ according to one account and another.
 
 ### CONCLUSION.
 
@@ -106,9 +121,15 @@ But as regards the two intermediate [points] there is partly agreement, partly d
 
 ### Scholion
 
-**I.** Already above, d. 7, a. 2, q. 1–3, many things were said about predestination with respect to Christ; to which place we refer the reader. — This first question lucidly and with fitting distinctions explains the whole matter. St. Thomas uses the same distinctions in his Commentary (III Sent., d. 10, q. 3, subquestion 2) and has the same conclusions. But in general he says that Christ's predestination and ours are not of the same account, but agree only according to *analogy*. For which he adds this reason, that the *specific* account of any motion is taken from the term *to which*, which in Christ is the union in the person, which agrees only according to a certain analogy with the union by operation (grace and glory), which is the term *to which* in the rest of the predestined. <!-- page 245 -->— On this first question: Alexander of Hales, *Summa*, part III, q. 3, m. 6. — Blessed Albert, III Sent., d. 10, a. 19. — Peter of Tarentaise, III Sent., d. 10, q. 3, a. 2. — Richard of Mediavilla, III Sent., d. 10, a. 4, q. 1. — Giles of Rome, III Sent., d. 10, q. 3, lat. dub. 1. — Dionysius the Carthusian, III Sent., d. 7, q. 3, briefly touches the questions of this article.
+**I.** Already above, d. 7, a. 2, q. 1–3, many things were said about predestination with respect to Christ; to which place we refer the reader. — This first question lucidly and with fitting distinctions explains the whole matter. St. Thomas uses the same distinctions in his Commentary (III Sent., d. 10, q. 3, subquestion 2) and has the same conclusions. But in general he says that Christ's predestination and ours are not of the same account, but agree only according to *analogy*. For which he adds this reason, that the *specific* account of any motion is taken from the term *to which*, which in Christ is the union in the person, which agrees only according to a certain analogy with the union by operation (grace and glory), which is the term *to which* in the rest of the predestined.
 
-**II.** The following (second) question St. Thomas (*Summa* III, q. 24, a. 3) solves with the same conclusion, but explains it in somewhat differing words. Others do not treat it explicitly; but some touch on it in the following (third) question.
+— On this first question: Alexander of Hales, *Summa*, part III, q. 3, m. 6. — Blessed Albert, III Sent., d. 10, a. 19. — Peter of Tarentaise, III Sent., d. 10, q. 3, a. 2. — Richard of Mediavilla, III Sent., d. 10, a. 4, q. 1. — Giles of Rome, III Sent., d. 10, q. 3, lat. dub. 1. — Dionysius the Carthusian, III Sent., d. 7, q. 3, briefly touches the questions of this article.
+
+**II.** The following (second) question St. Thomas (*Summa* III, q. 24, a. 3) solves with the same conclusion, but explains it in somewhat differing words.
+
+<!-- page 245 -->
+
+Others do not treat it explicitly; but some touch on it in the following (third) question.
 
 **III.** The third question of this article is commonly solved in this sense, that Christ's predestination can be the cause of our predestination only by reason of the *term*; nor under this respect can it be the *principal* efficient cause, which belongs to God alone, just as neither [can it be] the *principal* final cause. Nevertheless, "God foreordained our salvation from eternity by predestining, that it might be accomplished through Jesus Christ" (St. Thomas, *Summa* III, q. 24, a. 4). — On this question: Alexander of Hales, loc. cit., m. 5. — St. Thomas, Commentary, loc. cit., subquestion 3. — Blessed Albert, loc. cit., a. 20. — Peter of Tarentaise, loc. cit., subquestion 2. — Richard of Mediavilla, loc. cit., q. 2. — Giles of Rome, loc. cit., lat. dub. 2. — Durandus, III Sent., d. 10, q. 3.
 

@@ -7,9 +7,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum hic liber sive theologia sit contemplationis gratia, an ut boni fiamus, sive utrum sit scientia speculativa, an practica"
 title_en: "Whether this book, or theology, is for the sake of contemplation or that we may become good — that is, whether it is a speculative or a practical science"
-printed_pages: [12, 13, 14]
-pdf_pages: [114, 115, 116]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 12–14"
+printed_pages: [12, 13]
+pdf_pages: [114, 115]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 12–13"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from the IA djvu OCR (raw L10627–10906) per the Vol I recipe with all three printed pages read at the plate as arbiter of the page span, marker positions, marginalia and every apparatus digit, fresh literal English translation, four-part Scholion in both languages, full apparatus from the per-page footers (p. 12 nn. 1–6 inherited, p. 13 nn. 1–9 — 15 entries owned; p. 14's ten notes all belong to bon-sent-I-proem-q4 and this chunk's Scholion carries no anchors), p. 14's Scholion continuation re-set from the plate because the raw cascade-shatters it, marginalia trimmed from the body and transcribed in the Notes, no [?] flags (2026-08-20)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 12 -->
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation; Quaracchi restart their numbering on every printed page, so the labels are qualified by page.
@@ -68,8 +69,6 @@ Concedendum ergo, quod est, ut boni fiamus.
 
 **III.** In ipsa solutione quaestionis cum Seraphico Doctore et re et modo loquendi conveniunt Alex. Hal., B. Albert., Petr. a Tar., Aegid. R., Thom. de Argentina. S. Thom. in Commentar. in Sent. loco infra cit. simpliciter dicit: Ergo (scientia sacra) non est practica, sed speculativa; in Summa vero: Comprehendit sub se utrumque, magis vero est speculativa quam practica. Haec ultima solutio parum distat a doctrina Seraphici, quod patet sic.
 
-<!-- page 14 -->
-
 1. Uterque admittit praeter scientiam speculativam et practicam tertium membrum, quod simul utrumque continet. Licet Scotus (Prolog. q. 4.) de hac divisione male sentiat, tamen fere ab omnibus et rationabiliter admittitur et bene defenditur ab Aegid. Rom. loc. cit. Ita habitus theologicae scientiae, cum sit superioris ordinis, quia fundatur in principiis fidei, quae imperatur a voluntate et involvit inclinationem in Deum, videtur esse eminenter speculativus et aliquo modo practicus; habet enim virtutem et intellectum illuminandi et affectum inflammandi. Unde saltem in sensu largo haec scientia potest appellari practica, licet ex parte *obiecti* non immediate dirigat operationem, quia ex parte *finis* de sui ratione inclinat ad amorem Dei. Pro explicatione servire potest III. Sent. d. 23. a. 1. q. 2. in corp.
 
 2. Si S. Thomas dicit, quod theologia sit magis speculativa quam practica, hoc verum est, si consideratur ex parte *obiecti;* et hanc rationem etiam S. Bonaventura satis innuit, cum in solut. ad 2. et 3. neget, quod haec scientia sit practica in sensu stricto. Si vero Seraphicus affirmat, quod sit «principaliter, ut boni fiamus», hoc iterum verissimum est, si spectatur eius *finis,* qui certe magis est, ut boni fiamus, quam ut tantum divina speculemur.
@@ -81,6 +80,7 @@ Concedendum ergo, quod est, ut boni fiamus.
 ---
 
 ## English
+
 <!-- page 12 -->
 
 ### QUESTION III.
@@ -123,8 +123,6 @@ It must therefore be granted that it is that we may become good.
 **II.** In the body of the article there is touched a question debated among the scholastics, whether theology is *wisdom,* which is commonly affirmed; see Alexander of Hales, *Summa* p. I q. 1 m. 1. — Scotus, I *Sent.* Prologue q. 3. — St. Thomas, I *Sent.* Prologue a. 1 q. 3; *Summa* I q. 1 a. 6. — Blessed Albert, I *Sent.* d. 1 a. 4 ad 1. — Richard of Middleton, I *Sent.* Prologue q. 5 ad 3. — Giles of Rome, I *Sent.* Prologue p. 2 q. 1. — Peter of Tarantasia, I *Sent.* Prologue q. 1. — Henry of Ghent, *Summa* a. 6 q. 2. — Durandus, I *Sent.* Prologue q. 1, at the end.
 
 **III.** In the solution of the question itself both in substance and in manner of speaking there agree with the Seraphic Doctor: Alexander of Hales, Blessed Albert, Peter of Tarantasia, Giles of Rome, Thomas of Strasbourg. St. Thomas, in the *Commentary on the Sentences* at the place cited below, says simply: Therefore (sacred science) is not practical, but speculative; but in the *Summa:* It comprehends both under itself, yet it is more speculative than practical. This last solution stands little apart from the Seraphic Doctor's teaching, which is clear thus.
-
-<!-- page 14 -->
 
 1. Each of them admits, besides speculative and practical science, a third member which contains both at once. Although Scotus (Prologue q. 4) thinks ill of this division, nevertheless it is admitted by almost all, and reasonably, and is well defended by Giles of Rome at the place cited. Thus the habit of theological science, since it is of a higher order — because it is founded on the principles of faith, which is commanded by the will and involves an inclination toward God — seems to be eminently speculative and in some way practical; for it has the power both of illuminating the intellect and of enkindling the affections. Hence at least in a broad sense this science can be called practical, although on the side of its *object* it does not immediately direct operation, because on the side of its *end* it of its own account inclines to the love of God. For an explanation III *Sent.* d. 23 a. 1 q. 2 in the body can serve.
 

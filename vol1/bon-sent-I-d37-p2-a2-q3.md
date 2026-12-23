@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum Angelus pertranseat medium motu subito, vel successivo"
 title_en: "Whether the Angel passes through the medium by a sudden or by a successive motion"
-printed_pages: [662, 663, 664, 665]
-pdf_pages: [252, 253, 254, 255]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 662–665"
+printed_pages: [662, 663, 664]
+pdf_pages: [252, 253, 254]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 662–664"
 has_scholion: true
 has_apparatus: true
 line_start: 24399

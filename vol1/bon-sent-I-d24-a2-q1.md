@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum nomina pure numeralia in divinis positive, an privative dicantur."
 title_en: "Whether the purely numeral names in God are said positively or privatively"
-printed_pages: [425, 426]
-pdf_pages: [15, 16]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 425–426"
+printed_pages: [424, 425, 426]
+pdf_pages: [14, 15, 16]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 424–426"
 has_apparatus: true
 has_scholion: true
 line_start: 821
@@ -28,11 +28,13 @@ format_version: 1
 
 ## Latin
 
-<!-- page 425 -->
+<!-- page 424 -->
 
 ### ARTICULUS II. *De nominibus pure numeralibus.*
 
 Secundo principaliter quaeritur de secundo articulo, scilicet de nominibus pure numeralibus, ut sunt *duo* et *tres* etc. Et circa hoc similiter quaeruntur duo. Primo quaeritur, utrum dicantur positive, aut privative. Secundo, utrum dicantur secundum substantiam, aut secundum relationem.
+
+<!-- page 425 -->
 
 ### QUAESTIO I. *Utrum nomina pure numeralia in divinis positive, an privative dicantur.*
 
@@ -93,6 +95,8 @@ Similiter rationes ad partem oppositam procedunt, secundum quod numerus distinct
 ### ARTICLE II. *On the purely numeral names.*
 
 Secondly, the principal inquiry concerns the second article, namely on the purely numeral names, such as *two* and *three* etc. And concerning this, two [questions] are likewise asked. First, it is asked whether they are said positively or privatively. Second, whether they are said according to substance or according to relation.
+
+<!-- page 425 -->
 
 ### Question I. *Whether the purely numeral names in God are said positively or privatively.*
 

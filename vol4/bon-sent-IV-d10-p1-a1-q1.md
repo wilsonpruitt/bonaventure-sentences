@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 216 -->
 
 ### Articulus Unicus. *De veritate et modo praesentiae Christi in Sacramento altaris.*
@@ -41,13 +42,15 @@ Et quod sit in altari secundum veritatem, videtur:
 
 5. Item, Christus pro salute nostra carnem suam veram exposuit ad patiendum, cum adhuc essemus iniusti[^6]: ergo si multo magis debet diligere iustos, carnem ergo suam veram exponet ad reficiendum, non tantum signa: ergo etc.
 
-6. Item, «*ars et virtus circa difficile*[^7]», et quanto difficilius est credere, tanto magis meritorium: sed quod Christus sit in Sacramento sicut in signo tantum, nullam habet difficultatem; quod autem sit in Sacramento veraciter, sicut in caelo, hoc maximam habet difficultatem: ergo hoc maxime meritorium est credere. Ergo si debuit facere, quod magis esset meritorium; patet etc.
+6. Item, «*ars et virtus circa difficile*[^7]», et quanto difficilius est credere, tanto magis meritorium:
+
+<!-- page 217 -->
+
+sed quod Christus sit in Sacramento sicut in signo tantum, nullam habet difficultatem; quod autem sit in Sacramento veraciter, sicut in caelo, hoc maximam habet difficultatem: ergo hoc maxime meritorium est credere. Ergo si debuit facere, quod magis esset meritorium; patet etc.
 
 **Contra:** 1. Ostenditur, quod non sit ibi secundum veritatem, primo per *impossibilitatem*: quia corpus Christi non ante erat in altari, et nunc est: ergo aliquo genere motus est mutatum; sed non mutatione locali, quia tunc a caelo recederet[^8]: ergo aliquo alio genere mutationis. Sed aliae species motus solum cadunt circa mutabile et alterabile; corpus autem Christi glorificatum impossibile est variari: ergo etc.
 
 2. Item, nihil est nec potest esse extra terminum substantiae suae[^9]; sed corpus Christi in caelo existens habet ibi terminum suae substantiae: ergo impossibile est, quod sit alibi quam in caelo: ergo impossibile est, quod sit secundum veritatem in hoc Sacramento: ergo si est ibi, est solum sicut in signo.
-
-<!-- page 217 -->
 
 3. Item, hoc ipsum ostenditur propter *congruitatem*: quia Sacramenta instituta sunt propter humiliationem, ut homo in inferioribus se quaereret et inveniret salutem[^10]: ergo cum corpus Christi verum non sit inferius, non congruit Sacramento.
 
@@ -82,9 +85,8 @@ Apparet etiam tertio divina *bonitas* in utilitate. Nam ex hoc, quod Christus es
 6. Similiter patet aliud, quia praesentia corporis non auget Dei virtutem; sed congruum est, quod Dominus ex sua praesentia corporali aliquod munus specialius tribuat; et licet non valeat illi qui credit, eum non posse operari, nisi ubi est corporaliter; credenti tamen multum valet, sicut multum valuit Zachaeo praesentia corporis[^10c].
 
 ### Scholion
-<!-- page 218 -->
 
-**I.** Inter plures antiquos haereticos, qui veram realemque Christi in ss. Sacramento praesentiam impugnarunt, famosus est Berengarius Turonensis († 1088); quem errorem etiam pleraeque sectae saeculi XIII. cum Waldensibus, et saeculi XVI. cum Carlostadio et Calvino professi sunt. Contra istos veritas catholica multis Ecclesiae decretis definita est (cfr. contra Berengarium retractatio eius apud Denzinger, *Enchiridion*, n. 298, item contra Wicleff et Huss artic. Martini V. n. 560. 551, et <!-- page 219 -->praecipue Concil. Trident. Sess. XIII. c. I. et can. I. seqq. — Hanc saluberrimam veritatem Seraphicus Doctor hic etiam rationibus congruentiae praeclaris defendit.
+**I.** Inter plures antiquos haereticos, qui veram realemque Christi in ss. Sacramento praesentiam impugnarunt, famosus est Berengarius Turonensis († 1088); quem errorem etiam pleraeque sectae saeculi XIII. cum Waldensibus, et saeculi XVI. cum Carlostadio et Calvino professi sunt. Contra istos veritas catholica multis Ecclesiae decretis definita est (cfr. contra Berengarium retractatio eius apud Denzinger, *Enchiridion*, n. 298, item contra Wicleff et Huss artic. Martini V. n. 560. 551, et praecipue Concil. Trident. Sess. XIII. c. I. et can. I. seqq. — Hanc saluberrimam veritatem Seraphicus Doctor hic etiam rationibus congruentiae praeclaris defendit.
 
 *De hac 1. quaestione:* Alex. Hal., S. p. IV. q. 10. m. 7. a. 3. § 1-3. — Scot., hic q. I. — S. Thom., hic q. I. a. 1; S. III. q. 75. a. 1; S. c. Gent. IV. c. 62. seqq. — B. Albert., hic a. 1. — Petr. a Tar., hic q. I. a. 1. quaestiunc. I. — Richard. a Med., hic a. 1. q. I. — Durand., hic q. I. — Dionys. Carth., de hac et seq. q. hic q. 1.
 
@@ -107,13 +109,15 @@ That he is on the altar according to truth seems to be the case:
 
 5. Likewise, Christ for our salvation set forth his true flesh to suffer, while we were still unjust[^6]: therefore if he ought to love the just much more, he will then set forth his true flesh for refreshing, not merely signs: therefore etc.
 
-6. Likewise, «*art and power are concerned with the difficult*[^7]», and the more difficult it is to believe, the more meritorious: but that Christ should be in the Sacrament only as in a sign has no difficulty; whereas that he should be in the Sacrament truly, as in heaven, has the greatest difficulty: therefore to believe this is most meritorious. Therefore if he ought to do what would be more meritorious; it is clear etc.
+6. Likewise, «*art and power are concerned with the difficult*[^7]», and the more difficult it is to believe,
+
+<!-- page 217 -->
+
+the more meritorious: but that Christ should be in the Sacrament only as in a sign has no difficulty; whereas that he should be in the Sacrament truly, as in heaven, has the greatest difficulty: therefore to believe this is most meritorious. Therefore if he ought to do what would be more meritorious; it is clear etc.
 
 **On the contrary:** 1. It is shown that he is not there according to truth, first by *impossibility*: because the body of Christ was not before on the altar, and now is: therefore it has been changed by some kind of motion; but not by local motion, since then it would depart from heaven[^8]: therefore by some other kind of change. But the other species of motion fall only about what is changeable and alterable; but it is impossible for the glorified body of Christ to be varied: therefore etc.
 
 2. Likewise, nothing is nor can be outside the boundary of its own substance[^9]; but the body of Christ existing in heaven has there the boundary of its substance: therefore it is impossible for it to be anywhere but in heaven: therefore it is impossible for it to be according to truth in this Sacrament: therefore if it is there, it is only as in a sign.
-
-<!-- page 217 -->
 
 3. Likewise, this same thing is shown on account of *congruity*: because the Sacraments were instituted on account of humiliation, that man might seek and find salvation in lower things[^10]: therefore since the true body of Christ is not lower, it is not congruous to the Sacrament.
 
@@ -148,9 +152,8 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 6. The other [objection] is likewise clear, since the presence of the body does not increase the power of God; but it is congruous that the Lord from his bodily presence should bestow some more special gift; and although it is of no avail to the one who believes that he cannot work except where he is bodily; yet to the believer it is of great avail, just as the presence of his body availed much to Zacchaeus[^10c].
 
 ### Scholion
-<!-- page 218 -->
 
-**I.** Among the many ancient heretics who attacked the true and real presence of Christ in the most holy Sacrament, famous is Berengarius of Tours († 1088); which error also most of the sects of the thirteenth century with the Waldensians, and of the sixteenth century with Carlostadt and Calvin, professed. Against these the Catholic truth has been defined by many decrees of the Church (cf. against Berengarius his retraction in Denzinger, *Enchiridion*, n. 298, likewise against Wycliffe and Huss the articles of Martin V, n. 560, 551, and <!-- page 219 -->especially the Council of Trent, Session XIII, c. I and can. I ff. — This most salutary truth the Seraphic Doctor here also defends with brilliant reasons of congruity.
+**I.** Among the many ancient heretics who attacked the true and real presence of Christ in the most holy Sacrament, famous is Berengarius of Tours († 1088); which error also most of the sects of the thirteenth century with the Waldensians, and of the sixteenth century with Carlostadt and Calvin, professed. Against these the Catholic truth has been defined by many decrees of the Church (cf. against Berengarius his retraction in Denzinger, *Enchiridion*, n. 298, likewise against Wycliffe and Huss the articles of Martin V, n. 560, 551, and especially the Council of Trent, Session XIII, c. I and can. I ff. — This most salutary truth the Seraphic Doctor here also defends with brilliant reasons of congruity.
 
 *On this 1st question:* Alex. of Hales, S. p. IV q. 10 m. 7 a. 3 § 1-3. — Scotus, here q. I. — S. Thomas, here q. I a. 1; S. III q. 75 a. 1; S. c. Gent. IV c. 62 ff. — B. Albert, here a. 1. — Petr. a Tar., here q. I a. 1 quaestiunc. I. — Richard of Middleton, here a. 1 q. I. — Durandus, here q. I. — Dionysius the Carthusian, on this and the following question, here q. 1.
 

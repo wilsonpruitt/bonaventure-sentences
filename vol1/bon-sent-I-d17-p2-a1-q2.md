@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Quomodo caritas augeatur"
 title_en: "How charity is augmented"
-printed_pages: [311, 312, 313]
-pdf_pages: [413, 414, 415]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 311–313"
+printed_pages: [310, 311, 312, 313]
+pdf_pages: [412, 413, 414, 415]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 310–313"
 has_scholion: true
 has_apparatus: true
 line_start: 55481
@@ -29,7 +29,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 311 -->
+<!-- page 310 -->
 
 ### QUAESTIO II.
 
@@ -39,7 +39,11 @@ Secundo quaeritur de modo augmenti ipsius caritatis. Et quod augmentum eius sit 
 
 1. Per Augustinum[^1], qui dicit, quod «caritas meretur augeri»: sed quod aliquis meretur habet ab alio quam a se: ergo si caritas meretur augmentum, habet ipsum aliunde.
 
-2. Item, quod augmentetur per appositionem, videtur per rationem augmenti[^2]: «augmentum enim est praeexistentis quantitatis additamentum»: ergo ubi est augmentum, ibi est appositio alicuius eiusdem generis, et ubi appositio, ibi additio: ergo etc.
+2. Item, quod augmentetur per appositionem, videtur per rationem augmenti[^2]: «augmentum enim est praeexistentis quantitatis additamentum»: ergo ubi est augmentum,
+
+<!-- page 311 -->
+
+ibi est appositio alicuius eiusdem generis, et ubi appositio, ibi additio: ergo etc.
 
 3. Item, hoc videtur posse ostendi per simile, quia[^3] caritas est in anima, sicut lux in aere; sed lux in aere augetur per additionem novi luminis, ut patet, si uni candelae illuminanti supervenit alia: ergo et in caritate erit similiter respectu animae.
 

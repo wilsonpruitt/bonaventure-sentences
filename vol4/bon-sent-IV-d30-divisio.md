@@ -6,9 +6,9 @@ distinctio: 30
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum"
 title_en: "Division of the text and treatment of the questions"
-printed_pages: [706, 707]
-pdf_pages: [726, 727]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 706–707"
+printed_pages: [706]
+pdf_pages: [726]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 706"
 has_scholion: false
 has_apparatus: true
 line_start: 76239
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 706 -->
 
 ### Commentarius in Distinctionem XXX.
@@ -42,8 +43,6 @@ Prima pars habet duas. Primo enim determinat in varios errores, qui incidunt cir
 Ad intelligentiam praesentis distinctionis tria quaeruntur.
 
 Primo quaeritur de consensu illo, qui est cum errore. Secundo quaeritur de consensu beatae Virginis Mariae. Tertio, de consensu illo, qui est ex libidine.
-
-<!-- page 707 -->
 
 ### Articulus unicus.
 ### *De consensu, qui deficit a parte rationis.*

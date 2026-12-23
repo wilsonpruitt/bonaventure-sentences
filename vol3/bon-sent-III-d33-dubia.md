@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 728 -->
 
 ### *Dubia circa litteram Magistri*
@@ -40,9 +41,11 @@ Propter quod nota, quod iustitia dicitur multis modis: uno modo large, prout dic
 
 Item quaeritur de alia notificatione, quam ponit: *Prudentia est in praecavendis insidiis.* Contra hoc est: quia, cum insidiae sint de contingentibus futuris et occultis, et ista non cognoscantur per virtutem aliquam, sed potius per donum prophetiae; non videtur, quod notificatio illa conveniat prudentiae. — Item, tres sunt partes prudentiae, sicut dicit Tullius[^6], videlicet « memoria, intelligentia et providentia »; et sola providentia est respectu futuri: igitur ipsa sola est in praecavendis insidiis: ergo non videtur, quod ista notificatio ipsius prudentiae sit communis et generalis.
 
-**Respondeo:** Dicendum, quod, sicut praedictum est de iustitia[^7], ita intelligendum est de prudentia, quod quia summus actus prudentiae consistit in praecavendo insidias, ideo Magister per actum illum definit prudentiam. Unde verum est, quod notificatio ista, accipiendo praecise, convenit uni soli prudentiae parti, quae est providentia; tamen, large accipiendo, omnes partes prudentiae ordinantur ad istam, quia memoria praeteritorum ordinat ad cautelam futurorum; parum enim valet esse circumspectum in his quae facta sunt, nisi per haec fiat homo circumspectior in his quae sunt facienda.
+**Respondeo:** Dicendum, quod, sicut praedictum est de iustitia[^7], ita intelligendum est de prudentia, quod quia summus actus prudentiae consistit in praecavendo insidias, ideo Magister per actum illum definit prudentiam. Unde verum est, quod notificatio
 
 <!-- page 729 -->
+
+ista, accipiendo praecise, convenit uni soli prudentiae parti, quae est providentia; tamen, large accipiendo, omnes partes prudentiae ordinantur ad istam, quia memoria praeteritorum ordinat ad cautelam futurorum; parum enim valet esse circumspectum in his quae facta sunt, nisi per haec fiat homo circumspectior in his quae sunt facienda.
 
 Ad illud ergo quod obiicitur, quod nemo potest praescire futuras insidias nisi propheta: dicendum, quod quamvis non possit praescire cognitione certitudinali, potest tamen praescire cognitione coniecturae, sicut in signis praesentibus prognosticat homo futurum eventum[^8].
 

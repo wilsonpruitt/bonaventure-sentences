@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 457 -->
 
 ### Articulus II. *Quid sit confitendum.*
@@ -46,7 +47,11 @@ Circa primum ostenditur, quod oporteat confiteri culpam venialem.
 
 3. Item, de omni, de quo Dominus punire et iudicare debet in futuro, commisit in praesenti iudicium sacerdotibus, et praecipue Petro; sed Dominus in die iudicii iudicabit de venialibus, et oportebit reddere rationem, sicut dicitur Matthaei duodecimo[^3], *de omni verbo otioso* etc. Si tu dicas, quod requiret rationem, sed tamen non propter hoc condemnabit; obiicitur de eis qui cum mortali decedunt, quod pro venialibus in aeternum cruciabuntur: ergo videtur, quod impius veniens ad confessionem, cum pro utrisque esset aeternaliter puniendus, quod debet utraque confiteri.
 
-4. Item, de aliquibus venialibus difficile est iudicare, utrum sint mortalia, vel venialia, quae tamen secundum veritatem sunt venialia; sed cum est difficultas et ambiguitas, recurrendum est ad sacerdotes, sicut dicitur Deuteronomii decimo septimo[^4]: *Si difficile et ambiguum* etc.: ergo venialia talia sunt confitenda.
+4. Item, de aliquibus venialibus difficile est iudicare, utrum sint mortalia, vel venialia, quae tamen secundum veritatem sunt venialia; sed cum est difficultas et ambiguitas, recurrendum est ad sacerdotes, sicut dicitur Deuteronomii decimo septimo[^4]: *Si difficile et ambiguum*
+
+<!-- page 458 -->
+
+etc.: ergo venialia talia sunt confitenda.
 
 **Contra:** 1. «Poenitentia est secunda tabula post naufragium[^5]»; sed per veniale nemo naufragatur: ergo pro venialibus nullus tenetur recurrere ad poenitentiam: ergo nec ea confiteri.
 
@@ -57,8 +62,6 @@ Circa primum ostenditur, quod oporteat confiteri culpam venialem.
 4. Item, quidquid homo tenetur confiteri, tenetur amplius non iterare, quia «poenitentia vera est commissa plangere et plangenda non committere[^7]»; sed non tenetur quis venialia non iterare: ergo non tenetur de illis poenitentiam agere, ergo nec confiteri.
 
 > **Conclusio.** Confiteri peccata venialia congruum est, non necessarium, nisi interdum propter dubium, vel ecclesiasticum statutum.
-
-<!-- page 458 -->
 
 **Respondeo:** Dicendum quod confessio venialium non est in praecepto, est tamen in consilio. In praecepto non est: quia, cum sint de sui natura venialia, per se possunt veniam consequi, sive per poenitentiam internam, sive per exteriorem assumtam, sive etiam per poenam purgatoriam, sicut melius patebit infra[^8], sive per aliud remedium competens et idoneum. Quamvis autem de ratione sui generis non sit ea confiteri necessarium, tamen ea confiteri congruum est, maxime viris perfectis, quia utile est multum, et poena illis debita minuitur ex vi clavium. Hoc est igitur de venialibus generaliter dictum.
 

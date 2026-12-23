@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 735 -->
 
 ### ARTICULUS I. *De comparatione donorum ad virtutes.*
@@ -90,11 +91,7 @@ Ex his patet non solummodo differentia praedictorum secundum rem, sed etiam secu
 
 **Ad argumenta:**
 
-*Ad 1.* Ad illud vero quod primo obiicitur in contrarium per auctoritates Sanctorum, quod dona sunt virtutes, et virtutes sunt dona; dicendum, quod contingit, nomina extendi et proprie accipi; et nos loquimur hic de virtutibus, secundum quod proprie accipiuntur et dividuntur per tres theologicas et
-
-<!-- page 739 -->
-
-cardinales quatuor, et de donis, secundum quod dividuntur per septem differentias, quas assignat Isaias[^27]. Auctoritates vero Glossarum et Sanctorum loquuntur de dono, secundum quod nomen doni ampliatur et large accipitur, et similiter de virtutibus, ut virtus dicatur omnis habitus, qui expedit ad bonum, donum vero omne quod divinitus gratis datur. Et sic concedi potest, quod idem sit virtus et donum; hoc autem modo non quaerimus de differentia donorum et virtutum, quia de re quaerimus, non de nomine.
+*Ad 1.* Ad illud vero quod primo obiicitur in contrarium per auctoritates Sanctorum, quod dona sunt virtutes, et virtutes sunt dona; dicendum, quod contingit, nomina extendi et proprie accipi; et nos loquimur hic de virtutibus, secundum quod proprie accipiuntur et dividuntur per tres theologicas et cardinales quatuor, et de donis, secundum quod dividuntur per septem differentias, quas assignat Isaias[^27]. Auctoritates vero Glossarum et Sanctorum loquuntur de dono, secundum quod nomen doni ampliatur et large accipitur, et similiter de virtutibus, ut virtus dicatur omnis habitus, qui expedit ad bonum, donum vero omne quod divinitus gratis datur. Et sic concedi potest, quod idem sit virtus et donum; hoc autem modo non quaerimus de differentia donorum et virtutum, quia de re quaerimus, non de nomine.
 
 *Ad 2.* Ad illud quod obiicitur de convenientia definitionum doni et virtutis, dicendum, quod illae notificationes[^28] large datae sunt secundum generalem rationem illorum nominum. Attamen in definitione virtutis potest fieri vis in hoc quod dicitur: «qua recte vivitur». Nam sicut prius tactum est, in hoc differt a donis, quia habitus illi sunt ad rectificandum, habitus vero donorum ad expediendum.
 
@@ -102,7 +99,11 @@ cardinales quatuor, et de donis, secundum quod dividuntur per septem differentia
 
 *Ad 4.* Ad illud quod obiicitur, quod eiusdem virtutis naturalis est currere et expedite currere; dicendum, quod verum est, loquendo de potentia prima; verumtamen facilitas superaddita potentiae primae non est eadem cum ipsa, sicut patet de naturali potentia et impotentia, quae dicuntur dispositiones et qualitates superadditae supra radicem potentiae naturalis[^30]. Praeterea, non est simile, quia multo difficilius est rectificari et expediri et habilitari in his operibus, quae sunt supra naturam, quam in his quae subiacent potentiae naturali.
 
-*Ad 5.* Ad illud quod obiicitur, quod habitus virtutum sufficienter ordinant animam ad Deum secundum omnem eius comparationem; dicendum, quod licet ordinent sufficienter quantum ad ea quae sunt rectitudinis et necessitatis, utpote quantum ad illos actus primos, in quibus primaria rectitudo consistit; tamen ultra hoc liberalitas benignitatis divinae[^31] providit homini et contulit habitus, per quos expediretur non solum ad opera necessaria rectitudinis, sed etiam perfectionis et supererogationis. Unde si obiiciat, quod idem est habilitare potentiam et eam expedire, et ita quod eadem sit virtus, quae facit rectum et expeditum; dicendum, quod illud est verum respectu operis eiusdem generis; sed respectu operis alterius et alterius gradus et rationis non habet veritatem. Magis autem dicuntur dona expedire quam virtutes, quia, etsi virtutes expediant ad actus proprios, adhuc tamen remanent symptomata, per quae homo impeditur in bene agendo et ratione quorum adhuc ineptus est ad opera maioris excellentiae, nisi ad haec iuvaretur per habitus donorum.
+*Ad 5.* Ad illud quod obiicitur, quod habitus virtutum sufficienter ordinant animam ad Deum secundum omnem eius comparationem; dicendum, quod licet ordinent sufficienter quantum ad ea quae sunt rectitudinis et necessitatis, utpote quantum ad illos actus primos, in quibus primaria rectitudo consistit; tamen ultra hoc liberalitas benignitatis divinae[^31] providit homini et contulit habitus, per quos expediretur non solum ad opera necessaria rectitudinis, sed etiam perfectionis et supererogationis. Unde si obiiciat, quod idem est habilitare potentiam et eam expedire, et ita quod eadem
+
+<!-- page 739 -->
+
+sit virtus, quae facit rectum et expeditum; dicendum, quod illud est verum respectu operis eiusdem generis; sed respectu operis alterius et alterius gradus et rationis non habet veritatem. Magis autem dicuntur dona expedire quam virtutes, quia, etsi virtutes expediant ad actus proprios, adhuc tamen remanent symptomata, per quae homo impeditur in bene agendo et ratione quorum adhuc ineptus est ad opera maioris excellentiae, nisi ad haec iuvaretur per habitus donorum.
 
 Ad illud vero quod ultimo quaerebatur, iam patet responsio per ea quae dicta sunt.
 

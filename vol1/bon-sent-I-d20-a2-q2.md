@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum in divinis sit ordo naturae."
 title_en: "Whether in divine things there is an order of nature"
-printed_pages: [372, 373, 374, 375]
-pdf_pages: [474, 475, 476, 477]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 372–375"
+printed_pages: [373, 374, 375]
+pdf_pages: [475, 476, 477]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 373–375"
 has_scholion: true
 has_apparatus: true
 line_start: 64924

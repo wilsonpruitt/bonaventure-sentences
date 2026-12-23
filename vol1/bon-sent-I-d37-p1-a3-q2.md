@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Quibus modis Deus in rebus esse dicatur"
 title_en: "In what modes God is said to be in things"
-printed_pages: [648, 649]
-pdf_pages: [238, 239]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 648–649"
+printed_pages: [647, 648, 649]
+pdf_pages: [237, 238, 239]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 647–649"
 has_scholion: true
 has_apparatus: true
 line_start: 22918
@@ -28,14 +28,18 @@ format_version: 1
 
 ## Latin
 
-<!-- page 648 -->
+<!-- page 647 -->
 
 ### Quaestio II.
 #### *Quibus modis Deus in rebus esse dicatur.*
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives first the Latin source text (**La.**), then the English rendering (**En.**).
 
-Secundo quaeritur, quibus modis, et qualiter, sit Deus in rebus. Et assignat Magister dupliciter[^1] modos existendi Deum in rebus. Et unum modum[^2] accipit ab Augustino de praesentia Dei ad Dardanum[^3], qui dicit, quod « aliter est Deus in omnibus creaturis, aliter in Sanctis, aliter in Christo. In creaturis singulis per naturam, in Sanctis per inhabitantem gratiam, in Christo per unionem ». Alium modum accipit a Gregorio, qui dicit super quintum Canticorum[^4], « quod Deus est in rebus tripliciter, scilicet potentialiter, praesentialiter et essentialiter ». Quaeritur ergo de distinctione, sufficientia et ordine istorum modorum.
+Secundo quaeritur, quibus modis, et qualiter, sit Deus in rebus. Et assignat Magister dupliciter[^1] modos existendi Deum in rebus. Et unum modum[^2] accipit ab Augustino de praesentia Dei ad Dardanum[^3], qui dicit, quod « aliter est Deus in omnibus creaturis, aliter in Sanctis, aliter in Christo. In creaturis singulis per naturam, in Sanctis per inhabitantem gratiam, in Christo per unionem ». Alium modum
+
+<!-- page 648 -->
+
+accipit a Gregorio, qui dicit super quintum Canticorum[^4], « quod Deus est in rebus tripliciter, scilicet potentialiter, praesentialiter et essentialiter ». Quaeritur ergo de distinctione, sufficientia et ordine istorum modorum.
 
 1. Et obiicitur contra assignationem Augustini: aut enim accipiuntur modi illi quantum ad divinam substantiam, aut quantum ad creaturam, aut quantum ad effectus. Si quantum ad effectus, cum innumerabiles sint, innumerabiles sunt modi essendi. Si quantum ad creaturam suscipientem, cum solum duplex sit suscipiens, scilicet natura et voluntas, videtur quod tantum duo sint modi, scilicet per naturam, et per gratiam. Si quantum ad Dei substantiam, cum in ea non cadat diversitas, erit tantum unus modus.
 
@@ -57,11 +61,13 @@ Secundo quaeritur, quibus modis, et qualiter, sit Deus in rebus. Et assignat Mag
 
 Diversitas autem modorum essendi accipitur penes diversitatem effectuum, et non qualemcumque, sed solum trimembrem. Quidam enim est effectus, secundum quem comparatur res[^7] ad Deum per modum exeuntis; et hi omnes continentur sub modo naturae, extenso nomine. Quidam per modum redeuntis; et hic est effectus gratiae inchoatae, vel consummatae, vel gloriae, et quantum ad hunc est secundus modus essendi. Quidam est effectus, secundum quem comparatur creatura ad Deum ut perveniens[^8], et hic est effectus unionis, in qua uniuntur in unitate personae creatura et Creator, ut homo-Deus. Quoniam igitur tres sunt modi effectuum, secundum quos creatura diversimode comparatur ad Deum; ideo tantum tribus modis dicitur esse in rebus.
 
-<!-- page 649 -->
-
 Et primus — qui attenditur quantum ad exitum, assimilatur lineae rectae; secundus, quantum ad reditum, lineae reflexae; tertius, quantum ad perfectionem, assimilatur circulo. Et primus quidem modus similis est lineae; secundus, quia includit primum, similis est superficiei; tertius, quia utrumque, similis est soliditati. Et ideo optime dicit Apostolus ad Colossenses secundo[^9], quod *in Christo tota divinitas habitat corporaliter*: est enim perfectissime, quia est ad modum circuli, quae est natura perfecta, et per modum altitudinis, quae est quantitas perfecta. Ex his patet sufficientia et distinctio, et solutio obiectorum.
 
-Assignatio autem beati Gregorii accipitur quantum ad conditiones modorum essendi. In his enim tribus circumloquitur beatus Gregorius perfectionem modorum existendi Deum in omnibus, in quibus est, hoc modo. Aliquid enim est in aliquo secundum *praesentialitatis indistantiam*, ut contentum in continente, ut aqua in vase; aliquid secundum *virtutis influentiam*, ut motor in mobili; aliquid secundum *intimitatis existentiam*, ut illud quod est continens intra, ut anima in corpore[^10]. Et omne quod perfecte est in re, necesse est esse quantum ad hanc triplicem conditionem; et hoc modo est Deus. Et ideo dicitur esse potentialiter, praesentialiter et essentialiter, quia secundum praesentialitatis indistantiam, secundum virtutis influentiam, secundum intimitatis existentiam.
+Assignatio autem beati Gregorii accipitur quantum ad conditiones modorum essendi. In his enim
+
+<!-- page 649 -->
+
+tribus circumloquitur beatus Gregorius perfectionem modorum existendi Deum in omnibus, in quibus est, hoc modo. Aliquid enim est in aliquo secundum *praesentialitatis indistantiam*, ut contentum in continente, ut aqua in vase; aliquid secundum *virtutis influentiam*, ut motor in mobili; aliquid secundum *intimitatis existentiam*, ut illud quod est continens intra, ut anima in corpore[^10]. Et omne quod perfecte est in re, necesse est esse quantum ad hanc triplicem conditionem; et hoc modo est Deus. Et ideo dicitur esse potentialiter, praesentialiter et essentialiter, quia secundum praesentialitatis indistantiam, secundum virtutis influentiam, secundum intimitatis existentiam.
 
 Et sic patet distinctio, sufficientia et ordo, quoniam secundum rationem intelligendi conditiones istae se habent per additionem, et ideo bene ordinat beatus Gregorius, primo praesentialiter etc.
 
@@ -83,12 +89,16 @@ Aliqui penes trinitatem vestigii, scilicet modum, speciem et ordinem; sed omnia 
 
 ## English
 
-<!-- page 648 -->
+<!-- page 647 -->
 
 ### Question II.
 #### *In what modes God is said to be in things.*
 
-Secondly it is asked, in what modes, and in what manner, God is in things. And the Master assigns in two ways[^1] the modes of God's existing in things. And one mode[^2] he takes from Augustine on the presence of God to Dardanus[^3], who says that "God is in all creatures in one way, in the saints in another way, in Christ in another way. In individual creatures by nature, in the saints by indwelling grace, in Christ by union." Another mode he takes from Gregory, who says on the fifth [chapter] of Canticles[^4], that "God is in things in three ways, namely potentially, presentially, and essentially." Therefore it is asked concerning the distinction, sufficiency, and order of these modes.
+Secondly it is asked, in what modes, and in what manner, God is in things. And the Master assigns in two ways[^1] the modes of God's existing in things. And one mode[^2] he takes from Augustine on the presence of God to Dardanus[^3], who says that "God is in all creatures in one way, in the saints in another way, in Christ in another way. In individual creatures by nature, in the saints by indwelling grace, in Christ by union."
+
+<!-- page 648 -->
+
+Another mode he takes from Gregory, who says on the fifth [chapter] of Canticles[^4], that "God is in things in three ways, namely potentially, presentially, and essentially." Therefore it is asked concerning the distinction, sufficiency, and order of these modes.
 
 1. And it is objected against the assignation of Augustine: for either those modes are taken with respect to the divine substance, or with respect to the creature, or with respect to the effects. If with respect to the effects, since they are innumerable, the modes of being are innumerable. If with respect to the creature receiving, since the receiver is only twofold, namely nature and will, it seems that there are only two modes, namely by nature, and by grace. If with respect to the substance of God, since no diversity falls in it, there will be only one mode.
 
@@ -110,11 +120,13 @@ Secondly it is asked, in what modes, and in what manner, God is in things. And t
 
 But the diversity of the modes of being is taken according to the diversity of effects, and not just any [diversity], but only a three-membered one. For there is a certain effect according to which a thing[^7] is compared to God by way of going-out (*exeuntis*); and all these are contained under the mode of nature, in an extended sense of the name. There is another by way of returning (*redeuntis*); and this is the effect of grace inchoate, or consummated, or of glory, and as to this is the second mode of being. There is another effect, according to which the creature is compared to God as arriving (*perveniens*)[^8], and this is the effect of union, in which creature and Creator are united in unity of person, as the God-man. Therefore since there are three modes of effects, according to which the creature is compared to God in diverse ways, therefore he is said to be in things in only three modes.
 
-<!-- page 649 -->
-
 And the first — which is attended to with respect to *going-out* — is likened to a straight line; the second, with respect to *return*, to a reflected line; the third, with respect to *perfection*, is likened to a circle. And the first mode indeed is similar to a line; the second, because it includes the first, is similar to a surface; the third, because [it includes] both, is similar to solidity. And therefore the Apostle most aptly says to the Colossians, second [chapter][^9], that *in Christ the whole divinity dwells corporeally*: for he is [there] most perfectly, since he is after the manner of a circle, which is a perfect nature, and after the manner of altitude, which is a perfect quantity. From these the sufficiency and the distinction, and the solution of the objections, is clear.
 
-But the assignation of blessed Gregory is taken with respect to the conditions of the modes of being. For in these three [terms] blessed Gregory circumlocutes the perfection of the modes of God's existing in all [things] in which he is, in this way. For something is in something according to *the indistance of presentiality*, as the contained in the container, as water in a vessel; something according to *the influence of power*, as the mover in the mobile; something according to *the existence of intimacy*, as that which is containing within, as the soul in the body[^10]. And everything that is perfectly in a thing must necessarily be [there] as to this threefold condition; and in this mode is God. And therefore he is said to be potentially, presentially, and essentially, since [he is] according to the indistance of presentiality, according to the influence of power, according to the existence of intimacy.
+But the assignation of blessed Gregory is taken with respect to the conditions of the modes of being.
+
+<!-- page 649 -->
+
+For in these three [terms] blessed Gregory circumlocutes the perfection of the modes of God's existing in all [things] in which he is, in this way. For something is in something according to *the indistance of presentiality*, as the contained in the container, as water in a vessel; something according to *the influence of power*, as the mover in the mobile; something according to *the existence of intimacy*, as that which is containing within, as the soul in the body[^10]. And everything that is perfectly in a thing must necessarily be [there] as to this threefold condition; and in this mode is God. And therefore he is said to be potentially, presentially, and essentially, since [he is] according to the indistance of presentiality, according to the influence of power, according to the existence of intimacy.
 
 And thus the distinction, sufficiency, and order are clear, since according to the account of understanding these conditions are related by addition, and therefore blessed Gregory orders well, first *presentially* etc.
 

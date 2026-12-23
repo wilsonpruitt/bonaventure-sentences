@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 706 -->
 
 ### Quaestio VI. *Utrum Christus magis dilexerit Ioannem quam Petrum.*
@@ -35,7 +36,11 @@ Sexto et ultimo quaeritur, utrum magis dilexerit Ioannem quam Petrum. Et quod si
 
 3. Item, hoc ipsum videtur per *testimonium Glossae* super ultimum Ioannis[^3], ubi dicit Glossa Augustini, quod Petrus magis amabat, sed Ioannes magis amabatur.
 
-4. Item, hoc videtur per *signum familiaritatis* divinae. Si enim Christus Ioanni se familiariorem exhibebat et maiora signa dilectionis ostendebat[^4]; cum nihil per fictionem faceret, videtur, quod ipsum Ioannem non solum magis quam Petrum, sed etiam prae ceteris diligebat.
+4. Item, hoc videtur per *signum familiaritatis* divinae. Si enim Christus Ioanni se
+
+<!-- page 707 -->
+
+familiariorem exhibebat et maiora signa dilectionis ostendebat[^4]; cum nihil per fictionem faceret, videtur, quod ipsum Ioannem non solum magis quam Petrum, sed etiam prae ceteris diligebat.
 
 **Sed contra:** 1. Ioannis ultimo[^5]: *Dixit Dominus Petro: Simon Ioannis, diligis me plus his?* sed constat, quod non sic quaereret Dominus, nisi sciret, quod eum Petrus plus amaret — unde et Glossa dicit, «quod tacite hoc innuit Iesus, dum, interrogans de amore, dicit hic quod non alibi» — sed Deus magis diligit eos qui magis se diligunt: ergo etc.
 
@@ -44,7 +49,6 @@ Sexto et ultimo quaeritur, utrum magis dilexerit Ioannem quam Petrum. Et quod si
 3. Item, Christus specialissime dilexit Ecclesiam et eam commisit Petro gubernandam[^7]: ergo videtur, quod non solum quantum ad *effectum,* sed etiam quantum ad *signum* magis dilexerit Petrum.
 
 Iuxta hoc quaeritur: quis erat melior, utrum Petrus, an Ioannes? Si enim Petrus magis diligebat; et qui magis diligit melior est: ergo melior erat Petrus quam Ioannes. Rursus, si Christus magis diligebat Ioannem quam Petrum; et qui magis diligitur, ille est melior: ergo melior erat Ioannes quam Petrus; quae duo simul stare non possunt[^8].
-<!-- page 707 -->
 
 ### Conclusio.
 
@@ -59,7 +63,9 @@ Alius modus respondendi secundum *Bernardum*[^12] est, quod Petrus dilexit *ferv
 Tertius est modus dicendi, quod Petrus magis dilexit Deum *in proximo;* Ioannes magis dilexit Deum *in se.* Unde Petrus accepit curam regiminis, sed Ioannes gratiam contemplationis; unde Petrus efficaciorem habuit gratiam ad laborem *actionis,* Ioannes vero efficaciorem ad quietem *contemplationis.*
 
 Omnes autem hi modi dicendi sunt satis congrui, et unus magis explicat alterum. Ideo enim Ioannes dilexit *dulcius* et Petrus *ferventius,* quia Ioan-
+
 <!-- page 708 -->
+
 nes accepit specialiter gratiam ad amandum Deum *in se* per *contemplationis saporem;* Petrus vero praecipue ad diligendum Deum *in proximo* per *actionis laborem.* Et hinc est, quod Petrus diligebatur a Christo *fortius* quantum ad effectum gratiae interioris; Ioannes vero *familiarius* quantum ad signa exterioris conversationis. — Haec autem *signa* familiaritatis Dominus exhibebat Ioanni non solum propter significationem, sed etiam propter qualitatem personae. Diligebat enim Dominus Ioannem, sicut dicit Chrysostomus[^13], magis *familiariter* propter ingenitam mansuetudinem et propter virginalem puritatem et etiam propter iuventutem, quae etiam, ceteris paribus, facit hominem diligi magis tenere.
 
 His visis, patet responsio ad quaestionem et ad obiecta, quoniam isti duo in dilectione Dei secundum diversas considerationes se mutuo excedebant. Hinc est, quod secundum quod aliqui diversimode afficiuntur, praeponunt Ioannem Petro, quidam vero sentiunt e converso. — Sed quis eorum apud Deum finaliter fuerit carior, hoc[^14] melius sciemus in gloria, et melius est exspectare quam hic temere definire. Hoc tantum dixisse sufficiat, quia ille altior est in caelis, qui finaliter maiorem caritatem habuit in terris; et hoc dico quantum ad magnitudinem *praemii substantialis.* Nam quantum ad decorem *aureolae,* quae respondet continentiae virginali, non est inconveniens, Ioannem Petro praeponi[^15].

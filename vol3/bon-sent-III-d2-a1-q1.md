@@ -69,11 +69,11 @@ Et ratio huius est defectus *unitatis*, et *personalis dignitatis*, et *similitu
 
 *3.* Ad illud quod obiicitur, quod incarnatio[^15] facit ad completionem universi; dicendum, quod hoc *accidit*; nihilominus tamen congruentius facit ad complementum universi in assumtione nobilissimae creaturae quam omnium; quoniam *multitudo* habet reduci ad aliquod *unum* sicut ad complementum, quia status est in unitate magis quam in multitudine[^16]. — Ad illud quod obiicitur, quod magis assimilatur universum totum[^17] quam rationalis creatura; dicendum, quod assimilari dicitur dupliciter: *intensive* vel *extensive*. Et extensive verum est, quod magis assimilatur mundo archetypo sive Deo maior mundus quam minor, sive universitas tota quam rationalis creatura. *Qualitative* sive *intensive* est e converso propter magnam distantiam aliquarum partium eius, in quibus relucet divina bonitas de longinquo sicut in vestigio.
 
-*4.* Ad illud quod obiicitur, quod magis manifestatur divina potentia, sapientia et bonitas, si assumeret universum; dicendum, quod falsum est; quia facere per unionem, quod asinus fieret Deus vel aliquod aliud[^18] brutum, potius dedeceret divinam potentiam et sapientiam, quam commendaret. Facere autem, quod homo sit Deus, in nullo praeiudicat nec potentiae nec sapientiae, cum homo natus sit effici deiformis. — Nec valet illud quod obiicit, quod magis manifestatur divina potentia et sapientia in conditione universitatis quam in conditione alicuius suae partis; pro eo quod decet divinam potentiam et sapientiam non solum producere ad esse creaturas magis nobiles, sed etiam minus nobiles; et ideo tam in his quam in illis commen-
+*4.* Ad illud quod obiicitur, quod magis manifestatur divina potentia, sapientia et bonitas, si assumeret universum; dicendum, quod falsum est; quia facere per unionem, quod asinus fieret Deus vel aliquod aliud[^18] brutum, potius dedeceret divinam potentiam et sapientiam, quam commendaret. Facere autem, quod homo sit Deus, in nullo praeiudicat nec potentiae nec sapientiae, cum homo natus sit effici deiformis. — Nec valet illud quod obiicit, quod magis manifestatur divina potentia et sapientia in conditione universitatis quam in conditione
 
 <!-- page 39 -->
 
-datur, et magis manifestatur in omnibus simul quam in aliqua earum per se; non sic autem est de assumtione, sicut visum est.
+alicuius suae partis; pro eo quod decet divinam potentiam et sapientiam non solum producere ad esse creaturas magis nobiles, sed etiam minus nobiles; et ideo tam in his quam in illis commen- datur, et magis manifestatur in omnibus simul quam in aliqua earum per se; non sic autem est de assumtione, sicut visum est.
 
 ### Scholion
 

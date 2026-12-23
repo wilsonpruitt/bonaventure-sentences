@@ -6,9 +6,9 @@ distinctio: 35
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the text of the Master"
-printed_pages: [613, 614, 615, 616]
-pdf_pages: [203, 204, 205, 206]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 613–616"
+printed_pages: [614, 615, 616]
+pdf_pages: [204, 205, 206]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 614–616"
 line_start: 19688
 line_end: 19945
 has_scholion: false
@@ -25,7 +25,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 613 -->
+<!-- page 614 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -47,11 +47,13 @@ Item quaeritur de hoc quod dicit: *Amodo tractandum est de scientia et voluntate
 
 Item quaeritur de hoc quod dicit, quod *divina scientia diversa sortitur nomina*, quae scilicet sunt scientia[^6], praescientia vel praevidentia, dispositio, praedestinatio, providentia. Quaeritur[^7], quomodo distinguuntur haec nomina; et videtur quod insufficienter enumeret, quia non solum est ponere in divinis praedestinationem, verum etiam reprobationem.
 
-**Respondeo:** Dicendum, quod huiusmodi nomina distinguuntur sic: divina cognitio potest considerari in se, aut in comparatione ad creaturas. Si in se: aut prout dicit pure cognitionem per modum speculationis, aut prout dicit speculationem iunctam affectioni. Primo modo est scientia, secundo modo est sapientia. Vel sic: aut[^8] dicit cognitionem simplicem, aut per rationem nobilissimam. Primo modo scientia, secundo modo sapientia[^9]. — Si autem consideretur in comparatione ad res, hoc potest esse dupliciter: aut connotat eventum, et sic praescientia; aut effectum, et hoc dupliciter: aut in conservando sive gubernando, et sic providentia; aut in efficiendo, et hoc dupliciter: aut quantum ad bonum naturae et sic dispositio; aut quantum ad bonum superadditum, et sic praedestinatio, aut quantum ad eius privationem, et sic reprobatio. Sed quia privatio gratiae non est effectus, sed defectus, ideo reprobatio non hic numeratur, sed continetur sub praescientiae nomine, et ipsum sibi appropriat.
-
-Unde divisio potest sic formari: cognitio Dei aut est in se, aut in comparatione: si in se, aut per rationem nobilissimam, et sic sapientia; aut per qualemcumque rationem, et sic est scientia. Si in comparatione: aut eventuum, et sic praescientia; aut eventuum et effectuum, et hoc vel in gubernando, et sic est providentia; vel in efficiendo, et sic, si respectu cuiuscumque naturae sit, est dispositio; si respectu rationalis, sic praedestinatio; aut eventuum et effectuum et defectuum, et sic reprobatio, quae est praescientia nominata.
+**Respondeo:** Dicendum, quod huiusmodi nomina distinguuntur sic: divina cognitio potest considerari in se, aut in comparatione ad creaturas. Si in se: aut prout dicit pure cognitionem per modum speculationis, aut prout dicit speculationem iunctam affectioni. Primo modo est scientia, secundo modo est sapientia. Vel sic: aut[^8] dicit cognitionem simplicem,
 
 <!-- page 615 -->
+
+aut per rationem nobilissimam. Primo modo scientia, secundo modo sapientia[^9]. — Si autem consideretur in comparatione ad res, hoc potest esse dupliciter: aut connotat eventum, et sic praescientia; aut effectum, et hoc dupliciter: aut in conservando sive gubernando, et sic providentia; aut in efficiendo, et hoc dupliciter: aut quantum ad bonum naturae et sic dispositio; aut quantum ad bonum superadditum, et sic praedestinatio, aut quantum ad eius privationem, et sic reprobatio. Sed quia privatio gratiae non est effectus, sed defectus, ideo reprobatio non hic numeratur, sed continetur sub praescientiae nomine, et ipsum sibi appropriat.
+
+Unde divisio potest sic formari: cognitio Dei aut est in se, aut in comparatione: si in se, aut per rationem nobilissimam, et sic sapientia; aut per qualemcumque rationem, et sic est scientia. Si in comparatione: aut eventuum, et sic praescientia; aut eventuum et effectuum, et hoc vel in gubernando, et sic est providentia; vel in efficiendo, et sic, si respectu cuiuscumque naturae sit, est dispositio; si respectu rationalis, sic praedestinatio; aut eventuum et effectuum et defectuum, et sic reprobatio, quae est praescientia nominata.
 
 #### DUB. IV.
 
@@ -63,11 +65,13 @@ Verumtamen illud hodie communiter non tenetur. Dicimus enim, Deum esse suam acti
 
 #### DUB. V.
 
-Item quaeritur de hoc quod dicit: *Si nulla fuissent futura, esset tamen in Deo scientia eadem.* Videtur enim male dicere, quia scientia nostra ponit res, et quando non ponit, non est scientia, sed opinio vel alia acceptio minus nobilis[^16]: ergo cum de nobilitate scientiae sit ponere rem, videtur multo fortius, quod divina scientia ponat, quae est nobilissima.
-
-**Respondeo:** Ad hoc breviter dicendum, quod est scientia, qua habeo cognitionem de re, et est scientia, qua scio rem esse[^17]. Prima scientia nec in nobis, nec in Deo ponit existentiam rei in proprio genere, nec de praesenti, nec de futuro; quod patet, quia artifex habet cognitionem faciendi domum, quam nunquam faciet. Secunda vero scientia ponit rem tam in Deo quam in nobis; sed in nobis, quia dependet, in Deo, quia connotat[^18]. Et quantum ad primum modum loquitur Magister, quod eadem scientia esset, sed non respectu eiusdem, et respectu tot, respectu quot modo est quantum ad secundum modum.
+Item quaeritur de hoc quod dicit: *Si nulla fuissent futura, esset tamen in Deo scientia eadem.* Videtur enim male dicere, quia scientia nostra ponit res, et quando
 
 <!-- page 616 -->
+
+non ponit, non est scientia, sed opinio vel alia acceptio minus nobilis[^16]: ergo cum de nobilitate scientiae sit ponere rem, videtur multo fortius, quod divina scientia ponat, quae est nobilissima.
+
+**Respondeo:** Ad hoc breviter dicendum, quod est scientia, qua habeo cognitionem de re, et est scientia, qua scio rem esse[^17]. Prima scientia nec in nobis, nec in Deo ponit existentiam rei in proprio genere, nec de praesenti, nec de futuro; quod patet, quia artifex habet cognitionem faciendi domum, quam nunquam faciet. Secunda vero scientia ponit rem tam in Deo quam in nobis; sed in nobis, quia dependet, in Deo, quia connotat[^18]. Et quantum ad primum modum loquitur Magister, quod eadem scientia esset, sed non respectu eiusdem, et respectu tot, respectu quot modo est quantum ad secundum modum.
 
 #### DUB. VI.
 
@@ -79,7 +83,7 @@ Item quaeritur de hoc quod dicit, quod *omnia sunt Deo praesentia, non solum qua
 
 ## English
 
-<!-- page 613 -->
+<!-- page 614 -->
 
 ### DOUBTS CONCERNING THE TEXT OF THE MASTER.
 
@@ -99,11 +103,13 @@ Likewise it is asked concerning what he says: *Henceforth there must be treatmen
 
 Likewise it is asked concerning what he says, that *the divine knowledge is allotted diverse names*, namely *knowledge*[^6], *foreknowledge* or *forevision*, *disposition*, *predestination*, *providence*. It is asked[^7] how these names are distinguished; and it seems that he enumerates insufficiently, because in divine matters it is to be posited not only predestination but also reprobation.
 
-**I respond:** It must be said that names of this kind are distinguished thus: divine knowing can be considered in itself, or in comparison to creatures. If in itself: either insofar as it says purely a knowing in the manner of speculation, or insofar as it says speculation joined to affection. In the first way it is *knowledge*, in the second way it is *wisdom*. Or thus: either[^8] it says simple knowing, or [knowing] through the most noble account. In the first way knowledge, in the second way wisdom[^9]. — But if it be considered in comparison to things, this can be twofold: either it connotes the event, and so *foreknowledge*; or the effect, and this twofold: either in conserving or governing, and so *providence*; or in effecting, and this twofold: either as regards the good of nature and so *disposition*; or as regards the superadded good, and so *predestination*, or as regards its privation, and so *reprobation*. But because the privation of grace is not an effect but a defect, therefore reprobation is not numbered here, but is contained under the name of foreknowledge, and [the latter] appropriates it to itself.
-
-Hence the division can be formed thus: the knowing of God either is in itself, or in comparison: if in itself, either through the most noble account, and so wisdom; or through whatever account, and so it is knowledge. If in comparison: either of events, and so foreknowledge; or of events and effects, and this either in governing, and so it is providence; or in effecting, and so, if it is with respect to any nature whatsoever, it is disposition; if with respect to the rational, so predestination; or of events and effects and defects, and so reprobation, which is named foreknowledge.
+**I respond:** It must be said that names of this kind are distinguished thus: divine knowing can be considered in itself, or in comparison to creatures. If in itself: either insofar as it says purely a knowing in the manner of speculation, or insofar as it says speculation joined to affection. In the first way it is *knowledge*, in the second way it is *wisdom*. Or thus: either[^8] it says simple knowing, or [knowing] through the most noble account.
 
 <!-- page 615 -->
+
+In the first way knowledge, in the second way wisdom[^9]. — But if it be considered in comparison to things, this can be twofold: either it connotes the event, and so *foreknowledge*; or the effect, and this twofold: either in conserving or governing, and so *providence*; or in effecting, and this twofold: either as regards the good of nature and so *disposition*; or as regards the superadded good, and so *predestination*, or as regards its privation, and so *reprobation*. But because the privation of grace is not an effect but a defect, therefore reprobation is not numbered here, but is contained under the name of foreknowledge, and [the latter] appropriates it to itself.
+
+Hence the division can be formed thus: the knowing of God either is in itself, or in comparison: if in itself, either through the most noble account, and so wisdom; or through whatever account, and so it is knowledge. If in comparison: either of events, and so foreknowledge; or of events and effects, and this either in governing, and so it is providence; or in effecting, and so, if it is with respect to any nature whatsoever, it is disposition; if with respect to the rational, so predestination; or of events and effects and defects, and so reprobation, which is named foreknowledge.
 
 #### DOUBT IV.
 
@@ -115,11 +121,13 @@ Yet today this is not commonly held. For we say that God is his action, as for i
 
 #### DOUBT V.
 
-Likewise it is asked concerning what he says: *If no things were going to be, there would yet be in God the same knowledge.* For he seems to speak ill, because our knowledge posits the things, and when it does not posit, it is not knowledge but opinion or some other less-noble acceptation[^16]: therefore since it pertains to the nobility of knowledge to posit the thing, it seems much more strongly that the divine knowledge, which is most noble, would posit.
-
-**I respond:** To this it must be said briefly that there is a knowledge by which I have a cognition of a thing, and there is a knowledge by which I know that the thing is[^17]. The first knowledge neither in us nor in God posits the existence of the thing in its proper genus, neither of the present nor of the future; which is plain, because the artisan has the cognition of building a house, which he will never build. But the second knowledge posits the thing both in God and in us; but in us, because it depends, in God, because it connotes[^18]. And as regards the first mode the Master speaks, [namely] that the same knowledge would be, but not with respect to the same, and with respect to as many, with respect to as many as it is now, as regards the second mode.
+Likewise it is asked concerning what he says: *If no things were going to be, there would yet be in God the same knowledge.*
 
 <!-- page 616 -->
+
+For he seems to speak ill, because our knowledge posits the things, and when it does not posit, it is not knowledge but opinion or some other less-noble acceptation[^16]: therefore since it pertains to the nobility of knowledge to posit the thing, it seems much more strongly that the divine knowledge, which is most noble, would posit.
+
+**I respond:** To this it must be said briefly that there is a knowledge by which I have a cognition of a thing, and there is a knowledge by which I know that the thing is[^17]. The first knowledge neither in us nor in God posits the existence of the thing in its proper genus, neither of the present nor of the future; which is plain, because the artisan has the cognition of building a house, which he will never build. But the second knowledge posits the thing both in God and in us; but in us, because it depends, in God, because it connotes[^18]. And as regards the first mode the Master speaks, [namely] that the same knowledge would be, but not with respect to the same, and with respect to as many, with respect to as many as it is now, as regards the second mode.
 
 #### DOUBT VI.
 

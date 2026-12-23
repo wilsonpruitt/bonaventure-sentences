@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum imago in divinis secundum substantiam an secundum relationem dicatur"
 title_en: "Whether 'image' is said in divine matters according to substance or according to relation"
-printed_pages: [541, 542]
-pdf_pages: [131, 132]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 541–542"
+printed_pages: [539, 540, 541]
+pdf_pages: [129, 130, 131]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 539–541"
 has_scholion: true
 has_apparatus: true
 line_start: 12163
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 541 -->
+<!-- page 539 -->
 
 ### Articulus I.
 #### *De appropriatione Hilarii.*
@@ -54,11 +54,13 @@ Quod autem imago dicatur secundum substantiam, ostenditur hoc modo.
 
 2. Item, Hilarius tertio *de Trinitate*[^5]: «Imago sola non est», ergo imago in divinis est cum alio[^6]; sed essentia non est cum alio: ergo etc.
 
-3. Item, hoc ipsum videtur per definitionem imaginis, quia Hilarius[^7] dicit, quod «imago est rei ad rem coaequandam» etc.; sed res, quae coaequatur rei, est persona: ergo imago est personae ad personam. Sed quod dicit respectum unius ad alterum dicitur secundum relationem: ergo et imago.
+3. Item, hoc ipsum videtur per definitionem imaginis, quia Hilarius[^7] dicit, quod «imago est rei ad
+
+<!-- page 540 -->
+
+rem coaequandam» etc.; sed res, quae coaequatur rei, est persona: ergo imago est personae ad personam. Sed quod dicit respectum unius ad alterum dicitur secundum relationem: ergo et imago.
 
 4. Item, hoc videtur per etymologiam. Imago enim dicitur quasi *imitago*[^8]: ergo ubi est ratio imaginis, ibi est imitatio; sed divina essentia non imitatur aliquid, quia omne tale est ab aliquo: ergo imago non dicitur secundum substantiam vel essentiam.
-
-<!-- page 542 -->
 
 ### Conclusio.
 
@@ -78,7 +80,11 @@ Tamen potest dici, quod uterque loquitur de imagine creata, quae cum sit respect
 
 *3.* Ad illud ergo quod obiicitur, quod exemplar dicitur essentialiter, ergo etc.; dicendum, quod non est simile, quia tota Trinitas est principium. Et ideo quia exemplar rationem producentis dicit — unde secundum substantiam dicitur et convenit toti Trinitati, sed non tota Trinitas est principiata — et quia imago dicit rationem producti proprie: ideo non convenit toti Trinitati nec dicitur secundum substantiam.
 
-*4.* Ad illud quod obiicitur, quod ad hoc, quod sit imago, debet exprimere distinctionem et ordinem; dicendum, quod illud verum est in imagine, quae est imago rei habentis distinctionem et ordinem, sicut habet homo in partibus[^14][^15], et tota Trinitas in personis; sed cum res, cuius est imago, non habeat distinctionem, ut puta una persona, non oportet sic exprimi. — Vel potest dici, quod illud verum est, quando imago substantialiter differt. Tunc enim ad hoc, quod expresse exprimat, necesse est imitari in conditionibus consequentibus substantiam: sed cum imitatur in eadem forma substantiae, non oportet.
+*4.* Ad illud quod obiicitur, quod ad hoc, quod sit imago, debet exprimere distinctionem et ordinem; dicendum, quod illud verum est in imagine, quae est imago rei habentis distinctionem et ordinem, sicut habet homo in partibus[^14][^15], et tota Trinitas in personis; sed cum res, cuius est imago, non habeat distinctionem, ut puta una persona, non oportet sic
+
+<!-- page 541 -->
+
+exprimi. — Vel potest dici, quod illud verum est, quando imago substantialiter differt. Tunc enim ad hoc, quod expresse exprimat, necesse est imitari in conditionibus consequentibus substantiam: sed cum imitatur in eadem forma substantiae, non oportet.
 
 ### Scholion
 
@@ -92,7 +98,7 @@ Tamen potest dici, quod uterque loquitur de imagine creata, quae cum sit respect
 
 ## English
 
-<!-- page 541 -->
+<!-- page 539 -->
 
 ### Article I. *On the appropriation of Hilary.*
 ### Question I. *Whether 'image' is said in divine matters according to substance, or according to relation.*
@@ -113,11 +119,13 @@ That *image* is said according to substance is shown thus.
 
 2. Likewise, Hilary, in the third book *On the Trinity*[^5]: "An image alone does not exist," therefore an image in the divine is *with another*[^6]; but the essence is not with another: therefore etc.
 
-3. Likewise, this same point seems [to follow] by the definition of *image*, since Hilary[^7] says that "an image is a thing's [relation] to a thing for the sake of co-equating" etc.; but the thing that is co-equated to a thing is a person: therefore *image* is of person to person. But what expresses the regard of one to another is said according to relation: therefore *image* also.
+3. Likewise, this same point seems [to follow] by the definition of *image*, since Hilary[^7] says that "an image is a thing's [relation] to a thing for the sake of co-equating" etc.;
+
+<!-- page 540 -->
+
+but the thing that is co-equated to a thing is a person: therefore *image* is of person to person. But what expresses the regard of one to another is said according to relation: therefore *image* also.
 
 4. Likewise, this is shown by etymology. For *image* (*imago*) is so called as if *imitago*[^8]: therefore wherever the account of an image is, there imitation is; but the divine essence does not imitate anything, since every such thing is from another: therefore *image* is not said according to substance or essence.
-
-<!-- page 542 -->
 
 ### Conclusion.
 
@@ -137,7 +145,11 @@ Yet it can be said that each speaks of the created image, which, since it is wit
 
 *3.* To that which is objected, that *exemplar* is said essentially, therefore etc.; it must be said that the case is not the same, since the whole Trinity is the principle. And therefore, since *exemplar* expresses the account of the producer — whence it is said according to substance and applies to the whole Trinity, but the whole Trinity is not principiated — and since *image* properly expresses the account of the produced: therefore it does not apply to the whole Trinity nor is it said according to substance.
 
-*4.* To that which is objected, that for there to be an *image*, it must express distinction and order; it must be said that this is true of an image which is the image of a thing having distinction and order, as a man has [distinction and order] in his parts[^14][^15], and the whole Trinity in the persons; but since the thing of which it is the image does not have distinction, as for instance one person, it is not necessary that it be expressed thus. — Or it can be said that this is true when the image differs substantially. For then, in order that it expressly express, it is necessary to imitate in the conditions consequent upon the substance: but when it imitates in the same form of substance, this is not necessary.
+*4.* To that which is objected, that for there to be an *image*, it must express distinction and order; it must be said that this is true of an image which is the image of a thing having distinction and order, as a man has [distinction and order] in his parts[^14][^15], and the whole Trinity in the persons; but since the thing of which it is the image does not have distinction, as for instance one person, it is not necessary that it be expressed thus.
+
+<!-- page 541 -->
+
+— Or it can be said that this is true when the image differs substantially. For then, in order that it expressly express, it is necessary to imitate in the conditions consequent upon the substance: but when it imitates in the same form of substance, this is not necessary.
 
 ### Scholion
 

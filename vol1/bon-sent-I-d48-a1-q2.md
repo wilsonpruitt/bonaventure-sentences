@@ -26,7 +26,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 833 -->
+
+<!-- page 853 -->
 
 ### Quaestio II. *Utrum conformitas voluntatis nostrae ad divinam faciat eam iustam.*
 
@@ -44,7 +45,7 @@ Secundo quaeritur, utrum conformitas voluntatis nostrae ad divinam faciat eam iu
 
 1. Magister[^5] dicit, et est verbum Augustini, quod « voluntas Dei bona per hominum malas voluntates impletur »; sed unus effectus non procedit ab una causa per aliam, nisi illae causae ad invicem conformentur: ergo contingit malam voluntatem divinae conformari.
 
-<!-- page 834 -->
+<!-- page 854 -->
 
 2. Item, conformitas voluntatum consistit in volendo et nolendo idem; sed impius potest velle et nolle quod Deus vult et non vult, ut ponit exemplum Augustinus[^6] de pravo filio, qui vult patrem mori, quod et Deus vult: ergo conformitas non facit voluntatem iustam.
 

@@ -7,9 +7,9 @@ pars: 2
 type: dubia
 title_la: "Dubia circa litteram Magistri (Pars II)"
 title_en: "Doubts concerning the text of the Master (Pars II)"
-printed_pages: [665, 666]
-pdf_pages: [255, 256]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 665–666"
+printed_pages: [664, 665, 666]
+pdf_pages: [254, 255, 256]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 664–666"
 line_start: 24645
 line_end: 24846
 has_apparatus: true
@@ -25,7 +25,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 665 -->
+<!-- page 664 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -41,7 +41,11 @@ In parte ista sunt dubitationes circa litteram et primo de hoc quod dicit Magist
 
 Item quaeritur de hoc quod dicit Augustinus in littera, quod *movet creaturam corporalem per tempus et locum.* Videtur enim mala ista divisio Augustini, primo, quia a Philosopho ponitur nulla mutatio secundum tempus. Et iterum, sua divisio non videtur sufficiens, quia Philosophus ponit sex species motus[^2].
 
-**Respondeo:** Dicendum, quod secundum Philosophum omnis species motus ad hunc duplicem motum reducitur, scilicet ad motum ad situm, et ad motum ad formam; Augustinus autem motum ad situm intelligit per motum secundum locum, qui est entis perfecti et completi, sine deperditione vel innovatione sive circa qualitatem sive proprietatem substantiae, eatenus qua ad situm est, nisi pariter sit ad formam. Motum autem ad formam, qui subdividitur per quinque species, comprehendit sub mutatione secundum tempus propter hoc, quod de se dicit mensuram variabilem et rei variabilis[^3]. Unde omnem mutationem, quae est secundum proprietates rei absolutas et intrinsecas, sive secundum qualitates corporales sive secundum spirituales, ut sunt affectiones in animabus, ipse vocat mutationem secundum tempus. Et ita patet ratio divisionis et sufficientia[^4].
+**Respondeo:** Dicendum, quod secundum Philosophum omnis species motus ad hunc duplicem motum reducitur, scilicet ad motum ad situm, et ad motum ad formam; Augustinus autem motum ad situm intelligit per motum secundum locum, qui est entis perfecti et completi, sine deperditione vel innovatione sive circa qualitatem sive proprietatem substantiae, eatenus qua ad situm est, nisi pariter sit ad formam. Motum autem ad formam, qui subdividitur per quinque species, comprehendit sub mutatione secundum tempus propter hoc, quod de se dicit mensuram variabilem et rei variabilis[^3]. Unde omnem mutationem, quae est secundum proprietates rei absolutas et intrinsecas, sive secundum qualitates
+
+<!-- page 665 -->
+
+corporales sive secundum spirituales, ut sunt affectiones in animabus, ipse vocat mutationem secundum tempus. Et ita patet ratio divisionis et sufficientia[^4].
 
 #### DUB. III.
 
@@ -71,7 +75,7 @@ Propter hoc dicendum, quod similitudo sive intentio in anima habet comparari ad 
 
 ## English
 
-<!-- page 665 -->
+<!-- page 664 -->
 
 ### DOUBTS CONCERNING THE TEXT OF THE MASTER.
 
@@ -85,7 +89,11 @@ In this part there are doubts concerning the text, and first concerning what the
 
 Likewise it is asked concerning what Augustine says in the text, that *he moves the bodily creature through time and place.* For this division of Augustine's seems faulty, first, because by the Philosopher no change according to time is posited. And again, his division does not seem sufficient, because the Philosopher posits six species of motion[^2].
 
-**I respond:** It must be said that according to the Philosopher every species of motion is reduced to this twofold motion, namely to motion to position (*ad situm*) and to motion to form (*ad formam*); but Augustine understands motion to position by motion according to place, which is of a perfect and complete being, without loss or innovation either as regards quality or property of substance, in so far as it is to position, unless it be equally to form. But motion to form, which is subdivided through five species, he comprehends under change according to time, on account of this, that of itself it says a measure that is variable and of a variable thing[^3]. Hence every change which is according to the absolute and intrinsic properties of a thing, whether according to bodily qualities or according to spiritual ones, such as the affections in souls, he himself calls change according to time. And so the account of the division and its sufficiency is plain[^4].
+**I respond:** It must be said that according to the Philosopher every species of motion is reduced to this twofold motion, namely to motion to position (*ad situm*) and to motion to form (*ad formam*); but Augustine understands motion to position by motion according to place, which is of a perfect and complete being, without loss or innovation either as regards quality or property of substance, in so far as it is to position, unless it be equally to form. But motion to form, which is subdivided through five species, he comprehends under change according to time, on account of this, that of itself it says a measure that is variable and of a variable thing[^3]. Hence every change which is according to the absolute and intrinsic properties of a thing, whether according to bodily qualities or according to spiritual ones, such as the affections in souls, he himself calls change according to time.
+
+<!-- page 665 -->
+
+And so the account of the division and its sufficiency is plain[^4].
 
 #### DOUBT III.
 
@@ -101,9 +109,11 @@ Likewise it is asked concerning what he says, that *the same wisdom is in two pe
 
 **I respond:** It must be said that for this some have wished to say that the same created wisdom would be in two wise persons, and they give this to be understood through two suppositions. One is that the species of a thing in the soul does not differ in essence from the thing outside. The other supposition is that two wise persons can know the same thing, namely one *enuntiabile*, which has been said to be singular. And this last [point] needs no persuasion; but they first show that it is the same, because a thing is known through the same things by which the thing has being[^9]. If therefore a thing has being through its form, therefore [it has it] also to be known; and the form of the thing is truly in the soul, and since the intellect knows through that form, and it happens that two persons know and think altogether the same, that [form] is not only a true form but also one. And that this is true they persuade through this, that if a form can according to truth produce a like form in matter and make itself in foreign matter, why is it not similar in the soul, which is more apt for receiving? Hence they also say that Augustine thought thus.
 
-Hence they say that wisdom is not after the manner of the other properties. — But this position deviates from Augustine, because Augustine[^10] wishes, and the other Saints, that to be in plural altogether-distinct things does not befit one and the same creature except by miracle. And again, this position is founded upon a falsehood[^11]: because if the truth of being-an-ass were in the soul, why would the soul not be said to be an ass? And again, even if there were [such a] truth, still it would not be the same, because no form, when it generates itself, generates itself altogether the same, but of necessity the essence is multiplied in the generating and the generated, except in God: and it does not avail to the proposition.
+Hence they say that wisdom is not after the manner of the other properties. — But this position deviates from Augustine, because Augustine[^10] wishes, and the other Saints, that to be in plural altogether-distinct things does not befit one and the same creature except by miracle. And again, this position is founded upon a falsehood[^11]: because if the truth of being-an-ass were in the soul, why would the soul not be said to be an ass? And again, even if there were [such a] truth, still it would not be the same, because no form, when it generates itself, generates itself altogether the same, but of necessity the essence is multiplied in the generating and the generated, except in God:
 
 <!-- page 666 -->
+
+and it does not avail to the proposition.
 
 And therefore the second mode of speaking is that Augustine understands [this] of uncreated wisdom, which is in the wise and reaches everywhere on account of its purity. — But since Augustine intends to set an example in creatures, this still does not seem to be according to his understanding. And again, he himself says that that wisdom is equal in two persons who are equally wise, but not in others: therefore he seems to speak of a habit.
 

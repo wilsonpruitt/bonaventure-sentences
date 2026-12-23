@@ -6,11 +6,11 @@ distinctio: 5
 type: littera
 title_la: "Distinctio V — textus Magistri Sententiarum"
 title_en: "Distinction V — text of the Master of the Sentences"
-printed_pages: [108, 109, 110]
-pdf_pages: [210, 211, 212]
+printed_pages: [107, 108, 109]
+pdf_pages: [209, 210, 211]
 line_start: 25061
 line_end: 25618
-source: "Petri Lombardi Sententiarum Libri IV, Liber I, Dist. V (as printed in S. Bonaventurae, Opera Omnia, Tomus I, Quaracchi 1882, pp. 108–110)"
+source: "Petri Lombardi Sententiarum Libri IV, Liber I, Dist. V (as printed in S. Bonaventurae, Opera Omnia, Tomus I, Quaracchi 1882, pp. 107–109)"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 25061-25618), fresh literal English translation, full apparatus from raw OCR (39 entries from p.108-110 footer blocks), [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch)"
@@ -23,7 +23,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 108 -->
+
+<!-- page 107 -->
 
 ### Distinctio V.
 
@@ -43,7 +44,7 @@ Ita etiam non est dicendum, quod divina essentia genuit Filium, quia cum Filius 
 
 Praedictis autem videtur contrarium esse quod dicit Augustinus in libro septimo *de Trinitate*[^14]: «Hoc, inquit, est Deo esse quod sapere; unde Pater et Filius simul sunt una sapientia, quia una essentia: et singillatim sapientia de sapientia, sicut essentia de essentia». Ecce his verbis aperte dicit Augustinus, sapientiam de sapientia et essentiam de essentia, ubi videtur significare, quod sapientia sapientiam et essentia es-
 
-<!-- page 109 -->
+<!-- page 108 -->
 
 sentiam genuerit. Idem in libro *de Fide ad Petrum*[^15] ait: «Sic Christum Dei Filium, id est unam ex Trinitate personam, Deum verum crede, ut divinitatem eius de natura Patris natam esse non dubites». Hic videtur dicere, quod natura Filii sit nata de natura Patris. Idem etiam in libro decimo quinto *de Trinitate*[^16] ait: «Dicitur Filius consilium de consilio et voluntas de voluntate, sicut substantia de substantia, sapientia de sapientia». Et hic videtur dicere, quod substantia sit genita de substantia et sapientia de sapientia. Sed hoc[^17] ita determinamus: «sapientia de sapientia, et substantia de substantia est», id est Filius, qui est sapientia, qui est substantia, est de Patre, qui est eadem substantia et sapientia; et Filius, qui est divinitas, natus est de Patre, qui est natura divina. Et ut expressius dicamus, dicimus, Filium sapientiam esse de Patre sapientia, et dicimus, Filium substantiam esse genitum de Patre et a Patre substantia. Quod autem ita intelligi debeat Augustinus, ostendit in libro septimo *de Trinitate*[^18] dicens: «Pater ipse sapientia est; et dicitur Filius sapientia Patris, quomodo dicitur lumen Patris, id est, sicut lumen de lumine et uterque unum lumen, sic intelligatur sapientia de sapientia; et uterque una sapientia et una essentia». Item[^19]: «Ideo Christus dicitur virtus et sapientia Dei, quia de Patre, virtute et sapientia, etiam ipse virtus et sapientia est, sicut ipse lumen de Patre lumine est, et ipse fons vitae est apud Deum Patrem, fontem vitae. Filius ergo sapientia de Patre sapientia est, sicut Filius lumen de Patre lumine, et Deus Filius de Deo Patre, ut et singulus sit lumen et singulus Deus et singulus sapientia, et simul unum lumen, unus Deus, una sapientia». Ecce his verbis manifeste aperit Augustinus, ex quo sensu accipienda sint praedicta verba et his similia, scilicet cum dicitur: substantia de substantia, vel substantia genuit substantiam.
 
@@ -51,7 +52,7 @@ Huic vero etiam id contrarium videtur, quod Hilarius ait in quarto libro *de Tri
 
 Sed quia haec verba sane vult intelligi, ipse idem dicit in quarto libro[^24]: «Intelligentia dictorum ex causis est assumenda dicendi, quia non sermoni res, sed rei est sermo subiectus». Haec ergo verba ita intelligi possunt: nihil habet Filius nisi natum, id est, nihil habet secundum quod Deus est, nisi quod nascendo accepit, et ipse nascendo Patris in se subsistentem habuit naturam. Unde idem Hilarius addit in quinto libro[^25]: «Eandem naturam habet genitus, quam ille qui genuit, ita tamen, ut natus non sit ille qui genuit (nam quomodo erit Pater ipse, cum genitus sit?), sed in his ipsis subsistat ille qui genitus est, in quibus totus est ipse qui genuit; quia non est aliunde qui genitus est. Et ideo non refertur ad aliud quod in uno subsistit ex uno. Ac sic in generatione Filii et naturam suam, ut ita dicam, sequitur indemutabilis Deus indemutabilem gignens Deum, nec naturam suam deserit ex indemutabili Deo indemutabilis Dei perfecta nativitas. Subsistentem ergo in eo Dei naturam intelligamus, cum in Deo Deus insit; nec praeter eum qui Deus est, quisquam Deus alius sit, quia ipse Deus,
 
-<!-- page 110 -->
+<!-- page 109 -->
 
 et in eo Deus». Naturae ergo Dei Patris veritas in Deo Filio esse docetur, cum in eo Deus intelligatur[^26] esse, qui Deus est. Est enim unus in uno et unus ab uno.
 
@@ -81,7 +82,7 @@ So also it is not to be said that the divine essence begot the Son, because sinc
 
 But to what has been said it seems contrary that Augustine says in the seventh book *On the Trinity*[^14]: «This», he says, «for God is to-be the same as to-be-wise; whence the Father and the Son together are one wisdom, because one essence: and severally wisdom from wisdom, just as essence from essence.» Behold, in these words Augustine plainly says wisdom from wisdom and essence from essence, where he seems to signify that wisdom begot wisdom and essence
 
-<!-- page 109 -->
+<!-- page 108 -->
 
 begot essence. The same in the book *On Faith to Peter*[^15] says: «So believe Christ the Son of God, that is, one person of the Trinity, true God, that you may not doubt his divinity to be born of the nature of the Father.» Here he seems to say that the nature of the Son was born of the nature of the Father. The same also in the fifteenth book *On the Trinity*[^16] says: «The Son is called counsel from counsel and will from will, just as substance from substance, wisdom from wisdom.» And here he seems to say that substance was begotten from substance and wisdom from wisdom. But this[^17] we so determine: «Wisdom is from wisdom, and substance is from substance», that is, the Son, who is wisdom, who is substance, is from the Father, who is the same substance and wisdom; and the Son, who is divinity, was born of the Father, who is the divine nature. And to speak more expressly, we say that the Son is wisdom from the Father wisdom, and we say that the Son is substance begotten from the Father and by the Father substance. That this is so to be understood Augustine shows in the seventh book *On the Trinity*[^18] saying: «The Father himself is wisdom; and the Son is called the wisdom of the Father, in the manner in which he is called the light of the Father, that is, just as light from light and both one light, so let wisdom be understood from wisdom; and both one wisdom and one essence.» Likewise[^19]: «Therefore Christ is called the power and wisdom of God, because from the Father, [who is] power and wisdom, he himself also is power and wisdom, just as he himself is light from the Father light, and he himself is the fount of life with God the Father, the fount of life. The Son therefore is wisdom from the Father wisdom, just as the Son is light from the Father light, and God the Son from God the Father, so that each singly is light and singly God and singly wisdom, and together one light, one God, one wisdom.» Behold in these words Augustine manifestly opens up by what sense the aforesaid words and the like are to be received, namely when it is said: substance from substance, or substance begot substance.
 
@@ -89,7 +90,7 @@ But to this also that seems contrary which Hilary says in the fourth book *On th
 
 But because he wishes these words to be soundly understood, he himself says in the fourth book[^24]: «The understanding of things said is to be taken from the causes of speaking, because the thing is not subject to the speech, but the speech to the thing.» These words therefore can be so understood: the Son has nothing except as born, that is, he has nothing according to which he is God, except what he received in being born, and he himself in being born had the Father's nature subsisting in him. Whence the same Hilary adds in the fifth book[^25]: «The begotten has the same nature which he who begot has, yet so that he who begot is not born (for how will he himself be Father, if he is begotten?), but he who is begotten subsists in those very things in which he who begot is wholly himself; because he who is begotten is not from elsewhere. And therefore that which subsists in one from one is not referred to another. And so in the generation of the Son the unchangeable God, so to speak, follows his own nature, an unchangeable God begetting an unchangeable God, nor does the perfect nativity of the unchangeable God from the unchangeable God forsake its own nature. Therefore let us understand the nature of God subsisting in him, since in God God is within; and besides him who is God, there is no other God, because he himself is God,
 
-<!-- page 110 -->
+<!-- page 109 -->
 
 and in him is God.» The truth of the nature of God the Father is therefore taught to be in God the Son, since in him is understood[^26] to be God, who is God. For he is one in one and one from one.
 

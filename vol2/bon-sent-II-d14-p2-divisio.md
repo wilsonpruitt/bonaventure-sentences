@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 350 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XIV.
@@ -40,9 +41,11 @@ TEXTUM MAGISTRI VIDE SUPRA PAG. 334.
 
 ### DIVISIO TEXTUS.
 
-Supra egit Magister de productione insensibilium continentium, in hac parte agit de productione insensibilium contentorum. Et quoniam haec sunt in duplici differentia: quaedam enim intra caelos continentur ut materialia respectu generandarum rerum, sicut sunt elementa; quaedam vero ut activa, sicut sunt caelestia luminaria; ideo pars ista habet duas. In prima agit de distinctione elementorum; in secunda de productione luminarium, ibi: *Sequitur: Dixit Deus: Fiant luminaria.*
+Supra egit Magister de productione insensibilium continentium, in hac parte agit de productione insensibilium contentorum. Et quoniam haec sunt in duplici differentia: quaedam enim intra caelos continentur ut materialia respectu generandarum rerum, sicut sunt elementa; quaedam vero ut activa, sicut sunt caelestia
 
 <!-- page 351 -->
+
+luminaria; ideo pars ista habet duas. In prima agit de distinctione elementorum; in secunda de productione luminarium, ibi: *Sequitur: Dixit Deus: Fiant luminaria.*
 
 Prima pars habet duas. In prima determinat veritatem. In secunda solvit dubitationem, ibi: *Si autem quaeratur, ubi congregatae sunt aquae.*
 
@@ -67,6 +70,7 @@ Tertio quaeritur, utrum motus competat alicui caelo sine stellis.
 ---
 
 ## English
+
 <!-- page 350 -->
 
 ### COMMENTARY ON DISTINCTION XIV.
@@ -81,9 +85,11 @@ FOR THE TEXT OF THE MASTER SEE ABOVE, P. 334.
 
 ### DIVISION OF THE TEXT.
 
-Above, the Master treated of the production of insensible containing [bodies]; in this part he treats of the production of insensible contained [bodies]. And since these fall under a twofold difference — for some are contained within the heavens as material with respect to things to be generated, as are the elements; others as active [principles], as are the celestial luminaries — therefore this part has two [subdivisions]. In the first he treats of the distinction of the elements; in the second of the production of the luminaries, at: *There follows: God said: Let there be luminaries.*
+Above, the Master treated of the production of insensible containing [bodies]; in this part he treats of the production of insensible contained [bodies]. And since these fall under a twofold difference — for some are contained within the heavens as material with respect to things to be generated, as are the elements; others as active [principles], as are the celestial luminaries — therefore this part has two [subdivisions].
 
 <!-- page 351 -->
+
+In the first he treats of the distinction of the elements; in the second of the production of the luminaries, at: *There follows: God said: Let there be luminaries.*
 
 The first part has two [subdivisions]. In the first he determines the truth. In the second he resolves a doubt, at: *But if it be asked, where the waters were gathered.*
 

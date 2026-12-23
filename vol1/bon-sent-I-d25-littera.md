@@ -6,9 +6,9 @@ distinctio: 25
 type: littera
 title_la: "Distinctio XXV littera Magistri"
 title_en: "Lombard's text on Distinction XXV"
-printed_pages: [432, 433, 434]
-pdf_pages: [22, 23, 24]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 432–434 (Petri Lombardi Sententiarum Lib. I, Dist. XXV, capp. I–III). OCR source: raw/bonaventure_vol1_pt2_raw.txt (volume I, part 2)."
+printed_pages: [431, 432, 433, 434]
+pdf_pages: [21, 22, 23, 24]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 431–434 (Petri Lombardi Sententiarum Lib. I, Dist. XXV, capp. I–III). OCR source: raw/bonaventure_vol1_pt2_raw.txt (volume I, part 2)."
 has_scholion: false
 has_apparatus: true
 line_start: 1430
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 432 -->
+<!-- page 431 -->
 
 ### DISTINCTIO XXV.
 
@@ -34,7 +34,11 @@ format_version: 1
 
 Praeterea considerandum est, cum hoc nomen *persona*, ut praedictum est, secundum substantiam dicatur, quae sit intelligentia dicti, cum pluraliter profertur: tres personae, vel: duae personae, et cum dicitur: alia est persona Patris, alia est persona Filii, alia est persona Spiritus sancti. Si enim in his locutionibus *personae* vocabulum essentiae intelligentiam facit, plures essentias confiteri videmur, et ita plures deos. Si vero essentiae significationem ibi non tenet, alia est huius nominis ratio, cum dicitur: Pater est persona, vel Filius est persona; et alia, cum dicitur: Pater et Filius et Spiritus sanctus sunt tres personae; et cum dicitur: alia est persona Patris, alia Filii, et huiusmodi.
 
-«Persona enim, ut supra[^2] ait Augustinus, *ad se* dicitur, et idem est Deo esse personam quod esse, sicut idem est ei esse quod Deum esse». Unde manifeste colligitur, quod essentiam divinam praedicamus, dicentes: Pater est persona, Filius est persona, Spiritus sanctus est persona, id est divina essentia; et omnino unum et idem significatur nomine *personae*, id est essentia divina, cum dicitur: Pater est persona, et Filius est persona, quod significatur nomine *Dei*, cum dicitur: Pater est Deus, Filius est Deus. Ita etiam idem significatur, cum dicitur: Deus est Deus, et Deus est persona; utroque enim nomine essentia divina intelligitur, quia utrumque secundum substantiam dicitur.
+«Persona enim, ut supra[^2] ait Augustinus, *ad se* dicitur, et idem est Deo esse personam quod esse, sicut idem est ei esse quod
+
+<!-- page 432 -->
+
+Deum esse». Unde manifeste colligitur, quod essentiam divinam praedicamus, dicentes: Pater est persona, Filius est persona, Spiritus sanctus est persona, id est divina essentia; et omnino unum et idem significatur nomine *personae*, id est essentia divina, cum dicitur: Pater est persona, et Filius est persona, quod significatur nomine *Dei*, cum dicitur: Pater est Deus, Filius est Deus. Ita etiam idem significatur, cum dicitur: Deus est Deus, et Deus est persona; utroque enim nomine essentia divina intelligitur, quia utrumque secundum substantiam dicitur.
 
 Cum vero dicitur: Pater et Filius et Spiritus sanctus sunt tres personae, quid nomine *personae* significamus? An essentiam? Hoc enim videtur, si supra posita verba Augustini diligenter scrutemur. Supra enim dixit, quod «ideo tres personas dicimus, quia id quod persona est commune est tribus»[^3]. Et item: «quia Pater est persona, et Filius est persona, et Spiritus sanctus est persona, ideo tres personae dicuntur». Videtur ergo, eandem tenere significationem hoc nomen *persona*, cum dicitur: tres personae, quam habet, cum dicitur: Pater est persona, Filius est persona, Spiritus sanctus est persona; quia, ut ostendit Augustinus, hoc dicitur — id est tres personae — propter illud, quia id quod persona est commune est eis. Id ergo quod commune est eis, id est Patri et Filio et Spiritui sancto, videtur significari nomine *personae*, cum dicitur tres personae.
 

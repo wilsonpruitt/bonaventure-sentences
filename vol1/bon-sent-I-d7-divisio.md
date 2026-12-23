@@ -6,11 +6,11 @@ distinctio: 7
 type: divisio
 title_la: "Commentarius in Distinctionem VII — Divisio Textus et Tractatio Quaestionum"
 title_en: "Commentary on Distinction VII — Division of the Text and Treatment of the Questions"
-printed_pages: [134, 135]
-pdf_pages: [236, 237]
+printed_pages: [133, 134]
+pdf_pages: [235, 236]
 line_start: 29109
 line_end: 29242
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 134–135"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 133–134"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 29109-29242), fresh literal English translation, apparatus from raw OCR (8 entries from p.134-135 footer blocks), [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); 2026-05-10 Bucket 1 PDF recovery — p.134 footer band re-anchored from 600dpi PDF eyes-on (raw/vision/vol1/p-134.png, /tmp/p134-r600-236.png); confirmed all 8 anchor positions correct against PDF, resolved 2 [?] flags (body 'potentia' on p.134 left col + footnote 5 trailing flag — gerundivum sentence is complete)"
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 134 -->
+
+<!-- page 133 -->
 
 # COMMENTARIUS IN DISTINCTIONEM VII.
 
@@ -38,7 +39,7 @@ In praesenti distinctione ponit Magister dubitationem ex comparatione potentiae 
 
 Item prima pars habet quatuor particulas. In prima movet quaestionem, utrum posse et velle
 
-<!-- page 135 -->
+<!-- page 134 -->
 
 generare similiter comparentur ad personam Patris et Filii. Secundo, opponit contra solutionem per auctoritatem Augustini, ibi: *Sed vehementer nos movet, quod Augustinus etc.* Tertio, opponit contra praedictam auctoritatem per rationem, ibi: *Hoc autem non videtur quibusdam.* Quarto, redit supra auctoritatem, exponens ipsam[^1], ibi: *Quomodo ergo accipitur quod supra dictum est.*
 
@@ -59,7 +60,8 @@ Ad evidentiam eorum quae dicit Magister de potentia generandi, quatuor quaeruntu
 ---
 
 ## English
-<!-- page 134 -->
+
+<!-- page 133 -->
 
 # COMMENTARY ON DISTINCTION VII.
 
@@ -73,7 +75,7 @@ In the present distinction the Master sets out a doubt arising from the comparis
 
 Likewise the first part has four particles. In the first he raises the question, whether to be able and to will
 
-<!-- page 135 -->
+<!-- page 134 -->
 
 to generate are similarly compared to the person of the Father and of the Son. Secondly, he objects against the solution by the authority of Augustine, there: *But it greatly disturbs us, that Augustine etc.* Thirdly, he objects against the aforesaid authority by reason, there: *But this does not seem [right] to certain men.* Fourthly, he returns to the authority, expounding it[^1], there: *How then is what was said above to be taken.*
 

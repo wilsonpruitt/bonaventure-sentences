@@ -55,11 +55,7 @@ Quarto quaeritur, utrum latria sit virtus distincta a dulia. Et quod non, videtu
 
 **Respondeo:** Dicendum ad praedictorum intelligentiam, quod si nomen latriae secundum Augustinum, decimo *de Civitate Dei*[^9], importet cultum debitum maiestati divinae, nomen tamen duliae (*Dulia dicitur tripliciter.*) tripliciter dicitur. Uno modo dicitur dulia secundum quandam analogiam; alio modo secundum antonomasiam[^10]; et tertio modo secundum significationem propriam. Cum autem dicitur (*Dulia secundum analogiam.*) secundum analogiam, tunc importat cultum debitum naturae superiori, sive creaturae, sive Creatori, secundum aliquam rationem, secundum quam Creator communicat creaturae, utpote secundum rationem dominii; et hoc modo accipitur in Glossa super illud Psalmi[^11]: *In ecclesiis benedicite Deo Domino*, Glossa: « Deo, cui debetur latria; Domino, cui debetur dulia ». — Cum autem accipitur (*Dulia secundum antonomasiam.*) secundum antonomasiam, sic dicit debitam reverentiam creaturae unitae vel assumptae; per quem modum accipitur super illud Psalmi[^12]: *Adorate scabellum pedum eius*, ubi dicitur, quod dulia maior debetur solum humanitati Christi. — Cum autem accipitur dulia secundum (*Dulia proprie.*) significationem propriam, sic dicitur dulia honor vel reverentia debita rationali creaturae et exhibita[^13]; et illo modo consuevit dulia accipi secundum communem usum.
 
-Et hoc modo est quaestio, utrum latria et dulia sint diversae species virtutis; et ad hoc (*Conclusio.*) communiter respondetur, quod sic. — Et ratio huius est, (*Ratio.*) quia latria et dulia considerant exteriores cultus, qui
-
-<!-- page 221 -->
-
-formalem habent differentiam, secundum quod creaturae et Creatori exhibentur. Alius enim est modus adorandi Creatorem, et alius adorandi creaturam, et alia ratio motiva; et ideo alia virtus directiva in hac et in illa. Et ideo concedendum est, quod latria et dulia sunt diversae virtutes. — Concedendae sunt etiam rationes ad hoc inductae.
+Et hoc modo est quaestio, utrum latria et dulia sint diversae species virtutis; et ad hoc (*Conclusio.*) communiter respondetur, quod sic. — Et ratio huius est, (*Ratio.*) quia latria et dulia considerant exteriores cultus, qui formalem habent differentiam, secundum quod creaturae et Creatori exhibentur. Alius enim est modus adorandi Creatorem, et alius adorandi creaturam, et alia ratio motiva; et ideo alia virtus directiva in hac et in illa. Et ideo concedendum est, quod latria et dulia sunt diversae virtutes. — Concedendae sunt etiam rationes ad hoc inductae.
 
 **Ad argumenta pro parte negativa:**
 
@@ -67,7 +63,11 @@ formalem habent differentiam, secundum quod creaturae et Creatori exhibentur. Al
 
 2. Ad illud quod obiicitur, quod una est virtus, qua creduntur omnia credenda; dicendum, (*Notandum.*) quod verum est de credendis, quae habent unam rationem moventem ad credendum se, utpote veritatem summam, cuiusmodi sunt articuli fidei[^15]. Sed si credenda haberent rationes diversas, utpote cum credo homini, quia verax est, et Deo, quia verax est; haec fides et illa non sunt necessario eiusdem rationis nec speciei. Una enim est fides, quae est virtus theologica; alia, quae magis spectat ad genus virtutis cardinalis, quae quidem magis proprie appellanda est fidelitas quam fides. Et quia latria et dulia diversas considerant rationes honorandi in Creatore et creatura; hinc est, quod potius, si bene attendatur, sunt diversae virtutes[^16] quam una.
 
-3. Ad illud quod obiicitur, quod eadem caritate diliguntur omnia diligibilia[^17]; dicendum, quod hoc est, quia caritas habet unum obiectum principale, videlicet summum bonum, quod quidem amat, sive diligendo Deum in se, sive optando bonum proximo, qui est Dei imago. Latria autem et dulia alium et alium respiciunt cultum et modum; et ideo non est simile de dilectione et adoratione, nec de ratione imaginis hinc et inde. Et illud melius manifestabitur infra, cum agetur de caritate.
+3. Ad illud quod obiicitur, quod eadem caritate diliguntur omnia diligibilia[^17]; dicendum, quod hoc est, quia caritas habet unum obiectum principale, videlicet summum bonum, quod quidem amat, sive diligendo Deum in se, sive optando bonum proximo, qui est Dei imago. Latria autem et dulia alium et alium
+
+<!-- page 221 -->
+
+respiciunt cultum et modum; et ideo non est simile de dilectione et adoratione, nec de ratione imaginis hinc et inde. Et illud melius manifestabitur infra, cum agetur de caritate.
 
 4. Ad illud quod obiicitur, quod magis et minus non diversificant speciem; dicendum, quod illud habet instantiam, et non habet veritatem quantum ad speciem in genere moris. Praeterea, non habet veritatem, nisi quando non est alia differentia quam per magis et minus; sic autem non est in proposito; quia latria et dulia non differunt solum quantum ad intensionem et remissionem, sed etiam quantum ad alium et alium colendi modum. — De quo, inquam, modo plura possent adhuc quaeri; sed ista sufficiant, ne nimis elongemus nos ab intentione Magistri; in omnibus enim praedictis satis potest sumi ratio discutiendi ex his quae dicuntur in littera.
 

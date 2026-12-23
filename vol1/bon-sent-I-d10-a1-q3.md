@@ -8,11 +8,11 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum in divinis ponenda sit tertia persona procedens per modum mutuae caritatis"
 title_en: "Whether a third person proceeding by way of mutual charity is to be posited in God"
-printed_pages: [198, 199]
-pdf_pages: [300, 301]
+printed_pages: [199, 200]
+pdf_pages: [301, 302]
 line_start: 38990
 line_end: 39134
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 198–199"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 199–200"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 38990-39134), fresh literal English translation, full apparatus from raw OCR (8 entries from p.198-199 footer blocks), scholion translated, frontmatter printed_pages corrected from [193,194] to [198,199], [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); 2026-05-12 polish-blocker [?] pass — 2 Brulifer[?] flags (La scholion + En mirror) RESOLVED via 600dpi PDF p.200 (PDF 302) eyes-on: printed reads 'Cfr. Brulifer ad hunc locum S. Bonaventurae' (= Stephanus Brulefer, †1499); inline page marker for scholion corrected to <!-- page 200 --> (scholion bleeds onto p.200 top-right column)"
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 198 -->
+<!-- page 199 -->
 
 ### Quaestio III
 
@@ -69,8 +69,6 @@ Tertio quaeritur, utrum sit necesse ponere tertiam personam procedentem per modu
 *Ad 3.* Ad illud quod obiicitur: si mutuus, non unicus[^7]; dicendum, quod verum est in amantibus, quorum affectus sunt diversi; non sic est in Deo.
 
 *Ad 4.* Ad illud quod obiicitur, quod non est amor purus; dicendum, quod ex utraque parte liberalis est, et ideo omnino purus. Et quod[^8] dicit Richardus, quod est amor debitus et gratuitus; dicendum, quod istae conditiones non dicunt modum amandi circa amorem, sed dicunt modum emanandi sive originis circa personas.
-
-<!-- page 199 -->
 
 ### Scholion
 

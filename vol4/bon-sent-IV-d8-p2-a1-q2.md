@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 193 -->
 
 ### Quaestio II. *De forma verbi supra vinum.*
@@ -60,7 +61,9 @@ Item, quaero de huius formae congruentia.
 > Forma, qua consecratur calix, videlicet: *hic est calix sanguinis mei*, est certa, congrua, et ut videtur, tota.
 
 **Respondeo:** Dicendum, quod haec forma: « Hic est calix sanguinis mei », est forma certa[^8], forma
+
 <!-- page 194 -->
+
 congrua; sed utrum sit tota, an quod sequitur sit de integritate, dubium est; creditur tamen, quod est tota. Tamen quod sequitur non est frustra additum, nec debet aliquid resecari.
 
 Quod autem ista sit forma certa, patet per hoc, quod ipsam tenet Romana Ecclesia, quae fuit ab Apostolorum principibus edocta. Unde Innocentius[^9]: « Romana Ecclesia illud semper integra fide servavit, quod ab ipsis Apostolis, qui eam praesentialiter factis et doctrinis ecclesiasticos ritus docuerunt, accepit; ab ipsis Apostolis Petro et Paulo, quos vivos auctores habuit et defunctos custodit, hunc ritum sacrificii accepit, quem hactenus immobili cultu servavit ». Accipienda est igitur forma a canone, quia illa traditur non per modum narrationis, sed institutionis; Magister autem non intendit dare formam, sicut nec in aliis Sacramentis fecit, sed illi consimilem insinuare. Accipienda est ab ipsis Apostolis, non ab Evangelistis, quia Apostoli Ecclesiam instituerunt, secundum quod a Domino acceperunt; Evangelistae vero divina verba et opera narraverunt, attendentes ad intellectum, non ad vocem. Ideo nec Evangelistae in forma conveniunt, quia formam fortassis tradere non intendunt; sed conveniunt in sensu, quem narrare volebant. Et sic patet, quod haec est forma.
@@ -70,7 +73,7 @@ Utrum autem illa quae traditur in Evangeliis, sit forma, in qua conficiatur; qui
 **Ad 1, 2.** Et patet responsio ad obiecta duo prima.
 
 Est etiam congrua, quia in hoc Sacramento significatur sanguis Christi ut effusus in pretium et ut administratus in potum; sanguis autem neutrum dicit de se expresse, sed per coniunctionem cum calice, quia sanguis in calice ut effusus et potandus proponitur. Ideo calix in Scriptura significat aliquando passionem, ut Matthaei vigesimo[^1b]: *Potestis*
-<!-- page 195 -->
+
 *bibere calicem, quem* etc. Significat et potus refectionem per transsumtionem, ut in Psalmo: *Calix inebrians quam praeclarus est!* Propter hunc duplicem tropum melius dicitur *calix sanguinis* quam *sanguis* per se. — Si ergo quaeratur: ad quid transsumitur? dico, quod ad contentum. Unde dicitur *calix sanguinis*, sicut *calix vini*, cum dicitur: *bibe calicem*. — Si quaeras: quare non de corpore dicitur *cibus corporis*? dicendum, quod corpus Christi de se panis[^2b] est; sed sanguis non dicitur potus, nisi prout propinatur in calice passionis.
 
 **Ad 5, 6.** Ad illud ergo quod obiicitur de transsumtione, quod est occasio erroris et evagationis; dicendum, quod hoc verum est, ubi est transsumtio occulta, impropria et inconsueta; sed sic non est hic.
@@ -87,12 +90,15 @@ Alius effectus effusionis sanguinis est *fidei manifestatio*, quia quod erat sig
 
 Tertius effectus est *salus* quorundam Iudaeorum et multorum gentilium.
 
-**Ad 11, 12.** Ideo dicit: *Qui pro vobis*, per Apostolos intelligens iudaeos; et *pro multis*, per hoc intelligens gentiles. — Vel ideo dicit, quia in hoc Sacramento sacerdotes debent pro se specialiter et pro aliis rogare; ideo dicit: *pro vobis* sacerdotibus, et *pro multis* subditis, per vos convertendis[^p195-1].
+**Ad 11, 12.** Ideo dicit: *Qui pro vobis*, per Apostolos intelligens iudaeos; et *pro multis*, per hoc intelligens gentiles. — Vel ideo dicit, quia in hoc Sacramento sacerdotes debent pro se specialiter et
+
+<!-- page 195 -->
+
+pro aliis rogare; ideo dicit: *pro vobis* sacerdotibus, et *pro multis* subditis, per vos convertendis[^p195-1].
 
 Posset hic quaeri de harum formarum variatione quantum ad additionem, diminutionem et cetera consimilia; et de hoc sentiendum est, quod dictum est circa formam baptismi. Hic enim sunt diversae opiniones; nam quidam dicunt, quod qualiscumque variatio, salvo sensu, non tollit efficaciam formae; alii vero dicunt, quod minima mutatio tollit, quia his verbis sic ordinatis data est virtus. — Sed sicut tactum fuit supra distinctione tertia[^p195-2], melius est viam mediam tenere; unde quae ibi dicta sunt hic etiam supponenda sunt[^p195-3].
 
 ### Scholion
-<!-- page 193 -->
 
 **III.** In 2. quaestione agitur de forma consecrationis calicis. Sententiam, quam S. Bonav., Alex. Hal., Petr. a Tar., Richard. a Med., Scot., Henr. Gand. tanquam probabiliorem tenent, quod speculative loquendo, sola verba: *hic est calix sanguinis mei* (vel *sanguis meus*), sint forma essentialis, nunc fere communiter tenetur. Attamen S. Thom. (hic q. 2. a. 2; S. loc. cit. 3; ut eius verba exprimere videntur et antiqui eius discipuli eum interpretati sunt) putavit, etiam verba, quae in Missali sequuntur usque ad: *Haec quotiescumque* (exceptis, ut nonnulli volunt, verbis: mysterium fidei), « ad substantiam » et essentiam formae pertinere. Duce vero Caietano, plures recentiores Thomistae, inter quos est Gotti, aliam sui magistri interpretationem, quae convenit cum communi opinione, tentaverunt, distinguentes inter esse *de essentia* et esse de *substantia* (scilicet integritate); quae explicatio quomodo applicari possit verbis in Comment. cit. prolatis, aliis discutiendum relinquimus. De hac 2. quaestione praeter S. Thomam: Alex. Hal., loc. cit. § 4. — Scot., hic q. 2. n. 6. seqq. — B. Albert., hic a. 7. — Petr. a Tar., loc. cit. a. 2. — Richard. a Med., loc. cit. q. 2. — Henr. Gand., Quodl. 9. q. 10. — Dionys. Carth., hic q. 6.
 
@@ -134,7 +140,9 @@ Likewise, I inquire about the fittingness of this form.
 > The form by which the chalice is consecrated, namely: *this is the chalice of my blood*, is certain, fitting, and, as it seems, complete.
 
 **I respond:** It must be said that this form: « This is the chalice of my blood », is a certain form[^8], a
+
 <!-- page 194 -->
+
 fitting form; but whether it is complete, or whether what follows belongs to its integrity, is doubtful; yet it is believed that it is complete. Nevertheless what follows is not added in vain, nor ought anything to be cut away.
 
 That this is a certain form is plain from this, that the Roman Church holds it, the Church which was instructed by the chief of the Apostles. Hence Innocent[^9]: « The Roman Church has always preserved with whole faith that which it received from the very Apostles, who taught it the ecclesiastical rites by deeds and doctrines while present; from the very Apostles Peter and Paul, whom it had as living authors and guards as deceased, it received this rite of sacrifice, which until now it has preserved with unmoved observance ». The form is therefore to be taken from the canon, since it is handed down not by way of narration, but of institution; the Master, however, does not intend to give the form, just as he did not in the other Sacraments, but to convey something like it. It is to be taken from the very Apostles, not from the Evangelists, because the Apostles instituted the Church, according to what they received from the Lord; the Evangelists, however, narrated the divine words and works, attending to the meaning, not to the wording. Therefore neither do the Evangelists agree in the form, because perhaps they do not intend to hand down the form; but they agree in the sense which they meant to narrate. And so it is plain that this is the form.
@@ -144,7 +152,7 @@ But whether that which is handed down in the Gospels is the form in which it is 
 **To the first and second.** And the response to the first two objections is plain.
 
 It is also fitting, because in this Sacrament the blood of Christ is signified as poured out as a price and as administered as a drink; but the blood expresses neither of these of itself expressly, but through the conjunction with the chalice, since the blood is set forth in the chalice as poured out and as to be drunk. Therefore the chalice in Scripture sometimes signifies the passion, as in Matthew chapter twenty[^1b]: *Can you*
-<!-- page 195 -->
+
 *drink the chalice which* etc. It also signifies the refreshment of drink by transumption, as in the Psalm: *How excellent is the chalice that inebriates!* On account of this twofold trope it is better said *chalice of blood* than *blood* by itself. — If therefore it be asked: to what is it transumed? I say, to the thing contained. Hence it is called *chalice of blood*, just as *chalice of wine*, when it is said: *drink the chalice*. — If you ask: why is it not said of the body *food of the body*? it must be said that the body of Christ is of itself bread[^2b]; but the blood is not called drink, except insofar as it is offered to drink in the chalice of the passion.
 
 **To the fifth and sixth.** To that, then, which is objected concerning transumption, that it is an occasion of error and wandering; it must be said that this is true where there is a hidden, improper, and unaccustomed transumption; but it is not so here.
@@ -161,12 +169,15 @@ Another effect of the pouring out of the blood is the *manifestation of faith*, 
 
 The third effect is the *salvation* of certain Jews and of many gentiles.
 
-**To the eleventh and twelfth.** Therefore it says: *Which for you*, understanding by the Apostles the Jews; and *for many*, understanding by this the gentiles. — Or it says it because in this Sacrament the priests ought to pray specially for themselves and for others; therefore it says: *for you* the priests, and *for many* the subjects, to be converted through you[^p195-1].
+**To the eleventh and twelfth.** Therefore it says: *Which for you*, understanding by the Apostles the Jews; and *for many*, understanding by this the gentiles. — Or it says it because in this Sacrament the priests ought to pray specially for themselves and for others;
+
+<!-- page 195 -->
+
+therefore it says: *for you* the priests, and *for many* the subjects, to be converted through you[^p195-1].
 
 It could here be asked about the variation of these forms as to addition, diminution, and the like; and concerning this it is to be held what was said about the form of baptism. For here there are diverse opinions; for some say that any variation whatsoever, the sense being safe, does not take away the efficacy of the form; others, however, say that the least change takes it away, because to these words so ordered the power has been given. — But just as was touched upon above in the third distinction[^p195-2], it is better to hold the middle way; whence what was said there is to be supposed here also[^p195-3].
 
 ### Scholion
-<!-- page 193 -->
 
 **III.** In the second question the form of the consecration of the chalice is treated. The opinion which St. Bonaventure, Alexander of Hales, Peter of Tarentaise, Richard of Middleton, Scotus, and Henry of Ghent hold as more probable — that, speculatively speaking, the words alone: *this is the chalice of my blood* (or *my blood*) are the essential form — is now held almost universally. Nevertheless St. Thomas (here q. 2, a. 2; S. loc. cit. 3; as his words seem to express and his ancient disciples interpreted him) thought that even the words which follow in the Missal up to: *As often as you do these things* (excepting, as some hold, the words: mystery of faith) pertain « to the substance » and essence of the form. But under the lead of Cajetan, several more recent Thomists, among whom is Gotti, attempted another interpretation of their master, which agrees with the common opinion, distinguishing between being *of the essence* and being of the *substance* (that is, integrity); how this explanation can be applied to the words set forth in the cited Commentary, we leave to others to discuss. On this second question, besides St. Thomas: Alexander of Hales, loc. cit. § 4. — Scotus, here q. 2, n. 6 ff. — Blessed Albert, here a. 7. — Peter of Tarentaise, loc. cit. a. 2. — Richard of Middleton, loc. cit. q. 2. — Henry of Ghent, Quodl. 9, q. 10. — Dionysius the Carthusian, here q. 6.
 

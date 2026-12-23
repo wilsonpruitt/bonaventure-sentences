@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum, si homo stetisset, in cognitione profecisset per temporum intervalla"
 title_en: "Whether, if man had stood, he would have advanced in knowledge through intervals of time"
-printed_pages: [537, 538]
-pdf_pages: [559, 560]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 537–538"
+printed_pages: [537, 538, 539]
+pdf_pages: [559, 560, 561]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 537–539"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (pp. 537–538, PDF 559–560), ART II opener + TRACTATIO folded in, fresh literal English translation, full apparatus from PDF footers (15 entries), scholion (I–III) from PDF/OCR (2026-05-29)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 537 -->
 
 ### ARTICULUS II. *De cognitione primorum parentum.*
@@ -70,6 +71,8 @@ In earum vero rerum cognitione, quae fiunt cursu *voluntario* et *mirabili* sive
 Et sic patet responsio ad propositam quaestionem. Nam rationes ad primam partem inductae procedunt de cognitione rerum naturalium, et sic intelligit Hugo. Illis enim rebus Adam nomina imposuit, et illarum rerum sibi cura commissa fuit. Ultima tamen ratio de perfectione ab inferiori et exteriori non cogit, quia, sicut dicit Augustinus in sexto *Musicae*[^13], « obiectum exterius non agit in animam nec ipsam perficit; sed ipsa anima se ipsam movet, occasione ab exteriori accepta, et informando se ipsam magis agit in obiectum, quam agatur ab ipso »; et hoc fuisset in Adam multo fortius et nobilius, quam sit post lapsum. Unde illa ratio non cogit, quod Adam non potuisset respectu eorum quae cognoscebat, novum modum cognitionis acquirere; nec praecedentes rationes hoc astruunt, quod Adam non posset[^14] magis habilitari in cognoscendo per frequentiam in considerando.
 
 Rationes autem, quae ad partem oppositam inducuntur, ostendunt, quod Adam, si stetisset, proficere potuisset in cognitione respectu eorum quae sunt *voluntaria* et *mirabilia*. De aliis autem, scilicet de his quae naturaliter fiunt, non concludunt, quod Adam acquisivisset cognitionem novam. — Unde illa prima ratio de comparatione gratiae ad scientiam non valet, quia perfectio gratiae non tantum est ex dono, sed etiam ex merito. Perfectio autem cognitionis in Adam erat ex dono; et si stetisset, non solum in ipso, sed etiam in posteris non indocte a pluribus creditur similiter fuisse, saltem quantum ad habitum; et hoc dico propter aetatem infantiae[^15]. — Ad alia satis plana est responsio per iam dicta.
+
+<!-- page 539 -->
 
 ### Scholion
 **I.** Maior pars trium qq. huius articuli ad verbum conveniunt cum iis quae Alex. Hal. habet, S. p. II. q. 92. In hac autem 1. quaest. argumenta ad oppos. et responsio conveniunt cum Summa Alexandri, loc. cit. m. 2. a. 3. Nihilominus non omnino certum est, S. Bonaventuram ista sumsisse ex dicta Summa. Constat enim, Alexandrum reliquisse suum opus imperfectum, et quidem in quatuor eius partibus lacunas restasse; constat etiam, Fr. Gulielmo de Melitona a. 1256 (i. e. postquam S. Bonav. hos Commentarios iam scripsit) a Summo Pontifice Alexandro IV. mandatum esse, ut imperfectam Summam perficeret, eundemque, ut vult Waddingus, usque ad a. 1260 vixisse. Hinc possibile est, quod praedictus Gulielmus aliquas lacunas huius Summae expleverit vel aliquid addiderit, adhibitis etiam S. Bonaventurae scriptis. Nec quoad factum assertio solius Sbaraleae, nihil a Gulielmo isto Summae additum fuisse, ullo firmo argumento nititur. Plura de his vide tom. I. Prolegomena p. LVIII. seqq.

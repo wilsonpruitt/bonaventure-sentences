@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum malus sacerdos communicet cum bono in potestate clavium"
 title_en: "Whether a wicked priest shares with a good one in the power of the keys"
-printed_pages: [501, 502]
-pdf_pages: [521, 522]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 501–502"
+printed_pages: [501, 502, 503]
+pdf_pages: [521, 522, 523]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 501–503"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw lines 55685–55876) reflowed against the p.501–502 PDF column bands, fresh literal English translation, full apparatus from raw OCR footers (12 entries), scholion rendered with q1 (cross-ref note) (2026-06-23)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 501 -->
 
 ### Quaestio II. *Utrum malus sacerdos communicet cum bono in potestate clavium, an sit in solo bono.*
@@ -40,7 +41,11 @@ Secundo quaeritur, utrum malus sacerdos communicet cum bono in potestate clavis,
 
 **Contra:**
 
-1. Matthaei vigesimo tertio[^5] dicit Dominus discipulis: *Super cathedram Moysi sederunt Scribae et Pharisaei; quaecumque dixerint vobis, servate et facite*; constans est, quod Dominus loquitur de malis, sicut ibidem patet, et illis dicit reverentiam exhibendam et obedientiam: vult ergo Dominus, etiam malis praelatis subesse bonos subditos. Si ergo potestas praelationis in novo testamento in potestate clavium consistit: ergo Dominus vult hanc potestatem malis communicare.
+1. Matthaei vigesimo tertio[^5] dicit Dominus discipulis: *Super cathedram Moysi sederunt Scribae et Pharisaei; quaecumque dixerint vobis, servate et facite*;
+
+<!-- page 502 -->
+
+constans est, quod Dominus loquitur de malis, sicut ibidem patet, et illis dicit reverentiam exhibendam et obedientiam: vult ergo Dominus, etiam malis praelatis subesse bonos subditos. Si ergo potestas praelationis in novo testamento in potestate clavium consistit: ergo Dominus vult hanc potestatem malis communicare.
 
 2. Item, sicut clavis ligandi et solvendi est a Deo, ita et clavis scientiae est a Deo; sed Dominus clavem scientiae legisperitis dedit, qui mali erant, et etiam male utebantur, ut dicitur Lucae undecimo[^6]: ergo nihil prohibet, clavem istam malis tribui.
 
@@ -51,8 +56,6 @@ Secundo quaeritur, utrum malus sacerdos communicet cum bono in potestate clavis,
 5. Item, si non habet clavem nisi iustus; cum nemo nec de se nec de alio sciat, utrum sit iustus[^9], nemo scit, utrum solvat, an liget, aut utrum sit solutus, vel ligatus: ergo dubitatio maxima et perplexitas in Ecclesia Dei relinquitur; quod est contra bonam institutionem Ecclesiae, quae debet fundata esse in fundamento veritatis aeternae.
 
 6. Item, si potestas clavis sequeretur sanctitatem; cum tota die fiat transmutatio in sanctitate, quia ille qui est minus sanctus, fit magis sanctus, et e converso; modo subditus fieret praelatus, modo praelatus subditus: ergo nulla stabilitas esset in Ecclesia; quod abhorret fides recta.
-
-<!-- page 502 -->
 
 > ### Conclusio.
 >
@@ -66,7 +69,11 @@ Si autem loquamur quantum ad ea quae spectant ad idoneitatem; cum ad debitum usu
 
 *Ad 1, 2.* Ad auctoritates autem in oppositum, solvendum, quod loquuntur quantum ad idoneitatem, non quantum ad necessitatem. — Vel dicendum, quod, sicut supra dictum est in baptismo, quod fides et caritas Ecclesiae operatur in baptismo collato a malis, quia confertur in forma Ecclesiae; sic in proposito est intelligendum.
 
-*Ad 3.* Ad illud quod obiicitur de bono dispensatore, quod non dat indigno; potest responderi, quod Deus non dat ei propter se, sed propter communem utilitatem; et quia, quamvis malus non sit *dignus*, potest tamen esse *utilis*; ideo ei confert. — Vel dicendum, quod Deus hoc facit ad ostendendum abundantiam largitatis suae, qua solem suum oriri facit super bonos et malos.
+*Ad 3.* Ad illud quod obiicitur de bono dispensatore, quod non dat indigno; potest responderi, quod Deus non dat ei propter se, sed propter communem utilitatem; et quia, quamvis malus non sit *dignus*, potest tamen esse *utilis*; ideo ei confert. — Vel dicendum, quod
+
+<!-- page 503 -->
+
+Deus hoc facit ad ostendendum abundantiam largitatis suae, qua solem suum oriri facit super bonos et malos.
 
 *Ad 4.* Ad illud quod obiicitur de clave camerae; dicendum, quod si clavis talis esset naturae, quod nec aperiret nec aperire posset nisi amicis, secure posset talis clavis cuilibet dari; talis autem est clavis caeli, ut patet ex dictis in praecedentibus.
 

@@ -26,6 +26,8 @@ format_version: 1
 
 ## Latin
 
+<!-- page 647 -->
+
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; here the markers are renumbered continuously across the quaestio.
 
 ### Articulus I. *De ministris.*
@@ -54,7 +56,9 @@ Quarto quaeritur, utrum dans ordines simoniace ex hoc ipso fiat haereticus. Et q
 4. Item, per novum testamentum, primae ad Corinthios nono[^10]: *Si nos vobis spiritualia seminamus, non est magnum, si carnalia vestra metamus*: ergo licitum est pro spiritualibus carnalia accipi: non ergo videtur peccare.
 
 5. Item, non videtur peccare qui emit: quia regnum caelorum, quod est supremum inter omnia,
+
 <!-- page 648 -->
+
 vendi potest et emi, sicut dicit Gregorius[^11]: « Regnum caelorum tantum valet, quantum habes »: ergo etc.
 
 6. Item, qui emit dat temporale pro spirituali, ergo carius habet spirituale quam carnale: ergo non avertit se ab incommutabili bono, immo potius convertit: ergo non peccat, quia « peccatum est aversio ab incommutabili bono et conversio ad commutabile[^12] ».
@@ -73,7 +77,9 @@ Et sic patet, quomodo respondendum sit ad illud quod obiiciebatur, quod simoniac
 4. Ad illud quod obiicitur, quod seminans spiritualia potest metere carnalia; dicendum, quod si propter hoc seminat, ut illa metat finaliter, maxime si pactio interveniat, non est iustitia, immo malitia et avaritia; quodsi hoc non intendit principaliter, immo carnalia metit, ut se sustentet et spiritualia seminet; nulla est avaritia, nulla mercatio, immo manifesta iustitia, sicut multiplici exemplo Apostolus primae ad Corinthios nono[^17] probat, quoniam talis debet sustentari. — Unde ex hoc patet, quod si doctor et consiliarius et medicus et alii, qui laborant, de consilio sive de doctrina pretium recipiant *propter laborem* et *suam sustentationem*; nulla est culpa, nulla est simonia. Si tamen quis venderet *donum sibi divinitus datum*, non laborem suum, iudicaretur simoniacus[^18]. Similiter intelligendum est de celebratione Missarum et consimilibus.
 
 5. Ad illud quod obiicitur, quod regnum caelorum emitur; dicendum, quod emptio illa non est emptio, pro eo quod pretium eius non est nisi bona voluntas, quae mercedem non intuetur; unde quamvis sine mercede non possit servire[^19], tamen, quia liberaliter deservit, nulla omnino pactio intervenit; unde totum spirituale est.
+
 <!-- page 649 -->
+
 6. Ad illud quod obiicitur, quod se convertit ad bonum spirituale; dicendum, quod quamvis se convertat, tamen convertit se inordinate; et hoc est magis averti quam converti. Exemplum huius est in Lucifero, qui ad Deum se convertens, volens ei aequari, magis cecidit, quam ascendit; sic qui convertitur ad emendum donum Spiritus sancti magis a Deo recedit, quam ad eum accedit[^20].
 
 ---
@@ -105,9 +111,11 @@ Fourth, it is asked whether one who confers orders simoniacally thereby becomes 
 
 4. Likewise, through the New Testament, First Corinthians chapter nine[^10]: *If we have sown spiritual things for you, it is no great thing if we reap your carnal things*: therefore it is licit to receive carnal things for spiritual: therefore he does not seem to sin.
 
-5. Likewise, he who buys does not seem to sin: since the kingdom of heaven, which is supreme among all things,
+5. Likewise, he who buys does not seem to sin:
+
 <!-- page 648 -->
-can be sold and bought, as Gregory says[^11]: "The kingdom of heaven is worth as much as you have": therefore etc.
+
+since the kingdom of heaven, which is supreme among all things, can be sold and bought, as Gregory says[^11]: "The kingdom of heaven is worth as much as you have": therefore etc.
 
 6. Likewise, he who buys gives a temporal thing for a spiritual, therefore he holds the spiritual dearer than the carnal: therefore he does not turn himself away from the unchangeable good, but rather turns [toward it]: therefore he does not sin, since "sin is a turning away from the unchangeable good and a turning toward the changeable[^12]."
 
@@ -125,8 +133,12 @@ And thus it is clear how one is to respond to that which was objected, that the 
 4. To that which is objected, that one who sows spiritual things may reap carnal things; it must be said that if he sows for this purpose, that he may in the end reap those [carnal things], especially if a bargain intervenes, it is not justice, but rather malice and avarice; but if he does not intend this principally, but rather reaps carnal things that he may sustain himself and sow spiritual things; there is no avarice, no commerce, but rather manifest justice, as the Apostle proves by manifold example in First Corinthians chapter nine[^17], since such a one ought to be sustained. — Whence from this it is clear that if a teacher and a counselor and a physician and others who labor should receive a price for counsel or for teaching *on account of the labor* and *their own sustenance*; there is no fault, no simony. If, however, someone should sell *a gift divinely given to him*, not his own labor, he would be judged a simoniac[^18]. Similarly it must be understood concerning the celebration of Masses and the like.
 
 5. To that which is objected, that the kingdom of heaven is bought; it must be said that that buying is not a buying, for the reason that its price is nothing but a good will, which does not look to a reward; whence although one cannot serve without a reward[^19], nevertheless, because he serves freely, no bargain at all intervenes; whence the whole is spiritual.
+
+6.
+
 <!-- page 649 -->
-6. To that which is objected, that he turns himself toward the spiritual good; it must be said that although he turns himself, nevertheless he turns himself in a disordered way; and this is more to be turned away than to be turned. An example of this is in Lucifer, who, turning himself toward God, wishing to be made equal to Him, fell more than he ascended; so he who turns himself toward buying the gift of the Holy Spirit recedes from God more than he approaches Him[^20].
+
+To that which is objected, that he turns himself toward the spiritual good; it must be said that although he turns himself, nevertheless he turns himself in a disordered way; and this is more to be turned away than to be turned. An example of this is in Lucifer, who, turning himself toward God, wishing to be made equal to Him, fell more than he ascended; so he who turns himself toward buying the gift of the Holy Spirit recedes from God more than he approaches Him[^20].
 
 ---
 

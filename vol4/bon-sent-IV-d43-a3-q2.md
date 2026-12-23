@@ -26,9 +26,9 @@ format_version: 1
 
 ## Latin
 
-> Notulae numeratae infra positae respondent signis quae in textu Latino superiore et in versione Anglica reperiuntur. Quaracchi numerationem in singulis paginis impressis restaurat; ideo notae per paginas distinguuntur (`p900`, `p901`).
-
 <!-- page 900 -->
+
+> Notulae numeratae infra positae respondent signis quae in textu Latino superiore et in versione Anglica reperiuntur. Quaracchi numerationem in singulis paginis impressis restaurat; ideo notae per paginas distinguuntur (`p900`, `p901`).
 
 ### Articulus III. *De libris conscientiae.*
 ### Quaestio II. *Utrum quilibet legat omnia in conscientia alterius.*

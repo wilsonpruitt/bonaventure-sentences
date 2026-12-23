@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 348 -->
 
 ### Quaestio II. *Utrum in Christo fuerit acerbissimus dolor.*
@@ -50,7 +51,11 @@ Secundo quaeritur de doloris acerbitate, et est quaestio, utrum in Christo fueri
 
 4. Item, hoc ipsum videtur a parte *boni amissi*, quia, quanto maius est bonum, quod perditur, tanto maior dolor est ei qui amittit; sed peccator perdidit Deum, qui est maius bonum, quam sit vita ista corporalis: ergo videtur, quod acerbior dolor sit in viro contrito et poenitente, quam fuerit in Christo patiente.
 
-5. Item, hoc ipsum ostenditur a parte *recompensationis*, quia, quanto alicui fit maior et melior recompensatio de bono amisso, tanto mitior[^p348-8] est dolor; sed Christo pro dolore passionis et expositione vitae suae restituebatur stola gloriae in se et in ceteris membris suis: ergo etc.
+5. Item, hoc ipsum ostenditur a parte *recompensationis*, quia, quanto alicui fit maior et melior recompensatio de bono amisso, tanto mitior[^p348-8] est dolor;
+
+<!-- page 349 -->
+
+sed Christo pro dolore passionis et expositione vitae suae restituebatur stola gloriae in se et in ceteris membris suis: ergo etc.
 
 6. Item, hoc ipsum ostenditur ex parte *spei*, quia quanto aliquis certius exspectat liberationem, tanto minus affligitur in passione; sed Christus certissimus erat de liberatione proxima: ergo videtur, quod afflictio eius erat valde modica.
 
@@ -59,8 +64,6 @@ Secundo quaeritur de doloris acerbitate, et est quaestio, utrum in Christo fueri
 > Dolor passionis Christi inter ceteros dolores fuit acerbissimus et acutissimus.
 
 **Respondeo:** Dicendum, quod dolor passionis Christi inter ceteros dolores et passiones fuit acerbissimus et acutissimus. Et hoc patet, si illa considerentur, quae doloris passionem acerbiorem reddunt. Haec autem sunt tria, videlicet *causa passionis* et *modus patiendi* et *conditio patientis*.
-
-<!-- page 349 -->
 
 Si consideretur causa, ob quam Christus passus est, fuit in eo doloris afflictio magna. Non enim patiebatur pro culpa propria, immo pro aliena; non pro amicis tantum, sed etiam[^p349-1] pro inimicis, et etiam pro his quos videbat ingratos. — Si autem consideretur modus patiendi, fuit in eo passio doloris acerbior, tum propter generalitatem, quia in omnibus membris affligebatur, tum etiam propter continuitatem, quia suspendium eius continuabatur, et clavi adeo affligebant pendentem, sicut afflixerunt, quando manus eius et pedes confodiebantur, in quibus maxima erat afflictio propter nervos et musculos[^p349-2] ibidem concurrentes, in quibus praecipue viget sensus. — Si autem consideretur qualitas sive conditio patientis, maxima erat afflictio propter maximam complexionis aequalitatem et propter sensus vivacitatem. Unde quia nullus potuit ei aequari nec in aequalitate complexionis nec in vivacitate sensus, dolor illius omnium dolorum fuit acutissimus[^p349-3].
 

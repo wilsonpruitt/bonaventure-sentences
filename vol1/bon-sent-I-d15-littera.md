@@ -6,9 +6,9 @@ distinctio: 15
 type: littera
 title_la: "Distinctio XV — Littera Magistri"
 title_en: "Distinction XV — The Letter of the Master"
-printed_pages: [256, 257, 258]
-pdf_pages: [358, 359, 360]
-source: "Petri Lombardi, Sententiarum Liber I, dist. XV, in S. Bonaventurae Opera Omnia, Tomus I (Quaracchi, 1882), pp. 256–258"
+printed_pages: [255, 256, 257, 258]
+pdf_pages: [357, 358, 359, 360]
+source: "Petri Lombardi, Sententiarum Liber I, dist. XV, in S. Bonaventurae Opera Omnia, Tomus I (Quaracchi, 1882), pp. 255–258"
 has_scholion: false
 has_apparatus: true
 line_start: 47320
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 256 -->
+<!-- page 255 -->
 
 ### DISTINCTIO XV.
 
@@ -42,7 +42,7 @@ Ne autem mireris, quod Spiritus sanctus dicitur mitti vel procedere a se. Nam et
 
 «Quocirca quaerendum est, quomodo intelligatur missio Filii vel Spiritus sancti. Pater enim solus, inquit Augustinus in eodem[^10], nusquam legitur missus».
 
-<!-- page 257 -->
+<!-- page 256 -->
 
 Sed Filius et Spiritus sanctus. Et de Filio primum videamus, quomodo missus? «Apostolus dicit[^11]: *Misit Deus Filium suum factum ex muliere*, ubi satis ostendit, eo ipso missum Filium, quo factum ex muliere. Proinde mitti a Patre sine Spiritu sancto non potuit, quia Pater intelligitur misisse eum, cum fecit ex femina; quod utique non fecit sine Spiritu sancto». Ecce hic dicit, Filium missum a Patre et Spiritu sancto.
 
@@ -64,6 +64,8 @@ Quod autem a se mittatur Augustinus astruit in libro secundo *de Trinitate*[^18]
 ##### *Epilogus.*
 
 Ex praedictis aperte monstratur, quod Filius missus est a Patre et a[^24] Spiritu sancto et a se ipso, et quae sit ipsa missio, scilicet incarnatio, id est, quod factus est homo, per quod visibilis apparuit, quod est opus commune Patris et Filii et Spiritus sancti.
+
+<!-- page 257 -->
 
 #### Cap. VI.
 *Quomodo intelligendum sit illud: A me ipso non veni.*
@@ -104,7 +106,7 @@ Ideoque putaverunt quidam haeretici, cum Pater non sit missus, sed Filius et Spi
 
 ## English
 
-<!-- page 256 -->
+<!-- page 255 -->
 
 ### DISTINCTION XV.
 
@@ -120,7 +122,7 @@ But do not be amazed that the Holy Spirit is said to be sent or to proceed from 
 
 «Wherefore it must be asked how the mission of the Son or of the Holy Spirit is to be understood. For the Father alone — Augustine says in the same [book][^10] — is nowhere read as sent».
 
-<!-- page 257 -->
+<!-- page 256 -->
 
 [Sent] rather are the Son and the Holy Spirit. And let us first see, of the Son, in what way [he was] sent. «The Apostle says[^11]: *God sent his Son made of woman*; in which he sufficiently shows the Son to have been sent by that very thing by which he was made of woman. Accordingly he could not be sent by the Father without the Holy Spirit, since the Father is understood to have sent him when he made him from a woman; which indeed he did not do without the Holy Spirit». Behold, here he says that the Son was sent by the Father and by the Holy Spirit.
 
@@ -142,6 +144,8 @@ But that he is sent by himself, Augustine establishes in the second book *On the
 ##### *Epilogue.*
 
 From the foregoing it is plainly shown that the Son was sent by the Father and by[^24] the Holy Spirit and by himself; and what the mission itself is — namely, the Incarnation, that is, that he was made man, by which he appeared visible — which is the common work of the Father and the Son and the Holy Spirit.
+
+<!-- page 257 -->
 
 #### Chapter VI.
 *How that saying — «From myself I did not come» — is to be understood.*

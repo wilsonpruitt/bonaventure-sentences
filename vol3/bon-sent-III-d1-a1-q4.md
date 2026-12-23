@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 16 -->
 
 ### Quaestio IV. *Utrum quaelibet trium personarum possit incarnari per se ipsam.*
@@ -32,9 +33,11 @@ Quarto quaeritur, utrum quaelibet trium personarum possit incarnari per se ipsam
 
 1. Tantundem distat creatura a persona Filii, quantum a persona Patris et Spiritus sancti: igitur qua ratione persona Filii incarnari potest, distantia non impediente, eadem ratione videtur, quod et[^1] persona Patris et Spiritus sancti.
 
-2. Item, posse incarnari spectat ad dignitatem, alioquin non conveniret Filio; sed quidquid potest Filius ad dignitatem spectans, potest et Pater, cum totum posse habeat Filius a Patre[^2]: ergo si persona Filii potest incarnari et carnem sibi assumere, videtur, quod hoc possit et Pater consimili ratione.
+2. Item, posse incarnari spectat ad dignitatem, alioquin non conveniret Filio; sed quidquid potest Filius ad dignitatem spectans, potest et Pater, cum totum posse habeat Filius a Patre[^2]: ergo si
 
 <!-- page 17 -->
+
+persona Filii potest incarnari et carnem sibi assumere, videtur, quod hoc possit et Pater consimili ratione.
 
 3. Item, ad incarnationem faciendam[^3] non plura exiguntur quam extrema unibilia et unitas in persona et immensitas in potentia, quae extrema illa coniungat; sed natura Patris ita est unibilis, sicut natura Filii, cum sit una et eadem, et persona Patris ita est una, sicut persona Filii, et potentia immensa: ergo etc.
 

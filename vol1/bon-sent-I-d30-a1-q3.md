@@ -8,9 +8,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum nomina, quae de Deo ex tempore dicuntur, dicantur secundum substantiam, an secundum relationem"
 title_en: "Whether the names which are predicated of God in time are predicated according to substance or according to relation"
-printed_pages: [524, 525]
-pdf_pages: [114, 115]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 524–525"
+printed_pages: [524, 525, 526]
+pdf_pages: [114, 115, 116]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 524–526"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR pt2 (raw lines 10733–10975), fresh literal English translation, full apparatus from raw OCR (11 body entries + 8 scholion entries), scholion translated (I–III). Split from former a1-q2 covering Q.II+Q.III (2026-05-06)."
@@ -32,6 +32,8 @@ format_version: 1
 Tertio quaeritur, utrum ea quae sic dicuntur de Deo ex tempore, dicantur secundum substantiam, an secundum relationem, quae sit vera relatio[^1]. Et quod secundum relationem, videtur hoc modo.
 
 1. Sicut Pater se ipso generat, ita se ipso creat; tamen, quamvis se ipso generet, generatio et paternitas dicitur vere in ipso secundum relationem: ergo pari ratione, quamvis se ipso creet et dominetur.
+
+<!-- page 525 -->
 
 2. Item, nomina huiusmodi aut pure dicunt divinam substantiam, aut superaddunt aliquem respectum. Si pure divinam substantiam dicunt; sed substantia est aeterna et ab aeterno: ergo dicuntur de Deo ab aeterno, quod falsum est. Ergo superaddunt aliquem respectum, ergo relationem. Si dicas, quod non addunt respectum secundum rem, sed secundum modum[^2]; contra: aut illi modo respondet aliquid in re, aut nihil. Si aliquid in re: ergo realiter dicuntur relative; si nihil: ergo falsus est modus intelligendi et inconveniens modus dicendi.
 
@@ -61,7 +63,7 @@ Tertio quaeritur, utrum ea quae sic dicuntur de Deo ex tempore, dicantur secundu
 
 Prima relatio non potest esse in Deo, quia in Deo nulla est proprietas accidentalis. Secunda non potest esse in eo, quia nulla in Deo est dependentia. Tertia est in Deo, sed non respectu creaturae, sed respectu personae; haec enim non dicit compositionem nec dependentiae inclinationem, sicut prima et secunda, sed ponit distinctionem et ordinem. Et quoniam vere una persona ordinatur ad aliam et habitudinem habet et alio modo secundum rem se habet ad unam quam ad aliam; ideo haec relatio est in persona respectu personae[^9], sed non respectu creaturae. Nam Deus ad creaturam non habet
 
-<!-- page 525 -->
+<!-- page 526 -->
 
 ordinem nec habet aliam et aliam habitudinem. Et ideo nullo modo est realiter in Deo relatio respectu creaturae. — Creatura autem ad Deum habet ordinem et habitudinem, mediante proprietate accidentali et dependentia essentiali et origine naturali[^2s]: ideo secundum omnem modum refertur creatura ad Deum.
 
@@ -99,6 +101,8 @@ Third, it is asked whether those things which are thus predicated of God in time
 
 1. Just as the Father generates by himself, so he creates by himself; yet, although he generates by himself, generation and paternity are truly said of him according to relation: therefore by the same reasoning, although he creates and exercises lordship by himself [the same would follow].
 
+<!-- page 525 -->
+
 2. Likewise, names of this sort either predicate purely the divine substance, or they add some respect over and above it. If they predicate purely the divine substance: but substance is eternal and from eternity: therefore [these names] are predicated of God from eternity, which is false. Therefore they add some respect, and therefore a relation. If you say that they do not add a respect according to reality, but according to a mode[^2]; on the contrary: either something in reality corresponds to that mode, or nothing. If something in reality: then they are predicated relatively in a real sense; if nothing: then the mode of understanding is false and the mode of speaking is unsuitable.
 
 3. Likewise, some things are relative according to being, others according to predication. But in things relative according to predication there is a mode of respect, while in things relative according to being there is the truth of respect; but lord and servant are relative according to being: therefore both import a respect, not merely according to mode but also according to reality: therefore etc.
@@ -127,7 +131,7 @@ Third, it is asked whether those things which are thus predicated of God in time
 
 The first relation cannot be in God, because in God there is no accidental property. The second cannot be in him, because there is no dependence in God. The third is in God, but not with respect to the creature but with respect to the person; for this relation does not express composition nor an inclination of dependence, as the first and second do, but posits distinction and order. And since one person is truly ordered toward another and has an orientation and according to reality relates differently to one than to another, therefore this relation is in a person with respect to a person[^9], but not with respect to the creature. For God toward the creature has no
 
-<!-- page 525 -->
+<!-- page 526 -->
 
 order, nor does he have one orientation and another orientation. And therefore in no way is there really in God a relation with respect to the creature. — The creature, however, has order and orientation toward God, by means of an accidental property and an essential dependence and a natural origin[^2s]: therefore according to every mode the creature is referred to God.
 

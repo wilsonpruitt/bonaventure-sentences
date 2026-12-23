@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 711 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -36,12 +37,15 @@ In parte ista sunt dubitationes circa litteram, et primo de hoc quod dicit: *Si 
 
 ### Dub. II
 
-Item quaeritur de hoc quod dicit: *Si quis haereticus nomine Augustini vel Ambrosii* etc. Videtur, quod talis error sit periculosissimus: quia si talem haereticum nomine Augustini recipit, tunc credet omnia quae sibi dicet, et ita contra fidem, et efficietur qui sic credit haereticus, et nullus a tali errore excusatur: ergo etc.
+Item quaeritur de hoc quod dicit: *Si quis haereticus nomine Augustini vel Ambrosii* etc. Videtur, quod talis error sit periculosissimus: quia si talem haereticum nomine Augustini recipit, tunc credet omnia quae sibi dicet, et ita contra fidem, et efficietur
+
+<!-- page 712 -->
+
+qui sic credit haereticus, et nullus a tali errore excusatur: ergo etc.
 
 **Respondeo:** Dicendum, quod si haereticus ille, qui sic se offerret sub nomine Augustini, procederet in praedicando errorem: si ei tunc crederet, periculum esset, quia non tantum in persona esset error, verum etiam in fide. Nec excusatur talis, qui tali assentit, quoniam habet consiliarium interiorem, ad quem debet retroire[^4] et quem debet consulere. Sed si ille non procedat ultra, sed solum in generali dicat, quod sequatur sectam suam; tunc nullum est periculum: verum in persona et si praedicat ei Augustini, potest ibi esse meritum in assentiendo.
 
 Unde nota, quod in eadem veritate assentiens aliquis alicui secundum quod catholico doctori meretur; assentiens ut haeretico demeretur; assentiens ut philosopho nec meretur nec demeretur. Unde esto, quod sicut Moyses[^5] dixit: *In principio creavit Deus caelum et terram,* ita etiam diceret Aristoteles, ita etiam Arius; qui crederet quod Moyses dicit, mereretur, quia crederet, quod Spiritu sancto fuerit afflatus, et ita crederet primae Veritati. Qui crederet quod Aristoteles dicit, nec mereretur nec demereretur, quia adhaereret sapientiae mundanae. Qui crederet quod Arius dicit, putans, Arium, qui fuit haereticus, esse doctorem verum, demereretur, quia assensus est fundatus[^6] super haeresim.
-<!-- page 712 -->
 
 ### Dub. III
 
@@ -57,8 +61,11 @@ Ad illud quod obiicitur, si consentiret spe pecuniae; dicendum, quod aliud est s
 
 Item quaeritur de hoc quod dicit: *Postea vero expresserunt et in virginitate permanserunt.* Contra: Matthaei primo[^10]: *Accepit Mariam coniugem suam et non cognoscebat eam, donec peperit Filium suum primogenitum.* Ex hac littera dupliciter arguitur: primo de ly *donec:* ergo *post* cognovit; similiter de ly *primogenitum,* quia *primum* dicitur respectu *secundi.* — Item, Ioannis secundo[^11]: *Descendit Capharnaum ipse et Mater eius et fratres eius:* ergo fratres habuit; et constat, quod non de patre: ergo de Matre.
 
-**Respondeo:** Dicendum, quod ex duplici verbo praedicto ortum habuit vilissima haeresis Claudianorum[^12], qui fatentur, beatam Virginem post generationem Christi fuisse cognitam a Ioseph; sed ista haeresis est omnino irrationabilis, quod beatissima Mater Dei, ex quo fuit templum Dei et Spiritus sancti, operi carnis vacaret. Hoc non potest cadere nisi in animam impiam et stultam, credere scilicet tantam in Matre Dei indignitatem; ideo erroneum est et perniciosum. Et Dominus in morte istum errorem evacuavit, quando eam beato Ioanni recommendavit et dedit eum sibi in solatium loco Filii: utquid illum dedisset, si filios habuisset[^13]?
+**Respondeo:** Dicendum, quod ex duplici verbo praedicto ortum habuit vilissima haeresis Claudianorum[^12], qui fatentur, beatam Virginem post generationem Christi fuisse cognitam a Ioseph; sed ista haeresis est omnino irrationabilis, quod beatissima Mater Dei, ex quo fuit templum Dei et Spiritus sancti, operi carnis vacaret. Hoc non potest cadere nisi in animam impiam et stultam, credere scilicet tantam in Matre Dei indignitatem; ideo erroneum est et perniciosum. Et Dominus in morte istum errorem
+
 <!-- page 713 -->
+
+evacuavit, quando eam beato Ioanni recommendavit et dedit eum sibi in solatium loco Filii: utquid illum dedisset, si filios habuisset[^13]?
 
 Quod ergo obiicitur de ly *donec,* dicendum, quod dicit terminum incertum, sicut ibi[^14]: *Dixit Dominus Domino meo: sede a dextris meis, donec ponam inimicos* etc.; constat, quod post sedebit a dextris. — Similiter hoc nomen *primogenitum* privat ordinem ad *anterius,* non ponit ordinem ad *posterius;* et ideo primogenitus appellatur, quia Dominus erat secundum Legem offerendus. — Et si tu obiicias, quod habuit aliquos fratres; dicendum, quod fratres vocantur ibi propinqui in secundo gradu, vel in tertio[^15].
 
@@ -75,6 +82,7 @@ Item quaeritur de hoc quod dicit, quod Iacob Rachel decoram facie et venusto asp
 **Respondeo:** Dicendum, quod pulcritudo in muliere vel in viro potest dupliciter movere ad matrimonium contrahendum: aut sicut causa principalis, aut sicut causa inducens et attrahens quodam modo. Si sicut causa principalis; tunc est causa minus honesta, quia non debet hoc intendi in matrimonio, sed filiorum procreatio, vel aliquod simile, et hoc iterum ordinatum est ad divinum obsequium. Si autem sicut inducens; potest esse sine peccato, ad minus gravi, pro eo quod pulcritudo naturaliter attrahit animum ad amorem; et si amor talis sit complacentiae non multum intensus, non est culpabilis. — Si quis autem dicat, quod Iacob ibi venialiter peccaverit, non est multum improbabile. — Et nota, quod multae possunt esse causae inducentes, quae sine peccato inducunt, dum tamen non sistatur in eis, scilicet gratia, pulcritudo, divitiae, merces[^21], sapientia, virtus, sed virtus et mores super omnia sunt attendenda.
 
 ## English
+
 <!-- page 711 -->
 
 ### DOUBTS CONCERNING THE TEXT OF THE MASTER.
@@ -87,12 +95,15 @@ In this part there are doubts concerning the text, and first concerning what he 
 
 ### Doubt II
 
-Likewise it is asked concerning what he says: *If someone heretical under the name of Augustine or Ambrose,* etc. It seems that such an error would be most dangerous: because if he receives such a heretic under the name of Augustine, then he will believe everything the heretic says to him, and so [act] against the faith, and he who believes in this way becomes a heretic, and no one is excused from such an error: therefore, etc.
+Likewise it is asked concerning what he says: *If someone heretical under the name of Augustine or Ambrose,* etc. It seems that such an error would be most dangerous: because if he receives such a heretic under the name of Augustine, then he will believe everything the heretic says to him, and so [act] against the faith,
+
+<!-- page 712 -->
+
+and he who believes in this way becomes a heretic, and no one is excused from such an error: therefore, etc.
 
 **I respond:** It must be said that if that heretic, who offered himself in this way under the name of Augustine, were to proceed in preaching an error: if one were then to believe him, it would be a danger, because the error would be not only in the person, but also in the faith. Nor is one excused who assents to such a person, since he has an interior counselor, to whom he ought to turn back[^4] and whom he ought to consult. But if that person does not proceed further, but only says in general that one should follow his own sect; then there is no danger: it is true in the person, and if he preaches the truth of Augustine to him, there can be merit in assenting there.
 
 Hence note that, in the same truth, one who assents to another according as he is a Catholic doctor merits; assenting to him as to a heretic, one demerits; assenting to him as to a philosopher, one neither merits nor demerits. Hence suppose that, just as Moses[^5] said: *In the beginning God created heaven and earth,* so too would Aristotle say it, so too would Arius; he who believed what Moses says would merit, because he would believe that Moses was inspired by the Holy Spirit, and so would believe the First Truth. He who believed what Aristotle says would neither merit nor demerit, because he would be adhering to worldly wisdom. He who believed what Arius says, thinking Arius, who was a heretic, to be a true doctor, would demerit, because his assent is founded[^6] upon heresy.
-<!-- page 712 -->
 
 ### Doubt III
 
@@ -108,8 +119,11 @@ To what is objected, if one should consent in hope of money; it must be said tha
 
 Likewise it is asked concerning what he says: *But afterward they declared it and remained in virginity.* On the contrary: Matthew, chapter one[^10]: *He took Mary his wife and did not know her, until she brought forth her firstborn son.* From this text a twofold argument is made: first from the word *until:* therefore he knew her *afterward;* likewise from the word *firstborn,* because *first* is said with respect to *a second.* — Likewise, John chapter two[^11]: *He went down to Capharnaum, he and his mother and his brothers:* therefore he had brothers; and it is agreed that this is not said of the father: therefore of the Mother.
 
-**I respond:** It must be said that from the aforesaid twofold expression the most base heresy of the Claudianists[^12] took its rise, who assert that the blessed Virgin was known by Joseph after the birth of Christ; but this heresy is altogether irrational, [holding] that the most blessed Mother of God, since she was the temple of God and of the Holy Spirit, should be given over to the work of the flesh. This cannot fall except into an impious and foolish soul, believing, that is, so great an indignity in the Mother of God; therefore it is erroneous and pernicious. And the Lord at his death did away with this error, when he commended her to blessed John and gave him to her as a comfort in place of a Son: for why would he have given him, if she had had sons[^13]?
+**I respond:** It must be said that from the aforesaid twofold expression the most base heresy of the Claudianists[^12] took its rise, who assert that the blessed Virgin was known by Joseph after the birth of Christ; but this heresy is altogether irrational, [holding] that the most blessed Mother of God, since she was the temple of God and of the Holy Spirit, should be given over to the work of the flesh. This cannot fall except into an impious and foolish soul, believing, that is, so great an indignity in the Mother of God; therefore it is erroneous and pernicious. And the Lord at his death did away with this error,
+
 <!-- page 713 -->
+
+when he commended her to blessed John and gave him to her as a comfort in place of a Son: for why would he have given him, if she had had sons[^13]?
 
 As to what is objected concerning the word *until,* it must be said that it states an uncertain term, just as there[^14]: *The Lord said to my Lord: sit at my right hand, until I make your enemies* etc.; it is agreed that afterward he will sit at [his] right hand. — Likewise this name *firstborn* removes an order to what is *prior,* it does not posit an order to what is *later;* and therefore he is called firstborn because he was, according to the Law, to be offered. — And if you should object that he had some brothers; it must be said that *brothers* are there called kinsmen in the second degree, or in the third[^15].
 

@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 503 -->
 
 ### Articulus III. *De quantitate peccati primorum parentum.*
@@ -35,9 +36,11 @@ Primo quaeritur, utrum primum peccatum potuerit esse veniale. Secundo quaeritur,
 
 Circa primum sic proceditur et quaeritur, utrum primum peccatum hominis fuerit vel esse potuerit peccatum veniale. Et quod sic, videtur.
 
+1. In egressu a rectitudine prius curvatur aliquid parva obliquitate quam magna; sed magna obliquitas est culpa mortalis, et parva est culpa venialis:
+
 <!-- page 504 -->
 
-1. In egressu a rectitudine prius curvatur aliquid parva obliquitate quam magna; sed magna obliquitas est culpa mortalis, et parva est culpa venialis: ergo cum cecidit a statu rectitudinis innocentiae[^1], per veniale transivit ad mortale: ergo prius peccavit venialiter quam mortaliter.
+ergo cum cecidit a statu rectitudinis innocentiae[^1], per veniale transivit ad mortale: ergo prius peccavit venialiter quam mortaliter.
 
 2. Item, consensum sive electionem praecedit appetitus, nihil enim eligimus, nisi prius illud appetamus[^2]: ergo ante consensum primi hominis fuit appetitus. Sed appetitus ille erat ad illicitum, ergo erat peccatum; sed non mortale, quia nihil est mortale citra consensum: ergo veniale: prius igitur peccavit peccato veniali quam peccato mortali.
 

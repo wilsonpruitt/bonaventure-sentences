@@ -9,9 +9,9 @@ quaestio: 6
 type: quaestio
 title_la: "Utrum daemones scrutari possint secreta conscientiae nostrae."
 title_en: "Whether the demons can scrutinize the secrets of our conscience."
-printed_pages: [232, 233, 234]
-pdf_pages: [254, 255, 256]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 232–234"
+printed_pages: [232, 233, 234, 235]
+pdf_pages: [254, 255, 256, 257]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 232–235"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw 16721–16887) + 450 dpi colcrop verification of pp.232 R-col / 233 / 234 (s63 took p.232 footer 1-6; s64 takes p.232 footer 7-8 + p.233 footer 1-12 + p.234 footer 1-6 = 19-entry apparatus; energia/energumenus Greek etymology + Aug. XII de Gen. ad lit. c.22 + secretum conscientiae 'manifestare nolle' maxim form the doctrinal close of d.8), fresh literal English, scholion I+II, marginal labels preserved inline (2026-05-20)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 232 -->
 
 ### QUAESTIO VI.
@@ -94,13 +95,18 @@ Et sic patet solutio obiectorum; ex quibus etiam manifestantur omnia quae in lit
 
 ### Scholion
 
-**I.** Secundum titulum quaestionis tantum de daemonibus agitur, sed in responsione negative resolvitur in genere respectu cuiusvis creaturae. — *Conscientia* hoc loco sumitur pro potentia intellectus et voluntatis (cfr. infra d. 39. a. 1. q. 1.). — Quod autem de facto Angeli nesciant secreta cordium, in dubium vocatur a Durando (hic q. 8.), et cum eodem quoad «substantiam actionis in cogitatione» convenit Henr. Gand. (Quodl. 3. q. 13.), qui tamen quoad actus directionem in finem, sive bonum sive malum, nihil determinat. Etiam Aegid. R. aliique his ex parte consentiunt. — Scot. (II. Sent. d. 9. q. 2. n. 27. seqq.; Report. ibid. q. 2. n. 3-6; IV. Sent. d. 45. q. 4.) negat, Angelos de facto ista secreta cognoscere, sed dissentit quoad assignatam rationem et asserit, ista secreta speciali providentia Dei, concursum suum denegantis, subtrahi notitiae spirituum, praesertim daemonum. Hinc loquendo de possibili et praescindendo de negatione concursus generalis, idem putat, Angelos ea secreta per se posse cognoscere, dummodo sint praesentia, non futura. — Sed S. Thom. et communior sententia convenit cum S. Bonaventura tum in conclusionibus, tum in principali ratione. — Attentione dignae sunt solutiones ad 4. et 6.
+**I.** Secundum titulum quaestionis tantum de daemonibus agitur, sed in responsione negative resolvitur in genere respectu cuiusvis creaturae. — *Conscientia* hoc loco sumitur pro potentia intellectus et voluntatis (cfr. infra d. 39. a. 1. q. 1.). — Quod autem de facto Angeli nesciant secreta cordium, in dubium vocatur a Durando (hic q. 8.), et cum eodem quoad «substantiam actionis in cogitatione» convenit Henr. Gand. (Quodl. 3. q. 13.), qui tamen quoad actus directionem in finem, sive bonum sive malum, nihil determinat. Etiam Aegid. R. aliique his ex parte consentiunt.
+
+<!-- page 235 -->
+
+— Scot. (II. Sent. d. 9. q. 2. n. 27. seqq.; Report. ibid. q. 2. n. 3-6; IV. Sent. d. 45. q. 4.) negat, Angelos de facto ista secreta cognoscere, sed dissentit quoad assignatam rationem et asserit, ista secreta speciali providentia Dei, concursum suum denegantis, subtrahi notitiae spirituum, praesertim daemonum. Hinc loquendo de possibili et praescindendo de negatione concursus generalis, idem putat, Angelos ea secreta per se posse cognoscere, dummodo sint praesentia, non futura. — Sed S. Thom. et communior sententia convenit cum S. Bonaventura tum in conclusionibus, tum in principali ratione. — Attentione dignae sunt solutiones ad 4. et 6.
 
 **II.** Praeter iam citatos: S. Thom., S. p. I. q. 57. a. 4; de Malo, q. 16. a. 8; de Verit. q. 8. a. 13. — B. Albert., hic a. 10. — Petr. a Tar., hic q. unica, a. 6. quaestiunc. 3. — Richard. a Med., hic a. 2. q. 4. — Aegid. R., II. Sent. d. 7. q. 2. a. 2. — Dionys. Carth., hic q. 4. — Biel, II. Sent. d. 9. q. 2.
 
 ---
 
 ## English
+
 <!-- page 232 -->
 
 ### Question VI.
@@ -170,7 +176,11 @@ And thus the solution of the objections is clear; from which also all the things
 
 ### Scholion
 
-**I.** According to the title only the demons are treated of, but in the response it is resolved negatively in general with respect to any creature. — *Conscience* is here taken for the power of intellect and will (cf. below d. 39, a. 1, q. 1). — But that the Angels do not in fact know the secrets of hearts, is called into doubt by Durandus (here q. 8), and with him as to «the substance of the action in thought» agrees Henr. Gand. (Quodl. 3, q. 13), who however as to the direction of the act toward an end, whether good or evil, determines nothing. Aegidius Romanus too and others partly consent. — Scotus (*II Sent.* d. 9, q. 2, n. 27ff.; *Reportatio* ibid. q. 2, nn. 3–6; *IV Sent.* d. 45, q. 4) denies that the Angels in fact know these secrets, but dissents as to the assigned reason and asserts that these secrets are withdrawn from the notice of spirits — especially of demons — by a special providence of God who denies his own concurrence. Hence, speaking concerning the possible, and prescinding from the denial of the general concurrence, the same [Scotus] thinks that Angels can know these secrets per se, provided they be present, not future. — But St. Thomas and the more common opinion agree with St. Bonaventure both in the conclusions and in the principal reason. — Worthy of attention are the solutions to [arguments] 4 and 6.
+**I.** According to the title only the demons are treated of, but in the response it is resolved negatively in general with respect to any creature. — *Conscience* is here taken for the power of intellect and will (cf. below d. 39, a. 1, q. 1). — But that the Angels do not in fact know the secrets of hearts, is called into doubt by Durandus (here q. 8), and with him as to «the substance of the action in thought» agrees Henr. Gand. (Quodl. 3, q. 13), who however as to the direction of the act toward an end, whether good or evil, determines nothing. Aegidius Romanus too and others partly consent. — Scotus (*II Sent.* d. 9, q. 2, n. 27ff.; *Reportatio* ibid. q. 2, nn. 3–6;
+
+<!-- page 235 -->
+
+*IV Sent.* d. 45, q. 4) denies that the Angels in fact know these secrets, but dissents as to the assigned reason and asserts that these secrets are withdrawn from the notice of spirits — especially of demons — by a special providence of God who denies his own concurrence. Hence, speaking concerning the possible, and prescinding from the denial of the general concurrence, the same [Scotus] thinks that Angels can know these secrets per se, provided they be present, not future. — But St. Thomas and the more common opinion agree with St. Bonaventure both in the conclusions and in the principal reason. — Worthy of attention are the solutions to [arguments] 4 and 6.
 
 **II.** Besides those already cited: St. Thomas, *Summa* I, q. 57, a. 4; *de Malo*, q. 16, a. 8; *de Veritate*, q. 8, a. 13. — Bl. Albert, here a. 10. — Petrus a Tarantasia, here q. unica, a. 6, quaestiunc. 3. — Richard of Mediavilla, here a. 2, q. 4. — Aegidius Romanus, *II Sent.* d. 7, q. 2, a. 2. — Dionysius Carthusianus, here q. 4. — Biel, *II Sent.* d. 9, q. 2.
 

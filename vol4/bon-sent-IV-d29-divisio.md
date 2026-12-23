@@ -6,9 +6,9 @@ distinctio: 29
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum"
 title_en: "Division of the text and treatment of the questions"
-printed_pages: [698, 699]
-pdf_pages: [718, 719]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 698–699"
+printed_pages: [698]
+pdf_pages: [718]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 698"
 has_scholion: false
 has_apparatus: true
 line_start: 75458
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 698 -->
 
 ### Commentarius in Distinctionem XXIX.
@@ -48,8 +49,6 @@ Primo quaeritur, utrum consensus coactus faciat matrimonium.
 Secundo, utrum consentiens in renitentem generet sibi praeiudicium.
 
 Tertio, utrum aliquis possit compelli per praeceptum patris ad matrimonium contrahendum.
-
-<!-- page 699 -->
 
 ### Articulus unicus.
 ### *De consensu coacto.*

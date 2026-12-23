@@ -24,15 +24,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 772 -->
 
 ### Quaestio I. *Utrum actus doni sapientiae attendatur penes cognitionem veri, an penes affectionem boni.*
 
 Circa primum sic proceditur et quaeritur de actu et obiecto ipsius doni sapientiae, utrum videlicet actus ipsius doni attendatur penes cognitionem veri, an penes affectionem boni. Et quod actus eius attendatur in cognoscendo, videtur:
 
-1. *Primo* per verbum Sapientis, Proverbiorum primo[^1]: *Audiens sapiens sapientior erit;* sed auditus in nobis est via ad acquirendum habitum cognitionis: si ergo per auditum crescit in nobis sapientia, secundum quod dicitur in verbo proposito et in aliis pluribus eiusdem libri auctoritatibus; videtur, quod actus doni sapientiae sit *cognitivus.*
+1. *Primo* per verbum Sapientis, Proverbiorum primo[^1]: *Audiens sapiens sapientior erit;*
 
 <!-- page 773 -->
+
+sed auditus in nobis est via ad acquirendum habitum cognitionis: si ergo per auditum crescit in nobis sapientia, secundum quod dicitur in verbo proposito et in aliis pluribus eiusdem libri auctoritatibus; videtur, quod actus doni sapientiae sit *cognitivus.*
 
 2. *Item*, hoc ipsum ostenditur per Augustinum in decimo quarto libro de Trinitate[^2], ubi definiens sapientiam dicit, quod «sapientia est rerum divinarum humanarumque cognitio», approbans notificationem philosophorum in parte illa de ipsa sapientia: si ergo definit sapientiam recte et per actum proprium, videtur, quod actus ipsius doni sapientiae sit divina et humana cognoscere.
 
@@ -92,15 +95,18 @@ Ad illud vero quod ultimo obiicitur, quod unus habitus non potest esse respectu 
 ---
 
 ## English
+
 <!-- page 772 -->
 
 ### Question I. *Whether the act of the gift of wisdom is reckoned in the cognition of the true, or in the affection of the good.*
 
 Concerning the first [question] one proceeds thus, and it is asked concerning the act and object of the gift of wisdom itself — namely whether the act of this gift is reckoned in the cognition of the true, or in the affection of the good. And that its act is reckoned in knowing seems [the case]:
 
-1. *First*, by the word of the Wise Man, Proverbs, chapter one[^1]: *A wise man hearing will be wiser;* but hearing is for us a way to acquiring the habit of cognition: if therefore through hearing wisdom grows in us, according to what is said in the proposed word and in many other authorities of the same book; it seems that the act of the gift of wisdom is *cognitive.*
+1. *First*, by the word of the Wise Man, Proverbs, chapter one[^1]: *A wise man hearing will be wiser;*
 
 <!-- page 773 -->
+
+but hearing is for us a way to acquiring the habit of cognition: if therefore through hearing wisdom grows in us, according to what is said in the proposed word and in many other authorities of the same book; it seems that the act of the gift of wisdom is *cognitive.*
 
 2. *Likewise*, this same thing is shown through Augustine in the fourteenth book *On the Trinity*[^2], where, defining wisdom, he says that "wisdom is the cognition of things divine and human," approving the philosophers' notification in that part concerning wisdom itself: if therefore he defines wisdom rightly and through its proper act, it seems that the act of the gift of wisdom is to know things divine and human.
 

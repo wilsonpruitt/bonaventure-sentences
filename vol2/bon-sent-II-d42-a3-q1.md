@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 970 -->
 
 ### Articulus III. *De modis dividendi peccata.*
@@ -44,9 +45,11 @@ Circa primum sic proceditur et quaeritur, utrum peccatum dividi habeat per diffe
 
 3. Item, circa unum actum peccati assignantur diversae differentiae peccatorum, sicut patet in peccato Adae, in quo dicitur fuisse gula et superbia et inobedientia[^4]; sed peccata, quae consistunt circa unum actum, non habent differentiam materialem: ergo si aliquo modo differunt, necesse est, quod habeant differentiam formalem.
 
-4. Item, multiplicatio secundum materiam est multiplicatio secundum numerum[^5], et multiplicatio secundum numerum non habet statum: ergo si peccata solummodo distinguerentur per differentias materialiter differentes, nunquam peccatum posset dividi sufficienti divisione. Si igitur in Scriptura peccatum dividitur differentiis, ipsum sufficienter dividentibus et omne peccatum complectentibus; videtur, quod peccata ad invicem distinguantur non solum differentiis materialibus, verum etiam formalibus.
+4. Item, multiplicatio secundum materiam est multiplicatio secundum numerum[^5], et multiplicatio secundum numerum non habet statum: ergo si peccata solummodo distinguerentur per differentias materialiter
 
 <!-- page 971 -->
+
+differentes, nunquam peccatum posset dividi sufficienti divisione. Si igitur in Scriptura peccatum dividitur differentiis, ipsum sufficienter dividentibus et omne peccatum complectentibus; videtur, quod peccata ad invicem distinguantur non solum differentiis materialibus, verum etiam formalibus.
 
 **Sed contra:** 1. Formale in genere peccati mortalis est *aversio*; sed peccata a parte aversionis non distinguuntur, immo conveniunt — omnia enim dicunt aversionem a Deo — si ergo distinguuntur, hoc est solum a parte *conversionis*, quae est in peccato materialis: ergo tantum dividitur peccatum per differentias materiales, non per formales.
 
@@ -88,9 +91,11 @@ Et sic patet, quod sive peccatum accipiatur abstracte, sive concrete, differenti
 
 ### Scholion
 
-**I.** De multis divisionibus peccatorum cfr. hic dub. 2, et de septem vitiis capitalibus dub. 3. et 4. De his dubiis S. Thom. (hic q. 2. a. 1–4.) aliique antiqui distinctis quaestionibus tractant, et Alex. Hal., S. p. II. q. 107. m. 2. — Primam huius articuli quaestionem Petrus a Tar. (et similiter Richard. a Med.) sic inscribit: « An diversa peccata specie distinguantur », qui cum S. Bonav., S. Thoma aliisque utitur distinctione inter peccatum ratione *deformitatis* et peccatum ratione *actus substrati*. Primo modo, cum sic non sit in genere per se, sed per accidens, id est per habitum oppositum sive per reductionem, non potest proprie per species distingui per se, sed tantum per species habituum oppositorum. Secundo autem modo, sicut est in genere per se, sic potest distingui per differentias formales, scilicet per comparationem ad obiecta, secundum quae actus formaliter distinguuntur. Scotus autem (II. Sent. d. 37. q. 1. n. 9.) vult, quod peccata distinguantur formaliter non pro specifica diversitate obiectorum, sed magis pro specifica diversitate rectitudinum, quae actibus inesse deberent.
+**I.** De multis divisionibus peccatorum cfr. hic dub. 2, et de septem vitiis capitalibus dub. 3. et 4. De his dubiis S. Thom. (hic q. 2. a. 1–4.) aliique antiqui distinctis quaestionibus tractant, et Alex. Hal., S. p. II. q. 107. m. 2. — Primam huius articuli quaestionem Petrus a Tar. (et similiter Richard. a Med.) sic inscribit: « An diversa peccata specie distinguantur », qui cum S. Bonav., S. Thoma aliisque utitur distinctione inter peccatum ratione *deformitatis* et peccatum ratione *actus substrati*. Primo modo, cum sic non sit in genere per se, sed per accidens, id est per habitum oppositum sive per reductionem, non
 
 <!-- page 973 -->
+
+potest proprie per species distingui per se, sed tantum per species habituum oppositorum. Secundo autem modo, sicut est in genere per se, sic potest distingui per differentias formales, scilicet per comparationem ad obiecta, secundum quae actus formaliter distinguuntur. Scotus autem (II. Sent. d. 37. q. 1. n. 9.) vult, quod peccata distinguantur formaliter non pro specifica diversitate obiectorum, sed magis pro specifica diversitate rectitudinum, quae actibus inesse deberent.
 
 **II.** De seq. (2.) quaestione pauci antiqui explicite tractant. Hi cum S. Bonav. utuntur distinctione inter motum aversionis specialem, qui speciale peccatum odii constituit, et motum aversionis, qui generaliter in omni malo actu conversionis ad creaturam implicatur et cum ipso unum peccatum constituit. — S. Thom. rem tangit S. 1. II. q. 87. a. 4. et passim. Specialiter de ea disputant: Petr. a Tar., hic q. 2. a. 3, et Richard. a Med., hic a. 3. q. 1.
 

@@ -7,9 +7,9 @@ pars: 1
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum (Pars I)"
 title_en: "Division of the text and treatment of the questions (Part I)"
-printed_pages: [382, 383]
-pdf_pages: [402, 403]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 382–383"
+printed_pages: [382]
+pdf_pages: [402]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 382"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw lines 43579–43642) with PDF column-band priority in the two-column cascade-fragmented regions, fresh literal English translation, 2-footnote apparatus (NOTAE AD COMMENTARIUM, renumbered 1–2) anchored at *subiectivis*/*constituunt*, no scholion; former [^1]–[^4] (Lombard littera source-notes) removed 2026-07-13 as trap-3c duplicates already owned/anchored by bon-sent-IV-d16-p1-littera's [^6]–[^9] (2026-06-22; apparatus fix 2026-07-13)"
@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 382 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XVI.
@@ -39,8 +40,6 @@ Supra egit Magister de poenitentia in sua generalitate. In hac parte agit de eiu
 Prima pars duas habet secundum duo genera partium: quaedam enim sunt partes integrales, quaedam subiectivae. Ideo primo agit de integralibus, ex quibus constat poenitentia perfecta. Secundo de subiectivis[^1], ibi: *Praedictis adiiciendum est, quod tribus modis agitur poenitentia.*
 
 Prima pars habet tres. In prima assignat illas partes, ex quibus poenitentia integratur, confirmans auctoritate Chrysostomi et Augustini. In secunda tradit modum, secundum quem veram constituunt[^2] poenitentiam, ibi: *Ideo discretio necessaria est poenitenti.* In tertia determinat modum, quomodo non veram poenitentiam faciunt, sed falsam, ibi: *Et sicut sunt digni fructus poenitentiae* etc.
-
-<!-- page 383 -->
 
 ### TRACTATIO QUAESTIONUM.
 
@@ -71,6 +70,7 @@ Secundo, quid sit in genere moris.
 ---
 
 ## English
+
 <!-- page 382 -->
 
 ### COMMENTARY ON DISTINCTION XVI.
@@ -88,8 +88,6 @@ Above the Master treated of penance in its generality. In this part he treats of
 The first part has two [members] according to the two kinds of parts: for some are integral parts, some subjective. Therefore he first treats of the integral ones, of which perfect penance consists. Second of the subjective ones[^1], there: *To the foregoing it must be added, that penance is carried out in three ways.*
 
 The first part has three [members]. In the first he assigns those parts of which penance is integrated, confirming [them] by the authority of Chrysostom and Augustine. In the second he hands down the manner according to which they constitute[^2] true penance, there: *Therefore discretion is necessary for the penitent.* In the third he determines the manner in which they make not true penance, but false, there: *And as they are worthy fruits of penance,* etc.
-
-<!-- page 383 -->
 
 ### TREATMENT OF THE QUESTIONS.
 

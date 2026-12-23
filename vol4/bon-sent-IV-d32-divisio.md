@@ -6,11 +6,11 @@ distinctio: 32
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum"
 title_en: "Division of the text and treatment of the questions"
-printed_pages: [730, 731]
-pdf_pages: [750, 751]
+printed_pages: [730]
+pdf_pages: [750]
 line_start: 78653
 line_end: 78712
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 730–731"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 730"
 has_scholion: false
 has_apparatus: false
 transcription_status: "Phase C Tier 2 complete — Latin re-set from vol4 PDF bands (raw L78653–78712), literal English, full apparatus (0 entries — both p.730 footers belong to the littera) (2026-07-11)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 730 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XXXII.
@@ -56,14 +57,13 @@ Primo quaeritur, utrum post carnalem copulam possit vir continere, uxore nolente
 
 Secundo, utrum possit continere, uxore nolente, ante carnalem commixtionem.
 
-<!-- page 731 -->
-
 ### ARTICULUS I.
 #### *De obligatione coniugum per comparationem ad votum continentiae.*
 
 ---
 
 ## English
+
 <!-- page 730 -->
 
 ### COMMENTARY ON DISTINCTION XXXII.
@@ -96,8 +96,6 @@ Concerning the first, two things are asked.
 First it is asked whether, after carnal union, the husband can practice continence, the wife being unwilling.
 
 Second, whether he can practice continence, the wife being unwilling, before carnal intercourse.
-
-<!-- page 731 -->
 
 ### ARTICLE I.
 #### *On the obligation of spouses by comparison to the vow of continence.*

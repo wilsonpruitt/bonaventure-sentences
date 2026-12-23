@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 703 -->
 
 ### Quaestio IV. *Utrum Deus magis diligat hominem quam Angelum, an e converso.*
@@ -52,7 +53,9 @@ Quarto quaeritur, utrum Deus magis diligat hominem quam Angelum, an e converso. 
 **Respondeo:** Dicendum, quod cum Deus dicatur diligere creaturas effectu, secundum quod duplex est effectus principalis Dei respectu creaturae rationalis, secundum hoc potest dilectio Dei maior et minor dupliciter considerari. Est enim effectus conditionis et effectus reparationis. Et in effectu conditionis praecipue manifestatur Dei potentia, in effectu reparationis praecipue manifestatur Dei misericordia, in utroque autem manifestatur Dei sapientia.
 
 Si ergo loquamur de dilectione Dei quantum ad effectum conditionis, sic magis dilexit Angelos[^8], quia meliora contulit eis naturalia et magis poten-
+
 <!-- page 704 -->
+
 tes eos fecit, et in eis magis manifestatur divina potentia. — Si autem loquamur quantum ad effectum reparationis, sic magis dilexit homines quam Angelos, quoniam Angelos deseruit, sed homines relevavit. Et sic patet, quod secundum diversos effectus homo et Angelus in dilectione Dei mutuo se excedant.
 
 Si autem quaeras, quae istarum dilectionum magis excedat reliquam; tunc respondendum est, quod est loqui de excessu dilectionis ut nunc, vel, simpliciter, sive secundum statum praesentem, vel secundum statum finalem. Si loquamur de excessu dilectionis secundum statum praesentem; sic concedendum est, quod magis diligit Angelos quam homines. Si vero loquamur secundum statum finalis gratiae[^9], in quo erit reparatio consummata; sic videtur satis rationabiliter posse dici, quod magis diligat homines. De pluribus enim habebit homo in paradiso, unde gratus et devotus existat Deo, quam angelicus ordo: tum propter beneficium incarnationis, tum propter beneficium redemptionis, tum propter beneficium eminentis glorificationis; quae non tantum manifestant erga nos divinae caritatis magnitudinem, sed etiam eius nimietatem, secundum illud quod dicitur ad Ephesios secundo[^10]: *Deus, qui est dives in misericordia, propter nimiam caritatem suam, qua dilexit nos, cum essemus mortui peccato, convivificavit nos Christo.*
@@ -72,6 +75,8 @@ Et sic patet responsio ad quaestionem propositam. Patet etiam responsio ad obiec
 **I.** In solutione huius et duarum sequentium quaestionum auctores satis conveniunt. Quoad primam quaestionem, et respectu habito ad bonum gloriae, S. Thom. (hic a. 5. quaestiunc. 3.) paulo aliter distinguit. Nam comparationem instituit de singulis hominibus ad singulos Angelos, non de toto genere, et solvit his verbis: «Quantum ad bonum gloriae se habent ut excedentia et excessa, quia quosdam homines plus, et quosdam Angelos plus, et quosdam aequaliter» (diligit). Eandem doctrinam repetit in Sum. (I. q. 20. a. 4, ubi de his 3 quaestionibus unitis disputat) et quoad totum genus addit: «Nec ideo naturam humanam assumsit Deus, quia hominem plus diligeret, sed quia plus indigebat»; quod non contradicit doctrinae S. Bonaventurae, qui disertis verbis loquitur de divina dilectione secundum effectus. — De hac (4.) quaestione praeter S. Thom. aliosque in praeced. scholio citatos: Alex. Hal., S. p. I. q. 32. m. I. — Scot., III. Sent. d. 9. n. 10. seqq. — B. Albert., de hac et seq. q. S. p. I. tr. 16. q. 65. q. incid. 4. — Petr. a Tar., hic q. 3. a. 3. — Richard. a Med., hic a. 2. q. 2.
 
 **II.** In solutione sequentis (5.) quaestionis omnes concedunt, quod Deus Christum etiam secundum humanam naturam plus diligat quam totam creaturam. Ita S. Thom., hic a. 5. quaestiunc. 4; S. loc. cit. — Petr. a Tar., loc. cit. q. 4. quaestiunc. 1. — Richard. a Med., loc. cit. q. 4.
+
+<!-- page 705 -->
 
 **III.** Ultima (6.) quaestio praecipue orta est ex quadam Glossa hic arg. 3. pro parte affirm. relata. In solutione S. Thom. in Sum. (loc. cit.), postquam retulit diversas illas opiniones, de his (vel saltem de ultima, quod Petrus simpliciter fuerit melior, sed Ioannes secundum quid), omnino concordans Seraphico, sapienter concludit: «Praesumtuosum tamen videtur hoc diiudicare, quia, ut dicitur Proverb. 16, 2, spirituum ponderator est Dominus, et non alius». Cfr. idem III. Sent. d. 31. q. 2. a. 3. quaestiunc. 3. — Praeter laudatum: B. Albert., loc. cit. q. incid. 7. — Petr. a Tar., loc. cit. a. 4. quaestiunc. 4. — Dionys. Carth., III. Sent. d. 31. q. 3.
 

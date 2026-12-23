@@ -43,7 +43,11 @@ Circa primum, quod substantia non generet, ostenditur sic:
 
 **2.** Item, *generare* importat distinctionem: ergo cui convenit generare, per consequens et[^2] distingui; sed essentia cum sit una, non distinguitur: ergo etc. Aut si generat, plures sunt essentiae. Et ad haec duo inconvenientia ducit Magister.[^3]
 
-**3.** Item, *generare* dicit actionem personalem: ergo de illo solo dicitur, quod vel supponit personam; sed essentia non significat[^4] personam, cum sit communis, nec personam supponit, cum sit omnino abstractum: ergo etc.
+**3.** Item, *generare* dicit actionem personalem: ergo de illo solo dicitur, quod vel supponit personam; sed
+
+<!-- page 112 -->
+
+essentia non significat[^4] personam, cum sit communis, nec personam supponit, cum sit omnino abstractum: ergo etc.
 
 **4.** Item, *generare* est proprietas personae, *communicabilitas*[^5] est essentiae: ergo sicut se habet communicabilitas ad personam, ita proprietas personalis ad essentiam; sed communicabilitas nunquam est personae, quia haec est falsa: *Pater est communicabilis*; ergo nec proprietas personalis erit essentiae: ergo nec *generare*, cum sit personae.
 
@@ -56,8 +60,6 @@ Circa primum, quod substantia non generet, ostenditur sic:
 **3.** Item, de quocumque praedicatur subiectum, et propria passio[^9]; sed *generare* est sicut propria passio Patris; sed haec est vera: *divina essentia est Pater*: ergo et haec similiter: *divina essentia generat*.
 
 **4.** Item, de quocumque praedicatur definitum, et definitio[^10]; sed definitio *patris* est *filii pater*. Cum igitur haec sit vera: *divina essentia est Pater*, et haec erit vera: *divina essentia est Filii Pater*: ergo a convertibili: *Filius est Filius essentiae*.
-
-<!-- page 112 -->
 
 ### Conclusio
 
@@ -79,11 +81,13 @@ Ad illud, quod summa oppositio est affirmationis et negationis; dicendum, quod v
 
 Sed ista similitudo non videtur conveniens, quia in divinis ratio[^18] praedicatur de essentia, unde haec est vera: *essentia est paternitas et generatio*; quod quidem in inferioribus non reperitur. Et[^19] propterea aliter dicendum, quod in divinis est *duplex modus praedicandi*: per identitatem et per inhaerentiam. Per identitatem, ut cum dicitur: *essentia est Pater*; per inhaerentiam sive denominationem, sicut faciunt adiectiva et verba.[^20] Praedicatio per identitatem est in divinis ratione summae simplicitatis, quae non patitur personam minus esse simplicem quam essentiam; quae quia non est in creaturis, ideo in eis non reperitur praedicatio per identitatem omnimodam, nisi idem enuntietur de se, ut cum dicitur: *humanitas est humanitas*; sed omnis propria praedicatio est[^21] per inhaerentiam, quia nihil est omnino simplex; unde haec est falsa: *humanitas est animalitas*. In praedicatione vero per inhaerentiam terminus[^22] aliud significat et aliud supponit, quia significat formam communem et supponit pro inferiori, et in tali verum est, quod illud quod praedicatur de altero, supponit pro illo. Sed in praedicatione per identitatem idem significat et supponit. Unde tunc est sensus, quod significatum per hunc terminum *Pater* est idem, quod significatum per hunc terminum *essentia*, et ideo *paternitas est essentia*; et quia hoc nomen *essentia* non significat personam, ideo pro ipsa non supponit, cum nullo modo de ipsa praedicetur nisi praedicatione per identitatem.
 
-**3.** Ad illud quod obiicitur tertio de passione et subiecto et consimilibus, dicendum, quod *duplex est species vocabulorum*: quaedam sunt vocabula in divinis substantialia, quae claudunt intra se rem, circa quam ponunt formam importatam per ipsa, ut hoc nomen *Pater*; et talia possunt praedicari per identitatem, ut cum dicitur: *essentia est Pater*, id est, *ille qui est Pater*. Quaedam sunt, quae sunt omnino in adiacentia, sicut verba et nomina adiective retenta[^23], ut *generat* et *genitus* et *natus*; et talia ponunt rem suam circa ea, de quibus praedicantur, ideo tantum per inhaerentiam praedicantur. Et ideo *generare* ponit distinctionem, quam importat, circa essentiam, cum de ea dicitur; et ideo haec est falsa: *essentia generat*; haec tamen vera: *essentia est generatio*. Et quando a praedicatione per identitatem itur[^24] ad praedicationem per inhaerentiam, potest esse ibi accidens. Quod ergo dicitur: *de quocumque praedicatur subiectum, et propria passio*, istud habet instantiam, ubi proprietas est extranea ei, de quo praedicatur subiectum, ut haec intentio *species*, quamvis sit proprietas hominis, et *homo* dicatur de Petro, non tamen dicitur de eo hoc quod est *species*.
-
-Et si obiicias, quod in divinis non cadit ratio extranei, quia non cadit ibi accidens; dicendum, quod etsi non sit extraneitas nec diversitas quantum ad rem, est tamen quoad rationem sive quoad modum praedicandi, qui triplex est in divinis, sicut infra patebit. Unde sicut hic est accidens: *essentia est persona*; sed *persona distinguitur*: ergo *et essentia*; ita et in proposito.
+**3.** Ad illud quod obiicitur tertio de passione et subiecto et consimilibus, dicendum, quod *duplex est species vocabulorum*: quaedam sunt vocabula in divinis substantialia, quae claudunt intra se rem, circa quam ponunt formam importatam per ipsa, ut hoc nomen *Pater*; et talia possunt praedicari per identitatem, ut cum dicitur: *essentia est Pater*, id est, *ille qui est Pater*. Quaedam sunt, quae sunt omnino in adiacentia, sicut verba et nomina adiective retenta[^23], ut *generat* et *genitus* et *natus*; et talia ponunt rem suam circa ea, de quibus praedicantur, ideo tantum per inhaerentiam praedicantur. Et ideo *generare* ponit distinctionem, quam importat, circa essentiam, cum de ea dicitur; et ideo haec est falsa: *essentia generat*; haec tamen vera: *essentia est generatio*. Et quando a praedicatione per identitatem itur[^24] ad praedicationem per inhaerentiam, potest esse ibi accidens. Quod ergo dicitur: *de quocumque praedicatur subiectum, et propria passio*, istud habet instantiam, ubi proprietas est extranea ei, de quo praedicatur subiectum, ut
 
 <!-- page 114 -->
+
+haec intentio *species*, quamvis sit proprietas hominis, et *homo* dicatur de Petro, non tamen dicitur de eo hoc quod est *species*.
+
+Et si obiicias, quod in divinis non cadit ratio extranei, quia non cadit ibi accidens; dicendum, quod etsi non sit extraneitas nec diversitas quantum ad rem, est tamen quoad rationem sive quoad modum praedicandi, qui triplex est in divinis, sicut infra patebit. Unde sicut hic est accidens: *essentia est persona*; sed *persona distinguitur*: ergo *et essentia*; ita et in proposito.
 
 **4.** Ad illud quod ultimo obiicitur de hac: *essentia est Pater Filii*; distinguitur a Praepositivo, quod *Pater* potest ponere suam rem sive respectum per ipsum importatum circa ipsum subiectum, quod est essentia; et tunc est locutio falsa; est enim sensus, quod essentia refertur ad Filium. Vel potest claudere intra se rem sui substantivi, ut sit sensus: *essentia est Pater Filii*, id est, *essentia est ille qui refertur ad Filium*; et hoc modo vera est locutio, et non valet argumentum: ergo *Filius est Filius essentiae*, immo est ibi accidens. Sicut enim non sequitur: *Filius refertur ad illum qui est Pater*, et *ille est essentia*: ergo *refertur vel distinguitur ab essentia*; sic et in proposito.
 

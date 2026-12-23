@@ -6,11 +6,11 @@ distinctio: 7
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the Master's text"
-printed_pages: [145, 146]
-pdf_pages: [247, 248]
+printed_pages: [144, 145, 146]
+pdf_pages: [246, 247, 248]
 line_start: 30742
 line_end: 31015
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 145–146"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 144–146"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 30742-31015), fresh literal English translation, full apparatus from raw OCR (19 entries from p.145-146 footer blocks), 7 DUB present, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); polish-blocker [?] resolution pass 2026-05-12 (Dub. VII tail rewritten in correct Quaracchi order originaliter→Patre; formaliter→Filio; [^12] loco *hypostasi* recovered)"
@@ -23,6 +23,8 @@ format_version: 1
 ---
 
 ## Latin
+
+<!-- page 144 -->
 
 ### Dubia circa litteram Magistri.
 
@@ -48,7 +50,7 @@ Item videtur male dicere, cum dicit, quod *esse Patrem non est esse aliquid;* qu
 
 Item quaeritur de ista illatione Magistri: *Spiritus sanctus potuit esse Filius, ergo potuit mutari,* et ponitur ibi: *Si enim nasci potuit, potuit esse Filius* etc. Videtur ista illatio non valere, quia in creaturis, ubi
 
-<!-- page 146 -->
+<!-- page 145 -->
 
 magis differt relatio a supposito, potest dici, quod[^11] similis potest esse alteri dissimilis sine sui mutatione: ergo cum filiatio et spiratio sint relationes, pari ratione Filius poterit esse Spiritus sanctus, et e converso sine mutatione. Item, omne mutabile est aliquid praeter illud, secundum quod mutatur, ut si non album fiat album, est aliud quam albedo: ergo si intelligatur Spiritus sanctus mutari, si generetur, tunc aliud esset in eo generatio, aliud ille qui generatur; sed hoc falsum: ergo etc.
 
@@ -72,7 +74,11 @@ Item videtur male dicere ibi: *Aliam significes potentiam, qua Pater potest gign
 
 Item quaeritur de hoc quod dicit, quod *Filius habet potentiam, qua potest esse Filius sive qua potest gigni.* Videtur enim dubium vel falsum, quia gigni omnino est a gignere, et gignere est a potentia Patris: ergo et gigni.
 
-**Respondeo:** Sicut potentia gignendi in Patre non dicit nisi naturam in persona ut natam ex se producere aliam, sic potentia gignendi in Filio non dicit nisi naturam[^18] in persona ut natam produci ab alia; sicut enim hypostasi Patris convenit generare, sic hypostasi Filii convenit generari. Nec valet quod obiicitur in contrarium. Nam omne quod habet Filius, sive essentiale sive personale, habet a Patre. Ideo quamvis ipsum gigni sit a potentia Patris, non excluditur tamen[^19] quin potentia gignendi passiva sit in Filio. Sed illa potentia non est principium generationis, sed idoneitas sive hypostasis cum sua proprietate ad generari. Unde quod dicitur *posse gigni*, potentia potest intelligi *originaliter*, et sic est in solo Patre; vel *formaliter*, et sic ponitur esse in Filio; alio autem modo non.
+**Respondeo:** Sicut potentia gignendi in Patre non dicit nisi naturam in persona ut natam ex se producere aliam, sic potentia gignendi in Filio non dicit nisi naturam[^18] in persona ut natam produci ab alia; sicut enim hypostasi Patris convenit generare, sic hypostasi Filii convenit generari. Nec valet quod obiicitur in contrarium. Nam omne quod habet Filius, sive essentiale sive personale, habet a Patre. Ideo quamvis ipsum gigni sit a potentia Patris, non excluditur tamen[^19] quin potentia gignendi passiva sit in Filio. Sed illa potentia non est principium
+
+<!-- page 146 -->
+
+generationis, sed idoneitas sive hypostasis cum sua proprietate ad generari. Unde quod dicitur *posse gigni*, potentia potest intelligi *originaliter*, et sic est in solo Patre; vel *formaliter*, et sic ponitur esse in Filio; alio autem modo non.
 
 ---
 
@@ -102,7 +108,7 @@ Likewise, he seems to speak ill when he says that *to be the Father is not to be
 
 Likewise it is asked concerning this inference of the Master: *The Holy Spirit could have been the Son, therefore he could have been changed,* and there is added: *For if he could have been born, he could have been the Son* etc. This inference seems not to hold, because in creatures, where
 
-<!-- page 146 -->
+<!-- page 145 -->
 
 a relation differs more from a supposit, it can be said that[^11] one similar [thing] can be dissimilar to another without its being changed: therefore, since filiation and spiration are relations, by parity of reasoning the Son could be the Holy Spirit, and conversely, without change. Likewise, every changeable thing is something besides that according to which it is changed, as if a non-white [thing] becomes white, it is other than the whiteness: therefore if the Holy Spirit be understood to be changed, if he were generated, then in him the generation would be one thing, and the one who is generated another; but this is false: therefore etc.
 
@@ -126,7 +132,11 @@ Likewise, he seems to speak ill there: *That you should signify another power, b
 
 Likewise it is asked concerning this, that he says that *the Son has the power by which he can be the Son or by which he can be begotten.* For this seems doubtful or false, because to be begotten is wholly from to beget, and to beget is from the power of the Father: therefore so is to be begotten.
 
-**I respond:** Just as the power of begetting in the Father signifies nothing other than the nature in the person as apt of itself to produce another, so the power of begetting in the Son signifies nothing other than the nature[^18] in the person as apt to be produced from another; for as it belongs to the hypostasis of the Father to generate, so it belongs to the hypostasis of the Son to be generated. Nor does what is objected to the contrary hold. For everything that the Son has, whether essential or personal, he has from the Father. Therefore, although the very being-begotten is from the power of the Father, it is nevertheless[^19] not excluded that the passive power of begetting is in the Son. But that power is not the principle of generation, but the suitability or hypostasis with its property to be generated. Hence what is called *the ability to be begotten*, the power can be understood *originally*, and so it is in the Father alone; or *formally*, and thus is posited to be in the Son; but in no other way.
+**I respond:** Just as the power of begetting in the Father signifies nothing other than the nature in the person as apt of itself to produce another, so the power of begetting in the Son signifies nothing other than the nature[^18] in the person as apt to be produced from another; for as it belongs to the hypostasis of the Father to generate, so it belongs to the hypostasis of the Son to be generated. Nor does what is objected to the contrary hold. For everything that the Son has, whether essential or personal, he has from the Father. Therefore, although the very being-begotten is from the power of the Father, it is nevertheless[^19] not excluded that the passive power of begetting is in the Son.
+
+<!-- page 146 -->
+
+But that power is not the principle of generation, but the suitability or hypostasis with its property to be generated. Hence what is called *the ability to be begotten*, the power can be understood *originally*, and so it is in the Father alone; or *formally*, and thus is posited to be in the Son; but in no other way.
 
 ---
 

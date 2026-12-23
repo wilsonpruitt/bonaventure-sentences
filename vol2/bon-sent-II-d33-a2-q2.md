@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 790 -->
 
 ### QUAESTIO II.
@@ -46,9 +47,11 @@ Secundo quaeritur, utrum sit ponere unum originale, vel plura. Et quod unum solu
 
 **Sed contra** hoc arguitur: *Ad oppositum.* 1. Primo *auctoritate*. Super illud Psalmi[^4]: *Ecce enim in iniquitatibus conceptus sum*; Glossa: *Iniquitates* sunt « originalia peccata »; et multae auctoritates sunt ad hoc in littera.
 
+2. Item, hoc ipsum videtur *rationibus* sumtis per eandem viam, per quam sumebantur ad oppositum. Et primo ratione sumta *a causa*. Originale enim peccatum est in nobis propter peccatum primorum
+
 <!-- page 791 -->
 
-2. Item, hoc ipsum videtur *rationibus* sumtis per eandem viam, per quam sumebantur ad oppositum. Et primo ratione sumta *a causa*. Originale enim peccatum est in nobis propter peccatum primorum parentum; sed Adam et Eva plura commiserunt peccata: ergo videtur, quod plura sint in nobis originalia, quia, qua ratione redundat in nobis peccatum viri, eadem ratione peccatum mulieris.
+parentum; sed Adam et Eva plura commiserunt peccata: ergo videtur, quod plura sint in nobis originalia, quia, qua ratione redundat in nobis peccatum viri, eadem ratione peccatum mulieris.
 
 3. Item, hoc ipsum videtur ratione sumta *a poena*, quia uni culpae unica debet respondere poena; sed multa genera poenalitatum ad originale peccatum consequuntur, ut fames, sitis, mors, infirmitas etc.; et « quatuor, dicit Beda, nobis per peccatum originale esse inflicta, scilicet infirmitatem, ignorantiam, concupiscentiam et malitiam »: videtur igitur, quod secundum diversa genera poenalitatum sit diversitas originalium.
 
@@ -90,6 +93,8 @@ in originalis peccati transfusione intelligendum est. Etsi peccatum Adae et pecc
 
 ## English
 
+<!-- page 790 -->
+
 ### QUESTION II.
 ### *Whether one original sin is to be posited, or several.*
 
@@ -109,7 +114,11 @@ Secondly it is asked, whether one original [sin] is to be posited, or several. A
 
 **On the contrary** it is argued: *To the opposite.* 1. First, *by authority*. Upon that [text] of the Psalm[^4]: *For behold, I was conceived in iniquities*; the Gloss: *Iniquities* are « original sins »; and there are many authorities to this effect in the text.
 
-2. Likewise, this same thing seems [to follow] *by reasons* taken along the same path by which they were taken to the opposite [conclusion]. And first, by a reason taken *from the cause*. For original sin is in us on account of the sin of the first parents; but Adam and Eve committed several sins: therefore it seems that there are several original [sins] in us, because by the reason whereby the sin of the man redounds upon us, by the same reason [redounds] the sin of the woman.
+2. Likewise, this same thing seems [to follow] *by reasons* taken along the same path by which they were taken to the opposite [conclusion]. And first, by a reason taken *from the cause*. For original sin is in us on account of the sin of the first parents;
+
+<!-- page 791 -->
+
+but Adam and Eve committed several sins: therefore it seems that there are several original [sins] in us, because by the reason whereby the sin of the man redounds upon us, by the same reason [redounds] the sin of the woman.
 
 3. Likewise, this same thing seems [to follow] by a reason taken *from the punishment*, because to one fault one punishment ought to correspond; but many kinds of penalties follow upon original sin, such as hunger, thirst, death, infirmity, etc.; and « four [things], says Bede, were inflicted upon us by original sin, namely infirmity, ignorance, concupiscence, and malice »: it seems therefore that according to the diverse kinds of penalties there is a diversity of original [sins].
 

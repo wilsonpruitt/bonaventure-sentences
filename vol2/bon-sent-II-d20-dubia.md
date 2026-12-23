@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 487 -->
 
 ### DUB. I.
@@ -39,7 +40,9 @@ Item quaeritur de hoc quod dicit, quod *in paradiso essent nuptiae honorabiles*.
 ### DUB. III.
 
 Item quaeritur de hoc quod dicit: *Deus nondum iusserat, ut coirent*. Hoc enim videtur esse
+
 <!-- page 488 -->
+
 falsum, quia dicitur Genesis primo[^5]: *Crescite et multiplicamini et replete terram*; constat, quod hoc dictum est quantum ad actum generativae: ergo etc. — *Quaestio incidens 1.* Iuxta hoc quaeritur, si mandatum illud omnes obligabat. Quodsi *sic*: ergo videtur, quod transgressi sunt, quia non coierunt in statu innocentiae; si *non*: ergo videtur, quod poterant continue servare virginitatem.
 
 *Quaestio 2.* Item quaero, utrum illud mandatum maneat adhuc. Quodsi manet: ergo non licet alicui servare virginitatem, quod est contra Apostolum, qui dicit primae ad Corinthios septimo[^6]: *Volo, omnes vos esse, sicut ego sum*; loquitur de castitate. Si non obligat modo, quaero: quando revocatum est? Videtur etiam, quod modo sint melioris conditionis homines quam tunc, quia modo possunt servare virginitatem, tunc autem non poterant.
@@ -58,11 +61,11 @@ Item quaeritur de hoc quod dicit: *Completo numero, sine morte corpora in aliam 
 
 Item quaeritur de hoc quod dicit, quod *in parvulis exspectaretur aetas ad ambulandum et loquendum, sicut modo*. Hanc enim opinionem videtur Magister approbare. Sed contra hoc est verbum Augustini[^12] praecedens paulo ante hoc. Dicit enim sic: «Infirmitati mentis congruit haec infirmitas carnis». — Item, si natura humana potentior et nobilior est quam brutalis, et quorundam animalium fetus statim, cum nascuntur, possunt ambulare: multo fortius videtur, quod filii hominum.
 
-**Respondeo:** Dicendum, quod Magister nullam istarum opinionum intendit asserere; et dubium est, *Notandum.* utrum sic, vel sic esset; nihilominus tamen hanc opinionem approbat tanquam probabiliorem, quae dicit, parvulos paulative proficere et crescere ad usum membrorum. Nec hoc dicit sine ratione. Teneritudo enim membrorum debetur proli hominis propter bonitatem complexionis et congruentiam naturae, quae procedit a debiliori complexione ad fortiorem; unde parvuli habent teneriora membra quam adulti. Processus autem in incremento non
-<!-- page 489 -->
-esset miraculosus, sed naturalis, etiam tempore naturae institutae; et ideo rationabiliter Magister hunc modum dicendi magis approbat. Verbum autem Augustini praecedens intelligitur de infantia ratione incommodorum concomitantium eam, non ratione imperfectionis membrorum. — Aliud[^13] quod obiicitur de illis generibus animalium, non valet, quia alterius sunt complexionis et organizationis.
+**Respondeo:** Dicendum, quod Magister nullam istarum opinionum intendit asserere; et dubium est, *Notandum.* utrum sic, vel sic esset; nihilominus tamen hanc opinionem approbat tanquam probabiliorem, quae dicit, parvulos paulative proficere et crescere ad usum membrorum. Nec hoc dicit sine ratione. Teneritudo enim membrorum debetur proli hominis propter bonitatem complexionis et congruentiam naturae, quae procedit a debiliori complexione ad fortiorem; unde parvuli habent teneriora membra quam adulti. Processus autem in incremento non esset miraculosus, sed naturalis, etiam tempore naturae institutae; et ideo rationabiliter Magister hunc modum dicendi magis approbat. Verbum autem Augustini praecedens intelligitur de infantia ratione incommodorum concomitantium eam, non ratione imperfectionis membrorum. — Aliud[^13] quod obiicitur de illis generibus animalium, non valet, quia alterius sunt complexionis et organizationis.
 
 ### DUB. VI.
+
+<!-- page 489 -->
 
 Item quaeritur de hoc quod dicit: *Parvulos per intervallum temporis in sensu et cognitione proficere*. Cum enim anima rationalis non senescit in tempore[^14], non videtur secundum conditiones temporis alterari: ergo videtur, quod processu temporis non efficeretur magis sciens, cum non haberet in scientia per tempora alterari. — Item, Deus fecit animam Adae perfectam scientia[^15]: ergo pari ratione fecisset animam filiorum, si ipse stetisset.
 

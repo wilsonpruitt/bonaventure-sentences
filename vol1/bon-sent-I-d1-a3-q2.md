@@ -34,9 +34,11 @@ Ultimo quaeritur, utrum solo Deo sive bono increato sit fruendum; et quod sic, v
 
 **Fundamenta.**
 
-1. Illo solo est fruendum, quod est propter se diligendum; sed illud solum[^1] est propter se diligendum, quod est propter se bonum; illud autem propter se est bonum, quod bonitatem, quam habet, nec habet ab alio, nec bonitas illa est *ad aliud*; hoc autem est solus Deus: ergo etc.
+1. Illo solo est fruendum, quod est propter se diligendum; sed illud solum[^1] est propter se diligendum, quod est propter se bonum; illud autem propter se est bonum, quod bonitatem, quam habet,
 
 <!-- page 40 -->
+
+nec habet ab alio, nec bonitas illa est *ad aliud*; hoc autem est solus Deus: ergo etc.
 
 2. Item, illo solo est fruendum, quod quietat animae appetitum; sed animae appetitus non quietatur sufficienter nisi in eo quod est illa perfectius et maius bonum; hoc autem est solus Deus: ergo etc.
 

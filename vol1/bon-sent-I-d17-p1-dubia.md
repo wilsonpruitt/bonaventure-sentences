@@ -7,9 +7,9 @@ pars: 1
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts on the Master's text"
-printed_pages: [303, 304, 305, 306]
-pdf_pages: [405, 406, 407, 408]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 303–306"
+printed_pages: [304, 305, 306]
+pdf_pages: [406, 407, 408]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 304–306"
 line_start: 54529
 line_end: 54959
 word_count_latin: 1563
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 303 -->
+<!-- page 304 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -53,7 +53,7 @@ Aliter potest dici, quod praesentius est aliquid dupliciter in ratione cognoscib
 
 Item quaeritur de illo verbo canonicae Ioannis quarto, quod est in littera: *Qui diligit, manet in lumine.* Videtur enim improprie dictum, quia lumen
 
-<!-- page 304 -->
+<!-- page 305 -->
 
 respicit cognitionem, sicut calor affectionem: ergo magis deberet dicere: *manet in calore*, quam *manet in lumine*.
 
@@ -71,11 +71,11 @@ Ad illud quod obiicitur de consequentia, dicendum, quod utroque modo bona est. S
 
 Item quaeritur de hoc quod dicit: *Non utique sic dictum est, quod Dei substantia est nostra patientia.* Videtur enim male dicere, quia caritas, qua nos diligimus Deum, non est ipse Deus, nisi intelligamus quo diligimus exemplariter vel causaliter: ergo cum simile sit de patientia, videtur quod Augustinus male destruit[^25] illud simile. Item, cum Deus faciat nos diligentes, sicut patientes, quare non dicitur Deus caritas nostra, sicut patientia nostra?
 
-**Respondeo:** Dicendum, quod Deus est caritas et essentialiter et causaliter: essentialiter, quia in se amor est; causaliter, quia in nobis amorem efficit. Sed Deus non est patientia essentialiter, sed solum causaliter; et ideo Scriptura istum diversum modum innuens[^26] dicit, Deum esse patientiam nostram, et Deum esse caritatem sine additione. Ratio autem huius est, quia[^27] quidam habitus dicunt incompletionem, sicut patientia, spes et huiusmodi, qui non cadunt in Deo per essentiam, sed per causam, quia huiusmodi sunt a Deo. Quidam autem sunt habitus di-
+**Respondeo:** Dicendum, quod Deus est caritas et essentialiter et causaliter: essentialiter, quia in se amor est; causaliter, quia in nobis amorem efficit. Sed Deus non est patientia essentialiter, sed solum causaliter; et ideo Scriptura istum diversum modum innuens[^26] dicit, Deum esse patientiam nostram, et Deum esse caritatem sine additione. Ratio autem huius est, quia[^27] quidam habitus dicunt incompletionem, sicut patientia, spes et huiusmodi, qui non cadunt in Deo per essentiam, sed per causam, quia huiusmodi sunt a Deo. Quidam autem sunt habitus di- centes complementum, et huiusmodi[^28] sunt in Deo essentialiter, sicut caritas et sapientia et huiusmodi. Notandum autem, quod Augustinus vult dicere, quod Deus est caritas essentialiter,
 
 <!-- page 306 -->
 
-centes complementum, et huiusmodi[^28] sunt in Deo essentialiter, sicut caritas et sapientia et huiusmodi. Notandum autem, quod Augustinus vult dicere, quod Deus est caritas essentialiter, sed ipse non vult dicere, quod sit caritas nostra essentialiter, sed causaliter et exemplariter. Nec ita est patientia nostra exemplariter.[^29] Quamvis enim omnes virtutes habeant exemplar cognoscitivum in Deo et omnes habeant exemplar secundum similitudinem longinquam, tamen quaedam virtutes non habent sibi correspondens in Deo per omnia, sicut patientia, quae duo dicit, scilicet passionem et superferri passionibus. Quantum ad primum, non habet in Deo correspondens, sed quantum ad secundum solum. Caritas autem habet amorem in Deo sibi per omnia correspondentem, et[^30] amorem non tantum essentialem, sed etiam personalem: et ideo dicunt auctoritates,[^31] quod Spiritus sanctus est caritas, qua diligimus Deum; et ablativus *qua* dicit habitudinem non tantum causae efficientis, sed etiam formalis, non perficientis, sed exemplantis.[^32]
+sed ipse non vult dicere, quod sit caritas nostra essentialiter, sed causaliter et exemplariter. Nec ita est patientia nostra exemplariter.[^29] Quamvis enim omnes virtutes habeant exemplar cognoscitivum in Deo et omnes habeant exemplar secundum similitudinem longinquam, tamen quaedam virtutes non habent sibi correspondens in Deo per omnia, sicut patientia, quae duo dicit, scilicet passionem et superferri passionibus. Quantum ad primum, non habet in Deo correspondens, sed quantum ad secundum solum. Caritas autem habet amorem in Deo sibi per omnia correspondentem, et[^30] amorem non tantum essentialem, sed etiam personalem: et ideo dicunt auctoritates,[^31] quod Spiritus sanctus est caritas, qua diligimus Deum; et ablativus *qua* dicit habitudinem non tantum causae efficientis, sed etiam formalis, non perficientis, sed exemplantis.[^32]
 
 ### DUB. VI.
 

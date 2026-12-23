@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum mala sint in Deo"
 title_en: "Whether evils are in God"
-printed_pages: [625, 626, 627]
-pdf_pages: [215, 216, 217]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 625–627"
+printed_pages: [626, 627, 628]
+pdf_pages: [216, 217, 218]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 626–628"
 has_scholion: true
 has_apparatus: true
 line_start: 20869
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 625 -->
+<!-- page 626 -->
 
 ### Articulus III. *De numero sive generalitate existentiae, quam res habent in Deo.*
 
@@ -42,7 +42,7 @@ Quod autem mala non sint in Deo, videtur.
 
 1. Augustinus *de Libero Arbitrio*: «In tantum res recte vituperantur, in quantum earum vituperator artem, in qua factae sunt, videt, ut hoc in eis vituperet, quod in arte non videt». Si ergo vituperantur quantum ad malitiam sive in quantum mala; et hoc modo non videntur in Deo: ergo hoc modo non sunt in Deo.
 
-<!-- page 626 -->
+<!-- page 627 -->
 
 2. Item, «omne quod est in Deo, est ex ipso et per ipsum», ut dicit Augustinus, et Magister in littera[^1]; sed mala numquam sunt ex Deo nec per Deum: ergo nec in Deo.
 
@@ -68,7 +68,7 @@ Quod autem mala non sint in Deo, videtur.
 
 Non sunt autem mala in Deo, quoniam illa dicuntur esse in Deo, ad quae cooperatur Deus secundum aliquod genus causae, et maxime secundum genus causae formalis et exemplaris; malum autem non habet Deum pro causa[^10], nec pro
 
-<!-- page 627 -->
+<!-- page 628 -->
 
 exemplari, quia malum ratione malitiae dicit solum *privationem*, exemplar autem, secundum quod huiusmodi, dicit *assimilationem*. Quoniam igitur privatio, secundum quod huiusmodi, nulli est assimilabilis, hinc est, quod nec malum nec falsitas habet ideam in Deo; suum autem oppositum est assimilabile. Unde cum uno et eodem cognoscat Deus bonum et malum sibi oppositum, bonum cognoscit secundum rationem assimilationis; et ideo bonum est in Deo ut in exemplari et ut cognitum per se et per modum positionis. Malum autem cum cognoscatur a Deo, non habet in ipso ideam, ideo non est in Deo, quamvis sit in Dei cognitione: quia, quamvis cognoscatur a Deo, non cognoscitur per ideam sui, sed boni, cuius est privatio. Et ideo dicitur cognosci per accidens et per privationem.
 
@@ -90,7 +90,7 @@ exemplari, quia malum ratione malitiae dicit solum *privationem*, exemplar autem
 
 ## English
 
-<!-- page 625 -->
+<!-- page 626 -->
 
 ### Article III. *On the number, that is, the generality, of the existence which things have in God.*
 
@@ -103,7 +103,7 @@ That, however, evils are not in God, appears [thus].
 
 1. Augustine, *On Free Choice [of the Will]*: "To the extent that things are rightly censured, the censurer of them sees the art in which they are made, so as to censure in them that which he does not see in the art." If therefore they are censured as to malice, that is, insofar as they are evil; and in this mode they are not seen in God: therefore in this mode they are not in God.
 
-<!-- page 626 -->
+<!-- page 627 -->
 
 2. Likewise, "everything which is in God is from him and through him," as Augustine and the Master in the *Lombard text* say[^1]; but evils never are from God, nor through God: therefore neither in God.
 
@@ -129,7 +129,7 @@ That, however, evils are not in God, appears [thus].
 
 Evils, however, are not in God, since those things are said to be in God toward which God cooperates according to some kind of cause, and most of all according to the kind of formal and exemplar cause; but evil does not have God as a cause[^10], nor as
 
-<!-- page 627 -->
+<!-- page 628 -->
 
 an exemplar, since evil by reason of malice states only *privation*, but an exemplar, insofar as such, states *assimilation*. Therefore since privation, insofar as such, is assimilable to nothing, hence it is that neither evil nor falsity has an idea in God; but its opposite is assimilable. Hence, since by one and the same [thing] God knows the good and the evil opposed to it, he knows the good according to the account of assimilation; and therefore the good is in God as in an exemplar and as known by itself and after the manner of position. But evil, since it is known by God, does not have in him an idea, and therefore is not in God, although it is in God's knowing: since, although it is known by God, it is not known through an idea of itself, but of the good of which it is the privation. And therefore it is said to be known *by accident* and *by privation*.
 

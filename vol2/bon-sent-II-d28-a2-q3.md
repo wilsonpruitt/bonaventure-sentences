@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 688 -->
 
 ### Quaestio III. *Utrum liberum arbitrium, omni gratia destitutum, possit in aliquod bonum in genere.*
@@ -45,7 +46,11 @@ Tertio quaeritur, utrum liberum arbitrium, omni gratia destitutum, possit in ali
 
 3. Item, Augustinus ad Bonifacium Papam[^7]: « Non potest homo aliquid boni velle, nisi adiuvetur ab eo qui malum non potest velle ».
 
-4. Item, Isidorus[^8]: « Sciant defensores liberi arbitrii, nihil boni posse, nisi divinae gratiae iuvamine sustententur »: ergo redit idem quod prius.
+4. Item, Isidorus[^8]: « Sciant defensores liberi
+
+<!-- page 689 -->
+
+arbitrii, nihil boni posse, nisi divinae gratiae iuvamine sustententur »: ergo redit idem quod prius.
 
 5. Item, Bernardus super Cantica, homilia trigesima secunda[^9]: « Sciant, inquit, hostes gratiae, nec ad bonum cogitandum sufficere cor humanum ». Et expressius in libro *de Libero Arbitrio*: « Tria in nobis Deus operatur: cogitare, velle et perficere. Primum sine nobis, secundum nobiscum, tertium per nos ».
 
@@ -54,8 +59,6 @@ Tertio quaeritur, utrum liberum arbitrium, omni gratia destitutum, possit in ali
 ### Conclusio
 
 > **Conclusio.** Liberum arbitrium sola Dei cooperatione generali, absque gratia gratum faciente et gratis data, potest, licet difficiliter, facere aliquod bonum morale, quod in finem ultimum est ordinabile, non autem ordinatum.
-
-<!-- page 689 -->
 
 **Respondeo:** Ad praedictorum intelligentiam est notandum, quod opus aliquod tripliciter potest dici bonum. — Uno modo dicitur aliquid bonum *simpliciter*[^11]; et hoc est bonum, quod est ordinatum in finem; et tale est bonum meritorium. Et in huiusmodi bonum non potest liberum arbitrium lapsum absque auxilio gratiae gratum facientis.
 

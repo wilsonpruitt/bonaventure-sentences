@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 753 -->
 
 ### Articulus I. *De timore informi sive servili.*
@@ -32,9 +33,11 @@ format_version: 1
 
 Circa primum sic proceditur et quaeritur de timore servili per comparationem ad eius principium, utrum scilicet sit donum Spiritus sancti divinitus datum. Et quod sic, videtur:
 
-1. *Primo* per Glossam super illud ad Romanos octavo[^1]: *Non accepistis spiritum servitutis iterum in timore;* ibi Glossa: «Cave, ne ex eo quod ait spiritum servitutis et spiritum adoptionis, diversum intelligas spiritum, cum sit unus atque idem Spiritus»: si ergo spiritus adoptionis est donum Spiritus sancti, ex hac Glossa videtur necessario posse concludi, quod ab eodem sit timor servilis.
+1. *Primo* per Glossam super illud ad Romanos octavo[^1]: *Non accepistis spiritum servitutis iterum in timore;* ibi Glossa: «Cave, ne ex eo quod ait spiritum servitutis et spiritum adoptionis, diversum
 
 <!-- page 754 -->
+
+intelligas spiritum, cum sit unus atque idem Spiritus»: si ergo spiritus adoptionis est donum Spiritus sancti, ex hac Glossa videtur necessario posse concludi, quod ab eodem sit timor servilis.
 
 2. *Item*, Augustinus dicit, et habetur in littera: «Bonus est timor servilis et utilis, per quem fit paulatim consuetudo iustitiae»; sed *omne datum optimum et omne donum perfectum est desursum:* ergo timor servilis desursum descendit.
 
@@ -72,11 +75,13 @@ Circa primum sic proceditur et quaeritur de timore servili per comparationem ad 
 
 12. *Item*, Dionysius: «Optimi est optima adducere»; et Iacobi primo: *Omne datum optimum* etc.; sed talis timor non est optimus.
 
-13. *Item*, Damascenus: Timor est desiderium secundum systolen, id est contractionem et depressionem, movens; dona autem Dei exigunt et extendunt animam: ergo non est donum.
-
-14. *Item*, si dicat, quod est donum incompletum; contra: incompletum, cum accedit ad completum, fit pars completi et de eius substantia; timor servilis non, immo recedit, veniente caritate: ergo non est etc.
+13. *Item*, Damascenus: Timor est desiderium secundum systolen, id est contractionem et depressionem, movens;
 
 <!-- page 755 -->
+
+dona autem Dei exigunt et extendunt animam: ergo non est donum.
+
+14. *Item*, si dicat, quod est donum incompletum; contra: incompletum, cum accedit ad completum, fit pars completi et de eius substantia; timor servilis non, immo recedit, veniente caritate: ergo non est etc.
 
 ### Conclusio.
 
@@ -90,9 +95,11 @@ Circa primum sic proceditur et quaeritur de timore servili per comparationem ad 
 
 3. *Ad illud* quod obiicitur, quod omne donum Spiritus sancti datur ad habilitandum animam ad aliquod arduum et excellens; dicendum, quod sicut inordinate amare est magnae lasciviae, sed ordinate amare est magnae virtutis et excellentiae; sic inordinate timere est segnitiei et ignaviae, ordinate vero timere magnae est excellentiae[^6]. Qui enim Deum veraciter timet nihil terrenum et caducum timet, immo ex ipso timore Dei ipsis timoribus supereffertur. Ideo, licet actus timoris videatur pertinere ad quandam defectibilitatem, secundum veritatem tamen pertinet ad excellentiam et nobilitatem; et quia in timore servili incipit homo Deum ipsum timere, hinc est, quod donum Spiritus sancti est, licet imperfectum.
 
+4. *Ad illud* quod obiicitur, quod sicut contingit Deum timere propter poenas, ita et amare propter beneficia; dicendum, quod sicut[^7] beneficia quaedam sunt praesentia,
+
 <!-- page 756 -->
 
-4. *Ad illud* quod obiicitur, quod sicut contingit Deum timere propter poenas, ita et amare propter beneficia; dicendum, quod sicut[^7] beneficia quaedam sunt praesentia, quaedam futura, quaedam, quae videntur, quaedam, quae exspectantur; sic etiam et poenae. Et si quis timeat Deum solummodo propter poenas praesentes, quas iam expertus est, hoc non habet necessario ex dono; sed cum timet propter supplicia futura, quae credit infligenda esse omnibus qui contemnunt divinam iustitiam: sic et in amore[^9] intelligendum est, quod amor aeternorum bonorum etiam donum Dei est; amor vero praesentium potest esse ex ipso naturali affectu. Et ideo ex hoc non potest concludi, quod timor servilis non sit donum, quia timore servili non timentur tantum temporalia supplicia, sed etiam aeterna, sicut tactum est supra.
+quaedam futura, quaedam, quae videntur, quaedam, quae exspectantur; sic etiam et poenae. Et si quis timeat Deum solummodo propter poenas praesentes, quas iam expertus est, hoc non habet necessario ex dono; sed cum timet propter supplicia futura, quae credit infligenda esse omnibus qui contemnunt divinam iustitiam: sic et in amore[^9] intelligendum est, quod amor aeternorum bonorum etiam donum Dei est; amor vero praesentium potest esse ex ipso naturali affectu. Et ideo ex hoc non potest concludi, quod timor servilis non sit donum, quia timore servili non timentur tantum temporalia supplicia, sed etiam aeterna, sicut tactum est supra.
 
 5. *Ad illud* quod obiicitur de latrone, qui timet furari propter suspendium; dicendum, quod non est simile, sicut iam tactum est, quia naturali cognitione et aestimatione latro cognoscit illud supplicium[^8][^10] et reformidat; non sic autem est de supplicio infernali, immo oportet, quod iuvetur per fidem; et amplius, quod cor quodam modo mollificetur, ut exhorreat illa supplicia ad fidei instinctum. Propterea ratio illa non valet, quia non est simile hinc et inde[^11].
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 579 -->
 
 ### Quaestio II. *Utrum pars inferior possit peccare mortaliter absque superiori.*
@@ -73,9 +74,11 @@ Et hoc patet, si attendamus progressum tentationis et delectationis. Primo enim 
 
 Potest tamen discerni hoc modo: quia cum percipitur delectatio, aut statim repellitur, aut retinetur. Si statim repellitur, tunc leve est peccatum. Si vero tenetur, hoc potest esse tripliciter: aut quia placet ipsa delectatio et operis consummatio, ita quod est voluntas delectandi in cogitatione et etiam in opere, si facultas adesset; et tunc est[^17] ibi plenus consensus et peccatum mortale, simul concurrente viri et mulieris comestione. Aut placet delectatio, sed tamen displicet peccati consummatio; et tunc est consensus semiplenus, et tunc dicitur manducare mulier; nihilominus tamen peccat mortaliter, cum in illam consentit delectationem. Aut utrumque displicet, scilicet ipsa interior delectatio et operis consummatio; et tunc aut advertit periculum, aut non advertit. Si non advertit periculum delectationis nec repellit eam, peccat, sed non mortaliter; gravius tamen peccat, quam si statim et[^18] viriliter repulisset. Aut advertit periculum et delectationem illam non repellit, sed mentem in talibus cogitationibus revolvi sinit; et tunc dicunt magistri, quod peccat mortaliter, quia, quamvis non sit ibi[^19] consensus verus, est tamen ibi consensus interpretativus; et comedit sola mulier, nihilominus tamen peccatum illud imputatur viro, quia, cum eam compescere debuisset et teneretur, non tamen compescuit[^20].
 
+Hoc tamen, quod nunc ultimo dictum est, non est usquequaque certum. Negant enim aliqui, esse mortale in
+
 <!-- page 582 -->
 
-Hoc tamen, quod nunc ultimo dictum est, non est usquequaque certum. Negant enim aliqui, esse mortale in negligentia reprimendi, ubi est displicentia, quantumcumque quis periculum advertat. — Sed tamen securior via tenenda est, quidquid sit rei veritas. Et si cui[^21] hoc contingat, sanum est consilium, quod de ipso ut de mortali poeniteat; in dubiis enim securior via eligenda est. — Et nota, quod non de quacumque delectatione loquimur, utpote de illa, qua quis delectatur cogitando de pulcritudine mulieris, sed de illa, quae surgit ex cogitatione illius operis nefarii.
+negligentia reprimendi, ubi est displicentia, quantumcumque quis periculum advertat. — Sed tamen securior via tenenda est, quidquid sit rei veritas. Et si cui[^21] hoc contingat, sanum est consilium, quod de ipso ut de mortali poeniteat; in dubiis enim securior via eligenda est. — Et nota, quod non de quacumque delectatione loquimur, utpote de illa, qua quis delectatur cogitando de pulcritudine mulieris, sed de illa, quae surgit ex cogitatione illius operis nefarii.
 
 Et sic patet, quod mulierem contingit comedere sine viro, pro eo quod vir solum dicitur comedere, quando plenus consensus adest; et tunc dicuntur arma iniquitatis praeberi peccato, quia totus homo ibi ad peccatum incurvatur, sive sit peccatum carnis, sive spiritus. Peccare autem non potest[^22] mortaliter absque viro, quia non potest esse peccatum sine viri consensu vero, vel interpretativo. — Concedendae sunt igitur rationes ostendentes, quod inferior portio absque superiori non potest peccare mortaliter, licet duae ultimae non cogant. Illae enim ostendunt, quod mulier non potest comedere sine viro, per hoc quod consensum in delectationem dicunt non esse peccatum; quod absque dubio falsum est, sicut dicit Augustinus in littera[^23].
 

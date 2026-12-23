@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 276 -->
 
 ### ARTICULUS I.
@@ -43,9 +44,11 @@ Circa primum sic proceditur et ostenditur, quod Angeli non debuerunt deputari ad
 
 2. Item, quanto aliquis paucioribus auxiliis extrinsecis triumphat de adversario, tanto gloriosior est victoria: ergo gloriosius esset homini vincere diabolum per se ipsum quam per angelicum suffragium: ergo carentia angelici praesidii auget gloriam. Igitur ab oppositis, custodia angelica minuit nostram gloriam; sed Deus nihil debet facere, quod sit nostrae gloriae detrimentum: ergo etc.
 
+3. Item, hoc ipsum ostenditur rationibus sumtis a parte Angeli. *Maior est qui recumbit, quam qui ministrat*[^2]: ergo si Angelus, qui custodit hominem, ei ministrat, homo viator est maior Angelo
+
 <!-- page 277 -->
 
-3. Item, hoc ipsum ostenditur rationibus sumtis a parte Angeli. *Maior est qui recumbit, quam qui ministrat*[^2]: ergo si Angelus, qui custodit hominem, ei ministrat, homo viator est maior Angelo beato; quodsi hoc falsum est: ergo Angelus non ministrat homini: ergo Angelus non custodit hominem, aut in custodia pervertitur ordo.
+beato; quodsi hoc falsum est: ergo Angelus non ministrat homini: ergo Angelus non custodit hominem, aut in custodia pervertitur ordo.
 
 4. Item, si Angelus custodit hominem, aut hoc habet *a natura*, aut *a gratia*. Si *a natura*; cum eadem sit natura in bonis et in malis, videtur, quod mali sint custodes hominum. Si *a gratia*; ergo cum una anima excedat aliam in gratia, videtur, quod una anima debeat ad custodiam alterius deputari.
 
@@ -93,9 +96,11 @@ Competebat igitur, homini lapso dari ex hac triplici ratione angelicam custodiam
 
 ### SCHOLION
 
+**I.** Ex s. Scriptura (praesertim Hebr. 1, 14. et Matth. 18, 10.) et ex manifesto magisterio Ecclesiae constat, Angelos deputari in custodiam hominum. Haec autem custodia plura comprehendit quam tres actus hierarchicos, de quibus supra d. 10. a. 2. q. 1. 2. actum est (cfr. hic q. 2.). Quare Deus hanc custodiam Angelorum ordinaverit, optimis rationibus congruentiae hic explicatur. — Quando incipiat haec custodia, exponitur hic dub. 1, scil. a nativitate in utero sive ab instante infusionis animae. Consentiunt Alex. Hal. (loc. cit. m. 4. a. 3.), Petr. a Tar. (hic q. 1. a. 3. quaestiunc. 2.) et S. Thom. (hic q. 1. a. 3.), qui tamen in Summa (I. q. 113. a. 5. ad 3.) docet, probabiliter
+
 <!-- page 279 -->
 
-**I.** Ex s. Scriptura (praesertim Hebr. 1, 14. et Matth. 18, 10.) et ex manifesto magisterio Ecclesiae constat, Angelos deputari in custodiam hominum. Haec autem custodia plura comprehendit quam tres actus hierarchicos, de quibus supra d. 10. a. 2. q. 1. 2. actum est (cfr. hic q. 2.). Quare Deus hanc custodiam Angelorum ordinaverit, optimis rationibus congruentiae hic explicatur. — Quando incipiat haec custodia, exponitur hic dub. 1, scil. a nativitate in utero sive ab instante infusionis animae. Consentiunt Alex. Hal. (loc. cit. m. 4. a. 3.), Petr. a Tar. (hic q. 1. a. 3. quaestiunc. 2.) et S. Thom. (hic q. 1. a. 3.), qui tamen in Summa (I. q. 113. a. 5. ad 3.) docet, probabiliter dici posse, Angelum matris custodire prolem in matris utero existentem.
+dici posse, Angelum matris custodire prolem in matris utero existentem.
 
 **II.** De seq. huius articuli quaestione explicite agunt solummodo Alex. Hal., S. p. II. q. 41. m. 4. a. 1; B. Albert., hic a. 6; S. p. II. tr. 9. q. 36. m. 4.; Petr. a Tar., hic q. 1. a. 3. quaestiunc. 1., et Aegid. R., hic q. 1. a. 2. ad 1. — Quae ibi dicuntur de fine et effectibus angelicae custodiae magis determinantur infra a. 2. q. 1, ubi duodecim effectus ex s. Scriptura recensentur, quae ibid. q. 3. ad quatuor principales effectus reducuntur. — In solut. ad 2. docetur, talem custodiam non esse admittendam respectu unius Angeli ad alium, de quo explicite agit Alex. Hal., loc. cit. m. 3.
 

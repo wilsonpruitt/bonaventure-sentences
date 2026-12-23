@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Sacramentum baptismi debuerit institui in aqua"
 title_en: "Whether the Sacrament of baptism ought to have been instituted in water"
-printed_pages: [76, 77]
-pdf_pages: [96, 97]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 76–77"
+printed_pages: [76, 77, 78]
+pdf_pages: [96, 97, 98]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 76–78"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR + PDF column bands (raw L8908–9109; skeleton was mislabeled d.4 content, fully rebuilt), fresh literal English, full apparatus, scholion (2026-06-19)"

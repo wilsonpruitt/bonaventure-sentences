@@ -32,9 +32,11 @@ format_version: 1
 
 ### DUB. I.
 
-In parte ista sunt dubitationes circa litteram, et primo de hoc quod dicitur, quod Pater[^1] est principium totius deitatis. Quaeritur ergo, pro quo stat ibi hoc nomen *principium*. Non enim potest stare pro essentia nec pro persona, quia utrumque dicit, quantum est de se, absolutum. Aut ergo stat pro paternitate, et hoc falsum, quia non est pater Spiritus sancti: nec pro spiratione, quia spiratio non est respectu Filii: nec communiter ad utrumque, quia nihil habent commune nisi essentiam; nec pro innascibilitate, quia innascibilitas non dicit respectum ad personam, sed privationem respectus: ergo omni modo[^2] est falsa.
+In parte ista sunt dubitationes circa litteram, et primo de hoc quod dicitur, quod Pater[^1] est principium totius deitatis. Quaeritur ergo, pro quo stat ibi hoc nomen *principium*. Non enim potest stare pro essentia nec pro persona, quia utrumque dicit, quantum est de se, absolutum. Aut ergo stat pro paternitate, et hoc falsum, quia non est pater Spiritus
 
 <!-- page 517 -->
+
+sancti: nec pro spiratione, quia spiratio non est respectu Filii: nec communiter ad utrumque, quia nihil habent commune nisi essentiam; nec pro innascibilitate, quia innascibilitas non dicit respectum ad personam, sed privationem respectus: ergo omni modo[^2] est falsa.
 
 **Respondeo:** Dicendum, quod sensus locutionis hic est: Pater est principium totius deitatis, id est omnium personarum in deitate; et est distributio accommoda[^3], sicut cum dicitur: *caelum continet omnia*, se scilicet excepto. — Si autem quaeratur, pro quo stat hoc nomen *principium*; dicendum, quod stat pro paternitate simul et spiratione, quia per paternitatem est principium Filii, per spirationem principium Spiritus sancti, et per utrumque principium utriusque. — Quod ergo obiicitur, quod non habent commune; dicendum, quod[^4] non conveniunt in notione unica convenientia formali; tamen conveniunt convenientia originali in eadem persona et eiusdem personae proprietate. Quia enim persona Patris a nullo est, ut dicitur in littera[^5], ideo omni modo productionis producit, et ideo est principium totius deitatis. Unde idem importatur nomine principii, cum dicitur principium deitatis intellectu principali, quod importatur nomine innascibilitatis[^6] quantum ad intellectum consequentem. Et ex hoc verbo et ex hac ratione verbi confirmationem recipit ista positio quae dicit, quod innascibilitas dicit in Patre plenitudinem fontalitatis sive fontalem plenitudinem, licet ex consequenti intellectu[^7].
 

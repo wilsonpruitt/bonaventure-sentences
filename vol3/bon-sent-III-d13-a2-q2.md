@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 286 -->
 
 ### Articulus II. *De gratia capitis.*
@@ -65,9 +66,11 @@ Si igitur gratia capitis et unionis nominat principium effectivum illius coniunc
 
 2. Ad illud quod obiicitur, quod gratia capitis communicatur; dicendum, quod gratia capitis non sic communicatur aliis, ut eis sit gratia capitis, sed sic, ut efficaciam habeat circa alios; et hoc quidem absque dubio competit gratiae singularis personae et unionis, quia ratione eius nobis meruit et pro nobis satisfecit. Quamvis autem gratia Christi, quocumque modo dicta, efficaciam habeat in nos, tamen non quocumque nomine datur intelligi eius efficacia in nos, sed solum per hoc nomen, quod est gratia capitis. Sic enim nominatur propter virtutem et efficaciam influendi.
 
+3. Ad illud quod obiicitur, quod remaneret gratia singularis personae, si deponeretur natura assumta, sed non gratia capitis; dicendum, quod verum est; sed ex hoc non sequitur, quod gratia capitis ab illa differat per essentiam; sed verum est,
+
 <!-- page 288 -->
 
-3. Ad illud quod obiicitur, quod remaneret gratia singularis personae, si deponeretur natura assumta, sed non gratia capitis; dicendum, quod verum est; sed ex hoc non sequitur, quod gratia capitis ab illa differat per essentiam; sed verum est, quod[^p288-1] aliquam comparationem et efficaciam dicit, quam, inquam, non esset reperire post separationem. Gratia enim capitis, quae attenditur in influentia et praesidentia Christi respectu aliorum, naturali ordine praesupponit unionem, ratione cuius ille homo ceteris ineffabiliter antecellit.
+quod[^p288-1] aliquam comparationem et efficaciam dicit, quam, inquam, non esset reperire post separationem. Gratia enim capitis, quae attenditur in influentia et praesidentia Christi respectu aliorum, naturali ordine praesupponit unionem, ratione cuius ille homo ceteris ineffabiliter antecellit.
 
 4. Ad illud quod obiicitur, quod gratia unionis habet efficaciam solum in fine temporum; dicendum, quod si efficacia gratiae unionis attendatur in hoc, quod animam Christi reddat idoneam ad unionem, verum est, quod solum in plenitudine temporum efficaciam habuit. Si autem efficacia gratiae unionis attendatur, quantum[^p288-2] ab aliis creditur, qui mediante illa fide iustificantur, sic efficaciam habuit a principio, et hoc ipso gratia capitis potest appellari. Et sic patet, quod gratia capitis secundum unam suam acceptionem, quae communior est, secundum essentiam habitus non differt ab aliis, sed solum secundum comparationem, ut visum est.
 

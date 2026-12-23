@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum circumcisio debuerit cessare"
 title_en: "Whether circumcision ought to have ceased"
-printed_pages: [82, 83, 84, 85, 86]
-pdf_pages: [102, 103, 104, 105, 106]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 82–86"
+printed_pages: [82, 83, 84, 85]
+pdf_pages: [102, 103, 104, 105]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 82–85"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from PDF column bands (raw L9570–9917; skeleton was mislabeled, fully rebuilt), fresh literal English, full apparatus from footers pp.82–86, Art.III opener folded, scholion located (2026-06-19)"
@@ -38,9 +38,11 @@ Et quod non debuerit cessare, ostenditur:
 
 1. *Primo* auctoritate canonis. Dicitur enim Genesis decimo septimo[^1] in donatione circumcisionis: *Erit pactum meum in carne vestra in foedus aeternum:* ergo videtur, quod circumcisio aeternaliter debeat durare; sed quod aeternaliter durat, non habet terminum: ergo etc.
 
-2. Item, ad Romanos secundo[^2]: *Circumcisio prodest, si Legem observes:* ergo videtur, quod utile sit servantibus Legem servare circumcisionem: non ergo cessavit. Si dicas, Apostolum esse locutum pro tempore ante Evangelium; contra: ad Galatas quinto, ubi prohibet circumcisionem, dicit: *Testificor omni homini circumcidenti se, quod debitor sit universae Legis faciendae;* sed qui male agit non obligatur ad peius: ergo si circumcisus tenetur ad Legem, circumcidi non est malum: ergo circumcisio non cessavit.
+2. Item, ad Romanos secundo[^2]: *Circumcisio prodest, si Legem observes:* ergo videtur, quod utile sit servantibus Legem servare circumcisionem: non ergo
 
 <!-- page 83 -->
+
+cessavit. Si dicas, Apostolum esse locutum pro tempore ante Evangelium; contra: ad Galatas quinto, ubi prohibet circumcisionem, dicit: *Testificor omni homini circumcidenti se, quod debitor sit universae Legis faciendae;* sed qui male agit non obligatur ad peius: ergo si circumcisus tenetur ad Legem, circumcidi non est malum: ergo circumcisio non cessavit.
 
 3. Item, hoc ipsum videtur ratione: quia Christus non tantum verbis instruxit nos, sed etiam factis — unde etiam communis auctoritas[^3] dicit, quod «omnis Christi actio nostra fuit instructio» — sed Christus fuit circumcisus, sicut dicitur Lucae secundo: ergo si membra debent assimilari capiti, tunc ergo videtur, quod necessarium sit, et nos circumcidi; videtur enim, quod sicut baptizari voluit, ut formam daret, ita etiam circumcidi.
 
@@ -84,9 +86,11 @@ aut quia non determinatur terminus, et sic dicitur sacerdotium aeternum Aaron, q
 
 Quod ergo obiicitur, quod pro tempore evangelico dicit: *Testificor omni homini circumcidenti se* etc.; dicunt aliqui[^19], hoc dixisse Apostolum ad terrorem. Sed tamen illud non sufficit; ideo plus oportet dicere, quod est obligatio ex *divino praecepto*, et est obligatio ex *conscientiae dictamine*. Ex divino praecepto nemo obligatur, quia illud est revocatum; sed qui habet conscientiam, se teneri ad circumcisionem, quia adhuc stat divinum mandatum, per eandem rationem necesse est, quod habeat conscientiam observandi omnia mandata Legis. Unde Apostolus facit argumentum *per impossibile*[^20] a destructione *consequentis* sic: pseudoapostoli dicebant, quod tenebantur circumcidi, sed non debebant alia legalia observare; et Apostolus dicit, quod si tenentur ad hoc praeceptum, cum ita sint alia praecepta, tenentur ad omnia — «si enim anima Socratis est immortalis, et omnis anima[^21]» — tamen utrumque est falsum, et «uno inconvenienti posito, multa sequuntur». Unde per hoc, quod non erat tota Lex servanda, volebat Apostolus arguere, quod circumcisio non esset servanda.
 
+*Ad 3.* Ad illud quod obiicitur de Christo, quod Christus fuit circumcisus; dicendum, quod Christus omnibus operibus suis nos erudivit; sed tamen non omnia fecit ad imitationem, sicut opera miraculosa; et alia plura. Ratio autem, quare Christus voluit circumcidi, fuit triplex, scilicet in fidei argumentum, in humilitatis exemplum et in Legis complementum. In *fidei argumentum*: quia de Iudaeis[^22]
+
 <!-- page 85 -->
 
-*Ad 3.* Ad illud quod obiicitur de Christo, quod Christus fuit circumcisus; dicendum, quod Christus omnibus operibus suis nos erudivit; sed tamen non omnia fecit ad imitationem, sicut opera miraculosa; et alia plura. Ratio autem, quare Christus voluit circumcidi, fuit triplex, scilicet in fidei argumentum, in humilitatis exemplum et in Legis complementum. In *fidei argumentum*: quia de Iudaeis[^22] erat secundum carnem, et propter ipsum specialiter de illo genere nasciturum significandum instituta est circumcisio, ne videretur dissimilis Patribus et non esse ille qui fuit promissus, et per hoc possent Iudaei suum palliare errorem: ideo debuit circumcidi. — Secundo propter *humilitatis exemplum*, propter quod subiecit se Legi et omnibus legalibus, cum tamen sub nullo esset. — Tertio fuit circumcisus in *Legis complementum*, unde sustinendo circumcisionem implevit Legem[^23], et implendo cessare fecit, quia Legem non destruxit, sed complevit, dum veritatem significatam exhibuit. Et hoc est quod dicit Augustinus contra Faustum[^24], quod Sacramenta veteris legis in adventu Christi impleta sunt, «et ideo ablata, quia impleta». — Et haec ratio triplex trahitur de homilia Augustini super Lucae secundum[^25] de circumcisione pueri; et sic patet, quod Christus noluit, quod alii imitarentur eum in hoc, sed quod magis ex hoc erudirentur.
+erat secundum carnem, et propter ipsum specialiter de illo genere nasciturum significandum instituta est circumcisio, ne videretur dissimilis Patribus et non esse ille qui fuit promissus, et per hoc possent Iudaei suum palliare errorem: ideo debuit circumcidi. — Secundo propter *humilitatis exemplum*, propter quod subiecit se Legi et omnibus legalibus, cum tamen sub nullo esset. — Tertio fuit circumcisus in *Legis complementum*, unde sustinendo circumcisionem implevit Legem[^23], et implendo cessare fecit, quia Legem non destruxit, sed complevit, dum veritatem significatam exhibuit. Et hoc est quod dicit Augustinus contra Faustum[^24], quod Sacramenta veteris legis in adventu Christi impleta sunt, «et ideo ablata, quia impleta». — Et haec ratio triplex trahitur de homilia Augustini super Lucae secundum[^25] de circumcisione pueri; et sic patet, quod Christus noluit, quod alii imitarentur eum in hoc, sed quod magis ex hoc erudirentur.
 
 *Ad 4.* Ad illud quod obiicitur, quod significatum eius nondum est impletum; dicendum, quod circumcisio et habebat *praesens* significatum, et hoc erat originalis deletio; et habebat *consequens*, scilicet liberationem a miseria per Christum in octava resurrectionis. Et quoniam impletum est quantum ad principale significatum in baptismo, et quantum ad consequens in capite nostro Christo, qui resurrexit die octavo; ideo debuit cessare[^26]. — Sed quod adiungit, quod debet manere, ut thurificatio; dicendum, quod thurificatio non manet solum propter hoc, quod significet quod faciendum est, sed etiam quia exterior observantia quodam modo moralis est[^27], et etiam quia facilis est; et praeterea Ecclesia non retinuit de Lege, sed instituit, quia alio modo illi thurificabant.
 

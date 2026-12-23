@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 130 -->
 
 ### Quaestio II. *Utrum Christo data sit potestas dimittendi peccata.*
@@ -43,9 +44,11 @@ Secundo quaeritur circa hoc, utrum Christo data sit potestas dimittendi peccata.
 
 **Respondeo:** Dicendum, quod, si hoc intelligatur de potestate *effectiva* dimittendi peccata, sic solius Dei est, non hominis, quia Christus interius baptizat, non secundum quod homo, sed secundum quod Deus[^6]. Si autem de potestate *dispositiva*, utpote per modum *meriti*; sic Christus meruit nobis dimittere peccata et quantum ad *poenam* et quantum ad *culpam*. Unde quia *Deus dedit dona hominibus*[^7] et condonavit culpam; quia vero *homo innocens*, *accepit* in nobis *dona*, id est meruit, ut nos acciperemus.
 
-Meruit autem Christus nobis remissionem culpae et relaxationem poenae sua passione, quae fuit Deo gratissima et in se fuit acerbissima, nullo modo ex delicto suo, immo propter solvenda debita nostra[^8], et in hoc habet Christus *excellere*, in quantum homo, in potestate dimittendi poenam, quia per se potest totum condonare; sicut et fecit mulieri in adulterio deprehensae, et nunc etiam potest sine clave aliqua. Alii autem homines si possunt, hoc est potestate, per quam Dominus eis commisit suae passionis thesaurum et meritum dispensandum, quasi custodibus thesauri. Ideo ampliori modo nobilitatis attribuitur Christo, etiam secundum quod homo, potestas dimittendi peccata quam aliis; non quod ipse *deleat culpam*, sicut ostendunt rationes, quia, sicut probatum est in primo libro et in praecedenti problemate, talis deletio fit per gratiae infusionem et creationem, et iste est actus potentiae infinitae: creatura autem potentiae infinitae non est capax, nec per potentiam *finitam* potest continuari potentiae agentis actu infinito: et ideo nullo modo nec unitae nec non unitae creaturae alicui convenit potestas baptizandi interius sive remittendi peccata *effective*, sed solum *dispositive*, et hoc competit merito Christi; vel tantum *formaliter*, et hoc competit gratiae, quam impetrat Christus.
+Meruit autem Christus nobis remissionem culpae et relaxationem poenae sua passione, quae fuit Deo gratissima et in se fuit acerbissima, nullo modo ex delicto suo, immo propter solvenda debita nostra[^8], et in hoc habet Christus *excellere*, in quantum homo, in potestate dimittendi poenam, quia per se potest totum condonare; sicut et fecit mulieri in adulterio deprehensae, et nunc etiam potest
 
 <!-- page 131 -->
+
+sine clave aliqua. Alii autem homines si possunt, hoc est potestate, per quam Dominus eis commisit suae passionis thesaurum et meritum dispensandum, quasi custodibus thesauri. Ideo ampliori modo nobilitatis attribuitur Christo, etiam secundum quod homo, potestas dimittendi peccata quam aliis; non quod ipse *deleat culpam*, sicut ostendunt rationes, quia, sicut probatum est in primo libro et in praecedenti problemate, talis deletio fit per gratiae infusionem et creationem, et iste est actus potentiae infinitae: creatura autem potentiae infinitae non est capax, nec per potentiam *finitam* potest continuari potentiae agentis actu infinito: et ideo nullo modo nec unitae nec non unitae creaturae alicui convenit potestas baptizandi interius sive remittendi peccata *effective*, sed solum *dispositive*, et hoc competit merito Christi; vel tantum *formaliter*, et hoc competit gratiae, quam impetrat Christus.
 
 1. Ex his patent obiecta. Quod enim dicitur in Matthaeo, intelligitur secundum *idiomatum communicationem*, non quod, secundum quod homo, hoc possit.
 

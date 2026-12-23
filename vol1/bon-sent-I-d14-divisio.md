@@ -6,9 +6,9 @@ distinctio: 14
 type: divisio
 title_la: "Divisio textus distinctionis XIV"
 title_en: "Division of the text of distinction XIV"
-printed_pages: [242, 243]
-pdf_pages: [344, 345]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 242–243"
+printed_pages: [244]
+pdf_pages: [346]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 244"
 line_start: 45641
 line_end: 45750
 word_count_latin: 579
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 242 -->
+<!-- page 244 -->
 
 ### DIVISIO TEXTUS.
 
@@ -60,7 +60,7 @@ Secundo, utrum processio temporalis ponat in numerum cum aeterna.
 
 ## English
 
-<!-- page 242 -->
+<!-- page 244 -->
 
 ### Division of the text.
 

@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum corpus Adae constitutum fuerit ex natura pure elementari."
 title_en: "Whether the body of Adam was constituted from a purely elemental nature."
-printed_pages: [420, 421, 422, 423]
-pdf_pages: [442, 443, 444, 445]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 420–423"
+printed_pages: [421, 422, 423]
+pdf_pages: [443, 444, 445]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 421–423"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from 450 dpi PDF column-band reads (Vol II Override), fresh literal English translation, full apparatus from PDF footers (17 entries), no scholion of its own (forwarded by [^17] to q1 scholion) (2026-05-25)"
@@ -24,15 +24,12 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 420 -->
-
-### Quaestio II. *Utrum corpus Adae constitutum fuerit ex natura pure elementari.*
-
-Secundo quaeritur, utrum corpus primi hominis constitutum fuerit de natura pure elementari, an simul cum natura elementari concurrerit natura caelestis ad eius constitutionem. Et quod simul cum elementari concurrat natura caelestis ad corporis humani constitutionem, videtur:
 
 <!-- page 421 -->
 
-*Ad oppositum.*
+### Quaestio II. *Utrum corpus Adae constitutum fuerit ex natura pure elementari.*
+
+Secundo quaeritur, utrum corpus primi hominis constitutum fuerit de natura pure elementari, an simul cum natura elementari concurrerit natura caelestis ad eius constitutionem. Et quod simul cum elementari concurrat natura caelestis ad corporis humani constitutionem, videtur: *Ad oppositum.*
 
 1. *Primo* per Augustinum *super Genesim ad litteram*[^1], qui dicit, quod anima mediante luce corpus vivificat et administrat; et eadem est sententia Avicennae. Si ergo corpus humanum sic conditum est, ut natum esset ab anima vivificari, videtur, quod ad eius constitutionem concurrerit natura lucis; et haec est natura caelestis: ergo etc.
 

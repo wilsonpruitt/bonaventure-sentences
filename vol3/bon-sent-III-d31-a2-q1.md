@@ -64,9 +64,11 @@ Item, hoc[^9] ostenditur a parte *eius, per quod* dicitur fides evacuari.
 
 5. Item, *cognitio matutina* in Angelis non excludit cognitionem vespertinam, immo simul cognoscunt res in Verbo et in proprio genere[^11]: ergo visio Dei in propria essentia et natura non excludit visionem ipsius in speculo et in creatura; sed visio fidei est visio specularis: ergo per visionem gloriae non habet evacuari.
 
-6. Item, *lumen cum lumine* non habet oppositionem, nec in corporalibus nec in spiritualibus, sicut patet: quia in eodem medio plura possunt esse lumina impermixta, sicut dicit Dionysius in libro *de Divinis Nominibus*[^12]; similiter et in spiritualibus lumen cognitionis per causam non excludit lumen cognitionis per effectum: ergo non videtur, quod lumen fidei evacuetur per lumen gloriosum; nec per aliud habet evacuari: restat igitur, quod habitus fidei non evacuatur.
+6. Item, *lumen cum lumine* non habet oppositionem, nec in corporalibus nec in spiritualibus, sicut patet: quia in eodem medio plura possunt esse lumina impermixta, sicut dicit Dionysius in libro *de Divinis Nominibus*[^12]; similiter et in spiritualibus lumen
 
 <!-- page 681 -->
+
+cognitionis per causam non excludit lumen cognitionis per effectum: ergo non videtur, quod lumen fidei evacuetur per lumen gloriosum; nec per aliud habet evacuari: restat igitur, quod habitus fidei non evacuatur.
 
 ### Conclusio.
 

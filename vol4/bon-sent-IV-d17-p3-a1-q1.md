@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum sufficiat confiteri laico"
 title_en: "Whether it is sufficient to confess to a layman"
-printed_pages: [430, 431, 432]
-pdf_pages: [450, 451, 452]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 430–432"
+printed_pages: [450, 451, 452]
+pdf_pages: [470, 471, 472]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 450–452"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 50498–50652), cross-checked against PDF column bands (printed pp. 430–432 / pdf pp. 450–452), fresh literal English translation, full apparatus from raw OCR (11 rendered footnote markers; p. 431 tail cross-references consolidated under [^11]), Articulus I scholion (I–III) rendered in full from PDF bands (q2/q3 point here) (2026-06-23)"
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 430 -->
+
+<!-- page 450 -->
 
 ### Articulus I. *Cui sit confitendum.*
 
@@ -36,7 +37,11 @@ Circa primum quaeritur, utrum sufficiat confiteri laico. Et quod sic, videtur.
 
 2. Item, Glossa[^2] ibidem dicit: «Minora minoribus, maiora maioribus»; constat autem, quod maiora omnia confitenda sunt sacerdotibus: ergo si minora dicit confitenda minoribus, videtur, quod aliis quam sacerdotibus est confitendum.
 
-3. Item, videtur ratione: quia confessio fit homini, non quia homo remittat culpam, sed ut poenitens erubescat[^3]; sed plus erubescit aliquando aliquis de socio laico quam de sacerdote: ergo magis salvatur ibi finis sive utilitas confessionis.
+3. Item, videtur ratione: quia confessio fit homini, non quia homo remittat culpam, sed ut poenitens erubescat[^3]; sed plus erubescit aliquando aliquis de
+
+<!-- page 451 -->
+
+socio laico quam de sacerdote: ergo magis salvatur ibi finis sive utilitas confessionis.
 
 4. Item, confessio ad hoc ordinatur, ut homo ab homine erudiatur et cognoscat peccati plagam; sed plerumque melius hoc noverunt multi laici quam etiam sacerdotes: ergo etc.
 
@@ -56,8 +61,6 @@ Circa primum quaeritur, utrum sufficiat confiteri laico. Et quod sic, videtur.
 
 **Respondeo:** Dicendum, quod est loqui de confessione dupliciter: uno modo prout est opus virtutis directe repugnans hypocrisi, in quo quis se ipsum accusat, ne alius, quam sit, appareat, vel etiam mala sua aperit ad morbi investigandam curationem[^7]; et hoc modo confessio cuilibet potest fieri, qui potest adiuvare instruendo, vel orando, de quo homo potest erubescere et humiliari, et illo exemplo humiliationis meliorari, non peccatorum cognitione depravari; et sic quis potest peccatum suum cuilibet confiteri, sive clerico sive laico.
 
-<!-- page 431 -->
-
 Sicut enim dicit Bernardus *super Cantica*[^8]: «Vir perfectus tantus est veritatis amator, quod vellet, omnes nosse sua mala, dum tamen eis non esset occasio mali, sed boni». — Alio modo confessio est opus sacramentale, prout ordinatur ad reconciliationem, quae fit per absolutionem et ligationem; et quoniam haec potestas collata est solis sacerdotibus, sicut melius patebit infra[^9]: ideo haec nulli nisi solis sacerdotibus est facienda. — Et concedendae sunt rationes ad hoc inductae.
 
 **Ad argumenta:**
@@ -67,7 +70,7 @@ Sicut enim dicit Bernardus *super Cantica*[^8]: «Vir perfectus tantus est verit
 
 *Ad 6.* Ad illud quod obiicitur, quod cum sit necessitatis, debuit omnibus committi; dicendum, quod non oportuit nec debuit. Non debuit, quia absolvere dicit actum alicuius personae auctoritatem habentis. Non etiam oportuit, quia nullus volens habere sacerdotem et eo carens privatur salute; sufficit enim sibi voluntas confitendi; et ut voluntas eius exterius appareat, dat Magister consilium, quod confiteatur proprio socio, non quia illa confessio Sacramentum Ecclesiae sit, sed ut talis ostendat, se perfectam habere voluntatem et facere quod in se est.
 
-<!-- page 432 -->
+<!-- page 452 -->
 
 ### Scholion
 **I.** De hac I. quaestione: Alex. Hal., S. p. IV. q. 19. m. a. 1. — Scot., de hac et seq. q. in utroque Scripto hic q. unica. — S. Thom., hic q. 3. a. 3. quaestiunc. 1. 2. 3.; Suppl. q. 8. a. 1. 2. 3. — B. Albert., hic a. 33. 39. — Petr. a Tar., hic q. 2. a. 3. quaestiunc. 1. — Durand., hic q. 11. — Dionys. Carth., hic q. 7.
@@ -90,7 +93,11 @@ Concerning the first it is asked whether it is sufficient to confess to a layman
 
 2. Likewise, the Gloss[^2] in the same place says: «Lesser things to lesser persons, greater things to greater»; but it is settled that all greater things are to be confessed to priests: therefore, if he says that lesser things are to be confessed to lesser persons, it seems that confession is to be made to others than priests.
 
-3. Likewise, it seems by reason: because confession is made to a man, not because a man remits the fault, but that the penitent may blush[^3]; but sometimes one blushes more before a lay companion than before a priest: therefore the end or usefulness of confession is better preserved there.
+3. Likewise, it seems by reason: because confession is made to a man, not because a man remits the fault, but that the penitent may blush[^3]; but sometimes one blushes more before a lay companion than before a priest:
+
+<!-- page 451 -->
+
+therefore the end or usefulness of confession is better preserved there.
 
 4. Likewise, confession is ordered to this, that a man be instructed by a man and recognize the wound of sin; but oftentimes many laymen know this better than even priests: therefore etc.
 
@@ -110,8 +117,6 @@ Concerning the first it is asked whether it is sufficient to confess to a layman
 
 **I respond:** It must be said that confession may be spoken of in two ways: in one way, insofar as it is a work of virtue directly opposed to hypocrisy, in which a man accuses himself, lest he appear other than he is, or also lays open his evils for the investigating of the cure of the disease[^7]; and in this way confession can be made to anyone who can help by instructing or by praying, before whom a man can blush and be humbled, and be bettered by that example of humiliation, not depraved by the knowledge of his sins; and thus one can confess his sin to anyone, whether cleric or layman.
 
-<!-- page 431 -->
-
 For as Bernard says *on the Canticle*[^8]: «So great a lover of the truth is the perfect man, that he would wish all to know his evils, provided, however, that it be for them an occasion not of evil, but of good». — In another way confession is a sacramental work, insofar as it is ordered to reconciliation, which is made through absolution and binding; and since this power has been conferred on priests alone, as will appear better below[^9]: therefore this is to be made to none except priests alone. — And the reasons brought forward for this are to be granted.
 
 **To the arguments:**
@@ -121,7 +126,7 @@ For as Bernard says *on the Canticle*[^8]: «So great a lover of the truth is th
 
 *To 6.* To that which is objected, that since it is of necessity it ought to have been committed to all, it must be said that it was neither needful nor due. It was not due, because to absolve names the act of some person having authority. Nor was it needful, because no one who wills to have a priest and lacks one is deprived of salvation; for the will to confess suffices for him; and that his will may appear outwardly, the Master gives the counsel that he confess to his own companion, not because that confession is a Sacrament of the Church, but that such a one may show that he has a perfect will and does what is in him.
 
-<!-- page 432 -->
+<!-- page 452 -->
 
 ### Scholion
 **I.** On this first question: Alex. of Hales, S. p. IV. q. 19. m. a. 1. — Scotus, on this and the following question in both Commentaries here a single question. — St. Thomas, here q. 3. a. 3. quaestiunc. 1, 2, 3; Suppl. q. 8. a. 1, 2, 3. — Bl. Albert, here a. 33, 39. — Petr. a Tar., here q. 2. a. 3. quaestiunc. 1. — Durandus, here q. 11. — Dionys. Carth., here q. 7.

@@ -45,9 +45,11 @@ Prima pars habet tres partes. In prima ponit gradus ordinum, quos in littera[^1]
 
 Prima harum in septem partes dividitur secundum septem ordines, qui patent in littera, quaelibet suo loco.
 
+*Sunt et alia quaedam, non ordinum* etc. Haec est secunda pars, in qua agitur de dignitatibus superadditis ordinibus; et haec pars habet tres secundum tria, de
+
 <!-- page 621 -->
 
-*Sunt et alia quaedam, non ordinum* etc. Haec est secunda pars, in qua agitur de dignitatibus superadditis ordinibus; et haec pars habet tres secundum tria, de quibus agit. Quaedam enim tenent nomina officiorum praecipue magis quam dignitatum, ut cantor et succentor; quaedam nomina dignitatum, ut archiepiscopus, patriarcha; quaedam media, ut episcopus, quod est nomen dignitatis simul et officii, ut dicit in littera[^2]. Primo igitur agit de his quae dicunt officium et dignitatem. Secundo de his quae dignitatem, ibi: *Ordo autem episcoporum quadripartitus est* etc. Tertio vero de his quae dicunt officium, ibi: *Cantor sic vocatur, quod vocem* etc.
+quibus agit. Quaedam enim tenent nomina officiorum praecipue magis quam dignitatum, ut cantor et succentor; quaedam nomina dignitatum, ut archiepiscopus, patriarcha; quaedam media, ut episcopus, quod est nomen dignitatis simul et officii, ut dicit in littera[^2]. Primo igitur agit de his quae dicunt officium et dignitatem. Secundo de his quae dignitatem, ibi: *Ordo autem episcoporum quadripartitus est* etc. Tertio vero de his quae dicunt officium, ibi: *Cantor sic vocatur, quod vocem* etc.
 
 ### TRACTATIO QUAESTIONUM.
 

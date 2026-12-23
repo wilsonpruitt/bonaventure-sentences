@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 739 -->
 
 ### Quaestio II. *Utrum dona sint priora virtutibus, an e converso.*
@@ -66,9 +67,11 @@ sed per dona sanantur potentiae et per virtutes habilitantur ad bene operandum[^
 
 **Ad argumenta pro parte affirmativa:**
 
-1. Ad illud ergo quod primo obiicitur in contrarium, quod in donis est inchoatio bene agendi; dici potest, quod dona accipiuntur ibi large pro virtutibus; aut si accipiuntur pro donis proprie dictis, secundum quod videtur littera praecedens[^14] dicere; tunc operatio mandatorum ibi stat non pro quacumque, sed pro operatione expedita, in qua consistit noster profectus, per cuius progressum beatitudines subsequuntur. Unde et preces illae impetrantes in virtutibus radicantur: alioquin non impetrarent nec efficaciter mererentur.
+1. Ad illud ergo quod primo obiicitur in contrarium, quod in donis est inchoatio bene agendi; dici potest, quod dona accipiuntur ibi large pro virtutibus; aut si accipiuntur pro donis proprie dictis, secundum quod videtur littera praecedens[^14] dicere; tunc operatio mandatorum ibi stat non pro quacumque, sed pro operatione
 
 <!-- page 741 -->
+
+expedita, in qua consistit noster profectus, per cuius progressum beatitudines subsequuntur. Unde et preces illae impetrantes in virtutibus radicantur: alioquin non impetrarent nec efficaciter mererentur.
 
 2. Ad illud quod obiicitur, quod prius est sanari quam bene operari; dicendum, quod illud verum est de quadam sanitate, et de quadam alia sanitate falsum. Est enim sanari *a morbo* et est sanari *a sequela morbi*[^15]. Cum ergo dicitur, quod prius est sanari quam bene operari; dicendum, quod hoc est verum de sanatione, quae consistit in amotione morbi et culpae; non autem de ea quae consistit in amotione symptomatis et sequelae. Cum autem dicitur, quod dona sunt ad sanandum: hoc non intelligitur de sanatione primo modo, sed secundo. Et sic patet, quod illa ratio non concludit.
 

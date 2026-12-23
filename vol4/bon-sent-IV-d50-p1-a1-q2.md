@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1037 -->
 
 ### Quaestio II. *Utrum voluntate deliberativa damnati malint non esse quam sic esse.*
@@ -40,9 +41,11 @@ Secundo quaeritur, utrum voluntate deliberativa damnati malint non esse quam sic
 
 4. Item, si cederent in *non-esse*, poena esset momentanea; sed poena cruciatus eorum est aeterna: ergo si poena momentanea praeferenda est aeternae, sicut malum finitum infinito; videtur etc.
 
-**Contra:** 1. Augustinus, in libro de Libero Arbitrio[^p1037-7]: «Considera, quam bonum est *esse*, quod et beati et miseri volunt; magis tamen est *esse* et *esse miserum* quam omnino *non esse*, cum tamen miser esse nolis».
+**Contra:** 1. Augustinus, in libro de Libero Arbitrio[^p1037-7]: «Considera, quam bonum est *esse*,
 
 <!-- page 1038 -->
+
+quod et beati et miseri volunt; magis tamen est *esse* et *esse miserum* quam omnino *non esse*, cum tamen miser esse nolis».
 
 2. Item, *ratio* Augustini[^p1038-1]: praeelectio supponit electionem; sed *non esse* non est eligibile, quia omne eligibile habet apparentiam boni, sed ipsum *non esse* non habet boni apparentiam, quia quod apparet *bonum* apparet *esse*: ergo etc.
 

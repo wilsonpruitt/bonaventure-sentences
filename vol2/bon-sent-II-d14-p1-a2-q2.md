@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 342 -->
 
 ### Quaestio II. *Utrum in caelo sit ponere dextram et sinistram.*
@@ -35,7 +36,11 @@ Secundo quaeritur, utrum in corpore caeli sit ponere dextram et sinistram. Et qu
 
 1. *Fundamentum 1.* Per illud quod dicit Philosophus in secundo *de Caelo et mundo*[^1]: Ait enim sic: « Est orbi proculdubio virtus diversa, scilicet dextra et sinistra, quoniam sunt ei loca inceptionis et status ex opere factionis suae ».
 
-2. Item, hoc ostenditur per *rationem* suam, <!-- page 343 -->ibidem[^2]: *Omnis motus finitus habet principium, a quo incipit*; sed cuiuslibet caeli revolutio est finita: ergo habet aliquem situm, a quo incipit. Sed *dextra* dicitur in corporibus, unde est motus principium, *sinistra*, ad quam est motus finis: ergo cum caeli sint mobiles, caeli habent dextram et sinistram.
+2. Item, hoc ostenditur per *rationem* suam,
+
+<!-- page 343 -->
+
+ibidem[^2]: *Omnis motus finitus habet principium, a quo incipit*; sed cuiuslibet caeli revolutio est finita: ergo habet aliquem situm, a quo incipit. Sed *dextra* dicitur in corporibus, unde est motus principium, *sinistra*, ad quam est motus finis: ergo cum caeli sint mobiles, caeli habent dextram et sinistram.
 
 3. Item, *dextrum* et *sinistrum* sunt termini latitudinis, sicut *sursum* et *deorsum* termini longitudinis, et *ante* et *retro* termini profunditatis; sed omne corpus completum et terminatum habet tres dimensiones et terminos dimensionum[^3]; corpus autem caeli est huiusmodi; ergo videtur, quod habeat dextram et sinistram.
 
@@ -56,7 +61,11 @@ Secundo quaeritur, utrum in corpore caeli sit ponere dextram et sinistram. Et qu
 > ### Conclusio.
 > *In caelis mobilibus aliquo modo est dextra et sinistra.*
 
-**Respondeo:** Dicendum, quod quamvis *dextrum* et *sinistrum* dicant terminos latitudinis, et *sursum* et *deorsum* longitudinis, et *ante* et *retro* profunditatis; non tamen nominant terminos illos simpliciter, sed per comparationem ad motum. Unde in nullo corpore ponitur proprie dextra et sinistra, nisi quod diversimode suscipit motoris influentiam, ita quod primo in una parte quam in alia. Unde *dextrum* et *sinistrum* non ponitur esse nec in lapide nec in planta, nec etiam in statua ponuntur nisi *similitudine*[^10], quia non habent moveri localiter a motore sufficiente. In eis vero corporibus, quae moventur ad locum, et magis in una parte suscipiunt motoris influentiam quam in alia, proprie ponitur dextra et sinistra, sicut in animalibus, quae moventur motu progressivo, et in quibus virtus cordis et motoris magis viget in parte dextera; cuius signum est maior fortitudo animalium in parte illa, propter quod et illam partem primo movent, quando incipiunt ambulare[^11]. — *Applicatio.* Secundum hoc intelligendum est, quod cum corpus caeleste quoddam habeat moveri ab oriente in occidentem, vel e converso <!-- page 344 -->sicut firmamentum et orbes planetarum, quoddam vero minime, sicut empyreum, quod *dextra* et *sinistra* caelis competant satis proprie, non tamen universaliter; *Conclusio.* conveniunt enim orbibus mobilibus, sed non orbi immobili.
+**Respondeo:** Dicendum, quod quamvis *dextrum* et *sinistrum* dicant terminos latitudinis, et *sursum* et *deorsum* longitudinis, et *ante* et *retro* profunditatis; non tamen nominant terminos illos simpliciter, sed per comparationem ad motum. Unde in nullo corpore ponitur proprie dextra et sinistra, nisi quod diversimode suscipit motoris influentiam, ita quod primo in una parte quam in alia. Unde *dextrum* et *sinistrum* non ponitur esse nec in lapide nec in planta, nec etiam in statua ponuntur nisi *similitudine*[^10], quia non habent moveri localiter a motore sufficiente. In eis vero corporibus, quae moventur ad locum, et magis in una parte suscipiunt motoris influentiam quam in alia, proprie ponitur dextra et sinistra, sicut in animalibus, quae moventur motu progressivo, et in quibus virtus cordis et motoris magis viget in parte dextera; cuius signum est maior fortitudo animalium in parte illa, propter quod et illam partem primo movent, quando incipiunt ambulare[^11]. — *Applicatio.* Secundum hoc intelligendum est, quod cum corpus caeleste quoddam habeat moveri ab oriente in occidentem, vel e converso
+
+<!-- page 344 -->
+
+sicut firmamentum et orbes planetarum, quoddam vero minime, sicut empyreum, quod *dextra* et *sinistra* caelis competant satis proprie, non tamen universaliter; *Conclusio.* conveniunt enim orbibus mobilibus, sed non orbi immobili.
 
 *Explicatur.* Attendendum autem est, quod cum in animalibus et in caelo ponatur[^12] dextra et sinistra secundum rationem cuiusdam *conformitatis*, scilicet propter influentiam motoris; differenter tamen accipiuntur propter diversam comparationem mobilis ad motorem. Quia enim animalia moventur a motore sibi unito, ideo *dextrum* et *sinistrum* dicit distinctionem in partibus animalium, ita quod illa pars, quae modo est dextera, nunquam est sinistra, quia uniformiter comparatur ad ipsius motoris influentiam, pro eo quod ipsum habet sibi unitum, et nunquam ab eo magis elongatur. Corpus vero caeleste motorem habet *separatum*, cum non sit corpus animatum, sicut postea videbitur; et ideo motor secundum Dei dispositionem principaliter influit ex aliqua caeli parte; et creditur probabiliter, quod in ea parte, ex qua motus corporum caelestium primo nobis apparent, utpote in oriente[^13], cum omnia corpora facta sint propter hominem. Et quia motor semper ex illa parte influit uniformiter, quaecumque pars ibi veniat, immediatius et propinquius suscipit motoris influentiam. Et ideo semper est ibi dextra nec mutatur cum partibus mobilis, pro eo quod non est dispositio absoluta, sed relata ad motoris influentiam, quae semper manet fixa. Et per hunc modum locus cuiuslibet rei dicitur esse immobilis, propter hoc quod dicit situm relatum ad centrum et circumferentiam mundi, quae nunquam possunt moveri[^14].
 
@@ -72,9 +81,13 @@ Ex praedictis patet quaestio proposita, patet etiam responsio ad obiecta. Conced
 
 *Ad 4.* Ad illud quod obiicitur, quod caelum habet extra se principium sui motus, et ita non habet dextrum et sinistrum; dicendum, quod illud verum est, quando *dextrum* et *sinistrum* nominant partes determinatas; sed quando nominant ordinem mobilis ad motoris influentiam, non habet veritatem; nihil enim facit ad hoc, utrum sit motor intra, vel extra.
 
-*Ad 5.* Ad illud quod obiicitur, quod una parte circuli mota, moventur omnes; dicendum, quod verum est; sed tamen ex hoc non sequitur, quod aeque primo recipiant motoris influentiam; quod patet, cum aqua movet rotam, primo movet illam partem, quam contingit.
+*Ad 5.* Ad illud quod obiicitur, quod una parte circuli mota, moventur omnes; dicendum, quod verum est; sed tamen ex hoc non
 
-*Ad 6.* Ad ultimum quod obiicitur, quod pars dex<!-- page 345 -->tera semper est dextera; iam patet responsio, quia hoc intelligitur de illo dextro et sinistro, quod dicit dispositionem partium in comparatione ad motorem coniunctum, sicut est in animalibus; hoc autem modo non ponitur in corporibus caelestibus, sicut prius tactum est[^19].
+<!-- page 345 -->
+
+sequitur, quod aeque primo recipiant motoris influentiam; quod patet, cum aqua movet rotam, primo movet illam partem, quam contingit.
+
+*Ad 6.* Ad ultimum quod obiicitur, quod pars dextera semper est dextera; iam patet responsio, quia hoc intelligitur de illo dextro et sinistro, quod dicit dispositionem partium in comparatione ad motorem coniunctum, sicut est in animalibus; hoc autem modo non ponitur in corporibus caelestibus, sicut prius tactum est[^19].
 
 ---
 
@@ -86,7 +99,11 @@ Secondly it is asked whether in the body of heaven right and left are to be posi
 
 1. *Fundamental argument 1.* From what the Philosopher says in the second book *On the Heavens*[^1]. For he speaks thus: « There is in the orb beyond doubt a diverse power, namely right and left, since it has places of beginning and stopping from the work of its making ».
 
-2. Likewise, this is shown by his *reasoning* <!-- page 343 -->in the same place[^2]: *Every finite motion has a beginning from which it starts*; but the revolution of any heaven is finite: therefore it has some position from which it starts. But *right* is said in bodies of that whence motion is its beginning, and *left* of that toward which motion is its end: therefore since the heavens are mobile, the heavens have right and left.
+2. Likewise, this is shown by his *reasoning*
+
+<!-- page 343 -->
+
+in the same place[^2]: *Every finite motion has a beginning from which it starts*; but the revolution of any heaven is finite: therefore it has some position from which it starts. But *right* is said in bodies of that whence motion is its beginning, and *left* of that toward which motion is its end: therefore since the heavens are mobile, the heavens have right and left.
 
 3. Likewise, *right* and *left* are termini of breadth, just as *up* and *down* are termini of length, and *before* and *behind* termini of depth; but every complete and bounded body has three dimensions and termini of dimensions[^3]; but the body of heaven is of this kind; therefore it seems that it has right and left.
 
@@ -107,7 +124,11 @@ Secondly it is asked whether in the body of heaven right and left are to be posi
 > ### Conclusion.
 > *In the mobile heavens there is in some way right and left.*
 
-**I respond:** It must be said that although *right* and *left* signify termini of breadth, and *up* and *down* of length, and *before* and *behind* of depth; nevertheless they do not name those termini simply, but by comparison to motion. Hence in no body is right and left properly posited, except in that which receives the influence of a mover diversely, so that first in one part rather than in another. Hence *right* and *left* are not posited as existing in a stone or in a plant, nor are they even posited in a statue except by *likeness*[^10], because they do not have the property of being moved locally by a sufficient mover. But in those bodies which are moved toward a place, and which receive the influence of the mover more in one part than in another, right and left are properly posited, as in animals, which are moved by progressive motion, and in which the power of the heart and the mover is more vigorous in the right part; whose sign is the greater strength of animals in that part, on account of which they also first move that part when they begin to walk[^11]. — *Application.* According to this it must be understood that, since one celestial body is moved from east to west, or conversely <!-- page 344 -->such as the firmament and the orbs of the planets, while another is not at all so moved, such as the empyrean, *right* and *left* are attributed to the heavens quite properly, yet not universally; *Conclusion.* for they belong to the mobile orbs, but not to the immobile orb.
+**I respond:** It must be said that although *right* and *left* signify termini of breadth, and *up* and *down* of length, and *before* and *behind* of depth; nevertheless they do not name those termini simply, but by comparison to motion. Hence in no body is right and left properly posited, except in that which receives the influence of a mover diversely, so that first in one part rather than in another. Hence *right* and *left* are not posited as existing in a stone or in a plant, nor are they even posited in a statue except by *likeness*[^10], because they do not have the property of being moved locally by a sufficient mover. But in those bodies which are moved toward a place, and which receive the influence of the mover more in one part than in another, right and left are properly posited, as in animals, which are moved by progressive motion, and in which the power of the heart and the mover is more vigorous in the right part; whose sign is the greater strength of animals in that part, on account of which they also first move that part when they begin to walk[^11]. — *Application.* According to this it must be understood that, since one celestial body is moved from east to west, or conversely
+
+<!-- page 344 -->
+
+such as the firmament and the orbs of the planets, while another is not at all so moved, such as the empyrean, *right* and *left* are attributed to the heavens quite properly, yet not universally; *Conclusion.* for they belong to the mobile orbs, but not to the immobile orb.
 
 *It is explained.* But it must be noted that, since in animals and in heaven right and left are posited[^12] according to the account of a certain *conformity*, namely on account of the influence of the mover; nevertheless they are taken differently on account of the diverse comparison of the mobile to the mover. For since animals are moved by a mover united to themselves, *right* and *left* signify a distinction in the parts of animals, in such a way that that part which is now right is never left, because it is uniformly compared to the influence of its mover, by reason that it has it united to itself, and is never further removed from it. But the celestial body has a *separate* mover, since it is not an animate body, as will be seen later; and therefore the mover, according to God's disposition, principally exerts its influence from some part of the heaven; and it is probably believed that [it does so] in that part from which the motions of the celestial bodies first appear to us, namely in the east[^13], since all bodies are made for the sake of man. And because the mover always exerts its influence uniformly from that part, whatever part comes there receives the influence of the mover more immediately and closely. And therefore right is always there nor does it change with the parts of the mobile, by reason that it is not an absolute disposition, but one related to the influence of the mover, which always remains fixed. And in this way the place of anything is said to be immobile, because it signifies the position related to the center and circumference of the world, which can never be moved[^14].
 
@@ -123,9 +144,13 @@ From what has been said, the proposed question is clear, and the response to the
 
 *Ad 4.* To that which is objected, that the heaven has the beginning of its motion outside itself, and so it does not have right and left; it must be said that this is true when *right* and *left* name determinate parts; but when they name the order of the mobile to the mover's influence, it has no truth; for it makes no difference to this whether the mover is within or outside.
 
-*Ad 5.* To that which is objected, that with one part of the circle moved, all are moved; it must be said that this is true; but nevertheless from this it does not follow that they receive the mover's influence equally first; which is clear when water moves a wheel — it first moves that part which it touches.
+*Ad 5.* To that which is objected, that with one part of the circle moved, all are moved; it must be said that this is true;
 
-*Ad 6.* To the last [argument] which is objected, that the right part is always right; the response is already clear, because this is to be understood of that right and left which signifies the disposition of parts in comparison to a conjoined mover, as is the case in animals; this however is not posited in this way in the celestial bodies, <!-- page 345 -->as was touched on before[^19].
+<!-- page 345 -->
+
+but nevertheless from this it does not follow that they receive the mover's influence equally first; which is clear when water moves a wheel — it first moves that part which it touches.
+
+*Ad 6.* To the last [argument] which is objected, that the right part is always right; the response is already clear, because this is to be understood of that right and left which signifies the disposition of parts in comparison to a conjoined mover, as is the case in animals; this however is not posited in this way in the celestial bodies, as was touched on before[^19].
 
 ---
 

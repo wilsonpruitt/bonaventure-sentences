@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 386 -->
 
 ### Quaestio III. *Qui sit ordo productionis animalium respectu quietis.*
@@ -54,9 +55,11 @@ Tertio quaeritur de ordine productionis animalium ad quietem. Et quaeritur, utru
 
 > Post animalium productionem secuta est quies die septimo, non quasi facta sit laboris cessatio, sed operis inchoati completio.
 
+**Respondeo:** *Praenotandum.* Ad praedictorum intelligentiam est notandum, quod omnis artifex perfectus opus inchoat, ut ad perfectionem perducat; et sicut intendit, ita facit, si per omnia sufficientia virtutis agentis sibi suppetit; cum autem ad perfectionem deduxerit, habet quod intendit. Omne autem operans propter aliquid, obtento eo, propter quod agit, quiescit. Omnis
+
 <!-- page 387 -->
 
-**Respondeo:** *Praenotandum.* Ad praedictorum intelligentiam est notandum, quod omnis artifex perfectus opus inchoat, ut ad perfectionem perducat; et sicut intendit, ita facit, si per omnia sufficientia virtutis agentis sibi suppetit; cum autem ad perfectionem deduxerit, habet quod intendit. Omne autem operans propter aliquid, obtento eo, propter quod agit, quiescit. Omnis ergo agens perfectus sic operatur, ut aliquando quiescat.
+ergo agens perfectus sic operatur, ut aliquando quiescat.
 
 *Duplex genus.* Cum igitur Deus sit agens perfectissimus in producendo ipsum universum, necesse est, ipsum aliquando quiescere. Sed cum duplex sit agens, quoddam, quod *movetur* et *laborat* in sua operatione, quoddam vero, quod *nec mutatur nec variatur;* illud quod *primo* modo agit, quiescit per quietationem, quae quidem est *privatio* motus et laboris, sicut est agens creatum; illud vero, quod secundo modo agit, quiescit quietatione, non quae sit laboris vel fatigationis *privatio,* sed quae est *cessatio* ab opere propter ipsius perfectionem; et sic dicitur Deus ab omni opere quievisse, cum universum produxit ad perfectum *esse,* et sic quievit, sicut[^9] ad perfectum *esse* deduxit.
 

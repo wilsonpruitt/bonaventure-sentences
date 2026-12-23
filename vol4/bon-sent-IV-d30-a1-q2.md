@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 708 -->
 
 ### Quaestio II. *Utrum consensus matrimonialis beatae Mariae Deo fuerit in se placitus et honestus.*
@@ -34,9 +35,11 @@ Secundo quaeritur, utrum consensus matrimonialis beatae Mariae Deo fuerit in se 
 
 Primo videtur fuisse reprehensibilis in hoc, quod vovit:
 
-1. Quia, sicut dicitur Matthaei undecimo[^1], *lex et Prophetae usque ad Ioannem*: ergo videtur, quod beata Maria in principio erat sub Lege; sed in Lege sterilis erat maledicta, sicut innuitur Deuteronomii septimo: ergo dum vovit, videtur, quod incurrerit maledictionem.
+1. Quia, sicut dicitur Matthaei undecimo[^1], *lex et Prophetae usque ad Ioannem*: ergo
 
 <!-- page 709 -->
+
+videtur, quod beata Maria in principio erat sub Lege; sed in Lege sterilis erat maledicta, sicut innuitur Deuteronomii septimo: ergo dum vovit, videtur, quod incurrerit maledictionem.
 
 2. Item, votum castitatis est in consilio; sed consilia primo a Christo sunt promulgata et in praedicatione evangelica[^2]: ergo videtur, quod ante Christi adventum virginitatem vovere ad Virginem non pertinebat.
 

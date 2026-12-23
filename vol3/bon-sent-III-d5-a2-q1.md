@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum concedendum sit, naturam humanam assumtam esse a Deo"
 title_en: "Whether it is to be conceded that the human nature was assumed by God"
-printed_pages: [130, 131, 132]
-pdf_pages: [152, 153, 154]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 130–132"
+printed_pages: [129, 130, 131, 132]
+pdf_pages: [151, 152, 153, 154]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 129–132"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from 450 dpi PDF column bands (raw lines 9483–9658; ARTICULUS II opener folded in), fresh literal English, full apparatus from raw OCR (17 entries: p.130 notes 1–9 + p.131 notes 1b–8b), scholion (I–II) from OCR, no [?] flags (2026-06-03)"
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 130 -->
+
+<!-- page 129 -->
 
 ### Articulus II. *De assumtione ex parte assumti.*
 
@@ -39,6 +40,8 @@ Tertio, utrum sit ponere perfectam intentionem personalitatis circa animam separ
 Quarto, utrum concedendum sit, quod Deus assumserit hominem.
 
 Quinto et ultimo, utrum concedendum sit, quod assumserit humanitatem.
+
+<!-- page 130 -->
 
 ### Quaestio I. *Utrum concedendum sit, naturam humanam assumtam esse a Deo.*
 
@@ -64,8 +67,11 @@ Circa primum sic proceditur et quaeritur, utrum sit concedendum, quod humana nat
 
 > Vere et proprie loquendo, concedi potest et debet, quod humana natura est a Deo assumta.
 
-**Respondeo:** Dicendum, quod vere et proprie loquendo, concedi potest et debet, humanam naturam a Deo assumtam esse, pro eo quod, sicut dicit Philosophus[^1b]: «Natura accipitur et pro vera materia et pro vera forma», et de his dicitur secundum quandam analogiam. (*Conclusio.*) Quoniam igitur Deus assumsit carnem et animam humanam, et caro est principium hominis materiale, anima vero formale[^2b]; hinc est, quod vere non solum humanam naturam, sed etiam *totam* humanam naturam dicitur assumsisse. — Et concedendae sunt rationes ad hoc inductae.
+**Respondeo:** Dicendum, quod vere et proprie loquendo, concedi potest et debet, humanam naturam a Deo assumtam esse, pro eo quod, sicut dicit Philosophus[^1b]: «Natura
+
 <!-- page 131 -->
+
+accipitur et pro vera materia et pro vera forma», et de his dicitur secundum quandam analogiam. (*Conclusio.*) Quoniam igitur Deus assumsit carnem et animam humanam, et caro est principium hominis materiale, anima vero formale[^2b]; hinc est, quod vere non solum humanam naturam, sed etiam *totam* humanam naturam dicitur assumsisse. — Et concedendae sunt rationes ad hoc inductae.
 
 1. Ad illud quod obiicitur, quod nihil assumitur nisi ens; dicendum, quod hoc dupliciter potest intelligi: uno modo sic: nihil assumitur nisi *ens in ipsa assumtione*; et hoc quidem verum est nec habet instantiam in proposito, quia humana natura simul habuit esse et *esse assumtum*. Alio modo potest intelligi, ut nihil assumatur, nisi *prius* sit, quam assumatur; et si hoc intelligitur de *esse in potentia*, veritatem habet, quia assumta natura prius est in potentia materiae, vel efficientis, quam uniatur ipsi assumenti. Si autem intelligatur quantum ad *esse in actu*, sic non habet veritatem, in ea potentia maxime, quae simul potest rem fabricare et sibi unire. Unde si quis posset vestimentum in dorso suo facere, simul esset vestimenti compositio et vestimenti assumtio. Per hunc modum intelligendum est in proposito. (*Solutio oppositorum. Duplex sensus. Notandum.*)
 
@@ -76,9 +82,12 @@ Circa primum sic proceditur et quaeritur, utrum sit concedendum, quod humana nat
 4. Ad illud quod obiicitur: secundum quam illarum notificationum accipitur ibi natura? dico, quod secundum *omnem* potest accipi, maxime tamen secundum *ultimam*, quia completivam et specificam habuit hominis differentiam. Nec valent illae instantiae, quia Christus dicitur non solum assumsisse humanam naturam, sed *totam* humanam naturam; nec dicitur assumsisse specificam differentiam, secundum quod specifica differentia sumitur *per abstractionem* a singularibus, sed assumsit specificam differentiam *in particulari* veraciter existentem[^6b]; et hoc modo datur intelligi nomine naturae. — In hoc enim differt *essentia* a *natura*; quia *essentia* nominat rei formam in quadam *abstractione*, *natura* eam nominat *entem* in motu et materia ut naturalium operationum principium. (*Differt essentia a natura.*) Et ideo doctores catholici magis isto verbo uti voluerunt: Deus assumsit humanam *naturam*, quam hoc: Deus assumsit humanam *essentiam*, quamvis utraque sit vera; ista enim[^7b] est magis propria.
 
 ### Scholion
+
+**I.** Ipsa conclusio satis manifesta est. — In arg. 4. ad oppos. hic referuntur quatuor definitiones naturae, quas Boethius sumsit ex Aristotele, qui V. Metaph. text. 5. septem habet huiusmodi definitiones, alibi a nostro Doctore tactas. Quod omnes istae quatuor definitiones aliquo modo adaptari possint ad ea quae de natura humana assumsit Christus, confirmat etiam S. Thom. (hic q. 3. a. 1.), qui eodem modo ibi etiam solvit instantiam hanc, quod differentia specifica significet naturam nudam. Dicit enim: «Sicut *genus* est quaedam intentio, quam intellectus ponit circa formam intellectam, ita etiam *differentia* et omnia quae significant *secundas intentiones*. Tamen huic intentioni intellectae respondet natura quaedam, quae est in particularibus, quamvis, secundum quod est in particularibus, non habeat rationem *generis*, vel *speciei*» etc. — Locutionem hanc: Deus assumsit humanam *essentiam*, quam Ss. Thom. (loc. cit. ad 3.) et Bonav. (hic ad 4.) admitti posse dicunt, non approbat Alex. Hal. (S. p. III. q. 4. m. 3.), hac ductus ratione: «Quamvis sint idem re natura et essentia, tamen differunt ratione. *Natura*
+
 <!-- page 132 -->
 
-**I.** Ipsa conclusio satis manifesta est. — In arg. 4. ad oppos. hic referuntur quatuor definitiones naturae, quas Boethius sumsit ex Aristotele, qui V. Metaph. text. 5. septem habet huiusmodi definitiones, alibi a nostro Doctore tactas. Quod omnes istae quatuor definitiones aliquo modo adaptari possint ad ea quae de natura humana assumsit Christus, confirmat etiam S. Thom. (hic q. 3. a. 1.), qui eodem modo ibi etiam solvit instantiam hanc, quod differentia specifica significet naturam nudam. Dicit enim: «Sicut *genus* est quaedam intentio, quam intellectus ponit circa formam intellectam, ita etiam *differentia* et omnia quae significant *secundas intentiones*. Tamen huic intentioni intellectae respondet natura quaedam, quae est in particularibus, quamvis, secundum quod est in particularibus, non habeat rationem *generis*, vel *speciei*» etc. — Locutionem hanc: Deus assumsit humanam *essentiam*, quam Ss. Thom. (loc. cit. ad 3.) et Bonav. (hic ad 4.) admitti posse dicunt, non approbat Alex. Hal. (S. p. III. q. 4. m. 3.), hac ductus ratione: «Quamvis sint idem re natura et essentia, tamen differunt ratione. *Natura* enim respicit rem *in fieri*, *essentia* vero respicit rem secundum *esse*. Quia ergo non fuit in esse res assumta, ideo non debet concedi: assumsit humanam essentiam». Concedentes autem istam locutionem dicunt, quod «quamvis secundum grammaticam essentia dicatur ab essendo, tamen essentia est causa essendi, [quatenus «essentia se habet ad esse sicut id, per quod est esse», S. Thom., loc. cit. ad 3.]; unde naturaliter prior est esse actuali ipsius personae seu suppositi» (ita Petr. a Tar., hic q. 2. a. 1. ad 5.). — Nota etiam, quod ibi auctor naturae humanae attribuit esse distinctum.
+enim respicit rem *in fieri*, *essentia* vero respicit rem secundum *esse*. Quia ergo non fuit in esse res assumta, ideo non debet concedi: assumsit humanam essentiam». Concedentes autem istam locutionem dicunt, quod «quamvis secundum grammaticam essentia dicatur ab essendo, tamen essentia est causa essendi, [quatenus «essentia se habet ad esse sicut id, per quod est esse», S. Thom., loc. cit. ad 3.]; unde naturaliter prior est esse actuali ipsius personae seu suppositi» (ita Petr. a Tar., hic q. 2. a. 1. ad 5.). — Nota etiam, quod ibi auctor naturae humanae attribuit esse distinctum.
 
 **II.** Plures Scholastici hanc quaestionem tantum tangunt in aliis huius dist. quaestionibus. Praeter laudatos de ea agunt: B. Albert., hic a. 5. — Petr. a Tar., art. cit. — Aegid. R., hic q. 1. a. 1.
 

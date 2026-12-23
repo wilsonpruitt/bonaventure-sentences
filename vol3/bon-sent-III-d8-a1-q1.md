@@ -88,12 +88,16 @@ Circa primum sic proceditur et quaeritur, utrum haec sit concedenda: divina natu
 
 ## English
 
+<!-- page 185 -->
+
 ### Article I. *On the temporal nativity in comparison to the divine nature.*
 ### Question I. *Whether this is to be conceded: the divine nature is born of the Virgin.*
 
 Concerning the first point one proceeds thus, and it is asked whether this is to be conceded: the divine nature is born of the Virgin. And that it is so, seems [provable]:
 
 1. First, by the authority of Hilary, in the fourth book *On the Trinity*[^1]: « The Son has nothing except what is born » ; but *(On the contrary.)* he has the divine nature: therefore it is born. But what is born eternally in Christ from the Father, is born temporally of the Mother: if therefore the divine nature is of this sort, it is evident, and so on.
+
+<!-- page 186 -->
 
 2. Likewise, more expressly Damascene, in the third book, chapter twelve[^2]: « We proclaim the *Theotokos*, that is, the God-bearer, to be truly and principally holy Mary the Virgin » ; but « God is a name of the nature »: therefore the Virgin Mary will be the bearer of the divine nature: therefore the divine nature is born of the Virgin.
 

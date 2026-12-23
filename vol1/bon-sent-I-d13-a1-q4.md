@@ -8,9 +8,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum Spiritus sanctus sit ingenitus"
 title_en: "Whether the Holy Spirit is unbegotten"
-printed_pages: [235, 236]
-pdf_pages: [337, 338]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 235–236"
+printed_pages: [238, 239]
+pdf_pages: [340, 341]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 238–239"
 line_start: 44822
 line_end: 44976
 word_count_latin: 824
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 235 -->
+<!-- page 238 -->
 
 ### QUAESTIO IV.
 
@@ -54,11 +54,11 @@ Supposita differentia generationis et processionis, quaeritur hic quarto, utrum 
 
 ### CONCLUSIO.
 
+<!-- page 239 -->
+
 > Spiritus sanctus dici potest ingenitus in sensu privativo, non autem quatenus *ingenitus* est notio Patris.
 
 **Respondeo:** Dicendum, quod aliqui voluerunt[^5] distinguere de hoc nomine *ingenitum*, quod potest scribi per unum *n*, et sic tantum valet quantum *increatum*; vel per duo, et sic opponitur ei quod est *genitum* proprie dictum. Sed haec distinctio, etsi valeat apud Graecos, non tamen valet apud Latinos, quia *ingenitum* per duo *n* est vox non significativa apud nos. Damascenus[^6] autem assignat hanc differentiam in lingua sua, quia Graecus erat. Praeterea, non valet ad propositum; quia nihil quaeritur hic de *ingenito* prout tantum valet quantum *increatum*, sed prout tantum valet quantum *non genitum* sive *innascibile*.
-
-<!-- page 236 -->
 
 Et propterea aliter dicendum est, et breviter, quod *ingenitum* uno modo pure accipitur privative, scilicet *quod non generatur*[^7]; et hoc modo dicitur de Spiritu sancto et de essentia. Alio modo, prout[^8] *ingenitum* tantum valet quantum *non ens ab alio, et a quo alii*; et hoc modo dicit notionem solius Patris, quia dicit proprietatem et dignitatem in Patre. Et secundum primum sensum loquitur Hieronymus, secundum alium loquitur Augustinus. Unde autem habeant ortum isti sensus, et quare *innascibilis* sit notio et non *improcessibilis*, infra dicetur[^9].
 
@@ -80,7 +80,7 @@ Ad illud quod obiicitur, aut praedicat[^11] essentiam, aut relationem; dicendum,
 
 ## English
 
-<!-- page 235 -->
+<!-- page 238 -->
 
 ### Question IV.
 
@@ -106,11 +106,11 @@ With the difference of generation and procession supposed, it is asked here in t
 
 ### Conclusion.
 
+<!-- page 239 -->
+
 > The Holy Spirit can be called *unbegotten* in a privative sense, but not insofar as *unbegotten* is a notion of the Father.
 
 **I respond:** It must be said that some have wished[^5] to distinguish concerning this name *ingenitum*, [namely] that it can be written with one *n* — and so it has the value of *uncreated* [*increatum*] — or with two, and so is opposed to that which is *begotten* properly so called. But this distinction, although it holds among the Greeks, does not hold among the Latins, since *ingenitum* with two *n*'s is not a significative utterance among us. Damascene[^6], however, assigns this difference in his own language, since he was a Greek. Moreover, it is not relevant to the matter at hand; since nothing is asked here about *ingenitum* as it is equivalent to *uncreated*, but as it is equivalent to *not-begotten* or *unbegettable*.
-
-<!-- page 236 -->
 
 And therefore it must be said otherwise, and briefly, that *ingenitum* is taken in one mode purely privatively, namely *that which is not generated*[^7]; and in this mode it is said both of the Holy Spirit and of the [divine] essence. In another mode, insofar as[^8] *ingenitum* has the value of *not being from another, and one from whom others are*; and in this mode it signifies the notion of the Father alone, since it signifies a property and dignity in the Father. And in the first sense Jerome speaks; in the second, Augustine. Whence, however, these senses arise — and why *unbegettable* [*innascibilis*] is a notion and not *unproceedable* [*improcessibilis*] — will be said below[^9].
 

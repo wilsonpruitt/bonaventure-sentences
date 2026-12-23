@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 710 -->
 
 ### Articulus Unicus.
@@ -45,15 +46,17 @@ Tertio quaeritur, utrum consensus libidinosus sit causa matrimonii, ut puta cum 
 **Contra:**
 1. Hoc videtur sacra Scriptura, quia dicitur expresse Genesis vigesimo nono[^4], quod Iacob propter pulcritudinem consensit in Rachelem; similiter Deuteronomii vigesimo primo[^5]: *Si videris mulierem pulcram* etc.
 
-2. Item, hoc ostenditur duplici simili: quia qui baptizat alium intentione lucrandi vere baptizat; et intentio est necessaria ad baptismum[^6], sicut consensus ad matrimonium. Item, mercenarius, qui praedicat amore pecuniae, praedicat et profert Evangelium verum, et credendum est ei: ergo si amor libidinosus non depravat Evangelium in praedicante, nec matrimonium in consentiente.
+2. Item, hoc ostenditur duplici simili: quia qui baptizat alium intentione lucrandi vere baptizat; et intentio est necessaria ad baptismum[^6], sicut consensus ad matrimonium. Item, mercenarius, qui praedicat
+
+<!-- page 711 -->
+
+amore pecuniae, praedicat et profert Evangelium verum, et credendum est ei: ergo si amor libidinosus non depravat Evangelium in praedicante, nec matrimonium in consentiente.
 
 4. Item, si requiritur consensus castus ad matrimonium, pari ratione et caritas: ergo non poterit hoc Sacramentum perfici nisi ab habentibus caritatem[^7], quod non est in aliquo Sacramento.
 
 > **Conclusio.** Consensus libidinosus, qui caret intentione contrahendi, est contra Sacramenti huius veritatem, sed qui intendit contrahere intentione libidinis est tantum contra eiusdem utilitatem.
 
 **Respondeo:** Dicendum, quod consensus libidinosus dicitur dupliciter: aut quia intendit libidinem per modum finis et obiecti, videlicet quia talis consensus nihil quaerit nisi corporalem copulam extorquere[^8], non uxorem ducere; et illud privat intentionem contrahendi. Alio modo dicitur libidinosus, quia, etsi consentiat in aliquam, ut ducat in uxorem, tamen hoc non facit propter servandam castitatem, sed propter explendam cupiditatem sive voluptatem. Primus consensus est contra Sacramenti veritatem, secundus est contra utilitatem, non contra veritatem; de consensu autem illo est hic sermo, non qui caret intentione contrahendi, sed qui intendit contrahere intentione libidinis; iste autem non aufert, quin sit matrimonium. — Unde concedendae sunt rationes hoc probantes.
-
-<!-- page 711 -->
 
 **Ad argumenta pro parte affirmativa:**
 

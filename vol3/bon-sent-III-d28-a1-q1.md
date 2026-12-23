@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 621 -->
 
 ### ARTICULUS UNICUS. *De obiectis ex caritate diligendis.*
@@ -44,9 +45,11 @@ Circa primum sic proceditur et quaeritur, utrum ex caritate diligendae sint crea
 
 1. Augustinus dicit in libro de Doctrina christiana, et habetur in littera praecedentis distinctionis[^6]: «Ea sola ex caritate sunt diligenda, quae nobiscum societate quadam referuntur in Deum, sicut est homo et Angelus vel corpus nostrum»; sed talia non sunt irrationalia: ergo etc.
 
+2. Item, principale obiectum caritatis est Bonum increatum, cum caritas sit virtus theologica: ergo cum caritas faciat illi bono adhaerere et ipso frui, nihil in mundo diligit, nisi quod illo bono natum
+
 <!-- page 622 -->
 
-2. Item, principale obiectum caritatis est Bonum increatum, cum caritas sit virtus theologica: ergo cum caritas faciat illi bono adhaerere et ipso frui, nihil in mundo diligit, nisi quod illo bono natum est frui et in illo beatificari[^7]; sed creaturae irrationales non possunt in Deo beatificari: ergo non possunt ex caritate diligi.
+est frui et in illo beatificari[^7]; sed creaturae irrationales non possunt in Deo beatificari: ergo non possunt ex caritate diligi.
 
 3. Item, caritas est vinculum connexionis, ergo illa sola sunt nata ex caritate diligi, quae per caritatem possunt necti; talia autem non sunt nisi illa quae sunt nata esse de unitate corporis Christi; sed talia non sunt nisi rationalia[^8]: ergo etc.
 
@@ -80,11 +83,11 @@ diligi ex caritate potest esse tripliciter: vel ita, quod caritas faciat circa i
 
 3. Ad illud quod obiicitur, quod fides ita credit Deum creatorem irrationalium sicut rationalium: dicendum, quod non est simile de fide et caritate. Nam fides non tantum est circa ipsum Deum, in quantum est *finis*, sed etiam in quantum est *principium* rerum. Et quia Deus est principium immediatum tam respectu rationalium quam irrationalium; ideo utroque respectu[^7b] in Deum credit et ipsum contemplatur. Caritas autem respicit Deum sub ratione *finis*, quia sub ratione *boni*. Et quia creaturae rationales et irrationales non eodem modo habent tendere in ipsum summum finem, quia rationales immediate, irrationales vero mediate[^8b]; hinc est, quod non sequitur, quod dilectio caritatis ad has et illas se habeat uniformiter.
 
-4. Ad illud quod obiicitur, quod virtus et vitium habent esse circa idem; dicendum, quod illud argumentum dupliciter peccat. Primo, quia, quamvis virtus et vitium habeant esse circa idem subiectum, non tamen oportet, quod generaliter habeant esse circa idem obiectum; plura enim exiguntur ad virtutem quam ad vitium[^9b]. Ideo si circa aliquid potest consistere vitium, non propter hoc sequitur, quod et virtus. — Alius etiam defectus est ibi, quia, cum
+4. Ad illud quod obiicitur, quod virtus et vitium habent esse circa idem; dicendum, quod illud argumentum dupliciter peccat. Primo, quia, quamvis virtus et vitium habeant esse circa idem subiectum, non tamen oportet, quod generaliter habeant esse circa idem obiectum; plura enim exiguntur ad virtutem quam ad vitium[^9b]. Ideo si circa aliquid potest consistere vitium, non propter hoc sequitur, quod et virtus. — Alius etiam defectus est ibi, quia, cum caritas sit virtus et amor specialis[^10b], non oportet, quod circa illud consistat caritas, circa quod consistit quodlibet speciale vitium. Unde quamvis cupiditas
 
 <!-- page 624 -->
 
-caritas sit virtus et amor specialis[^10b], non oportet, quod circa illud consistat caritas, circa quod consistit quodlibet speciale vitium. Unde quamvis cupiditas consistat circa bona temporalia, non oportet, quod circa illa sit virtus caritatis, sed sufficit, quod sit virtus largitatis. Et ideo non oportet, huiusmodi temporalia ex caritate amari, sed ex largitate retineri et dispensari, quae iuxta eorum valorem novit eadem appretiari.
+consistat circa bona temporalia, non oportet, quod circa illa sit virtus caritatis, sed sufficit, quod sit virtus largitatis. Et ideo non oportet, huiusmodi temporalia ex caritate amari, sed ex largitate retineri et dispensari, quae iuxta eorum valorem novit eadem appretiari.
 
 5. Ad illud quod obiicitur de eo qui diligit temporalia, ut per illa Deo serviat; iam patet responsio per ea quae dicta sunt: quia ille motus est meritorius, non quia sit a caritate eliciente, sed quia est a caritate imperante, sicut ire ad sanctum Iacobum, vel facere quodcumque aliud opus in Dei obsequium. Praeterea, cum quis diligit temporalia ad serviendum Deo, affectio sua versatur circa eum cui vult servire, sicut prius tactum est. Et ideo ex hoc non potest concludi, quod talia diligantur ex caritate, nisi valde extenso nomine. Nam proprie nihil ex caritate diligitur, circa quod caritas non ponat affectum specialem[^16b].
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 356 -->
 
 ### Quaestio V. *Utrum homo per talia opera aliquid mereatur.*
@@ -50,11 +51,13 @@ Quinto supposito, quod per opera facta extra caritatem non fiat satisfactio, nec
 
 > **Conclusio.** Peccator potest apud Deum aliquid mereri, sed tantum de congruo.
 
-**Respondeo:** Aliqui dicunt, quod peccator nihil omnino meretur apud Deum, neque ex congruo, neque ex condigno; sed tamen Deus ratione abundantissimae largitatis bona eius opera non dimittit irremunerata, immo remunerat; et est bonum peccatori bene operari, quamvis non sit iustum, eum remunerari, sed magis benignum.
-
-Alii dicunt et probabilius, quod est mereri *de congruo* et *de condigno;* peccator autem apud Deum nihil meretur *de condigno,* sed tamen mereri potest *de congruo.* Peccator enim aliquando facit bonum opus in genere ad gloriam suam, ut cum dat eleemosynam propter gloriam; et ex hoc opere non meretur mercedem, sed poenam, quia procedit ex contumelia. Aliquando facit ad *Dei gloriam* et propter amorem Dei, quem habet, et hoc non potest esse sine aliqua gratia gratis data, quae disponit *de congruo* ad gratiam gratum facientem[^8], quam Deus aliquo modo acceptat; et ex hoc meretur *de congruo.* Illud autem meritum comparatum merito caritatis est improportionale, sicut linea latitudini et superficiei[^9]. Unde sicut linea nihil est in comparatione ad superficiem, aliquid tamen est in se; sic est de peccatore ad iustum, et de eius amore ad amorem caritatis, et de merito ad meritum.
+**Respondeo:** Aliqui dicunt, quod peccator nihil omnino meretur apud Deum, neque ex congruo,
 
 <!-- page 357 -->
+
+neque ex condigno; sed tamen Deus ratione abundantissimae largitatis bona eius opera non dimittit irremunerata, immo remunerat; et est bonum peccatori bene operari, quamvis non sit iustum, eum remunerari, sed magis benignum.
+
+Alii dicunt et probabilius, quod est mereri *de congruo* et *de condigno;* peccator autem apud Deum nihil meretur *de condigno,* sed tamen mereri potest *de congruo.* Peccator enim aliquando facit bonum opus in genere ad gloriam suam, ut cum dat eleemosynam propter gloriam; et ex hoc opere non meretur mercedem, sed poenam, quia procedit ex contumelia. Aliquando facit ad *Dei gloriam* et propter amorem Dei, quem habet, et hoc non potest esse sine aliqua gratia gratis data, quae disponit *de congruo* ad gratiam gratum facientem[^8], quam Deus aliquo modo acceptat; et ex hoc meretur *de congruo.* Illud autem meritum comparatum merito caritatis est improportionale, sicut linea latitudini et superficiei[^9]. Unde sicut linea nihil est in comparatione ad superficiem, aliquid tamen est in se; sic est de peccatore ad iustum, et de eius amore ad amorem caritatis, et de merito ad meritum.
 
 **Ad argumenta:**
 
@@ -67,6 +70,7 @@ Alii dicunt et probabilius, quod est mereri *de congruo* et *de condigno;* pecca
 ---
 
 ## English
+
 <!-- page 356 -->
 
 ### Question V. *Whether by such works a man merits anything.*
@@ -93,11 +97,13 @@ Fifthly, it being supposed that by works done outside charity satisfaction is no
 
 > **Conclusion.** The sinner can merit something with God, but only congruently.
 
-**I respond:** Some say that the sinner merits nothing whatsoever with God, neither congruently nor condignly; but nevertheless God, by reason of his most abundant generosity, does not leave his good works unrewarded, but rather rewards them; and it is good for the sinner to act well, although it is not just that he be rewarded, but rather benign.
-
-Others say, and more probably, that there is meriting *congruently* and *condignly;* but the sinner merits nothing *condignly* with God, yet he can merit *congruently.* For the sinner sometimes does a good work in its kind for his own glory, as when he gives alms for the sake of glory; and from this work he does not merit a reward, but punishment, because it proceeds from contumely. Sometimes he acts for *God's glory* and out of the love of God which he has, and this cannot be without some grace freely given, which disposes him *congruently* toward the grace that makes one pleasing[^8], which God in some way accepts; and from this he merits *congruently.* But that merit, compared to the merit of charity, is disproportionate, as a line to breadth and to a surface[^9]. Whence just as a line is nothing in comparison to a surface, yet is something in itself; so it is with the sinner relative to the just man, and with his love relative to the love of charity, and with merit relative to merit.
+**I respond:** Some say that the sinner merits nothing whatsoever with God, neither congruently nor condignly;
 
 <!-- page 357 -->
+
+but nevertheless God, by reason of his most abundant generosity, does not leave his good works unrewarded, but rather rewards them; and it is good for the sinner to act well, although it is not just that he be rewarded, but rather benign.
+
+Others say, and more probably, that there is meriting *congruently* and *condignly;* but the sinner merits nothing *condignly* with God, yet he can merit *congruently.* For the sinner sometimes does a good work in its kind for his own glory, as when he gives alms for the sake of glory; and from this work he does not merit a reward, but punishment, because it proceeds from contumely. Sometimes he acts for *God's glory* and out of the love of God which he has, and this cannot be without some grace freely given, which disposes him *congruently* toward the grace that makes one pleasing[^8], which God in some way accepts; and from this he merits *congruently.* But that merit, compared to the merit of charity, is disproportionate, as a line to breadth and to a surface[^9]. Whence just as a line is nothing in comparison to a surface, yet is something in itself; so it is with the sinner relative to the just man, and with his love relative to the love of charity, and with merit relative to merit.
 
 **To the arguments:**
 

@@ -51,7 +51,11 @@ Secundo quaeritur, utrum Deus sit ubique localiter, id est, utrum sit in omnibus
 
 2. Item, hoc videtur ratione, quia loci, secundum quod locus, est indigentia ad locatum, ut ab ipso repleatur[^6]; sed omnis creatura vanitas, vanitas autem non replet nisi per veritatis praesentiam: ergo ad hoc, quod locus repleatur, necesse est, Deum adesse. Sed hoc posito, ponitur Deus esse in loco, ut locus est.
 
-3. Item, maior est indivisio[^7] formae ad materiam quam locati ad locum; sed forma non unitur materiae nec permanet nisi per Dei praesentiam: ergo multo minus nec locatum loco. Sed quia per Dei praesentiam forma unitur materiae, Deus est in qualibet re ut natura: ergo cum per Dei praesentiam uniatur et salvetur locatum in loco, Deus est in loco, ut est locus.
+3. Item, maior est indivisio[^7] formae ad materiam quam locati ad locum; sed forma non unitur materiae nec permanet nisi per Dei praesentiam: ergo multo minus nec
+
+<!-- page 641 -->
+
+locatum loco. Sed quia per Dei praesentiam forma unitur materiae, Deus est in qualibet re ut natura: ergo cum per Dei praesentiam uniatur et salvetur locatum in loco, Deus est in loco, ut est locus.
 
 4. Item, est praesentia et simultas secundum locum et secundum tempus; sed Deus perfectissime est praesens cuilibet rei: ergo secundum locum et tempus. Sed quae sunt praesentia secundum tempus, sunt in eodem tempore: ergo et illa quae sunt praesentia secundum locum, sunt in eodem loco: si ergo Deus est praesens omni loco, Deus est in loco, non tantum, ut est res, sed etiam, ut est locus.
 
@@ -60,8 +64,6 @@ Secundo quaeritur, utrum Deus sit ubique localiter, id est, utrum sit in omnibus
 > *Deus est in omni loco, non autem circumscriptive, nec definitive, sed secundum excellentiam et per praesentiam supplens loci indigentiam.*
 
 **Respondeo:** Dicendum, quod triplex est conditio, secundum quam comparatur locatum ad locum. Prima, secundum quam[^8] excellitur, et haec est proprietas salvationis; sic enim locatum indiget loco, et locus complet eius indigentiam et conservat naturam, et secundum hanc proprietatem sola corporalia sunt in loco, non autem spiritualia, quia non recipiunt influentiam a loco corporeo.
-
-<!-- page 641 -->
 
 Alia est proprietas, secundum quam locatum aequatur et proportionatur loco; et haec est proprietas commensurationis, et secundum hanc conditionem proprie corporalia sunt in loco, quia illa sola sunt commensurabilia, unde circumscribuntur. Spiritualia autem minus proprie; nam non sunt commensurative respectu partium[^9], sunt tamen definitive respectu totius. Tertia est conditio, secundum quam locatum excellit locum, videlicet quod per sui praesentiam replet et supplet indigentiam loci. Locus enim sine locato privatus est et indigens, sicut concavitas oculi sine organo.
 
@@ -102,7 +104,11 @@ Secondly it is asked, whether God is everywhere locally, that is, whether he is 
 
 2. Likewise, this appears by reason, since place, insofar as it is place, has a need toward the thing placed, that it be filled by it[^6]; but every creature [is] vanity, and vanity does not fill except through the presence of truth: therefore for this, that place be filled, it is necessary that God be present. But this being posited, God is posited to be in place, insofar as place is place.
 
-3. Likewise, greater is the union[^7] of form to matter than of the thing placed to place; but form is not united to matter nor does it remain except through God's presence: therefore much less [is] the thing placed [united] to place. But since through God's presence form is united to matter, God is in every thing as nature: therefore since through God's presence the thing placed is united and preserved in place, God is in place, insofar as it is place.
+3. Likewise, greater is the union[^7] of form to matter than of the thing placed to place; but form is not united to matter nor does it remain except through God's presence:
+
+<!-- page 641 -->
+
+therefore much less [is] the thing placed [united] to place. But since through God's presence form is united to matter, God is in every thing as nature: therefore since through God's presence the thing placed is united and preserved in place, God is in place, insofar as it is place.
 
 4. Likewise, there is presence and simultaneity according to place and according to time; but God is most perfectly present to every thing: therefore according to place and time. But things which are present according to time, are in the same time: therefore also those which are present according to place, are in the same place: if therefore God is present to every place, God is in place, not only insofar as he is a thing, but also insofar as he is place.
 
@@ -111,8 +117,6 @@ Secondly it is asked, whether God is everywhere locally, that is, whether he is 
 > *God is in every place, not however circumscriptively, nor definitively, but according to excellence and by his presence supplying the indigence of place.*
 
 **I respond:** It must be said that there is a threefold condition according to which the thing placed is compared to place. The first, according to which[^8] [the thing placed] is excelled, and this is the property of preservation; for thus the thing placed is in need of place, and place fulfills its indigence and conserves its nature, and according to this property only corporeal things are in place, and not spiritual things, since they do not receive influence from corporeal place.
-
-<!-- page 641 -->
 
 Another is the property according to which the thing placed is equated and proportioned to place; and this is the property of commensuration, and according to this condition properly corporeal things are in place, since these alone are commensurable, whence they are circumscribed. Spiritual things, however, [are in place] less properly; for they are not [in place] commensuratively with respect to parts[^9], yet they are definitively with respect to the whole. The third is the condition according to which the thing placed excels place, namely that by its presence it fills and supplies the indigence of place. For place without a thing placed is deprived and indigent, like the concavity of an eye without an organ.
 

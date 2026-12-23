@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum homini dari potuerit liberum arbitrium inflexibile per naturam"
 title_en: "Whether free choice unbendable by nature could be given to man"
-printed_pages: [554, 555]
-pdf_pages: [576, 577]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 554–555"
+printed_pages: [554, 555, 556]
+pdf_pages: [576, 577, 578]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 554–556"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (vol2-p554/p555-{L,R}) cross-checked against IA djvu OCR (raw 38847–38986), fresh literal English translation, full apparatus from raw OCR footers (11 entries, p.554 ftr 1–5 + p.555 ftr 1–6), scholion (I–II) from OCR (2026-05-29)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 554 -->
 
 ### Articulus I. *De adiutorio homini collato, per quod posset resistere.*
@@ -43,9 +44,12 @@ Circa primum sic proceditur et ostenditur, quod homini dari potuerit adiutorium 
 
 **Sed contra:** 1. Ista duo sunt convertibilia, sicut vult Damascenus[^4] et etiam Augustinus, videlicet *esse creabile* et *esse vertibile*. Sic ergo in omni creatura necesse est, esse aliquam vertibilitatem; sed in substantia spirituali non est vertibilitas secundum substantiam: ergo necesse est, quod sit secundum electionem: ergo impossibile est, substantiam creatam habere liberum arbitrium per naturam inflexibile.
 
-2. Item, non est per naturam magis arctatus affectus quam intellectus; sed intellectus, eo ipso quod intellectus est, per naturam suam est natus omnia intelligere[^5]: ergo pari ratione affectus per naturam suam est potens hoc vel illud appetere, ergo ab uno oppositorum in alterum transire: ergo omnis affectus creatus, quantum est de natura sua, non solum bonum *simpliciter*, sed etiam *apparens*, non solum bonum *concessum*, sed etiam *prohibitum* potest velle et praeeligere: ergo etc.
+2. Item, non est per naturam magis arctatus affectus quam intellectus; sed intellectus, eo ipso quod intellectus est, per naturam suam est natus omnia intelligere[^5]: ergo pari ratione affectus per naturam
 
 <!-- page 555 -->
+
+suam est potens hoc vel illud appetere, ergo ab uno oppositorum in alterum transire: ergo omnis affectus creatus, quantum est de natura sua, non solum bonum *simpliciter*, sed etiam *apparens*, non solum bonum *concessum*, sed etiam *prohibitum* potest velle et praeeligere: ergo etc.
+
 3. Item, liberum arbitrium creatum, hoc ipso quod *liberum* est, dominatur actui suo[^6]; hoc ipso quod *creatum* est, factum est debens aliquid suo Creatori, videlicet honorem: ergo si dominatur suo actui, potest non reddere quod debet; sed hoc est peccatum: ergo necessarium est, liberum arbitrium, quantum est de sua natura, fieri flexibile ad peccatum.
 
 4. Item, si liberum arbitrium per naturam suam esset inflexibile ad malum, ergo stare in bono et facere bonum esset ei *naturale*: ergo omne opus egrediens a libero arbitrio esset in genere *operis naturalis*, et nullum esset in genere *moris*: ergo, si hoc verum est[^7], nullum esset meritorium, nullum etiam esset laudabile, per nullum etiam opus, quod faceret, esset liberum arbitrium ad gloriam ordinabile. Sed hoc est contra naturalem liberi arbitrii institutionem: ergo impossibile est, alicui creaturae dari liberum arbitrium per naturam inflexibile.
@@ -62,7 +66,11 @@ Si enim liberum arbitrium creaturae rationalis fieret naturaliter ad malum infle
 
 2. Ad illud quod obiicitur, quod aliqua substantia corporalis per naturam est immutabilis etc.; iam patet responsio per hoc, quod non valet sive non decet, creaturam spiritualem sic esse arctatam ad opus suum, sicut corporalem; sive etiam, quia non tenet summum in genere spiritus, sicut aliqua creatura corporalis tenet summum in genere corporum. — Verumtamen dici posset, quod omne corpus mutabile est aliquo genere mutationis, sicut vult Augustinus[^10], sive quia ipsum mutatur in se, sive quia aliqua mutantur in ipso; et hoc ultimo modo mutatio posset esse in empyreo.
 
-3. Ad illud quod obiicitur de gratia confirmante, dicendum, quod gratia dicitur esse perfectio naturae non solum, quia adiuvat, sed etiam, quia defectum eius excludit. Unde in omni natura creaturae rationalis est aliquis defectus naturalis, qui per gratiam habet excludi, quantumcumque illa natura sit in genere creaturae perfecta[^11]. Et ideo non sequitur, quodsi aliquid convenit alicui per gratiam, quod conveniat per naturam. Et si obiiciatur, quod Deus potuit dare naturae, quod dedit gratiae; dicendum, quod natura non fuit nata suscipere. Sicut enim alia est natura operis moralis, alia operis naturalis, nec proprietas operis moralis potest convenire operi naturali, nisi naturale desineret esse naturale — non enim potest laus et vituperium, quae est proprietas operis moralis, secundum quod huiusmodi, competere operi naturali, in quantum tale — sic et in proposito intelligendum est se habere.
+3. Ad illud quod obiicitur de gratia confirmante, dicendum, quod gratia dicitur esse perfectio naturae non solum, quia adiuvat, sed etiam, quia defectum eius excludit. Unde in omni natura creaturae rationalis est aliquis defectus naturalis, qui per gratiam habet excludi, quantumcumque illa natura sit in genere creaturae perfecta[^11]. Et ideo non sequitur, quodsi aliquid convenit alicui per gratiam, quod conveniat per naturam. Et si obiiciatur, quod Deus potuit dare naturae, quod dedit gratiae; dicendum, quod natura non fuit nata suscipere. Sicut enim alia est natura operis moralis, alia operis naturalis,
+
+<!-- page 556 -->
+
+nec proprietas operis moralis potest convenire operi naturali, nisi naturale desineret esse naturale — non enim potest laus et vituperium, quae est proprietas operis moralis, secundum quod huiusmodi, competere operi naturali, in quantum tale — sic et in proposito intelligendum est se habere.
 
 4. Ad illud quod obiicitur de immortalitate, iam patet responsio per praedicta. Quod enim naturaliter est immortale ex hoc non est laudabile, vel vituperabile; et ita, si liberum arbitrium inflexibile creatum esset, nec laudis nec vituperii capax esset.
 

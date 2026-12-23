@@ -8,8 +8,8 @@ quaestio: 7
 type: quaestio
 title_la: "Utrum ordines Angelorum sint tantum novem, an plures"
 title_en: "Whether the orders of Angels are only nine, or more"
-printed_pages: [252, 253, 254, 255]
-pdf_pages: [274, 275, 276, 277]
+printed_pages: [253, 254, 255]
+pdf_pages: [275, 276, 277]
 source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 253–255"
 has_scholion: true
 has_apparatus: true
@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 253 -->
 
 ### Quaestio VII. *Utrum ordines Angelorum sint tantum novem, an plures.*
@@ -56,9 +57,11 @@ Septimo quaeritur de illis ordinibus Angelorum quantum ad numerum; et quaeritur,
 
 **Respondeo:** Dicendum ad hoc, quod quia rationes praedictae solum *congruitatis* sunt, et auctoritates super hoc non inveniuntur expressae, *Notandum.* quod super hoc sunt opiniones variae.
 
-*Opinio 1.* Quidam namque dicere voluerunt, quod omnes homines assumerentur ad Angelorum ordines, nec essent in illa superna Ierusalem nisi ordines novem: et sic competebat, ut esset expressa configuratio ad supermundanam hierarchiam, quae in Trinitate consistit; et si Angeli stetissent, ad ordines eorum assumti essent[^9], sicut nunc assumuntur. In hoc tamen differt, quod tunc illa assumtio esset hominum *beatificatio* solum, nunc autem est hominum *beatificatio* et ruinae Angelorum per quandam aequivalentiam *reparatio*. Nec obstant rationes ad hoc inductae, quia solum *congruitatis* sunt; nec illud quod obiicitur de beata Virgine, quia sicut privilegium speciale non est reducendum ad legem communem, sic singularis praerogativa, quae est in beata Virgine, non est numeranda cum ordinum distinctione, quae est secundum legem communem. — *Est probabilis.* Et ista opinio satis probabilis esse videtur.
+*Opinio 1.* Quidam namque dicere voluerunt, quod omnes homines assumerentur ad Angelorum ordines, nec essent in illa superna Ierusalem nisi ordines novem: et
 
 <!-- page 254 -->
+
+sic competebat, ut esset expressa configuratio ad supermundanam hierarchiam, quae in Trinitate consistit; et si Angeli stetissent, ad ordines eorum assumti essent[^9], sicut nunc assumuntur. In hoc tamen differt, quod tunc illa assumtio esset hominum *beatificatio* solum, nunc autem est hominum *beatificatio* et ruinae Angelorum per quandam aequivalentiam *reparatio*. Nec obstant rationes ad hoc inductae, quia solum *congruitatis* sunt; nec illud quod obiicitur de beata Virgine, quia sicut privilegium speciale non est reducendum ad legem communem, sic singularis praerogativa, quae est in beata Virgine, non est numeranda cum ordinum distinctione, quae est secundum legem communem. — *Est probabilis.* Et ista opinio satis probabilis esse videtur.
 
 *Opinio 2.* Verumtamen, quia textus evangelicus hoc sonare videtur, dum hominem decimam drachmam vocat, et Anselmus hoc videtur innuere in libro *de Casu diaboli*[^10], videtur aliis magis esse probabile, quod homines per se constituant communiter unum ordinem, quem vocant decimum, respectu novem ordinum Angelorum. Non enim decet, ut dicunt, quod homines assumantur ad ordines Angelorum, nisi illi qui in hac vita eis similes exstiterunt. Illi autem sunt virgines, qui nec nubuntur nec nubunt[^11]; ideo solas virgines ad ordines Angelorum dicunt assumi, et ex eis solis ruinam angelicam restaurari, pro eo quod Angelis multum est cognata virginitas. — *Non probatur.* Sed haec positio non videtur esse conveniens, tum quia per decimam drachmam non solummodo corrupti, sed etiam virgines homines intelliguntur; tum etiam, quia multi carne corrupti multis virginibus praeferuntur, ut beata Maria Magdalena et Petrus apostolus multis aliis virginibus masculis et feminis absque dubio sunt superiores.
 
@@ -81,7 +84,6 @@ Haec quaestio est quasi complementum eius quod supra quaest. 5. dictum est, quo 
 ---
 
 ## English
-<!-- page 253 -->
 
 ### Question VII. *Whether the orders of Angels are only nine, or more.*
 
@@ -110,9 +112,11 @@ Seventhly it is asked concerning those orders of the Angels as to number; and it
 
 **I respond:** It must be said to this that, because the aforesaid arguments are only of *congruity*, and authorities upon this are not found expressed, *To be noted.* upon this matter there are various opinions.
 
-*First opinion.* For some have wished to say that all men would be taken up into the orders of the Angels, and that there would be in that supernal Jerusalem only nine orders: and thus it was fitting that there should be an express configuration to the supramundane hierarchy, which consists in the Trinity; and if the Angels had stood [firm], [men] would have been taken up into their orders[^9], just as they now are taken up. In this, however, there is a difference, that then that taking-up would be only the *beatification* of men, but now it is the *beatification* of men and the *repair*, by a certain equivalence, of the fall of the Angels. Nor do the arguments adduced to this stand in the way, because they are only of *congruity*; nor [does] that which is objected concerning the blessed Virgin, because just as a special privilege is not to be reduced to the common law, so the singular prerogative which is in the blessed Virgin is not to be numbered with the distinction of the orders, which is according to the common law. — *It is probable.* And this opinion seems probable enough.
+*First opinion.* For some have wished to say that all men would be taken up into the orders of the Angels, and that there would be in that supernal Jerusalem only nine orders:
 
 <!-- page 254 -->
+
+and thus it was fitting that there should be an express configuration to the supramundane hierarchy, which consists in the Trinity; and if the Angels had stood [firm], [men] would have been taken up into their orders[^9], just as they now are taken up. In this, however, there is a difference, that then that taking-up would be only the *beatification* of men, but now it is the *beatification* of men and the *repair*, by a certain equivalence, of the fall of the Angels. Nor do the arguments adduced to this stand in the way, because they are only of *congruity*; nor [does] that which is objected concerning the blessed Virgin, because just as a special privilege is not to be reduced to the common law, so the singular prerogative which is in the blessed Virgin is not to be numbered with the distinction of the orders, which is according to the common law. — *It is probable.* And this opinion seems probable enough.
 
 *Second opinion.* Nevertheless, because the gospel text seems to sound thus, when it calls man the tenth drachma, and Anselm seems to hint at this in the book *On the Fall of the Devil*[^10], it seems to others more probable that men by themselves constitute in common one order, which they call the tenth, in respect of the nine orders of the Angels. For it is not fitting, as they say, that men be taken up into the orders of the Angels, except those who in this life have been like to them. But those are the virgins, who neither are given in marriage nor marry[^11]; therefore they say that virgins alone are taken up into the orders of the Angels, and that from these alone is the angelic fall repaired, on account of the fact that virginity is much akin to the Angels. — *It is not proven.* But this position does not seem to be fitting, both because by the tenth drachma not only the corrupt but also virgin men are understood; and also because many corrupt in flesh are preferred to many virgins, as the blessed Mary Magdalene and Peter the apostle are without doubt superior to many other virgins, both male and female.
 

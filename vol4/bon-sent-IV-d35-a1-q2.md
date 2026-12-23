@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 782 -->
 
 ### Quaestio II. *Utrum dimittere uxorem fornicariam sit in praecepto.*
@@ -37,9 +38,11 @@ Secundo quaeritur, utrum dimittere uxorem fornicariam sit in praecepto. Et quod 
 
 3. Item, ipse vir non tenetur continere, nisi velit: ergo cum, dimissa uxore, teneatur continere, non tenetur uxorem dimittere.
 
-4. Item, unusquisque potest iniuriam sibi illatam dimittere et peccanti parcere nec tenetur a peccante poenam exigere: ergo quotiescumque mulier peccaverit in virum adulterando, vir potest remittere: ergo non tenetur eam dimittere.
+4. Item, unusquisque potest iniuriam sibi illatam dimittere et peccanti parcere nec tenetur a peccante
 
 <!-- page 783 -->
+
+poenam exigere: ergo quotiescumque mulier peccaverit in virum adulterando, vir potest remittere: ergo non tenetur eam dimittere.
 
 **Contra:** 1. Chrysostomus[^p783-1]: « Sicut crudelis et iniquus est qui castam dimittit, similiter stultus et iniustus est qui retinet meretricem »: ergo etc.
 

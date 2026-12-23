@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 618 -->
 
 ### Quaestio V. *Utrum liberum arbitrium a Deo cogi possit.*
@@ -46,11 +47,13 @@ Quinto quaeritur de libero arbitrio in comparatione ad movens primum, scilicet a
 
 3. Item, voluntas hoc ipso libere vult, quia, cum vult, vult se velle et se ipsam movet[^6]; sed impossibile est, voluntatem aliquid velle plene, quin illud velle sit a voluntate se ipsam movente, et quin voluntas velit se velle: ergo impossibile est, liberum arbitrium cogi non solum ab aliquo creato, verum etiam nec a Deo.
 
-4. Item, nihil aliud est dicere, aliquem facere aliquid ex coactione, quam quod faciat illud invitus[^7]: ergo liberum arbitrium vel voluntatem cogi ad actum proprium non est aliud, quam quod voluntas aliquid velit invita; sed si est invita respectu alicuius, illud non vult: ergo voluntatem cogere nihil aliud est facere nisi facere, voluntatem simul et semel velle et nolle. Si ergo duo contradictoria simul esse non tantum est impossibile creaturae, verum etiam creatrici essentiae, patet etc.
-
-5. Item, tunc aliqua virtus cogitur, quando ad oppositum suae inclinationis movetur; sed liberum arbitrium, eo ipso quod liberum, ita natum est inclinari ad unum oppositum, sicut et ad reliquum: ergo libertas eius salvatur in inclinatione ad utrumque oppositum, sive ad hoc inclinetur, sive ad illud. Si ergo coactio excludit libertatem, et libertas non excluditur, ad quodcumque inclinetur, ergo ex nulla inclinatione cogi potest libertas arbitrii; sed non est alius modus ipsum cogendi, nisi inclinando ipsum ad aliquod volitum: ergo impossibile est, ipsum cogi nec per movens creatum nec per agens primum[^8].
+4. Item, nihil aliud est dicere, aliquem facere aliquid ex coactione, quam quod faciat illud invitus[^7]: ergo liberum arbitrium vel voluntatem cogi ad actum proprium non est aliud, quam quod voluntas aliquid velit invita; sed si est invita respectu
 
 <!-- page 619 -->
+
+alicuius, illud non vult: ergo voluntatem cogere nihil aliud est facere nisi facere, voluntatem simul et semel velle et nolle. Si ergo duo contradictoria simul esse non tantum est impossibile creaturae, verum etiam creatrici essentiae, patet etc.
+
+5. Item, tunc aliqua virtus cogitur, quando ad oppositum suae inclinationis movetur; sed liberum arbitrium, eo ipso quod liberum, ita natum est inclinari ad unum oppositum, sicut et ad reliquum: ergo libertas eius salvatur in inclinatione ad utrumque oppositum, sive ad hoc inclinetur, sive ad illud. Si ergo coactio excludit libertatem, et libertas non excluditur, ad quodcumque inclinetur, ergo ex nulla inclinatione cogi potest libertas arbitrii; sed non est alius modus ipsum cogendi, nisi inclinando ipsum ad aliquod volitum: ergo impossibile est, ipsum cogi nec per movens creatum nec per agens primum[^8].
 
 > **Conclusio.** Liberum arbitrium, salva libertate, induci potest ab agente creato, immutari non nisi a Deo, cogi vero a nullo.
 
@@ -90,11 +93,13 @@ Fifthly, inquiry is made concerning free choice in relation to the first mover, 
 
 3. Likewise, the will by this very fact wills freely, because, when it wills, it wills to will and moves itself[^6]; but it is impossible for the will to will something fully unless that willing is from the will moving itself, and unless the will wills to will: therefore it is impossible for free choice to be compelled, not only by something created, but even by God.
 
-4. Likewise, to say that someone does something out of coercion is nothing other than that he does it unwillingly[^7]: therefore for free choice or the will to be compelled to its proper act is nothing other than that the will should will something unwillingly; but if it is unwilling with respect to something, it does not will it: therefore to compel the will is to do nothing other than to make the will will and not-will at one and the same time. If, therefore, two contradictories to exist at once is not only impossible to a creature, but even to the creating essence, it is evident, etc.
-
-5. Likewise, then is a power compelled, when it is moved to the opposite of its inclination; but free choice, by the very fact that it is free, is of a nature to be inclined to one opposite just as to the other: therefore its liberty is preserved in its inclination to either opposite, whether it be inclined to this or to that. If, therefore, coercion excludes liberty, and liberty is not excluded, to whatever it be inclined, then by no inclination can the liberty of choice be compelled; but there is no other mode of compelling it except by inclining it to some object willed: therefore it is impossible for it to be compelled, neither by a created mover nor by the first agent[^8].
+4. Likewise, to say that someone does something out of coercion is nothing other than that he does it unwillingly[^7]: therefore for free choice or the will to be compelled to its proper act is nothing other than that the will should will something unwillingly; but if it is unwilling with respect to something,
 
 <!-- page 619 -->
+
+it does not will it: therefore to compel the will is to do nothing other than to make the will will and not-will at one and the same time. If, therefore, two contradictories to exist at once is not only impossible to a creature, but even to the creating essence, it is evident, etc.
+
+5. Likewise, then is a power compelled, when it is moved to the opposite of its inclination; but free choice, by the very fact that it is free, is of a nature to be inclined to one opposite just as to the other: therefore its liberty is preserved in its inclination to either opposite, whether it be inclined to this or to that. If, therefore, coercion excludes liberty, and liberty is not excluded, to whatever it be inclined, then by no inclination can the liberty of choice be compelled; but there is no other mode of compelling it except by inclining it to some object willed: therefore it is impossible for it to be compelled, neither by a created mover nor by the first agent[^8].
 
 > **Conclusion.** Free choice, with its liberty preserved, can be induced by a created agent, can be changed only by God, but can be compelled by none.
 

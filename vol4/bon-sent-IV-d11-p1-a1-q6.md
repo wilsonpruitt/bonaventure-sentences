@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 250 -->
 
 ### Quaestio VI. *Quibus verbis illa conversio debeat exprimi.*
@@ -63,11 +64,7 @@ Item, quod cum *praepositione:*
 
 3. Item, omnis potentia aut est activa, aut passiva[^10]; in pane non est activa nec etiam passiva, quia tunc esset ad actum: ergo cum hoc verbo *potest* est falsa locutio.
 
-4. Item, haec praepositio *de* et *ex* dicit causalitatem, aut ordinem, ut de mane fit meridies[^11]. Hoc non potest stare, secundum quod dicit causalitatem, nec secundum quod dicit ordinem, quia tunc est sensus: post panem est corpus; pari ratione posset dici de verbo: corpus post verbum.
-
-<!-- page 252 -->
-
-si dicatur: panis potest esse corpus. Sed si dicatur ordinatio secundum causas superiores; tunc est in locutione veritas, ut si dicatur: panis potest converti a Deo. — Et sic dicit Ambrosius, et ratio concludit, quia actus ille est a potentia superiori.
+4. Item, haec praepositio *de* et *ex* dicit causalitatem, aut ordinem, ut de mane fit meridies[^11]. Hoc non potest stare, secundum quod dicit causalitatem, nec secundum quod dicit ordinem, quia tunc est sensus: post panem est corpus; pari ratione posset dici de verbo: corpus post verbum. si dicatur: panis potest esse corpus. Sed si dicatur ordinatio secundum causas superiores; tunc est in locutione veritas, ut si dicatur: panis potest converti a Deo. — Et sic dicit Ambrosius, et ratio concludit, quia actus ille est a potentia superiori.
 
 > **Conclusio.** Illa tantum propositio est vera et propria, in qua verbum significat non identitatem neque innovationem neque ordinationem naturalem, sed solum conversionem cum praepositione importante transitum, non causam.
 
@@ -77,7 +74,11 @@ Prima est, quod omnia verba significantia identitatem panis ad corpus Christi fa
 
 Secunda regula est, quod omnia verba significantia innovationem circa corpus Christi sunt falso dicta; quae autem significant conversionem et transitum vere dicuntur. Et quia generari dicit innovationem, fieri potest dicere transitum, ut cum dicitur: hoc fit illud; ideo cum verbo fiendi potest concedi, non cum verbo generandi. Et concedendae sunt rationes ad hoc. — Ratio ad oppositum non valet, quia obiicit de fieri, prout dicit alicuius generationem; sed non sic accipitur hic. Unde haec est magis propria: panis fit corpus, quam[^14]: de pane fit corpus; et haec simpliciter est impropria: corpus Christi fit, sed conceditur: fit hic.
 
-Tertia regula est: quia non est ordinatio panis ad corpus Christi secundum causas inferiores[^15], ideo verba hoc significantia, sicut hoc verbum *potest*, absolute dictum, faciunt locutionem falsam, ut si dicatur: panis potest esse corpus. Sed si dicatur ordinatio secundum causas superiores; tunc est in locutione veritas, ut si dicatur: panis potest converti a Deo. — Et sic dicit Ambrosius, et ratio concludit, quia actus ille est a potentia superiori.
+Tertia regula est: quia non est ordinatio panis ad corpus Christi secundum causas inferiores[^15], ideo verba hoc significantia, sicut hoc verbum *potest*, absolute dictum, faciunt locutionem falsam, ut si dicatur: panis potest esse corpus.
+
+<!-- page 252 -->
+
+Sed si dicatur ordinatio secundum causas superiores; tunc est in locutione veritas, ut si dicatur: panis potest converti a Deo. — Et sic dicit Ambrosius, et ratio concludit, quia actus ille est a potentia superiori.
 
 Quarta regula est: quia nulla est causalitas, sed solum transitus panis in corpus Christi; quod omnes praepositiones causalitatem importantes reddunt locutionem impropriam. Unde impropriae sunt cum hac praepositione *de* vel *ex*, secundum quod dicunt causalitatem; sed cum est aliqua acceptio ordinis, sustineri potest, nec tamen secundum illam omnino propria. — Et dicendum, quod illa est conclusio vera et propria, in qua verbum significans non identitatem nec innovationem nec ordinationem naturalem, sed solum conversionem cum praepositione importante transitum, non causam. Unde haec est propria: panis convertitur in corpus Christi.
 

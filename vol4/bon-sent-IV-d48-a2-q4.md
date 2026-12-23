@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 994 -->
 
 ### Articulus II. *De innovatione corporum superiorum.*
@@ -64,9 +65,11 @@ Ex hoc patet, quod plantae et animalia non sunt ad *ornatum terrae*, sed ad *hom
 
 **Ad argumenta pro parte opposita:**
 
-*Ad 1. 2. 3. 4.* Et ex hoc patet primum, quia caeli ornatus naturaliter est dispositus ad incorruptionem. — Similiter homini non convenit eorum obsequium post resurrectionem, sicut obsequium solis et lunae; et ideo non remunerantur. — Similiter sunt ad laudandum Deum secundum statum *infirmitatis*, quando ipse *in se* non est manifestus; sed cum in se cognoscetur sufficienter, in se laudabitur, nec oportet, ad hoc esse multitudinem creaturarum. — Similiter sunt de perfectione universi, quatenus est habitaculum hominis *viventis animaliter*, sed post *spiritualis effecti*[^p995-1] non; et ideo concreata sunt homini, quia homo alimoniis indigebat; et *praeterea*, Deus eum peccaturum esse praesciebat.
+*Ad 1. 2. 3. 4.* Et ex hoc patet primum, quia caeli ornatus naturaliter est dispositus ad incorruptionem. — Similiter homini non convenit eorum obsequium post resurrectionem, sicut obsequium solis et lunae; et ideo non remunerantur. — Similiter sunt ad laudandum Deum secundum statum *infirmitatis*, quando ipse *in se*
 
 <!-- page 995 -->
+
+non est manifestus; sed cum in se cognoscetur sufficienter, in se laudabitur, nec oportet, ad hoc esse multitudinem creaturarum. — Similiter sunt de perfectione universi, quatenus est habitaculum hominis *viventis animaliter*, sed post *spiritualis effecti*[^p995-1] non; et ideo concreata sunt homini, quia homo alimoniis indigebat; et *praeterea*, Deus eum peccaturum esse praesciebat.
 
 *Ad 5.* Ad illud vero quod obiicitur: quod nobilius est magis est de perfectione universi; dicendum, quod habere *esse nobilius*, hoc est dupliciter: vel quia *permanentius*, et quod sic est magis est de integritate universi; vel nobilius, quia *completius*, et hoc non magis est de integritate universi, nisi cum perfectione completionis habeat incorruptionem durationis; hoc enim ipso, quod *corruptibile*, non est de perfectione[^p995-2].
 

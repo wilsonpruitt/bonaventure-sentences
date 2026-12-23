@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum res productae sint in esse a pluribus principiis"
 title_en: "Whether things were produced in being from several principles"
-printed_pages: [25, 26, 27, 28]
-pdf_pages: [47, 48, 49, 50]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 25–28"
+printed_pages: [25, 26, 27]
+pdf_pages: [47, 48, 49]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 25–27"
 has_scholion: true
 has_apparatus: true
 line_start: 2411
@@ -70,8 +70,6 @@ In contrarium autem sunt rationes et auctoritates.
 
 > Error Manichaeorum, quod duo sint rerum principia prima, et a fide et a ratione reprobatur.
 
-<!-- page 27 -->
-
 **Respondeo:** Dicendum, quod quaestio de pluralitate principiorum tripliciter potest intelligi, et secundum hoc in diversis locis tractanda est. Potest enim quaeri, utrum plura sint principia, quorum utrumque bonum; et illud habet determinari in primo libro, ubi quaeritur de unitate divinae essentiae[^16]. Potest nihilominus quaeri, utrum plura sint principia, ita quod unum sit summe bonum, alterum vero summe malum, ita quod ab uno sit omne bonum, ab alio omne malum; et illud habet determinari in tractatu de malo[^17]; non enim potest haec quaestio sciri, nisi sciatur primo, quid sit malum. Potest etiam quaeri, utrum plura sint principia, quorum unum sit principium incorruptibilium et spiritualium, aliud sit principium corruptibilium et visibilium: et hoc habet determinari nunc, ubi quaeritur de exitu rerum in esse.
 
 Ad hanc autem quaestionem dicendum, quod error iste de positione duorum principiorum non solum est contra fidem, immo adeo contra rationem, ut vix credam, hominem, qui aliquid de philosophia scivit, hunc errorem aut posuisse, aut defendisse. — Tamen[^18] iste error est pessimus, quia praetendit aliquam speciem pietatis. Videtur enim Deo bono attribuere bona et pulchra et nobilia, et alii principio alia. Ideo[^19] magis subintravit et Ecclesiam Dei magis foedavit, et quia etiam a simplicibus magis potest capi et falsa imaginatione cogitari. — Et ad istum errorem pessimum de multitudine[^20] principiorum innumerabiles errores consequuntur et vanissimi, sicut illis est notum, qui sectam Manichaeorum novere, sicut de iuramento, matrimonio, homicidio et aliis pluribus, quae omnia suas habent improbationes per Scripturam.
@@ -80,7 +78,11 @@ Caput autem et principium erroris damnat omnis philosophia, quod duo sint rerum 
 
 **Ad argumenta.**
 
-*Ad 1, 2, 3.* Ad auctoritates, quas adducunt, dicendum, quod mundus dupliciter accipitur in Scriptura, videlicet pro mundana conversatione, quae vana est et immunda, et pro mundana creatura. Primo modo damnatur in Scripturis, et non dicitur esse a Deo tanquam malum, quia peccatum non est a Deo, sicut alibi patebit[^22]; secundo modo commendatur tanquam bonum et pulchrum, sicut dicitur Genesis primo[^23]: *Vidit Deus omnia quae fecerat, et erant valde bona*, et hoc modo est a Deo. Secundum hanc distinctionem solvuntur obiecta. Nam quod dicitur, regnum Christi non esse de hoc mundo, intelligitur de mundana conversatione, quia ipse non regnat in malis, sed in bonis, *quorum conversatio est in caelis*[^24]. Similiter, quod dicitur diabolus *princeps mundi* et *Deus*, intelligitur de mundane et saeculariter conversantibus. — Patet ergo, quod deceptus est stultus et impius Manichaeus, quia nescivit distinguere. Et iterum, peccavit in illatione[^25]; non enim sequitur: est princeps, ergo conditor; si enim sequeretur, cum rex Franciae sit princeps Franciae; ergo fecit eam. Qui sic argueret, stultus iudicaretur; certe multo stultius arguit Manichaeus. Rursus, non sequitur: est Deus, ergo conditor. Nam si sic, cum dicatur ad Philippenses tertio[^26]: *Quorum Deus venter est*, ergo venter creavit illos. Stulta igitur est haec ratio, quare et Manichaei.
+*Ad 1, 2, 3.* Ad auctoritates, quas adducunt, dicendum, quod mundus dupliciter accipitur in Scriptura, videlicet pro mundana conversatione, quae vana est et immunda, et pro mundana creatura. Primo modo damnatur in Scripturis, et non dicitur esse a Deo tanquam malum,
+
+<!-- page 27 -->
+
+quia peccatum non est a Deo, sicut alibi patebit[^22]; secundo modo commendatur tanquam bonum et pulchrum, sicut dicitur Genesis primo[^23]: *Vidit Deus omnia quae fecerat, et erant valde bona*, et hoc modo est a Deo. Secundum hanc distinctionem solvuntur obiecta. Nam quod dicitur, regnum Christi non esse de hoc mundo, intelligitur de mundana conversatione, quia ipse non regnat in malis, sed in bonis, *quorum conversatio est in caelis*[^24]. Similiter, quod dicitur diabolus *princeps mundi* et *Deus*, intelligitur de mundane et saeculariter conversantibus. — Patet ergo, quod deceptus est stultus et impius Manichaeus, quia nescivit distinguere. Et iterum, peccavit in illatione[^25]; non enim sequitur: est princeps, ergo conditor; si enim sequeretur, cum rex Franciae sit princeps Franciae; ergo fecit eam. Qui sic argueret, stultus iudicaretur; certe multo stultius arguit Manichaeus. Rursus, non sequitur: est Deus, ergo conditor. Nam si sic, cum dicatur ad Philippenses tertio[^26]: *Quorum Deus venter est*, ergo venter creavit illos. Stulta igitur est haec ratio, quare et Manichaei.
 
 *Ad 4.* Quod obiicitur, quod contrariorum contrariae sunt causae; illud intelligitur de causis proximis intrinsecis — nam de causa extrinseca[^27] non habet veritatem — et ideo, quia nescivit distinguere, deceptus est pessimus Manichaeus. Et quod ita sit, patet. Si enim contrariorum contrariae sunt causae primae producentes, tot essent principia, quot sunt genera contrarietatum: ergo alius Deus fecisset calidum, et alius frigidum, et sic de aliis contrarietatibus. Si quis ita argueret, ab omnibus deridendus esset; quanto magis stultissimus Manichaeus.
 
@@ -93,8 +95,6 @@ Quod tamen dicitur, quod caro contrariatur spiritui; dicendum, quod nomen carnis
 ### Scholion
 
 **I.** Quaestio haec militat contra immanem errorem Manichaeorum et contra omnes, qui plura principia absolute prima statuerunt. De Manichaeorum erroribus agitur hic dub. 2; de vana eorundem opinione circa originem animarum infra d. 18, a. 2, q. 2; item de origine mali d. 34, a. 1, q. 1; de carnis repugnantia adversus spiritum d. 31, a. 1, q. 1, et III. *Sent.* d. 2, a. 2, q. 1, ad 1.
-
-<!-- page 28 -->
 
 **II.** Alex. Hal., S. p. II, q. 1, m. 2, a. 1, 2, 3. — Scot., *de Rerum princip.* q. 1, a. 1-4. — S. Thom., hic q. 1, a. 1; S. I, q. 41, a. 1, 2; *de Potent.* q. 3, a. 3; S. c. Gent. II, c. 15, 16, III, c. 15. — B. Albert., hic a. 2; S. p. I, tr. 6, q. 29, m. 2. — Petr. a Tar., hic q. 2, a. 1. — Richard. a Med., hic a. 4, q. 1. — Aegid. R., hic q. 2, a. 3. — Dionys. Carth., hic q. 3.
 

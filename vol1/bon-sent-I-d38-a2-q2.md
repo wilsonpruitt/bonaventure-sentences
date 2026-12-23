@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum necessario Deus praesciat quae praescit"
 title_en: "Whether God necessarily foreknows what he foreknows"
-printed_pages: [676, 677, 678, 679]
-pdf_pages: [266, 267, 268, 269]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 676–679"
+printed_pages: [677, 678, 679]
+pdf_pages: [267, 268, 269]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 677–679"
 has_scholion: true
 has_apparatus: true
 line_start: 25984
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 676 -->
+<!-- page 677 -->
 
 ### Quaestio II.
 #### *Utrum necessario Deus praesciat quae praescit.*

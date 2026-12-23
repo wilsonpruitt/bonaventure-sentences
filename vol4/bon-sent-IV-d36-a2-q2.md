@@ -25,15 +25,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 796 -->
 
 ### Quaestio II. *Utrum defectus aetatis impediat contractionem sponsalium.*
 
 Secundo quaeritur, utrum defectus aetatis impediat contractionem sponsalium. Et quod sic, videtur:
 
-1. Quia sponsalia de necessitate obligant ad matrimonium; sed matrimonium non contrahitur nisi propria voluntate: ergo sponsalia non contrahuntur, nisi placeant sponso et sponsae. Sed non habent usum rationis nisi in determinata aetate: ergo etc.
+1. Quia sponsalia de necessitate obligant ad matrimonium; sed matrimonium non contrahitur nisi propria voluntate: ergo sponsalia non contrahuntur,
 
 <!-- page 797 -->
+
+nisi placeant sponso et sponsae. Sed non habent usum rationis nisi in determinata aetate: ergo etc.
 
 2. Item, iura canonica dicunt, sicut patet Extra, de Desponsatione impuberum[^p797-1], per totum, quod qui contrahunt sponsalia ante septennium nihil faciunt: ergo etc.
 
@@ -60,15 +63,18 @@ Patet etiam ratio temporis, quia, quamvis non sit plena discretio ad discernendu
 ---
 
 ## English
+
 <!-- page 796 -->
 
 ### Question II. *Whether defect of age impedes the contracting of betrothal.*
 
 Secondly it is asked, whether defect of age impedes the contracting of betrothal. And that it does, it seems:
 
-1. Because betrothal of necessity binds to matrimony; but matrimony is not contracted except by one's own will: therefore betrothal is not contracted unless it be pleasing to the betrothed man and the betrothed woman. But they do not have the use of reason except at a determinate age: therefore etc.
+1. Because betrothal of necessity binds to matrimony; but matrimony is not contracted except by one's own will: therefore betrothal is not contracted unless it be pleasing to the betrothed man and the betrothed woman.
 
 <!-- page 797 -->
+
+But they do not have the use of reason except at a determinate age: therefore etc.
 
 2. Likewise, the canon laws say, as is clear in the Decretals [Extra], *On the Betrothal of Minors*[^p797-1], throughout, that those who contract betrothal before the seventh year do nothing: therefore etc.
 

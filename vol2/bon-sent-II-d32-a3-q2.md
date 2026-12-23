@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 771 -->
 
 ### Quaestio II.
@@ -36,9 +37,11 @@ Secundo quaeritur, utrum deceat divinam iustitiam animam tali carni infundere. E
 
 3. Item, minus malum est affligi quantacumque poena temporali, quam maculari culpa mortali: sed nullo modo deceret divinam iustitiam, animam in suae creationis primordio, antequam uniretur corpori, in poenam demergere infernalem; immo diceretur ipsi animae facere iniuriam, quam innocentem humiliaret[^2] in poena: ergo multo fortius indecens est divinae iustitiae, et iniuria videtur fieri ipsi animae, si coniungitur carni maculatae, ex qua contrahit maculam originalis.
 
-4. Item, etsi caro posterorum aliquo modo fuerit in Adam, animae tamen nunquam sunt ex anima Adae propagatae, sed immediate a Deo productae sunt[^3]: ergo videtur, quod Adam nihil eis meruit nec demeruit: igitur sicut non decuisset divinam iustitiam animam Adae infundere corpori maculato in primaria rerum conditione, sic nec nunc videtur, quod debeat eam tali carni sociare.
+4. Item, etsi caro posterorum aliquo modo fuerit in
 
 <!-- page 772 -->
+
+Adam, animae tamen nunquam sunt ex anima Adae propagatae, sed immediate a Deo productae sunt[^3]: ergo videtur, quod Adam nihil eis meruit nec demeruit: igitur sicut non decuisset divinam iustitiam animam Adae infundere corpori maculato in primaria rerum conditione, sic nec nunc videtur, quod debeat eam tali carni sociare.
 
 5. Item, non est vera iustitia, nisi ubi coniuncta est misericordia — nam *universae viae Domini misericordia et veritas*[^4] — sed cum Deus infundit animam carni maculatae, quam scit de corpore exire, antequam baptizetur vel possit converti ad Deum, tunc nullam facit misericordiam: ergo videtur, quod in tali operatione non commendetur divina iustitia, quae derelinquit misericordiam.
 
@@ -101,9 +104,11 @@ Second it is asked, whether it befits divine justice to infuse the soul into suc
 
 3. Likewise, it is a lesser evil to be afflicted with any temporal punishment whatever, than to be stained with mortal guilt: but in no way would it befit divine justice to plunge the soul, in the first beginning of its creation, before it were united to the body, into infernal punishment; nay, it would be said to do an injury to the soul itself, which it would humble[^2] innocent in punishment: therefore much more is it unbecoming to divine justice, and an injury seems to be done to the soul itself, if it is joined to infected flesh, from which it contracts the stain of the original [sin].
 
-4. Likewise, although the flesh of the posterity was in some way in Adam, yet the souls are never propagated from the soul of Adam, but are produced immediately by God[^3]: therefore it seems that Adam neither merited nor demerited anything for them: therefore just as it would not have befitted divine justice to infuse the soul of Adam into an infected body in the first condition of things, so neither now does it seem that it ought to associate it with such flesh.
+4. Likewise, although the flesh of the posterity was in some way in Adam,
 
 <!-- page 772 -->
+
+yet the souls are never propagated from the soul of Adam, but are produced immediately by God[^3]: therefore it seems that Adam neither merited nor demerited anything for them: therefore just as it would not have befitted divine justice to infuse the soul of Adam into an infected body in the first condition of things, so neither now does it seem that it ought to associate it with such flesh.
 
 5. Likewise, there is no true justice except where mercy is joined to it — for *all the ways of the Lord are mercy and truth*[^4] — but when God infuses the soul into infected flesh, which He knows will go forth from the body before it is baptized or can be converted to God, then He does no mercy: therefore it seems that in such an operation divine justice, which abandons mercy, is not commended.
 

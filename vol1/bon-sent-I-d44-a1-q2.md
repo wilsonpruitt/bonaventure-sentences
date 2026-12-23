@@ -25,19 +25,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 783 -->
 
 ### Quaestio II. *Utrum mundus potuerit fieri melior quantum ad proprietates partium integrantium.*
 
 Secundo quaeritur, utrum mundus potuit fieri melior quantum ad partium integrantium proprietates. Et quod sic, videtur.
 
-1. Isaiae trigesimo[^1]: *Erit lux lunae sicut lux solis, et lux solis sicut lux septem dierum*; hoc et Magister adducit hanc auctoritatem[^2]: « Potuit,
-
-<!-- page 784 -->
-
-inquit, Deus talem facere hominem qui nec peccare vellet nec posset; et si talem fecisset, quis dubitat, eum meliorem fuisse »: ergo etc.
+1. Isaiae trigesimo[^1]: *Erit lux lunae sicut lux solis, et lux solis sicut lux septem dierum*; hoc et Magister adducit hanc auctoritatem[^2]: « Potuit, inquit, Deus talem facere hominem qui nec peccare vellet nec posset; et si talem fecisset, quis dubitat, eum meliorem fuisse »: ergo etc.
 
 2. Item, Augustinus *super Genesim ad litteram*, et Magister adducit hanc auctoritatem: erit; ergo potest esse, ergo Deus potuit condere, et ita de aliis corporibus: et si hoc, essent utique res meliores: ergo etc.
+
+<!-- page 784 -->
 
 3. Item, melior est proprietas incorruptibilitatis et quietis quam corruptionis et motus[^3]; sed omnia quae fecit Deus, aut fecit corruptibilia, aut aliquo modo mobilia: ergo omnia potuit facere meliora.
 
@@ -86,19 +85,18 @@ non facit, quod hoc iudicatur invidia, et frequenter dimittit propter invidiam, 
 ---
 
 ## English
+
 <!-- page 783 -->
 
 ### Question II. *Whether the world could have been made better as to the properties of its integral parts.*
 
 Secondly, it is asked whether the world could have been made better as to the properties of its integral parts. And that it could, is shown as follows.
 
-1. Isaiah 30[^1]: *The light of the moon shall be as the light of the sun, and the light of the sun shall be as the light of seven days*; this also the Master adduces along with this authority[^2]: « God could,
-
-<!-- page 784 -->
-
-he says, have made such a man who would neither will nor be able to sin; and if he had made such a one, who doubts that he would have been better »: therefore, etc.
+1. Isaiah 30[^1]: *The light of the moon shall be as the light of the sun, and the light of the sun shall be as the light of seven days*; this also the Master adduces along with this authority[^2]: « God could, he says, have made such a man who would neither will nor be able to sin; and if he had made such a one, who doubts that he would have been better »: therefore, etc.
 
 2. Likewise, Augustine *On Genesis according to the Letter*, and the Master adduces this authority: it will be; therefore it can be; therefore God could establish [it], and so of other bodies: and if this is so, things would surely be better: therefore, etc.
+
+<!-- page 784 -->
 
 3. Likewise, the property of incorruptibility and rest is better than that of corruption and motion[^3]; but everything that God made, he made either corruptible or in some way mobile: therefore he could have made all things better.
 

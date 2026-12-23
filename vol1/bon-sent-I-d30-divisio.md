@@ -6,9 +6,9 @@ distinctio: 30
 type: divisio
 title_la: "Commentarius in Distinctionem XXX — De nominibus relativis, quae temporaliter et communiter de Deo dicuntur. Divisio textus."
 title_en: "Commentary on Distinction XXX — On relative names which are said of God temporally and commonly. Division of the text."
-printed_pages: [517, 518]
-pdf_pages: [107, 108]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 517–518"
+printed_pages: [520, 521]
+pdf_pages: [110, 111]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 520–521"
 has_scholion: false
 has_apparatus: true
 line_start: 10330
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 517 -->
+
+<!-- page 520 -->
 
 ## Commentarius in Distinctionem XXX.
 
@@ -40,7 +41,7 @@ Supra egit Magister de relativis, quae conveniunt Deo proprie et aeternaliter[^1
 
 Prima pars habet quatuor partes. In prima ostendit, aliqua nomina dici de Deo ex tempore, exemplificans de pluribus. In secunda, quia exemplum videbatur inconveniens de hoc nomine *dominus*, opponit et solvit, ibi: *Sed hic aliquis dicet, quod non ex tempore.* In tertia vero, quia dictum videbatur falsum, quod aliquid ex tempore diceretur de Deo, ideo movet et solvit dubium, ibi: *Quomodo ergo obtinebimus, nihil secundum accidens etc.* In quarta vero ex praedeterminatione solvit quoddam[^2][^4] dubium in praecedentibus quaesitum, ibi: *Hic potest solvi quaestio superius proposita.*
 
-<!-- page 518 -->
+<!-- page 521 -->
 
 ### Tractatio quaestionum.
 
@@ -55,7 +56,8 @@ Tertio, utrum dicantur secundum substantiam, an secundum relationem.
 ---
 
 ## English
-<!-- page 517 -->
+
+<!-- page 520 -->
 
 ## Commentary on Distinction XXX.
 
@@ -69,7 +71,7 @@ Above, the Master treated of the relatives which belong to God properly and eter
 
 The first part has four parts. In the first he shows that certain names are said of God in time, giving examples from many [cases]. In the second, because the example concerning this name *lord* seemed unsuitable, he raises an objection and resolves it, there: *"But here someone will say, that not from time."* In the third, however, because what was said seemed false — that something is said of God from time — he raises and resolves a doubt, there: *"How then shall we maintain that nothing is according to accident etc."* In the fourth, moreover, from what has been previously determined, he resolves a certain[^2][^4] doubt raised in the preceding [pages], there: *"Here the question proposed above can be resolved."*
 
-<!-- page 518 -->
+<!-- page 521 -->
 
 ### Treatment of the questions.
 

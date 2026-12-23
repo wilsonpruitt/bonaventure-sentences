@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum imperfecta sint in Deo"
 title_en: "Whether imperfect things are in God"
-printed_pages: [628, 629]
-pdf_pages: [218, 219]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 628–629"
+printed_pages: [628, 629, 630]
+pdf_pages: [218, 219, 220]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 628–630"
 has_scholion: true
 has_apparatus: true
 line_start: 21106
@@ -80,6 +80,8 @@ Nec tamen malorum est idea bona. Unde notandum, quod idea, sicut supra dictum fu
 
 ### Scholion
 
+<!-- page 630 -->
+
 Quod imperfecta, quatenus formaliter dicunt privationem, non habeant ideam propriam, constat apud omnes. Sed utrum imperfecta ratione rei positivae, quae substat privationi, non tantum cognoscantur per aliquam ideam, sed per ideam propriam, haec quaestio hic discutitur, et principaliter agitur de materia prima. Prima opinio cum Platone (qui etiam materiam a Deo non creatam esse falso putavit) hoc omnino negat. S. Thom. (*de Veritate* q. 3. a. 5.) dicit contra Platonem: «Nos autem ponimus, materiam causatam esse a Deo; unde necesse est ponere, quod aliquo modo sit eius idea in Deo, cum quidquid ab ipso causatur, similitudinem ipsius utcumque retineat». Deinde idem distinguit ideam proprie sumtam, quae «respicit rem, secundum quod est producibilis in esse», et sic nec materiae tantum, nec formae tantum, sed composito toti assignat ideam propriam; et ideam large acceptam pro similitudine vel ratione, «et sic nihil prohibet, materiae primae etiam secundum se ideam esse». Eodem modo idem resolvit I. *Sent.* d. 36. q. 2. a. 3. ad 2; quae doctrina satis convenit cum doctrina Seraphici. In *Summa* autem (1. q. 15. a. 3. ad 3.) Angelicus simpliciter dicit: «Habet quidem materia ideam in Deo, non tamen aliam ab idea compositi: nam materia secundum se neque esse habet, neque cognoscibilis est». Non conveniunt interpretes S. Thomae, utrum ipse se hic retractaverit (ut putat Caietanus), an solummodo loquatur de idea in stricto sensu. S. Bonaventuram in modo loquendi sequuntur Scotus et Richardus a Med.
 
 Praeter auctores laudatos: B. Albert., hic a. 7, et d. 35. a. 10. — Ægid. R., hic 2. *princ.* q. 3. — Dionys. Carth., hic q. 3. in fine.
@@ -97,11 +99,11 @@ Secondly it is asked whether imperfect things, as such, are in God. And it appea
 
 1. Because evils as evils cannot have a likeness with the highest good: therefore by parity of reasoning, since imperfect things do not have a likeness with the most perfect, they will not be in God.
 
-2. Likewise, those alone are in God which can be from God and through God; but imperfect things from God
+2. Likewise, those alone are in God which can be from God and through God;
 
 <!-- page 629 -->
 
-are not, since it is said in Deuteronomy 32[^1]: *The works of God are perfect*.
+but imperfect things from God are not, since it is said in Deuteronomy 32[^1]: *The works of God are perfect*.
 
 3. Likewise, it is specially objected concerning matter and passion[^2], diversity and composition. For since the exemplar, under the account of exemplar, is form, is pure act, and so altogether simple, it appears that the accounts of matter and of passion and of diversity and of composition are repugnant to the exemplar; and if so, since nothing is said to be in God except by reason of the exemplar, it is clear etc.
 
@@ -138,6 +140,8 @@ Yet there is no good idea of evils. Whence it must be noted that *idea*, as was 
 *To 4.* To that which is objected concerning the opposite of unity, it must be said that it is not similar. For unity is preserved in multitude — not so goodness in malice, nor truth in falsity, since those are privations; but the privation of unity is not multitude in this way[^11]; and so the whole is clear.
 
 ### Scholion
+
+<!-- page 630 -->
 
 That imperfect things, insofar as they formally state a privation, do not have a proper idea, is established with all. But whether imperfect things, by reason of the positive thing which underlies the privation, are not only known through some idea, but through a proper idea — this question is here discussed, and the matter principally treated is prime matter. The first opinion, with Plato (who falsely supposed that matter too was not created by God), denies this altogether. St. Thomas (*de Veritate* q. 3, a. 5) says against Plato: "But we hold that matter has been caused by God; whence it is necessary to posit that in some way there is an idea of it in God, since whatever is caused by him retains, in whatever way, his likeness." Then the same [author] distinguishes the idea taken properly, which "regards the thing insofar as it is producible into being," and thus assigns a proper idea neither to matter alone, nor to form alone, but to the whole composite; and the idea taken broadly for a likeness or account, "and thus nothing prevents there being an idea also of prime matter according to itself." In the same way the same [author] resolves [it] in I *Sent.* d. 36, q. 2, a. 3, ad 2; which doctrine agrees sufficiently with the doctrine of the Seraphic [Doctor]. But in the *Summa* (I, q. 15, a. 3, ad 3) the Angelic [Doctor] says simply: "Matter does have an idea in God, yet not one different from the idea of the composite: for matter according to itself neither has being, nor is knowable." The interpreters of St. Thomas do not agree whether he himself has retracted [it] here (as Cajetan supposes), or only speaks of an idea in the strict sense. Scotus and Richard of Mediavilla follow St. Bonaventure in their manner of speaking.
 

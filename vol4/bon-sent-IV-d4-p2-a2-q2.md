@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 113 -->
 
 ### Quaestio II. *Utrum parvuli in baptismo recipiant plene rem Sacramenti.*
@@ -67,13 +68,15 @@ Et propterea dicendum, quod dantur eis *habitus perfecti* virtutum, sicut et adu
 
 Huiusmodi autem habitus expeditivus habet triplicem ortum: nam quidam est *innatus*, quidam *acquisitus*, quidam *infusus*. Primus incipit cum natura et ab eius principio ortum habet; et ideo in natura imperfecta est imperfectus, et cum natura crescente crescit, et cum natura perfecta perficitur, ut patet in naturali iudicatorio[^15]. *Secundus* vero, scilicet acquisitus, ortum habet a libero arbitrio, qui non habet usum, donec natura aliquo modo perficiatur; et ideo sequitur naturam perfectam. *Tertius* vero ortum habet a Deo, non a *natura* nec a *libero arbitrio*; et quia non habet ortum a libero arbitrio, potest esse in parvulo ante usum liberi arbitrii; quia vero non habet ortum a *natura*, potest esse perfectus, natura existente imperfecta. — Per haec patent obiecta.
 
-<!-- page 115 -->
-
 **1.** Nam fides aliquid habet infusum, aliquid acquisitum, ut cognitionem substratam; ratione primi est in parvulo, non ratione secundi.
 
 **2.** Ad illud quod obiicitur de facilitate, patet responsio, quia habitus ille reddit potentiam facilem, sed non omnino.
 
-**3.** Ad illud quod obiicitur, quod virtus est habitus perfectus etc.; dicendum, quod perfectio moris quaedam est *acquisita*, et haec praesupponit perfectionem naturae; quaedam *infusa*, et haec non praesupponit necessario[^16]. — Posset tamen dici, quod potentiae naturales in parvulo, in quibus natae sunt inesse virtutes, quantum est de se, perfectae sunt, licet non exeant in actum propter impedimentum corporis. Unde statim, cum anima parvuli soluta est a carne, habet operationes sibi debitas.
+**3.** Ad illud quod obiicitur, quod virtus est habitus perfectus etc.; dicendum, quod perfectio moris quaedam est *acquisita*, et haec praesupponit perfectionem naturae; quaedam *infusa*, et haec non
+
+<!-- page 115 -->
+
+praesupponit necessario[^16]. — Posset tamen dici, quod potentiae naturales in parvulo, in quibus natae sunt inesse virtutes, quantum est de se, perfectae sunt, licet non exeant in actum propter impedimentum corporis. Unde statim, cum anima parvuli soluta est a carne, habet operationes sibi debitas.
 
 **4.** Ad illud quod obiicitur, quod habitus cognitivi praecedunt etc.; dicendum, quod licet habitus cognitivi sint secundum *acquisitionem*, tamen gratuiti sunt per *infusionem*[^17]. — Sed, cum cognitivi possint infundi, quare non dantur? Ratio est, quia sunt ad cognoscendum, et hunc actum non habent ante usum rationis. Sed habitus *motivi* non tantum sunt ad dirigendum, sed ad faciendum dignum gloria et purificandum a culpa[^18].
 

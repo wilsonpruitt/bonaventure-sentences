@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 306 -->
 
 ### Quaestio IV. *Utrum melior sit Missa boni sacerdotis quam mali.*
@@ -37,9 +38,11 @@ Quarto quaeritur, utrum melior sit Missa boni sacerdotis quam mali. Et quod non,
 
 4. Item, si Missa dicitur melius ab uno quam ab alio, videtur secundum hoc, quod spes possit poni in homine; quod est inconveniens[^5].
 
-**Contra:** 1. « Plura bona paucioribus bonis sunt meliora »[^6][^9]; sed in Missa mali sacerdotis hoc solum acceptat Deus, scilicet Christi corpus, in Missa boni acceptat omnes orationes et devotiones: ergo Missa boni est melior.
+**Contra:** 1. « Plura bona paucioribus bonis sunt
 
 <!-- page 307 -->
+
+meliora »[^6][^9]; sed in Missa mali sacerdotis hoc solum acceptat Deus, scilicet Christi corpus, in Missa boni acceptat omnes orationes et devotiones: ergo Missa boni est melior.
 
 2. Item, melius est quod est fructuosius[^2p]; sed Missa boni sacerdotis est fructuosior, quia melius exauditur, et magis in ea ad devotionem homines provocantur: ergo est melior.
 

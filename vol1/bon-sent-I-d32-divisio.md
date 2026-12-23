@@ -6,9 +6,9 @@ distinctio: 32
 type: divisio
 title_la: "Commentarius in Distinctionem XXXII — Solvuntur dubitationes circa duas locutiones ad appropriationem spectantes. Divisio textus."
 title_en: "Commentary on Distinction XXXII — Doubts are resolved concerning two locutions pertaining to appropriation. Division of the text."
-printed_pages: [554, 555, 556]
-pdf_pages: [144, 145, 146]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 554–556"
+printed_pages: [555, 556]
+pdf_pages: [145, 146]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 555–556"
 has_scholion: false
 has_apparatus: true
 line_start: 13860

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 283 -->
 
 ### Articulus III. *De fractione specierum.*
@@ -53,9 +54,11 @@ Et quod corpus Christi verum frangatur, videtur:
 
 > **Conclusio.** Corpus Christi verum in eucharistia non frangitur.
 
-**Respondeo:** Quidam dixerunt, quos tangit Magister in *littera*[^10], quod corpus Christi verum frangitur in Sacramento, et tamen non corrumpitur; et hoc quidem fit per virtutem supra naturam, sicut factum est, quod corpus Christi passibile datum est discipulis, et tamen non est ab eorundem dentibus passum. Et in assertionem suae positionis habere voluerunt confessionem Berengarii. — Sed haec positio non potest stare: quia, si est incorruptibile, non dividitur; si frangitur, dividitur: ergo simul dividitur et non dividitur: tunc ergo Deus faceret, duo contradictorie opposita simul esse vera; quod numquam faciet.
+**Respondeo:** Quidam dixerunt, quos tangit Magister in *littera*[^10], quod corpus Christi verum frangitur in Sacramento, et tamen non corrumpitur; et hoc quidem fit per virtutem supra naturam, sicut factum est, quod corpus Christi passibile datum est discipulis, et tamen non est ab eorundem dentibus passum. Et in assertionem suae positionis habere voluerunt confessionem
 
 <!-- page 284 -->
+
+Berengarii. — Sed haec positio non potest stare: quia, si est incorruptibile, non dividitur; si frangitur, dividitur: ergo simul dividitur et non dividitur: tunc ergo Deus faceret, duo contradictorie opposita simul esse vera; quod numquam faciet.
 
 Propter hoc dicendum, quod corpus Christi verum non frangitur, immo in quotcumque partes dividitur hostia, est totum et integrum[^11].
 
@@ -103,9 +106,11 @@ And that the true body of Christ is broken, it seems:
 
 > **Conclusion.** The true body of Christ is not broken in the Eucharist.
 
-**I respond:** Some have said — whom the Master touches upon in his *text*[^10] — that the true body of Christ is broken in the Sacrament, and yet is not corrupted; and this indeed comes about by a power above nature, just as it came about that the passible body of Christ was given to the disciples, and yet was not suffered by their teeth. And in support of their position they wished to have the confession of Berengarius. — But this position cannot stand: because, if it is incorruptible, it is not divided; if it is broken, it is divided: therefore it is at once divided and not divided: then therefore God would bring it about that two contradictory opposites be at once true; which he will never do.
+**I respond:** Some have said — whom the Master touches upon in his *text*[^10] — that the true body of Christ is broken in the Sacrament, and yet is not corrupted; and this indeed comes about by a power above nature, just as it came about that the passible body of Christ was given to the disciples, and yet was not suffered by their teeth. And in support of their position they wished to have the confession of Berengarius.
 
 <!-- page 284 -->
+
+— But this position cannot stand: because, if it is incorruptible, it is not divided; if it is broken, it is divided: therefore it is at once divided and not divided: then therefore God would bring it about that two contradictory opposites be at once true; which he will never do.
 
 On account of this it must be said that the true body of Christ is not broken; rather, into however many parts the host is divided, it is whole and entire[^11].
 

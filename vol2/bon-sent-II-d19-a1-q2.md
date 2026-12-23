@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 461 -->
 
 ### Quaestio II. *Utrum quaevis anima, etiam brutalis, ex prima conditione fuerit immortalis.*
@@ -36,9 +37,11 @@ Secundo quaeritur, utrum omnis anima, utpote brutalis, non solum rationalis, ex 
 
 2. Item, Sapientiae primo[^2]: *Deus mortem non fecit nec delectatur in perditione vivorum*; igitur mors non est introducta nisi propter peccatum: ergo si homo non peccasset, nec moreretur ipse, nec moreretur brutum animal. Sed hoc non esset, nisi animae brutorum essent immortales: ergo etc.
 
-3. Item, hoc videtur ratione. Probato, quod anima Petri sit immortalis, probatur, quod omnis anima sit immortalis *per hypothesim*[^3], quia non est maior ratio de una quam de alia, loquendo de animabus rationalibus; ergo pari ratione, loquendo de animalibus sensibilibus, si una anima sensibilis est immortalis, ergo et omnes. Sed anima sensibilis humana est immortalis, quia nunquam est rationalis sine sensibili: ergo cum in hac communicet homo cum brutis, anima sensibilis brutorum animalium per naturam est immortalis.
+3. Item, hoc videtur ratione. Probato, quod anima Petri sit immortalis, probatur, quod omnis anima sit immortalis *per hypothesim*[^3], quia non est maior
 
 <!-- page 462 -->
+
+ratio de una quam de alia, loquendo de animabus rationalibus; ergo pari ratione, loquendo de animalibus sensibilibus, si una anima sensibilis est immortalis, ergo et omnes. Sed anima sensibilis humana est immortalis, quia nunquam est rationalis sine sensibili: ergo cum in hac communicet homo cum brutis, anima sensibilis brutorum animalium per naturam est immortalis.
 
 4. Item, omnis anima, quantumcumque parum habeat de nobilitate, excellit omne corpus, sicut vult Augustinus, ergo magis accedit ad Dei similitudinem; sed aliqua corpora per naturam sunt immortalia, sicut corpora caelestia: ergo multo fortius animae brutorum animalium.
 
@@ -83,9 +86,11 @@ mundi usque in finem, si nulla essent mortua? Quodsi dicas, quod non essent mult
 
 3. Ad illud quod obiicitur, quod anima sensibilis hominis est immortalis; dicendum, quod non est simile. *Sensibile* enim in *homine* nominat potentiam, scilicet animae rationalis, sicut infra[^22] patebit; *sensibile* vero in *brutis* nominat formam, quae substantificatur in materia transmutabili; et quia pendet ex illa quantum ad *esse*, corrumpitur, illa corrupta.
 
+4. Ad illud quod obiicitur, quod anima sensibilis est nobilior omni corpore; dicendum, quod maior nobilitas et minor non facit ad maiorem durationem
+
 <!-- page 464 -->
 
-4. Ad illud quod obiicitur, quod anima sensibilis est nobilior omni corpore; dicendum, quod maior nobilitas et minor non facit ad maiorem durationem creaturae — magis enim nobilis est etiam secundum statum naturae lapsae homo, quam sit lapis; tamen lapis plus durat modo[^23] — sed hoc facit privatio corrumpentis causae. Et hanc habet anima sensibilis propter hoc, quod fundatur et pendet ex corpore composito ex contrariis, supra quam contrarietatem sublimata est natura caelestis.
+creaturae — magis enim nobilis est etiam secundum statum naturae lapsae homo, quam sit lapis; tamen lapis plus durat modo[^23] — sed hoc facit privatio corrumpentis causae. Et hanc habet anima sensibilis propter hoc, quod fundatur et pendet ex corpore composito ex contrariis, supra quam contrarietatem sublimata est natura caelestis.
 
 5. Ad illud quod obiicitur, quod anima sensibilis non senescit; dicendum, quod verum est, quantum est per se; senescit tamen ratione eius in quo radicatur, scilicet ratione corporis, ratione cuius etiam habet corrumpi; et hoc ex conditione sua primaria.
 
@@ -105,9 +110,11 @@ Secondly it is asked whether every soul, namely the brutish, and not only the ra
 
 2. Likewise, Wisdom 1[^2]: *God made not death, neither hath he pleasure in the destruction of the living*; therefore death has not been introduced except on account of sin: therefore if man had not sinned, neither would he himself die, nor would the brute animal die. But this would not be, unless the souls of brutes were immortal: therefore etc.
 
-3. Likewise, this seems from reason. When it is proved that the soul of Peter is immortal, it is proved that every soul is immortal *by hypothesis*[^3], because there is no greater reason as to one than as to another, speaking of rational souls; therefore by parity of reasoning, speaking of sensible animals, if one sensible soul is immortal, then all are. But the human sensible soul is immortal, because never is [the soul] rational without the sensible: therefore since in this man shares with the brutes, the sensible soul of brute animals is by nature immortal.
+3. Likewise, this seems from reason. When it is proved that the soul of Peter is immortal, it is proved that every soul is immortal *by hypothesis*[^3],
 
 <!-- page 462 -->
+
+because there is no greater reason as to one than as to another, speaking of rational souls; therefore by parity of reasoning, speaking of sensible animals, if one sensible soul is immortal, then all are. But the human sensible soul is immortal, because never is [the soul] rational without the sensible: therefore since in this man shares with the brutes, the sensible soul of brute animals is by nature immortal.
 
 4. Likewise, every soul, however little nobility it has, surpasses every body, as Augustine wills, therefore it more nearly approaches the likeness of God; but certain bodies are by nature immortal, like the celestial bodies: therefore much more so the souls of the brute animals.
 
@@ -152,9 +159,11 @@ the world unto its end, if none were dying? But if you say that they would not h
 
 3. To that which is objected, that the sensible soul of man is immortal; it must be said that it is not similar. For *sensible* in *man* names a power, namely of the rational soul, as below[^22] it shall be made plain; but *sensible* in *brutes* names a form, which is substantialized in transmutable matter; and because it depends on it as to *being*, when that is corrupted, it is corrupted.
 
+4. To that which is objected, that the sensible soul is nobler than every body; it must be said that greater or lesser nobility does not make for greater duration of a creature — for man is more noble even according to the state of fallen nature,
+
 <!-- page 464 -->
 
-4. To that which is objected, that the sensible soul is nobler than every body; it must be said that greater or lesser nobility does not make for greater duration of a creature — for man is more noble even according to the state of fallen nature, than a stone is; nevertheless the stone now endures longer[^23] — but this is the work of the privation of a corrupting cause. And the sensible soul has this on account of the fact that it is founded upon and depends on a body composed of contraries, above which contrariety the celestial nature has been raised.
+than a stone is; nevertheless the stone now endures longer[^23] — but this is the work of the privation of a corrupting cause. And the sensible soul has this on account of the fact that it is founded upon and depends on a body composed of contraries, above which contrariety the celestial nature has been raised.
 
 5. To that which is objected, that the sensible soul does not grow old; it must be said that it is true, so far as is of itself; nevertheless it grows old by reason of that in which it is rooted, namely by reason of the body, by reason of which also it has corruption; and this from its primary condition.
 

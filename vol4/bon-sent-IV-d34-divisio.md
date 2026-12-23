@@ -6,11 +6,11 @@ distinctio: 34
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum"
 title_en: "Division of the text and treatment of the questions"
-printed_pages: [766, 767]
-pdf_pages: [786, 787]
+printed_pages: [766]
+pdf_pages: [786]
 line_start: 82281
 line_end: 82364
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 766–767"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 766"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from vol4 PDF bands (raw L82281–82364), literal English, full apparatus (4 entries) (2026-07-12)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 766 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XXXIV.
@@ -53,8 +54,6 @@ Circa primum quaeruntur duo.
 Primo quaeritur, utrum matrimonium habeat impedimentum.
 
 Secundo, dato quod habeat plura, quaeritur de numero et sufficientia impedimentorum.
-
-<!-- page 767 -->
 
 ### ARTICULUS I.
 *De impedimentis matrimonii in generali.*

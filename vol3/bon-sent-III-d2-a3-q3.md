@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 54 -->
 
 ### Quaestio III. *Utrum Verbum unitum sit humanae naturae mediante Spiritu sancto.*
@@ -37,9 +38,11 @@ Tertio quaeritur, utrum Verbum sit unitum humanae naturae mediante Spiritu sanct
 
 3. Item, maior est unio divinarum personarum ad invicem, quam naturae assumentis et assumtae; sed persona Patris et Filii nectuntur Spiritu sancto[^3]: ergo multo fortius natura humana unitur divinae mediante Spiritu sancto.
 
-4. Item, remotiora coniunguntur per propinquiora; sed inter personas tres propinquior est nobis persona Spiritus sancti, sicut vult Hilarius et Augustinus[^4] — nam omne donum et omnis usus doni est ex Munere — ergo videtur, quod persona Filii non uniatur humanae naturae nisi mediante persona Spiritus sancti.
+4. Item, remotiora coniunguntur per propinquiora; sed inter personas tres propinquior est nobis persona Spiritus sancti, sicut vult Hilarius et Augustinus[^4] — nam omne donum et omnis usus
 
 <!-- page 55 -->
+
+doni est ex Munere — ergo videtur, quod persona Filii non uniatur humanae naturae nisi mediante persona Spiritus sancti.
 
 **Sed contra:**
 

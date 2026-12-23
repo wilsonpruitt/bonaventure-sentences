@@ -26,9 +26,9 @@ format_version: 1
 
 ## Latin
 
-### Quaestio IV. *Utrum in infidelibus venientibus ad fidem solvatur matrimonium.*
-
 <!-- page 841 -->
+
+### Quaestio IV. *Utrum in infidelibus venientibus ad fidem solvatur matrimonium.*
 
 Quarto quaeritur, utrum in infidelibus venientibus ad fidem solvatur matrimonium propter personarum illegitimitatem, ut si habet sororem in uxorem. Et quod non, videtur:
 

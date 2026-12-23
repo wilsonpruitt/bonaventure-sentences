@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum sacerdos legalis habuerit claves"
 title_en: "Whether the priest under the [Old] Law had the keys"
-printed_pages: [500, 501]
-pdf_pages: [520, 521]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 500–501"
+printed_pages: [499, 500, 501]
+pdf_pages: [519, 520, 521]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 499–501"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (raw lines 55505–55684), fresh literal English translation, full apparatus from raw OCR + PDF footers (11 entries across pp. 500–501); the article's single SCHOLION (§I–§II, covering q1 and q2) is rendered in full here, body first (2026-06-23)"
@@ -23,14 +23,19 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 500 -->
+
+<!-- page 499 -->
 
 ### Articulus I. *Utrum sacerdos legalis habuerit claves.*
 ### Quaestio I. *Utrum sacerdos legalis habuerit claves.*
 
 Primo ergo quaeritur, utrum sacerdos legalis habuerit claves. Et quod sic, videtur:
 
-1. Quia, sicut legisperiti instituti fuerunt ad populum docendum, ita sacerdotes ad sanctificandum, sicut patet per totum Leviticum et in Exodo; sed legisperiti in veteri testamento acceperunt clavem scientiae ad peragendum suum officium: ergo pari ratione et sacerdotes legales ad suum. Minor patet per hoc quod dicitur Lucae undecimo: *Et vobis legisperitis vae, qui tulistis clavem scientiae* etc.
+1. Quia, sicut legisperiti instituti fuerunt ad populum docendum, ita sacerdotes ad sanctificandum, sicut patet per totum Leviticum et in Exodo; sed legisperiti in veteri testamento acceperunt clavem scientiae ad
+
+<!-- page 500 -->
+
+peragendum suum officium: ergo pari ratione et sacerdotes legales ad suum. Minor patet per hoc quod dicitur Lucae undecimo: *Et vobis legisperitis vae, qui tulistis clavem scientiae* etc.
 
 2. Item, clavis est sequela ordinis sacerdotalis, sicut melius iam patebit; sed sacerdos legalis habuit ordinem et pontificatum, secundum quod patet ad Hebraeos quinto[^1]: *Nec quisquam sibi sumit honorem, sed qui vocatur a Deo, tanquam Aaron*: ergo cum habuerit principale, videtur, quod et habuit annexum.
 
@@ -73,7 +78,11 @@ riantur mysteria Legis et Prophetarum; sed in redundantia et copia gratiae et sp
 
 First, then, it is asked whether the priest under the [Old] Law had the keys. And that he did seems [to be the case]:
 
-1. Because, just as the experts in the Law were appointed to teach the people, so the priests [were appointed] to sanctify, as is clear throughout the whole of Leviticus and in Exodus; but the experts in the Law under the Old Testament received the key of knowledge for carrying out their office: therefore by parity of reasoning the priests under the Law [received it] for theirs. The minor is clear from what is said in Luke, the eleventh [chapter]: *And woe to you experts in the Law, who have taken away the key of knowledge*, etc.
+1. Because, just as the experts in the Law were appointed to teach the people, so the priests [were appointed] to sanctify, as is clear throughout the whole of Leviticus and in Exodus; but the experts in the Law under the Old Testament received the key of knowledge for carrying out their office:
+
+<!-- page 500 -->
+
+therefore by parity of reasoning the priests under the Law [received it] for theirs. The minor is clear from what is said in Luke, the eleventh [chapter]: *And woe to you experts in the Law, who have taken away the key of knowledge*, etc.
 
 2. Likewise, the key is a consequence of the priestly order, as will better appear later; but the priest under the Law had order and the pontificate, according as is clear from Hebrews, the fifth [chapter][^1]: *Nor does anyone take the honor to himself, but he who is called by God, as Aaron [was]*: therefore, since he had the principal [thing], it seems that he also had the annexed [thing].
 

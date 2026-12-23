@@ -26,11 +26,17 @@ format_version: 1
 
 ## Latin
 
+<!-- page 194 -->
+
 ### Quaestio I. *Utrum in divinis ponenda sit persona procedens per modum liberalitatis.*
 
 Circa primum, quod sit necesse ponere personam procedentem per modum liberalitatis, ostenditur hoc modo.
 
-1. Perfectior est dilectio mutua quam reflexa[^1], et perfectior adhuc mutua communicata quam non communicata, quia talis, scilicet[^2] non communicata, videtur sapere amorem libidinosum: ergo si in Deo est summa dilectio et summa delectatio et beatitudo, non est ibi persona, quae mutuo non ametur, sed cui amor mutuus communicetur[^3]; sed communicatio amoris mutui est per liberalitatem: ergo etc.
+1. Perfectior est dilectio mutua quam reflexa[^1], et perfectior adhuc mutua communicata quam non communicata, quia talis, scilicet[^2] non communicata,
+
+<!-- page 195 -->
+
+videtur sapere amorem libidinosum: ergo si in Deo est summa dilectio et summa delectatio et beatitudo, non est ibi persona, quae mutuo non ametur, sed cui amor mutuus communicetur[^3]; sed communicatio amoris mutui est per liberalitatem: ergo etc.
 
 2. Item, in his inferioribus duplex invenitur modus procedendi[^4] nobilis, scilicet per modum naturae et per modum voluntatis: primo modo emanat Filius a Patre, secundo modo donum a datore; sed omne quod nobilitatis est in creatura, est attribuendum Deo: ergo etc.
 
@@ -44,8 +50,6 @@ Circa primum, quod sit necesse ponere personam procedentem per modum liberalitat
 2. Item, exiens per modum voluntatis ab aliquo non assimilatur in substantia producenti, nec aequatur, nec necessario producitur; sed persona, si procedit in divinis, est in substantia similis et in potestate aequalis nec potens se aliter habere: ergo etc.
 
 3. Item, in his inferioribus non tantum sunt ista principia nobilia, scilicet natura et voluntas, verum etiam ratio sive operans per artem[^8]: ergo si ponuntur duae personae his duobus modis procedentes, debet poni tertia, quae tertio modo procedat; sed illa non ponitur[^9]: ergo nec per modum voluntatis ponetur aliqua pari ratione.
-
-<!-- page 195 -->
 
 4. Item, quanto pluribus communicatur dilectio, tanto perfectior, quia omne bonum in commune deductum pulcrius elucescit: ergo non solum est ponere tertiam personam, cui amor communicetur secundae[^10], sed etiam quartam, cui amor communicetur tertiae; et sic in infinitum; sed hoc est impossibile in divinis, ut ostensum est supra[^11]: ergo est stare in prima persona producente: ergo non est persona procedens per modum liberalitatis.
 
@@ -61,11 +65,13 @@ Circa primum, quod sit necesse ponere personam procedentem per modum liberalitat
 
 2. Ad illud quod obiicitur, quod voluntas non est[^15] principium assimilans nec necessario emanans; dicendum, quod voluntas sive liberalitas dupliciter est principium: uno modo distinctum in natura, et sic non assimilat in substantia; alio modo concomitante[^16] natura, et sic in substantia assimilat. Quoniam igitur persona sic procedit per modum liberalitatis, ut tamen concomitetur natura: ideo similis in substantia, quamvis ipse modus procedendi non sit per modum similis; et sic patet illud.
 
-<!-- page 196 -->
-
 3. Ad illud quod obiicitur, quare non procedit aliqua persona per modum rationis; dicendum, quod omnis modus procedendi nobilis ad istos duos reducitur: quia omne agens aut agit naturaliter, aut per voluntatem: — agens enim per violentiam, aut per fortunam est agens imperfectum, et modus producendi minus nobilis[^17] — unde ratio non distinguitur contra naturam et voluntatem quantum ad modum agendi: et ideo non est persona tali modo procedens.
 
-Sed tamen hoc non videtur plene solvere, quia nos distinguimus in his creaturis egressum per modum *liberalitatis* ab egressu per modum *artis*. Et[^18] propterea dicendum, quod processus per modum liberalitatis est dupliciter, aut sicut ratio liberalitatis sive ipsa liberalitas, aut sicut *liberaliter factum*; similiter et in arte, aut sicut ipsa ars sive ratio artificiandi, aut sicut *artificiatum*; et primo modo potest cadere in divina persona, secundo modo non. Et primo modo procedit Filius, qui est «Verbum et ars plena omnium rationum viventium»[^19]. Sed iste modus emanandi non distinguitur a modo emanandi per modum naturae, quia emanat ut omnino similis et per modum similitudinis perfectae. Alius autem modus non potest esse[^20], quia duas personas necesse est communicare in eadem natura, et quia necesse est, quod omnis modus emanandi, qui est in divinis, sit per modum naturae principaliter, vel illa concomitante[^21]. Unde cum processus per modum *voluntatis* possit esse intrinsecus, sicut procedit amor ab amante: per modum vero artis semper est extrinsecus, inquantum huiusmodi: ideo impossibile est, quod cadat in Deo respectu personae, sed cadit solum respectu creaturae.
+Sed tamen hoc non videtur plene solvere, quia nos distinguimus in his creaturis egressum per modum *liberalitatis* ab egressu per modum *artis*. Et[^18] propterea dicendum, quod processus per modum liberalitatis est dupliciter, aut sicut ratio liberalitatis sive ipsa liberalitas, aut sicut *liberaliter factum*; similiter et in arte, aut sicut
+
+<!-- page 196 -->
+
+ipsa ars sive ratio artificiandi, aut sicut *artificiatum*; et primo modo potest cadere in divina persona, secundo modo non. Et primo modo procedit Filius, qui est «Verbum et ars plena omnium rationum viventium»[^19]. Sed iste modus emanandi non distinguitur a modo emanandi per modum naturae, quia emanat ut omnino similis et per modum similitudinis perfectae. Alius autem modus non potest esse[^20], quia duas personas necesse est communicare in eadem natura, et quia necesse est, quod omnis modus emanandi, qui est in divinis, sit per modum naturae principaliter, vel illa concomitante[^21]. Unde cum processus per modum *voluntatis* possit esse intrinsecus, sicut procedit amor ab amante: per modum vero artis semper est extrinsecus, inquantum huiusmodi: ideo impossibile est, quod cadat in Deo respectu personae, sed cadit solum respectu creaturae.
 
 4. Ad illud quod ultimo obiicitur: si est ponere tertiam personam ob communicationem, pari ratione et quartam: dicendum, quod omnis ratio et natura[^22] concordat, quod non fiat per plures quod potest sufficientissime fieri per unum; alioquin est ibi superfluum[^23]. Si ergo mutua dilectio non potest esse minus quam ad unum, et communicatio illius mutuae non minus quam ad unum, et in uno est mutua dilectio, et in altero mutuae dilectionis communicatio perfectissime, cum uterque[^24] accipiat totum infinite; patet quod non est ultra procedere, sed ibi est stare. Unde ipsa eadem ratio, quae ponit personarum pluralitatem, aufert infinitatem et ponit trinitatem.
 
@@ -85,7 +91,11 @@ Sed tamen hoc non videtur plene solvere, quia nos distinguimus in his creaturis 
 
 Concerning the first point, that it is necessary to posit a person proceeding by way of liberality, is shown in this way.
 
-1. A mutual love is more perfect than a reflexive one[^1], and a mutual love communicated is even more perfect than one not communicated, because such a love — namely[^2] one not communicated — seems to savor of a libidinous love: therefore if in God there is the highest love and the highest delight and beatitude, there is not there a person who is not loved mutually, but [a person] to whom mutual love is communicated[^3]; but the communication of mutual love is by liberality: therefore etc.
+1. A mutual love is more perfect than a reflexive one[^1], and a mutual love communicated is even more perfect than one not communicated, because such a love — namely[^2] one not communicated — seems to savor of a libidinous love:
+
+<!-- page 195 -->
+
+therefore if in God there is the highest love and the highest delight and beatitude, there is not there a person who is not loved mutually, but [a person] to whom mutual love is communicated[^3]; but the communication of mutual love is by liberality: therefore etc.
 
 2. Likewise, in things below us a twofold noble manner of proceeding[^4] is found, namely by way of nature and by way of will: in the first manner the Son emanates from the Father, in the second manner a gift [emanates] from a giver; but everything which is of nobility in a creature is to be attributed to God: therefore etc.
 
@@ -99,8 +109,6 @@ Concerning the first point, that it is necessary to posit a person proceeding by
 2. Likewise, what goes forth by way of will from something is not assimilated to the producer in substance, nor equated [with it], nor produced necessarily; but a person, if it proceeds in God, is similar in substance and equal in power and not able to be otherwise: therefore etc.
 
 3. Likewise, in things below us not only are these noble principles found — namely nature and will — but also reason or that which works through art[^8]: therefore if two persons are posited as proceeding by these two manners, a third must be posited which proceeds by the third manner; but that [third one] is not posited[^9]: therefore neither will any [person] be posited by way of will by parallel reasoning.
-
-<!-- page 195 -->
 
 4. Likewise, the more love is communicated to many, the more perfect it is, because every good when brought into common possession shines forth more beautifully: therefore one is not only to posit a third person, to whom love is communicated by the second[^10], but also a fourth, to whom love is communicated by the third; and so on to infinity; but this is impossible in God, as has been shown above[^11]: therefore one must stop at the first producing person: therefore there is no person proceeding by way of liberality.
 
@@ -116,11 +124,13 @@ Concerning the first point, that it is necessary to posit a person proceeding by
 
 2. To that which is objected, that the will is not[^15] an assimilating principle nor one necessarily emanating; it must be said that the will or liberality is a principle in two ways: in one way as distinct in nature, and so it does not assimilate in substance; in another way as concomitant with[^16] nature, and so it assimilates in substance. Since therefore a person so proceeds by way of liberality that nature nevertheless accompanies [it]: therefore [the person is] similar in substance, although the manner of proceeding itself is not by way of one similar; and so this is clear.
 
-<!-- page 196 -->
-
 3. To that which is objected, why some person does not proceed by way of reason; it must be said that every noble manner of proceeding is reduced to those two: because every agent either acts naturally, or by will: — for an agent [acting] by violence or by chance is an imperfect agent, and the manner of producing less noble[^17] — whence reason is not distinguished against nature and will as to the manner of acting: and therefore there is no person proceeding by such a manner.
 
-But yet this does not seem fully to resolve [the question], because we distinguish in these creatures a going forth by way of *liberality* from a going forth by way of *art*. And[^18] therefore it must be said that the procession by way of liberality is twofold, either as the ground of liberality or liberality itself, or as *that done liberally*; likewise also in art, either as art itself or the ground of crafting, or as *that crafted*; and in the first manner it can fall upon a divine person, in the second manner not. And in the first manner the Son proceeds, who is "the Word and art full of all living reasons"[^19]. But this manner of emanating is not distinguished from the manner of emanating by way of nature, because he emanates as wholly similar and by way of perfect likeness. But another manner cannot be[^20], because two persons must communicate in the same nature, and because it is necessary that every manner of emanating which is in God be principally by way of nature, or with that [nature] concomitant[^21]. Whence since the procession by way of *will* can be intrinsic, just as love proceeds from the lover: but by way of art [the procession] is always extrinsic, inasmuch as it is of this kind: therefore it is impossible that it fall in God with respect to a person, but it falls only with respect to a creature.
+But yet this does not seem fully to resolve [the question], because we distinguish in these creatures a going forth by way of *liberality* from a going forth by way of *art*. And[^18] therefore it must be said that the procession by way of liberality is twofold, either as the ground of liberality or liberality itself, or as *that done liberally*; likewise also in art,
+
+<!-- page 196 -->
+
+either as art itself or the ground of crafting, or as *that crafted*; and in the first manner it can fall upon a divine person, in the second manner not. And in the first manner the Son proceeds, who is "the Word and art full of all living reasons"[^19]. But this manner of emanating is not distinguished from the manner of emanating by way of nature, because he emanates as wholly similar and by way of perfect likeness. But another manner cannot be[^20], because two persons must communicate in the same nature, and because it is necessary that every manner of emanating which is in God be principally by way of nature, or with that [nature] concomitant[^21]. Whence since the procession by way of *will* can be intrinsic, just as love proceeds from the lover: but by way of art [the procession] is always extrinsic, inasmuch as it is of this kind: therefore it is impossible that it fall in God with respect to a person, but it falls only with respect to a creature.
 
 4. To that which is objected last: if a third person is to be posited because of communication, then by parallel reasoning also a fourth: it must be said that every reason and nature[^22] agrees that what can be done most sufficiently by one should not be done by many; otherwise there is something superfluous[^23]. If therefore mutual love cannot be of fewer than to one, and the communication of that mutual [love] not of fewer than to one, and in one there is mutual love, and in another the communication of mutual love most perfectly, since each[^24] receives the whole infinitely; it is clear that there is no further proceeding, but there [we are] to stop. Whence the very same reason which posits the plurality of persons removes infinity and posits trinity.
 

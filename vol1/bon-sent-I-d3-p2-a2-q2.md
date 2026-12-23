@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum mens, notitia et amor habeant ordinem, aequalitatem et consubstantialitatem"
 title_en: "Whether mind, knowledge, and love have order, equality, and consubstantiality"
-printed_pages: [91, 92, 93]
-pdf_pages: [193, 194, 195]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 91–93"
+printed_pages: [91, 92]
+pdf_pages: [193, 194]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 91–92"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 22681-22913), fresh literal English translation, full apparatus from raw OCR (21 entries: p.91 footer 1-13 + p.92 footer 1-8 relabeled 14-21), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch; apparatus Class-D/E repair 2026-07-17)"
@@ -67,8 +67,6 @@ Similiter est ibi tertium, scilicet consubstantialitas, quia, secundum quod dict
 ### Scholion
 
 **I.** Pro faciliore intelligentia triplicis conclusionis notandum, quod ratio ordinis, quem habent mens, notitia et amor, non intelligitur, quatenus ista tria absolute et in se considerantur, sed in respectu ad suos actus. Similiter aequalitas non attenditur quoad aequalitatem in entitate, sed quoad actus super animam reflexos, dum anima intelligit se totam et se diligit, quantum se cognoscit. Quoad solutionem argumenti contra aequalitatem cfr. Alex. Hal., S. p. II. q. 62. m. 5. a. 7. Denique consubstantialitas non intelligitur absoluta cum exclusione cuiusvis distinctionis, sed in sensu in praecedenti quaestione explicato. — Insuper notandum, quod consubstantialitas, quam notitia et amor habent cum mente, non accipitur proprie, quatenus sunt actus (quia actus secundi et accidentia non possunt esse realiter idem cum substantia animae), sed quatenus sunt habitus concreati. In hoc sensu dicit Scot. (hic q. 9.): « Ista tria ex parte animae, ut sunt sub tribus actibus suis, in istis, inquam, tribus est consubstantialitas ».
-
-<!-- page 93 -->
 
 **II.** In solutione ad 4. supponitur, quod nullum accidens se possit extendere ad extra virtute propria, sed tantum virtute alicuius substantialis, uti iam diximus in Scholio ad q. 3. articuli praecedentis. Hoc substantiale est ipsa duplex potentia intellectus et voluntatis; et hoc est verum de actu quocumque, sive tendat ad extra, sive super se reflectatur. Si autem actus harum potentiarum ad ipsam mentem ut cognitam et amatam referuntur, non sunt in anima sicut accidens in subiecto, sed substantialiter. — Eodem modo etiam S. Thomas hanc sententiam S. Augustini explicat, S. I. q. 77. a. 1. ad 1. et ad 5.
 

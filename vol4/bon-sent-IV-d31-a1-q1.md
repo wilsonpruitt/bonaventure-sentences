@@ -8,11 +8,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum matrimonium sit in genere utilis, an honesti"
 title_en: "Whether matrimony is in the genus of the useful or of the honorable"
-printed_pages: [717, 718]
-pdf_pages: [737, 738]
+printed_pages: [717, 718, 719]
+pdf_pages: [737, 738, 739]
 line_start: 77278
 line_end: 77448
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 717–718"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 717–719"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from vol4 PDF bands (raw L77278–77448), literal English, full apparatus (12 entries), Art I scholion (§I–IV) (2026-07-11)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 717 -->
 
 ### Articulus I. *De bonis matrimonii.*
@@ -74,7 +75,11 @@ Quaestionem I. tractant S. Thom., Petr. a Tar. et Richard. a Med. sub titulo: «
 
 **III.** De sufficientia horum 3 bonorum omnes consentiunt. Cfr. S. Thom., locis citt. a. 2. — B. Albert., a. 4-6. 8-10. — Petr. a Tar., loc. cit. a. 2. — Richard. a Med., hic a. 1. q. 2.
 
-**IV.** Circa 3. quaestionem patet, quod tria illa bona non eodem modo spectant ad hoc Sacramentum. Bonum *Sacramenti* sive *inseparabilitas* est bonum « *primum* et intrinsecum et *forma*; *fides*, id est fidelitas in iuste reddendo actum debitum, est bonum eius ut *finis proximus*, sed minus principalis; bonum *prolis* est eius bonum extrinsecum, ut *finis ultimus*, sed principalis » (Scot., loc. cit. n. 4.). — Attamen de bonis *fidei* et *prolis* loquendum est cum distinctione ab omnibus recepta, quod licet in matrimonio *contracto* defectus eorum non solvat vinculum, tamen in *contrahendo* eodem conditio apposita contra haec duo bona (sicut contra bonum Sacramenti) matrimonium reddat invalidum (Scot., loc. cit. n. 9.). De 3. quaestione S. Thom., locis cit. a. 3. — B. Albert., hic a. 3. — Petr. a Tar., hic q. 2. a. 1. 2. — Richard. a Med., hic a. 1. q. 3. et a. 2. q. 1-3.
+**IV.** Circa 3. quaestionem patet, quod tria illa bona non eodem modo spectant ad hoc Sacramentum. Bonum *Sacramenti* sive *inseparabilitas* est bonum « *primum* et intrinsecum et *forma*; *fides*, id est fidelitas in iuste reddendo actum debitum, est bonum eius ut *finis proximus*, sed minus principalis; bonum *prolis* est eius bonum extrinsecum, ut *finis ultimus*, sed principalis » (Scot., loc. cit. n. 4.). — Attamen de bonis *fidei* et *prolis* loquendum est cum distinctione ab omnibus recepta, quod licet in matrimonio *contracto* defectus eorum non solvat vinculum,
+
+<!-- page 719 -->
+
+tamen in *contrahendo* eodem conditio apposita contra haec duo bona (sicut contra bonum Sacramenti) matrimonium reddat invalidum (Scot., loc. cit. n. 9.). De 3. quaestione S. Thom., locis cit. a. 3. — B. Albert., hic a. 3. — Petr. a Tar., hic q. 2. a. 1. 2. — Richard. a Med., hic a. 1. q. 3. et a. 2. q. 1-3.
 
 ---
 

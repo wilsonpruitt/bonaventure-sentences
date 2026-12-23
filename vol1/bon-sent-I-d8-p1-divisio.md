@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 149 -->
 
 # COMMENTARIUS IN DISTINCTIONEM VIII.
@@ -39,13 +40,11 @@ format_version: 1
 
 ## DIVISIO TEXTUS.
 
-Terminatis superius duabus partibus istius partis principalis, quae est de Trinitate secundum quod intelligitur, in quibus ad probandam Trinitatem Magister adduxit rationes et removit dubitationes; in hac tertia parte determinat Magister ipsius[^1] Trinitatis et Unitatis proprietates et conditiones. Et quoniam quaedam sunt proprietates respicientes essentiam, ut veritas, quaedam personas, ut generatio, quaedam utrasque, ut aequalitas: ideo haec pars tres habet partes. In prima parte agit Magister de proprietatibus essentialibus; in secunda, de proprietatibus personalibus, infra distinctione nona: *Nunc ad distinctionem personarum etc.*; in tertia,
-
-<!-- page 150 -->
-
-de proprietatibus et conditionibus quodam modo essentialibus et quodam modo personalibus, sicut est aequalitas personarum in aeternitate, magnitudine et virtute[^2], infra distinctione decima nona: *Nunc postquam coaeternitatem trium personarum etc.*
+Terminatis superius duabus partibus istius partis principalis, quae est de Trinitate secundum quod intelligitur, in quibus ad probandam Trinitatem Magister adduxit rationes et removit dubitationes; in hac tertia parte determinat Magister ipsius[^1] Trinitatis et Unitatis proprietates et conditiones. Et quoniam quaedam sunt proprietates respicientes essentiam, ut veritas, quaedam personas, ut generatio, quaedam utrasque, ut aequalitas: ideo haec pars tres habet partes. In prima parte agit Magister de proprietatibus essentialibus; in secunda, de proprietatibus personalibus, infra distinctione nona: *Nunc ad distinctionem personarum etc.*; in tertia, de proprietatibus et conditionibus quodam modo essentialibus et quodam modo personalibus, sicut est aequalitas personarum in aeternitate, magnitudine et virtute[^2], infra distinctione decima nona: *Nunc postquam coaeternitatem trium personarum etc.*
 
 Prima pars, quae continet praesentem distinctionem, tres habet partes secundum tres proprietates, quas assignat; et prima est de veritate; secunda de immutabilitate, et haec ponitur tertio capitulo[^3]: *Dei etiam solius essentia proprie incommutabilis dicitur*; tertia de simplicitate, quae ponitur quarto capitulo[^4]: *Eademque sola proprie, ac vere simplex est etc.*
+
+<!-- page 150 -->
 
 Item prima pars habet duas partes, quia primo attribuit Deo proprietatem veritatis; secundo removet dubitationem habentem ortum ex praedictis, secundo capitulo: *Hic diligenter advertendum est.* Similiter secunda pars habet duas: in prima assignat Deo[^5] proprietatem incommutabilitatis et probat auctoritate Augustini; in secunda confirmat per Apostolum, ibi: *Ideoque Apostolus loquens etc.* Tertia, de simplicitate infra subdividetur.
 
@@ -66,6 +65,7 @@ Secundo, utrum sit eius proprietas in summo, id est, adeo quod non possit cogita
 ---
 
 ## English
+
 <!-- page 149 -->
 
 # COMMENTARY ON DISTINCTION VIII.
@@ -80,13 +80,11 @@ Secundo, utrum sit eius proprietas in summo, id est, adeo quod non possit cogita
 
 ## DIVISION OF THE TEXT.
 
-The two preceding parts of this principal part — which concerns the Trinity according as it is understood, in which, to prove the Trinity, the Master adduced reasons and removed doubts — having been concluded; in this third part the Master determines the properties and conditions of the[^1] Trinity and of the Unity themselves. And since certain properties regard the essence, as truth; certain ones [regard] the persons, as generation; certain ones [regard] both, as equality: therefore this part has three parts. In the first part the Master treats of the essential properties; in the second, of the personal properties, below at distinction nine: *Now to the distinction of persons etc.*; in the third,
-
-<!-- page 150 -->
-
-of the properties and conditions which are in some manner essential and in some manner personal, such as is the equality of the persons in eternity, magnitude, and power[^2], below at distinction nineteen: *Now after [having treated] the co-eternity of the three persons etc.*
+The two preceding parts of this principal part — which concerns the Trinity according as it is understood, in which, to prove the Trinity, the Master adduced reasons and removed doubts — having been concluded; in this third part the Master determines the properties and conditions of the[^1] Trinity and of the Unity themselves. And since certain properties regard the essence, as truth; certain ones [regard] the persons, as generation; certain ones [regard] both, as equality: therefore this part has three parts. In the first part the Master treats of the essential properties; in the second, of the personal properties, below at distinction nine: *Now to the distinction of persons etc.*; in the third, of the properties and conditions which are in some manner essential and in some manner personal, such as is the equality of the persons in eternity, magnitude, and power[^2], below at distinction nineteen: *Now after [having treated] the co-eternity of the three persons etc.*
 
 The first part, which contains the present distinction, has three parts according to the three properties which he assigns; and the first is on truth; the second on immutability, and this is placed in the third chapter[^3]: *And the essence of God alone is properly called incommutable*; the third on simplicity, which is placed in the fourth chapter[^4]: *And the same alone is properly and truly simple etc.*
+
+<!-- page 150 -->
 
 Likewise the first part has two parts, because first he attributes to God the property of truth; second he removes a doubt having its origin from the aforesaid [matters], in the second chapter: *Here it must be carefully observed.* Similarly the second part has two: in the first he assigns to God[^5] the property of incommutability and proves [it] by the authority of Augustine; in the second he confirms [it] through the Apostle, there: *And therefore the Apostle, speaking etc.* The third, on simplicity, will be subdivided below.
 

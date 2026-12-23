@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum oratione contingat satisfacere"
 title_en: "Whether one can make satisfaction by prayer"
-printed_pages: [373, 374]
-pdf_pages: [393, 394]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 373–374"
+printed_pages: [373, 374, 375]
+pdf_pages: [393, 394, 395]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 373–375"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (printed pp. 373–374; raw OCR lines 42686–42851), fresh literal English translation, full apparatus from raw OCR (10 entries), no scholion (Art. II scholion rendered with q1) (2026-06-22)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 373 -->
 
 ### Quaestio III. *Utrum contingat satisfacere oratione.*
@@ -65,7 +66,11 @@ Si quaeratur, quae oratio sit satisfactoria; credo, quod omnis, quia nulla est, 
 
 Sit igitur haec summa dictorum, quod omnis oratio ex caritate facta, si recte fiat, poenalis est et satisfactoria potest esse, quia nunquam est ita delectabilis, quin sit poenalis antecedenter, vel consequenter, vel concomitanter. Illa tamen inter omnes praecipue satisfacit, quae est magis gemebunda, et in qua maior clamor cordis est ad Deum pro venia peccatorum; haec autem in aliquibus est mentalis, in aliquibus vocalis.
 
-Unde notandum, quod triplex est ratio, quare vocalis oratio est instituta. Prima et potissima est ad affectus accensionem. Unde Beda super illud Matthaei sexto[^9]: *Pater noster* etc. «Non his solis verbis oratur, sed aliis contentis sub eodem sensu, intentione cordis, affectu simplici; quae enim dicimus non eum docemus, sed nos temporis orandi recordamur». — Secunda ratio est ad intellectus instructionem. Unde Beda ibidem: «Orationem brevibus verbis composuit, quibus nec opus esset loqui ad eum qui omnia novit, sed ut noster affectus, qui cum Deo agit, disceret res, quas oraret, non verba, quae diceret». — Tertia ratio est ad faciliorem recordationem. Unde Glossa super illud Matthaei sexto: *Nolite assimilari eis* «Non apud Deum agendum est verbis, sed rebus».
+Unde notandum, quod triplex est ratio, quare vocalis oratio est instituta. Prima et potissima est ad affectus accensionem. Unde Beda super illud Matthaei sexto[^9]: *Pater noster* etc. «Non his solis verbis oratur, sed aliis contentis sub eodem sensu, intentione cordis, affectu simplici; quae enim dicimus non
+
+<!-- page 375 -->
+
+eum docemus, sed nos temporis orandi recordamur». — Secunda ratio est ad intellectus instructionem. Unde Beda ibidem: «Orationem brevibus verbis composuit, quibus nec opus esset loqui ad eum qui omnia novit, sed ut noster affectus, qui cum Deo agit, disceret res, quas oraret, non verba, quae diceret». — Tertia ratio est ad faciliorem recordationem. Unde Glossa super illud Matthaei sexto: *Nolite assimilari eis* «Non apud Deum agendum est verbis, sed rebus».
 
 Et sic patet ratio institutionis orationis vocalis, quia propter mentalem est, quam Deus praecipue acceptat et illam magis ad remissionem et satisfactionem, in qua cor magis contra peccatum intenditur. Ideo perutile est peccatoribus orationes frequentare, in quibus fiat mentio de male commissis, sicut fuit oratio Manassae.
 

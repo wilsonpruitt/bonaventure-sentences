@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 223 -->
 
 ### Quaestio III. *Utrum Spiritus sanctus mediante Filio a Patre procedat.*
@@ -60,11 +61,13 @@ Tertio quaeritur, utrum Spiritus sanctus procedat a Patre mediante Filio.
 
 **Ad argumenta in oppositum:**
 
-*Ad 1.* Ad illud ergo[^12] quod obiicitur in contrarium, quod nobilius est immediatum principium; dicendum, quod *mediatio* est tribus modis. *Tres modi mediationis.* Quaedam enim est mediatio, quae *excludit* immediationem tantum, ut quando effectus ultimus non continuatur influentiae causae prioris, sed per medium omnino producitur, priori non cooperante[^13]; et haec dicit *ordinem* et *diversitatem* agentium et *separationem*. Alio modo dicitur mediatio, prout dicit *ordinem* causarum ad invicem, *non separationem* in agendo, sed solum *diversitatem* agentium[^14] et ordinem. Tertio modo, prout dicit *ordinem*, non tamen separationem virtutum agentium nec diversitatem.
-
-*Conclusio 1.* Prima mediatio non cadit in Deo, quia Deus est causa simpliciter prima, cuius influentia est tanta, quod nulla creatura aliquid agit, eius influentia remota; et ideo nihil a[^15] Deo exit *mediate tantum*.
+*Ad 1.* Ad illud ergo[^12] quod obiicitur in contrarium, quod nobilius est immediatum principium; dicendum, quod *mediatio* est tribus modis. *Tres modi mediationis.* Quaedam enim est mediatio, quae *excludit* immediationem tantum, ut quando effectus ultimus non continuatur influentiae
 
 <!-- page 224 -->
+
+causae prioris, sed per medium omnino producitur, priori non cooperante[^13]; et haec dicit *ordinem* et *diversitatem* agentium et *separationem*. Alio modo dicitur mediatio, prout dicit *ordinem* causarum ad invicem, *non separationem* in agendo, sed solum *diversitatem* agentium[^14] et ordinem. Tertio modo, prout dicit *ordinem*, non tamen separationem virtutum agentium nec diversitatem.
+
+*Conclusio 1.* Prima mediatio non cadit in Deo, quia Deus est causa simpliciter prima, cuius influentia est tanta, quod nulla creatura aliquid agit, eius influentia remota; et ideo nihil a[^15] Deo exit *mediate tantum*.
 
 *Conclusio 2.* Secunda mediatio cadit in Deo respectu effectus producti a causa creata, quia ibi est ordo causarum et diversitas virtutum; sed tamen non est separatio, quia Deus *intime* agit, quia per se ipsum; agit[^16] nihilominus per virtutem creatam, quae ab ipso est.
 

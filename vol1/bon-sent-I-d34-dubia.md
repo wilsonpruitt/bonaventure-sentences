@@ -6,9 +6,9 @@ distinctio: 34
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the text of the Master"
-printed_pages: [595, 596, 597]
-pdf_pages: [185, 186, 187]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 595–597"
+printed_pages: [594, 595, 596]
+pdf_pages: [184, 185, 186]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 594–596"
 line_start: 17797
 line_end: 18017
 word_count_latin: 1797
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 595 -->
+<!-- page 594 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -35,6 +35,8 @@ format_version: 1
 #### DUB. I.
 
 In parte ista sunt dubitationes circa litteram et primo de hoc quod dicit Magister: *Huius dicti occasione praefati haeretici etc.* Videtur enim, quod Magister male reputet haereticos illos, qui dicebant, naturam non dici de personis. Quia videtur Damascenus dicere idem quod illi dicebant, cum dicit: «De hypostasi non est deitatem dicere»[^1]: ergo cum deitas dicat naturam, patet etc.
+
+<!-- page 595 -->
 
 **Respondeo:** Dicendum, quod verbum Damasceni, simpliciter intellectum, generat sinistrum intellectum, et qui sic intelligeret, sicut sonat, haereticus esset. Sed ipse Damascenus intelligit cum praecisione, scilicet quod deitas non dicitur de unica hypostasi tantum, immo de omnibus.
 
@@ -56,11 +58,11 @@ Item quaeritur de hoc quod dicit Magister, quod verbum Hilarii: *Non est idem na
 
 **Respondeo:** Dicendum, quod cum dicitur ab Hilario: *aliud est natura, aliud res naturae*, aut intelligitur de alietate a parte rei, sicut illi haeretici intelligebant; et sic habet veritatem solum in creaturis. Alio modo potest dicere alietatem sive differentiam secundum rationem; et sic habet veritatem in divinis, et sic intelligit Hilarius, et dicit Augustinus[^10], quod «aliud est esse Patrem, aliud esse Deum»: non, inquam, aliud secundum rem, sed aliud secundum rationem significandi et intelligendi et se habendi.
 
-<!-- page 596 -->
-
 #### DUB. V.
 
 Item quaeritur de hac responsione Magistri, quod *non debet dici persona unius Dei*, quia *nihil est in Trinitate creatum, vel serviens, vel subiectum*. Videtur enim male dicere, quia genitivus de sui ratione non importat subiectionem nec dominium: ergo non videtur sufficiens ratio. Si dicas, quod hoc venit a parte termini; hoc nihil est, quia terminus de se non importat respectum dominii.[^11]
+
+<!-- page 596 -->
 
 Item quaeritur, quare hoc nomen *essentia* non importat superexcellentiam in genitivo, sicut hoc nomen *Deus*? — Item, quare non dicitur: *Tres personae essentiae*, sicut *unius essentiae*?
 
@@ -78,19 +80,20 @@ Item quaeritur de hoc quod dicit, quod Scriptura appropriat Patri potentiam, ne 
 
 **Respondeo:** Dicendum, quod, quia propter passionem visus est fecisse stultitiam et habuisse impotentiam — propter quod Iudaeis praedicatio crucis erat in scandalum, et Graecis in stultitiam[^16] — ipse Apostolus, egregius doctor, non tantum sapientiam appropriat Christo, immo etiam virtutem, ut sic excludat a divinitate infirmitatem: et maluit ei appropriare virtutem quam potentiam, quia *virtus* dicit potentiam ultimam et summum de potentia, sicut vult Philosophus[^17], quod «virtus est ultimum de potentia»; ideo maluit ei appropriare virtutem. Nec est inconveniens ex diversis considerationibus idem modo appropriari uni, modo alii, cum aequaliter conveniat tribus. Unde Patri attribuimus potentiam, ne videatur impotens propter antiquitatem; Filio virtutem, ne videatur impotens sive debilitatus propter assumtam infirmitatem. Nihilominus tamen facienda est vis inter potentiam et virtutem, sicut dictum est trigesima secunda distinctione.[^18]
 
-<!-- page 597 -->
 
 ---
 
 ## English
 
-<!-- page 595 -->
+<!-- page 594 -->
 
 ### DOUBTS CONCERNING THE TEXT OF THE MASTER.
 
 #### DOUBT I.
 
 In this part there are doubts concerning the text, and first concerning what the Master says: *On occasion of this saying the aforesaid heretics etc.* For it seems that the Master ill-judges those heretics who said that *nature* is not predicated of the persons. Because Damascene seems to say the same thing as those said, when he says: "It is not [permitted] to predicate *deity* of the hypostasis"[^1]: therefore since *deity* says the nature, this is plain etc.
+
+<!-- page 595 -->
 
 **I respond:** It must be said that the word of Damascene, taken simply, generates a sinister understanding, and one who would so understand it as it sounds would be a heretic. But Damascene himself understands it with a precision, namely that *deity* is not predicated of one hypostasis alone, but rather of all.
 
@@ -112,11 +115,11 @@ Likewise it is asked concerning what the Master says, that the word of Hilary: *
 
 **I respond:** It must be said that when Hilary says: *nature is one thing, the thing of nature another*, either it is understood of an otherness on the side of the thing, as those heretics understood; and so it holds the truth only in creatures. In another way it can mean an otherness or difference according to reason; and so it holds the truth in divine things, and so Hilary understands it, and Augustine says[^10] that "to be Father is one thing, to be God another": not, I say, another according to the thing, but another according to the account of signifying and of understanding and of comporting.
 
-<!-- page 596 -->
-
 #### DOUBT V.
 
 Likewise it is asked concerning that response of the Master, that *one is not to say "the person of one God,"* because *nothing in the Trinity is created, or serving, or subject*. For he seems to speak ill, because the genitive does not by its own account import subjection or dominion: therefore the reason does not seem sufficient. If you say that this comes on the side of the term, this is nothing, because the term of itself does not import a respect of dominion.[^11]
+
+<!-- page 596 -->
 
 Likewise it is asked, why the noun *essentia* does not import super-excellence in the genitive, as does this noun *Deus*? — Likewise, why is it not said: *Three persons of the essence*, as [it is said] *of one essence*?
 
@@ -133,8 +136,6 @@ Likewise it is asked concerning what he says, that in these three the highest go
 Likewise it is asked concerning what he says, that Scripture appropriates power to the Father, lest he seem less powerful. This seems rather to have to be said of the Son, [namely] that [he was] less powerful, since he suffered and died: therefore power should rather be appropriated to him.
 
 **I respond:** It must be said that, because on account of the passion he was seen to have committed folly and to have had impotence — on account of which the preaching of the cross was to the Jews a scandal, and to the Greeks for folly[^16] — the Apostle himself, the eminent doctor, appropriates to Christ not only wisdom but also virtue, so as to exclude infirmity from divinity: and he preferred to appropriate to him *virtue* rather than *power*, because *virtue* says ultimate power and the highest of power, as the Philosopher will have it[^17], that "virtue is the utmost of power"; therefore he preferred to appropriate to him *virtue*. Nor is it unfitting, from diverse considerations, that the same be appropriated now to one, now to another, since it equally belongs to the three. Hence to the Father we attribute power, lest he seem impotent on account of [his] antiquity; to the Son virtue, lest he seem impotent or weakened on account of the assumed infirmity. Nevertheless force must be put on [the distinction between] power and virtue, as was said in the thirty-second distinction.[^18]
-
-<!-- page 597 -->
 
 ---
 

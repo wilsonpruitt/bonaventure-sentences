@@ -7,9 +7,9 @@ pars: 2
 type: divisio
 title_la: "Divisio textus"
 title_en: "Division of the text"
-printed_pages: [483, 484]
-pdf_pages: [503, 504]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 483–484"
+printed_pages: [483]
+pdf_pages: [503]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 483"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 53872–53917) cross-checked against vol4 p.483–484 column bands, fresh literal English translation, apparatus from raw OCR footers (1 entry anchored in this chunk; p.483 footers 1–5 belong to the prior Dub. IV chunk per body-anchor split), no scholion (2026-06-23)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 483 -->
 
 ## COMMENTARIUS IN DISTINCTIONEM XVIII.
@@ -54,7 +55,6 @@ Quinto, de communicatione cum excommunicatis.
 
 Sexto, de absolutione.
 
-<!-- page 484 -->
 
 ## English
 

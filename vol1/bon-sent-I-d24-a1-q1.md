@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum hoc nomen unus positive vel privative dicatur in divinis."
 title_en: "Whether this name 'one' is said positively or privatively in divine matters"
-printed_pages: [420, 421, 422]
-pdf_pages: [10, 11, 12]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 420–422"
+printed_pages: [420, 421, 422, 423]
+pdf_pages: [10, 11, 12, 13]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 420–423"
 has_apparatus: true
 has_scholion: true
 line_start: 355
@@ -93,6 +93,9 @@ Si autem loquamur quantum ad rem intellectam, sic unum habet respectum ad materi
 **III.** Solutiones ad 2. 3. 4. fundantur in hoc, quod unum et multa sub diversa ratione opponuntur vel privative, vel contrarie, vel relative. Respectu ad materiam unum privat divisionem et multitudinem actualem, ad quam ratione materiae est in potentia; respectu ad formam, quae tum esse tum unum esse confert, unum sumitur positive et contrarie ad multa; respectu *« ad actum consequentem qui est mensurare »*, cum unum sit mensura multorum, accipitur relative; nam sic est pars multitudinis et non privatio. Haec oppositio relativa ad multitudinem pertinet ad genus imperfecte relativorum, quae nec semper sunt simul, nec unum ab alio dependet; cuius exemplum est in scientia et scibili. — De hac specie relationis cf. infra d. 30. q. 3. et Scholion.
 
 Haec doctrina Seraphici amplius explicatur a B. Alberto M. (hic a. 3.) his verbis: *« Dicendum, quod est unum indivisibile reductum ad materiam vel dispositionem materiae, et unum reductum ad naturam formae, sicut dicimus continuitate unum; et cum dicimus continuitate unum, dicimus materia unum et forma unum, quia continuitas dispositio materiae est. Quidquid autem continuitate est unum, potentia est multa; omnis autem potentia in genere privationis est, praecipue potentia materiae, quae est potentia continui; quod patet, quia continuum potentia passiva multum est, et non potentia activa. Unum ergo reductum ad materiae unitatem oppositionem habet ad multum, sicut privatio ad habitum; quia talis unitas susceptibilis est multitudinis; et haec est intentio Philosophi et commenti (commentatoris) hoc dicentis. Unum autem, quod reductum est ad formam, habet tres considerationes, scil. secundum formalem rationem unius, et secundum id quod est, et secundum id quod est proximum et consequens ipsum. Primo modo consideratum habet rationem contrarietatis ad multum, quia utrumque ponitur in specie, et mutuo se expellunt ab eodem susceptibili... Si autem accipiatur unum secundum id quod est, ipsum nullam habet oppositionem ad multum, sed potius est principium multi et salvatur substantialiter in ipso multo. Et hoc attendit Avicenna dicens, quod non habet oppositionem, quia nec privatio facit habitum nec salvatur in ipso... Si accipiatur unum secundum rationem proximo se consequentem, quae est ratio mensurae; tunc unum, quod est certum, est mensurans multum, quod est incertum; et sic opponuntur ut mensura et mensuratum. Et hoc intendit Aristoteles in X. Primae philosophiae et Commentator ibidem et Avicenna in sua Metaphysica dicentes, quod opponuntur relative unum et multum. Sed distinguitur ibidem in relativis, quod quaedam sunt, quorum utrumque dependet ad alterum, et illorum utrumque ponit reliquum, ut pater et filius, et dominus et servus; quaedam autem sunt, quorum unum dependet ad alterum, et non e converso, et ideo ibi unum ponit alterum et non e converso, ut scientia et scibile; et sic opponuntur relative unum et multum, quia multum ponit unum et non convertitur ».*
+
+<!-- page 423 -->
+
 
 ---
 

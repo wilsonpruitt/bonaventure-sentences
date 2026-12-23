@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 152 -->
 
 ### Quaestio II. *Utrum persona Christi sit una unitate simplici, an composita.*
@@ -71,7 +72,11 @@ Alio modo dicitur compositio *large* simul-cum-alio-positio; et sic personalis u
 
 ### Scholion
 
-**I.** Haec quaestio solvit dubium illud, utrum et quo sensu approbari possint verba secundi articuli secundae opinionis (cfr. supra *Praenotata post divisionem textus*), quod persona Verbi post incarnationem facta sit composita. Constat autem, quod compositio in illo ente, quod vocatur Christus, est prorsus singularis, et quod respectu personae divinae hic terminus purificandus est ab illis imperfectionibus, quae propriae et naturali compositioni inhaerent. Hinc antiqui magistri evitabant Christi personam nominare proprie compositam, nec compositionem admittebant nisi « in sensu largo », id est, ut sit compositio *ad* hoc sive *cum* hoc, non compositio *ex* his. Similiter praeferebant dicere, hypostasim Christi esse *in* duabus naturis, quam dicere, *ex* duabus naturis. In hoc etiam S. Thom. (hic q. 2. a. 3.) concordat cum nostro Doctore dicens: « Persona Christi post incarnationem potest dici aliquo modo composita, in quantum ibi salvatur aliqua conditio compositi; non tamen est ibi vera ratio compositionis, quia deficit ibi altera conditio; unde etiam non est in usu modernorum » etc. Idem tamen in Sum. (III. q. 2. a. 4.) et praecipue Aegid. R. penitus approbare videntur sententiam multorum auctorum recentium, qui, innixi dictis Patrum Graecorum et Conciliorum, praesertim can. 8. et 4. Concilii V. oecumenici, determinate docent, terminum ex hac unione resultantem esse personam proprie compositam, sed eminentiore modo, quam res naturales compositae sint. — Sed in re ipsa vix dissentit S. Bonaventura.
+**I.** Haec quaestio solvit dubium illud, utrum et quo sensu approbari possint verba secundi articuli secundae opinionis (cfr. supra *Praenotata post divisionem textus*), quod persona Verbi post incarnationem facta sit composita. Constat autem, quod compositio in illo ente, quod vocatur Christus, est prorsus singularis, et quod respectu personae divinae hic terminus purificandus est ab illis imperfectionibus, quae propriae et naturali compositioni inhaerent. Hinc antiqui magistri evitabant Christi personam nominare proprie compositam, nec compositionem admittebant nisi « in sensu largo », id est, ut sit compositio *ad* hoc sive *cum* hoc, non compositio *ex* his. Similiter praeferebant dicere, hypostasim Christi esse *in* duabus naturis, quam
+
+<!-- page 154 -->
+
+dicere, *ex* duabus naturis. In hoc etiam S. Thom. (hic q. 2. a. 3.) concordat cum nostro Doctore dicens: « Persona Christi post incarnationem potest dici aliquo modo composita, in quantum ibi salvatur aliqua conditio compositi; non tamen est ibi vera ratio compositionis, quia deficit ibi altera conditio; unde etiam non est in usu modernorum » etc. Idem tamen in Sum. (III. q. 2. a. 4.) et praecipue Aegid. R. penitus approbare videntur sententiam multorum auctorum recentium, qui, innixi dictis Patrum Graecorum et Conciliorum, praesertim can. 8. et 4. Concilii V. oecumenici, determinate docent, terminum ex hac unione resultantem esse personam proprie compositam, sed eminentiore modo, quam res naturales compositae sint. — Sed in re ipsa vix dissentit S. Bonaventura.
 
 **II.** Praeter laudatum S. Thomam: Alex. Hal., S. p. III. q. 6. a. 2. m. 5. — Scot., in utroque Scripto hic q. 3. — B. Albert., hic a. 6. — Petr. a Tar., hic q. 3. a. 3. — Richard. a Med., hic a. 2. q. 3. — Aegid. R., hic q. 3. a. 3. — Durand., hic q. 3. — Dionys. Carth., hic q. 8. — Biel, hic q. 1.
 

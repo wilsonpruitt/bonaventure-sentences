@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum contingat caritatis habitum in patria dilatari"
 title_en: "Whether it happens that the habit of charity is dilated in the fatherland"
-printed_pages: [691, 692]
-pdf_pages: [713, 714]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 691–692"
+printed_pages: [690, 691, 692]
+pdf_pages: [712, 713, 714]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 690–692"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from 450 dpi PDF column bands (Vol III PDF-priority inversion) over IA djvu OCR (raw lines 47964–48064), fresh literal English, 12-entry NOTAE apparatus (p.691 nn.1–10 → [^1]–[^10]; p.692 nn.1–2 → [^11]–[^12]), scholion = redirect to a3-q1 §II (2026-06-12)"
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 691 -->
+
+<!-- page 690 -->
 
 ### Quaestio II. *Utrum caritas habeat in patria dilatari.*
 
@@ -33,6 +34,8 @@ Secundo quaeritur, utrum caritas habeat in patria dilatari. Et quod sic, videtur
 1. De perfectione caritatis est latitudo[^1]: si igitur caritas in patria efficietur perfectior, necessario sequitur, quod efficietur latior.
 
 2. Item, quanto Deus magis habitat in corde, tanto magis cor hominis dilatatur ad bona[^2]; sed excellentiori modo habitabit Deus in homine in statu patriae quam in statu viae: igitur habitus caritatis in patria plus habet de latitudine.
+
+<!-- page 691 -->
 
 3. Item, quanto virtus et bonitas est maior, tanto eius diffusio est amplior et liberalior[^3]; sed in patria crescet caritas secundum virtutem et bonitatem: igitur et per consequens crescet secundum communicationis amplitudinem.
 
@@ -58,7 +61,11 @@ Concedendum est igitur, quod caritas in patria dilatabitur quantum ad liberalita
 
 2. Ad illud quod obiicitur, quod nunc diligimus praescitos et praedestinatos, in patria tantum praedestinatos; iam patet responsio: quia loquitur de latitudine ex parte *numerositatis diligibilium*. *Praeterea*, cum erit completus numerus electorum et collectus in unum, ita quod quilibet eorum notus erit cuilibet, plures habebit tunc caritas, erga quos possit et habeat affici *specialiter* et distincte, quam habeat in statu viae.
 
-3. Ad illud quod obiicitur de inimicis, similiter respondendum est. Hoc enim accidit, quia illi qui sunt in patria, inimicos non habent, quin sint beatificabiles; vel non habebunt post diem iudicii alios <!-- page 692 -->inimicos quam damnatos; si tamen haberent, amplius eos diligerent, quam faciebant, cum essent in statu viae.
+3. Ad illud quod obiicitur de inimicis, similiter respondendum est. Hoc enim accidit, quia illi qui sunt in patria, inimicos non habent, quin sint beatificabiles; vel non habebunt post diem iudicii alios
+
+<!-- page 692 -->
+
+inimicos quam damnatos; si tamen haberent, amplius eos diligerent, quam faciebant, cum essent in statu viae.
 
 4. Ad illud quod ultimo obiicitur de numero diligendorum, iam responsum est; quia non dicimus, caritatem dilatari propter diligendorum numerositatem, sed propter maiorem affectus liberalitatem. *Praeterea*, ratio illa non cogit, quia, quamvis non sint plura diligenda in *generalitate* quam quatuor[^11], in *speciali* tamen et in particulari nihil impedit, diligendorum numerum augmentari; ad quae omnia, cum caritas familiariter et intense convertitur, non immerito dicitur dilatari[^12].
 

@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 748 -->
 
 ### Articulus unicus.
@@ -54,9 +55,11 @@ Secundo quaeritur, utrum Deus possit in omne aliud, in quod potest omne agens cr
 
 3. Item, homo potest peccare, Deus autem non potest: ergo etc. Quodsi potest peccare, potest esse malus; quod est inconveniens. Si dicas, quod hoc *posse* non est potentiae; contra: Augustinus *de Civitate Dei*[^8]: «Melior est natura, quae potest peccare, quam quae non potest peccare»: ergo *posse peccare* spectat ad nobilitatem et perfectionem naturae, ergo non dicit impotentiam.
 
-4. Item, homo potest currere et comedere; Deus hoc non potest: ergo etc. Si dicas, quod hoc est impotentiae; contra: omne illud quod dicit positionem, est a potentia, quae vere est potentia; sed currere et comedere non dicunt actus privativos, sed positivos[^9]: ergo sunt a potentia, in quantum potens est, non in quantum impotens: ergo manifestum est etc.
+4. Item, homo potest currere et comedere; Deus hoc non potest: ergo etc. Si dicas, quod hoc est impotentiae; contra: omne illud quod dicit positionem, est a potentia, quae vere est potentia; sed currere et comedere non dicunt actus privativos, sed positivos[^9]:
 
 <!-- page 749 -->
+
+ergo sunt a potentia, in quantum potens est, non in quantum impotens: ergo manifestum est etc.
 
 ### Conclusio.
 
@@ -83,6 +86,7 @@ Si ergo quaeratur, utrum Deus possit omne quod potest aliud agens; respondendum 
 ---
 
 ## English
+
 <!-- page 748 -->
 
 ### Article unique.
@@ -109,9 +113,11 @@ Secondly it is asked whether God can [do] everything else, in [respect of] which
 
 3. Likewise, a man can sin, but God cannot: therefore etc. But if [God] can sin, he can be evil; which is unfitting. If you say that this *being-able* does not [belong] to power; on the contrary: Augustine, *On the City of God*[^8]: «Better is the nature which can sin than [the nature] which cannot sin»: therefore *being-able-to-sin* pertains to the nobility and perfection of nature, therefore it does not bespeak impotence.
 
-4. Likewise, a man can run and eat; God cannot [do] this: therefore etc. If you say that this [belongs] to impotence; on the contrary: every [thing] which bespeaks position [a positive state] is from power, which is truly a power; but to run and to eat do not bespeak privative acts, but positive [ones][^9]: therefore they are from power, insofar as it is powerful, not insofar as it is impotent: therefore it is manifest etc.
+4. Likewise, a man can run and eat; God cannot [do] this: therefore etc. If you say that this [belongs] to impotence; on the contrary: every [thing] which bespeaks position [a positive state] is from power, which is truly a power; but to run and to eat do not bespeak privative acts, but positive [ones][^9]:
 
 <!-- page 749 -->
+
+therefore they are from power, insofar as it is powerful, not insofar as it is impotent: therefore it is manifest etc.
 
 ### Conclusion.
 
@@ -125,7 +131,9 @@ If therefore it be asked whether God can [do] everything that another agent can 
 
 **To the arguments to the contrary:**
 
-*To 1, 2, 4.* To that which is objected, that he cannot receive things nor the likenesses of things; it must be said to this and to all [the things] of which [the opponent] objects, that that *being-able* does not [belong] to perfect power. According to this it must be understood that there is *power wholly sufficient and active*, as the power of producing things; and there is *purely passive power*, as the power of receiving; and there is *defective power*, as the power of sinning; and there is *power partly active, partly passive*, as the power of walking; and there is *power partly active and partly defective*, as the power of undergoing punishment[^14]; and *power partly passive and partly defective*, as the power of dying. — It must therefore be said that none of these can God [do] *in himself*; for although they are powers of some [thing], yet they derogate from the perfection of power. Nor is the case similar with knowledge, since *the known* does not diminish from the account (*ratio*) of knowledge, as *the possible* [does] from the account of pow<!-- page 750 -->er, because *the known* is not caused by knowledge, as *the possible* [is] by power.
+*To 1, 2, 4.* To that which is objected, that he cannot receive things nor the likenesses of things; it must be said to this and to all [the things] of which [the opponent] objects, that that *being-able* does not [belong] to perfect power. According to this it must be understood that there is *power wholly sufficient and active*, as the power of producing things; and there is *purely passive power*, as the power of receiving; and there is *defective power*, as the power of sinning; and there is *power partly active, partly passive*, as the power of walking; and there is *power partly active and partly defective*, as the power of undergoing punishment[^14]; and *power partly passive and partly defective*, as the power of dying. — It must therefore be said that none of these can God [do] *in himself*; for although they are powers of some [thing], yet they derogate from the perfection of power. Nor is the case similar with knowledge, since *the known* does not diminish from the account (*ratio*) of knowledge, as *the possible* [does] from the account of power, because *the known* is not caused by knowledge, as *the possible* [is] by power.
+
+<!-- page 750 -->
 
 *To 3.* To that, however, which is said of the power of sinning, it must be understood that if *to sin* bespeaks an effect with deformity, or an act, then it bespeaks not only a defective power but [a power] active by reason of the substrate act, and thus it bespeaks nobility; if [it bespeaks the act] by reason of the deformity, then it bespeaks simply a defect. In whatever mode, however, it be said, since it always involves a defect, it in no way befits God.
 

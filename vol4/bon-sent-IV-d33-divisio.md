@@ -6,11 +6,11 @@ distinctio: 33
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum"
 title_en: "Division of the text and treatment of the questions"
-printed_pages: [746, 747]
-pdf_pages: [766, 767]
+printed_pages: [746]
+pdf_pages: [766]
 line_start: 80296
 line_end: 80365
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 746–747"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 746"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from vol4 PDF bands (raw L80296–80365), literal English, full apparatus (2 entries) (2026-07-12)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 746 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XXXIII.
@@ -55,8 +56,6 @@ Primo quaeritur, utrum contra legem naturae sit habere concubinam.
 Secundo, utrum contra legem naturae sit, quod unus homo habeat plures uxores.
 
 Tertio quaeritur, utrum Deus debuerit in hoc dispensare, quod licitum esset homini habere concubinas.
-
-<!-- page 747 -->
 
 ### ARTICULUS I.
 ### *De continentia coniugali in antiquis.*

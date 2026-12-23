@@ -8,9 +8,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum Deus potuerit facere mundum antiquiorem"
 title_en: "Whether God could have made the world older"
-printed_pages: [788, 789, 790]
-pdf_pages: [378, 379, 380]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 788–790"
+printed_pages: [787, 788, 789, 790]
+pdf_pages: [377, 378, 379, 380]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 787–790"
 has_scholion: true
 has_apparatus: true
 line_start: 36503
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 788 -->
+<!-- page 787 -->
 
 ### Quaestio IV.
 #### *Utrum Deus potuerit facere mundum antiquiorem.*
@@ -42,7 +42,11 @@ Quarto quaeritur, utrum potuerit facere mundum antiquiorem. Et quod sic, videtur
 
 3. Item, divina essentia et potentia fuit ante temporis principium; aut ergo fuit potens producere ante, aut non. Si non: ergo erat impotens; si sic: ergo potuit facere mundum, antequam faceret.
 
-4. Item, ego quaero, utrum potuerit facere post. Si sic; sed non est maior ratio de post quam de ante: ergo pari ratione potuit facere ante. Aut si non potuit post, nec ante, et ita necesse fuit quod tunc: ergo videtur, quod compulsus et non voluntarius mundum fecerit tunc.
+4. Item, ego quaero, utrum potuerit facere post. Si sic; sed non est maior ratio de post quam de ante: ergo pari ratione potuit facere ante. Aut si non
+
+<!-- page 788 -->
+
+potuit post, nec ante, et ita necesse fuit quod tunc: ergo videtur, quod compulsus et non voluntarius mundum fecerit tunc.
 
 **Sed contra:**
 
@@ -109,7 +113,11 @@ In the fourth place it is asked whether [God] could have made the world older. A
 
 3. Likewise, the divine essence and power existed before the beginning of time; therefore either it was able to produce before, or not. If not, then it was impotent; if so, then it could have made the world before he made it.
 
-4. Likewise, I ask whether he could have made [it] later. If so, but there is no greater reason about "later" than about "earlier": therefore by parallel reasoning he could have made [it] earlier. Or if he could not [make it] later, neither earlier, and so it was necessary that [it be] then: therefore it seems that he made the world then under compulsion and not voluntarily.
+4. Likewise, I ask whether he could have made [it] later. If so, but there is no greater reason about "later" than about "earlier": therefore by parallel reasoning he could have made [it] earlier. Or if he could not [make it] later, neither earlier, and so it was necessary that [it be] then:
+
+<!-- page 788 -->
+
+therefore it seems that he made the world then under compulsion and not voluntarily.
 
 **On the contrary:**
 
@@ -129,11 +137,11 @@ In the fourth place it is asked whether [God] could have made the world older. A
 
 The first I believe to be impossible without qualification, since it implies a contradiction in itself. For from this, that [the world] is posited to be made, it is posited to have a beginning. But from this, that it is posited to be eternal, it is posited not to have a beginning. Hence it is the same to ask whether God could have made [the world] before the world[^5], [as to ask] whether the world, having a beginning, would not have a beginning: and this includes both parts of a contradiction.
 
-Similarly, as to the second sense, it seems impossible to some, because it implies in itself an opposition, since priority or antiquity begins together with time. For in eternity there is no before and after; and time begins of necessity together with the world, just as situation begins together with place, and place [together] with the first sphere. Hence just as, if it were asked whether the first sphere could be made higher, there would be no question at all[^6], indeed it would imply a contradiction, namely that outside every place there be a place — and this comes from a false imagination, because one imagines the whole world to be in local space, just as we imagine the earth to be surrounded by water — likewise it must be understood in the present case, that it is an implication of contradiction and comes from a false imagination, because we imagine a duration of time to have existed before the beginning of the world, in which the world could have been made before. Hence just as[^7], if it be asked whether the whole world could be made outside the whole world, or above, or below, [it is asked], the question is foolish and implies opposites and comes from a bad imagination: in this way they respond, if it be asked whether the world could be made before or older. Hence they say that, if something had preceded, measuring beforehand temporally, [the world] could indeed have been made before[^8]; similarly, if there were a place outside, [the world] could have been made higher. — But the reason for this bad imagination is: for when we imagine eternity to have existed for an infinity before time, we understand it as a kind of extended duration, in which there are diverse "nows", in any one of which time could have been made. But this is altogether nothing, because eternity is a most simple "now", in which no diversity at all falls[^9]. — Therefore it must be granted, as the reasons adduced to this [conclusion] prove, that just as he could not make the world in another place, since [the world] is not in a place[^10], so neither before, since there is no antiquity except in [the world]. — To that which is objected, that with God there is no force in any amount of time, and that his power does not depend etc.; they say to all [these objections] by a single response, that although the divine power is bound to nothing, nevertheless
+Similarly, as to the second sense, it seems impossible to some, because it implies in itself an opposition, since priority or antiquity begins together with time. For in eternity there is no before and after; and time begins of necessity together with the world, just as situation begins together with place, and place [together] with the first sphere. Hence just as, if it were asked whether the first sphere could be made higher, there would be no question at all[^6], indeed it would imply a contradiction, namely that outside every place there be a place — and this comes from a false imagination, because one imagines the whole world to be in local space, just as we imagine the earth to be surrounded by water — likewise it must be understood in the present case, that it is an implication of contradiction and comes from a false imagination, because we imagine a duration of time to have existed before the beginning of the world, in which the world could have been made before. Hence just as[^7], if it be asked whether the whole world could be made outside the whole world, or above, or below, [it is asked], the question is foolish and implies opposites and comes from a bad imagination: in this way they respond, if it be asked whether the world could be made before or older. Hence they say that, if something had preceded, measuring beforehand temporally, [the world] could indeed have been made before[^8]; similarly, if there were a place outside, [the world] could have been made higher. — But the reason for this bad imagination is: for when we imagine eternity to have existed for an infinity before time, we understand it as a kind of extended duration, in which there are diverse "nows", in any one of which time could have been made. But this is altogether nothing, because eternity is a most simple "now", in which no diversity at all falls[^9]. — Therefore it must be granted, as the reasons adduced to this [conclusion] prove, that just as he could not make the world in another place, since [the world] is not in a place[^10], so neither before, since there is no antiquity except in [the world]. — To that which is objected, that with God there is no force in any amount of time, and that his power does not depend etc.;
 
 <!-- page 789 -->
 
-a thing having a beginning cannot be made without a beginning, and a temporal [thing] not without time, and the first temporal [thing] cannot be made except in the beginning of time, and the beginning of time only in the beginning of time. For the opposite does not state a power, but rather a contradiction and a repugnance. Yet it is not bound to make in this way [only], because it could entirely not make. Hence just as the question is foolish if it be asked whether he could[^11] have made the beginning of time before the beginning of time; similarly also the aforesaid.
+they say to all [these objections] by a single response, that although the divine power is bound to nothing, nevertheless a thing having a beginning cannot be made without a beginning, and a temporal [thing] not without time, and the first temporal [thing] cannot be made except in the beginning of time, and the beginning of time only in the beginning of time. For the opposite does not state a power, but rather a contradiction and a repugnance. Yet it is not bound to make in this way [only], because it could entirely not make. Hence just as the question is foolish if it be asked whether he could[^11] have made the beginning of time before the beginning of time; similarly also the aforesaid.
 
 But since it seems harsh to say that God could not make the world older, and that[^12] he could have made another world, but only this one; therefore others say that, just as God could make the world larger, so also he could make it older without any distinction. — Yet this is not entirely similar, because God could make heaven larger and more distant from the earth, the nature of each being preserved; but if God be understood to have made it so that this *now* be further removed from the beginning of time, that *now* is understood to be another[^13], because even if the world be understood to have been made before, still it would not be older with respect to this *now*, since it would be just as distant as it is from the beginning; and so it would not be older.
 
@@ -153,11 +161,11 @@ In another mode the adverbial determination can fall outside the *ampliatio* of 
 
 **I.** Besides the principal question, another question is briefly resolved, namely whether the world could be created from eternity. If the words *from eternity* are not joined with the verb *could*, but with the terms *the world be created*, that is, as is said here (at 2.), by adding *the infinite on the prior side* not according to *potency*, but according to *act*; then the holy Doctor here and in II *Sent.* d. 1, p. 1, a. 1, q. 2, altogether denies that it is possible for anything to be created from eternity. To him consent Richard of Middleton, Henry of Ghent, and very many others, especially of our age. Others, however, with St. Thomas and Scotus (who however remains in doubt), with Aristotle as guide, judge that the arguments drawn from reason do not sufficiently prove this impossibility.
 
-**II.** As for the question whether the world, which is supposed to be created
+**II.**
 
 <!-- page 790 -->
 
-*not from eternity*, could have been created *earlier* than it has been created in this order of providence, the first opinion responds negatively; or rather some affirm the question itself to be irrational, inasmuch as the question itself falsely supposes that there was time before the beginning of the world. But that the question can be reasonably posed is clear, if we place the beginning of measuring duration not in *the beginning of our world*, but in *this moment* in which we live, that is, if we ask whether the duration of the world from the present instant up to the beginning of the world could be greater. To this the holy Doctor rightly responds with a distinction. For the *now* of present time, if it were further distant from the beginning of time (and also the *first now*), would not be the *same now*, but *another*; because to the world, which is supposed [to exist] before the course of our time, also *another time* would be ordered, and then there would also be *another world*, which God could have made. But if the *same now* present and the *same beginning* of time is supposed, then the creation of the world would fall *outside time*, if the real world were older; which is impossible.
+As for the question whether the world, which is supposed to be created *not from eternity*, could have been created *earlier* than it has been created in this order of providence, the first opinion responds negatively; or rather some affirm the question itself to be irrational, inasmuch as the question itself falsely supposes that there was time before the beginning of the world. But that the question can be reasonably posed is clear, if we place the beginning of measuring duration not in *the beginning of our world*, but in *this moment* in which we live, that is, if we ask whether the duration of the world from the present instant up to the beginning of the world could be greater. To this the holy Doctor rightly responds with a distinction. For the *now* of present time, if it were further distant from the beginning of time (and also the *first now*), would not be the *same now*, but *another*; because to the world, which is supposed [to exist] before the course of our time, also *another time* would be ordered, and then there would also be *another world*, which God could have made. But if the *same now* present and the *same beginning* of time is supposed, then the creation of the world would fall *outside time*, if the real world were older; which is impossible.
 
 Explicitly and in the same opinion as the Seraphic [Doctor], the following treat this question: Petrus a Tarantasia, here q. *unica*, a. 4. — Blessed Albert, here a. 1. — Richard of Middleton, here q. 3.
 

@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Pater et Filius diligant se Spiritu sancto"
 title_en: "Whether the Father and the Son love each other by the Holy Spirit"
-printed_pages: [555, 556, 557]
-pdf_pages: [145, 146, 147]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 555–557"
+printed_pages: [556, 557, 558, 559]
+pdf_pages: [146, 147, 148, 149]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 556–559"
 has_scholion: true
 has_apparatus: true
 line_start: 13947
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 555 -->
+<!-- page 556 -->
 
 ### Articulus I.
 #### *De locutione: Pater et Filius diligunt se Spiritu sancto.*
@@ -43,7 +43,11 @@ Quod autem[^1] sit admittenda, ostenditur auctoritate et ratione.
 
 2. Item, Hieronymus super Psalmum decimum septimum[^3]: «Spiritus sanctus est amor Patris ad Filium et Filii ad Patrem»; sed amore qui est Patris ad Filium, Pater amat Filium, et e converso: ergo etc.
 
-3. Item, Bernardus *de Amore Dei*[^4]: «Amas te, inquit, amabilis Domine, cum a Patre et Filio procedit Spiritus sanctus, amor Patris ad Filium, et Filii ad Patrem, et tantus amor, ut sit unitas».
+3. Item, Bernardus *de Amore Dei*[^4]: «Amas te, inquit, amabilis Domine, cum a Patre et Filio procedit Spiritus
+
+<!-- page 557 -->
+
+sanctus, amor Patris ad Filium, et Filii ad Patrem, et tantus amor, ut sit unitas».
 
 4. Item, ratione ostenditur sic: Magister Hugo de sancto Victore facit talem rationem in epistola quadam ad Bernardum[^5]: «Si recte diceris amare amore, qui a te procedit, cur non Pater et Filius recte dicuntur amare amore, qui ab ipsis procedit»? — Et iterum ibidem: «Si Spiritus sanctus esset amor cordis tui, sicut Patris et Filii, quis, quaeso, posset negare, Spiritu sancto, hoc est amore tuo, te diligere»?
 
@@ -65,13 +69,15 @@ Quod autem[^1] sit admittenda, ostenditur auctoritate et ratione.
 
 6. Item, si tenetur notionaliter, quaero, pro qua notione? Non est dare nisi spirationem: aut ergo *active*, aut *passive*. Si *active*: ergo idem est *diligunt se* quod *spirant*; sed haec est falsa: *spirant Spiritu sancto*[^10], ergo et prima. Si *passive*; contra: illa non praedicatur de Patre et Filio, sed de solo Spiritu sancto. Si dicas, quod denominative praedicatur; contra: omnis proprietas, quae de persona praedicatur in divinis in concretione, praedicatur et in abstractione[^11]: ergo cum processio non conveniat Patri et Filio in abstractione: ergo nec denominative.
 
-<!-- page 556 -->
-
 ### Conclusio.
 
 > *Ista locutio falsa est, si tenetur essentialiter; vera autem, si tenetur notionaliter.*
 
-**Respondeo:** Ad praedictorum intelligentiam notandum, quod quidam praedictam locutionem simpliciter negaverunt et dixerunt, omnes consimiles retractatas esse a beato Augustino in sua simili, in hac scilicet: «Pater est sapiens sapientia genita[^12]». — Sed haec solutio non potest stare, quia non solum Augustinus eam dicit, sed etiam alii Sancti, quorum dicta Augustinus non retractat.
+**Respondeo:** Ad praedictorum intelligentiam notandum, quod quidam praedictam locutionem simpliciter negaverunt et dixerunt, omnes consimiles retractatas esse a beato Augustino in sua simili, in hac scilicet: «Pater est sapiens sapientia genita[^12]». — Sed haec solutio non potest stare, quia non solum Augustinus eam dicit, sed etiam alii Sancti, quorum dicta Augustinus
+
+<!-- page 558 -->
+
+non retractat.
 
 Ideo fuerunt alii, qui eam simpliciter concesserunt dicentes, hanc locutionem debere intelligi per *appropriationem*, non per *proprietatem*, ut sit sensus: Pater et Filius diligunt se amore, qui appropriatur Spiritui sancto. — Sed ista solutio non potest stare, quia tunc similiter haec esset concedenda: Pater et Filius sunt boni Spiritu sancto; cum Spiritui sancto approprietur bonitas, quae tamen nullo modo conceditur. Igitur prima opinio non potest stare, quae simpliciter tales locutiones negat, cum multiplex auctoritas eas dicat; similiter sequens, quae eas simpliciter concedit, non potest stare, cum multiplex ratio contradicat.
 
@@ -89,7 +95,7 @@ Ex hoc patent tria prima. Nam primum, secundum, tertium procedit secundum quod *
 
 *Ad illud quod ultimo obiicitur*, pro qua notione stat: patet, quod stat pro communi spiratione; tamen non licet pro eo ponere verbum *spirandi*, quia alio modo importat illam notionem. Unde sicut conceditur haec: *Pater dicit Verbo*, non tamen haec: *Pater generat Filio*, et tamen *dicere* importat ipsam generationem; sic in proposito intelligendum est.
 
-<!-- page 557 -->
+<!-- page 559 -->
 
 ### Scholion
 
@@ -103,7 +109,7 @@ Ex hoc patent tria prima. Nam primum, secundum, tertium procedit secundum quod *
 
 ## English
 
-<!-- page 555 -->
+<!-- page 556 -->
 
 ### Article I. *On the manner of speaking: "The Father and the Son love each other by the Holy Spirit."*
 ### Question I. *Whether the Father and the Son love each other by the Holy Spirit.*
@@ -114,7 +120,11 @@ That this manner of speaking[^1] is to be admitted is shown from authority and f
 
 2. Likewise, Jerome on Psalm seventeen[^3]: "The Holy Spirit is the love of the Father toward the Son and of the Son toward the Father"; but by the love which is of the Father toward the Son, the Father loves the Son, and conversely: therefore etc.
 
-3. Likewise, Bernard *On the Love of God*[^4]: "You love yourself, he says, lovable Lord, when from the Father and the Son there proceeds the Holy Spirit, the love of the Father toward the Son, and of the Son toward the Father, and so great a love that it is unity."
+3. Likewise, Bernard *On the Love of God*[^4]:
+
+<!-- page 557 -->
+
+"You love yourself, he says, lovable Lord, when from the Father and the Son there proceeds the Holy Spirit, the love of the Father toward the Son, and of the Son toward the Father, and so great a love that it is unity."
 
 4. Likewise, by reason it is shown thus: Master Hugh of St. Victor makes such an argument in a certain letter to Bernard[^5]: "If you are rightly said to love by the love which proceeds from you, why are not the Father and the Son rightly said to love by the love which proceeds from them?" — And again in the same place: "If the Holy Spirit were the love of your heart, as he is of the Father and of the Son, who, I ask, could deny that you love yourself by the Holy Spirit, that is, by your love?"
 
@@ -136,13 +146,13 @@ That this manner of speaking[^1] is to be admitted is shown from authority and f
 
 6. Likewise, if it is taken notionally, I ask, for which notion? There is none to give except spiration: either then *actively*, or *passively*. If *actively*: then *they love each other* is the same as *they spirate*; but this is false: *they spirate by the Holy Spirit*[^10], therefore the first one as well. If *passively*; on the contrary: that [passive spiration] is not predicated of the Father and the Son, but of the Holy Spirit alone. If you say that it is predicated denominatively; on the contrary: every property which is predicated of a person in the divine in the concrete is predicated also in the abstract[^11]: therefore since procession does not belong to the Father and the Son in the abstract: therefore neither denominatively.
 
-<!-- page 556 -->
-
 ### Conclusion.
 
 > *This manner of speaking is false, if it is taken essentially; but true, if it is taken notionally.*
 
 **I respond:** For the understanding of what has been said, it must be noted that some have simply denied the foregoing locution and have said that all such [locutions] were retracted by blessed Augustine in another similar to this one, namely: "the Father is wise by begotten wisdom"[^12]. — But this solution cannot stand, since not only does Augustine speak it, but also other Saints, whose statements Augustine does not retract.
+
+<!-- page 558 -->
 
 Therefore there were others who simply conceded it, saying that this locution must be understood by *appropriation*, not by *property*, so that the sense is: the Father and the Son love each other by the love which is appropriated to the Holy Spirit. — But this solution cannot stand either, since then this likewise would have to be conceded: "the Father and the Son are good by the Holy Spirit"; since goodness is appropriated to the Holy Spirit, which nevertheless is in no way conceded. Therefore the first opinion cannot stand, which simply denies such locutions, since manifold authority asserts them; likewise the next, which simply concedes them, cannot stand, since manifold reason contradicts.
 
@@ -158,9 +168,11 @@ From this the first three are clear. For the first, second, third proceed accord
 
 *To that which is objected*, that *to love by the Holy Spirit* belongs to the three and is said with respect to the creature; it must be said that it does not belong to the three by reason of the spiration which it imports; and therefore, although it be said with respect to the creature, nevertheless it is not said wholly essentially, but connotes something essential; yet it expresses a notion by reason of the relation which it imports to a person, as was said above of the Word and the Gift.
 
-*To that which is objected last*, for which notion it stands: it is clear that it stands for common spiration; nevertheless it is not allowed to substitute for it the verb *to spirate*, since that imports the same notion in another way. Whence just as this is conceded: *the Father speaks by the Word*, but not this: *the Father generates by the Son*, although *to speak* imports generation itself; so it must be understood in the case proposed.
+*To that which is objected last*, for which notion it stands: it is clear that it stands for common spiration; nevertheless it is not allowed to substitute for it the verb *to spirate*, since that imports the same notion in another way. Whence just as this is conceded: *the Father speaks by the Word*, but not this: *the Father generates by the Son*, although *to speak* imports generation itself;
 
-<!-- page 557 -->
+<!-- page 559 -->
+
+so it must be understood in the case proposed.
 
 ### Scholion
 

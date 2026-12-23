@@ -7,11 +7,11 @@ pars: 2
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the Master's text (Part II)"
-printed_pages: [175, 176]
-pdf_pages: [277, 278]
+printed_pages: [174, 175, 176]
+pdf_pages: [276, 277, 278]
 line_start: 35295
 line_end: 35560
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 175–176"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 174–176"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin body verified against IA djvu OCR (raw lines 35295–35560), 6-dubium structure, full apparatus rebuilt from raw OCR (21 entries: p. 175 = 15 footers across two banded sequences, p. 176 = 6 footers); page-marker for p. 176 corrected to land between Solutio 1 opener and the (a)–(d) enumeration; sweep-audit 2026-05-08 had corrected fn[^5/^12] (Aug. V de Trin. c. 8 n. 9, not c. 1 n. 2); rebuild 2026-05-10"
@@ -25,7 +25,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 175 -->
+<!-- page 174 -->
 
 ### Dubia circa litteram Magistri
 
@@ -41,7 +41,11 @@ In parte ista circa litteram incidit hic[^1] quaestio *de ordine*. Cum enim comp
 
 Item quaeritur de hoc quod dicit in littera: *«Eademque proprie ac vere simplex, quia nec habet compositionem partium»* etc. Videtur enim superflua dicere, quia *simplex est cuius pars non est*, sicut *compositum dicitur quod habet partes*.
 
-**Respondeo:** Dicendum, quod Magister notificat hic *simplex secundum quod est Dei proprium*; et ita opponitur compositioni et multiplicitati. Quantum ergo ad *privationem compositionis*, dicit quod non habet *multitudinem partium*; quantum vero ad privationem *multiplicitatis extraneae*, dicit quod non habet *varietatem accidentium*; quantum vero ad privationem *multiplicitatis intrinsecae*, dicit quod non habet *varietatem formarum*, ut *generis, speciei et differentiae*; et hoc modo *simplex* est simplex *vere et proprie*, quod solius Dei est[^6].
+**Respondeo:** Dicendum, quod Magister notificat hic *simplex secundum quod est Dei proprium*; et ita opponitur compositioni et multiplicitati. Quantum ergo ad *privationem compositionis*, dicit quod
+
+<!-- page 175 -->
+
+non habet *multitudinem partium*; quantum vero ad privationem *multiplicitatis extraneae*, dicit quod non habet *varietatem accidentium*; quantum vero ad privationem *multiplicitatis intrinsecae*, dicit quod non habet *varietatem formarum*, ut *generis, speciei et differentiae*; et hoc modo *simplex* est simplex *vere et proprie*, quod solius Dei est[^6].
 
 ### Dubium III
 

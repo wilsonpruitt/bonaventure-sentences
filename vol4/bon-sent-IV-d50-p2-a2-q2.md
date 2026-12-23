@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1051 -->
 
 ### Quaestio II. *Utrum et qua ratione in damnatis sit vermis spiritualis.*
@@ -64,9 +65,11 @@ Secundum hoc igitur patet, *in quibus* est vermis et *quando*. Nam deficiente *c
 
 *Ad 4.* Ad illud vero quod obiicitur, quod synderesis est exstincta in damnatis; dicendum, quod synderesis triplex est actus: unus, qui est *instigare ad bonum*, et iste quidem ablatus est a damnatis, quia non est amplius locus bene faciendi; secundus, qui est *retrahere a malo faciendo*, et iste exstinctus est in daemonibus propter improbam malitiam voluntatis eorum; tertius, qui est *remurmuratio* contra malum factum, et iste manet in eis iusto Dei iudicio; tamen secundum istum actum in damnatis non remurmurat malo, quia *culpa*, vel quia *inhonestum*, sed quia ex hoc *punitur*[^p1052-8]; unde iste aliquo modo est exstinctus; et quia daemones nondum sentiunt acerbitatem poenarum intense, ut damnati: ideo non habent ita remorsum.
 
+Sane tamen posset dici, quod synderesis remurmurat malo facto, quia indebitum; ipsa enim non confert culpam ad poenam, et *praeterea* respicit honestum, non commodum; et *iterum*, ipsa voluntas
+
 <!-- page 1053 -->
 
-Sane tamen posset dici, quod synderesis remurmurat malo facto, quia indebitum; ipsa enim non confert culpam ad poenam, et *praeterea* respicit honestum, non commodum; et *iterum*, ipsa voluntas deliberativa detestatur malum culpae propter poenam; nollet enim impius peccasse[^p1053-1] vel fecisse, unde tot mala habet necesse pati, vel saltem mallet nunquam habuisse delectationem, quam esse in tanta miseria et dolore. Unde solvendum est, quod quantum ad istum actum, quia poenalis, synderesis est et Dei instrumentum ad flagellandum iniquos, et non exstinguetur; et remorsus modo non sic in daemonibus intensus est propter *defectum resistentiae*, quoniam modo delectantur in culpis[^p1053-2].
+deliberativa detestatur malum culpae propter poenam; nollet enim impius peccasse[^p1053-1] vel fecisse, unde tot mala habet necesse pati, vel saltem mallet nunquam habuisse delectationem, quam esse in tanta miseria et dolore. Unde solvendum est, quod quantum ad istum actum, quia poenalis, synderesis est et Dei instrumentum ad flagellandum iniquos, et non exstinguetur; et remorsus modo non sic in daemonibus intensus est propter *defectum resistentiae*, quoniam modo delectantur in culpis[^p1053-2].
 
 ---
 

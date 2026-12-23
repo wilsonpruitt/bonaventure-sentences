@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 589 -->
 
 ### DISTINCTIO XXV.
@@ -51,7 +52,11 @@ Unde manifestum est, quod praeter alias poenalitates pro peccato illo incurrit h
 
 #### *De tribus modis libertatis liberi arbitrii: a necessitate, a peccato, a miseria.*
 
-Est namque libertas triplex, scilicet a *necessitate*, a peccato, a *miseria*[^4]. — A necessitate et ante peccatum et post aeque liberum est arbitrium. Sicut enim tunc cogi non poterat, ita nec modo. Ideoque *voluntas* merito apud Deum iudicatur, quae semper a necessitate libera est et nunquam cogi potest. Ubi necessitas, ibi non est libertas, ubi non est libertas[^5], nec voluntas, et ideo nec meritum. Haec libertas in omnibus est, tam in malis quam in bonis. — Est et alia libertas, a peccato scilicet, de qua dicit Apostolus[^6]: *Ubi Spiritus Domini, ibi libertas*; et Veritas in Evangelio: *Si Filius vos liberaverit, vere liberi eritis*. Haec libertas a servitute peccati liberat et servos iustitiae facit, sicut e converso servitus peccati liberos iustitiae facit. Unde Apostolus: *Liberati a peccato, servi facti estis iustitiae*. Et item: *Cum servi essetis peccati, liberi fuistis iustitiae*. Hanc libertatem homo peccando amisit; ideoque Augustinus[^7] dicit, quod homo, male utens libero arbitrio, et se perdidit et ipsum, quia perdita est per peccatum libertas, non a necessitate, sed a peccato. *Qui enim facit peccatum servus est peccati*.
+Est namque libertas triplex, scilicet a *necessitate*, a peccato, a *miseria*[^4]. — A necessitate et ante peccatum et post aeque liberum est arbitrium. Sicut enim tunc cogi non poterat, ita nec modo. Ideoque *voluntas* merito apud Deum iudicatur, quae semper a necessitate libera est et nunquam
+
+<!-- page 590 -->
+
+cogi potest. Ubi necessitas, ibi non est libertas, ubi non est libertas[^5], nec voluntas, et ideo nec meritum. Haec libertas in omnibus est, tam in malis quam in bonis. — Est et alia libertas, a peccato scilicet, de qua dicit Apostolus[^6]: *Ubi Spiritus Domini, ibi libertas*; et Veritas in Evangelio: *Si Filius vos liberaverit, vere liberi eritis*. Haec libertas a servitute peccati liberat et servos iustitiae facit, sicut e converso servitus peccati liberos iustitiae facit. Unde Apostolus: *Liberati a peccato, servi facti estis iustitiae*. Et item: *Cum servi essetis peccati, liberi fuistis iustitiae*. Hanc libertatem homo peccando amisit; ideoque Augustinus[^7] dicit, quod homo, male utens libero arbitrio, et se perdidit et ipsum, quia perdita est per peccatum libertas, non a necessitate, sed a peccato. *Qui enim facit peccatum servus est peccati*.
 
 Istam libertatem, quae est a peccato, illi soli nunc habent, quos Filius per gratiam liberat et reparat, non ita, quod penitus sint sine peccato in hac mortali carne, sed ut in eis peccatum non dominetur neque regnet. Et haec est vera et bona libertas, quae bonam parit servitutem, scilicet iustitiae. Unde Augustinus in Enchiridio[^8] ait: « Ad iustitiam faciendam non erit aliquis liber, nisi, a peccato liberatus, esse iustitiae coeperit servus, et ipsa est vera libertas propter recti facti laetitiam, simul et pia servitus propter praecepti obedientiam ». — Est alia libertas *non vera*, malae servituti adiuncta, quae est ad malum faciendum, ubi ratio dissentit a voluntate, iudicans, non esse faciendum quod voluntas appetit; ad bonum vero faciendum concordat ratio voluntati, et ideo vera libertas est et pia. De libertate autem ad malum et servitute mala ait Augustinus in Enchiridio[^9]: « Servi addicti peccato quae potest esse libertas, nisi quando eum peccare delectat? Liberaliter enim servit, qui sui Domini voluntatem libenter facit; ac per hoc ad *peccandum liber* est qui *peccati servus* est ».
 
@@ -66,6 +71,8 @@ Est iterum libertas a *miseria*, de qua Apostolus[^14] ait: *Et ipsa creatura li
 Ex praedictis iam apparet, in quo per peccatum sit imminutum et corruptum liberum arbitrium, quia ante peccatum nulla erat homini difficultas nullumque impedimentum de lege membrorum ad bonum, nulla impulsio vel instigatio ad malum. Nunc autem per legem carnis ad bonum impeditur et ad malum instigatur, ut non possit velle et perficere bonum, nisi per gratiam liberetur et adiuvetur, quia, ut ait Apostolus[^15], *peccatum habitat in carne*. Liberum ergo arbitrium, cum semper et in singulis sit liberum, non est tamen pariter liberum in bonis et in malis, et ad bona et ad mala. Liberius est enim in bonis, ubi liberatum est, quam in malis, ubi liberatum non est. Et liberius est ad malum, quod per se potest, quam ad bonum, quod, nisi gratia liberetur et adiuvetur, non potest.
 
 #### Cap. IX.
+
+<!-- page 591 -->
 
 #### *De libertate, quae est ex gratia, et quae ex natura.*
 

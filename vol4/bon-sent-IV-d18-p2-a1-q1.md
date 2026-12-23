@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 484 -->
 
 ### Articulus Unicus. *De excommunicatione.*
@@ -67,9 +68,11 @@ Sic igitur patet, quod cum triplex sit communio: una *spiritualis,* et alia *sac
 
 3. Ad illud quod obiicitur de excommunicatione, utrum sit morbus vel medicina; dicendum, quod sicut *sectio* de prima sua ratione plaga est et dolorem facit, tamen in comparatione ad vulnus apostematis est medicina; sic ipsa separatio a communione fidelium dicit malum et damnum et poenam, in comparatione tamen ad rebellem medicina est, ut eius rebellio et contumacia frangatur. Unde sicut ille qui syllogizat *per impossibile,* ad impossibile deducit, non ut ibi sistat, sed ut redeat ad veritatem; sic Ecclesia separat et excommunicat, ut redeuntem cum humilitate et confusum de contumacia arctius stringat et interius claudat. Et sic patet, quod quamvis sit medicina, quia curat morbum rebellionis, quod nullus hanc medicinam debet appetere, nec debet dari quaerenti veram medicinam, sed contemnenti.
 
+4. Ad illud quod obiicitur, quod excommunicare est tradere satanae; dicendum quod satanas est tortor, non tantum animarum, verum etiam corporum.
+
 <!-- page 486 -->
 
-4. Ad illud quod obiicitur, quod excommunicare est tradere satanae; dicendum quod satanas est tortor, non tantum animarum, verum etiam corporum. Tradere autem tortori est dupliciter: aut *cessando* a protectione torquendi[^13] sive exponendo, aut *iubendo* tortori, ut affligat. Excommunicare ergo secundum *praesentis* Ecclesiae statum est tradere satanae protectionem subtrahendo et ei exponendo; subtrahit enim suffragia et Sacramenta, per quae munimur contra hostis insidias. In tempore autem Ecclesiae *primitivae,* quia daemones ipsis Apostolis subiiciebantur, et manifestanda erat fides per miracula, non tantum exponebantur, immo corporaliter ad mandatum Apostolicum vexabantur; sicut dicitur primae ad Corinthios quinto et in textu et in Glossa; et illud decuit in principio Ecclesiae fieri ad terrorem, vel propter excellentiam Apostolorum. Nunc autem, quamvis non ita vexentur, tamen corpore et spiritu vexandi exponuntur; et pro tanto dicuntur tradi satanae et vere excommunicari. Et sic patent obiecta.
+Tradere autem tortori est dupliciter: aut *cessando* a protectione torquendi[^13] sive exponendo, aut *iubendo* tortori, ut affligat. Excommunicare ergo secundum *praesentis* Ecclesiae statum est tradere satanae protectionem subtrahendo et ei exponendo; subtrahit enim suffragia et Sacramenta, per quae munimur contra hostis insidias. In tempore autem Ecclesiae *primitivae,* quia daemones ipsis Apostolis subiiciebantur, et manifestanda erat fides per miracula, non tantum exponebantur, immo corporaliter ad mandatum Apostolicum vexabantur; sicut dicitur primae ad Corinthios quinto et in textu et in Glossa; et illud decuit in principio Ecclesiae fieri ad terrorem, vel propter excellentiam Apostolorum. Nunc autem, quamvis non ita vexentur, tamen corpore et spiritu vexandi exponuntur; et pro tanto dicuntur tradi satanae et vere excommunicari. Et sic patent obiecta.
 
 ### Scholion
 

@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Quid in eucharistia sit res, et quid Sacramentum"
 title_en: "What in the eucharist is the reality, and what the Sacrament"
-printed_pages: [195, 196]
-pdf_pages: [215, 216]
-source: "S. Bonaventurae Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 195–196"
+printed_pages: [195, 196, 197]
+pdf_pages: [215, 216, 217]
+source: "S. Bonaventurae Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 195–197"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin reflowed from raw OCR (lines 22128–22330) against PDF column-bands pp.195–196, fresh literal English, full apparatus from p.196 footers (8 entries), q1-keyed scholion (2026-06-20)"

@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum sacerdos, qui potest absolvere subditum unum, possit et quemlibet alium absolvere"
 title_en: "Whether a priest who can absolve one subject can absolve any other"
-printed_pages: [807, 808, 809]
-pdf_pages: [827, 828, 829]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 807–809"
+printed_pages: [507, 508, 509]
+pdf_pages: [527, 528, 529]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 507–509"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from vol4 PDF bands p507–p509 (raw lines 56322–56589), fresh literal English, full apparatus from raw OCR footers + PDF, Art III scholion (covers q1 & q2) rendered in full (2026-06-23)"
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 807 -->
+
+<!-- page 507 -->
 
 ### Articulus III. *In quos claves sacerdotales habeant effectum.*
 
@@ -49,7 +50,9 @@ Circa primum sic proceditur et ostenditur, quod sacerdos, qui in unum potest, ea
 5. Item, ita videmus in supercaelestibus, quod Angelus ordinis inferioris potest purgari, illuminari et perfici a quolibet Angelo superioris ordinis[^4]: ergo si haec hierarchia illam imitatur; cum ordo sacerdotalis sit supra laicos, videtur, quod quilibet laicus a quolibet sacerdote possit absolvi.
 
 6. Item, si non potest absolvere omnes, cum possit unum; quaero, unde hoc sit. Aut enim est
-<!-- page 808 -->
+
+<!-- page 508 -->
+
 potentiae laxatione et corruptione, aut ex ligatione, quia superior potestas non permittit. Primo modo non, illud patet. Secundo modo non debet, quia bonum est diffundendum et multiplicandum et colendum: ergo non est restringenda potestas; et ita videtur, quod qui in unum potest, quod possit in omnem.
 
 **Contra:**
@@ -70,7 +73,9 @@ potentiae laxatione et corruptione, aut ex ligatione, quia superior potestas non
 **Respondeo:** Dicendum, quod, sicut dicit Dionysius[^12], «lex divinitatis est media per prima, et ultima per media perducere ad purgationem, illuminationem et perfectionem». Ideo, sicut videmus in omnibus, sive in rationalibus, sive in naturalibus, sive in caelestibus, quod ad hoc, quod sit concordia et decor, oportet, quod sit *ordo*; sic intelligendum est et in *spiritualibus* potestatibus in ipsa Ecclesia; unde *Cantici* sexto[^13] legitur, quod *terribilis est ut castrorum acies ordinata*.
 
 Quoniam igitur *ordo* attenditur secundum praelationem et subiectionem; et *praelatio* attenditur secundum *ascensum* et *descensum*, non secundum aequalitatem; et in *ascendendo* ad superius est *status et reductio ad unum*, econtra in *descendendo* est *multiplicatio*[^14]: ideo secundum rectum ordinem Ecclesiae oportuit, unum esse praelatum primum et supremum, in quo esset *status* omnis praelationis ecclesiasticae. Et quia in illo *status* est tanquam in primo et simplicissimo in illo genere; ideo *virtus* in eo unita est, et solus est inter praelatos, qui habet *plenitudinem potestatis*[^15]. — Item, quoniam per recessum ab uno fit *multiplicatio*, et per hoc virtutis diminutio; ideo, quanto praelati alii inferiores sunt, tanto *plures* sunt et tanto *minorem* habent potestatem, ita quod *status* est in sacerdo-
-<!-- page 809 -->
+
+<!-- page 509 -->
+
 tibus parochialibus, qui immediate gerunt populi curam; et istorum iurisdictio arctata est ad portiunculam determinatam, et cuilibet commissa est sua portio secundum rectam ordinationem, et illa iudicatur esse *messis sua*[^16]. Et quoniam non licet alii sacerdoti mittere manum vel falcem in alienam messem; ideo alius non habet potestatem eius subditum absolvere, nisi superior, vel vicem habeat superioris, ut poenitentiarii domini Papae et poenitentiarii episcopi, legati et privilegiati, qui faciunt hoc auctoritate superioris, sicut nuntius a principe procedens potest in omnes subditos aliis inferioribus. Haec autem intelligenda sunt secundum *legem communem*, quia in articulo *necessitatis* indulget rectitudo iuris cuilibet sacerdoti quemlibet absolvere, si sit in Ecclesiae unitate.
 
 Pro regula igitur habendum est, quod solus sacerdos proprius habet potestatis exsecutionem in suos, exceptis quinque casibus. Primus est, si ovis aliena in parochia sua deliquit. — Secundus, si mutavit ibi domicilium, sicut est in scholaribus, qui student Parisius. — Tertius est, si sit vagabundus. — Quartus est, si sacerdos proprius sit inscius, vel malitiosus, et petita licentia, vult adire peritiorem. — Ultimus est in articulo necessitatis, et hoc in casu non oportet sacerdotem esse licentiatum[^17]. In aliis autem oportet, non a sacerdote poenitentis solum — quia ille non potest nisi *subditum* licentiare — sed oportet esse licentiatum ab ordinario, scilicet ipso episcopo. — Concedendae igitur sunt rationes probantes, quod non quilibet potest in quemlibet.
@@ -98,7 +103,8 @@ In 2. quaestione recte docet S. Bonav. contra quosdam posteriores, quod licet su
 ---
 
 ## English
-<!-- page 807 -->
+
+<!-- page 507 -->
 
 ### Article III. *On whom the priestly keys take effect.*
 
@@ -123,7 +129,9 @@ Concerning the first the matter proceeds thus, and it is shown that a priest who
 5. Likewise, we see thus in supercelestial things, that an Angel of a lower order can be purified, illumined, and perfected by any Angel of a higher order[^4]: therefore if this hierarchy imitates that one, since the priestly order is above the laity, it seems that any layman can be absolved by any priest.
 
 6. Likewise, if he cannot absolve all, since he can absolve one; I ask whence this is. For either it is
-<!-- page 808 -->
+
+<!-- page 508 -->
+
 from a slackening and corruption of the power, or from a binding, because a higher power does not permit it. That it is not in the first way is clear. In the second way it ought not to be, because the good is to be diffused and multiplied and cultivated: therefore the power is not to be restricted; and so it seems that he who can act upon one can act upon every one.
 
 **On the contrary:**
@@ -144,7 +152,9 @@ from a slackening and corruption of the power, or from a binding, because a high
 **I respond:** It must be said that, as Dionysius says[^12], «it is the law of the Godhead to lead through the first to the middle, and through the middle to the last, unto purification, illumination, and perfection». Therefore, as we see in all things, whether in rational, or natural, or celestial things, that for there to be concord and beauty it is required that there be *order*; so it must be understood also in the *spiritual* powers within the Church itself; whence in *Canticles* six[^13] it is read that *she is terrible as an army set in array*.
 
 Since therefore *order* is regarded according to prelacy and subjection; and *prelacy* is regarded according to *ascent* and *descent*, not according to equality; and in *ascending* to what is higher there is *a coming-to-rest and a reduction to one*, while on the contrary in *descending* there is *multiplication*[^14]: therefore according to the right order of the Church it was required that there be one prelate, first and supreme, in whom should be *the coming-to-rest* of all ecclesiastical prelacy. And because in him the coming-to-rest is as in the first and most simple thing in that genus; therefore *power* is united in him, and he alone among prelates is the one who has the *fullness of power*[^15]. — Likewise, since by withdrawal from the one there comes *multiplication*, and through this a diminution of power; therefore, the more the other prelates are inferior, the more *numerous* they are and the *less* power they have, so that the coming-to-rest is in the par-
-<!-- page 809 -->
+
+<!-- page 509 -->
+
 ish priests, who immediately bear the care of the people; and the jurisdiction of these is restricted to a determined portion, and to each is committed his portion according to right ordering, and that is judged to be *his harvest*[^16]. And since it is not lawful for another priest to put his hand or sickle into another's harvest; therefore another does not have the power to absolve his subject, unless a superior, or one who holds the place of a superior, as the penitentiaries of the lord Pope and the penitentiaries of the bishop, legates and the privileged, who do this by the authority of a superior, as a messenger proceeding from a prince can act upon all subjects below others. But these things are to be understood according to the *common law*, because in a case of *necessity* the rectitude of the law grants to any priest to absolve anyone, if he be in the unity of the Church.
 
 As a rule, therefore, it is to be held that only the proper priest has the exercise of power over his own, except in five cases. The first is, if a stray sheep has offended in his parish. — The second, if it has changed its domicile there, as is the case with students who study at Paris. — The third is, if it be a vagabond. — The fourth is, if the proper priest be ignorant or malicious, and, license having been sought, [the penitent] wishes to go to a more skilled one. — The last is in a case of necessity, and in this case the priest need not be licensed[^17]. In the others, however, it is required — not from the priest of the penitent alone, because he can only license a *subject* — but it is required to be licensed by the ordinary, namely the bishop himself. — The reasons proving that not anyone can act upon anyone are therefore to be granted.

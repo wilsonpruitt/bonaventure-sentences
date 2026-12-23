@@ -26,6 +26,7 @@ word_count_latin: 269
 ---
 
 ## Latin
+
 <!-- page 466 -->
 
 ## Commentarius in Distinctionem XXVII.
@@ -42,9 +43,11 @@ word_count_latin: 269
 
 Supra assignavit Magister proprietates personales, hic secundo[^1] agit de ipsis proprietatibus, secundum quod per diversa vocabula exprimuntur. Et quoniam contingit eas exprimi per vocabula magis usitata et minus usitata, ideo habet haec pars duas partes. In prima agit de expressione proprietatum per vocabula magis[^2] usitata, in secunda per vocabula minus usitata, infra distinctione eadem: *Hic non est praetermittendum.*
 
-Prima pars habet quatuor. Cum enim Hilarius et Augustinus proprietates aliis et aliis vocabulis assignent, uterque tamen consuetis[^3], quia unus, scilicet Augustinus, *per generare et generari*, alter, scilicet Hilarius, *per esse Patrem et esse Filium*, ideo Magister primo quaerit, utrum sint eaedem proprietates ab utroque assignatae. Secundo solvit ostendens, quod sunt eaedem, ibi: *Ad quod sine praeiudicio aliorum.* Tertio, ne credat aliquis, quod omnino sint eaedem, ostendit, quod re idem sunt, sed differunt quantum ad modum significandi, scilicet in concretione et in abstractione, ibi: *Nec tamen videtur nobis omnino idem.* Quarto vero, quia dixerat, proprietates significari in concretione, quia quaeri posset: respectu cuius? ostendit, quod respectu hypostasum, ibi: *Illae enim proprietates singulae singulis.*
+Prima pars habet quatuor. Cum enim Hilarius et Augustinus proprietates aliis et aliis vocabulis assignent, uterque tamen consuetis[^3], quia unus, scilicet Augustinus, *per generare et generari*, alter, scilicet
 
 <!-- page 467 -->
+
+Hilarius, *per esse Patrem et esse Filium*, ideo Magister primo quaerit, utrum sint eaedem proprietates ab utroque assignatae. Secundo solvit ostendens, quod sunt eaedem, ibi: *Ad quod sine praeiudicio aliorum.* Tertio, ne credat aliquis, quod omnino sint eaedem, ostendit, quod re idem sunt, sed differunt quantum ad modum significandi, scilicet in concretione et in abstractione, ibi: *Nec tamen videtur nobis omnino idem.* Quarto vero, quia dixerat, proprietates significari in concretione, quia quaeri posset: respectu cuius? ostendit, quod respectu hypostasum, ibi: *Illae enim proprietates singulae singulis.*
 
 ### Tractatio quaestionum.
 
@@ -61,6 +64,7 @@ Quarto, utrum circa eas liceat contrarie opinari.
 ---
 
 ## English
+
 <!-- page 466 -->
 
 ## Commentary on Distinction XXVII.
@@ -75,9 +79,11 @@ Quarto, utrum circa eas liceat contrarie opinari.
 
 Above, the Master assigned the personal properties; here, in the second place[^1], he treats of these properties themselves, according as they are expressed through different terms. And since it happens that they are expressed through more usual and less usual terms, therefore this part has two divisions. In the first he treats of the expression of the properties through more[^2] usual terms; in the second, through less usual terms, below in the same distinction: *"Here it must not be passed over."*
 
-The first part has four [subdivisions]. For since Hilary and Augustine assign the properties with different terms, yet each with customary[^3] ones — because one, namely Augustine, [does so] *through to-beget and to-be-begotten*, and the other, namely Hilary, *through to-be-the-Father and to-be-the-Son* — therefore the Master first asks whether the properties assigned by each are the same. Secondly he resolves [the question], showing that they are the same, there: *"To which, without prejudice to others."* Thirdly, lest anyone should believe that they are altogether the same, he shows that they are the same in reality, but differ as to the mode of signifying, namely in concretion and in abstraction, there: *"Yet it does not seem to us altogether the same."* Fourthly indeed, because he had said that the properties are signified in concretion, since it might be asked: in respect of what? he shows that [it is] in respect of the hypostases, there: *"For those properties, taken singly, [are assigned] to the singulars."*
+The first part has four [subdivisions]. For since Hilary and Augustine assign the properties with different terms, yet each with customary[^3] ones — because one, namely Augustine, [does so] *through to-beget and to-be-begotten*, and the other, namely Hilary, *through to-be-the-Father and to-be-the-Son* — therefore the Master first asks whether the properties assigned by each are the same.
 
 <!-- page 467 -->
+
+Secondly he resolves [the question], showing that they are the same, there: *"To which, without prejudice to others."* Thirdly, lest anyone should believe that they are altogether the same, he shows that they are the same in reality, but differ as to the mode of signifying, namely in concretion and in abstraction, there: *"Yet it does not seem to us altogether the same."* Fourthly indeed, because he had said that the properties are signified in concretion, since it might be asked: in respect of what? he shows that [it is] in respect of the hypostases, there: *"For those properties, taken singly, [are assigned] to the singulars."*
 
 ### Treatment of the questions.
 

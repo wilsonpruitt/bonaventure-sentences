@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 753 -->
 
 ### Articulus II. Quaestio III. *Utrum caro inficiatur ex propagatione tantum, vel ex propagatione et libidine.*
@@ -31,7 +32,9 @@ format_version: 1
 Tertio quaeritur, utrum caro ipsa inficiatur ex propagatione tantum, vel ex propagatione et libidine. Et quod ex libidine, videtur:
 
 1. *Primo* auctoritate Augustini *de Fide ad Petrum*[^1]: « Peccatum originale non transmittit ad parvulos propagatio, sed libido »: si ergo anima ex
+
 <!-- page 754 -->
+
 foeditate carnis contrahit originale, illa foeditas est in carne non ex propagatione, sed ex libidine.
 
 2. Item, Magister in littera[^2]: « Pollutio quaedam est in carne, quam ex fervore coitus parentum et concupiscentia libidinosa contrahit caro, dum concipitur ». Ex hoc apparet, quod foeditas illa in carne non est ex propagatione, sed ex libidine.
@@ -59,8 +62,12 @@ foeditate carnis contrahit originale, illa foeditas est in carne non ex propagat
 
 **Respondeo:** Dicendum, quod, sicut expresse dicit Augustinus in libro *de Fide ad Petrum*, et Magister dicit in littera[^9], foeditas carnis et contractio originalis non tantum est ex lege propagationis, sed etiam ex foeditate libidinis. Unde Augustinus dicit: « Peccatum in parvulos non transmittit propagatio, sed libido, nec fecunditas naturae humanae facit homines nasci cum peccato, sed foeditas libidinis ».
 
-Ad cuius verbi intelligentiam et etiam obiectorum notandum est, quod libido tripliciter dicitur. Uno modo libido dicitur *improba voluntas*, secundum quem modum dicit Augustinus in libro *de Libero Arbitrio*[^10]: « Nihil aliud videmus in toto malefaciendi genere, nisi libidinem dominari », hoc est voluntatis improbitatem. — Alio modo libido dicitur *delectatio immoderata*, secundum quod dicimus, maiorem esse libidinem in opere virtutis generativae quam alterius potentiae[^11]. — Tertio modo dicitur libido *corruptio vitiosa*, quam dicimus esse in semine et etiam in virtute generativa praeter actum generandi, secundum quam ipsa *vis generativa* dicitur esse corrupta et infecta[^12]. — Omnibus his mo­dis contingit, libidinem esse circa actum generationis humanae, quoniam ibi et est *corruptio vitiosa* et *delectatio immoderata* et *voluntas improba*. Sine *prima* tamen libidine, hoc est improba voluntate, contingit generari frequenter; sine *secunda*, hoc est immoderata delectatione, vix aut nunquam; sine *tertia* nunquam, si sit generatio secundum legem naturae.
+Ad cuius verbi intelligentiam et etiam obiectorum notandum est, quod libido tripliciter dicitur. Uno modo libido dicitur *improba voluntas*, secundum quem modum dicit Augustinus in libro *de Libero Arbitrio*[^10]: « Nihil aliud videmus in toto malefaciendi genere, nisi libidinem dominari », hoc est voluntatis improbitatem. — Alio modo libido dicitur *delectatio immoderata*, secundum quod dicimus, maiorem esse libidinem in opere virtutis generativae quam alterius potentiae[^11]. — Tertio modo dicitur libido *corruptio vitiosa*, quam dicimus esse in semine et etiam in virtute generativa praeter actum generandi, secundum quam ipsa *vis generativa* dicitur esse corrupta et infecta[^12]. — Omnibus his mo­dis contingit,
+
 <!-- page 755 -->
+
+libidinem esse circa actum generationis humanae, quoniam ibi et est *corruptio vitiosa* et *delectatio immoderata* et *voluntas improba*. Sine *prima* tamen libidine, hoc est improba voluntate, contingit generari frequenter; sine *secunda*, hoc est immoderata delectatione, vix aut nunquam; sine *tertia* nunquam, si sit generatio secundum legem naturae.
+
 Cum ergo dicitur, quod « peccatum transmittit ad posteros non propagatio, sed libido », hoc non intelligitur de libidine *primo* et *secundo* modo, sed *tertio*. — Et per hoc patet responsio ad omnes rationes, quae adducuntur ad utramque partem. Nam primae auctoritates et rationes, quae ostendunt originale transfundi propter libidinem, loquuntur de libidine in acceptione tertia. — Rationes vero ad oppositum procedunt de libidine in acceptione prima et secunda, et hoc patet pertractanti omnes et singulas[^13].
 
 ### Scholion

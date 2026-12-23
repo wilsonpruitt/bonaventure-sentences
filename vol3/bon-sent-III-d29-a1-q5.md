@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 647 -->
 
 ### Quaestio V. *Utrum domesticus sit extraneo praeponendus.*
@@ -57,9 +58,11 @@ Et ideo est alius modus dicendi, quod ordo, qui attenditur penes praedictas diff
 
 Propter quod attendendum est, quod duplex ordo attenditur in caritate: unus, qui ei competit secundum se ipsam; et iste ordo attenditur penes bonum et magis bonum et maxime bonum. Unde caritas de se magis movet ad amandum spiritum quam corpus, et Deum summum quam spiritum creatum. Alius vero est ordo, qui competit ei ratione naturae substratae; et hic attenditur secundum has differentias, quae sunt proprium et alienum, propinquum et extraneum. Affectus enim caritatis substernit sibi affectum naturae et illum perficit et regit secundum id quod habet in se rectitudinis. — Concedendum est ergo, quod secundum ordinem caritatis domestici praeponendi sunt extraneis; rationes etiam, quae hoc ostendunt, concedendae sunt.
 
+1. Ad illud quod obiicitur, quod in Christo Iesu non est distinctio masculi et feminae, immo omnes unum in Christo; dicendum, quod Apostolus per hoc non
+
 <!-- page 649 -->
 
-1. Ad illud quod obiicitur, quod in Christo Iesu non est distinctio masculi et feminae, immo omnes unum in Christo; dicendum, quod Apostolus per hoc non vult excludere distinctionem et gradum et ordinem in membris Christi, sed hoc vult ostendere, quod in omni sexu et aetate et de omni conditione quisque potest per Christum pervenire ad salutem, ita quod nullus excludendus est a fide. Et propterea ex hoc non habetur, quod caritas in diligendo membra Christi non servet ordinem.
+vult excludere distinctionem et gradum et ordinem in membris Christi, sed hoc vult ostendere, quod in omni sexu et aetate et de omni conditione quisque potest per Christum pervenire ad salutem, ita quod nullus excludendus est a fide. Et propterea ex hoc non habetur, quod caritas in diligendo membra Christi non servet ordinem.
 
 2. Ad illud quod obiicitur de auctoritate Augustini *de Vera Religione*[^12], responderi potest, quod illam auctoritatem ipse retractat in primo Retractationum[^13]. — Aliter etiam potest dici, quod Augustinus non vult removere a caritate considerationem illarum conditionum simpliciter; sed hoc vult dicere, quod caritas illas conditiones non considerat primo et principaliter, secundum quod amor naturalis et carnalis. Et hoc patet per illud quod subiungit: « Amare enim in homine quod filius est, hoc non est in eo amare quod ad *Deum pertinet,* sed quod pertinet *ad se* »; constat, quod de eo intelligit, qui diligit filium *principaliter,* quia est ab eo genitus, non quia est ad Dei imaginem factus. Et propterea ex auctoritate illa non habetur, quod penes illas conditiones non attendatur ordo caritatis, sed quod non sunt principales rationes diligendi ex caritate. Quamvis autem non sint principales, possunt tamen esse annexae et concomitantes, et ex hoc ad caritatis ordinem facientes.
 

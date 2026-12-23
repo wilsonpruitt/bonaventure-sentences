@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 469 -->
 
 ### Articulus I. *De clavibus in generali.*
@@ -64,6 +65,8 @@ Cum igitur triplex sit potestas secundum triplex obstaculum, triplex est clavis;
 2. 3. Ad illud quod obiicitur, quod solus Christus potest claudere; dicendum, quod illud intelligitur de clave *excellentiae*, per quam clausit lymbum Sanctis, ne ibi descendant, et aperuit paradisum; et de ista apertione dicitur in oratione paschali[^12]: « Deus, qui aeternitatis nobis aditum, devicta morte, reserasti »: de hac intelligitur textus et Glossa; et ita patet sequens obiectio.
 
 4. Ad illud quod obiicitur de clavibus inferni, potest responderi secundum aliquos, quod istae etiam sunt claves inferni, sed tamen denominantur a digniori[^13], quia, dum aperiunt caelum, claudunt infernum; sed principaliter sunt ad aperiendum caelum. — Potest aliter dici, quod claves inferni habet Christus secundum quod Deus, quia ipse est, qui potest *animam et corpus perdere in gehennam*[^14], et qui potest liberare et ibidem includere; unde hoc competit ei secundum clavem auctoritatis, quae est in removendo culpam. Et ideo plus dicit per clavem inferni quam per clavem regni; sicut plus est liberare a culpa et morte aeterna, quam liberare ab aliqua poena temporali introducendo in gloriam. Ideo non valet illud.
+
+<!-- page 471 -->
 
 ### Scholion
 **I.** Fide constat, « potestatem remittendi et retinendi peccata ad reconciliandos fideles post baptismum lapsos Apostolis et eorum legitimis successoribus fuisse communicatam » (Concil. Trident. Sess. XIV. c. 1; cfr. can. 3.). Item, haeresis est dicere, « absolutionem sacramentalem sacerdotis non esse actum iudicialem, sed nudum ministerium pronuntiandi et declarandi, remissa esse peccata confitenti » (ibid. can. 9; cfr. can. 10. et c. 2.). Ex parte poenitentis requiritur « contritio in animo, confessio in verbo, satisfactio in facto »; quibus « debito modo concurrentibus cum absolutione facta ab eo, in quo est *ordo, clavis et iurisdictio*, absolvitur homo a peccato [in Sacramento poenitentiae] et reunitur Ecclesiae et reconciliatur Christo mediante clave sacerdotali » (Breviloq. p. VI. c. 10.). — « Clavis potestas spiritualis est, quae est aliquid datum animae in sigillatione, qua sigillatur charactere sacerdotali » (infra d. 19. a. 1. q. 1.); ipsa confertur tantum in nova lege (ibid.) et cum ordine sacerdotali (ibid. a. 2. q. 1.), nec « videtur a charactere differre nisi secundum relationem quandam »; « fundatur radicaliter in anima quantum ad essentiam » (ibid. a. 2. q. 2.); denique quoad *usum* huius potestatis requiritur status viatoris et iurisdictio (ibid.). Distinguitur autem in sacerdote duplex clavis (infra a. 3. q. 1. 2.); et generatim quoad *remissionem* peccati clavis auctoritatis, excellentiae et ministerii (hic q. 1, infra dub. 2, d. 19. a. 1. q. 1.).

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 418 -->
 
 ### Articulus II. *De productione hominis quoad corpus.*
@@ -72,9 +73,11 @@ Nec debuit pure de natura caelesti formari, immo de natura elementari, hoc exige
 
 *Ordo hominis in se.* Ordo ipsius hominis in se ipso hoc requirebat. Quia enim homo conditus fuit ut natus multa cognoscere, non solum cognitione intellectiva, sed etiam sensitiva; ideo debuit ei dari corpus *multiforme*, ut diversa organa diversitati sensuum deservirent ad diversa obiecta cognoscenda. Quia etiam[^10] conditus fuit in vertibilitate liberi arbitrii ut potens vivere in iustitia et mori per culpam; dari debuit etiam corpus, quod non tantum esset habile ad vivendum, sed etiam, quod posset fieri *habile ad corrumpendum* sive moriendum. Et ita ordo hominis ipsius in se requirebat, ut corpus daretur homini *multiforme* et ad *corruptionem possibile*, et ideo non caeleste, sed elementare.
 
+*Ad creaturam inferiorem.* Ordo etiam hominis ad *creaturam inferiorem* requirebat. Quia enim corporales naturae inferiores factae sunt, ut *deservirent* creaturae rationali, sicut supra[^11] ostensum fuit; factae sunt etiam, ut mediante
+
 <!-- page 420 -->
 
-*Ad creaturam inferiorem.* Ordo etiam hominis ad *creaturam inferiorem* requirebat. Quia enim corporales naturae inferiores factae sunt, ut *deservirent* creaturae rationali, sicut supra[^11] ostensum fuit; factae sunt etiam, ut mediante illa quodam modo *perducantur in finem*: hinc est, quod debuit fieri rationalis creatura taliter composita, quod obsequium inferiorum creaturarum esset ei *utile*, et quod, mediante illa creatura, naturae inferiores quodam modo *perducerentur ad beatitudinem*. Et ideo, ut naturae inferiores possent homini *deservire* et in homine quodam modo *glorificari,* debuit homo non tam ex natura superiorum corporum quam ex natura elementorum constitui.
+illa quodam modo *perducantur in finem*: hinc est, quod debuit fieri rationalis creatura taliter composita, quod obsequium inferiorum creaturarum esset ei *utile*, et quod, mediante illa creatura, naturae inferiores quodam modo *perducerentur ad beatitudinem*. Et ideo, ut naturae inferiores possent homini *deservire* et in homine quodam modo *glorificari,* debuit homo non tam ex natura superiorum corporum quam ex natura elementorum constitui.
 
 *Ad creaturam parem.* Ordo etiam ad *creaturam parem,* id est ad Angelum, hoc requirebat. Sicut enim facta est una rationalis creatura prope Deum et in loco *supremo*, ut in empyreo; sic debuit fieri alia rationalis creatura in loco *infimo*, scilicet terra. Et ideo corpus eius constitui debuit ex natura tali habitationi convenienti, et ideo magis ex natura elementari quam caelesti.
 
@@ -99,6 +102,7 @@ Nec debuit pure de natura caelesti formari, immo de natura elementari, hoc exige
 ---
 
 ## English
+
 <!-- page 418 -->
 
 ### Article II. *On the production of the human being with respect to the body.*
@@ -147,9 +151,11 @@ Nor ought it to have been formed purely from a celestial nature, but rather from
 
 *Order of the human being in himself.* The order of the human being in himself required this. For since the human being was constituted as one born to know many things, not only by intellective cognition, but also by sensitive [cognition]; therefore there had to be given to him a *multiform* body, that diverse organs might serve the diversity of senses for the knowing of diverse objects. And since[^10] he was constituted in the vertibility of free choice, as able to live in justice and to die through fault; there had to be given also a body which would not only be fit for living, but also one which could be made *fit for corrupting* or dying. And thus the order of the human being himself in himself required that there be given to him a body *multiform* and *capable of corruption*, and therefore not celestial, but elementary.
 
+*To the inferior creature.* The order of the human being to the *inferior creature* also required this. For since the inferior corporeal natures were made that they might *serve* the rational creature, as was shown above[^11]; they were also made so that, by its mediation,
+
 <!-- page 420 -->
 
-*To the inferior creature.* The order of the human being to the *inferior creature* also required this. For since the inferior corporeal natures were made that they might *serve* the rational creature, as was shown above[^11]; they were also made so that, by its mediation, they might in some manner be *led to their end*: hence it is that the rational creature had to be made composed in such a way, that the service of the inferior creatures should be *useful* to him, and that, by the mediation of that creature, the inferior natures should in some manner be *led to beatitude*. And therefore, that the inferior natures might be able to *serve* the human being and in some manner to be *glorified* in him, the human being had to be constituted not so much from the nature of the superior bodies as from the nature of the elements.
+they might in some manner be *led to their end*: hence it is that the rational creature had to be made composed in such a way, that the service of the inferior creatures should be *useful* to him, and that, by the mediation of that creature, the inferior natures should in some manner be *led to beatitude*. And therefore, that the inferior natures might be able to *serve* the human being and in some manner to be *glorified* in him, the human being had to be constituted not so much from the nature of the superior bodies as from the nature of the elements.
 
 *To the equal creature.* The order to the *equal creature*, that is to the Angel, also required this. For just as one rational creature was made near God and in the *supreme* place, as in the empyrean; so another rational creature had to be made in the *lowest* place, namely the earth. And therefore his body had to be constituted from a nature suitable to such a habitation, and therefore rather from elementary nature than from celestial.
 

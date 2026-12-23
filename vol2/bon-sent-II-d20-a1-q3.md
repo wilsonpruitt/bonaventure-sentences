@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 480 -->
 
 ### Quaestio III. *Utrum in emissione seminis in statu innocentiae fuisset delectationis intensio.*[^1]
@@ -37,9 +38,11 @@ Tertio quaeritur, utrum in illa seminis emissione esset delectationis intensio. 
 
 3. Item, unaquaeque virtus cognoscitiva delectatur in facilitate et complemento suae operationis; hoc per se verum est[^3]: ergo quanto maior esset completio et facilitas, tanto maior esset delectatio. Sed vis generativa, in qua viget sensus tactus, facilius et completius exisset tunc in actum suum quam nunc: ergo maior esset ibi delectationis intensio.
 
-4. Item, oculus Adae plus delectabatur in aspectu lucis, et auditus in auditu cantus sonori, quam aspectus vel auditus hominis lapsi[^4]: ergo pari ratione in gustu et tactu, apposito sibi convenienti, multo plus haberet delectari: ergo cum cognovisset uxorem, vel cum comedisset, maiorem delectationem habuisset.
+4. Item, oculus Adae plus delectabatur in aspectu lucis, et auditus in auditu cantus sonori, quam aspectus vel auditus hominis lapsi[^4]: ergo pari
 
 <!-- page 481 -->
+
+ratione in gustu et tactu, apposito sibi convenienti, multo plus haberet delectari: ergo cum cognovisset uxorem, vel cum comedisset, maiorem delectationem habuisset.
 
 *Sed contra. — Fundamenta.*
 1. Augustinus dicit *de Civitate Dei*[^5], quod si homo non peccasset, sic membra genitalia applicarentur ad invicem, sicut modo applicatur manus ori; sed in applicatione manus ad os aut nulla aut modica habetur delectatio: ergo pari ratione videtur, quod nec in contactu illorum membrorum.
@@ -69,7 +72,11 @@ Et ideo concedendae sunt rationes ostendentes, quod non esset tunc tanta delecta
 
 3. Ad illud quod obiicitur, quod virtus delectatur in completione et facilitate sui actus; dicendum, quod verum est; sed tamen adhuc ista delectatio terminum praefixum debet habere, et haberet utique, si homo stetisset. Et quoniam illum merito peccati egreditur, hinc est, quod amplius delectatur, quamvis delectationis materia non sit maior.
 
-4. Ad illud quod obiicitur, quod amplius delectaretur homo in sensu visus et auditus; dicendum, quod verum est de delectatione naturali, sed non est verum de delectatione curiositatis. Nec est simile de delectatione, quae est in visu et quae est in tactu, quoniam visus delectatur in obiecto, quod est <!-- page 482 -->nobile et magis accedit ad naturam spiritualem, similiter et auditus; et ideo in Beatis delectatio visus potissime intenditur. Tactus vero delectatur in re magis grossa et materiali; et ideo intensio suae delectationis magis repugnat statui spirituali et magis reddit hominem carnalem et animalem, qualis est homo in statu miseriae. Et sic patet, quod illud non est simile.
+4. Ad illud quod obiicitur, quod amplius delectaretur homo in sensu visus et auditus; dicendum, quod verum est de delectatione naturali, sed non est verum de delectatione curiositatis. Nec est simile de delectatione, quae est in visu et quae est in tactu, quoniam visus delectatur in obiecto, quod est
+
+<!-- page 482 -->
+
+nobile et magis accedit ad naturam spiritualem, similiter et auditus; et ideo in Beatis delectatio visus potissime intenditur. Tactus vero delectatur in re magis grossa et materiali; et ideo intensio suae delectationis magis repugnat statui spirituali et magis reddit hominem carnalem et animalem, qualis est homo in statu miseriae. Et sic patet, quod illud non est simile.
 
 ### Scholion
 

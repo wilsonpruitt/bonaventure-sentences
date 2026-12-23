@@ -87,6 +87,8 @@ Planum est igitur secundum doctrinam catholicam, carnem Christi in lumbis parent
 
 ## English
 
+<!-- page 85 -->
+
 ### Article II. *On the conveying of Christ's flesh.*
 
 Next it is asked about the conveying of Christ's flesh. And concerning this two things are asked.
@@ -116,7 +118,11 @@ Concerning the first one proceeds thus, and it is shown that Christ's flesh in A
 4. Likewise, either Christ's flesh was like the rest of the flesh of Abraham, or not. If like, I have my point; if unlike: then it does not seem that such flesh was suited to the redemption of the human race[^9]. If therefore this is false and unfitting, it remains, then, that Christ's flesh was not distinct from the flesh of other men.
 
 5. Likewise, distinction according to opposite qualities presupposes distinction according to substance, because opposite qualities cannot be in the same thing and according to the same[^10]; but the flesh of the sons in the first parents could not have a distinction according to substance, because there would not be found as many atoms in the body of Adam as there were sons procreated from it: therefore if Christ's flesh in the first parents could not
-be distinguished from the flesh of others according to *substance*, it seems so, etc.
+be distinguished from the flesh of others according to *substance*,
+
+<!-- page 86 -->
+
+it seems so, etc.
 
 6. Likewise, if pure flesh was transfused, it was either *corruptible* or *incorruptible*. If *incorruptible*: then Christ's body ought to have been impassible; which is false. If *corruptible*: then it seems that it could be transmuted into the rest of the flesh and increased by other flesh: therefore other flesh too could by parity of reasoning be transmuted into others[^11]: therefore either that flesh was consumed before it reached Christ, or it was so multiplied that a thousand bodies could be formed from it. But this is false: therefore, etc.
 

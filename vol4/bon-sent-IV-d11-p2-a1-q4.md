@@ -9,9 +9,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum in omni pane et vino possit confici hoc Sacramentum"
 title_en: "Whether this sacrament can be confected in every bread and wine"
-printed_pages: [258, 259, 260]
-pdf_pages: [278, 279, 280]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 258–260"
+printed_pages: [259, 260]
+pdf_pages: [279, 280]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 259–260"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from Vol IV PDF bands (printed pp. 259–260) with raw IA djvu OCR base (raw lines 29196–29330), fresh literal English translation, full apparatus (14 entries: p.259 nn.1–14, content from p.259 + p.260 cross-page restart), scholion rendered with q1 (cross-ref note only) (2026-06-21)"

@@ -80,9 +80,13 @@ Ratio autem, quare Ecclesia instituit, est, quia hoc Sacramentum est salubre, et
 
 ## English
 
+<!-- page 293 -->
+
 ### Article II. *On the frequenting of this Sacrament.*
 
 Consequently it is asked about the frequenting of this Sacrament. And concerning this, three things are asked. First, it is asked whether it is necessary to approach this Sacrament, or whether we are bound to approach [it]. Second, it is asked what is better for one who has the freedom of approaching, namely to frequent [it], or to approach [it] rarely. Third, whether a man ought to withdraw himself from this Sacrament on account of bodily uncleanness[^1].
+
+<!-- page 294 -->
 
 ### Question I. *Whether we are bound to approach the Sacrament of the Eucharist.*
 

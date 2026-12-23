@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 767 -->
 
 ### Quaestio II.
@@ -64,15 +65,17 @@ Si ergo illud dominium a Deo est ablatum, videtur, quod concupiscentiae vitium a
 
 Quod autem concupiscentia ratione excessus *privationem* dicat, quamvis videatur dicere *positionem*, hoc planum est. Hoc enim est concupiscentia respectu virtutis appetitivae, quod est paralysis respectu motivae. Et quemadmodum membrum paralyticum tremulat et movetur velocissime; et hoc non venit ex virtutis augmento, sed potius ex virtutis decremento, nec ex virtutis fortificatione, sed potius ex dissolutione: sic et in concupiscentia intelligendum est, quod appetitus in amore rei temporalis exardescit, nec potest se ipsum continere, immo in continuo motu et concupiscentiae iteratione consistit: hoc, inquam, intelligendum est provenire ex defectu *retinaculi*, sicut moventur ferae, ruptis vinculis, et naves, destructis gubernaculis[^11]. — Concedendae sunt igitur rationes ostendentes, quod concupiscentia non sit a Deo, prout concludunt de concupiscentia, secundum id quod est.
 
-<!-- page 769 -->
-
 1. Ad illud vero Augustini, qui dicit, quod omnis poena iusta est; dicendum, quod intelligit de poena sub ratione poenae; sic enim iusta est ratione iustae ordinationis ad praecedentem culpam. — Posset tamen dici, quod intelligit de poena, quae *pure* poena est, hoc est, quae ita poena est, quod nec est culpa, nec de se ordinata ad culpam. Concupiscentia vero, aut culpa est, aut ordinata ad culpam; et ideo non habet locum hic auctoritas illa[^12].
 
 2. Ad illud quod obiicitur, quod omnis poena aut est acta, aut inflicta, aut contracta; dicendum, quod concupiscentia in Adam fuit *acta*, pro eo quod peccando se ipsum privavit originali iustitia et induxit in se concupiscentiam. In nobis vero est poena *contracta*, pro eo quod a parentibus contrahimus carnem infectam, quae facit, concupiscentiam esse in anima sibi unita.
 
 3. Ad illud quod obiicitur, quod omnis positio a Deo est, et concupiscentia dicit positionem etc.; dicendum, quod sicut claudicatio et tremulatio positionem dicit quandam, quia ponit actum et virtutem progressivam; dicit etiam nihilominus defectum et privationem — claudicatio enim defectum in crure ponit[^13], tremulatio vero defectum in virtute movente sive ineptitudinem circa mobile — sic et in proposito intelligendum est esse, ut prius explanatum est. Et ratione eius quod est ibi positionis, absque dubio a Deo est; ratione vero eius quod est ibi defectus et privationis, non est quaerenda causa *efficiens*, sed *deficiens*.
 
-4. Ad illud quod obiicitur, quod *Dei*[^14] est auferre dominium, cuius est dare; dicendum, quod ipse, cui datum est dominium, ex mala custodia potest amittere. Et sic intelligendum est, hominem perdidisse dominium illud, quod habebat ratio super vires inferiores; et hoc, non quia sit ei ablatum violenter, sed quia, cum esset in sua potestate tale dominium in se conservare, ex propria incuria et negligentia *noluit*[^15] et amisit; sicut homo, dum peccat, a semetipso fugat gratiam divinam, et Deus dicitur auferre, quia iusto suo iudicio ultra non apponit, dum homo reddit se ipsum indignum ad donum Dei percipiendum.
+4. Ad illud quod obiicitur, quod *Dei*[^14] est auferre dominium, cuius est dare; dicendum, quod ipse, cui datum est dominium, ex mala custodia potest amittere. Et sic intelligendum est, hominem perdidisse dominium illud, quod habebat ratio super vires inferiores; et hoc, non quia sit ei ablatum violenter, sed quia, cum esset in sua potestate tale dominium in se conservare, ex propria incuria et negligentia *noluit*[^15] et amisit; sicut homo, dum peccat, a semetipso fugat gratiam divinam, et Deus dicitur auferre, quia iusto suo iudicio ultra non apponit, dum
+
+<!-- page 769 -->
+
+homo reddit se ipsum indignum ad donum Dei percipiendum.
 
 5. Et per hoc etiam posset responderi ad sequens obiectum de amissione dominii bestiarum. — Potest tamen et aliter dici, quod non est simile, quia quod bestia non obtemperat homini, hoc non ponit culpam, nec in bestia, quae non subiacet, nec in homine, qui non praesidet; secus tamen est in sensualitate et ratione. Cum enim sensualitas rationi repugnet movendo et inclinando ad illicitum, ipsa talis repugnantia est ei culpa; et ideo proprie non debet dici talis rebellio esse a Deo, nec Deum inflixisse concupiscentiam. Et si aliquae tales auctoritates inveniantur, intelligendae sunt et exponendae, ut loquantur de concupiscentia, secundum quod est *poena*. Et sic patent obiecta[^16].
 
@@ -119,15 +122,17 @@ If therefore that dominion is taken away by God, it seems that the vice of concu
 
 But that concupiscence by reason of excess states a *privation*, although it may seem to state a *position*, this is plain. For concupiscence is, with respect to the appetitive power, what paralysis is with respect to the motive [power]. And just as a paralyzed member trembles and moves very swiftly; and this comes not from an increase of strength, but rather from a decrease of strength, nor from a strengthening of strength, but rather from its dissolution: so also in concupiscence it must be understood that the appetite blazes up in the love of a temporal thing, nor can it contain itself, but rather consists in continual motion and in the repetition of concupiscence: this, I say, must be understood to come about from a defect of the *restraint*, just as wild beasts are moved when their chains are broken, and ships when their rudders are destroyed[^11]. — Therefore the reasons showing that concupiscence is not from God are to be granted, insofar as they conclude concerning concupiscence according to that which it is.
 
-<!-- page 769 -->
-
 1. But to that [argument] of Augustine, who says that every punishment is just; it must be said that he understands it of punishment under the character of punishment; for thus it is just by reason of the just ordination to the preceding guilt. — It could nevertheless be said that he understands it of a punishment which is *purely* a punishment, that is, which is so a punishment that it is neither guilt, nor of itself ordained to guilt. But concupiscence is either guilt, or ordained to guilt; and therefore that authority has no place here[^12].
 
 2. To that which is objected, that every punishment is either acted, or inflicted, or contracted; it must be said that concupiscence in Adam was *acted*, for the reason that by sinning he deprived himself of original justice and induced concupiscence into himself. But in us it is a *contracted* punishment, for the reason that from our parents we contract infected flesh, which makes concupiscence to be in the soul united to it.
 
 3. To that which is objected, that every position is from God, and concupiscence states a position etc.; it must be said that just as limping and trembling state a certain position, because they posit an act and a progressive power; they also state nonetheless a defect and a privation — for limping posits a defect in the leg[^13], but trembling a defect in the moving power or an ineptitude regarding the movable — so also in the case at hand it must be understood to be, as was explained before. And by reason of that which is there of position, without doubt it is from God; but by reason of that which is there of defect and privation, no *efficient* cause is to be sought, but a *deficient* one.
 
-4. To that which is objected, that to take away dominion belongs to *God*[^14], whose it is to give; it must be said that he to whom dominion is given can lose it through bad custody. And thus it must be understood that the human lost that dominion which his reason had over the lower powers; and this, not because it was taken away from him violently, but because, although it was in his power to conserve such dominion in himself, by his own carelessness and negligence he *was unwilling*[^15] [to do so] and lost it; just as a human, while he sins, drives away the divine grace from himself, and God is said to take it away, because by His just judgment He no longer applies [it], while the human renders himself unworthy to receive the gift of God.
+4. To that which is objected, that to take away dominion belongs to *God*[^14], whose it is to give; it must be said that he to whom dominion is given can lose it through bad custody. And thus it must be understood that the human lost that dominion which his reason had over the lower powers; and this, not because it was taken away from him violently, but because, although it was in his power to conserve such dominion in himself, by his own carelessness and negligence he *was unwilling*[^15] [to do so] and lost it; just as a human, while he sins, drives away the divine grace from himself, and God is said to take it away, because by His just judgment He no longer applies [it],
+
+<!-- page 769 -->
+
+while the human renders himself unworthy to receive the gift of God.
 
 5. And by this also one could respond to the following objection concerning the loss of dominion over the beasts. — It can nevertheless be said also otherwise, that it is not similar, because that a beast does not obey the human, this posits no guilt, neither in the beast, which is not subject, nor in the human, who does not preside; nevertheless it is otherwise in the sensuality and the reason. For since the sensuality fights against the reason by moving and inclining to the illicit, this very fighting is a guilt for it; and therefore such a rebellion ought not properly to be said to be from God, nor [that] God inflicted concupiscence. And if any such authorities are found, they are to be understood and expounded so that they speak of concupiscence according as it is a *punishment*. And thus the objections are clear[^16].
 

@@ -68,7 +68,11 @@ Si autem accipiatur[^14] in quantum est syncategorema, sic privat associationem 
 
 ### Scholion
 
-**I.** Quaestiones huius distinctionis satis sunt intricatae, sed a theologis illius aetatis post Magistrum Sententiarum in scholis communiter cum magna subtilitate dialectica tractabantur. Serviunt ad maiorem verborum proprietatem quoad adorandum Trinitatis mysterium observandam. Supponit Seraphicus in hac et seqq. qq. plura, quae in antiqua logica de dictionibus exclusivis, de eorum speciebus et de quinque regulis in expositione earum observandis magis subtiliter quam utiliter tradebantur. Sufficiat notare haec pauca.
+**I.** Quaestiones huius distinctionis satis sunt intricatae, sed a theologis illius aetatis post Magistrum Sententiarum in scholis communiter cum magna subtilitate dialectica tractabantur. Serviunt ad maiorem verborum proprietatem quoad adorandum Trinitatis mysterium observandam. Supponit Seraphicus in hac et seqq. qq. plura, quae in antiqua logica de dictionibus exclusivis, de eorum
+
+<!-- page 381 -->
+
+speciebus et de quinque regulis in expositione earum observandis magis subtiliter quam utiliter tradebantur. Sufficiat notare haec pauca.
 
 1. *Dictio exclusiva* est illa, in qua vel subiectum vel praedicatum afficitur particulis exclusivis, ut *tantum*, *solum*, *dumtaxat* etc. Si signum exclusivum afficit subiectum, tunc propositio significat, praedicatum convenire tantum illi subiecto, non autem aliis subiectis, v. g. *tantum homo est risibilis*. Si vero particula exclusiva afficit praedicatum, tunc significat, illud tantummodo praedicatum, ceteris exclusis, huic subiecto convenire, v. g. *superbus non amat nisi se ipsum*.
 
@@ -76,11 +80,7 @@ Si autem accipiatur[^14] in quantum est syncategorema, sic privat associationem 
 
 3. Circa alios terminos exclusivos, ut *tantum*, *dumtaxat*, non est difficultas, quia non habent alium sensum nisi exclusivum. Terminus vero *solus* habet sensum aequivocum. Potest enim intelligi vel categorematice, i. e. ut per se significat aliquid, et tunc *solus* idem est ac *solitarius*; vel syncategorematice, quando ut adiectivum adiunctum est alicui substantivo. In primo sensu non facit propositionem exclusivam nec ullo modo admittitur in divinis. In secundo sensu facit propositionem exclusivam et addi potest termino essentiali (ut *Deus*), qui ponitur ut subiectum respectu praedicati sive essentialis sive personalis, quod soli Deo competit.
 
-4. *Conversio propositionis* est inversio extremorum propositionis, ita ut, retenta ipsius propositionis veritate, ex praedicato fiat subiectum et ex subiecto praedicatum. Huius conver-
-
-<!-- page 381 -->
-
-sionis triplex distinguitur species, scil. *simplex*, *per accidens* et *per contrapositionem*. Variae in logica dantur regulae, ut rite fiat haec conversio.
+4. *Conversio propositionis* est inversio extremorum propositionis, ita ut, retenta ipsius propositionis veritate, ex praedicato fiat subiectum et ex subiecto praedicatum. Huius conver- sionis triplex distinguitur species, scil. *simplex*, *per accidens* et *per contrapositionem*. Variae in logica dantur regulae, ut rite fiat haec conversio.
 
 **II.** Ad explicandam solut. ad 2. servire possunt verba S. Thomae (S. I. q. 31. a. 3. ad 3.): «Ut sophistae dicunt, dictio exclusiva immobilitat terminum, cui adiungitur, ut non possit fieri sub eo descensus pro aliquo suppositorum. Non enim sequitur: *solus homo est animal rationale, mortale, ergo solus Socrates*». — In eadem solutione remanet difficultas, quam movet Brulifor hic, quod in una eademque propositione idem terminus iuxta duplicem respectum, scil. ad exclusionem et ad praedicatum, non possit habere suppositionem simplicem (seu excludentem descensum ad supposita) et suppositionem personalem. Ad hoc dicendum est, quod propositio exclusiva virtualiter continet duas propositiones, ut supra dictum est, et quod S. Bonaventura non dicit, ipsam actu habere suppositionem simplicem et personalem, sed quod possit habere suppositionem personalem, nempe ratione materiae. Quoad terminos suppositionem simplicem et personalem etc. cfr. d. 1. q. I. Scholion.
 

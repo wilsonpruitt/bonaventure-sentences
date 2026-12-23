@@ -41,11 +41,11 @@ Tertio loco quaeritur, utrum sit Deus ab omni loco separabilis vel extra omnem l
 
 2. Item, hoc quod est extra adverbium loci est: ergo si Deus extra omnem locum est, est in loco et praeter omnem locum; sed hoc est falsum et non intelligibile: ergo Deus non potest nec re nec intellectu separari ab omni loco.
 
-3. Item, cum dicitur: *Deus est extra mundum*, *extra* aut stat pro aliquo, aut pro nihilo: si pro nihilo, ergo chimaera est extra mundum;
+3. Item, cum dicitur: *Deus est extra mundum*, *extra* aut
 
 <!-- page 656 -->
 
-si pro aliquo, ergo pro creato, vel increato: non pro creato; constat[^3]: ergo pro increato: ergo esse extra mundum est esse in Deo. Sed omnia sunt in Deo: ergo omnia sunt extra mundum.
+stat pro aliquo, aut pro nihilo: si pro nihilo, ergo chimaera est extra mundum; si pro aliquo, ergo pro creato, vel increato: non pro creato; constat[^3]: ergo pro increato: ergo esse extra mundum est esse in Deo. Sed omnia sunt in Deo: ergo omnia sunt extra mundum.
 
 4. Item, in nullo est Deus, quod non sit in ipso: sed nihil, quod sit extra mundum, est in Deo: ergo Deus non est extra mundum.
 
@@ -100,11 +100,11 @@ In the third place it is asked whether God is separable from every place, or is 
 
 2. Likewise, that which is *outside* is an adverb of place: therefore if God is outside every place, he is in a place and beyond every place; but this is false and unintelligible: therefore God can neither in reality nor in understanding be separated from every place.
 
-3. Likewise, when it is said: *God is outside the world*, *outside* either stands for something, or for nothing: if for nothing, then a chimaera is outside the world;
+3. Likewise, when it is said: *God is outside the world*, *outside* either stands for something, or for nothing:
 
 <!-- page 656 -->
 
-if for something, then either for a created or an uncreated [thing]: not for a created [thing]; that is established[^3]: therefore for an uncreated [thing]: therefore to be outside the world is to be in God. But all things are in God: therefore all things are outside the world.
+if for nothing, then a chimaera is outside the world; if for something, then either for a created or an uncreated [thing]: not for a created [thing]; that is established[^3]: therefore for an uncreated [thing]: therefore to be outside the world is to be in God. But all things are in God: therefore all things are outside the world.
 
 4. Likewise, in nothing is God, which is not in him: but nothing which is outside the world is in God: therefore God is not outside the world.
 

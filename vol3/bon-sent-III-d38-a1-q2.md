@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
-
 <!-- page 841 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
 
 ### Quaestio II. *Utrum essentiale sit mendacio esse peccatum.*
 

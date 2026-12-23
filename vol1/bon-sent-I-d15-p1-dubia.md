@@ -7,9 +7,9 @@ pars: 1
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts on the Letter of the Master"
-printed_pages: [266, 267, 268]
-pdf_pages: [368, 369, 370]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 266–268"
+printed_pages: [267, 268, 269]
+pdf_pages: [369, 370, 371]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 267–269"
 has_scholion: false
 has_apparatus: true
 line_start: 49102
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 266 -->
+<!-- page 267 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -51,7 +51,7 @@ Item quaeritur de ratione Magistri, qua dicit: *Si Pater et Filius dant Spiritum
 
 Ad illud ergo[^15] quod obiicitur, quod Magister dicit, quod *donatio idem est quod processio*; dicendum, quod loquitur de donatione passiva, secundum quod arctatur ad Spiritum sanctum; et argumentum suum bonum est, quia ab eodem principio est actio et passio: ergo si donatio activa est a Patre, similiter et donatio passiva; similiter si donatio activa est a Spiritu sancto, et passiva.
 
-<!-- page 267 -->
+<!-- page 268 -->
 
 Ad illud quod obiicitur, quod in activa tenetur essentialiter, ergo et in passiva, similiter ergo potest dici, quod Pater procedat; dicendum, quod argumentum istud non valet, quia *spirare* in voce activa convenit duobus, in voce passiva convenit uni soli; sic *mittere* potest convenire tribus, *procedere* vero sive *mitti* duobus tantum.
 
@@ -81,7 +81,7 @@ Item quaeritur de hoc quod dicit: *Filium missum, quo factum ex muliere*; quia s
 
 **Respondeo:** Ista non est communis ratio missionis, sed solum missionis visibilis ipsius Filii; et ideo non valet de Spiritu sancto[^26].
 
-<!-- page 268 -->
+<!-- page 269 -->
 
 Ad illud quod obiicitur, quod est factus[^27]; dicendum, quod illud est intelligendum secundum humanam naturam; et ideo oportet addere determinationem, ut dicatur *factus ex muliere*, vel *secundum humanam naturam*, quia simpliciter propter errorem Arii vitandum non recipit eam eloquium ecclesiasticum.
 
@@ -89,7 +89,7 @@ Ad illud quod obiicitur, quod est factus[^27]; dicendum, quod illud est intellig
 
 ## English
 
-<!-- page 266 -->
+<!-- page 267 -->
 
 ### DOUBTS ON THE LETTER OF THE MASTER.
 
@@ -113,7 +113,7 @@ Likewise it is asked concerning the Master's reasoning, in which he says: *If th
 
 Therefore[^15] to what is objected — that the Master says that *donation is the same as procession* — it must be said that he is speaking of passive donation, insofar as it is restricted to the Holy Spirit; and his argument is good, because action and passion are from the same principle: therefore if active donation is from the Father, so also passive donation; similarly if active donation is from the Holy Spirit, so also the passive.
 
-<!-- page 267 -->
+<!-- page 268 -->
 
 To what is objected — that in the active [voice it is] taken essentially, therefore also in the passive, [and] similarly therefore it can be said that the Father proceeds — it must be said that this argument does not hold, because *to breathe* in the active voice belongs to two, in the passive voice belongs to one alone; so *to send* can belong to three, but *to proceed* or *to be sent* [belongs] to two only.
 
@@ -143,7 +143,7 @@ Likewise it is asked concerning what he says: *that the Son was sent inasmuch as
 
 **I respond:** That is not the common account of mission, but only of the visible mission of the Son himself; and therefore it does not hold for the Holy Spirit[^26].
 
-<!-- page 268 -->
+<!-- page 269 -->
 
 To what is objected — that he is *made*[^27] — it must be said that this is to be understood according to human nature; and therefore one must add a qualification, so that it is said *made of woman*, or *according to human nature*, since simply [speaking], on account of the error of Arius which must be avoided, ecclesiastical speech does not accept it.
 

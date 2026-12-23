@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum in statu innocentiae fuisset sexuum commixtio"
 title_en: "Whether in the state of innocence there would have been intercourse of the sexes"
-printed_pages: [477, 478, 479]
-pdf_pages: [499, 500, 501]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 477–479"
+printed_pages: [477, 478]
+pdf_pages: [499, 500]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 477–478"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF crops (pp. 477–479; raw cascade-fragmented through Respondeo and Solutio), fresh literal English translation, 9-entry apparatus walked continuously (p.477 L-2 ³ migrated forward from d20-divisio as [^1]; p.478 L-2 ¹–⁴ + R-2 ⁵–⁸ as [^2]–[^9]), SCHOLION I–II from p.479 top per d20-divisio hand-off, no [?] flags (2026-05-25)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 477 -->
 
 ### Quaestio I. *Utrum in statu innocentiae fuisset sexuum commixtio.*
@@ -67,8 +68,6 @@ Circa primum sic proceditur et ostenditur, quod, si homo stetisset, facta esset 
 *Ad 3.* Ad illud quod obiicitur, quod ideo data est vis generativa, quod perpetuentur corruptibilia; dicendum, quod illa non est ratio *tota*; immo ratio praecipua et secundum fidem, quam ignoravit Philosophus, est propter multiplicationem numeri electorum, quam Deus sic disposuit facere successive propter congruentiam multiplicem, sicut supra[^8] tactum est: tum videlicet propter divinae gloriae manifestationem; tum etiam propter hominum maiorem coniunctionem, ut magis ad invicem se diligerent; tum etiam propter universi decorem et perfectionem, quae non solummodo attenditur secundum *esse* permanens, immo etiam secundum *esse* decurrens; decursus autem in rebus irrationalibus debet esse secundum ordinem et exigentiam ad res rationales, propter quas factae sunt.
 
 *Ad 4.* Ad illud quod obicitur, quod commixtio sexuum est opus carnale; dicendum, quod *caro* uno modo sonat in vitium, sicut illud ad Galatas quinto[^9]: *Caro concupiscit adversus spiritum*; alio modo *caro* dicit naturam, sicut illud ad Ephesios quinto: *Nemo carnem suam odio habuit.* Et sic *carnale* potest dici dupliciter: vel a carne, secundum quod dicit naturam, vel a carne, secundum quod dicit vitium. Et hoc ultimo modo in primo statu sexuum commixtio non esset carnale opus, eo quod non esset ibi vitiositas; esset tamen opus carnale, secundum quod *caro* sonat in naturam; et nihilominus esset spirituale opus, quia natura et opus naturae concordaret spiritui et gratiae.
-
-<!-- page 479 -->
 
 ### Scholion
 

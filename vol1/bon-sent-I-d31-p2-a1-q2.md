@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum imago in divinis proprie de Filio dicatur"
 title_en: "Whether 'image' is said properly of the Son in divine matters"
-printed_pages: [542, 543]
-pdf_pages: [132, 133]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 542–543"
+printed_pages: [541, 542, 543]
+pdf_pages: [131, 132, 133]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 541–543"
 has_scholion: true
 has_apparatus: true
 line_start: 12365
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 542 -->
+<!-- page 541 -->
 
 ### Quaestio II.
 #### *Utrum imago in divinis proprie de Filio dicatur.*
@@ -51,7 +51,7 @@ Secundo quaeritur, utrum imago sit proprium Filii. Et quod sic, videtur:
 
 2. Item, hoc videtur per utramque definitionem Hilarii[^6]. Et prima est: «Imago est eius rei, ad quam imaginatur, species indifferens»; sed hoc convenit Spiritui sancto: ergo et imago. Secunda est: «Imago est rei ad rem coaequandam imaginata et indiscreta similitudo»; sed hoc convenit Spiritui sancto: ergo etc.
 
-<!-- page 543 -->
+<!-- page 542 -->
 
 3. Item, hoc videtur per rationem, quia ad imaginem ista duo sufficiunt, scilicet imitatio secundum similitudinem, et secundum aequalitatem[^7]; sed haec duo est reperire in persona Spiritus sancti: ergo etc.
 
@@ -73,6 +73,8 @@ Concedendum igitur, quod solus Filius, loquendo proprie, est imago, et eo quo fi
 
 *2.* Ad illud quod obiicitur, quod utraque definitio imaginis convenit Spiritui sancto; dicendum, sicut infra patebit[^13], quod species et similitudo, ut ibi accipitur, convenit soli Filio.
 
+<!-- page 543 -->
+
 *3. 4.* Ad illud quod obiicitur de assimilatione et aequalitate, dicendum, quod Filius non dicitur imago propter assimilationem in substantia, sed propter modum emanandi; et in hoc non habet Spiritus sanctus expressissimam similitudinem nec cum Filio nec cum Patre, ideo nullius est imago.
 
 ### Scholion
@@ -85,7 +87,7 @@ Concedendum igitur, quod solus Filius, loquendo proprie, est imago, et eo quo fi
 
 ## English
 
-<!-- page 542 -->
+<!-- page 541 -->
 
 ### Question II. *Whether 'image' is said properly of the Son in divine matters.*
 
@@ -103,9 +105,11 @@ Secondly, it is asked whether *image* is proper to the Son. And that it is, seem
 
 1. Damascene[^5] says that "the Holy Spirit is the image of the Son": therefore to be image is not proper to the Son.
 
-2. Likewise, this seems [to follow] by both definitions of Hilary[^6]. And the first is: "An image is, of that thing toward which it is imaged, an undifferentiated species"; but this applies to the Holy Spirit: therefore [he is] also image. The second is: "An image is, of a thing for the equating of a thing, an imaged and undivided likeness"; but this applies to the Holy Spirit: therefore etc.
+2. Likewise, this seems [to follow] by both definitions of Hilary[^6]. And the first is: "An image is, of that thing toward which it is imaged, an undifferentiated species"; but this applies to the Holy Spirit: therefore [he is] also image. The second is: "An image is, of a thing for the equating of a thing, an imaged and undivided likeness"; but this applies to the Holy Spirit:
 
-<!-- page 543 -->
+<!-- page 542 -->
+
+therefore etc.
 
 3. Likewise, this seems [to follow] by reason, since for there to be an image these two suffice, namely imitation according to likeness and according to equality[^7]; but these two are found in the person of the Holy Spirit: therefore etc.
 
@@ -127,7 +131,11 @@ It must therefore be conceded that only the Son, speaking properly, is image; an
 
 *2.* To that which is objected, that both definitions of *image* apply to the Holy Spirit; it must be said, as will appear below[^13], that *species* and *likeness*, as taken there, apply to the Son alone.
 
-*3. 4.* To that which is objected concerning assimilation and equality, it must be said that the Son is not called *image* on account of assimilation in substance, but on account of the mode of emanating; and in this the Holy Spirit has neither with the Son nor with the Father a most expressive likeness, and therefore is the image of nothing.
+*3. 4.*
+
+<!-- page 543 -->
+
+To that which is objected concerning assimilation and equality, it must be said that the Son is not called *image* on account of assimilation in substance, but on account of the mode of emanating; and in this the Holy Spirit has neither with the Son nor with the Father a most expressive likeness, and therefore is the image of nothing.
 
 ### Scholion
 

@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum praeter caritatem increatam poni debeat habitus caritatis creatus"
 title_en: "Whether besides uncreated charity a created habit of charity must be posited"
-printed_pages: [291, 292, 293, 294, 295, 296]
-pdf_pages: [393, 394, 395, 396, 397, 398]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 291–296"
+printed_pages: [292, 293, 294, 295, 296]
+pdf_pages: [394, 395, 396, 397, 398]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 292–296"
 has_scholion: true
 has_apparatus: true
 line_start: 52776
@@ -28,7 +28,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 291 -->
+
+<!-- page 292 -->
 
 ### Articulus Unicus. *De dono creati habitus caritatis, utrum existat, et quomodo diligi et cognosci possit.*
 ### Quaestio I. *Utrum praeter caritatem increatam poni debeat habitus caritatis creatus.*
@@ -97,15 +98,15 @@ Et in his omnibus verum dixit nec erravit, sed defecit; quia praeter hoc est pon
 
 A parte essentiae, quia caritas est bonitas creaturae rationalis, ipsam perficiens et distinguens et ordinans et disponens ad vitam aeternam: ergo necesse est, quod sit eius[^24] formalis perfectio.
 
-*Ad 1.* Ad illud ergo quod obiicitur primo, quod caritas est melior anima rationali; dicendum, quod non est ibi comparatio, quia ubi unum propter alterum,
-
-<!-- page 295 -->
-
-ibi tantum unum[^25]; unde habens caritatem bonus est propter caritatem. Vel non cadit ibi comparatio, quia non uniformiter dicitur bonum. Nam substantia rationalis dicitur bona, quia ordinabilis in finem, caritas bona, quia ordinans.
+*Ad 1.* Ad illud ergo quod obiicitur primo, quod caritas est melior anima rationali; dicendum, quod non est ibi comparatio, quia ubi unum propter alterum, ibi tantum unum[^25]; unde habens caritatem bonus est propter caritatem. Vel non cadit ibi comparatio, quia non uniformiter dicitur bonum. Nam substantia rationalis dicitur bona, quia ordinabilis in finem, caritas bona, quia ordinans.
 
 *Ad 2.* Ad illud quod obiicitur, quod aequivalet beatitudini; dicendum, quod aequivalet secundum divinam aestimationem, quae[^26] opus caritatis aestimat dignum vita aeterna sive tanta remuneratione.
 
-*Ad 3.* Ad illud quod obiicitur, quod si est bonum per participationem, tunc eius bonitas est permutabilis in informitatem; dicendum, quod aliquid dicitur bonum per participationem dupliciter: aut quia participans et ordinatum, aut quia participatio et ordinatio. Primo modo est bonum habens caritatem, secundo modo[^27] caritas: et ideo potest non esse, quia non est ipsa essentia bonitatis, sed participatio; tamen ens[^28] non potest non esse bona vel ordinata, quia est ipse ordo amoris. Unde solvendum ad[^29] illud per distinctionem; et in hoc patent rationes sumtae ab essentia.
+*Ad 3.* Ad illud quod obiicitur, quod si est bonum per participationem, tunc eius bonitas est permutabilis in informitatem; dicendum, quod aliquid dicitur bonum
+
+<!-- page 295 -->
+
+per participationem dupliciter: aut quia participans et ordinatum, aut quia participatio et ordinatio. Primo modo est bonum habens caritatem, secundo modo[^27] caritas: et ideo potest non esse, quia non est ipsa essentia bonitatis, sed participatio; tamen ens[^28] non potest non esse bona vel ordinata, quia est ipse ordo amoris. Unde solvendum ad[^29] illud per distinctionem; et in hoc patent rationes sumtae ab essentia.
 
 A parte etiam virtutis necesse est ponere caritatem habitum creatum. Nam caritas, qua diligimus Deum, est virtus, non tantum quia[^30] Deus cooperatur nobis, sed etiam quia nostra voluntas cooperatur Deo: *Adiutores enim Dei sumus*[^31]; et quia, cum cooperamur Deo, necesse est nos sibi conformari, necesse est, quod ab illa summa caritate relinquatur in nobis aliquod exemplatum in nostro affectu, per quod moveatur[^32] illi conformiter. Voluntas enim libera est et nata moveri ad opposita: et ideo ponitur virtus caritatis creatae in nobis, non propter defectum a parte Dei nobiscum operantis, sed voluntatis nostrae sibi cooperantis.
 

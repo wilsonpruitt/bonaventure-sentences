@@ -67,17 +67,17 @@ Quidam namque dicere voluerunt, quod iuramentum dolosum simpliciter obligat, quo
 
 Sed quoniam obligatio iuramenti est obligatoria, sicut obligatio voti et matrimonii; ideo videtur aliis dicendum, quod sicut *matrimonium* non est verum, nisi intersit interior consensus, nec est *votum* obligatorium, nisi sit intentio obligandi[^11]: sic etiam nec ipsum *iuramentum dolosum* dicendum est esse *simpliciter* obligatorium, in quo quis sic iurat, ut tamen per illa verba se ipsum obligare non intendat. Et propterea secundum istos distinguitur duplex forum, videlicet forum Ecclesiae et forum conscientiae. Secundum forum Ecclesiae iuramentum tale est obligatorium; Ecclesia enim iudicat de his quae exterius obligare[^12] possunt; unde cum verba illa obligationem exprimant, iudicat, sic iurantem ad id quod verba insinuant obligari. In foro autem Dei, qui iudicat secundum secreta conscientiae et secundum veritatem, iste quidem non obligatur, quia non voluit obligare se ipsum. Quia tamen dolose iuravit et nomen Dei in vanum assumsit, statim in actu ipso commisit crimen periurii. Nec reportat commodum de malitia, quia apud Deum ex illo iuramento iudicatur[^9] dignus poena aeterna.
 
-Et iste quidem modus dicendi satis probabilis esse videtur. Et secundum ipsum patet responsio ad quaestionem propositam; etiam pro magna parte patet responsio ad obiecta. Nam rationes, quae probant, illud iuramentum non esse obligatorium, ostendunt hoc non simpliciter, sed in foro Dei, qui iudicat
-
-<!-- page 876 -->
-
-secundum intentionem, secundum quam dolose iurans non intendebat se ipsum obligare. Rationes autem, quae ad oppositum inducuntur, procedunt secundum forum ecclesiasticum, aliter non concludunt.
+Et iste quidem modus dicendi satis probabilis esse videtur. Et secundum ipsum patet responsio ad quaestionem propositam; etiam pro magna parte patet responsio ad obiecta. Nam rationes, quae probant, illud iuramentum non esse obligatorium, ostendunt hoc non simpliciter, sed in foro Dei, qui iudicat secundum intentionem, secundum quam dolose iurans non intendebat se ipsum obligare. Rationes autem, quae ad oppositum inducuntur, procedunt secundum forum ecclesiasticum, aliter non concludunt.
 
 **Ad argumenta pro parte affirmativa:**
 
 *Ad 1.* Unde ad auctoritatem Isidori, qua dicit, quod Deus accipit verba secundum intentionem recipientis[^10]; dicendum, quod hoc dicit, non quia ipse Deus ad hoc reputet hominem obligatum, sed quia ex hoc, quod ille non intendit iurare, sicut ille intendebat recipere, Deus, qui hoc requirebat ex veritate et iustitia, reputat ipsum obligatum ad poenam. — Vel potest ille sermo causaliter intelligi, ut dicatur, quod Deus sic accipit, quia sic vult accipi ab ipsa Ecclesia, et sic vult etiam iudicari.
 
-*Ad 2.* Ad illud quod obiicitur, quod fraus et dolus nemini debent patrocinari; patet responsio per iam dicta: quia fraus et dolus non patrocinantur isti in foro Ecclesiae, immo compellitur ab ipsa Ecclesia iuramentum tenere, ac si iurasset vere et fideliter; non patrocinantur etiam in foro Dei, quia ex hoc ipso obligatur et reus efficitur magna poena. Unde si veniat ad poenitentiam, est ei gravis poenitentia imponenda; et sanum consilium est et decens, ut merito culpae sibi imponatur, ut iuramentum compleat, in quo proximum decipere intendebat, licet non possit sibi probari in facie ipsius Ecclesiae.
+*Ad 2.* Ad illud quod obiicitur, quod fraus et dolus nemini debent patrocinari; patet responsio per iam dicta: quia fraus et dolus non patrocinantur isti in foro Ecclesiae, immo compellitur ab ipsa Ecclesia iuramentum tenere, ac si iurasset vere et fideliter; non patrocinantur etiam in foro Dei, quia ex hoc ipso obligatur et reus efficitur magna poena. Unde si veniat ad poenitentiam, est ei gravis poenitentia imponenda; et sanum consilium est et decens, ut merito culpae sibi imponatur, ut iuramentum compleat, in
+
+<!-- page 876 -->
+
+quo proximum decipere intendebat, licet non possit sibi probari in facie ipsius Ecclesiae.
 
 *Ad 3, 4.* Ad duo sequentia similiter patet responsio: quia verborum obligatio et certificatio per iuramentum superadditum respiciunt forum ecclesiasticum; et ideo obligationem concludunt non simpliciter, sed quantum ad illud forum[^13]. Et hoc quidem est concedendum.
 

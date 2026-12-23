@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum actio iniusta, secundum quod iniusta, sit a Deo"
 title_en: "Whether an unjust action, insofar as it is unjust, is from God"
-printed_pages: [869, 870, 871]
-pdf_pages: [891, 892, 893]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 869–871"
+printed_pages: [868, 869, 870, 871]
+pdf_pages: [890, 891, 892, 893]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 868–871"
 line_start: 60448
 line_end: 60619
 has_scholion: true
@@ -118,6 +118,8 @@ Secondly it is asked whether a fortuitous operation, insofar as it is fortuitous
 
 Thirdly it is asked whether a false statement, insofar as it is false, is from God.
 
+<!-- page 869 -->
+
 ### QUESTION I.
 ### *Whether an unjust action, insofar as it is unjust, is from God.*
 
@@ -170,6 +172,8 @@ vation of utility and of order and of entity; and because nothing is to be attri
 5. To that which is objected concerning rest, it must similarly be responded that rest states a certain *position* in this, that it states a love of the creature; and it states a *privation* of rectitude in this, that it states the privation of the ultimate end. For in this, that it there rests and does not tend beyond, when it ought to tend beyond, there is not only *position,* but also *privation,* which indeed is not from God.
 
 6. To that which is objected, that whatever is from the natural will is from God; it must be said that it is true, insofar as it is the *natural* will; and similarly that which is from the *deliberative* will[^16] precisely, must be granted to be from God. But malice is not from the will properly, as it is *deliberative,* but rather as it is *defective,* although that defect does not occur except concerning a deliberative act; and therefore, although it be from the *deliberative* will, it does not follow that it is from God, because it is not insofar as it is *deliberative,* but insofar as it is *defective.* And for this reason, as was said above[^17], if such an argument be made: the deliberative will is from God; and malice is from the deliberative will: therefore it is from God; it errs *by accident,* because it errs against that rule: « Whatever is the cause of a cause is the cause of the caused ». For there can thus be a sophism *by accident* in *causing,* just as in *inhering.*
+
+<!-- page 871 -->
 
 ### Scholion
 

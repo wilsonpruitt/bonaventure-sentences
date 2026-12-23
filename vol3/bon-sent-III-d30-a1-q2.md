@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 659 -->
 
 ### Articulus unicus. *De caritate quantum ad perfectionem meriti.*
@@ -42,9 +43,11 @@ Secundo quaeritur, utrum homo, in quantulacumque caritate constitutus, teneatur 
 **Sed contra:**
 1. Ioannis decimo quinto[^4]: *Maiorem caritatem nemo habet, ut animam suam ponat quis pro amicis suis*: ergo mortem pro Christo subire videtur perfectionis maximae; sed homines imperfecti non tenentur ad opera perfectionis: ergo non omnes tenentur mortem pro Christo subire.
 
+2. Item, ad Romanos sexto[^5] super illud: *Humanum dico propter infirmitatem carnis vestrae*, Glossa: « Inveniuntur aliqui, qui praeponant iustitiae delectationem voluptatibus
+
 <!-- page 660 -->
 
-2. Item, ad Romanos sexto[^5] super illud: *Humanum dico propter infirmitatem carnis vestrae*, Glossa: « Inveniuntur aliqui, qui praeponant iustitiae delectationem voluptatibus carnis, pro iustitia tamen poenas mortemque formidant »; sed constat, quod secundum auctoritatem Apostoli, ut dicit Glossa, tales sunt servi iustitiae: ergo cum tales mortem refugiant, videtur, quod non teneantur mortem pro Christo velle subire.
+carnis, pro iustitia tamen poenas mortemque formidant »; sed constat, quod secundum auctoritatem Apostoli, ut dicit Glossa, tales sunt servi iustitiae: ergo cum tales mortem refugiant, videtur, quod non teneantur mortem pro Christo velle subire.
 
 3. Item, Augustinus dicit, et habetur in fine praecedentis distinctionis[^6]: « Perfecta caritas haec est, ut quis paratus sit pro fratribus mori »; et hoc apparet per hoc, quod praelati tenentur ad maiorem perfectionem quam subditi; et summa perfectio, quae a praelato exigitur, est, ut ponat animam pro subditis, secundum illud Ioannis decimo: *Bonus pastor animam suam ponit pro ovibus suis*. Si ergo imperfecti non tenentur ad opera caritatis perfectae, videtur, quod non omnes teneantur pro Christo et eius membris mortem subire.
 

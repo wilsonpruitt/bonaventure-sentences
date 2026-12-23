@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 278 -->
 
 ### Quaestio II. *Utrum accidentia habeant potentiam convertendi alia in Sacramentum.*
@@ -38,11 +39,7 @@ Secundo quaeritur, utrum accidentia habeant potentiam convertendi alia in Sacram
 
 4. Item, si apponatur alius liquor, ut aqua in magna quantitate, totum converteretur[^4] in substantiam aquae, ita quod vere est aqua: ergo pari ratione, si ita parum ibi apponatur, quod species praedominetur; videtur, quod convertatur in verum Sacramentum, cum non consecratum non plus possit supra consecratum, quam e converso.
 
-5. Item, hoc ipsum ostenditur per *impossibile*: quia, quando apponitur vinum, vel aqua, fit una superficies: quaero ergo: aut illa superficies est *in subiecto*, aut *sine subiecto*? Si *in subiecto*: ergo
-
-<!-- page 279 -->
-
-modicum quid apponatur, desinit esse Sacramentum. Si *sine subiecto*: ergo totum est Sacramentum. Si *sine subiecto* et *in subiecto*: ergo duo contradictorie opposita sunt vera de eodem, quod nunquam fit. Si dicas mihi, quod secundum unam partem est *in subiecto*, secundum aliam *extra subiectum*; *contra*: esto quod apponatur aqua, et misceantur usque ad minima; tunc non est assignare diversas partes: ergo necesse est, quod saltem tunc convertatur.
+5. Item, hoc ipsum ostenditur per *impossibile*: quia, quando apponitur vinum, vel aqua, fit una superficies: quaero ergo: aut illa superficies est *in subiecto*, aut *sine subiecto*? Si *in subiecto*: ergo modicum quid apponatur, desinit esse Sacramentum. Si *sine subiecto*: ergo totum est Sacramentum. Si *sine subiecto* et *in subiecto*: ergo duo contradictorie opposita sunt vera de eodem, quod nunquam fit. Si dicas mihi, quod secundum unam partem est *in subiecto*, secundum aliam *extra subiectum*; *contra*: esto quod apponatur aqua, et misceantur usque ad minima; tunc non est assignare diversas partes: ergo necesse est, quod saltem tunc convertatur.
 
 **Contra:** 1. Nihil convertitur in sanguinem nisi per transsubstantiationem; sed virtus transsubstantiandi non est in elemento, sed in verbo[^5]: ergo quantumcumque addatur elementum aliud speciei, non fit transsubstantiatio: ergo manet substantia cum accidentibus: ergo non convertitur in Sacramentum.
 
@@ -53,6 +50,8 @@ modicum quid apponatur, desinit esse Sacramentum. Si *sine subiecto*: ergo totum
 > **Conclusio.** Accidentia non habent virtutem convertendi aliam substantiam admixtam in Sacramentum.
 
 **Respondeo:** Dicendum, quod accidentia non habent virtutem convertendi aliam substantiam in Sacramentum. Et ratio huius est, quia in hoc Sacramento est transsubstantiatio; transsubstantiatio autem non fit sine verbo: ideo, quantumcumque apponatur aliud vinum; scilicet [? sed] in purum accidens non possunt haec accidentia illud appositum convertere, nisi fiat illius transsubstantiatio. Saltem quaeritur, si aqua modica convertitur in vinum a specie vini.
+
+<!-- page 279 -->
 
 [Ideo,] elementum, nisi adsit verbum, non fit Sacramentum.
 
@@ -100,11 +99,7 @@ Secondly it is asked whether the accidents have the power of converting other [t
 
 4. Likewise, if another liquid is added, such as water in a great quantity, the whole would be converted[^4] into the substance of water, so that it truly is water: therefore by parity of reasoning, if so little is added there that the species predominates; it seems that it is converted into the true Sacrament, since the unconsecrated cannot prevail over the consecrated any more than the converse.
 
-5. Likewise, this very thing is shown through the *impossible*: because, when wine or water is added, one surface comes to be: I ask therefore: is that surface *in a subject*, or *without a subject*? If *in a subject*: therefore
-
-<!-- page 279 -->
-
-if some little [quantity] is added, it ceases to be the Sacrament. If *without a subject*: therefore the whole is the Sacrament. If *without a subject* and *in a subject*: therefore two contradictorily opposed [things] are true of the same [thing], which never happens. If you say to me that according to one part it is *in a subject*, according to another *outside a subject*; *on the contrary*: suppose that water is added, and they are mixed down to the smallest [parts]; then one cannot assign distinct parts: therefore it is necessary that at least then it be converted.
+5. Likewise, this very thing is shown through the *impossible*: because, when wine or water is added, one surface comes to be: I ask therefore: is that surface *in a subject*, or *without a subject*? If *in a subject*: therefore if some little [quantity] is added, it ceases to be the Sacrament. If *without a subject*: therefore the whole is the Sacrament. If *without a subject* and *in a subject*: therefore two contradictorily opposed [things] are true of the same [thing], which never happens. If you say to me that according to one part it is *in a subject*, according to another *outside a subject*; *on the contrary*: suppose that water is added, and they are mixed down to the smallest [parts]; then one cannot assign distinct parts: therefore it is necessary that at least then it be converted.
 
 **On the contrary:** 1. Nothing is converted into blood except through transubstantiation; but the power of transubstantiating is not in the element, but in the word[^5]: therefore however much another element be added to the species, transubstantiation does not occur: therefore the substance remains together with the accidents: therefore it is not converted into the Sacrament.
 
@@ -115,6 +110,8 @@ if some little [quantity] is added, it ceases to be the Sacrament. If *without a
 > **Conclusion.** The accidents do not have the power of converting another substance, when added, into the Sacrament.
 
 **I respond:** It must be said that the accidents do not have the power of converting another substance into the Sacrament. And the reason for this is that in this Sacrament there is transubstantiation; but transubstantiation does not occur without the word: therefore however much other wine be added; namely [? but] into a pure accident these accidents cannot convert that added [thing], unless its transubstantiation occurs. At least it is asked whether a little water is converted into wine by the species of wine.
+
+<!-- page 279 -->
 
 [Therefore,] the element, unless the word be present, does not become the Sacrament.
 

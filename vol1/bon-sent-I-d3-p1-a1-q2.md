@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum Deus sit cognoscibilis per creaturas"
 title_en: "Whether God is knowable through creatures"
-printed_pages: [70, 71, 72, 73]
-pdf_pages: [172, 173, 174, 175]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 70–73"
+printed_pages: [71, 72, 73]
+pdf_pages: [173, 174, 175]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 71–73"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 19636-20073), fresh literal English translation, full apparatus from raw OCR (26 entries from p.70-73 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch)"

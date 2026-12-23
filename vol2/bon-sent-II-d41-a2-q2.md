@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum omne peccatum sit circa voluntatem sicut circa subiectum proprium"
 title_en: "Whether every sin is about the will as about its proper subject"
-printed_pages: [951, 952, 953]
-pdf_pages: [973, 974, 975]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 951–953"
+printed_pages: [950, 951, 952, 953]
+pdf_pages: [972, 973, 974, 975]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 950–953"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (auto-chunker reading-order body, printed pp. 951–953) cross-checked against 450dpi PDF column bands, fresh literal English translation, full apparatus from raw OCR footers (16 entries, per-page restart 951:1–6 / 952:1–6 / 953:1–4), no own scholion (Art. II article-level scholion is held by a.2-q.1, §II forward-references this quaestio) (2026-05-31)"
@@ -23,7 +23,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 951 -->
+
+<!-- page 950 -->
 
 ### Quaestio II. *Utrum omne peccatum sit circa voluntatem sicut circa subiectum proprium.*
 
@@ -31,7 +32,11 @@ Secundo quaeritur, utrum omne peccatum sit circa voluntatem sicut circa subiectu
 
 1. *Primo* per Anselmum in libro de Originali Peccato[^1]: « Nusquam nisi in voluntate peccatum est ».
 
-2. Item, hoc ipsum probatur tali ratione. « Membra et opera, et quidquid nos sumus, subiecit Deus voluntati; quidquid igitur faciunt, totum imputandum est voluntati[^2] »: si ergo in eo est culpa, cui imputatur; et omnis culpa voluntati imputatur: ergo omnis culpa est in voluntate tanquam in subiecto proprio.
+2. Item, hoc ipsum probatur tali ratione. « Membra et opera, et quidquid nos sumus, subiecit Deus voluntati; quidquid igitur faciunt, totum imputandum est voluntati[^2] »: si ergo in eo est culpa, cui imputatur; et omnis culpa voluntati imputatur: ergo omnis
+
+<!-- page 951 -->
+
+culpa est in voluntate tanquam in subiecto proprio.
 
 3. Item, in ea sola potentia est culpa, in qua nata est esse iustitia, « quia opposita nata sunt fieri circa idem[^3] »; sed iustitia est in voluntate tanquam in subiecto, quia, ut dicit Anselmus, « iustitia nihil aliud est quam voluntatis rectitudo »: ergo in eadem potentia, scilicet in voluntate, est culpa tanquam in subiecto proprio.
 

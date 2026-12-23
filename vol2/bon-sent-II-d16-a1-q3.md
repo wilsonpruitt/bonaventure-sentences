@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 398 -->
 
 ### Quaestio III. *Utrum esse imaginem conveniat homini proprie, ita quod nulli alii.*
@@ -52,9 +53,11 @@ Tertio quaeritur, utrum esse imaginem conveniat homini proprie, ita quod nulli a
 
 3. Item, ista est nobilissima omnium conditionum naturalium, videlicet esse imaginem: ergo nobilissima omnium creaturarum huiusmodi proprietatis non debuit esse expers; si igitur creatura angelica est huiusmodi[^9], patet etc.
 
-4. Item, imago inest animae secundum superiorem partem, sicut in primo libro[^10] ostensum est; sed in illa parte homo et Angelus habent convenientiam: ergo videtur similiter, quod in dignitate imaginis conveniunt: ergo esse imaginem non est proprium solius hominis.
+4. Item, imago inest animae secundum superiorem partem, sicut in primo libro[^10] ostensum est; sed in illa parte homo et Angelus habent convenientiam: ergo videtur
 
 <!-- page 399 -->
+
+similiter, quod in dignitate imaginis conveniunt: ergo esse imaginem non est proprium solius hominis.
 
 > **Conclusio.** Esse imaginem Dei proprie convenit homini respectu brutorum, non tamen respectu Angelorum, cum quibus hoc est ei commune.
 

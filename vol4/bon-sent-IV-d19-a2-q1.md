@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum claves dentur in ordine sacerdotali"
 title_en: "Whether the keys are given in the priestly order"
-printed_pages: [503, 504, 505]
-pdf_pages: [523, 524, 525]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 503–505"
+printed_pages: [503, 504]
+pdf_pages: [523, 524]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 503–504"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF bands (pp. 503–505, raw lines 55877–56080), fresh literal English translation, full apparatus from raw OCR (15 entries across 2 page-footers), Art. II scholion (I–II) covering q1–q2 (2026-06-23)"

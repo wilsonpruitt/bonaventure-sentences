@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 735 -->
 
 ### Articulus III. *De obligatione coniugum per comparationem ad tempus.*
@@ -95,7 +96,11 @@ Ex hoc patet illud quod obiicit de consensu. Dum enim necessitate compulsa femin
 
 ### Scholion
 
-**I.** Quoad *petitionem* debiti tempore naturalium menstruorum antiqui doctores Alex. Hal., S. Thom., Scot., Petr. a Tar., Richard. a Med. aliique satis conveniunt, etiam in duplici illa causa assignanda, scilicet ob periculum vel damnum prolis et ob praeceptum morale in veteri lege promulgatum. Sed plures recentiores mitius iudicant, immo non pauci petitionem hanc etiam a veniali peccato excusare volunt. — Cum S. Bonav. S. Thomas et alii communiter censent, prohibitionem illam non se extendere ad *reddentem*. — De 1. quaestione: Alex. Hal., S. p. II. q. 149. m. 2. ad obiecta. — Scot., hic q. unica n. 5. seqq. — S. Thom., hic a. 2. quaestiunc. 2. 3; Suppl. q. 64. a. 3. 4. — Petr. a Tar., hic a. 3. quaestiunc. 3. — Richard. a Med., hic a. 4. q. I.
+**I.** Quoad *petitionem* debiti tempore naturalium menstruorum antiqui doctores Alex. Hal., S. Thom., Scot., Petr. a Tar., Richard. a Med. aliique satis conveniunt, etiam in duplici illa causa assignanda, scilicet ob periculum vel damnum prolis et ob praeceptum morale in veteri lege promulgatum. Sed plures recentiores mitius iudicant, immo non pauci petitionem
+
+<!-- page 738 -->
+
+hanc etiam a veniali peccato excusare volunt. — Cum S. Bonav. S. Thomas et alii communiter censent, prohibitionem illam non se extendere ad *reddentem*. — De 1. quaestione: Alex. Hal., S. p. II. q. 149. m. 2. ad obiecta. — Scot., hic q. unica n. 5. seqq. — S. Thom., hic a. 2. quaestiunc. 2. 3; Suppl. q. 64. a. 3. 4. — Petr. a Tar., hic a. 3. quaestiunc. 3. — Richard. a Med., hic a. 4. q. I.
 
 **II.** S. Thom. pluresque antiqui cum S. Bonav. docuerunt, non licere *sub veniali* certis temporibus sacris debitum *petere*; quod plerique recentiores cum S. Alphonso nullatenus prohiberi, sed tantum per modum consilii dissuaderi docent. — De 2. quaestione: S. Thom., hic a. 5. quaestiunc. 1. 2; Suppl. q. 64. a. 7. 8. — B. Albert., hic a. 9. 10. — Petr. a Tar., loc. cit. quaestiunc. I. — Richard. a Med., hic a. 3. q. I.
 
@@ -173,7 +178,11 @@ From this is clear that which it objects concerning consent. For while, compelle
 
 ### Scholion
 
-**I.** As to the *seeking* of the debt during the time of natural menses, the ancient doctors — Alex. of Hales, S. Thomas, Scotus, Peter of Tarentaise, Richard of Middleton, and others — agree well enough, even in assigning that twofold cause, namely on account of the danger or harm to offspring and on account of the moral precept promulgated in the old law. But many more recent [authors] judge more mildly; indeed not a few wish to excuse this seeking even from venial sin. — With St. Bonaventure, St. Thomas and others commonly hold that that prohibition does not extend to the one *rendering*. — On the 1st question: Alex. of Hales, S. p. II q. 149 m. 2, at the objections. — Scotus, here q. unica n. 5 ff. — S. Thomas, here a. 2 quaestiunc. 2 and 3; Suppl. q. 64 a. 3 and 4. — Peter of Tarentaise, here a. 3 quaestiunc. 3. — Richard of Middleton, here a. 4 q. 1.
+**I.** As to the *seeking* of the debt during the time of natural menses, the ancient doctors — Alex. of Hales, S. Thomas, Scotus, Peter of Tarentaise, Richard of Middleton, and others — agree well enough, even in assigning that twofold cause, namely on account of the danger or harm to offspring and on account of the moral precept promulgated in the old law. But many more recent [authors] judge more mildly;
+
+<!-- page 738 -->
+
+indeed not a few wish to excuse this seeking even from venial sin. — With St. Bonaventure, St. Thomas and others commonly hold that that prohibition does not extend to the one *rendering*. — On the 1st question: Alex. of Hales, S. p. II q. 149 m. 2, at the objections. — Scotus, here q. unica n. 5 ff. — S. Thomas, here a. 2 quaestiunc. 2 and 3; Suppl. q. 64 a. 3 and 4. — Peter of Tarentaise, here a. 3 quaestiunc. 3. — Richard of Middleton, here a. 4 q. 1.
 
 **II.** S. Thomas and many of the ancients, with St. Bonaventure, taught that it is not licit *under [pain of] venial [sin]* to *seek* the debt at certain sacred times; which [prohibition] most of the more recent [authors], with St. Alphonsus, teach is in no way forbidden, but only dissuaded by way of counsel. — On the 2nd question: S. Thomas, here a. 5 quaestiunc. 1 and 2; Suppl. q. 64 a. 7 and 8. — B. Albert, here a. 9 and 10. — Peter of Tarentaise, at the place cited, quaestiunc. 1. — Richard of Middleton, here a. 3 q. 1.
 

@@ -70,6 +70,7 @@ Quaeritur ergo, quae membra debeant inungi; et utrum mutilata debeant inungi.
 ---
 
 ## English
+
 <!-- page 599 -->
 
 ### Question III. *In what place the unction ought to be made.*
@@ -100,7 +101,11 @@ It is asked, therefore, which members ought to be anointed; and whether mutilate
 
 **I respond:** It must be said that in such matters, as has often been said[^7], "the end imposes necessity on the things which are for the end." Since, therefore, this Sacrament is principally ordained to the deletion of venial [sins], according as is intimated from the text of blessed James[^8]; and venial [sins] are perpetrated by the soul according to its conjunction to the corrupt flesh, and this is through the powers by which it is united to the body as to something organic: therefore rightly, in the deletion of such sins, an exterior remedy ought to be applied, according to what has something sensible, about *the organs of those same powers.* Now there is a threefold power of the soul — according to which it governs the body and is instructed, and according to which it is related to what is exterior — namely the sensitive, the generative, and the progressive[^9]: and therefore the organs of these powers ought to be anointed. And since there are five organs serving the five senses, namely the mouth, the eyes, the nostrils, the ears, and the hands, and the loins serve the generative [power], and the feet the progressive power; therefore these seven parts are anointed. And so it is clear that neither the whole body ought to be anointed nor one determinate part.
 
-**To the arguments for the first position.** To that which is objected concerning spiritual infirmity, that it does not determine a part; it must be said that it is true that it does not determine[^10] the part in which it is, yet it determines the part through which it is contracted. — And through this the two things that follow are clear: concerning the soul, that it is in every part of the body, and concerning the intellective power: because, although the soul according to its *essence* is whole in every part of the body, and according to the *intellective power* does not concern a determinate part of the body; nevertheless according to the *sensitive* and *operative power* it determines for itself certain organized parts of the body, in which it takes delight and according to whose delights it incurs diverse sins.
+**To the arguments for the first position.** To that which is objected concerning spiritual infirmity, that it does not determine a part; it must be said that it is true that it does not determine[^10] the part in which it is, yet it determines the part through which it is contracted.
+
+<!-- page 600 -->
+
+— And through this the two things that follow are clear: concerning the soul, that it is in every part of the body, and concerning the intellective power: because, although the soul according to its *essence* is whole in every part of the body, and according to the *intellective power* does not concern a determinate part of the body; nevertheless according to the *sensitive* and *operative power* it determines for itself certain organized parts of the body, in which it takes delight and according to whose delights it incurs diverse sins.
 
 *To 4.* To that which is objected concerning baptism, it must be said that it is not similar, for the reason that in original [sin] the whole flesh is defiled, but in the commission[^11] of a venial sin some special act of a power is concerned.
 

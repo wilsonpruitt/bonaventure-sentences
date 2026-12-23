@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 257 -->
 
 ### Quaestio III. *Utrum aqua sit de integritate Sacramenti eucharistiae.*
@@ -72,9 +73,11 @@ Quaestio ergo est, si mortaliter peccat qui omittit.
 
 3. Ad illud quod obiicitur, utrum Dominus apposuerit; dicendum, quod sic[^12], sed non tanquam necessarium, sed tanquam congruum; et hoc patet, quia vinum erat, ex quo confecit: ergo aqua transierat in vinum, antequam conficeret; et quia apposuit, peccat qui non apponit, tamen nihilominus conficit.
 
+4. 5. Ad illud quod obiicitur de unione, dicendum, quod illa unio significatur per vinum, quia significatur unio membrorum ad invicem, et per consequens ad caput, non tamen ita expresse; ideo congruit. —
+
 <!-- page 259 -->
 
-4. 5. Ad illud quod obiicitur de unione, dicendum, quod illa unio significatur per vinum, quia significatur unio membrorum ad invicem, et per consequens ad caput, non tamen ita expresse; ideo congruit. — Similiter quod dicitur, quod fluxit simul; dicendum, quod per aquam illam non significatur aqua ista, nec e converso; sed aqua illa aquam baptismalem significat[^13]. — Vel potest dici, quod ex hoc innuitur, commiscendam aquam vino; unde illud fuit figura huius, non hoc Sacramentum illius; hic enim sanguis, non ille tantum, sed totus, qui fluxit de corpore, significatur et continetur[^14].
+Similiter quod dicitur, quod fluxit simul; dicendum, quod per aquam illam non significatur aqua ista, nec e converso; sed aqua illa aquam baptismalem significat[^13]. — Vel potest dici, quod ex hoc innuitur, commiscendam aquam vino; unde illud fuit figura huius, non hoc Sacramentum illius; hic enim sanguis, non ille tantum, sed totus, qui fluxit de corpore, significatur et continetur[^14].
 
 Ad illud quod quaeritur de congruitate, dicendum, quod est de congruitate.
 

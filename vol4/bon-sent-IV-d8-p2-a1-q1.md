@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "De forma verbi super panem"
 title_en: "On the form of the word over the bread"
-printed_pages: [189, 190, 191, 192]
-pdf_pages: [209, 210, 211, 212]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 189–192"
+printed_pages: [189, 190, 191, 192, 193]
+pdf_pages: [209, 210, 211, 212, 213]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 189–193"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw lines 21497–21891) with PDF column-band confirmation, fresh literal English translation, full apparatus from raw OCR (22 entries across pp.189–192), article-level joint scholion (q1-keyed section) from OCR (2026-06-20)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 189 -->
 
 ### Articulus I. *De forma verbi in Sacramento eucharistiae.*
@@ -81,11 +82,11 @@ Ex his sex conditionibus patet ratio omnium dictorum in hac forma, si quis inspi
 
 1. 2. 3. 4. 5. 6. Ex his patent omnia obiecta, hoc solo excepto, scilicet de veritate locutionis. Quomodo enim est locutio vera, si demonstratur substantia panis, cum haec sit semper falsa: panis est corpus Christi, cum sint formae incompossibiles? Et si tu dicas, quod hoc verbum *est* non dicit ibi inhaerentiam, sed potius conversionem; tunc ergo secundum hoc potius competeret verbum imperativum.
 
-Et propterea notandum, quod sicut in Verbo aeterno, Filio Dei, Domino nostro Iesu Christo, est
+Et propterea notandum, quod sicut in Verbo aeterno, Filio Dei, Domino nostro Iesu Christo, est veritas et omnipotentia; sic in verbo suo, ab ipso ore Christi prolato, est veritas et efficacia, ut tale verbum Sacramentis novae legis competat; ideo debuit ita dicere verbum enuntiativum veritatis, sicut est ipsa veritas, ac per hoc indicativum. Et quia non esset verum simplici enuntiatione; ut
 
 <!-- page 192 -->
 
-veritas et omnipotentia; sic in verbo suo, ab ipso ore Christi prolato, est veritas et efficacia, ut tale verbum Sacramentis novae legis competat; ideo debuit ita dicere verbum enuntiativum veritatis, sicut est ipsa veritas, ac per hoc indicativum. Et quia non esset verum simplici enuntiatione; ut non esset falsus[^22], iunxit verbo efficaciam ore suo. — Et quia mandavit aliis facere et dicere; et ipse non iubet, aliquem esse falsum: ideo in ore eorum, quibus dedit mandatum, dedit verbo efficaciam. Et ideo hoc verbum est in hac oratione non identitatem nec simultatem significat, sed hoc esse corpus, hoc est, ad huius verbi prolationem hoc totum transire in corpus. Unde oratio ista in ore alterius quam in ore sacerdotis falsa est, quia non convertit neque transsubstantiat hoc in illud; nec vera est per identitatem. — Et hic sensus, quamvis sit huic orationi proprius, et similiter formae sanguinis; tamen non est alienus a ratione, pensatis conditionibus superius assignatis.
+non esset falsus[^22], iunxit verbo efficaciam ore suo. — Et quia mandavit aliis facere et dicere; et ipse non iubet, aliquem esse falsum: ideo in ore eorum, quibus dedit mandatum, dedit verbo efficaciam. Et ideo hoc verbum est in hac oratione non identitatem nec simultatem significat, sed hoc esse corpus, hoc est, ad huius verbi prolationem hoc totum transire in corpus. Unde oratio ista in ore alterius quam in ore sacerdotis falsa est, quia non convertit neque transsubstantiat hoc in illud; nec vera est per identitatem. — Et hic sensus, quamvis sit huic orationi proprius, et similiter formae sanguinis; tamen non est alienus a ratione, pensatis conditionibus superius assignatis.
 
 Ex quibus alia obiecta patent. Nec videatur inconveniens dicere, quod hoc verbum *est* non identitatem dicit, sed potius conversionem in hac oratione, quae non tantum est significativa, sed etiam operativa. Magis tamen debuit poni verbum essendi quam operandi, quia magis competebat formae, ut simul esset efficacia cum veritatis enuntiatione, simul etiam notaretur termini immutabilitas cum conversione.
 
@@ -109,7 +110,11 @@ Ex quibus alia obiecta patent. Nec videatur inconveniens dicere, quod hoc verbum
 
 4. Operatio transsubstantiationis versatur circa substantiam panis. Quatenus igitur illa locutio est operativa et conversiva respicit substantiam panis. Unde concludit S. Bonaventura, pronomen *hoc* (sive subiectum) indicare et demonstrare substantiam panis sub accidentibus sive speciebus sensibilibus, sed ut convertendam in id quod praedicatum dicit. Cum autem locutio sit non tantum significativa, sed etiam operativa, et cum operetur in ultimo instanti prolationis, in quo simul est fieri et factum esse; enuntiatio veritatem dicit operando quod exprimit, et exprimendo quod operatur. Hinc coincidunt in hac singulari locutione veritas et operatio, ita ut veritas in significando dependeat ab eiusdem efficacia, et efficacia in operando a veritate in significando. — Ita S. Bonaventura suo modo explicat antiquam opinionem multorum Scholasticorum, quod demonstrativum *hoc* dicatur partim ad sensum, partim ad intellectum, quia scilicet, per sensibile signum, quod est panis convertendus in signatum est intelligibilis demonstratio signati.
 
-Eandem sententiam antiquam recipiunt etiam Alex. Hal., B. Albert., Petr. a Tar. et Richard. a Med. Sed Richard. alio modo eam explicat, dum alii praedicti satis faveant expositioni S. Bonaventurae. Contra Richardum a Med. arguit Scot. (hic q. 2. n. 12. seq.), qui tandem, multis recensitis solutionibus, in re principali convenit cum S. Thoma; in hoc autem concordat cum S. Bonav., quod verba consecrationis vim habeant operativam et conversivam, praecise quatenus significativa, non quatenus vera, licet sint vera in fine prolationis; sive aliis verbis, quod sint causa conversionis ratione significationis, non vero ratione veritatis, cum natura prius intelligatur conversio, quam intelligatur oratio veritatem habere.
+Eandem sententiam antiquam recipiunt etiam Alex. Hal., B. Albert., Petr. a Tar. et Richard. a Med. Sed Richard. alio modo eam explicat, dum alii praedicti satis faveant expositioni S. Bonaventurae. Contra Richardum a Med. arguit Scot. (hic q. 2. n. 12. seq.), qui tandem, multis recensitis solutionibus, in re principali convenit cum S. Thoma; in hoc autem concordat cum S. Bonav., quod verba consecrationis vim habeant operativam et
+
+<!-- page 193 -->
+
+conversivam, praecise quatenus significativa, non quatenus vera, licet sint vera in fine prolationis; sive aliis verbis, quod sint causa conversionis ratione significationis, non vero ratione veritatis, cum natura prius intelligatur conversio, quam intelligatur oratio veritatem habere.
 
 De hac 1. quaestione praeter locos citt.: Alex. Hal., S. P. IV. q. 10. m. 4. a. 2. § 1. 3. — S. Thom., hic q. 2. a. 1. quaestiunc. 3. 4; S. III. q. 78. a. 1. 2. 5. — B. Albert., a. 6. Petr. a Tar., hic q. 3. a. 1. — Richard. a Med., hic a. 3. q. 1. — Durand., de hac et seq. q. hic q. 2. — Dionys. Carth., hic q. 5.
 
@@ -174,11 +179,11 @@ From these six conditions the reason of all that is said in this form is evident
 
 To 1, 2, 3, 4, 5, 6. From these all the objections are evident, with this one exception only, namely concerning the truth of the locution. For how is the locution true, if the substance of bread is demonstrated, since this is always false: "the bread is the body of Christ," since they are incompossible forms? And if you should say that this verb *is* does not there state inherence, but rather conversion; then therefore according to this an imperative verb would rather be fitting.
 
-And therefore it must be noted that just as in the eternal Word, the Son of God, our Lord Jesus Christ, there is
+And therefore it must be noted that just as in the eternal Word, the Son of God, our Lord Jesus Christ, there is truth and omnipotence; so in his word, uttered from the very mouth of Christ, there is truth and efficacy, so that such a word may befit the Sacraments of the new law; therefore he had to speak thus a word enunciative of truth, just as he is truth itself, and through this indicative. And because it would not be true by a simple enunciation;
 
 <!-- page 192 -->
 
-truth and omnipotence; so in his word, uttered from the very mouth of Christ, there is truth and efficacy, so that such a word may befit the Sacraments of the new law; therefore he had to speak thus a word enunciative of truth, just as he is truth itself, and through this indicative. And because it would not be true by a simple enunciation; lest he be false[^22], he joined efficacy to the word by his own mouth. — And because he commanded others to do and to say; and he himself does not bid anyone to be false: therefore in the mouth of those to whom he gave the command, he gave efficacy to the word. And so this verb *is* in this locution signifies not identity nor simultaneity, but this to be the body — that is, at the utterance of this word this whole to pass over into the body. Hence that locution in the mouth of another than in the mouth of the priest is false, because it neither converts nor transubstantiates this into that; nor is it true by identity. — And this sense, although it is proper to this locution, and likewise to the form of the blood, nevertheless is not alien from reason, the conditions assigned above being weighed.
+lest he be false[^22], he joined efficacy to the word by his own mouth. — And because he commanded others to do and to say; and he himself does not bid anyone to be false: therefore in the mouth of those to whom he gave the command, he gave efficacy to the word. And so this verb *is* in this locution signifies not identity nor simultaneity, but this to be the body — that is, at the utterance of this word this whole to pass over into the body. Hence that locution in the mouth of another than in the mouth of the priest is false, because it neither converts nor transubstantiates this into that; nor is it true by identity. — And this sense, although it is proper to this locution, and likewise to the form of the blood, nevertheless is not alien from reason, the conditions assigned above being weighed.
 
 From these the other objections are evident. Nor let it seem unfitting to say that this verb *is* does not state identity, but rather conversion in this locution, which is not only significative but also operative. Yet the verb of being had rather to be placed than that of operating, because it was more fitting to the form, so that there might be efficacy together with the enunciation of truth, and at the same time the immutability of the term might be noted together with the conversion.
 
@@ -202,7 +207,11 @@ From these the other objections are evident. Nor let it seem unfitting to say th
 
 4. The operation of transubstantiation is concerned with the substance of bread. Inasmuch, therefore, as that locution is operative and conversive it regards the substance of bread. Whence Bonaventure concludes that the pronoun *this* (or the subject) indicates and demonstrates the substance of bread under the accidents or sensible species, but as to be converted into that which the predicate states. But since the locution is not only significative but also operative, and since it operates in the last instant of utterance, in which the coming-to-be and the having-been-made are at once; the enunciation states truth by operating what it expresses, and by expressing what it operates. Hence in this singular locution truth and operation coincide, in such a way that truth in signifying depends upon its efficacy, and efficacy in operating upon truth in signifying. — Thus Bonaventure in his own way explains the ancient opinion of many Scholastics, that the demonstrative *this* is said partly to the sense, partly to the intellect, because, namely, through the sensible sign, which is the bread to be converted into the signified, there is an intelligible demonstration of the signified.
 
-The same ancient opinion is received also by Alexander of Hales, Blessed Albert, Peter of Tarentaise, and Richard of Middleton. But Richard explains it in another way, while the others aforesaid sufficiently favor the exposition of Bonaventure. Against Richard of Middleton, Scotus argues (here q. 2. n. 12. seq.), who at length, after many solutions have been reviewed, agrees in the principal matter with Thomas; but in this he concurs with Bonaventure, that the words of consecration have operative and conversive power precisely inasmuch as they are significative, not inasmuch as they are true, though they are true at the end of utterance; or in other words, that they are the cause of conversion by reason of signification, but not by reason of truth, since by nature the conversion is understood prior to the locution's being understood to have truth.
+The same ancient opinion is received also by Alexander of Hales, Blessed Albert, Peter of Tarentaise, and Richard of Middleton. But Richard explains it in another way, while the others aforesaid sufficiently favor the exposition of Bonaventure. Against Richard of Middleton, Scotus argues (here q. 2. n. 12. seq.), who at length, after many solutions have been reviewed, agrees in the principal matter with Thomas; but in this he concurs with Bonaventure, that the words of consecration have operative and conversive power precisely inasmuch as they are significative,
+
+<!-- page 193 -->
+
+not inasmuch as they are true, though they are true at the end of utterance; or in other words, that they are the cause of conversion by reason of signification, but not by reason of truth, since by nature the conversion is understood prior to the locution's being understood to have truth.
 
 On this first question, besides the places cited: Alexander of Hales, S. P. IV. q. 10. m. 4. a. 2. § 1. 3. — Thomas, here q. 2. a. 1. little-question 3. 4; S. III. q. 78. a. 1. 2. 5. — Blessed Albert, a. 6. Peter of Tarentaise, here q. 3. a. 1. — Richard of Middleton, here a. 3. q. 1. — Durandus, on this and the following question, here q. 2. — Dionysius the Carthusian, here q. 5.
 

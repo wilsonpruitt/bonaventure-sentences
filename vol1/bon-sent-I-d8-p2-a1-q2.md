@@ -9,11 +9,11 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum summa simplicitas soli Deo conveniat"
 title_en: "Whether supreme simplicity belongs to God alone"
-printed_pages: [168, 169, 170]
-pdf_pages: [270, 271, 272]
+printed_pages: [167, 168, 169, 170]
+pdf_pages: [269, 270, 271, 272]
 line_start: 34190
 line_end: 34634
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 168–170"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 167–170"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 34190-34634), fresh literal English translation, full apparatus from raw OCR (27 entries from p.168-170 footer blocks: p.168=8, p.169=15, p.170=4), scholion (I-V) translated, 0 [?] flags (2026-05-10 d.1-d.10 rechunk pipeline from-scratch)"
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 168 -->
+<!-- page 167 -->
 
 ### Quaestio II. *Utrum summa simplicitas soli Deo conveniat.*
 
@@ -51,7 +51,7 @@ Secundo quaeritur, utrum simplicitas sit Dei [proprium]. Et quod sic, videtur ho
 
 4. Item, omne illud est simplex, in quo stat resolutio; sed resolutio stat in principiis, quae sunt materia et forma, quia materia ulterius non resolvitur, cum sit status in causis, alioquin esset ire in infinitum[^7]: ergo cum resolutio stet in creato, aliquid creatum est simplex. Si tu dicas, quod principia non habent omnimodam simplicitatem, quia quamvis non componantur ex aliis, tamen componuntur aliis; contra: hoc non videtur facere contra simplicitatem, quod componatur alii. Nam quod aliquid non sit componibile alii, non facit aliquam simplicitatem, cum ista proprietas[^8] sit in individuis completis, quae maxime sunt composita: ergo hoc quod dico componibile aliis, non tollit ab eis simplicitatem, et sic etc.
 
-<!-- page 169 -->
+<!-- page 168 -->
 
 > **Conclusio.** *Deum solum esse summe simplicem, duplici modo probatur.*
 
@@ -73,7 +73,7 @@ Aliter potest dici[^18] et brevius[^20], quod simplex dicitur per privationem co
 
 *Ad 1.* Ad illud ergo quod obiicitur, quod *ab uno non est nisi unum* etc.; dicendum, quod simplex non est conditio generalis entis sicut unum. Nam
 
-<!-- page 170 -->
+<!-- page 169 -->
 
 simplicitas dicit modum unitatis nobilissimum, quem Deus nulli communicat creaturae; quia creatura non potest recipere, cum esse eius sit limitatum, sit[^24] mixtum, sit etiam esse dependens et aliunde datum.
 
@@ -91,7 +91,11 @@ Unde bene concedendum est illud quod ultimo dicebatur, quod illud derogat simpli
 
 **IV.** Tangitur in hac et sequenti quaestione alia celebris controversia de distinctione, quae est in Deo inter essentiam et attributa et inter ipsa attributa, utrum scil. haec sit solummodo rationis ratiocinantis, ut dicunt Nominales, an sit formalis in sensu Scoti (hic q. 4.), an virtualis sive fundamentalis, ut vult S. Thom. (I. Sent. d. 2. q. unic. a. 2. 3; S. I. q. 13. a. 4.). Sententiae Angelici S. Bonav. quoad distinctionem inter essentiam divinam et attributa absoluta omnino consentit. Distinctionem enim virtualem in sensu S. Thom. ipse egregie explicat infra d. 45. a. 2. q. 1. in corp.; cfr. etiam d. 22. a. 1. q. 2. in corp. et ad 3; d. 27. p. I. a. 1. q. 3; d. 34. q. 2. in corp.; d. 35. q. 2. in corp.; d. 7. q. 4, et in hac nostra dist. p. I. q. 1; p. II. q. 1. et. 2. — Etiam in illa quaestione connexa, utrum distinctio virtualis iam sufficiat ad verificanda contradictoria de eadem re, S. Bonav. videtur stare potius a parte scholae S. Thomae, quae hoc affirmat, quam Scoti, quae hoc negat. Dicit enim S. Bonav. (infra d. 34. a. 1. q. 1. ad 5.), quod «quantulacumque differentia rationis sufficit ad affirmationem et negationem», quod notandum pro doctrina de SS. Trinitate. Cfr. etiam d. 8. a. 1. q. 1. ad 1; d. 19. p. II. a. 1. q. 2. ad 4; d. 28. a. 1. q. 1. in corp.; d. 35. a. 1. q. 3; d. 43. q. 1. ad 3.
 
-Alia vero quaestio est de distinctione inter relationes et essentiam divinam, quam S. Doctor expressis verbis affirmat esse maiorem quam illam, quae est inter attributa absoluta et essentiam, et inter attributa haec ad invicem, eamque tanquam tertium divisionis membrum et medium exhibet, dum agit de triplici divisione eorum, quae tantum ratione differant; vide infra d. 26. q. 1. ad 2. et 3, et d. 22. q. 4. Haec secunda species a Seraphico distincta, ut vult Bruliffer, dedit occasionem Scoto suam excogitandi distinctionem formalem. De sententia S. Bonaventurae cfr. d. 13. q. 3. et Scholion ad d. 26. q. 1.
+Alia vero quaestio est de distinctione inter relationes et essentiam divinam, quam S. Doctor expressis verbis affirmat esse maiorem quam illam, quae est inter attributa absoluta et essentiam, et inter attributa haec ad invicem, eamque
+
+<!-- page 170 -->
+
+tanquam tertium divisionis membrum et medium exhibet, dum agit de triplici divisione eorum, quae tantum ratione differant; vide infra d. 26. q. 1. ad 2. et 3, et d. 22. q. 4. Haec secunda species a Seraphico distincta, ut vult Bruliffer, dedit occasionem Scoto suam excogitandi distinctionem formalem. De sententia S. Bonaventurae cfr. d. 13. q. 3. et Scholion ad d. 26. q. 1.
 
 Circa distinctionem virtualem cfr. Alex. Hal., S. p. I. q. 52. m. 1, et q. 56. m. 7. a. 2. — B. Albert., S. p. I. d. 3. a. 4, et hic a. 3. i. 5. — Petr. a Tar., I. Sent. d. 2. q. 1. a. 2. 3. — Richard. a Med., I. Sent. d. 2. a. 1. — Ægid. R., I. Sent. d. 2. 1. princ. q. 2. 3. — Henr. Gand., S. a. 31; et Quodl. 5. q. 1. — Durand., d. 2. q. 2. et 3. — Dionys. Carth., I. Sent. d. 2. q. 2.
 
@@ -101,7 +105,7 @@ Circa distinctionem virtualem cfr. Alex. Hal., S. p. I. q. 52. m. 1, et q. 56. m
 
 ## English
 
-<!-- page 168 -->
+<!-- page 167 -->
 
 ### Question II. *Whether supreme simplicity belongs to God alone.*
 
@@ -125,7 +129,7 @@ Secondly it is asked, whether simplicity is proper to God. And that it is so, is
 
 4. Likewise, everything is simple in which resolution comes to a halt; but resolution halts in principles, which are matter and form, because matter is not further resolved, since it is the terminus among causes, otherwise one would have to proceed to infinity[^7]: therefore since resolution halts in the created, something created is simple. If you say that the principles do not have simplicity in every mode, because, although they are not composed from others, yet they are composed with others; on the contrary: this does not seem to militate against simplicity, that something is composed with another. For that something not be composable with another does not make for any simplicity, since this property[^8] belongs to complete individuals, which are most of all composite: therefore this which I call composable-with-others does not take simplicity away from them, and so on.
 
-<!-- page 169 -->
+<!-- page 168 -->
 
 > **Conclusion.** *That God alone is supremely simple is proved in a twofold way.*
 
@@ -147,7 +151,7 @@ Otherwise it can be said[^18] and more briefly[^20], that the simple is so calle
 
 *To 1.* To what is objected, that *from one there is only one* etc., it must be said that *simple* is not a general condition of being as *one* is. For
 
-<!-- page 170 -->
+<!-- page 169 -->
 
 simplicity bespeaks the most noble mode of unity, which God communicates to no creature; because the creature cannot receive [it], since its being is limited, is[^24] mixed, is also a being dependent and given from elsewhere.
 
@@ -165,7 +169,11 @@ Hence what was said last must rightly be conceded, that what derogates from the 
 
 **IV.** In this and in the following question another famous controversy is touched on, concerning the distinction which is in God between essence and the attributes and among the attributes themselves — whether, namely, this is only of reasoning reason (*rationis ratiocinantis*), as the Nominalists say; or whether it is formal in the sense of Scotus (here q. 4); or whether it is virtual or fundamental, as St. Thomas holds (I *Sent.* d. 2 q. unica a. 2, 3; *Summa* I q. 13 a. 4). St. Bonaventure consents entirely to the view of the Angelic Doctor concerning the distinction between the divine essence and the absolute attributes. For he excellently explains the virtual distinction in St. Thomas's sense below at d. 45 a. 2 q. 1 in corp.; cf. also d. 22 a. 1 q. 2 in corp. and ad 3; d. 27 p. I a. 1 q. 3; d. 34 q. 2 in corp.; d. 35 q. 2 in corp.; d. 7 q. 4, and in this our distinction p. I q. 1; p. II q. 1 and 2. — Also in that connected question, whether the virtual distinction by itself suffices to verify contradictories of the same thing, St. Bonaventure seems rather to stand on the side of the school of St. Thomas, which affirms this, than on Scotus's side, which denies it. For St. Bonaventure says (below d. 34 a. 1 q. 1 ad 5) that «however small a difference of reason suffices for affirmation and negation», which is to be noted for the doctrine on the Holy Trinity. Cf. also d. 8 a. 1 q. 1 ad 1; d. 19 p. II a. 1 q. 2 ad 4; d. 28 a. 1 q. 1 in corp.; d. 35 a. 1 q. 3; d. 43 q. 1 ad 3.
 
-Another question, however, is concerning the distinction between the relations and the divine essence, which the Holy Doctor expressly affirms to be greater than that which is between the absolute attributes and the essence, and between the attributes among themselves; and he presents it as the third member and the middle of the division, while treating of the threefold division of those things which differ only by reason; see below d. 26 q. 1 ad 2 and 3, and d. 22 q. 4. This second species, distinguished by the Seraphic Doctor, as Bruliffer holds, gave occasion to Scotus to devise his formal distinction. On the view of St. Bonaventure cf. d. 13 q. 3 and the Scholion to d. 26 q. 1.
+Another question, however, is concerning the distinction between the relations and the divine essence, which the Holy Doctor expressly affirms to be greater than that which is between the absolute attributes and the essence, and between the attributes among themselves;
+
+<!-- page 170 -->
+
+and he presents it as the third member and the middle of the division, while treating of the threefold division of those things which differ only by reason; see below d. 26 q. 1 ad 2 and 3, and d. 22 q. 4. This second species, distinguished by the Seraphic Doctor, as Bruliffer holds, gave occasion to Scotus to devise his formal distinction. On the view of St. Bonaventure cf. d. 13 q. 3 and the Scholion to d. 26 q. 1.
 
 Concerning the virtual distinction cf. Alex. Hal., *Summa* p. I q. 52 m. 1, and q. 56 m. 7 a. 2. — B. Albert, *Summa* p. I d. 3 a. 4, and here a. 3 i. 5. — Petrus a Tarantasia, I *Sent.* d. 2 q. 1 a. 2, 3. — Richard of Mediavilla, I *Sent.* d. 2 a. 1. — Aegidius Romanus, I *Sent.* d. 2 princ. 1 q. 2, 3. — Henry of Ghent, *Summa* a. 31; and *Quodl.* 5 q. 1. — Durandus, d. 2 q. 2 and 3. — Dionysius the Carthusian, I *Sent.* d. 2 q. 2.
 

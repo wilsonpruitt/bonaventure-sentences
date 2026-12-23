@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 218 -->
 
 ### DISTINCTIO XII.
@@ -36,9 +37,11 @@ Item quaeritur, cum Spiritus sanctus procedat a Patre et[^1] Filio, utrum prius 
 
 ### Caput II. *Quod Spiritus sanctus principaliter et proprie dicitur procedere a Patre.*
 
-Nunc tractandum est quod secundo quaerebatur, scilicet an plenius vel[^4] magis procedat Spiritus sanctus a Patre quam a Filio. Ad quod dicimus, quia sicut non ante procedit a Patre quam a Filio, ita non magis vel plenius procedit a Patre quam a Filio. Augustinus tamen in decimo quinto libro *de Trinitate*[^5] dicit, quod Spiritus sanctus *principaliter* procedit de Patre. «Non frustra, inquit, in hac Trinitate non dicitur Verbum Dei nisi Filius, nec Donum Dei nisi Spiritus sanctus, nec de quo genitum est Verbum, et de quo procedit principaliter Spiritus sanctus, nisi Deus Pater». Ecce audistis, quia Spiritus sanctus *principaliter* procedit a Patre. Sed ne te hoc turbaret, ipse continuo ex quo sensu dixerit aperit, subdens[^6]: «Ideo addidi *principaliter*, quia et de Filio Spiritus sanctus procedere reperitur, sed hoc quoque illi Pater dedit, non iam existenti et nondum habenti. Sed quidquid unigenito Verbo dedit, gignendo dedit. Sic ergo eum genuit, ut etiam de illo Donum commune procederet, et Spiritus sanctus Spiritus esset amborum». Ecce exposuit ipsemet, quomodo Spiritus principaliter procedat a Patre, non quia prius vel magis procedat a Patre quam a Filio, sed quia, cum procedat a Filio, hoc ipsum habet Filius a Patre.
+Nunc tractandum est quod secundo quaerebatur, scilicet an plenius vel[^4] magis procedat Spiritus sanctus a Patre quam a Filio. Ad quod dicimus, quia sicut non ante procedit a Patre quam a Filio, ita non magis vel plenius procedit a Patre quam a Filio. Augustinus tamen in decimo quinto libro *de Trinitate*[^5] dicit, quod Spiritus sanctus *principaliter* procedit de Patre. «Non frustra, inquit, in hac Trinitate non dicitur Verbum Dei nisi Filius, nec Donum Dei nisi Spiritus sanctus, nec de quo genitum est Verbum, et de quo procedit principaliter Spiritus sanctus, nisi Deus Pater». Ecce audistis, quia Spiritus sanctus *principaliter* procedit a Patre. Sed ne te hoc turbaret, ipse continuo ex quo sensu dixerit aperit, subdens[^6]: «Ideo addidi *principaliter*, quia et de Filio Spiritus sanctus procedere reperitur, sed hoc quoque illi Pater dedit, non iam existenti et nondum habenti. Sed quidquid unigenito Verbo dedit, gignendo dedit. Sic ergo eum genuit, ut etiam de illo Donum commune procederet, et Spiritus sanctus Spiritus esset amborum». Ecce exposuit ipsemet, quomodo Spiritus principaliter
 
 <!-- page 219 -->
+
+procedat a Patre, non quia prius vel magis procedat a Patre quam a Filio, sed quia, cum procedat a Filio, hoc ipsum habet Filius a Patre.
 
 Ex eodem sensu dicitur etiam *proprie* procedere de Patre. Unde Hieronymus in *expositione catholicae fidei Nicaenique Symboli*[^7] ait: «Credimus in Spiritum sanctum[^8], qui de Patre procedit *proprie*». Item: «Spiritum sanctum verum Deum invenimus in Scriptura, et de Patre *proprie* esse». Et item: «De Patre Filius, et Spiritus sanctus *proprie* et vere de Patre procedit». Ecce aperte dicit, Spiritum sanctum proprie esse de Patre et proprie procedere a Patre. Quod non ita est intelligendum, tanquam prius vel plenius a Patre procedat quam a Filio, sed quia hoc habet Pater *a se*, non *ab alio*, ut de ipso[^9] sit et procedat Spiritus sanctus; Filius autem non *a se*, sed *a Patre* hoc habet, ut de ipso sit et procedat Spiritus sanctus.
 

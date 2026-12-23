@@ -7,9 +7,9 @@ pars: 2
 type: divisio
 title_la: "Commentarius in Distinctionem X, Pars II — De conversione et virtute transsubstantiandi"
 title_en: "Commentary on Distinction X, Part II — On the conversion and the power of transubstantiating"
-printed_pages: [227, 228]
-pdf_pages: [247, 248]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 227–228"
+printed_pages: [227]
+pdf_pages: [247]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 227"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 25694–25769) with two-column PDF bands authoritative in fragmented regions, fresh literal English translation, full apparatus from raw OCR (2 entries owned by this chunk; p.227 footers 1–3 belong to the prior Pars I dubia chunk), ARTICULUS I opener through subtitle (2026-06-20)"
@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 227 -->
 
 ## Commentarius in Distinctionem X
@@ -56,8 +57,6 @@ Secundo, per comparationem ad virtutem concipiendi.
 Tertio, per comparationem ad verbum.
 
 Quarto, per comparationem ad elementum.
-
-<!-- page 228 -->
 
 ### Articulus I.
 *De eucharistia respectu virtutis transsubstantiantis.*

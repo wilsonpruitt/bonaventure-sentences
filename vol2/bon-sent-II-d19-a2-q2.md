@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 466 -->
 
 ### Quaestio II. *Utrum, Adam peccante, corpus eius per esum ligni vitae posset perpetuari.*
@@ -69,9 +70,11 @@ Secundo quaeritur, utrum, Adam peccante, corpus eius posset perpetuari per esum 
 
 *Ad 1.* Ad illud quod primo obiicitur in contrarium de textu, dicendum, quod *aeternum* non dicit ibi vitae interminabilitatem[^11], sed vitae quandam diuturnitatem, quomodo saepe consuevit loqui Scriptura. Quamvis autem lignum vitae illud corpus non posset perpetuare, poterat tamen adeo naturam ipsius adiuvare et vigorare, ut diutius viveret[^12].
 
+<!-- page 468 -->
+
 *Ad 2, 3.* Et per hoc patet responsio ad duo sequentia, scilicet ad verbum Richardi, et ad illud quod obiicitur de Henoch et Elia. Utrumque enim non concludit vitae interminabilitatem, sed solum quandam diuturnitatem; quam etsi lignum vitae posset homini lapso conferre per sibi divinitus collatam virtutem, non tamen poterat in aeternum conservare; quia divinum decretum infirmare[^13] non poterat, et corpus hominis peccantis ad hoc post peccatum habile non erat, et illud lignum in solo eo quod dispositionem habebat ad eius effectum, efficaciam habebat.
 
-*Ad 4.* Ad illud quod obiicitur per simile de ligno scientiae boni et mali, dicendum, quod illud simile deficit dupliciter. *Primum,* quia illud lignum scientiae boni et mali non fecit, corpora illa esse dissolubilia, sed solum hominis culpa et divina sententia. *Secundo* vero, quia corpus Adae, antequam peccaret, nec habebat necessitatem ad permanendum nec necessitatem ad corrumpendum; sed postquam <!-- page 468 -->homo peccavit, corpus eius subiectum fuit necessitati moriendi, et ideo per esum ligni vitae non poterat conservari.
+*Ad 4.* Ad illud quod obiicitur per simile de ligno scientiae boni et mali, dicendum, quod illud simile deficit dupliciter. *Primum,* quia illud lignum scientiae boni et mali non fecit, corpora illa esse dissolubilia, sed solum hominis culpa et divina sententia. *Secundo* vero, quia corpus Adae, antequam peccaret, nec habebat necessitatem ad permanendum nec necessitatem ad corrumpendum; sed postquam homo peccavit, corpus eius subiectum fuit necessitati moriendi, et ideo per esum ligni vitae non poterat conservari.
 
 *Ad 5.* Ad illud quod obiicitur de coniunctione spiritus ad fontem vitae spiritualis etc., dicendum, quod illud simile deficit dupliciter. *Primo* quidem, quia voluntas facilius vertitur et revertitur quam natura. *Secundo* vero, quia fons vitae spiritualis multo potentior est super animam, quam illud lignum esset super corpus; et ideo non sequitur, quod si divinus Spiritus recreat et vivificat animam, quod lignum vitae reformet et consolidet corpus in statum pristinum.
 

@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 857 -->
 
 ### Articulus II. *De conformitate voluntatis nostrae ad divinam.*
@@ -57,7 +58,11 @@ Secundo quaeritur, utrum teneamur conformare voluntatem nostram voluntati divina
 
 4. Item, Ieremias dolebat super destructionem Ierusalem, in *Threnis*; Christus flebat super Ierusalem, *Lucae* decimo nono[^9]; Beata Virgo et Apostoli super passionem Christi. Si flebant et dolebant, et dolor est de rebus, quae nobis nolentibus accidunt, ergo nolebant. Et constat, quod omnes hi merebantur, et sciebant, Deum velle contrarium: ergo licite et meritorie possumus velle contrarium divinae voluntati, etiam ubi scitur.
 
-5. Item, quantumcumque praelatus meus velit aliquid, non teneor illud velle, nisi mihi praecipiat, etiamsi sciam ipsum velle: ergo pari ratione, quantumcumque velit Deus aliquid, non teneor illud velle, quantumcumque mihi innotescat, nisi Deus mihi praecipiat.
+5. Item, quantumcumque praelatus meus velit
+
+<!-- page 858 -->
+
+aliquid, non teneor illud velle, nisi mihi praecipiat, etiamsi sciam ipsum velle: ergo pari ratione, quantumcumque velit Deus aliquid, non teneor illud velle, quantumcumque mihi innotescat, nisi Deus mihi praecipiat.
 
 6. Item, quod Deus consulit[^10] vult, et nos scimus eum velle, tamen non tenemur velle, quamvis multum sibi placeat, etiam plus quam praeceptum: ergo non tenemur velle omne quod scimus Deum velle.
 
@@ -69,8 +74,6 @@ Secundo quaeritur, utrum teneamur conformare voluntatem nostram voluntati divina
 
 Sed haec licet sit facilior, tamen quia Augustinus[^11] dicit, quod impius est, cui non placet divina providentia, non tantum videtur, quod homo teneatur velle Dei mandata, sed etiam, quod teneatur velle Dei opera. Et iterum, quomodo non recalcitrat voluntas nostra voluntati divinae, quando Deus vult aliquid, et nos omnino volumus contrarium? Omnino videtur ei repugnare. Et iterum, Glossa praedicta videtur dicere, quod homo, qui non vult quod Deus vult, habet cor pravum; non dicit, quod Deus vult ipsum velle, vel quod Deus praecipit.
 
-<!-- page 858 -->
-
 Propterea aliter dicendum, quod revera non tenemur velle omne quod Deus vult, sed solum quod vult et innotescit, nec adhuc illud omne. Ideo notandum, quod aliquid ostendit se Deus velle absolute et quantum in se est, ut bona, quae facit. Et haec tenemur velle simpliciter et absoluta voluntate quantum in nobis est.
 
 Aliquid ostendit se velle voluntate absoluta, sed oppositum velle, quantum in se est, ut mala, quae infligit. Et haec tenemur velle voluntate absoluta et deliberativa: tamen oppositum possumus velle voluntate pietatis, ut dicit Hugo[^12]. Unde sicut Deus non delectatur in nostris poenis, sed magis dicit: *Heu, heu, consolabor super hostibus meis*, *Isaiae* primo[^13]; sic et nos. Unde Hugo distinguit in nobis triplicem voluntatem, scilicet rationis, pietatis et carnis, et in Christo quadruplicem, extendens nomen voluntatis. Unde dicit in libro *de Voluntatibus Christi*, loquens de Christo: « Voluntas Deitatis per iustitiam sententiam dictabat; voluntas rationis per obedientiam veritatem approbabat; voluntas pietatis per compassionem in malo[^14] suspirabat; voluntas carnis per passionem in malo proprio murmurabat ». Et ideo voluntate rationis debemus etiam velle malum poenae, quod scimus Deum velle; sed voluntate pietatis possumus conditionaliter, sive quantum est in nobis, si Deo placet, non velle. Nam et ipse Deus, quantum in se est, non vult, sicut praedictum est.
@@ -79,13 +82,15 @@ Aliquid ostendit Deus se velle, quantum in se est, circa quod consistit substant
 
 Aliquid ostendit Deus se velle, quantum in se est, circa quod consistit expeditio salutis, ut sunt ea quae consulit. Et ad talia non obligat nec vult obligare: vult enim aliquos salvare sic, aliquos latiori via ire.
 
-Ex his igitur patet, quod tenemur generaliter velle conformare voluntatem nostram[^16], non in omni volito, sed in omni eo quod innotescit tribus modis praedictis, alioquin frangeretur amicitia; et de tali volito currunt rationes et auctoritates. Ideo enim praecepto tenemur nos conformare, quia vult, nos velle quod praecipit; et hoc scimus. Et praelato meo teneor conformari in hoc, quod expresse scio ipsum velle me velle; sed in praelato nescio nisi per mandatum, sed in Deo scio per alia signa, sicut praedictum est.
+Ex his igitur patet, quod tenemur generaliter velle conformare voluntatem nostram[^16], non in omni volito, sed in omni eo quod innotescit tribus modis
+
+<!-- page 859 -->
+
+praedictis, alioquin frangeretur amicitia; et de tali volito currunt rationes et auctoritates. Ideo enim praecepto tenemur nos conformare, quia vult, nos velle quod praecipit; et hoc scimus. Et praelato meo teneor conformari in hoc, quod expresse scio ipsum velle me velle; sed in praelato nescio nisi per mandatum, sed in Deo scio per alia signa, sicut praedictum est.
 
 **Ad argumenta pro parte contraria:**
 
 *Ad 4.* Ad illud ergo quod obiicitur, quod in nullo potest discordare intellectus, quin sit falsus etc.; dicendum, quod non est simile de bono et vero. Nam verum dicitur absolute, bonum vero in relatione ad finem. Et quia duo opposita non sunt simul, ideo non possunt intellectus discordantes esse veri. Sed bonum dicitur in relatione ad finem. Et quoniam opposita volita possunt ad eundem finem ordinari, ideo simul possunt esse bona, et affectus respectu eorum esse recti. Ideo non necesse est in omni volito conformari, quia oppositum possumus sancte velle, quia ordinate in finem; sed oppositum eius, quod Deus vult nos velle, non possumus ordinare in finem, quia Deus non acceptat illud.
-
-<!-- page 859 -->
 
 Ad illud quod obiicitur in contrarium, quod non tenemur ad omne volitum; dicendum, quod verum est, quia nec ad volitum, quia volitum, nec quia scitum, sed quia scitum esse volitum a Deo[^17], ita quod nos velimus illud. — Aliter tamen potest dici, quod tenemur, quia absolute volitum, sed excusamur per ignorantiam, maxime ubi adhibetur debita diligentia, sicut aliquis obligatur, ne cognoscat non suam. Unde de obligatione inducente culpam falsum est quod dicit, quod scientia non inducit novam obligationem. Sicut enim ignorantia facti excusat a toto, ita scientia per oppositum cum divina voluntate[^18] facit aliquem esse obligatum, ut nullo modo possit in contrarium sine culpa. Et sic in proposito; et sic patet illud.
 

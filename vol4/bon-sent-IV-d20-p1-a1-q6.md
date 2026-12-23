@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 525 -->
 
 ### Quaestio VI. *Utrum locus purgatorii sit superius, an inferius, an in medio.*
@@ -36,7 +37,9 @@ Et quod in loco superiori, videtur sic.
 1. Animae illae iustae erutae sunt *de potestate tenebrarum*[^1], quoniam hoc dicitur de omnibus viris iustis, et de illis maxime verum est, quos non possunt ad malum pertrahere; sed ipse diabolus est princeps aeris huius: ergo videtur, quod illae animae supra hunc aerem sint elevatae: ergo videtur, quod locus purgatorius animarum sit in sphaera ignis sursum.
 
 2. Item, in corporalibus situs sequitur pondus, et cum habet in se inclinationes diversas, sequitur naturam praedominantis: ergo a simili in spiritibus locatio sequitur pondus spirituum; sed «pondus spiritibus est amor»[^10]: ergo si in spiritibus praedominatur amor castus, qui tendit sursum; videtur,
+
 <!-- page 526 -->
+
 quod spiritus absolutus a corpore, si habeat caritatem, quamvis aliquid habeat cremabile, debeat esse sursum.
 
 3. Item, purgatorium est via media transeundi a statu viae in statum patriae; sed status viae est circa locum terrestrem, status patriae est intra locum supracaelestem: ergo cum via sit media ad terminum, videtur, quod purgatorium sit in medio inter caelum et terram. Sed medium illud sursum est et maxime competens sphaerae ignis[^1b]: ergo etc.
@@ -64,10 +67,14 @@ Sed quod sit in medio, videtur.
 **Respondeo:** Dicendum, quod istud a Sanctis determinatum non est, nec rationes multum efficaces ad hanc materiam adduci valent de facili, pro eo quod licitum est hic varie sentire; et secundum tres partes propositi problematis inventi sunt diversi diversa sentire, innitentes rationibus iam tactis. Quidam enim dixerunt, quod locus est sursum, quidam, quod deorsum sub terra, quidam, quod ibi, ubi peccaverunt. — Sed si dixerimus, quod omnino sursum sit, repugnabit ratio et auctoritas et revelatio, quia frequenter plures circa nos pati inventi sunt. Si dixerimus, quod omnino deorsum, idem inconveniens sequitur. Si dixerimus, quod ubi peccaverunt, illud omnino incredibile, vel improbabile videtur, ut omnes animae, quae Parisius peccaverunt, Parisius puniantur.
 
 Quid ergo dicendum? Sane potest dici, quod est determinare locum purgatorium dupliciter: vel secundum legem communem, vel secundum dispensationem divinam. Si secundum legem communem; sicut limbus inferius fuisse credendus est, non superius[^6], sic locus purgatorius. Et talis locus competit punitioni, talis etiam locus competit satisfacienti sive ei qui affligitur merito foeditatis culpabilis. Hic autem locus pars inferni creditur a quibusdam propter illud verbum Gregorii, quod sub eodem igne electus purgatur, et damnatus crematur, in quarto Dialogorum[^7]. — Si autem loquamur secundum dispensationem specialem; sic diversis diversa loca concessa sunt, vel propter eorum celeriorem liberationem, ut possint aliis suam indigentiam revelare, sicut docet exemplum de Paschasio; vel propter nostram instructionem, ut aliquando recogitemus magnam post hanc vitam poenam infligi peccantibus; vel propter alicuius Sancti impetrationem, sicut legitur, quod sanctus Patritius impetravit cuidam, quod puniretur in quodam loco in terra; ex quo fabulose ortum est, quod ibi esset purgatorium[^8]; et sic sunt diversa loca.
-<!-- page 527 -->
+
 Concedendum igitur est, quod locus purgatorius erit, ut in iis potissimum locis singulae [animae] poenam sustinere credantur, in quibus culpam commiserunt.
 
-[Concedendum igitur est, quod locus purgatorii] rius est inferius secundum legem communem; est etiam medius secundum dispensationem; superius in sphaera ignis non est aliquo istorum modorum, sed qui hoc cogitat moveri videtur secundum phantasticam fictionem.
+[Concedendum igitur est, quod locus purgatorii] rius
+
+<!-- page 527 -->
+
+est inferius secundum legem communem; est etiam medius secundum dispensationem; superius in sphaera ignis non est aliquo istorum modorum, sed qui hoc cogitat moveri videtur secundum phantasticam fictionem.
 
 1. Ad illud ergo quod obiicitur, quod est in superiori, quia sumus eruti de potestate tenebrarum; dicendum, quod inferius existentes etiam ereptae esse possunt animae, quia satanas non regnat nisi in mundanis per conversationem, non per localem inhabitationem.
 
@@ -86,6 +93,7 @@ The scholion of the Articulus Unicus (§ I–VII) is rendered in full with **Qua
 ---
 
 ## English
+
 <!-- page 525 -->
 
 ### Question VI. *Whether the place of purgatory is above, or below, or in the middle.*
@@ -97,7 +105,9 @@ And that it is in a higher place seems to be the case thus.
 1. Those just souls have been rescued *from the power of darkness*[^1], since this is said of all just men, and is most true of those whom they cannot drag down to evil; but the devil himself is the prince of this air: therefore it seems that those souls are raised above this air: therefore it seems that the place of purgatory for souls is on high in the sphere of fire.
 
 2. Likewise, in bodily things position follows weight, and when a thing has within itself diverse inclinations, it follows the nature of the predominant one: therefore by a similitude in spirits location follows the weight of spirits; but «for spirits weight is love»[^10]: therefore if in spirits chaste love predominates, which tends upward, it seems
+
 <!-- page 526 -->
+
 that a spirit released from the body, if it have charity, although it have something combustible, ought to be on high.
 
 3. Likewise, purgatory is the middle way of passing over from the state of the wayfarer into the state of the homeland; but the state of the wayfarer is around the earthly place, the state of the homeland is within the supercelestial place: therefore since the way is intermediate to the terminus, it seems that purgatory is in the middle between heaven and earth. But that middle is on high and most befitting the sphere of fire[^1b]: therefore etc.
@@ -125,10 +135,14 @@ But that it is in the middle seems to be the case.
 **I respond:** It must be said that this has not been determined by the Saints, nor can reasons very effective on this matter easily be brought forward, for the reason that it is permitted here to hold various views; and according to the three parts of the proposed problem various men have been found to hold various things, relying on the reasons already touched upon. For some have said that the place is above, some that it is below under the earth, some that it is there where they sinned. — But if we should say that it is altogether above, reason and authority and revelation will be against it, since frequently more souls have been found suffering around us. If we should say that it is altogether below, the same inconvenience follows. If we should say that it is where they sinned, that seems altogether incredible, or improbable, that all the souls who sinned at Paris should be punished at Paris.
 
 What then is to be said? It can rightly be said that the place of purgatory may be determined in two ways: either according to the common law, or according to divine dispensation. If according to the common law, then just as limbo is to be believed to have been below, not above[^6], so the place of purgatory. And such a place befits the punishment, and such a place also befits the one making satisfaction or the one who is afflicted by the merited foulness of fault. But this place is believed by some to be a part of hell, on account of that saying of Gregory, that under the same fire the elect is purged and the damned is burned, in the fourth book of the Dialogues[^7]. — But if we speak according to the special dispensation, then to diverse souls diverse places have been granted, either for the sake of their swifter liberation, that they may reveal their need to others, as the example of Paschasius teaches; or for the sake of our instruction, that we may sometimes consider that a great penalty is inflicted on sinners after this life; or for the sake of some Saint's impetration, as one reads that Saint Patrick obtained for a certain man that he should be punished in a certain place on earth; from which it arose, by way of fable, that purgatory was there[^8]; and so there are diverse places.
-<!-- page 527 -->
+
 It must therefore be granted that there will be a place of purgatory, such that souls are believed to undergo their penalty most of all in those places in which they committed the fault.
 
-[It must therefore be granted that the place of purgatory] is below according to the common law; it is also in the middle according to dispensation; above, in the sphere of fire, it is in none of these ways, but whoever thinks of it as moving thither seems to follow a fantastic fiction.
+[It must therefore be granted that the place of purgatory] is below according to the common law;
+
+<!-- page 527 -->
+
+it is also in the middle according to dispensation; above, in the sphere of fire, it is in none of these ways, but whoever thinks of it as moving thither seems to follow a fantastic fiction.
 
 1. To that, then, which is objected, that it is above, because we have been rescued from the power of darkness; it must be said that souls existing below can also be rescued, because Satan does not reign except over worldly things by association, not by local inhabitation.
 

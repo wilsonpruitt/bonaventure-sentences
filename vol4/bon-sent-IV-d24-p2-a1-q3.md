@@ -75,13 +75,18 @@ Et sic patet, quod est ibi ordo congruitatis non necessitatis. Nec valent illae 
 ---
 
 ## English
+
 <!-- page 624 -->
 
 ### Question III. *Whether the characters of the different orders are essentially ordered.*
 
 Thirdly it is asked whether the characters of the different orders are essentially ordered. And that they are, it seems:
 
-1. Because the connection of one order to another is greater than that of an order to baptism, and the connection of the character of one order to the character of another is greater than to the baptismal character; but the ordering of the character of an order to the baptismal one is essential, as is said in the decretal *On the Unbaptized Presbyter*, book three[^1]: *An unbaptized person cannot be ordained* — whence, if he has in fact been ordained, he must be baptized and afterward ordained again through [each] order — therefore the character of an order presupposes the baptismal one by an essential ordering: therefore etc.
+1. Because the connection of one order to another is greater than that of an order to baptism, and the connection of the character of one order to the character of another is greater than to the baptismal character; but the ordering of the character of an order to the baptismal one is essential, as is said in the decretal *On the Unbaptized Presbyter*, book three[^1]:
+
+<!-- page 625 -->
+
+*An unbaptized person cannot be ordained* — whence, if he has in fact been ordained, he must be baptized and afterward ordained again through [each] order — therefore the character of an order presupposes the baptismal one by an essential ordering: therefore etc.
 
 2. Likewise, order befits an order more than [it befits] number; but it is so in numbers, that a later number necessarily presupposes the prior one, and likewise in a figure a later [figure presupposes] the antecedent one — whence there is never a quaternary without a ternary, nor a tetragon without a trigon[^2] — therefore there is never a second grade without the first, nor a third without the second, and so of the rest.
 
@@ -105,7 +110,11 @@ Thirdly it is asked whether the characters of the different orders are essential
 
 **I respond:** It must be said that there is an order of necessity and there is an order of congruity. If therefore we speak of the order of these ecclesiastical grades, it must be said that there is no necessary or essential ordering, on the ground that the later order can be had and received without the prior. But if we speak with respect to the ordering of congruity, then there is an order there, on the ground that for the *well-being* of the following ministry there is presupposed the order or power of the preceding ministry. — Just as, therefore, if someone wishes to proceed in an orderly way, he ought first to set down the *exordium*, then the *narration*, then the *argumentation*, and last the *conclusion*[^9]; yet, if he wished, he could begin from the later part, though not so orderly: so it must be understood in the orders. For since the lower orders minister to the *sacred* [orders], and the *sacred* orders minister to the *priesthood*, and the lower grade is prior in ascending, and the ministerial power is lower: it is clear that there is an order there, yet not of *necessity*, since the powers are diverse and can be obtained and had through themselves, though not so perfectly without the others.
 
-There is therefore an order in these grades according to a greater approach to the last grade, namely the priesthood. Whence first a man is introduced into the church through the *doorkeeper*; second he is led by the hand through the *lector* of the Prophets; third he is aided through the *exorcist*, that he may be freed from evil; fourth he is roused through <!-- page 626 --> the acolyte, that he may advance[^10] in good: then there are two other orders, which minister to the priest in the offering of the sacrifice.
+There is therefore an order in these grades according to a greater approach to the last grade, namely the priesthood. Whence first a man is introduced into the church through the *doorkeeper*; second he is led by the hand through the *lector* of the Prophets; third he is aided through the *exorcist*, that he may be freed from evil;
+
+<!-- page 626 -->
+
+fourth he is roused through the acolyte, that he may advance[^10] in good: then there are two other orders, which minister to the priest in the offering of the sacrifice.
 
 And thus it is clear that there is there an order of congruity, not of necessity. Nor do those arguments to the contrary concerning the exorcist and the acolyte prevail, on the ground that all the orders denote a spiritual power, and on the ground that instruction precedes liberation from evil: and therefore it must be granted that there is an order there in the characters, but it is not an essential order. — Just as in the elements there is an order, yet an element or letter could be written before the last, and the first letter last, in a retrograde order in the writing, though nonetheless set in order after the writing[^11]: so too the orders can be received by descending or going back.
 

@@ -24,6 +24,8 @@ format_version: 1
 
 ## Latin
 
+<!-- page 304 -->
+
 ### Quaestio II. *Utrum materia prima producta sit in die, an ante omnem diem.*
 
 Secundo quaeritur de informi materia quantum ad tempus suae productionis, et est quaestio, utrum producta fuerit in die, an ante omnem diem. Et quod ante omnem diem, videtur:
@@ -54,7 +56,11 @@ Secundo quaeritur de informi materia quantum ad tempus suae productionis, et est
 
 **Respondeo:** Dicendum, quod creatio caeli et terrae secundum omnes fuit ante omnem diem quantum ad ordinem *naturae*; quantum vero ad ordinem *temporis* sive durationis diversimode senserunt diversi.
 
-*Opinio 1.* Quidam enim senserunt, quod non fuit aliqua mora inter creationem et distinctionis inceptionem; immo statim cum producta fuit illa materia producta fuit[^9] et lux, quae diem faciebat, nec fuit morula aliqua intermedia.
+*Opinio 1.* Quidam enim senserunt, quod non fuit aliqua mora inter creationem et distinctionis inceptionem; immo statim cum producta fuit illa materia producta
+
+<!-- page 305 -->
+
+fuit[^9] et lux, quae diem faciebat, nec fuit morula aliqua intermedia.
 
 *Opinio 2 et conclusio 2.* Aliis autem videtur, quod fuerit mora temporis interiacens inter terrae creationem et lucis factionem; et istud videtur magis consonum sententiae expositorum, sicut patebit in distinctione sequenti[^10]. Utrumque tamen potuit esse verum, nec est aliquod horum usquequaque certum.
 
@@ -65,8 +71,6 @@ Secundo quaeritur de informi materia quantum ad tempus suae productionis, et est
 4. Ad illud quod obiicitur, quod nox et dies immediate dividunt tempus; dicendum, quod verum est secundum *esse*, quod habent *nunc*, quod quidem attenditur secundum revolutionem corporum caelestium. Sed *tunc* erat tempus secundum mutabilitatem, quae erat in materiae partibus, quae quidem mutabilitas erat absque praesentia corporis luminosi et absque umbra corporis opaci; et ideo tempus illud non erat habens vicissitudinem diei et noctis ante formationem lucis[^13].
 
 *Solutio secundum aliam opinionem.* Si quis autem velit sustinere oppositum, plane poterit ad rationes et auctoritates ad oppositum respondere, quod intelligantur insinuare ordinem *naturae*, non *temporis*, secundum quem informis materia omnem diem antecessit.
-
-<!-- page 305 -->
 
 ### Scholion
 

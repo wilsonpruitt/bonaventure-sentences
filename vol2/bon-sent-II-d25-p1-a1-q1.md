@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum liberum arbitrium sit in solis habentibus rationem et voluntatem"
 title_en: "Whether free choice is in those alone that have reason and will"
-printed_pages: [592, 593, 594]
-pdf_pages: [614, 615, 616]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 592–594"
+printed_pages: [591, 592, 593, 594, 595]
+pdf_pages: [613, 614, 615, 616, 617]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 591–595"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF (pp. 592–594), base IA djvu OCR for clean body prose, fresh literal English, full apparatus from raw OCR footers (20 entries across pp. 592–594), SCHOLION I–III, ARTICULUS UNICUS opener + TRACTATIO QUAESTIONUM folded in (2026-05-29)"
@@ -25,7 +25,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 592 -->
+
+<!-- page 591 -->
 
 ### Articulus Unicus. *De libero arbitrio in comparatione ad rationem et voluntatem.*
 
@@ -42,6 +43,8 @@ Ad intelligentiam huius partis incidit hic quaestio, quid sit liberum arbitrium 
 *Quinto,* dato quod per modum habitus, quaeritur, utrum habitus ille addat aliquid per essentiam rationi et voluntati.
 
 *Sexto et ultimo* quaeritur, secundum quam illarum duarum potentiarum principalius insit animae libertas arbitrii, utrum videlicet secundum rationem, an secundum voluntatem.
+
+<!-- page 592 -->
 
 ### Quaestio I. *Utrum liberum arbitrium sit in solis habentibus rationem, an etiam sit in animalibus brutis.*
 
@@ -85,11 +88,11 @@ Sumitur etiam ratio ex parte arbitrationis. *Arbitrium* enim idem est quod *iudi
 
 2. Ad illud similiter quod obiicitur, quod bruta possunt ad opposita moveri; patet responsio, quia non possunt moveri in omnia opposita, sed solum in illa quae sunt infra dignitatem liberi arbitrii.
 
-3. Ad illud quod obiicitur, quod bruta dominantur actibus suis, quia possunt se reprimere; dicendum, quod non dominantur actibus interioribus, licet dominentur exterioribus; etsi enim comprimantur ab actu, non tamen retrahuntur ab appetitu. — Vel aliter potest dici, quod etsi etiam retrahantur ab actu suo, non tamen hoc est per dominium proprium; hoc enim est ex imaginatione
+3. Ad illud quod obiicitur, quod bruta dominantur actibus suis, quia possunt se reprimere; dicendum, quod non dominantur actibus interioribus, licet dominentur exterioribus; etsi enim comprimantur ab actu, non tamen retrahuntur ab appetitu. — Vel aliter potest dici, quod etsi etiam retrahantur ab actu suo, non tamen hoc est per dominium proprium; hoc enim est ex imaginatione mali exterioris, quod adeo exterret, ut magis retrahat, quam appetitus attrahat; et ideo sicut in appetendo et prosequendo magis aguntur quam agant,
 
 <!-- page 594 -->
 
-mali exterioris, quod adeo exterret, ut magis retrahat, quam appetitus attrahat; et ideo sicut in appetendo et prosequendo magis aguntur quam agant, sic etiam in abstinendo vel se retrahendo magis reprimuntur quam se reprimant[^16].
+sic etiam in abstinendo vel se retrahendo magis reprimuntur quam se reprimant[^16].
 
 4. Et per hoc patet responsio ad aliud, quod dicit[^17], quod principium motus est ab intrinseco in brutis animalibus. Dici enim potest, quod etsi principium motus exterioris procedat ab intrinseco, tamen appetitus interior potius habet ortum ab exteriori appetibili quam ex imperio appetitivae virtutis. Unde non quicumque motus ab intrinseco facit potentiam liberam, sed ille motus, quo vis motiva movet se ipsam; «voluntas enim et liberum arbitrium, ut dicit Anselmus[^18], est instrumentum se ipsum movens».
 
@@ -104,7 +107,11 @@ mali exterioris, quod adeo exterret, ut magis retrahat, quam appetitus attrahat;
 
 2. Notandum est, illa aetate nomen libertatis in usu plerumque latius patuisse, quam nunc consuetudo scholarum patitur; quod etiam de termino coactionis dicendum est. Nunc enim nomen libertatis apud theologos bene restringitur ad tale voluntarium, quod non tantum excludit coactionem (violentiam) extrinsecus illatam, sed etiam necessitatem per interiorem determinationem ad unum, quae aufert potentiae indifferentiam, sive plenum dominium, quod habet voluntas super actus suos, ita ut in potestate eius sit velle et non velle. Hoc autem dominium requiritur ad actum electionis. In actu autem eligendi inter diversa media ad finem consequendum consistit propria et peculiaris liberi arbitrii operatio, praesertim quoad libertatem viatoris. Constat autem definitionibus Ecclesiae contra Baium et Iansenium, quod ad merendum, vel demerendum in statu naturae lapsae requiritur in homine non tantum libertas a coactione, sed etiam a necessitate (cfr. prop. 3. Iansenii, damnata ab Innocentio X. Alexandro VII. et Clemente XI; et Baii propp. 39. 67. 73. damnatae a S. Pio V. aliisque Summ. Pontif.). — Antiqui autem Scholastici, licet istas duas species voluntarii non raro iisdem nominibus significarent (ut v. g. S. Thom., S. I. q. 82. a. 1. ad 1.), tamen libertatem in sensu proprio, quae non tantum excludit coactionem, sed simul includit potentiam eligendi inter diversa media ad finem, bene distinguebant a libertate in sensu improprio, quae tantum importat spontaneitatem, quando scilicet voluntas intrinsecus determinata est ad unum. Talis determinatio est in viatoribus respectu finis, sive beatitudinis in genere; unde haec non cadit sub electione, nec circa ipsam ullo modo est libertas specificationis, sed tantum aliquatenus libertas exercitii. Comprehensores autem ad perpetuum actum amoris erga divinam bonitatem clare visam determinati sunt; unde hic actus propter ipsam summam cognitionis perfectionem perfectissime est voluntarius, sed non proprie liber. Tamen S. Bonav. (infra p. II. q. 2.) ita eundem nominat: «Et pro tanto dicitur liberum, quamvis immutabiliter ordinetur ad illud» (cfr. August., VI. Oper. imp. contra Iulian. c. 12.).
 
-**II.** Ibidem autem et passim S. Bonav. duplex distinguit liberum arbitrium, scilicet secundum quod *liberum* (voluntarium) et secundum quod *deliberans*, et docet, deliberantis obiectum semper esse contingens; quod cum aliis approbat B. Albert. (hic a. 2.) his verbis: «Liberum arbitrium quantum ad actum deliberandi vel eligendi non est nisi futurorum contingentium per nos operabilium, quorum nos domini sumus». Ipse S. Bonav. (I. Sent. d. 40. a. 3. q. 2. ad 3.) dicit de electione, quod «omnis agens a proposito deliberans alteram partem contradictionis praeaccipit». S. Thom. (de Verit. q. 24. a. 1. ad 20.) similiter distinguit libertatem voluntatis a libertate liberi arbitrii his verbis: «De fine ultimo non iudicamus iudicio discussionis vel examinationis, sed naturaliter approbamus; propter quod de eo non est electio, sed voluntas. Habemus ergo respectu eius liberam voluntatem, cum necessitas naturalis inclinationis libertati non repugnet, secundum Augustinum, V. de Civitate Dei (c. 10), non omni libero iudicio, proprie loquendo, cum non cadit sub electione». Diffuso et egregie totam rem discutit idem, de Malo, q. 6. a. unicus (cfr. etiam huc q. unica a. 5. S. I. q. 83. a. 1-4.). — Quoad libertatem, quae requiritur ad merendum, vel demerendum, cfr. supra d. 7. p. I. a. 2. q. 1. et 2, infra d. 20. q. 6, d. 29. p. II. a. 3. q. 2; III. Sent. d. 12. a. 2. q. 1, d. 18. a. 1. q. 2. et q. 3. ad 3. — De variis speciebus necessitatis cfr. I. Sent. d. 6. q. 1. 2.
+**II.** Ibidem autem et passim S. Bonav. duplex distinguit liberum arbitrium, scilicet secundum quod *liberum* (voluntarium) et secundum quod *deliberans*, et docet, deliberantis obiectum semper esse contingens; quod cum aliis approbat B. Albert. (hic a. 2.) his verbis: «Liberum arbitrium quantum ad actum deliberandi vel eligendi non est nisi futurorum contingentium per nos operabilium, quorum nos domini sumus». Ipse S. Bonav. (I. Sent. d. 40. a. 3. q. 2. ad 3.) dicit de electione, quod «omnis agens a proposito deliberans alteram partem contradictionis praeaccipit». S. Thom. (de Verit. q. 24. a. 1. ad 20.) similiter distinguit libertatem voluntatis a libertate liberi arbitrii his verbis: «De fine ultimo non iudicamus iudicio discussionis vel examinationis, sed naturaliter approbamus; propter quod de eo non est electio, sed voluntas. Habemus ergo respectu eius liberam voluntatem, cum necessitas naturalis inclinationis libertati non repugnet, secundum Augustinum, V. de Civitate Dei (c. 10), non omni libero iudicio, proprie loquendo, cum non cadit sub electione». Diffuso et egregie totam rem discutit idem, de
+
+<!-- page 595 -->
+
+Malo, q. 6. a. unicus (cfr. etiam huc q. unica a. 5. S. I. q. 83. a. 1-4.). — Quoad libertatem, quae requiritur ad merendum, vel demerendum, cfr. supra d. 7. p. I. a. 2. q. 1. et 2, infra d. 20. q. 6, d. 29. p. II. a. 3. q. 2; III. Sent. d. 12. a. 2. q. 1, d. 18. a. 1. q. 2. et q. 3. ad 3. — De variis speciebus necessitatis cfr. I. Sent. d. 6. q. 1. 2.
 
 **III.** In hac quaestione egregie demonstratur, ad libertatem omnino praerequiri rationem, scilicet ut haberi possit plenum dominium tam respectu *obiecti* quam respectu *actus*. Duplex hoc dominium explicatur infra q. 3; aliaque plura, quae hic dicuntur, ibi et in seqq. huius distinctionis quaest. magis determinantur. Si autem distinctius quaeritur, quomodo se habeat ratio respectu liberi arbitrii, diversae fuerunt opiniones, de quibus infra in scholiis ad q. 1. et 6. nonnulla dicuntur. — Alex. Hal., S. p. II. q. 72. m. 3. a. 2. — S. Thom., S. I. q. 83. a. 1; de Verit. q. 24. a. 1. 2. — B. Albert., S. p. II. tr. 1. q. 94. m. 1. — Petr. a Tar., hic q. 1. a. 2. — Richard. a Med., hic q. 2. — Aegid. R., hic q. 1. a. 2. — Durand., hic q. 2. — Dionys. Carth., hic q. 1.
 

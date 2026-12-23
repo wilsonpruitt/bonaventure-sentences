@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 751 -->
 
 ### Quaestio II. *Utrum peccatum originale contrahatur in anima ex carne ex aliquo appetitu et voluntate animae.*
@@ -62,9 +63,11 @@ Secundo quaeritur, utrum originale contrahatur in anima ex carne ex aliquo appet
 
 Cum enim duplex sit in anima appetitus, videlicet naturalis et deliberativus; si sic intelligatur, quod anima prius deliberet de carnis infectione, et ei coniungatur voluntarie et ex deliberatione, et ex hoc contrahat culpam originalem; sic intelligere haereticum est, pro eo quod doctores catholici[^6] dicunt, quod «anima creando infunditur et infundendo creatur». Et Apostolus ad Romanos nono[^7] de Iacob et Esau loquens dicit: *Antequam aliquid boni vel mali egissent* etc.
 
-Est et alius in anima appetitus naturalis, et per hunc appetitum dupliciter potest intelligi contrahi originale. Uno modo, ut sic intelligatur contrahi ex carnis corruptione et appetitu animae, quod corruptio carnis est[^8] sicut materialis; sed naturalis appetitus animae ad corpus, qui est ad ipsam unionem et unionem antecedit natura, quamvis non antecedat tempore, se habeat in ratione efficientis eo modo, quo est dicere, peccatum habere causam efficientem; et sic dicatur contrahi originale peccatum a carne infecta mediante appetitu, per quem anima carni alligatur et quodam modo ei condescendit, ac per hoc ei se subiicit et subiiciendo pervertitur. Nec tamen ex hoc dicetur culpa illa esse acta, sed contracta[^9], nec personalis, sed naturalis, quia ille appetitus est appetitus naturalis; non tamen causat peccatum per se, sed cum corruptione carnis adiuncta, quae a primo parente propagatur. — Hoc etsi probabiliter esse dictum videatur, videtur tamen in hoc a veritate deviare, quod principalem causam contractionis originalis ponit ex parte animae, cum Sancti et doctores dicant, originale peccatum principaliter traduci a primo parente, a quo non propagamur nisi secundum carnem[^10].
+Est et alius in anima appetitus naturalis, et per hunc appetitum dupliciter potest intelligi contrahi originale. Uno modo, ut sic intelligatur contrahi ex carnis corruptione et appetitu animae, quod corruptio carnis est[^8] sicut materialis; sed naturalis appetitus animae ad corpus, qui est ad ipsam unionem et unionem antecedit natura, quamvis non antecedat tempore, se habeat in ratione efficientis eo modo, quo est dicere, peccatum habere causam efficientem; et sic dicatur contrahi originale peccatum a carne infecta mediante appetitu, per quem anima carni alligatur et quodam modo ei condescendit, ac per hoc ei se subiicit et subiiciendo pervertitur. Nec tamen ex hoc dicetur culpa illa esse acta, sed contracta[^9], nec personalis, sed naturalis, quia ille appetitus est appetitus naturalis; non tamen causat peccatum per se, sed cum corruptione carnis adiuncta, quae a primo parente propagatur. — Hoc etsi probabiliter esse dictum videatur, videtur tamen in
 
 <!-- page 753 -->
+
+hoc a veritate deviare, quod principalem causam contractionis originalis ponit ex parte animae, cum Sancti et doctores dicant, originale peccatum principaliter traduci a primo parente, a quo non propagamur nisi secundum carnem[^10].
 
 Alio modo potest intelligi, peccatum originale contrahi ab anima per naturalem appetitum ipsius animae ad carnem, ita ut principalis ratio ponatur ex parte carnis, et appetitus ille naturalis sit causa *sine qua non*; et hoc quidem habet veritatem, et necesse est ponere. Nunquam enim caro posset animam inficere, nisi anima haberet naturalem colligantiam ad ipsam. Naturalis autem colligantia non est nisi per appetitum ipsius animae ad corpus, per quem anima adeo alligatur carni, ut, sicut dictum fuit supra[^11], nisi virtutem habeat, per quam carnem regat, necesse habet deorsum ferri cum carne, ac per hoc captivari in servitute peccati. — Et propter hoc simpliciter concedendum est, peccatum originale esse contractum, et nullo modo debet dici actum. Et hoc ipsum nomen indicat, quod dicitur peccatum *originale*, non *actuale*, dicitur *naturale*, non *voluntarium*. — Unde concedendae sunt rationes, quae ad secundam partem inducuntur.
 

@@ -7,9 +7,9 @@ pars: 1
 type: dubia
 title_la: "Dubia circa litteram Magistri (Pars I)"
 title_en: "Doubts concerning the text of the Master (Pars I)"
-printed_pages: [540]
-pdf_pages: [130]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 540–540"
+printed_pages: [538]
+pdf_pages: [128]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 538"
 has_scholion: false
 has_apparatus: false
 line_start: 12053
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 540 -->
+<!-- page 538 -->
 
 ### Dubia circa litteram Magistri.
 

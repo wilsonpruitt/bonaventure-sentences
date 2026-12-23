@@ -28,6 +28,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 112 -->
 
 ### Articulus I. *De qualitate, quam Angelus habuit in sua creatione.*
@@ -38,7 +39,11 @@ Quod autem Deus fecerit ipsum malum, videtur:
 
 1. Per *auctoritates*, quas adducit Magister in littera[^1]. Videtur etiam per *rationes*, quia oppositio mali ad bonum decorat universum, et confert saluti et gloriae Beatorum. Cum igitur Deus posset in omnem decorem et in omne quod utile est saluti electorum, et iterum ipsum facere sit conveniens; videtur, quod Deus non tantum fecerit Angelos bonos, sed etiam malos et caput malorum, scilicet ipsum luciferum. Et hoc est quod videtur dici Ecclesiastici trigesimo tertio[^2]: « Contra malum bonum, et contra mortem vita, et contra virum iustum peccator: et sic intuere in omnia opera Altissimi ».
 
-2. Item, hoc videtur ex ordine. Inter naturam, quae est apta nata habere iustitiam et habet, et <!-- page 113 --> inter naturam, quae non est apta nata habere nec habet, cadit media illa natura, quae est apta nata habere et non habet iustitiam; sed Deus potest facere extrema et congruit eum facere: ergo pari ratione potest et congruit ei facere mediam: ergo naturam, quae est apta nata habere iustitiam, et non habentem congruit Deum facere. Sed talis est natura mala, scilicet creatura rationalis mala: ergo etc.
+2. Item, hoc videtur ex ordine. Inter naturam, quae est apta nata habere iustitiam et habet, et
+
+<!-- page 113 -->
+
+inter naturam, quae non est apta nata habere nec habet, cadit media illa natura, quae est apta nata habere et non habet iustitiam; sed Deus potest facere extrema et congruit eum facere: ergo pari ratione potest et congruit ei facere mediam: ergo naturam, quae est apta nata habere iustitiam, et non habentem congruit Deum facere. Sed talis est natura mala, scilicet creatura rationalis mala: ergo etc.
 
 3. Item, hoc ipsum videtur *a simili.* Sicut natura rationalis est mala, quae non habet iustitiam, ad quam est nata, ita creatura irrationalis[^3] — unde canis, cum sit natus ad latrandum, si non habet latratum, est malus — ergo cum Deus possit creaturas facere deficientes operationibus, ad quas natae sunt, ut puta canem non latrantem et oculum caecum, pari ratione potest facere voluntatem carentem iustitia. *Si tu dicas*, quod non est simile, quia creatura rationalis immediate ordinatur ad Deum, non sic irrationalis[^4]; *obiicitur* tunc ulterius, quod intellectus noster immediate ordinatur in Deum. Sed Deus potest facere intellectum carentem scientia, ad quam est sive quam debet habere, scilicet ignorantem; sicut dicit Augustinus in tertio libro de Libero Arbitrio[^5], quod si Deus talem condidisset hominem ante peccatum, qualis nunc est, nemo posset ex hoc accusare.
 
@@ -61,6 +66,8 @@ Quod autem Deus fecerit ipsum malum, videtur:
 Nam opus Dei, eo ipso quod opus Dei est, necesse est, ipsum esse *laudabile, ordinabile, acceptabile, perfectum* vel perfectibile.
 
 Nihil enim facit Deus quod non deceat suam maiestatem. Si ergo *magnus Dominus et laudabilis nimis*[^13], et in tantum laudabilis, quod non tantum *in se*, sed etiam in *nullo opere* potest vituperari iuste, immo in omnibus digne laudari: impossibile est, quod faciat opus vituperabile, quantum est de ipso auctore. Sed malum, eo ipso quod malum culpae, dignum est vituperio: ergo impossibile est, quod aliqua creatura ab ipso habeat istam conditionem. Et *rursus*, non tantum malum dignum est vituperio, immo est[^14] quodam modo in Dei vituperium. Si ergo Deus faceret creaturam malam, ipse faceret sibi vituperium et contumeliam.
+
+<!-- page 114 -->
 
 Necesse est etiam[^15] esse *ordinabile*, quia nihil facit, nisi quod deceat suam *sapientiam*; sed nihil quod Deus facit, est ordinabile in *poena*, quia tunc Deus destrueret opera sua, et ita se praevaricatorem constitueret. « Deus enim illius rei est ultor, cuius non est auctor[^16] ». Ergo si Deus facit creaturam malam malitia *culpae*, erit ergo ordinabilis; et non in *poena*: ergo malum *culpae* maneret inultum sive impunitum, salvo ordine universi. Sed hoc est impossibile per se, quia tunc malum esset bonum per se, si aliter esset ordinatum: ergo si Deus faceret creaturam malam, creatura non esset mala.
 
@@ -94,7 +101,11 @@ That God made it evil, seems [so]:
 
 1. By the *authorities* which the Master adduces in the text[^1]. It seems also by *reasons*, because the opposition of evil to good adorns the universe, and contributes to the salvation and glory of the Blessed. Since therefore God could [contribute] to every adornment and to everything which is useful to the salvation of the elect, and again to make it [evil] is fitting; it seems that God made not only good angels, but also evil [ones] and the head of the evil, namely Lucifer himself. And this is what seems to be said in Ecclesiasticus the thirty-third[^2]: « Against evil [is] good, and against death life, and against the just man the sinner: and so look upon all the works of the Most High ».
 
-2. Likewise, this seems [so] from order. Between the nature which is apt and born to have justice and has [it], and <!-- page 113 --> between the nature which is not apt and born to have [it] nor has [it], there falls that middle nature which is apt and born to have and does not have justice; but God can make the extremes and it befits Him to make [them]: therefore by parity of reason He can and it befits Him to make the middle [one]: therefore it befits God to make the nature which is apt and born to have justice, and not having [it]. But such is the evil nature, namely the evil rational creature: therefore etc.
+2. Likewise, this seems [so] from order. Between the nature which is apt and born to have justice and has [it], and
+
+<!-- page 113 -->
+
+between the nature which is not apt and born to have [it] nor has [it], there falls that middle nature which is apt and born to have and does not have justice; but God can make the extremes and it befits Him to make [them]: therefore by parity of reason He can and it befits Him to make the middle [one]: therefore it befits God to make the nature which is apt and born to have justice, and not having [it]. But such is the evil nature, namely the evil rational creature: therefore etc.
 
 3. Likewise, this same [thing] seems [so] *from a likeness.* Just as the rational nature is evil which does not have the justice for which it is born, so [is] the irrational creature[^3] — whence a dog, since it is born for barking, if it does not have barking, is bad — therefore since God can make creatures deficient in the operations for which they are born, as for instance a non-barking dog and a blind eye, by parity of reason He can make a will lacking justice. *If you say* that it is not alike, because the rational creature is immediately ordered to God, not so the irrational[^4]; *it is objected* then further, that our intellect is immediately ordered to God. But God can make an intellect lacking the knowledge which it [is born for] or ought to have, namely an ignorant [one]; as Augustine says in the third book *On Free Choice*[^5], that if God had made such a man before sin as he now is, no one could from this accuse [Him].
 
@@ -117,6 +128,8 @@ That God made it evil, seems [so]:
 For the work of God, by the very fact that it is the work of God, must necessarily itself be *laudable, orderable, acceptable, perfect* or perfectible.
 
 For God makes nothing which does not befit His majesty. If therefore [He is] *a great Lord and exceedingly laudable*[^13], and so laudable that not only *in Himself*, but also in *no work* can He justly be blamed, but rather worthily praised in all: it is impossible that He make a blameworthy work, so far as is from the author Himself. But evil, by the very fact that it is evil of fault, is worthy of blame: therefore it is impossible that any creature have this condition from Him. And *again*, not only is evil worthy of blame, but rather it is[^14] in a certain way unto the blame of God. If therefore God made an evil creature, He would make for Himself blame and contumely.
+
+<!-- page 114 -->
 
 It must necessarily also[^15] be *orderable*, because He makes nothing except what befits His *wisdom*; but nothing which God makes is orderable in *punishment*, because then God would destroy His own works, and thus would constitute Himself a transgressor. « For God is the avenger of that thing of which He is not the author[^16] ». Therefore if God makes an evil creature by evil of *fault*, it will then be orderable; and not in *punishment*: therefore the evil of *fault* would remain unavenged or unpunished, the order of the universe being preserved. But this is impossible in itself, because then evil would be good in itself, if it were ordered otherwise: therefore if God made an evil creature, the creature would not be evil.
 

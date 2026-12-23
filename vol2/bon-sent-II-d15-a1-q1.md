@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 372 -->
 
 ### ARTICULUS I.
@@ -39,7 +40,9 @@ Circa primum sic proceditur et ostenditur, quod sensibilium sive irrationalium a
 2. Item, per *auctoritatem Philosophi* in libro de Animalibus decimo sexto[^2]: «Solus intellectus intrat ab extrinseco»: sed si animae brutorum productae fuissent ex nihilo, tunc essent a solo Deo et intrarent ab extrinseco.
 
 3. Item, hoc ipsum videtur *ratione,* quia ex
+
 <!-- page 373 -->
+
 eo res producitur, in quod resolvitur[^3]; sed non est aliquid, quod naturali resolutione resolvatur in nihil: ergo animae brutorum animalium non sunt resolutae in nihil, quando aliqua animalia fuerunt corrupta: ergo non productae fuerunt ex nihilo.
 
 4. Item, ex eodem est anima istius bruti, quod nunc est, et primi bruti, *per conformitatem;* sed anima istius bruti generati per naturam non est ex nihilo, quia tunc a natura non posset produci, et sic sequeretur, quod natura non posset facere pediculum. Quod cum non videatur probabile, et planum sit, sicut ex praecedentibus[^4] apparuit, quod natura non potest aliquid ex nihilo producere: restat ergo, quod primae animae brutorum animalium non fuerunt ex nihilo productae.
@@ -81,6 +84,7 @@ eo res producitur, in quod resolvitur[^3]; sed non est aliquid, quod naturali re
 *Corollarium 1.* Aliter tamen *nunc* producuntur ex illo seminario, et aliter in *primordio,* quia nunc producuntur ex seminario praeexistente secundum *sufficientem actualitatem;* in primordio vero productae sunt simul cum illo seminario; vel si seminarium illud aliquo modo praeexistit[^17] ante diem quintum, in quo facta est productio animalium, in die quinto est ad completam rationem eductum, ita quod data est *virtus activa* naturae, ut posset deinceps animalia quantum ad corpus et quantum ad animam propa-
 
 <!-- page 375 -->
+
 *Corollarium 2.* gare et multiplicare. — Et quia quaedam sunt animalia *maioris* perfectionis et organizationis, quaedam vero *minoris;* ideo divina dispositio rectissime ordinavit, ut quaedam animalia producerentur ex suo *principio sementivo*[^18] secundum *maiorem* actualitatem, utpote sunt illa quae generantur per propagationem, ita quod simile ex simili, et ista sunt animalia perfectiora; quaedam vero secundum *minorem,* utpote illa quae generantur per putrefactionem; quia enim imperfectiora sunt, minori indigent adiutorio et virtute, ut producantur ad *esse.*
 
 *Ratio ex Augustino et Philosopho.* Haec autem positio rationabilior est et firmior, quia concordant in hoc tam Augustinus quam Philosophus. Ait enim Augustinus ad Orosium[^19] sic: «Sicut semen cuiuslibet arboris habet quandam vim, ut, cum corruptum fuerit in terra, oriatur, et virgultum producatur, deinde ramis nihilominus constipata dilatetur et frondibus, deinde eisdem floribus decorata fructificet; ita est in corpore, ut ita dicam, quoddam *seminarium,* unde suo tempore, curante providentia Dei, aliqua genera animalium oriantur». Et hoc idem habetur super Genesim ad litteram, libro tertio[^20] plane et diffuse. — Hoc etiam vult Philosophus in decimo sexto Animalium, ubi ostendit, quod vegetabilis et sensibilis prius sunt in semine in potentia, quam educantur in *esse;* et ibi videtur innuere, quod illud quod format membra, non est aliud quam ipsa anima; et illam animam vocat *potentiam activam,* intrinsecam ipsi semini, quae, cum corpus ex semine productum est et organizatum, ut possit ab eadem perfici, prodit in actum et efficitur *perfectio corporis physici organici.* Aut certe illud quod format membra, potius est virtus animae patris et matris, ex cuius operatione in brutis animalibus educitur in *esse* anima prolis; secus autem est in hominibus, ut infra videbitur[^21]. Et hoc probat ibidem Philosophus ex multis coniecturis et argumentis, et ibidem dicit, quod res corporales plenae sunt virtute animae: et hoc multum concordat verbis Augustini[^22], qui dicit: «Terra praegnans est seminibus, non tantum respectu arborum, sed etiam respectu animalium». — Hanc igitur positionem sustinendo *Conclusio 2.* dicendum est, animas sensibilium animalium in primordio non esse creatas ex nihilo, sicut rationes ad hoc inductae ostendunt; habuerunt enim sementivum principium, ex quo productae sunt et nunc producuntur.
@@ -90,7 +94,9 @@ eo res producitur, in quod resolvitur[^3]; sed non est aliquid, quod naturali re
 2. Ad illud quod quaeritur, *quod si est ex aliquo, quod illud est aut spirituale, aut corporale;* dicendum, *Notandum.* quod nec est *materia spiritualis,* nec est *materia corporalis,* sed est quaedam *potentia spiritualis,* indita a Creatore materiae corporali et ei innitens et ab ea dependens. Et propterea anima sensibilis in brutis generatur et corrumpitur per transmutationem corporalis naturae. Et si tu obiicias, quod anima sensibilis est motor sufficiens, et ita est *hoc aliquid* et habet materiam et formam; dicendum, quod anima sensibilis non dicitur esse *motor sufficiens,* quia ipsa primo moveat corpus, quod perficit; sed quia corpus totum, quod habet[^23] est *hoc aliquid* et virtute animae, quae est forma eius, movet partem, et movendo partem suam movet totum, sicut patet in gradientibus. Et quod illud verum sit, apparet, quia si anima sensibilis poneretur in corpore, quod non haberet partem mobilem nisi motu totius, sicut in lapide, nunquam illud moveret.
 
 *Alia solutio.* Vel aliter dici potest, quod ad hoc, quod aliquid sit *motor sufficiens,* non oportet, quod distet a mobili, ita quod sit substantia altera differens per
+
 <!-- page 376 -->
+
 materiam et formam; sed sufficit, quod illa sit forma in genere substantiae, carens extensione *per se* et *per accidens.* Et haec forma sic est in una parte tota, quod tota est in alia; et ideo sic unitur isti parti, quam movet, quod etiam ab ea distat. Et haec distantia sufficit ad hoc, quod possit movere eam, nec requiritur, quod habeat aliam materiam. Et sic est in anima sensitiva in his animalibus, quae huic operationi habent organa apta.
 
 3. Ad illud quod obiicitur, quod natura possit *Notandum.* eam educere; dicendum, quod falsum est, quia, antequam Dominus praeciperet aquis et diceret: *Producant aquae* etc., aut seminarium illud animarum sensibilium producendarum non erat, aut si erat, non erat in tanta virtute, quod posset ad perfectionem venire; non enim potest quidquam creatura[^24] nisi secundum statutum et praeceptum sibi datum a Creatore. Unde cum prius esset *unde fieri posset,* post factum est divino imperio, ut esset *unde fieret.*
@@ -107,9 +113,11 @@ materiam et formam; sed sufficit, quod illa sit forma in genere substantiae, car
 
 ### SCHOLION
 
-**I.** Non agitur hic de anima sensitiva *in homine,* de qua infra (d. 31. a. 1. q. 1.) probatur, quod «sensibilis et rationalis in homine eiusdem sunt substantiae et ab eodem prin-
+**I.** Non agitur hic de anima sensitiva *in homine,* de qua infra (d. 31. a. 1. q. 1.) probatur, quod «sensibilis et rationalis in homine eiusdem sunt substantiae et ab eodem prin- cipio habent educi in *esse,* videlicet Creatore»; sed agitur de anima pure sensibili, scil. animalium. Et quaestio praecise est de *prima* productione animalium, in Genesi narrata, licet etiam quaestio de propagatione posteriore animalium solvatur, ut
+
 <!-- page 377 -->
-cipio habent educi in *esse,* videlicet Creatore»; sed agitur de anima pure sensibili, scil. animalium. Et quaestio praecise est de *prima* productione animalium, in Genesi narrata, licet etiam quaestio de propagatione posteriore animalium solvatur, ut patet ex verbis in corp.: «Aliter tamen nunc producuntur ex illo seminario, et aliter in primordio». — Inclinat autem S. Doctor in sententiam, quod seminarium illud non sit productum ante quintum diem, quin tamen excludat opinionem, quod aliquo *imperfecto* modo iam antea productum sit (ibid. et ad 3.). Ex quo patet, quod illud seminarium non debeat confundi cum *forma incompleta,* sub qua creata fuit materia (cfr. supra d. 12. a. 1. q. 3.).
+
+patet ex verbis in corp.: «Aliter tamen nunc producuntur ex illo seminario, et aliter in primordio». — Inclinat autem S. Doctor in sententiam, quod seminarium illud non sit productum ante quintum diem, quin tamen excludat opinionem, quod aliquo *imperfecto* modo iam antea productum sit (ibid. et ad 3.). Ex quo patet, quod illud seminarium non debeat confundi cum *forma incompleta,* sub qua creata fuit materia (cfr. supra d. 12. a. 1. q. 3.).
 
 Fuerunt autem illa aetate qui putarent, nullam animam, nec in plantis, nec in animalibus, produci ex *traduce* (hoc negat etiam Scotus, II. Sent. d. 18. q. unica, n. 3.), sed semper *creari* ex *nihilo.* Hanc sententiam, saltem quoad primordium, probabiliter sustineri posse, docet Petr. a Tar. (hic q. 1. a. 1.), sed simul asserit, sententiam S. Bonaventurae probabilem esse. Attamen communiter posteriores Scholastici negant, eas *proprie* tunc creatas esse et nunc creari; quibus consentit S. Bonav. et etiam S. Thom., qui in *Sum.* (I. q. 71. a. unic.) docet, Deum ut principium activum *de materia elementari* animalia produxisse (cfr. ibid. q. 113. a. 2.).
 

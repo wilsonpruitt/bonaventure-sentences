@@ -8,9 +8,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum Christus, secundum quod homo, sit substantia, an homo praedicetur per modum habitus et accidentis"
 title_en: "Whether Christ, insofar as he is a man, is a substance, or whether 'man' is predicated of him after the manner of a habit and accident"
-printed_pages: [154, 155, 156]
-pdf_pages: [176, 177, 178]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 154–156"
+printed_pages: [154, 155, 156, 157]
+pdf_pages: [176, 177, 178, 179]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 154–157"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from 450 dpi PDF column bands cross-checked vs IA djvu OCR (clean here; raw lines 11166–11358), fresh literal English translation, full apparatus from raw OCR footers (27 entries: p.154 notes 1–8, p.155 notes 1–9, p.156 notes 1–10), scholion (I–II) from OCR, no [?] flags (2026-06-03)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 154 -->
 
 ### Articulus I.
@@ -65,11 +66,13 @@ Tertio quaeritur, utrum Christus, secundum quod homo, sit substantia, an homo pr
 
 (*Conclusio 1.*) Si hoc ultimo modo intelligatur, sic veritatem habet, pro eo quod humana natura in Christo quodam modo proprietatem accidentis habet, in hoc videlicet, quod substantificatur in supposito alterius naturae, ita quod non dat illi supposito primum esse, sed advenit iam completo[^5b]. Unde sicut albedo non substantificatur in aliquo, quod sit in genere qualitatis, sed magis in substantia, nec illi dat esse, sed iam completo advenit; sic per quandam conformitatem est reperire circa Christi humanitatem, quae substantificatur in divina persona, habente perfectum esse ex alia natura quam ex ipsa humanitate, videlicet ex divina. (*Notandum.*) Et propterea nostri doctores dixerunt, quod humana natura in Christo vergit in accidens, secundum quandam conformitatem[^6b]. Et hoc si intelligatur sane, est dictum subtiliter et catholice. — (*De habitu.*) Maxime autem inter omnem modum accidentis modum habitus habet, pro eo quod habitus nominat adiacentiam unius substantiae respectu alterius, quae quidem potest esse, utriusque servata proprietate. Et ideo Apostolus, prudentissimus fidei praedicator, et Augustinus, subtilissimus fidei defensor, insinuant, aliquo modo Christum dici[^7b] hominem secundum habitum, non excludentes per hoc, quin homo dicatur de Christo secundum substantiam.
 
-<!-- page 156 -->
-
 (*Sensus alius.*) Alio modo est intelligere, quod Christus dicatur homo secundum accidens, ita quod modus ille praedicandi omnino sit accidentalis, et non secundum substantiam[^8b]. (*Conclusio 2.*) Et hic modus dicendi, licet aliquando visus fuerit habere opinionis probabilitatem, manifeste apparet in se habere erroris temeritatem. Unde et illa tertia opinio, quae posuit hoc, ab Alexandro reprobata est; nec immerito, quia veritati illius unionis repugnat. Hoc enim dicit fides recta, quod divina natura et humana unitae sunt in unam personam: ergo Deus dicitur de Christo tanquam de proprio supposito, et homo similiter. Sed homo cum praedicatur de aliquo sicut de proprio supposito, substantialiter praedicatur et significat ipsum, (*Conclusio 3.*) de quo dicitur, esse aliquam substantiam; et ideo ex ipso fidei fundamento necessario sequitur, quod sit aliquid, secundum quod homo[^9b]. — Unde rationes concedendae sunt, quae ad hoc inducuntur.
 
-(*Solutio oppositorum.*) 1. 2. Ad illud quod obiicitur ad oppositum de auctoritate Apostoli et Augustini, iam patet responsio ex his quae iam dicta sunt. Nam etsi homo habeat aliquo modo modum habitus, non tamen habet omnino. Licet enim humanitas adveniat iam completo[^1c], nihilominus substantificatur in illo tanquam in proprio suo supposito, quia Dei Filius, qui est suppositum divinae naturae per naturam, fecit se suppositum humanae naturae per gratiam.
+(*Solutio oppositorum.*) 1. 2. Ad illud quod obiicitur ad oppositum de auctoritate Apostoli et Augustini, iam patet responsio ex his quae iam dicta sunt. Nam etsi homo habeat aliquo modo modum
+
+<!-- page 156 -->
+
+habitus, non tamen habet omnino. Licet enim humanitas adveniat iam completo[^1c], nihilominus substantificatur in illo tanquam in proprio suo supposito, quia Dei Filius, qui est suppositum divinae naturae per naturam, fecit se suppositum humanae naturae per gratiam.
 
 3. Ad illud quod obiicitur: *accidens est quod advenit iam completo* etc.; dicendum, quod si assimiletur in hoc, quod advenit iam completo, non tamen omnino; (*Notandum.*) quia accidens omnino adiacet extrinsecus et dicit modum essendi[^2c], sed humana natura sic advenit illi personae, quod non adiacet extrinsecus, nec dicit modum essendi tantum, sed ipsius hypostasis substantiam et naturam.
 
@@ -83,7 +86,11 @@ Tertio quaeritur, utrum Christus, secundum quod homo, sit substantia, an homo pr
 
 ### Scholion
 
-**I.** Hac quaestione eliditur gravissimus error tertiae opinionis (quam professus est Abaelardus), scilicet, quod homo de Christo praedicatur accidentaliter, sive, uti ipse dicebat, non *in quid,* sed *in quomodo se habens,* ut cum dicitur: *homo indutus.* Hinc orta est propositio etiam a Petro Lombardo (hic c. 1. 4.) relata, quod Christus non est aliquid, secundum quod homo. Hanc perniciosam propositionem condemnavit Alexander III. (cfr. hic I. fundam.), qui antea fuit celeberrimus magister iuris, vocatus Rolandus Bandinelli, Senensis († 1181), qui etiam quodam modo discipulus fuit Abaelardi. Nuper P. Denifle Ord. Praed. invenit in quodam codice saeculi XII. vel XIII. hucusque incognitum librum Sententiarum magistri « Rodlandi », in quo inter alios errores Abaelardi etiam praedicta propositio refellitur. Gravissimis autem argumentis P. Denifle persuadet, istum Rodlandum non esse alium ab Alexandro III. (cfr. periodicum *Archiv für Litt. u. Kirchengeschichte des Mittelalters* Heft 2. 3. pag. 434–461). — Quomodo sane intelligendum sit, quod humana natura in Christo vergit in accidens, bene explicatur in corp., et cfr. pag. 155, nota 6. Durandus quidem errorem Abaelardi reprobat; nihilominus displicet modus loquendi, quo idem explicat suam propositionem, accidentaliter esse Verbo unitam naturam humanam.
+**I.** Hac quaestione eliditur gravissimus error tertiae opinionis (quam professus est Abaelardus), scilicet, quod homo de Christo praedicatur accidentaliter, sive, uti ipse dicebat, non *in quid,* sed *in quomodo se habens,* ut cum dicitur: *homo indutus.* Hinc orta est propositio etiam a Petro Lombardo (hic c. 1. 4.) relata, quod Christus non est aliquid, secundum quod homo. Hanc perniciosam propositionem condemnavit Alexander III. (cfr. hic I. fundam.), qui antea fuit celeberrimus magister iuris, vocatus Rolandus Bandinelli, Senensis († 1181), qui etiam quodam modo discipulus fuit Abaelardi. Nuper P. Denifle Ord. Praed. invenit in
+
+<!-- page 157 -->
+
+quodam codice saeculi XII. vel XIII. hucusque incognitum librum Sententiarum magistri « Rodlandi », in quo inter alios errores Abaelardi etiam praedicta propositio refellitur. Gravissimis autem argumentis P. Denifle persuadet, istum Rodlandum non esse alium ab Alexandro III. (cfr. periodicum *Archiv für Litt. u. Kirchengeschichte des Mittelalters* Heft 2. 3. pag. 434–461). — Quomodo sane intelligendum sit, quod humana natura in Christo vergit in accidens, bene explicatur in corp., et cfr. pag. 155, nota 6. Durandus quidem errorem Abaelardi reprobat; nihilominus displicet modus loquendi, quo idem explicat suam propositionem, accidentaliter esse Verbo unitam naturam humanam.
 
 **II.** Alex. Hal., S. p. III. q. 6. m. 3. — Scot., in utroque Scripto q. 3. — S. Thom., hic q. 3. a. 2; S. III. q. 2. a. 6; S. c. Gent. IV. c. 37. 49. — B. Albert., III. Sent. d. 7. a. 6. — Petr. a Tar., hic q. 4. a. 2. — Richard. a Med., hic a. 3. q. 2. — Aegid. R., hic q. 4. a. 3. — Durand., hic q. 4. — Dionys. Carth., hic q. 2. — Biel, hic q. 2.
 

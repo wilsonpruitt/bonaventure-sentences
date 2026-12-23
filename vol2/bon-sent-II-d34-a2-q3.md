@@ -8,9 +8,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum malum sit in bono tanquam aliquis habitus, an sit pura privatio"
 title_en: "Whether evil is in the good as some habit, or whether it is pure privation"
-printed_pages: [814, 815, 816]
-pdf_pages: [836, 837, 838]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 814–816"
+printed_pages: [814, 815, 816, 817]
+pdf_pages: [836, 837, 838, 839]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 814–817"
 line_start: 56683
 line_end: 56895
 has_scholion: true
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 814 -->
 
 ### QUAESTIO III.
@@ -58,9 +59,11 @@ Utrum malum sit in bono tanquam aliquis habitus[^1], an sit pura privatio. Et qu
 
 5. Item, omne ordinatum praesupponit esse; sed malum culpae, secundum quod malum, ordinatur ad malum poenae: si igitur, secundum quod malum, est ordinatum in poena; videtur, quod secundum quod malum, habeat aliquod esse[^11].
 
-6. Item, aut peccatum est *aliquid*, secundum quod peccatum, aut *nihil*. Si *aliquid*, habeo propositum; si *nihil*, et Deus punit hominem pro peccato: ergo Deus punit hominem pro nihilo. Sed qui punit alium pro nihilo iniuste punit: ergo si Deus punit hominem pro culpa, videtur, quod in puniendo iniuste faciat.
+6. Item, aut peccatum est *aliquid*, secundum quod peccatum, aut *nihil*. Si *aliquid*, habeo propositum; si *nihil*, et Deus punit
 
 <!-- page 815 -->
+
+hominem pro peccato: ergo Deus punit hominem pro nihilo. Sed qui punit alium pro nihilo iniuste punit: ergo si Deus punit hominem pro culpa, videtur, quod in puniendo iniuste faciat.
 
 ### Conclusio.
 
@@ -92,7 +95,11 @@ Si vero quaeratur de hac: malitia est, utrum sit concedenda, vel non; dicendum, 
 
 ### Scholion
 
-**I.** Cum distinguatur malum tripliciter, scil. naturale, artificiale et morale, prout est in rebus naturalibus, in artificialibus et in actibus liberis; hic agitur de malo morali sive de malo culpae. Ad quaestionem solvendam necessaria et communis est distinctio hic adhibita inter malum in concreto et malum in abstracto et formaliter accepto. Quod malum in peccatis omissionis formaliter sit privatio, facile intelligitur; sed difficultas est respectu peccatorum commissionis, in quibus non tantum est simplex aversio et privatio debitae rectitudinis in actibus, sed etiam est conversio ad obiectum a rectitudine debita dissonum. Sunt autem aliqui actus ex ipso obiecto et intrinsecus mali, ut odium Dei, quibus nulla inesse videtur aptitudo ad bonum, quae locum dare possit privationi rectitudinis debitae. Hinc orta est intricata controversia inter posteriores theologos de ratione formali et constitutiva peccatorum commissionis. Multi et insignes theologi, duce Caietano (Comment. in S. I. II. q. 71. a. 6, q. 72. a. 1.), putant, istam rationem formalem ponendam esse in conversione, quae concipiatur ut aliquid contrarium rectitudini, non ut pura privatio. Secundum hos igitur tale peccatum non tantum in ratione actus, sed etiam in ratione deformitatis continet aliquam positivam inordinationem et malitiam. — Alia autem sententia hanc positivam malitiam non admittit, sed docet, rationem formalem peccati etiam commissionis in sola consistere privatione debitae iustitiae. Pro qua parte stet S. Thomas, disceptatur inter ipsos eiusdem discipulos. Scotus cum suis, excepto Pontio, omnino sustinet secundam sententiam, quam etiam S. Bonaventura sequitur. Hoc apparet non tantum inde, quia constanter et sine distinctione asserit, formale peccati esse privationem, sed etiam, quia plerisque satis subtilibus difficultatibus, a defensoribus primae sententiae obiectis, iam solvendo praevenit. Praeter hic dicta vide infra d. 37. a. 1. q. 1, praesertim ad 5, d. 41. a. 1. q. 2, ubi bene distinguitur triplex relatio malitiae ad actionem, et in primis d. 42. a. 1. q. 1. et dub. 2. 3; cfr. etiam III. Sent. d. 36. dub.
+**I.** Cum distinguatur malum tripliciter, scil. naturale, artificiale et morale, prout est in rebus naturalibus, in artificialibus et in actibus liberis; hic agitur de malo morali sive de malo culpae. Ad quaestionem solvendam necessaria et communis est distinctio hic adhibita inter malum in concreto et malum in abstracto et formaliter accepto. Quod malum in peccatis omissionis formaliter sit privatio, facile intelligitur; sed difficultas est respectu peccatorum commissionis, in quibus non tantum est simplex aversio et privatio debitae rectitudinis in actibus, sed etiam est conversio ad obiectum a rectitudine debita dissonum. Sunt autem aliqui actus ex ipso obiecto et intrinsecus mali, ut odium Dei, quibus nulla inesse videtur aptitudo ad bonum, quae locum dare possit privationi rectitudinis debitae. Hinc orta est intricata controversia inter posteriores theologos de ratione formali et constitutiva peccatorum commissionis. Multi et insignes theologi, duce Caietano (Comment. in S. I. II. q. 71. a. 6, q. 72. a. 1.), putant, istam rationem formalem ponendam esse in conversione, quae concipiatur ut aliquid contrarium rectitudini, non ut pura privatio. Secundum hos igitur tale peccatum non tantum in ratione actus, sed etiam in ratione
+
+<!-- page 817 -->
+
+deformitatis continet aliquam positivam inordinationem et malitiam. — Alia autem sententia hanc positivam malitiam non admittit, sed docet, rationem formalem peccati etiam commissionis in sola consistere privatione debitae iustitiae. Pro qua parte stet S. Thomas, disceptatur inter ipsos eiusdem discipulos. Scotus cum suis, excepto Pontio, omnino sustinet secundam sententiam, quam etiam S. Bonaventura sequitur. Hoc apparet non tantum inde, quia constanter et sine distinctione asserit, formale peccati esse privationem, sed etiam, quia plerisque satis subtilibus difficultatibus, a defensoribus primae sententiae obiectis, iam solvendo praevenit. Praeter hic dicta vide infra d. 37. a. 1. q. 1, praesertim ad 5, d. 41. a. 1. q. 2, ubi bene distinguitur triplex relatio malitiae ad actionem, et in primis d. 42. a. 1. q. 1. et dub. 2. 3; cfr. etiam III. Sent. d. 36. dub.
 
 **2.** Quo sensu peccatum dicatur vel res vel nihil, vide etiam infra d. 37. dub. 1. et 3. — Etiam alii antiqui Scholastici, saltem si verba attendas, sententiam secundam profitentur. — De verbo S. Augustini (solut. ad 2.), quod hic fallit regula dialecticorum, vide Magistrum, hic c. 5, et S. Thom., de Malo, q. 2. a. 11. ad 10.
 
@@ -133,9 +140,11 @@ Whether evil is in the good as some habit[^1], or whether it is pure privation. 
 
 5. Likewise, everything ordained presupposes being; but the evil of fault, insofar as it is evil, is ordained to the evil of punishment: if therefore, insofar as it is evil, it is ordained in punishment; it seems that, insofar as it is evil, it has some being[^11].
 
-6. Likewise, either sin is *something*, insofar as it is sin, or *nothing*. If *something*, I have my thesis; if *nothing*, and yet God punishes the human for sin: therefore God punishes the human for nothing. But he who punishes another for nothing punishes unjustly: therefore if God punishes the human for fault, it seems that in punishing he acts unjustly.
+6. Likewise, either sin is *something*, insofar as it is sin, or *nothing*. If *something*, I have my thesis; if *nothing*, and yet God punishes the human for sin:
 
 <!-- page 815 -->
+
+therefore God punishes the human for nothing. But he who punishes another for nothing punishes unjustly: therefore if God punishes the human for fault, it seems that in punishing he acts unjustly.
 
 ### Conclusion.
 
@@ -167,7 +176,11 @@ But if it be asked about this [proposition]: malice is — whether it is to be g
 
 ### Scholion
 
-**I.** Since evil is distinguished in three ways, namely natural, artificial, and moral, insofar as it is in natural things, in artificial things, and in free acts; here the discussion is of moral evil or the evil of fault. For solving the question, the distinction here employed is necessary and common: between evil in the concrete and evil in the abstract and formally taken. That evil in sins of omission is formally a privation is easily understood; but the difficulty is with respect to sins of commission, in which there is not only a simple turning-away and privation of the due rectitude in the acts, but there is also a turning-toward an object dissonant from the due rectitude. But there are certain acts evil from the object itself and intrinsically, such as the hatred of God, in which no aptitude toward the good seems to be present, which could give place to a privation of the due rectitude. Hence has arisen an intricate controversy among the later theologians concerning the formal and constitutive character of sins of commission. Many and distinguished theologians, with Cajetan as their leader (Commentary on the *Summa* I. II. q. 71. a. 6, q. 72. a. 1.), think that this formal character is to be placed in the conversion, which is conceived as something contrary to rectitude, not as a pure privation. According to these, therefore, such a sin contains, not only in the character of act, but also in the character of deformity, some positive disorder and malice. — But another opinion does not admit this positive malice, but teaches that the formal character of sin, even of commission, consists in the privation alone of the due justice. On which side St. Thomas stands is disputed among his own disciples. Scotus with his followers, with the exception of Pontius, wholly maintains the second opinion, which S. Bonaventure also follows. This appears not only from the fact that he constantly and without distinction asserts the formal [element] of sin to be a privation, but also because he anticipates by his solution most of the rather subtle difficulties objected by the defenders of the first opinion. Besides the things said here, see below d. 37. a. 1. q. 1, especially ad 5, d. 41. a. 1. q. 2, where the threefold relation of malice to action is well distinguished, and especially d. 42. a. 1. q. 1. and dub. 2. 3; cfr. also III. Sent. d. 36. dub.
+**I.** Since evil is distinguished in three ways, namely natural, artificial, and moral, insofar as it is in natural things, in artificial things, and in free acts; here the discussion is of moral evil or the evil of fault. For solving the question, the distinction here employed is necessary and common: between evil in the concrete and evil in the abstract and formally taken. That evil in sins of omission is formally a privation is easily understood; but the difficulty is with respect to sins of commission, in which there is not only a simple turning-away and privation of the due rectitude in the acts, but there is also a turning-toward an object dissonant from the due rectitude. But there are certain acts evil from the object itself and intrinsically, such as the hatred of God, in which no aptitude toward the good seems to be present, which could give place to a privation of the due rectitude. Hence has arisen an intricate controversy among the later theologians concerning the formal and constitutive character of sins of commission. Many and distinguished theologians, with Cajetan as their leader (Commentary on the *Summa* I. II. q. 71. a. 6, q. 72. a. 1.), think that this formal character is to be placed in the conversion, which is conceived as something contrary to rectitude, not as a pure privation. According to these, therefore, such a sin contains, not only in the character of act,
+
+<!-- page 817 -->
+
+but also in the character of deformity, some positive disorder and malice. — But another opinion does not admit this positive malice, but teaches that the formal character of sin, even of commission, consists in the privation alone of the due justice. On which side St. Thomas stands is disputed among his own disciples. Scotus with his followers, with the exception of Pontius, wholly maintains the second opinion, which S. Bonaventure also follows. This appears not only from the fact that he constantly and without distinction asserts the formal [element] of sin to be a privation, but also because he anticipates by his solution most of the rather subtle difficulties objected by the defenders of the first opinion. Besides the things said here, see below d. 37. a. 1. q. 1, especially ad 5, d. 41. a. 1. q. 2, where the threefold relation of malice to action is well distinguished, and especially d. 42. a. 1. q. 1. and dub. 2. 3; cfr. also III. Sent. d. 36. dub.
 
 **2.** In what sense sin is called either a thing or nothing, see also below d. 37. dub. 1. and 3. — Other ancient Scholastics also, at least if you attend to the words, profess the second opinion. — On the word of St. Augustine (in the solution to 2.), that here the rule of the dialecticians fails, see the Master, here c. 5, and St. Thomas, *On Evil*, q. 2. a. 11. ad 10.
 

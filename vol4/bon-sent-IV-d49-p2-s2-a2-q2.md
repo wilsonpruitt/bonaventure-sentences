@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1026 -->
 
 ### Quaestio II. *Utrum corpora gloriosa possint claritatem suam secundum imperium animae oculis nostris occultare.*
@@ -51,9 +52,11 @@ Secundo quaeritur de claritate in comparatione; et quaeritur, utrum corpora glor
 
 **Respondeo:** Ad hoc dicunt aliqui, quod claritas corporis gloriosi *visui glorioso* est manifesta et ei occultari non potest, *oculo non glorificato* est occulta et ei non potest manifestari, quia est ei improportionalis; unde quia *occultare* est de manifesto occultum facere: ideo dicunt simpliciter, quod non potest. Nec est trahendum ad consequentiam de Christo, quia Deus erat[^p1026-7]. — Sed istud est mirum dicere, quod claritas corporalis omnino sit improportionalis et occulta; et quia, si non in se, saltem posset videri in irradiatione. Et *praeterea* videtur Christus non mirabilia fecisse, sed argumenta resurrectionis ostendisse[^p1026-8].
 
-Et ideo aliter dicendum, quod corporis qualitas secundum exigentiam eius, in quo est, agit. Corpus autem gloriosum est subtile et per subtilitatem suam potest omne non gloriosum *penetrare*, ut infra[^p1026-9] patebit; potest etiam *resistere*. Et ideo dico, quod quia corpus gloriosum per effectum spiritualis potentiae potest omne corpus *penetrare*, potest et penetrare oculum; et tunc non erit obiectum eius et ideo potest *latere*. — *Rursus*, quia potest corpori se *obiicere*, potest et claritatem suam omnino ostendere, licet oculus obtundatur et non comprehendat. Et quia potest *omnino latere* penetrando subtiliter, et *omnino patere* se obiiciendo visibiliter; potest et *medio modo* plus et minus se ostendere. Unde si hic esset anima gloriosa cum corpore glorificato, plus et minus posset de sui corporis claritate oculis nostris claudere[^p1027-1], et hoc per naturam illam, qua non tantum *clarum* est, sed *penetrativum* et *spirituale*. — Et concedendae sunt rationes ad hanc partem.
+Et ideo aliter dicendum, quod corporis qualitas secundum exigentiam eius, in quo est, agit. Corpus autem gloriosum est subtile et per subtilitatem suam potest omne non gloriosum *penetrare*, ut infra[^p1026-9] patebit; potest etiam *resistere*. Et ideo dico, quod quia corpus gloriosum per effectum spiritualis potentiae potest omne corpus *penetrare*, potest et penetrare oculum; et tunc non erit obiectum eius et ideo potest *latere*. — *Rursus*, quia potest corpori se *obiicere*, potest et claritatem suam omnino ostendere, licet oculus obtundatur et non comprehendat. Et quia potest *omnino latere* penetrando subtiliter, et *omnino patere*
 
 <!-- page 1027 -->
+
+se obiiciendo visibiliter; potest et *medio modo* plus et minus se ostendere. Unde si hic esset anima gloriosa cum corpore glorificato, plus et minus posset de sui corporis claritate oculis nostris claudere[^p1027-1], et hoc per naturam illam, qua non tantum *clarum* est, sed *penetrativum* et *spirituale*. — Et concedendae sunt rationes ad hanc partem.
 
 1. Ad illud quod obiicitur, quod quanto luminosius, tanto minus potest visum[^p1027-2] latere; dicendum, quod verum est per naturam *luminis*; potest tamen per naturam *spiritualitatis* et *subtilitatis*.
 

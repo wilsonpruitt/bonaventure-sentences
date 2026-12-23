@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum Filius et Spiritus sanctus mittantur, quando dona gratiae augmentantur"
 title_en: "Whether the Son and the Holy Spirit are sent when the gifts of grace are augmented"
-printed_pages: [272, 273]
-pdf_pages: [374, 375]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 272–273"
+printed_pages: [273, 274]
+pdf_pages: [375, 376]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 273–274"
 has_scholion: true
 has_apparatus: true
 line_start: 49949
@@ -29,7 +29,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 272 -->
+<!-- page 273 -->
 
 ### QUAESTIO III.
 
@@ -67,7 +67,7 @@ Sed aliter potest dici, quod augmentum gratiae est dupliciter: aut secundum *pro
 
 **2.** Ad illud quod obiicitur[^10], si abundantius mittitur, abundantius procedit; dicendum, quod *mitti abundantius* vel *procedere* est dupliciter: vel *ab hoc*, vel *in hoc*; primo modo uniformiter est mitti, secundo modo non.
 
-<!-- page 273 -->
+<!-- page 274 -->
 
 **3.** Ad illud quod obiicitur, quod quotidie augetur; dicendum, quod quotidie augetur quantum ad fervorem, sed non quantum ad novorum donorum vel usuum collationem.
 
@@ -83,7 +83,7 @@ Sed aliter potest dici, quod augmentum gratiae est dupliciter: aut secundum *pro
 
 ## English
 
-<!-- page 272 -->
+<!-- page 273 -->
 
 ### QUESTION III.
 
@@ -121,7 +121,7 @@ But it can be said otherwise, that the augmentation of grace is twofold: either 
 
 **2.** To what is objected[^10] — if he is sent more abundantly, he proceeds more abundantly — it must be said that *to be sent* or *to proceed more abundantly* is twofold: either *from this* [side], or *into this* [side]; in the first mode it is uniformly to be sent, in the second mode it is not.
 
-<!-- page 273 -->
+<!-- page 274 -->
 
 **3.** To what is objected — that [grace] is augmented daily — it must be said that it is augmented daily as to *fervor*, but not as to the bestowal of new gifts or new uses.
 

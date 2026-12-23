@@ -51,9 +51,11 @@ Iuxta hoc quaeritur, cum Filius dicatur verbum et sapientia, propter quid sapien
 
 > **CONCLUSIO.** *Secundum rationem intelligendi intellectus sapientiae et notitiae est prior intellectu verbi.*
 
-**Respondeo:** Dicendum, quod in intellectu verbi importantur istae conditiones, scilicet intelligentis cognitio, similitudinis conceptio et alicuius expressio. Et hoc patet, si consideremus generationem verbi secundum Anselmum in suo *Monologio*[^7], qui dicit sic: «Cum cogito notum hominem absentem, formatur acies cogitationis meae in talem imaginem eius, qualem illam per visum oculorum in memoriam attraxi; quae imago in cogitatione verbum est eiusdem hominis, quem cogitando dico.
+**Respondeo:** Dicendum, quod in intellectu verbi importantur istae conditiones, scilicet intelligentis cognitio, similitudinis conceptio et alicuius expressio. Et hoc patet, si consideremus generationem verbi secundum Anselmum in suo *Monologio*[^7], qui dicit sic: «Cum cogito notum hominem absentem, formatur acies cogitationis meae in
 
 <!-- page 488 -->
+
+talem imaginem eius, qualem illam per visum oculorum in memoriam attraxi; quae imago in cogitatione verbum est eiusdem hominis, quem cogitando dico.
 
 Habet igitur mens rationalis, cum cogitando se intelligit, secum imaginem suam ex se natam, id est cogitationem sui, ad sui similitudinem quasi sua impressione formatam; quae imago eius verbum est. Hoc itaque modo quis neget summam sapientiam, cum se dicendo intelligit, gignere consubstantialem sibi similitudinem, id est Verbum suum?» Verbum autem non est aliud quam similitudo expressa et expressiva, concepta vi spiritus intelligentis, secundum quod se vel aliud intuetur.
 

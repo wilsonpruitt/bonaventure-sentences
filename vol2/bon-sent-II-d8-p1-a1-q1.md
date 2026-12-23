@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 210 -->
 
 ### ARTICULUS I.
@@ -55,7 +56,9 @@ Circa primum sic proceditur et ostenditur, quod Angeli habeant corpora sibi natu
 
 3. Item, hoc ipsum ostenditur *rationibus* sic. Tanto substantia nobilior[^8], quanto Deo est similior; sed Deus omnino caret corpore: ergo substantia spiritualis omnino carens corpore est nobilior inter substantias creatas: ergo vel est eam ponere in universo, vel in universo deficiet nobilissima creatura; et tunc universum esset *acephalum*[^9], quod est inconveniens.
 
-4. Item, si aliquid componitur ex diversis naturis, et alteram illarum est reperire *per se*, contingit similiter *per se* reperire et reliquam[^10]; sed homo componitur ex substantia spirituali et corporali: cum ergo sit reperire substantiam pure cor<!-- page 211 -->poralem, *per se* est reperire substantiam pure spiritualem; hanc autem dicimus Angelum: ergo Angelus non habet corpus.
+4. Item, si aliquid componitur ex diversis naturis, et alteram illarum est reperire *per se*, contingit similiter *per se* reperire et reliquam[^10]; sed homo componitur ex substantia spirituali et corporali: cum ergo sit reperire substantiam pure corporalem, *per se* est reperire substantiam pure spiritualem; hanc autem dicimus Angelum: ergo Angelus non habet corpus.
+
+<!-- page 211 -->
 
 5. Item, quia homo componitur ex corpore et anima, cum peccavit, effectus est passibilis et mortalis: ergo si Angelus haberet corpus sibi unitum, sicut et homo, videtur saltem, quod Angeli, qui peccaverunt, sint mortales; quod si plane falsum est, manifestum est etc.
 
@@ -88,6 +91,7 @@ Propter quod satis probabiliter dici potest, quod non solum non habent corpora s
 ---
 
 ## English
+
 <!-- page 210 -->
 
 ### ARTICLE I.
@@ -116,7 +120,9 @@ Concerning the first, one proceeds thus, and it is shown that the Angels have bo
 
 3. Likewise, this same thing is shown by *reasonings* thus. A substance is so much the nobler[^8], by how much the more it is like to God; but God altogether lacks a body: therefore a spiritual substance altogether lacking a body is the noblest among created substances: therefore either it must be posited in the universe, or in the universe the noblest creature will be wanting; and then the universe would be *headless* [acephalum][^9], which is unfitting.
 
-4. Likewise, if anything is composed out of diverse natures, and one of them is to be found *per se*, it likewise befalls [one] to find *per se* the other[^10]; but man is composed out of a spiritual and a corporeal substance: since therefore there is to be found a purely cor<!-- page 211 -->poreal substance, *per se* there is to be found a purely spiritual substance; and this we call an Angel: therefore the Angel does not have a body.
+4. Likewise, if anything is composed out of diverse natures, and one of them is to be found *per se*, it likewise befalls [one] to find *per se* the other[^10]; but man is composed out of a spiritual and a corporeal substance: since therefore there is to be found a purely corporeal substance, *per se* there is to be found a purely spiritual substance; and this we call an Angel: therefore the Angel does not have a body.
+
+<!-- page 211 -->
 
 5. Likewise, since man is composed of body and soul, when he sinned he became passible and mortal: therefore if an Angel had a body united to himself, like a man, it would seem at least that the Angels who sinned are mortal; and since this is plainly false, it is manifest etc.
 

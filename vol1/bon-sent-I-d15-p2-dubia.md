@@ -7,9 +7,9 @@ pars: 2
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts on the Letter of the Master"
-printed_pages: [273, 274, 275]
-pdf_pages: [375, 376, 377]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 273–275"
+printed_pages: [274, 275, 276]
+pdf_pages: [376, 377, 378]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 274–276"
 has_scholion: false
 has_apparatus: true
 line_start: 50140
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 273 -->
+<!-- page 274 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -53,7 +53,7 @@ Item, maior cognitio et dilectio est tempore Legis gratiae, quam tempore Legis s
 
 **Respondeo:** Dicendum, quod *plenius dari* potest dupliciter intelligi: aut *intensive*, aut *extensive*. Si extensive, sic pluribus datus est Spiritus sanctus tempore Legis gratiae, quia *in omnem terram exivit sonus eorum*[^9] etc., non tantum ad unam gentem. Si intensive, hoc est quantum ad *generalem statum*, aut quantum ad *speciales personas*; quantum ad generalem statum in novo Testamento,
 
-<!-- page 274 -->
+<!-- page 275 -->
 
 quantum ad speciales personas in veteri Testamento; et sic se habent ut excedentia et excessa, quia in veteri Testamento fuerunt aliqui viri Evangelici; et sic procedunt rationes ad utramque partem. In veteri enim[^10] Testamento fuerunt aliqui abundantes in sapientia, ut Salomon, aliqui in patientia, ut Iob, aliqui in mansuetudine, ut Moyses, aliqui in fide, ut Abraham, aliqui in devotione, ut David, aliqui in miraculorum operatione[^11], ut Elias.
 
@@ -75,7 +75,7 @@ Item quaeritur de hoc quod dicit Augustinus: *Pater est principium totius Divini
 
 **Respondeo:** Dicendum, quod Augustinus non
 
-<!-- page 275 -->
+<!-- page 276 -->
 
 simpliciter dicit, quod sit *principium Divinitatis*, sed cum hac determinatione, *totius*. Et quoniam in simplicissimo non cadit aliqua totalitas, nisi extenso nomine totalitatis ad personarum pluralitatem, ideo *Deitas* sive *Divinitas* stat ut in personis; tamen quia non potest trahi ad personas, cum sit nomen abstractum, praedictus sermo exponendus est, sicut supra exponit Magister locutiones consimiles.
 
@@ -85,7 +85,7 @@ Quod quaeritur: quare dicitur *Deitatis* melius? dicendum, quod *divinum* potest
 
 ## English
 
-<!-- page 273 -->
+<!-- page 274 -->
 
 ### DOUBTS ON THE LETTER OF THE MASTER.
 
@@ -111,7 +111,7 @@ Likewise, the cognition and love [of God] is greater in the time of the Law of g
 
 **I respond:** It must be said that *to be more fully given* can be understood in two ways: either *intensively* or *extensively*. If extensively, then the Holy Spirit was given to more in the time of the Law of grace, since *into all the earth their sound went out*[^9], etc., not only to one nation. If intensively, this is either as to the *general state*, or as to *special persons*; as to the general state, in the New Testament,
 
-<!-- page 274 -->
+<!-- page 275 -->
 
 [but] as to special persons, in the Old Testament; and so they stand related as exceeding and exceeded — for in the Old Testament there were certain Evangelical men; and so the arguments proceed to either side. For in the Old Testament[^10] there were some abounding in *wisdom*, like Solomon; some in *patience*, like Job; some in *meekness*, like Moses; some in *faith*, like Abraham; some in *devotion*, like David; some in the *working of miracles*[^11], like Elijah.
 
@@ -133,7 +133,7 @@ Likewise it is asked concerning what Augustine says: *The Father is the principl
 
 **I respond:** It must be said that Augustine does not
 
-<!-- page 275 -->
+<!-- page 276 -->
 
 simply say that [the Father] is *the principle of the Divinity*, but with this qualification: *of the whole*. And since in what is most simple there does not fall any *totality* — except by extending the name of totality to the plurality of persons — therefore *Deity* or *Divinity* stands as in the persons; yet because it cannot be drawn over to the persons (since it is an abstract name), the foregoing speech must be expounded just as the Master above expounds similar locutions.
 

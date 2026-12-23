@@ -7,9 +7,9 @@ pars: 1
 type: divisio
 title_la: "Divisio textus"
 title_en: "Division of the text"
-printed_pages: [288, 289]
-pdf_pages: [390, 391]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 288–289"
+printed_pages: [258, 259]
+pdf_pages: [360, 361]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 258–259"
 has_scholion: false
 has_apparatus: true
 line_start: 47798
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 288 -->
+<!-- page 258 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XV.
 
@@ -43,9 +43,11 @@ format_version: 1
 
 Supra egit Magister de processione temporali ipsius Spiritus sancti, secundum quod est a Patre et Filio; hic secundo ostendit, quod temporaliter procedit a se ipso; et hoc intendit in tota ista parte usque ibi: *Hic quaeritur, utrum semel tantum sit missus Filius*, ubi incipit agere quantum ad modum[^1].
 
-<!-- page 289 -->
+Habet autem haec pars quatuor partes. In prima ostendit, quod Spiritus sanctus temporaliter a se mittitur, datur et procedit, et hoc deducendo ad impossibile, quia aliter non essent indivisa opera Trinitatis. In secunda ostendit a minori per auctoritatem, quod Pater misit Filium una cum Spiritu sancto, ita quod Spiritus sanctus misit Filium, in quem nullo modo habet
 
-Habet autem haec pars quatuor partes. In prima ostendit, quod Spiritus sanctus temporaliter a se mittitur, datur et procedit, et hoc deducendo ad impossibile, quia aliter non essent indivisa opera Trinitatis. In secunda ostendit a minori per auctoritatem, quod Pater misit Filium una cum Spiritu sancto, ita quod Spiritus sanctus misit Filium, in quem nullo modo habet auctoritatem, ergo multo fortius mittit se; et hoc facit ibi: *Ne autem mireris, quod Spiritus sanctus dicitur mitti vel procedere a se*. In tertia vero parte ostendit hoc a simili: si enim Filius misit se, pari ratione et Spiritus sanctus se; et hoc facit ibi: *Deinde ostendit datum esse etiam a se ipso*. In quarta vero et ultima opponit contra praedicta, et hoc ibi: *Sed ad hoc opponitur: Si Filius a se ipso etc.*, ubi etiam solvit et breviter epilogat praedeterminata.
+<!-- page 259 -->
+
+auctoritatem, ergo multo fortius mittit se; et hoc facit ibi: *Ne autem mireris, quod Spiritus sanctus dicitur mitti vel procedere a se*. In tertia vero parte ostendit hoc a simili: si enim Filius misit se, pari ratione et Spiritus sanctus se; et hoc facit ibi: *Deinde ostendit datum esse etiam a se ipso*. In quarta vero et ultima opponit contra praedicta, et hoc ibi: *Sed ad hoc opponitur: Si Filius a se ipso etc.*, ubi etiam solvit et breviter epilogat praedeterminata.
 
 ### TRACTATIO QUAESTIONUM.
 
@@ -63,7 +65,7 @@ Quarto, cuius sit missio ut mittentis.
 
 ## English
 
-<!-- page 288 -->
+<!-- page 258 -->
 
 ### COMMENTARY ON DISTINCTION XV.
 
@@ -79,9 +81,11 @@ Quarto, cuius sit missio ut mittentis.
 
 Above the Master treated of the temporal procession of the Holy Spirit himself, insofar as it is from the Father and the Son; here he secondly shows that he proceeds temporally from himself as well; and he carries this out through the whole of this part down to: *Here it is asked, whether the Son was sent only once*, where he begins to treat of the mode [of procession][^1].
 
-<!-- page 289 -->
+This part has four sub-parts. In the first he shows that the Holy Spirit is temporally sent, given, and proceeds from himself, and this by reducing to the impossible, since otherwise the works of the Trinity would not be undivided. In the second he shows by argument from the lesser, on authority, that the Father sent the Son together with the Holy Spirit — so that the Holy Spirit also sent the Son, over whom in no way does he have authority;
 
-This part has four sub-parts. In the first he shows that the Holy Spirit is temporally sent, given, and proceeds from himself, and this by reducing to the impossible, since otherwise the works of the Trinity would not be undivided. In the second he shows by argument from the lesser, on authority, that the Father sent the Son together with the Holy Spirit — so that the Holy Spirit also sent the Son, over whom in no way does he have authority; therefore much more strongly does he send himself; and he does this at: *But do not be amazed that the Holy Spirit is said to be sent or to proceed from himself*. In the third part he shows this by a parallel: for if the Son sent himself, by like reasoning the Holy Spirit also sends himself; and he does this at: *Next he shows that the Son too has been given by himself*. In the fourth and last he raises an objection against the foregoing, namely at: *But against this it is objected: If the Son from himself etc.*, where he also solves it and briefly recapitulates what has been determined.
+<!-- page 259 -->
+
+therefore much more strongly does he send himself; and he does this at: *But do not be amazed that the Holy Spirit is said to be sent or to proceed from himself*. In the third part he shows this by a parallel: for if the Son sent himself, by like reasoning the Holy Spirit also sends himself; and he does this at: *Next he shows that the Son too has been given by himself*. In the fourth and last he raises an objection against the foregoing, namely at: *But against this it is objected: If the Son from himself etc.*, where he also solves it and briefly recapitulates what has been determined.
 
 ### THE TREATMENT OF QUESTIONS.
 

@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 818 -->
 
 ### DISTINCTIO XXXV.
@@ -36,9 +37,11 @@ Post haec videndum est, quid sit peccatum. — Peccatum est, ut ait Augustinus[^
 
 #### *De peccato.*
 
-Quocirca, diversitatis huius verborum occasione de peccato plurimi diversa senserunt. — Alii enim dixerunt, voluntatem malam tantum esse peccatum et non actus exteriores; alii, voluntatem et actus; alii neutrum, dicentes, omnes actus esse bonos et a Deo et ex Deo auctore esse, malum autem nihil esse, ut ait Augustinus super Ioannem[^4]: « Omnia per ipsum facta sunt, et sine ipso factum est nihil, id est peccatum, quod nihil est; et nihil fiunt homines, cum peccant ». Supra etiam dixit Augustinus, quod malum est privatio boni vel corruptio boni; quod etiam in libro Octoginta trium Quaestionum[^5] ait: « Summum malum nullum modum habet, caret enim omni bono; at modus aliquid boni est: non igitur est, quia nulla specie continetur, totumque hoc nomen mali de speciei privatione repertum est ». Idem in Dogmatibus ecclesiasticis[^6] dicitur: « Malum vel malitiam non esse a Deo creatam, sed a diabolo inventam, qui et ipse bonus creatus est ». Idem etiam in libro contra Manichaeos, quid sit *peccare*, ostendit dicens: « Peccare quid aliud est, nisi in veritatis praeceptis vel in ipsa veritate errare? Quod si non voluntate faciunt peccatores, iniuste iudicantur ». Quid igitur in hac tanta varietate tenendum, quidve dicendum?
+Quocirca, diversitatis huius verborum occasione de peccato plurimi diversa senserunt. — Alii enim dixerunt, voluntatem malam tantum esse peccatum et non actus exteriores; alii, voluntatem et actus; alii neutrum, dicentes, omnes actus esse bonos et a Deo et ex Deo auctore esse, malum autem nihil esse, ut ait Augustinus super Ioannem[^4]: « Omnia per ipsum facta sunt, et sine ipso factum est nihil, id est peccatum, quod nihil est; et nihil fiunt homines, cum peccant ». Supra etiam dixit Augustinus, quod malum est privatio boni vel corruptio boni; quod etiam in libro Octoginta trium Quaestionum[^5] ait: « Summum malum nullum modum habet, caret enim omni bono; at modus aliquid
 
 <!-- page 819 -->
+
+boni est: non igitur est, quia nulla specie continetur, totumque hoc nomen mali de speciei privatione repertum est ». Idem in Dogmatibus ecclesiasticis[^6] dicitur: « Malum vel malitiam non esse a Deo creatam, sed a diabolo inventam, qui et ipse bonus creatus est ». Idem etiam in libro contra Manichaeos, quid sit *peccare*, ostendit dicens: « Peccare quid aliud est, nisi in veritatis praeceptis vel in ipsa veritate errare? Quod si non voluntate faciunt peccatores, iniuste iudicantur ». Quid igitur in hac tanta varietate tenendum, quidve dicendum?
 
 Sane dici potest et libere tradi debet, peccatum esse actum malum interiorem et exteriorem, scilicet malam cogitationem, locutionem et operationem; praecipue tamen in voluntate consistit peccatum, ex qua tanquam ex *arbore mala* procedunt opera mala tanquam *fructus mali*[^7].
 

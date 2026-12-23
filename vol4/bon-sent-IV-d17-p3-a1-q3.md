@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 455 -->
 
 ### Quaestio III. *Utrum proprio sacerdoti debeat quis confiteri in publico, vel in occulto.*
@@ -69,11 +70,13 @@ Et ideo dicendum est, quod non tenetur quis confiteri nisi unico et proprio sace
 
 1. Ad illud ergo quod obiicitur de Augustino, dicendum, quod loquitur de occultatione respectu iudicii sacerdotalis, quibus Dominus commisit auctoritatem et officium iudicandi inter lepram et non lepram. Et si tu obiicias de Iob, dicendum, quod illa translatio non est recta, sed alia, quam habemus. Tamen si velimus illam sustinere, dicendum, quod intelligitur de generali confessione, qua omnes confitentur se peccatores.
 
-<!-- page 457 -->
-
 2. Ad illud quod obiicitur de Magdalena, dicendum, quod illud fuit perfectionis et supererogationis; unde non omnibus competit. Vel dicendum, quod ipsa non fuit confessa peccata sua coram omnibus, quae fecerat occulte; sed quia signa lasciviae non occulte portavit, sed in publico; ideo etiam signa poenitentiae in publico manifestavit; et hoc est dignum et laudabile et imitandum; nec tamen dico, quod homo ad hoc teneatur nisi de bono et aequo.
 
-3. Ad illud quod obiicitur de Bernardo, dicendum, quod facienda est vis in hoc quod Bernardus dicit: « Quod in te est »; et ipsemet facit ibi vim: « Sane, quod in te est, dixerim, quia plerumque non expedit innotescere omnia quae nos scimus de nobis; atque ipsa veritatis caritate vetamur palam fieri velle quod noceat agnoscenti ». Et sic patet, quod quamvis homo, quantum est de se, debeat esse promptus, non tamen debet palam peccata dicere, ne alii inde damnificentur.
+3. Ad illud quod obiicitur de Bernardo, dicendum, quod facienda
+
+<!-- page 457 -->
+
+est vis in hoc quod Bernardus dicit: « Quod in te est »; et ipsemet facit ibi vim: « Sane, quod in te est, dixerim, quia plerumque non expedit innotescere omnia quae nos scimus de nobis; atque ipsa veritatis caritate vetamur palam fieri velle quod noceat agnoscenti ». Et sic patet, quod quamvis homo, quantum est de se, debeat esse promptus, non tamen debet palam peccata dicere, ne alii inde damnificentur.
 
 4. Ad illud quod obiicitur de divino iudicio, quod omnibus propalabitur; dicendum, quod secus est: quia illud erit iudicium severitatis, hoc autem est misericordiae et benignitatis. Praeterea, nulli nocebit illa manifestatio, sed in hoc Dei iustitia clarior apparebit; nunc autem nulli prodesset et multis obesset.
 

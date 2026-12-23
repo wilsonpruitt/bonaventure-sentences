@@ -6,11 +6,11 @@ distinctio: 37
 type: divisio
 title_la: "Divisio textus et tractatio quaestionum"
 title_en: "Division of the text and treatment of the questions"
-printed_pages: [801, 802]
-pdf_pages: [821, 822]
+printed_pages: [801]
+pdf_pages: [821]
 line_start: 85832
 line_end: 85888
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 801–802"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 801"
 has_scholion: false
 has_apparatus: false
 transcription_status: "Phase C Tier 2 complete — Latin re-set from vol4 PDF bands (raw L85832–85888), literal English, full apparatus (0 entries) (2026-07-12)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 801 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XXXVII.
@@ -49,8 +50,6 @@ Secundo de uxoricidio.
 
 Circa primum quaeruntur tria. Primum est, utrum ordines minores impediant matrimonium. Secundo, utrum ordines sacri. Tertio quaeritur quantum ad ecclesiasticum statutum, per quod sacri ordines impediant matrimonium.
 
-<!-- page 802 -->
-
 ### ARTICULUS I.
 
 #### *De impedimento ordinis.*
@@ -58,6 +57,7 @@ Circa primum quaeruntur tria. Primum est, utrum ordines minores impediant matrim
 ---
 
 ## English
+
 <!-- page 801 -->
 
 ### COMMENTARY ON DISTINCTION XXXVII.
@@ -83,8 +83,6 @@ First it is asked concerning the impediment of order.
 Second, concerning wife-murder (*uxoricidium*).
 
 Concerning the first, three [things] are asked. The first is, whether minor orders impede matrimony. Second, whether sacred orders [do]. Third it is asked, as regards the ecclesiastical statute, through which sacred orders impede matrimony.
-
-<!-- page 802 -->
 
 ### ARTICLE I.
 

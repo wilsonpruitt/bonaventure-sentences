@@ -55,11 +55,13 @@ Si autem quaeratur, utrum iurare sit malum; dicimus, aliquando malum esse, aliqu
 
 Quaeritur etiam, utrum liceat iurare per creaturam. Quod non videtur, cum in Lege[^6] scriptum sit: Reddes autem Domino iuramenta tua; et Christus in Evangelio praecipiat, non iurare omnino, nec per caelum nec per terram nec per Ierosolymam nec per caput tuum. « Iudaeis quasi parvulis concessum fuit iurare per Creatorem, et praeceptum, ut, si iurare contingeret, non nisi per Creatorem iurarent, non per creaturam; quia iurantes per Angelos et elementa creaturas venerabantur honore; et melius erat hoc exhiberi Deo quam creaturis ». Infirmis ergo illud prohibuit, sanctis vero, qui in creaturis Creatorem venerabantur tantum, non prohibuit. Unde Ioseph[^7] per salutem Pharaonis iuravit, « Dei iudicium in eo veneratus, quo positus erat in infimis ». Christus vero ita per creaturas iurare prohibuit, ne vel aliquid divinum in eis crederetur, pro quo reverentia eis deberetur; vel ne per eas iurantes falsum homines se iuramento non teneri putarent.
 
-<!-- page 859 -->
-
 ### Cap. VI. *Quae iuratio sit gravior, an quae fit per Deum, an quae fit per creaturas, vel per Evangelium.*
 
-Si autem quaeritur, quis magis teneatur, an qui per Deum, an qui per Evangelium, vel per creaturas iurat; dicimus: qui per Deum, quia per eum haec sancta facta sunt. Unde Chrysostomus[^8]: « Si qua causa fuerit, modicum videtur facere qui iurat per Deum; qui vero per Evangelium, maius aliquid fecisse videtur. Quibus dicendum est: Stulti, Scripturae propter Deum factae sunt, non Deus propter Scripturas »; ita et creaturae factae sunt propter Deum.
+Si autem quaeritur, quis magis teneatur, an qui per Deum, an qui per Evangelium, vel per creaturas iurat; dicimus: qui per Deum, quia per eum haec sancta facta sunt. Unde Chrysostomus[^8]: « Si qua causa fuerit, modicum videtur facere qui iurat per Deum;
+
+<!-- page 859 -->
+
+qui vero per Evangelium, maius aliquid fecisse videtur. Quibus dicendum est: Stulti, Scripturae propter Deum factae sunt, non Deus propter Scripturas »; ita et creaturae factae sunt propter Deum.
 
 ### Cap. VII. *Quid est dicere: per Deum.*
 

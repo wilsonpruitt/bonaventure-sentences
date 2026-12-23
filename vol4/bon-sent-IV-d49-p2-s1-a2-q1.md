@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1015 -->
 
 ### Articulus II. *De dotium distinctione.*
@@ -61,9 +62,11 @@ Quantum ergo ad primum proceditur sic. Dotes corporis consueverunt quatuor assig
 
 **Respondeo:** Dicendum, quod numerus istarum dotium sive qualitatum perficientium corpus accipitur ex Sapientiae tertio[^p1015-7]: *Fulgebunt iusti et tanquam scintillae in arundineto discurrent:* in *fulgore* claritas; in *iustitia* impassibilitas, quia *iustitia est perpetua et immortalis;* in *scintillae* nomine subtilitas; in *discursu* agilitas.
 
-Ratio autem istius numeri accipitur multipliciter a diversis. — Et primo modo secundum causam *finalem* hoc modo. Dicunt enim, quod corpus[^p1015-8] resurgit, disponitur et dotatur propter gloriam animae, quae consistit in perfecta *cognitione* cognitivae et *unione* affectivae. Ad *cognitionem* autem duo requiruntur, scilicet spiritualitas et luminositas, quia cognoscens debet esse spirituale et debet habere lumen; et ideo propter cognitionem animae est in corpore *subtilitas* et *claritas.* — *Unio* autem amoris est liberalis et fortis: *Fortis enim est ut mors dilectio*[^p1016-1]. Propter libertatem debet esse corpus *agile*, propter fortitudinem et indissolubilitatem debet corpus esse *impassibile.* Et sic patet, quod quatuor sunt dotes.
+Ratio autem istius numeri accipitur multipliciter a diversis. — Et primo modo secundum causam *finalem* hoc modo. Dicunt enim, quod corpus[^p1015-8] resurgit, disponitur et dotatur propter gloriam animae, quae consistit in perfecta *cognitione* cognitivae et *unione* affectivae. Ad *cognitionem* autem duo requiruntur, scilicet spiritualitas et luminositas, quia cognoscens debet esse spirituale et debet habere lumen; et ideo propter cognitionem animae est in corpore *subtilitas* et *claritas.* — *Unio* autem amoris est liberalis et fortis: *Fortis enim est ut mors dilectio*[^p1016-1]. Propter libertatem
 
 <!-- page 1016 -->
+
+debet esse corpus *agile*, propter fortitudinem et indissolubilitatem debet corpus esse *impassibile.* Et sic patet, quod quatuor sunt dotes.
 
 Secundo modo accipitur secundum causam *efficientem.* Dotes enim huiusmodi in corpore, ut supra[^p1016-2] ostensum est, consummatum et perfectum *esse* habent ab influentia animae in corpus. Anima autem in corpus influit dupliciter, scilicet ut *perfectio* et ut *motor.* Ut *perfectio* anima gloriosa influit vivificando *vita immortali*, ut *motor* movendo *motu infatigabili;* alioquin non esset gloriosa, nisi excluderet *mortem* et *poenam.* — Quia ergo vivificat *vita*, ideo necesse est, in corpore esse dispositionem ad vitam, et haec est lucis abundantia et *claritas*[^p1016-3]; quia vero vita *immortali*, necesse est, corpus habere dispositionem ad immortalitatem, et ita est *impassibilitas.* — Quia vero *motu infatigabili* movet, ideo oportet, quod nihil *resistat*, et ideo *subtilitas* est in corpore; oportet etiam, quod nihil *retardet*, et sic *agilitas.* Et sic patet similiter, quod quatuor sunt.
 
@@ -119,9 +122,11 @@ As to the first, then, one proceeds thus. Four dowries of the body have customar
 
 **I respond:** It must be said that the number of these dowries, or of the qualities perfecting the body, is taken from the third chapter of Wisdom[^p1015-7]: *The just shall shine forth, and shall run to and fro like sparks among the reeds:* in the *shining forth*, clarity; in *justice*, impassibility, because *justice is perpetual and immortal;* in the name of *sparks*, subtlety; in the *running to and fro*, agility.
 
-But the ground of this number is taken in many ways by different authors. — And in the first way, according to the *final* cause, in this manner. For they say that the body[^p1015-8] rises, is disposed and is endowed for the sake of the glory of the soul, which consists in the perfect *knowledge* of the cognitive power and the *union* of the affective. Now for *knowledge* two things are required, namely spirituality and luminosity, because the knower must be spiritual and must have light; and therefore, for the sake of the soul's knowledge, there is in the body *subtlety* and *clarity.* — But the *union* of love is generous and strong: *For love is strong as death*[^p1016-1]. On account of liberty the body must be *agile*, on account of strength and indissolubility the body must be *impassible.* And so it is clear that the dowries are four.
+But the ground of this number is taken in many ways by different authors. — And in the first way, according to the *final* cause, in this manner. For they say that the body[^p1015-8] rises, is disposed and is endowed for the sake of the glory of the soul, which consists in the perfect *knowledge* of the cognitive power and the *union* of the affective. Now for *knowledge* two things are required, namely spirituality and luminosity, because the knower must be spiritual and must have light; and therefore, for the sake of the soul's knowledge, there is in the body *subtlety* and *clarity.* — But the *union* of love is generous and strong: *For love is strong as death*[^p1016-1].
 
 <!-- page 1016 -->
+
+On account of liberty the body must be *agile*, on account of strength and indissolubility the body must be *impassible.* And so it is clear that the dowries are four.
 
 In the second way it is taken according to the *efficient* cause. For dowries of this kind in the body, as was shown above[^p1016-2], have their consummate and perfect *being* from the soul's inflowing into the body. But the soul flows into the body in a twofold manner, namely as *perfection* and as *mover.* As *perfection* the glorious soul flows in by vivifying with *immortal life*, as *mover* by moving with an *untiring motion;* otherwise it would not be glorious, unless it excluded *death* and *punishment.* — Since therefore it vivifies with *life*, it is therefore necessary that there be in the body a disposition to life, and this is abundance of light and *clarity*[^p1016-3]; but since with *immortal* life, it is necessary that the body have a disposition to immortality, and thus there is *impassibility.* — But since it moves with an *untiring motion*, it is therefore required that nothing *resist*, and therefore *subtlety* is in the body; it is also required that nothing *retard*, and so *agility.* And so likewise it is clear that they are four.
 

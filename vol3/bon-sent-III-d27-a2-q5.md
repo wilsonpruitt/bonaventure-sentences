@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 611 -->
 
 ### Quaestio V. *Utrum actus dilectionis in Deum habeat modum.*
@@ -48,9 +49,11 @@ Quinto quaeritur, utrum actus dilectionis in Deum habeat modum. Et quod sic, vid
 
 > **Conclusio.** Actus dilectionis erga Deum habet modum ex virtutis limitatione et debitarum circumstantiarum additione, sed non modum ex mediatione inter superfluum et diminutum.
 
-**Respondeo:** Dicendum, quod tripliciter potest dici aliquis actus habere modum: uno modo per limitationem quantum ad *se ipsum*; alio modo per aggregationem circumstantiarum; tertio modo ex mediatione[^9] inter superfluum et diminutum. Primo modo est dicere, quod modum habet actus omnis virtutis creatae. Omnis enim virtus creata finita est et limitata; et ideo omnis actus eius finitatem habet et modum, loquendo de limitatione et finitate non secundum possibilitatem, sed secundum actum.
+**Respondeo:** Dicendum, quod tripliciter potest dici aliquis actus habere modum: uno modo per limitationem quantum ad *se ipsum*; alio modo per aggregationem circumstantiarum; tertio modo ex mediatione[^9] inter superfluum et diminutum. Primo
 
 <!-- page 612 -->
+
+modo est dicere, quod modum habet actus omnis virtutis creatae. Omnis enim virtus creata finita est et limitata; et ideo omnis actus eius finitatem habet et modum, loquendo de limitatione et finitate non secundum possibilitatem, sed secundum actum.
 
 — Secundo vero modo est dicere, modum esse circa actum virtutis *moralis* et *meritoriae,* quia nullus actus fit laudabiliter, nisi ad eum concurrant debitae circumstantiae[^10]. — Tertio modo est dicere, quod modum habet actus omnis virtutis *cardinalis* sive politicae. Omnes enim in medietate consistunt inter superfluum et diminutum, ex hoc ipso quod habent obiectum creatum et finitum.
 
@@ -68,6 +71,9 @@ Ex his patet responsio ad quaestionem propositam: quia motus dilectionis in Deum
 
 ### Scholion
 **I.** Eandem fere quaestionem Richard. a Med. (hic a. 8. q. 1.) sic proponit: « Utrum Deus diligi possit excessive » (i. e. nimis). Patet, quod ad quaestionem sic intellectam et respectu actus interioris in affectu, responderi debeat, quod e contrario, cum ratio caritatis, scilicet Bonitas divina, sit infinita, nulla creatura possit Deum diligere *satis* i. e. quantum meretur, et multo minus *nimis*. (Cfr. solut. ad 1. 2.). Et secundum hunc sensum aliis verbis resolvit S. Thomas (hic q. 3. a. 3; cfr. S. II. II. q. 27. a. 6.), quod caritas « non habeat modum, scilicet praefixum, ultra quem non oportet progredi ». — Distinctiones, quas hic adhibet S. Bonaventura, aptae sunt; quas Petr. a Tar. (hic q. 4. a. 1. quaestiunc. 1.) sic repetit: « Aliquis actus tripliciter dicitur habere modum: aut secundum limitationem essentiae, aut secundum determinationem debitae circumstantiae, aut secundum proportionem medii inter superfluum et diminutum. Primo modo omnis actus creatus habet modum; secundo omnis actus virtuosus, quia est ex debitis circumstantiis mensuratus; tertio modo actus virtutum cardinalium ». Praeter laudatos de hac (5.) quaestione: B. Albert., de hac et seq. q. hic a. 10. quaestiunc. 1-3. — Durand., hic q. 2. — Dionys. Carth., de hac et seq. q. hic q. 3.
+
+<!-- page 613 -->
+
 
 ---
 

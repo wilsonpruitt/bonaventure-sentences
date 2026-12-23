@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 746 -->
 
 ### Articulus unicus.
@@ -54,7 +55,11 @@ Quod autem non possit Deus aliud a se, ostenditur sic.
 
 3. Item, si nihil aliud a se potest, ergo nulli alii a se praeest, ergo nec aliquid Deo subest: ergo a nullo est colendus, a nullo est adorandus, et nihil ab ipso omnino est quaerendum; quod est summum inconveniens, secundum omnes.
 
-4. Item, si nihil potest aliud, ergo nihil est ad ipsum neque propter ipsum; sed bonitas est in <!-- page 747 -->rebus et ordo per relationem ipsorum[^7] ad summum bonum, a quo est omne bonum: ergo secundum hoc nulla res est bona nec ordinata in universo; hoc autem est summum inconveniens: ergo necesse est ponere, quod possit in aliud a se. Prima consequentia est manifesta; ad illud enim solum stat ultima resolutio in redeundo, in quo est prima origo in exeundo, ut manifestum est.
+4. Item, si nihil potest aliud, ergo nihil est ad ipsum neque propter ipsum; sed bonitas est in
+
+<!-- page 747 -->
+
+rebus et ordo per relationem ipsorum[^7] ad summum bonum, a quo est omne bonum: ergo secundum hoc nulla res est bona nec ordinata in universo; hoc autem est summum inconveniens: ergo necesse est ponere, quod possit in aliud a se. Prima consequentia est manifesta; ad illud enim solum stat ultima resolutio in redeundo, in quo est prima origo in exeundo, ut manifestum est.
 
 ### Conclusio.
 
@@ -75,9 +80,12 @@ Alio modo posse in aliud dicitur sicut in divisum secundum formam et essentiam, 
 *Ad 4.* Ad ultimum dicendum, quod potentia connotat possibile, et possibile ampliatur ad ens et ad non-ens[^11]; et sicut possibile ampliatur, ita et diversitas connotati. Et ideo non tantum dicitur posse in aliud, quia potest in aliud quod est, sed quia potest in aliud, quod potest esse; Deus autem a se non potest esse aliud. Ideo patet illud.
 
 ### Scholion
+
+**I.** Quaestio intelligenda est de potentia activa sive exsecutiva in ordine ad actum transeuntem; hanc in Deo esse, fide certum est. Disputatur tantum inter theologos, utrum et quomodo secundum nostrum modum intelligendi potentia distinguenda sit ab intellectu et voluntate, et ab ipsa natura divina. Scotus docet, potentiam divinam ex natura rei non distingui a voluntate, cum haec sit causa immediata et effectiva operum divinorum extra Deum, praelucente intellectu ut principio directivo. S. Thomas, licet non eodem modo a suis discipulis exponatur, secundum Gotti (I. tr. 4. q. 4. dub. 4.) tenet, attributum omnipotentiae virtualiter distinguendum esse a natura divina, sed non a linea intellectiva et volitiva, et formaliter consistere in intellectu practico, quatenus applicatur a voluntate. Aureolus quem sequitur Suarez putat, ipsam divinam naturam ut
+
 <!-- page 748 -->
 
-**I.** Quaestio intelligenda est de potentia activa sive exsecutiva in ordine ad actum transeuntem; hanc in Deo esse, fide certum est. Disputatur tantum inter theologos, utrum et quomodo secundum nostrum modum intelligendi potentia distinguenda sit ab intellectu et voluntate, et ab ipsa natura divina. Scotus docet, potentiam divinam ex natura rei non distingui a voluntate, cum haec sit causa immediata et effectiva operum divinorum extra Deum, praelucente intellectu ut principio directivo. S. Thomas, licet non eodem modo a suis discipulis exponatur, secundum Gotti (I. tr. 4. q. 4. dub. 4.) tenet, attributum omnipotentiae virtualiter distinguendum esse a natura divina, sed non a linea intellectiva et volitiva, et formaliter consistere in intellectu practico, quatenus applicatur a voluntate. Aureolus quem sequitur Suarez putat, ipsam divinam naturam ut praeintelligitur ad divina attributa, esse formaliter et immediate potentiam operativam. Alii virtualiter distinguunt potentiam divinam et a natura et a linea intellectiva et volitiva, quibus favet S. Bonav., infra d. 45. a. 2. q. 1, praesertim ad 2, et a. 1. q. 2.
+praeintelligitur ad divina attributa, esse formaliter et immediate potentiam operativam. Alii virtualiter distinguunt potentiam divinam et a natura et a linea intellectiva et volitiva, quibus favet S. Bonav., infra d. 45. a. 2. q. 1, praesertim ad 2, et a. 1. q. 2.
 
 Notandum est in solut. ad 3, quod potentia divina non tantum est semper in actu, sed etiam est suus actus, quatenus est immanens. Hinc respectu Dei non potest applicari axioma Aristotelis, quod qualibet potentia melior est suo actu.
 
@@ -86,6 +94,7 @@ Notandum est in solut. ad 3, quod potentia divina non tantum est semper in actu,
 ---
 
 ## English
+
 <!-- page 746 -->
 
 ### Article unique.
@@ -112,7 +121,11 @@ That God cannot [produce] anything other than himself is shown thus.
 
 3. Likewise, if [God] cannot [produce] anything other than himself, therefore he is preeminent over none other than himself, therefore nothing is subject to God either: therefore he is to be venerated by none, to be adored by none, and nothing at all is to be sought from him; which is the highest inconvenience, according to all.
 
-4. Likewise, if [God] cannot [produce] anything other [than himself], then there is nothing [ordered] to him nor on account of him; but goodness is in <!-- page 747 -->things and [there is] an order through their relation[^7] to the highest good, from which is every good: therefore on this account no thing in the universe is good or ordered; but this is the highest inconvenience: therefore it is necessary to posit that he can [extend] into another than himself. The first consequence is manifest; for the ultimate resolution in returning stands solely to that [point] in which the first origin in going-out is, as is manifest.
+4. Likewise, if [God] cannot [produce] anything other [than himself], then there is nothing [ordered] to him nor on account of him;
+
+<!-- page 747 -->
+
+but goodness is in things and [there is] an order through their relation[^7] to the highest good, from which is every good: therefore on this account no thing in the universe is good or ordered; but this is the highest inconvenience: therefore it is necessary to posit that he can [extend] into another than himself. The first consequence is manifest; for the ultimate resolution in returning stands solely to that [point] in which the first origin in going-out is, as is manifest.
 
 ### Conclusion.
 
@@ -133,9 +146,12 @@ In another mode to-be-able [to act] upon another is said as upon something divid
 *To 4.* To the last [it must be] said that *potentia* connotes *possibile*, and the *possibile* extends both to being and to non-being[^11]; and just as the *possibile* extends, so also the diversity of the connoted. And therefore it is not said only to-be-able [to act] upon another because it can [act] upon another which is, but because it can [act] upon another which can be; but God cannot of himself be another. Hence the [point] is clear.
 
 ### Scholion
+
+**I.** The question must be understood concerning *active* or *executive* power in order to a transient act; that this is in God is certain by faith. It is disputed only among theologians, whether and how, according to our manner of understanding, power is to be distinguished from intellect and will, and from the divine nature itself. Scotus teaches that the divine power is not distinguished from the will from the nature of the thing, since the [will] is the immediate and effective cause of the divine works outside God, with the intellect shining forth as the directive principle. St. Thomas, although he is not expounded in the same way by his disciples, according to Gotti (I, tr. 4, q. 4, dub. 4), holds that the attribute of omnipotence is to be virtually distinguished from the divine nature, but not from the intellective and volitional line, and that it consists formally in the practical intellect, insofar as it is applied by the will.
+
 <!-- page 748 -->
 
-**I.** The question must be understood concerning *active* or *executive* power in order to a transient act; that this is in God is certain by faith. It is disputed only among theologians, whether and how, according to our manner of understanding, power is to be distinguished from intellect and will, and from the divine nature itself. Scotus teaches that the divine power is not distinguished from the will from the nature of the thing, since the [will] is the immediate and effective cause of the divine works outside God, with the intellect shining forth as the directive principle. St. Thomas, although he is not expounded in the same way by his disciples, according to Gotti (I, tr. 4, q. 4, dub. 4), holds that the attribute of omnipotence is to be virtually distinguished from the divine nature, but not from the intellective and volitional line, and that it consists formally in the practical intellect, insofar as it is applied by the will. Aureolus, whom Suarez follows, thinks that the divine nature itself, as it is pre-understood [as logically prior] to the divine attributes, is formally and immediately the operative power. Others virtually distinguish the divine power both from the nature and from the intellective and volitional line; St. Bonaventure favors [this view], below at d. 45, a. 2, q. 1, especially at [ad] 2, and a. 1, q. 2.
+Aureolus, whom Suarez follows, thinks that the divine nature itself, as it is pre-understood [as logically prior] to the divine attributes, is formally and immediately the operative power. Others virtually distinguish the divine power both from the nature and from the intellective and volitional line; St. Bonaventure favors [this view], below at d. 45, a. 2, q. 1, especially at [ad] 2, and a. 1, q. 2.
 
 It is to be noted in the solution to [argument] 3, that the divine power is not only always in act, but is also its own act, insofar as it is immanent. Hence with respect to God the axiom of Aristotle cannot be applied, that every power is better than its act.
 

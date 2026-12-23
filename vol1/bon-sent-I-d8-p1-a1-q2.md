@@ -9,11 +9,11 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum divinum esse sit adeo verum, quod non possit cogitari non esse"
 title_en: "Whether the divine being is so true that it cannot be thought not to be"
-printed_pages: [152, 153, 154]
-pdf_pages: [254, 255, 256]
+printed_pages: [153, 154, 155, 156]
+pdf_pages: [255, 256, 257, 258]
 line_start: 32054
 line_end: 32575
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 152–154"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 153–156"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 32054-32575), fresh literal English translation, full apparatus from raw OCR (35 entries from p.152-154 footer blocks), scholion translated (2026-05-10 d.1-d.10 rechunk pipeline from-scratch) — 2026-05-12 [?]-flag polish pass wave 1: 3 resolved via 600dpi PDF, 8 wrongly accepted-illegible — 2026-05-12 retry: all flags RESOLVED via 600dpi PDF p.156 (printed); wave-1 had searched p.155 bottom-right (scholion I tail), but scholion II actually opens on p.156 top-left and is fully legible; full scholion II body re-transcribed from p.156 and English mirror rewritten literal"
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 152 -->
+<!-- page 153 -->
 
 ### Quaestio II. *Utrum divinum esse sit adeo verum, quod non possit cogitari non esse.*
 
@@ -53,7 +53,7 @@ Secundo quaeritur, utrum haec proprietas conveniat Deo in summo, id est, utrum d
 
 3. Item, omne illud, quo intellecto non esse, potest aliquid intelligi, potest cogitari non esse. Sed dicit Boethius in libro *de Hebdomadibus*[^10], quod in-
 
-<!-- page 153 -->
+<!-- page 154 -->
 
 tellecto esse impossibile, summum bonum non esse, adhuc potest aliquid intelligi rotundum et album: ergo similiter in summo vero, et sic poterit cogitari non esse.
 
@@ -83,7 +83,7 @@ Alio modo potest cogitari, aliquid non esse propter defectum a parte intelligibi
 
 Deus autem est semper et ubique et totus semper et ubique: ideo non potest cogitari non esse. Hanc rationem assignat Anselmus in libro contra in-
 
-<!-- page 154 -->
+<!-- page 155 -->
 
 Non solum propter defectum praesentiae[^24] potest cogitari aliquid non esse, sed etiam propter defectum evidentiae, quia non est evidens in se, nec est evidens in probando. Sed divini esse veritas est evidens et in se et in probando. In se, quia sicut principia cognoscimus in quantum terminos[^25], et quia causa praedicati clauditur in subiecto, ideo se ipsis sunt evidentia; sic et in proposito. Nam Deus sive summa veritas est ipsum esse, quo nihil melius cogitari potest: ergo non potest non esse nec cogitari non esse. Praedicatum enim clauditur in subiecto. Nec tantum habet evidentiam ex[^26] se, sed etiam ex probatione, quoniam divinam veritatem esse probat et concludit omnis veritas et natura creata, quia si est ens per participationem et ab alio, est ens per essentiam et non ab alio. Probat etiam ipsam et concludit omnis intelligentia recta, quia omni animae eius cognitio est impressa, et omnis cognitio est per ipsam. Probat iterum ipsam et concludit omnis propositio affirmativa; omnis enim talis aliquid ponit; et aliquo posito ponitur verum; et vero posito ponitur veritas, quae est causa omnis veri[^27]. Propositio autem negativa non probat ipsam nisi sophistice, ut dicunt. Unde ex hoc quod est nihil, esse, vel nullam veritatem esse, non contingit concludere nec inferre, veritatem esse. Haec enim propositio: nihil esse[^28], destruit omnem veritatem. Et ideo ad ipsam non sequitur aliqua affirmatio, et haec est falsa: si nihil est, nihil esse est verum. Et si dicatur, quod omnis propositio infert dictum, verum est, sed si nihil est, nulla propositio est nec aliquid. Augustinus autem tale argumentum non facit approbando, sed inquirendo.
 
@@ -108,6 +108,8 @@ Concedendum est igitur, quod tanta est veritas divini esse, quod cum assensu non
 **I.** Quaestio haec fere coincidit cum illa, quae communiter sic exprimitur, utrum Deum esse sit per se notum. Nihilominus, ut bene intelligatur mens S. Doctoris, observare iuvat, quod status quaestionis, et consequenter etiam forma solutionis aliquatenus differunt a quaestione posita in forma supradicta et eius solutione. Sanctus enim loquitur hic directe de veritate divini esse et tantum indirecte de nostra cognitione huius divini esse; illa vero alia quaestio immediate est de nostra cognitione.
 
 **II.** Circa quaestionem, utrum existentia Dei sit per se nota, antiqui Scholastici diverso modo loquuntur. Omnes tamen concedunt, existentiam esse de conceptu essentiali Dei. S. Anselmus docet, omni apprehendenti significationem vocabuli *Deus* per se notam esse eius existentiam; unde ex ipso conceptu Dei et entis, quo melius cogitari non potest, formavit argumentum ad probandum existentiam Dei. De valore huius argumenti disputatur. In favorem ipsius citantur Ægid. R., d. 3. p. 1. †. princ. q. 2. et Dionys. Carth., hic q. 2. Fortasse etiam hi duo viri discedunt a sententia communi Scholasticorum, qui efficaciam argumenti restringunt ad eos, qui iam *propriam* Dei rationem ut primi et necessarii entis habent et admittunt. Porro Nominales asserunt, nec nobis nec Beatis illam propositionem, *Deum esse*, per se notam esse. Scotus facit quasdam difficultates circa distinctionem inter propositionem per se notam *in se* et per se notam *quoad nos*; attamen quoad rem principalem concedit, dictam propositionem esse notam per se Deo et Beatis, non tamen nobis. S. Thomas simpliciter docet, dictam propositionem esse notam per se secundum se, non tamen nobis (S. I. q. 2. a. 1; I. Sent. d. 3. q. 1. et quaestiunc. 2; de Verit. q. 10. a. 12; S. c. Gent. l. c. 10. 11.).
+
+<!-- page 156 -->
 
 Omnes tamen antiqui Scholastici concedunt, in aliquo sensu existentiam Dei esse etiam nobis notam per se, scilicet non sub ratione propria, sed sub rationibus communibus, nempe entis, veri, boni, beatitudinis; cfr. S. Thom., S. I. q. 2. a. 1. ad 1. et 3; S. c. Gent. l. c. 11. ad 4; I. Sent. d. 3. q. 2. — Alex. Hal., S. p. I. q. 3. m. 2. ad 3. rem sic explicat: «Cognitio alicuius potest esse duobus modis: in ratione communi et in ratione propria. Potest igitur aliquid cognosci in ratione communi, et tamen ignorari sub ratione propria, sicut cum aliquis cognoscit *mel* sub ratione communi, videlicet quod est corpus molle, rubeum, ignorat autem ipsum sub ratione propria; et ideo cum videt, *fel* esse corpus molle, rubeum, deceptus credit, ipsum esse *mel*. Similiter cognitio beatitudinis et appetitus ipsius nobis innatus est ratione communi, quod est status omnium bonorum aggregatione perfectus; tamen in ratione propria ab aliquibus ignoratur. Unde diversi in diversis ponunt et aestimant beatitudinem... Similiter dicendum, quod idolatrae Deum in ratione communi non ignorant, quod est ens, principium, omnipotens, Dominus; tamen sub ratione propria ignorant» etc. Idem in solut. ad 4. affirmat, Deum cognitione *quid* est posse ignorari, non cognitione *quia* est. Eandem distinctionem et idem exemplum fellis et mellis habet B. Albert, S. tr. 3. q. 19. m. 2. Cfr. etiam Richard., hic p. 1. a. 1. q. 2. — Petr. a Tar., hic q. 1. a. 2. — Hoc posito, intelligitur doctrina illa communis, quod Deus implicite cognoscatur in omni actu intellectualis cognitionis. Ita S. Thom., de Verit. q. 22. a. 2. ad 1: «Dicendum, quod omnia cognoscentia cognoscunt implicite Deum in quolibet cognito. Sicut enim nihil habet rationem appetibilis nisi per similitudinem primae bonitatis, ita nihil est cognoscibile nisi per similitudinem primae veritatis»; S. Bonaventura *de Reductione artium ad Deum*: «In omni re, quae sentitur sive quae cognoscitur, interius latet ipse Deus»; Scot., I. Sent. d. 3. q. 2: «Cognoscendo enim quodcumque ens, ut hoc ens est, *indistinctissime concipitur Deus*».
 

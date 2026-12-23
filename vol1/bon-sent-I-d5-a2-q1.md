@@ -8,11 +8,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum substantia sive essentia generetur"
 title_en: "Whether substance or essence is begotten"
-printed_pages: [115, 116, 117]
-pdf_pages: [217, 218, 219]
+printed_pages: [116, 117, 118]
+pdf_pages: [218, 219, 220]
 line_start: 26512
 line_end: 26785
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 115–117"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 116–118"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin body re-set verbatim from IA djvu OCR (raw lines 26512–26785), args 1-4 restored from OCR, Respondeo tail restored, fabricated per-objection replies removed, single closing 'Et sic patent omnia obiecta...' restored, fresh literal English, full apparatus from raw OCR (21 entries: p.115 = 8, p.116 = 12, p.117 = 0 footers; one combined p.116 fn 11+12 was split into two for clarity → 21 chunk-level entries), per-page restart convention (2026-05-11)"
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 115 -->
+<!-- page 116 -->
 
 ### Articulus II
 
@@ -48,9 +48,11 @@ Quod autem substantia generetur, sic obiicitur[^1]:
 
 **2.** Item, generatio in divinis terminatur: aut ergo ad substantiam, aut ad accidens, quia omne ens est substantia, vel accidens[^2][^6]; sed in divinis non terminatur ad accidens, cum non sit ibi: ergo ad substantiam. Si dicas, quod in divinis, quamvis non sit accidens, est tamen relatio, quae distinguitur a substantia; tunc arguitur sic: aut generatio terminabitur ad substantiam, aut ad relationem; sed non ad relationem, quia in *ad aliquid* per se non est origo, nec terminatur productio[^7]: ergo terminatur ad substantiam: ergo substantia generatur.
 
-**3.** Item, sicut dicit Philosophus[^8]: «Motis nobis, moventur ea quae in nobis sunt, et corruptis nobis, corrumpuntur ea quae in nobis sunt»; et hoc est[^3][^4], quia universale habet idem esse cum singulari: ergo cum multo magis sit eadem substantia cum persona, et substantia sit in persona, si persona generatur, et substantia.
+**3.** Item, sicut dicit Philosophus[^8]: «Motis nobis, moventur ea quae in nobis sunt, et corruptis nobis, corrumpuntur ea quae in nobis sunt»; et hoc est[^3][^4],
 
-<!-- page 116 -->
+<!-- page 117 -->
+
+quia universale habet idem esse cum singulari: ergo cum multo magis sit eadem substantia cum persona, et substantia sit in persona, si persona generatur, et substantia.
 
 **4.** Item, generare tam in divinis quam in creaturis est *simile sibi producere*[^9]; sed non est similitudo in persona, sed in substantia et in natura: ergo cum terminetur ad simile, in quantum est simile, ergo ad substantiam, secundum quam attenditur similitudo.
 
@@ -76,7 +78,7 @@ Et sic patent omnia obiecta ad utramque partem; procedunt enim[^19] diversis vii
 
 Patet etiam, quare in divinis non sequitur, quod, generata persona, generetur substantia, sicut in creaturis. Posset tamen aliter dici, quod non generetur commune nisi *in hoc*[^20]; et non tantum in creaturis hoc verum est, sed etiam in divinis. *Commune* autem ut *in hoc* non significatur in abstractione, sed in concretione; et ideo, quia hoc nomen *Deus* significat substantiam in concretione[^21], *Deus generatur* et *Deus generat Deum*. Quia vero *substantia* vel *essentia* significat in abstractione, ideo nec generat nec generatur; et ita procedunt rationes ad partes oppositas.
 
-<!-- page 117 -->
+<!-- page 118 -->
 
 ### Scholion
 

@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 740 -->
 
 ### ARTICULUS I.
@@ -57,9 +58,11 @@ Circa primum sic proceditur et quaeritur, utrum anima sensibilis in hominibus si
 
 4. Item, quaecumque sunt idem in substantia ab eodem principio educuntur in esse; sed anima sensitiva et intellectiva in eodem homine sunt idem in substantia, quia unius perfectibilis una est perfectio[^11]: ergo si rationalis non est per generationem, videtur, quod nec sensibilis.
 
-5. Item, quae simul corrumpuntur simul etiam producuntur: ergo pari ratione, quae simul separantur simul et infunduntur. Sed recedente anima rationali, nullo modo remanet potentia sentiendi in corpore[^12]: ergo sicut amittitur potentia sentiendi in recessu animae, ita infunditur in adventu; non est igitur a generatione, sed a creatione.
+5. Item, quae simul corrumpuntur simul etiam producuntur: ergo pari ratione, quae simul separantur simul et infunduntur. Sed recedente anima rationali, nullo modo remanet potentia sentiendi in
 
 <!-- page 741 -->
+
+corpore[^12]: ergo sicut amittitur potentia sentiendi in recessu animae, ita infunditur in adventu; non est igitur a generatione, sed a creatione.
 
 6. Item, cum intenditur operatio sensus, minuitur operatio intellectus, et e converso, sicut patet per experientiam[^13]: ergo necesse est, sensum et intellectum vel esse unam potentiam, vel esse potentias eiusdem substantiae. Sed quodcumque eorum sit, eodem modo habent educi in esse: cum igitur rationalis non sit ex traduce, videtur, quod nec portio sensibilis in homine. Quodsi tu dicas[^14], quod una retrahit alteram propter ordinem et unionem in uno perfectibili, non in una substantia animae; obiicitur contra hoc: quia anima rationalis aut potest sentire, aut non. Si non potest: ergo videtur, quod non possit corpus vivificare. Quodsi potest sentire; restat, quod istae potentiae fundantur in eadem substantia. Si tu dicas ad hoc, quod duplex est in nobis sensitiva: una a generante, et haec corrumpitur; alia a creante, et haec cum anima separatur; obiicitur contra hoc: quia natura non facit per plura, quod potest facere per pauciora[^15]. Si ergo sensitiva illa, quae est a generante, sufficit in brutis ad sentiendum, multo fortius illa, quae est a creante, sufficit homini: ergo non est aliam ponere sensitivam, quae sit a generante. Quodsi tu dicas, quod est illi non ad sentiendum, sed ad disponendum corpus ad susceptionem rationalis; hoc non videtur sufficere, quia, si talis anima est substantia aeque completa in homine, sicut in brutis, et in brutis non caret operatione sensitiva, videtur ergo, quod nec in homine. Aut igitur erit in nobis ponere duplicem actum sentiendi simul et semel[^16], aut est ponere, quod sensitiva sit in nobis a creatione. Sed primum manifeste est falsum: restat igitur, quod ultimum sit verum.
 
@@ -137,9 +140,11 @@ Concerning the first point one proceeds thus and it is asked, whether the sensib
 
 4. Likewise, whatever things are the same in substance are educed into being from the same principle; but the sensitive and intellective soul in the same human are the same in substance, because of one perfectible thing there is one perfection[^11]: therefore if the rational [soul] is not by generation, it seems that neither is the sensible.
 
-5. Likewise, those things which are corrupted together are also produced together: therefore by parity of reason, those things which are separated together are also infused together. But when the rational soul withdraws, the power of sensing in no way remains in the body[^12]: therefore just as the power of sensing is lost at the departure of the soul, so it is infused at its arrival; it is not, therefore, from generation, but from creation.
+5. Likewise, those things which are corrupted together are also produced together: therefore by parity of reason, those things which are separated together are also infused together. But when the rational soul withdraws, the power of sensing in no way remains in the body[^12]:
 
 <!-- page 741 -->
+
+therefore just as the power of sensing is lost at the departure of the soul, so it is infused at its arrival; it is not, therefore, from generation, but from creation.
 
 6. Likewise, when the operation of sense is intensified, the operation of the intellect is diminished, and conversely, as is clear from experience[^13]: therefore it is necessary that sense and intellect are either one power, or powers of the same substance. But whichever of these it is, they must be educed into being in the same manner: since therefore the rational [soul] is not from transmission, it seems that neither is the sensible portion in a human. But if you say[^14] that one draws back the other on account of the order and union in one perfectible thing, not in one substance of the soul; it is objected against this: that the rational soul either can sense, or cannot. If it cannot: then it seems that it cannot vivify the body. But if it can sense; it remains that these powers are founded in the same substance. If you say to this, that there is a twofold sensitive [soul] in us: one from the begetter, and this is corrupted; another from the Creator, and this is separated together with the soul; it is objected against this: that nature does not do through many what it can do through fewer[^15]. If therefore that sensitive [soul] which is from the begetter suffices in brutes for sensing, much more does that which is from the Creator suffice for a human: therefore one must not posit another sensitive [soul] which is from the begetter. But if you say that it is in it not for sensing, but for disposing the body for the reception of the rational [soul]; this does not seem to suffice, because, if such a soul is a substance equally complete in a human as in brutes, and in brutes it does not lack sensitive operation, it seems therefore that neither [does it lack it] in a human. Either, therefore, we must posit in us a twofold act of sensing at one and the same time[^16], or we must posit that the sensitive [soul] is in us from creation. But the first is manifestly false: it remains, therefore, that the latter is true.
 

@@ -27,6 +27,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1024 -->
 
 ### Articulus II. *De dote claritatis.*
@@ -77,9 +78,11 @@ Alii voluerunt dicere, quod essent *simul luminosa et colorata: colorata* per na
 
 Concedendae igitur sunt rationes, quod corpora gloriosa sunt colorata et luminosa secundum duplicem naturam, ut visum est.
 
-1. Ad illud quod obiicitur, quod corpulentia non abscondet mentem; dicendum, quod ex hoc non sequitur, quod sint *pervia*, quia non magis videtur mens per corpus pervium quam per solidum; sed hoc vult dicere, quod ita cogitationes et affectiones habebunt intus in corpore, ut sint patentes.
+1. Ad illud quod obiicitur, quod corpulentia non abscondet mentem; dicendum, quod ex hoc non sequitur, quod sint *pervia*,
 
 <!-- page 1026 -->
+
+quia non magis videtur mens per corpus pervium quam per solidum; sed hoc vult dicere, quod ita cogitationes et affectiones habebunt intus in corpore, ut sint patentes.
 
 2. Ad illud quod obiicitur, quod magis subtiliatur quam[^p1026-1] per naturam vel artem; dicendum, quod non quaelibet subtiliatio facit pervietatem. Nam ubi est subtiliatio cum aggregatione luminis, non manet pervietas, ut patet in lumine candelae sive in flamma; et quia sic est in proposito, ideo etc.
 
@@ -139,9 +142,11 @@ Others have wished to say that they would be *at once luminous and coloured: col
 
 The reasons are therefore to be conceded, that glorified bodies are coloured and luminous according to a twofold nature, as has been seen.
 
-1. To that which is objected, that bulk will not hide the mind; it must be said that from this it does not follow that they are *transparent*, because the mind is not seen more through a transparent body than through a solid one; but he means to say this, that they will so have their thoughts and affections within the body that these are open to view.
+1. To that which is objected, that bulk will not hide the mind; it must be said that from this it does not follow that they are *transparent*, because the mind is not seen more through a transparent body than through a solid one;
 
 <!-- page 1026 -->
+
+but he means to say this, that they will so have their thoughts and affections within the body that these are open to view.
 
 2. To that which is objected, that it is refined more[^p1026-1] than through nature or art; it must be said that not every refining produces transparency. For where there is refining together with an aggregation of light, transparency does not remain, as is plain in the light of a candle or in a flame; and because it is so in the case proposed, therefore etc.
 

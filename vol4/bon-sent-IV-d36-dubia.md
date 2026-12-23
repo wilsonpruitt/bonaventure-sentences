@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 799 -->
 
 ## DUBIA CIRCA LITTERAM MAGISTRI.
@@ -51,11 +52,13 @@ Item, iuxta hoc quaeritur, utrum pater possit vendere prolem suam, uxore invita.
 
 **Respondeo:** Dicendum, quod filii non debent vendi nec possunt vendi sine culpa, nisi sit paupertatis et famis necessitas, in quo casu uxor debet viro consentire. Quod si in alio casu velit, non potest, cum uxor dissentit, sicut vir non potest vendere nec alienare dotem uxoris, quamvis sit dominus domus; sic in proposito. Et quod in tempore necessitatis et famis vendi possint, probatur per id quod scribitur Nehemiae quinto[^p799-8].
 
-<!-- page 800 -->
-
 ### Dub. IV.
 
-Item quaeritur de hoc quod dicit: *Iudicatum est, uxorem minime debere dimitti*; utrum vir possit se vendere, uxore invita. Et quod non, videtur: quia *vir non habet potestatem sui corporis, sed mulier*[^p800-1]: ergo etc. Item, mulier non potest se vendere, viro invito: ergo cum ad paria iudicentur, patet etc.
+Item quaeritur de hoc quod dicit: *Iudicatum est, uxorem minime debere dimitti*; utrum vir possit se vendere, uxore invita. Et quod non, videtur: quia *vir non habet potestatem sui corporis, sed mulier*[^p800-1]: ergo etc. Item, mulier non potest se vendere,
+
+<!-- page 800 -->
+
+viro invito: ergo cum ad paria iudicentur, patet etc.
 
 Item, quaeritur, utrum, si uxor consentiat, per hoc efficiatur serva.
 
@@ -72,6 +75,7 @@ Item quaeritur, si ante quatuordecim annos puer contraheret per verba de praesen
 ---
 
 ## English
+
 <!-- page 799 -->
 
 ## DOUBTS CONCERNING THE TEXT OF THE MASTER
@@ -100,11 +104,13 @@ Likewise, in connection with this it is asked, whether a father can sell his off
 
 **I respond:** It must be said that children ought not to be sold nor can be sold without fault, unless there be a necessity of poverty and hunger, in which case the wife ought to consent with the husband. But if in another case he should wish [to], he cannot, when the wife dissents, just as a husband cannot sell nor alienate the dowry of his wife, although he is master of the household; so in the matter proposed. And that in a time of necessity and hunger they can be sold, is proved by that which is written in Nehemiah, the fifth [chapter][^p799-8].
 
-<!-- page 800 -->
-
 ### Doubt IV.
 
-Likewise it is asked concerning this which he says: *It is adjudged that a wife ought by no means to be dismissed*; whether a husband can sell himself, the wife being unwilling. And that [he can] not, it seems: because *the husband does not have power over his own body, but the wife*[^p800-1]: therefore etc. Likewise, a wife cannot sell herself, the husband being unwilling: therefore, since they are judged to be on a par, it is evident etc.
+Likewise it is asked concerning this which he says: *It is adjudged that a wife ought by no means to be dismissed*; whether a husband can sell himself, the wife being unwilling. And that [he can] not, it seems: because *the husband does not have power over his own body, but the wife*[^p800-1]: therefore etc. Likewise, a wife cannot sell herself, the husband being unwilling:
+
+<!-- page 800 -->
+
+therefore, since they are judged to be on a par, it is evident etc.
 
 Likewise, it is asked whether, if the wife consents, she is thereby made a bondwoman.
 

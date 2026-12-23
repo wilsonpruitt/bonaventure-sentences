@@ -86,13 +86,19 @@ est, ut omnis eius appetitus sit in ipso bono immenso quietatus et terminatus qu
 
 ## English
 
+<!-- page 278 -->
+
 ### Question II. *Whether in Christ there is finite grace or immense grace.*
 
 Secondly it is asked whether in Christ there is finite grace or immense grace. And that in Christ there was grace without measure seems [to be the case] thus:
 
 1. John, chapter three[^p278-1]: *God does not give the Spirit by measure*; and Augustine says that to that man the Spirit was given not by measure; but what lacks measure is immense and infinite: therefore etc.
 
-2. Likewise, the Master in the text[^p278-2]: «Indeed it can be said that he received so great a fullness of grace that God could not confer upon him a greater»; but than anything finite God can make something greater: therefore it seems that he received infinite grace.
+2. Likewise, the Master in the text[^p278-2]:
+
+<!-- page 279 -->
+
+«Indeed it can be said that he received so great a fullness of grace that God could not confer upon him a greater»; but than anything finite God can make something greater: therefore it seems that he received infinite grace.
 
 3. Likewise, grace is as great as is the merit proceeding from it; but Christ's merit was infinite, since it can in no way be exhausted, and would have sufficed for infinite thousands of men, as Anselm says[^p279-1]: therefore the grace by which he merited seems to have immensity.
 
@@ -115,7 +121,9 @@ Secondly it is asked whether in Christ there is finite grace or immense grace. A
 > Christ's grace, insofar as he is man, considered in itself, is finite; yet in comparison to the graces of other men it exceeds [them] infinitely.
 
 **I respond:** It must be said that for something to lack measure or to be immense is [so] in two ways: either absolutely in itself, or in comparison. If therefore we speak of the grace conferred on Christ, insofar as he is a singular person, in itself; thus, since it implies a *created gift*, it is necessarily finite and measured. For finitude and measurement, with respect to a creature, express completeness rather than imperfection[^p279-9]. — But if we speak of it in comparison to the graces of other men; thus it exceeds [them] disproportionately by reason of the union to the person of the Word, to which union that grace disposed the soul of Christ. For that grace, on account of its supreme conjunction with the eternal Word, must exceed infinitely, that is, incommensurably, the graces of other men in three ways, namely as to the *habits* of the virtues, and as to their *uses*, and as to their *effects*. As to the habits: for no creature can ever advance so far as to be capable of so noble and perfect a habit as the soul conjoined to God in unity of person. — As to the uses of the virtues: because all the virtues in Christ had their uses, which pertain to perfection; and therefore *all the senses*[^p279-10] are said to have been in him, because he had complete use of all the gifts in a more excellent mode than could ever be attained to by anyone. — As to the effect likewise the grace of Christ exceeds [other grace] disproportionately; because on account of this, that that man was the Son of God, his merit is weighed according to the dignity of that person from whom the work proceeds; and therefore the merit of his passion exceeds infinitely the merits of our passions; and on account of this, that he was God, his death was weighed by God [according to] how great was he who was dying. And therefore as to sufficiency, if infinite thousands of men were bound by the guilt of original [sin], through the effect of that passion they could have been freed.
+
 <!-- page 280 -->
+
 It must therefore be granted that Christ's grace, insofar as he is man, is finite and measured, because it was created in number, weight, and measure. And the reasonings for this side must be granted.
 
 1. To that, however, which is objected first, that the Spirit was given to Christ not by measure; it must be said that if it be understood of the *eternal* giving, or of the giving by the *communication of idioms*, then measure is denied [to it] *simply*. But if by *the Spirit given* we understand the very donation of *the gifts of the Holy Spirit*, thus measure is not denied there *simply*, but [denied is] commensuration *with respect to us*, to whom the Holy Spirit is given for the uses of certain gifts determinately according to the distribution of the Spirit, as is said in First Corinthians, chapter twelve[^p280-1]: *To one is given through the Spirit the word of wisdom, to another the word of knowledge*, etc. But to Christ all those gifts were given without any restriction; and to that extent he is said to have given him the Spirit without measure.
@@ -129,7 +137,9 @@ It must therefore be granted that Christ's grace, insofar as he is man, is finit
 5. To that which is objected, that grace is as great as that to which it disposes; it must be said that this can hold true if it dispose by way of *necessity* or condignity[^p280-6], as merit [disposes] to reward; but the grace of a singular person disposes to union by a disposition of *congruity*. For that union was not only *gratuitous*, but among all graces, as Augustine says, it held pre-eminently the character of *grace*, as was held above in distinction four[^p280-7], because no sufficient merits could anticipate it. On account of this it is not necessary, even if *to be God* be simply an infinite good, that the grace preparing for this be infinite. — It could also be said otherwise, that *to be God* is said of something in two ways: either by predication through *essence*, or through *union*[^p280-8]. If by predication through *essence*, then the predicate predicates an infinite good *in rectitude*. If through *union*, then it predicates an infinite good not concerning that *of which* it is predicated, but concerning that *which* is predicated. Whence when it is said: *this man is God*, or: *this man is an infinite good*, it is the same as if it were said: *this man is united to the immense God in unity of person*; and yet the man remains in his finitude, and God in his immensity. For although human nature is exalted, nevertheless it does not cease to be a creature.
 
 6. To that which is asked, whether the soul of Christ can desire a greater grace; it must be said, no, because through that grace it is so united to God[^p280-9]
+
 <!-- page 281 -->
+
 that all its appetite is quieted in that immense good itself and terminated by a perfect quieting. — As to what it then objects, that than anything finite something greater can be desired: it must be said that this is true of the finite *in itself*, but of that finite which *orders* and *unites* to the infinite good by a perfect joining and ordering, it does not hold true, because it can quiet and stabilize by reason of that *from which* and *to which*. Whence just as grace, although it be a vanity, insofar as it is a creature, has nevertheless [the power] to stabilize the soul by reason of that good from which it proceeds and from which it is not separated nor recedes, so also it can quiet by reason of that to which it immediately and inseparably conjoins [it].
 
 ### Scholion

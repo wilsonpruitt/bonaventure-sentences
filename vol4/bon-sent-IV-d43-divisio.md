@@ -6,11 +6,11 @@ distinctio: 43
 type: divisio
 title_la: "Distinctio XLIII — Divisio textus et tractatio quaestionum"
 title_en: "Distinction XLIII — Division of the text and treatment of the questions"
-printed_pages: [882, 883]
-pdf_pages: [902, 903]
+printed_pages: [882]
+pdf_pages: [902]
 line_start: 93885
 line_end: 93965
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 882–883"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 882"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw L93885–93965) + p.882–883 bands, literal English, full apparatus, no scholion (2026-07-17)"

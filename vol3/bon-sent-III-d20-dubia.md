@@ -41,13 +41,15 @@ Dicendum, quod in auctoritate praemissa non separatur iustitia a potentia, ita q
 
 Item quaeritur de hoc quod dicit: *Remissio peccatorum, per sanguinem Christi data, a diabolo eruit, ut sic iustitia vincatur diabolus, non potentia.* Videtur enim secundum hoc, quod Deus possit[^p433-1] facere per iustitiam aliquid et non per potentiam, et e converso.
 
-<!-- page 433 -->
-
 **Respondeo:** [Cf. supra Dub. I, ad fin.]
 
 ### Dub. III.
 
-Item quaeritur de hoc quod dicit: *Legitur, quod Christus traditus sit a Patre, et quod semetipsum tradidit.* Hoc enim videtur falsum. Si enim Deus tradidit eum in mortem, videtur, quod Iudaei eum occiderunt auctoritate Dei: ergo Deus particeps fuit in illo homicidio. Si tu dicas, quod tradidit eum, quia permisit, eum occidi; similiter posset dici de quolibet, qui occiditur, quia quemlibet, qui occiditur, permittit Deus occidi. — Item, qui potest alium liberare ab occisione, et non liberat, dicitur eum occidere interpretative: ergo cum Deus Pater potuerit liberare Filium, ut non occideretur; videtur, quod saltem interpretative debet dici eum occidisse.
+Item quaeritur de hoc quod dicit: *Legitur, quod Christus traditus sit a Patre, et quod semetipsum tradidit.* Hoc enim videtur falsum. Si enim Deus tradidit eum in mortem, videtur, quod Iudaei eum occiderunt auctoritate Dei: ergo Deus particeps fuit in illo homicidio. Si tu dicas, quod tradidit eum, quia permisit, eum occidi; similiter posset dici de quolibet,
+
+<!-- page 433 -->
+
+qui occiditur, quia quemlibet, qui occiditur, permittit Deus occidi. — Item, qui potest alium liberare ab occisione, et non liberat, dicitur eum occidere interpretative: ergo cum Deus Pater potuerit liberare Filium, ut non occideretur; videtur, quod saltem interpretative debet dici eum occidisse.
 
 **Respondeo:** Dicendum, quod mors est privatio vitae, et haec[^p433-1b] habet comparationem ad inferentem, et ad eum qui sustinet. Et secundum hoc aliquis potest dupliciter tradere alium in mortem: aut quia facit, ut alii inferant ei mortem, aut quia facit, ut ipse sustineat mortem. Quoniam ergo sustinentia mortis fuit a Deo Patre et fuit a Christo, quia Deus Pater voluit, quod ipse sustineret mortem, et ipse voluntarie sustinuit; hinc est, quod traditus dicitur a Patre, traditus etiam dicitur a se. Rursus, quia Iudas et Iudaei procuraverunt, ut alii inferrent ei mortem; hinc est, quod traditus dicitur a Iuda et a Iudaeis. Et quoniam sustinentia mortis fuit laudabilis, illatio autem fuit vituperabilis; hinc est, quod traditio Dei et Christi laudatur, traditio Iudae et Iudaeorum vituperatur. Et sic patet, quod mors a parte sustinentis fuit Deo placita et accepta, sed a parte infligentium fuit tantum permissa[^p433-2]. — Et per hoc patet responsio ad primum obiectum.
 
@@ -87,13 +89,15 @@ It must be said that in the aforesaid authority justice is not separated from po
 
 Likewise it is asked concerning what he says: *The remission of sins, given through the blood of Christ, snatched [man] from the devil, so that thus the devil is conquered by justice, not by power.* For according to this it seems, that God could[^p433-1] do something by justice and not by power, and conversely.
 
-<!-- page 433 -->
-
 **I respond:** [Cf. above, Doubt I, at the end.]
 
 ### Doubt III.
 
-Likewise it is asked concerning what he says: *It is read, that Christ was handed over by the Father, and that He handed Himself over.* For this seems false. For if God handed Him over to death, it seems, that the Jews killed Him by the authority of God: therefore God was a participant in that homicide. If you say, that He handed Him over, because He permitted Him to be killed; likewise it could be said of anyone, who is killed, since God permits anyone, who is killed, to be killed. — Likewise, he who can liberate another from being killed, and does not liberate, is said to kill him interpretatively: therefore since God the Father could have liberated the Son, that He not be killed; it seems, that at least interpretatively He must be said to have killed Him.
+Likewise it is asked concerning what he says: *It is read, that Christ was handed over by the Father, and that He handed Himself over.* For this seems false. For if God handed Him over to death, it seems, that the Jews killed Him by the authority of God: therefore God was a participant in that homicide. If you say, that He handed Him over, because He permitted Him to be killed; likewise it could be said of anyone, who is killed, since God permits anyone, who is killed, to be killed.
+
+<!-- page 433 -->
+
+— Likewise, he who can liberate another from being killed, and does not liberate, is said to kill him interpretatively: therefore since God the Father could have liberated the Son, that He not be killed; it seems, that at least interpretatively He must be said to have killed Him.
 
 **I respond:** It must be said, that death is the privation of life, and this[^p433-1b] has a relation to the one inflicting [it], and to him who undergoes [it]. And according to this someone can hand another over to death in two ways: either because he brings it about, that others inflict death on him, or because he brings it about, that he himself undergoes death. Since therefore the undergoing of death was from God the Father and was from Christ, because God the Father willed, that He undergo death, and He of His own will underwent [it]; hence it is, that He is said to be handed over by the Father, He is also said to be handed over by Himself. Again, because Judas and the Jews procured, that others inflict death on Him; hence it is, that He is said to be handed over by Judas and by the Jews. And since the undergoing of death was praiseworthy, but the infliction was blameworthy; hence it is, that the handing over of God and of Christ is praised, [but] the handing over of Judas and of the Jews is blamed. And thus it is clear, that death on the part of the one undergoing it was pleasing and acceptable to God, but on the part of those inflicting it was only permitted[^p433-2]. — And by this the response to the first objection is clear.
 

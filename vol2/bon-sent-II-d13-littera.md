@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 308 -->
 
 ### DISTINCTIO XIII.
@@ -38,11 +39,11 @@ Prima autem distinctionis operatio fuit formatio lucis, sicut ostendit Scriptura
 
 *De luce facta primo die, si spiritualis, an corporalis fuerit.*
 
-Si quaeritur, qualis illa lux fuerit, *corporalis* scilicet, an *spiritualis*; id respondemus quod a Sanctis legimus traditum. — *Opinio 1.* Dicit enim Augustinus[^2], quia lux
+Si quaeritur, qualis illa lux fuerit, *corporalis* scilicet, an *spiritualis*; id respondemus quod a Sanctis legimus traditum. — *Opinio 1.* Dicit enim Augustinus[^2], quia lux illa *corporalis*, vel *spiritualis* intelligi potest. Si *spiritualis* accipitur, angelica natura intelligitur, quae prius informis fuit, sed postea formata est, cum ad Creatorem suum conversa, ei caritate adhaesit, cuius informitatis creatio superius[^3] significata est, ubi dictum est: *In principio creavit Deus caelum et terram.* Hic vero eiusdem formatio ostenditur, cum ait: *Fiat lux, et facta est lux.* Haec ergo angelica natura prius tenebrae et postea lux fuit, quia prius habuit informitatem et imperfectionem, deinde formationis perfectionem; et ita divisit Deus lucem a tenebris. Nam, ut ait Augustinus super Genesim[^4]: « *Huius creaturae informitas et imperfectio fuit, antequam formaretur in amore Conditoris. Formata vero est, quando conversa est ad incommutabile lumen Verbi* ». — *Opinio 2.* Si vero *corporalis* fuit lux illa, quod utique probabile est, corpus lucidum fuisse intelligitur, velut lucida nubes, quod non de nihilo, sed de praeiacenti materia formaliter factum est, ut lux esset et vim lucendi haberet; cum qua dies prima exorta est,
 
 <!-- page 309 -->
 
-illa *corporalis*, vel *spiritualis* intelligi potest. Si *spiritualis* accipitur, angelica natura intelligitur, quae prius informis fuit, sed postea formata est, cum ad Creatorem suum conversa, ei caritate adhaesit, cuius informitatis creatio superius[^3] significata est, ubi dictum est: *In principio creavit Deus caelum et terram.* Hic vero eiusdem formatio ostenditur, cum ait: *Fiat lux, et facta est lux.* Haec ergo angelica natura prius tenebrae et postea lux fuit, quia prius habuit informitatem et imperfectionem, deinde formationis perfectionem; et ita divisit Deus lucem a tenebris. Nam, ut ait Augustinus super Genesim[^4]: « *Huius creaturae informitas et imperfectio fuit, antequam formaretur in amore Conditoris. Formata vero est, quando conversa est ad incommutabile lumen Verbi* ». — *Opinio 2.* Si vero *corporalis* fuit lux illa, quod utique probabile est, corpus lucidum fuisse intelligitur, velut lucida nubes, quod non de nihilo, sed de praeiacenti materia formaliter factum est, ut lux esset et vim lucendi haberet; cum qua dies prima exorta est, quia ante lucem nec dies fuit nec nox, licet tempus fuerit.
+quia ante lucem nec dies fuit nec nox, licet tempus fuerit.
 
 ### Cap. III.
 

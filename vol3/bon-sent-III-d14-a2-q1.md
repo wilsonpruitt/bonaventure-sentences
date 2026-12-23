@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 306 -->
 
 ## ARTICULUS II.
@@ -41,11 +42,13 @@ Tertio quaeritur, utrum in Verbo noscat omnia, quaecumque novit Verbum.
 
 Circa primum sic proceditur et quaeritur, utrum anima Christi eadem cognitione, qua cognoscit Verbum, cognoscat alias res in Verbo. Et quod eadem, videtur.
 
-1. Augustinus *super Genesim ad litteram*[^p306-4] dicit, quod Angeli tripliciter cognoverunt res, videlicet in Verbo, in se ipsis, in proprio genere: ergo cognitio, quam Angelus habet in Verbo de re, distincta est a cognitione, quam Angelus habet de re in se ipso; sed Angelus in se ipso cognoscit res per speciem aliquam sibi datam: ergo videtur, quod ea cognitione, quae est in Verbo, cognoscat res non mediante aliqua similitudine ipsius rei, praeter illam quae est in Verbo: ergo eadem cognitione, qua cognoscit Verbum, cognoscit rem aliam in Verbo.
-
-2. Item, Verbum est sufficiens ratio cognoscendi omnia alia a Verbo[^p307-1] — tanquam exemplar est ratio cognoscendi exemplatum — sed cognoscere sufficientem rationem alterius, hoc non est aliud quam cognoscere ipsam rem; eadem enim est cognitio rationis cognoscendi et ipsius rei cognitae: ergo eadem cognitione, qua anima cognoscit Verbum, cognoscit res alias a Verbo.
+1. Augustinus *super Genesim ad litteram*[^p306-4] dicit, quod Angeli tripliciter cognoverunt res, videlicet in Verbo, in se ipsis, in proprio genere: ergo cognitio, quam Angelus habet in Verbo de re, distincta
 
 <!-- page 307 -->
+
+est a cognitione, quam Angelus habet de re in se ipso; sed Angelus in se ipso cognoscit res per speciem aliquam sibi datam: ergo videtur, quod ea cognitione, quae est in Verbo, cognoscat res non mediante aliqua similitudine ipsius rei, praeter illam quae est in Verbo: ergo eadem cognitione, qua cognoscit Verbum, cognoscit rem aliam in Verbo.
+
+2. Item, Verbum est sufficiens ratio cognoscendi omnia alia a Verbo[^p307-1] — tanquam exemplar est ratio cognoscendi exemplatum — sed cognoscere sufficientem rationem alterius, hoc non est aliud quam cognoscere ipsam rem; eadem enim est cognitio rationis cognoscendi et ipsius rei cognitae: ergo eadem cognitione, qua anima cognoscit Verbum, cognoscit res alias a Verbo.
 
 3. Item, melius cognoscitur res in divino exemplari, quam cognoscatur in se, melius etiam cognoscitur per divinum exemplar, quam cognoscatur per propriam similitudinem[^p307-2]; sed eadem cognitione, qua quis cognoscit similitudinem rei, cognoscit ipsam rem: ergo etc.
 
@@ -61,9 +64,11 @@ Circa primum sic proceditur et quaeritur, utrum anima Christi eadem cognitione, 
 
 4. Item[^p307-7], contingit cognoscere ipsum Verbum ut lucem, et contingit cognoscere ipsum ut exemplar — tunc autem cognoscitur Verbum ut *lux*, quando cognoscitur in se; tunc autem cognoscitur ut *exemplar*, quando in ipso cognoscuntur alia — sed impossibile est cognoscere ipsum Verbum — lucem, quin infundatur nobis lumen, quod facit nos conformes ipsi luci: ergo impossibile est ipsum cognoscere ut exemplar, quin infundatur nobis cognitio, quae facit nos conformes ipsis aeternis ideis et rationibus: ergo nec anima Christi alio modo quam isto cognovit. Si tu dicas, quod idem est et[^p307-8] quod assimilatur ipsi Verbo ut luci, et Verbo ut exemplari; contra: possibile est cognoscere ipsum Verbum, et tamen non cognosceretur res, cuius Verbum est exemplar: ergo videtur, quod alia sit ratio, per quam quis conformatur ipsi Verbo ut luci, et ipsi Verbo ut exemplari.
 
-5. Item, intelligamus, quod aliquis in Verbo cognoscat rem aliquam videndo ipsum Verbum, et post desinat videre, sicut fuit in raptu Pauli[^p308-1]; possibile est, talem, postquam desiit videre ipsam Verbi essentiam, habere memoriam eius quod vidit in Verbo; hoc autem non esset, nisi res in Verbo cognosceretur alia cognitione quam ipsum Verbum: ergo anima Christi et omnis alia anima, si cognoscit res in Verbo, hoc non est per eandem cognitionem, sed per cognitionem aliam et aliam.
+5. Item, intelligamus, quod aliquis in Verbo
 
 <!-- page 308 -->
+
+cognoscat rem aliquam videndo ipsum Verbum, et post desinat videre, sicut fuit in raptu Pauli[^p308-1]; possibile est, talem, postquam desiit videre ipsam Verbi essentiam, habere memoriam eius quod vidit in Verbo; hoc autem non esset, nisi res in Verbo cognosceretur alia cognitione quam ipsum Verbum: ergo anima Christi et omnis alia anima, si cognoscit res in Verbo, hoc non est per eandem cognitionem, sed per cognitionem aliam et aliam.
 
 ### Conclusio.
 
@@ -77,11 +82,11 @@ Circa primum sic proceditur et quaeritur, utrum anima Christi eadem cognitione, 
 
 3. Ad illud quod obiicitur, quod si aspicerem ad rem, aggeneraretur in me similitudo rei, et similiter, si ad speculum, aggeneraretur in me similitudo speculi et ipsius rei; dicendum, quod si in speculo non differret similitudo rei ab ipsa forma speculi, non oporteret, quod in me aggeneraretur alia similitudo cognoscendi respectu ipsius speculi et respectu ipsius rei relucentis in speculo; et sic intelligendum est in proposito, quoniam idea in Deo nihil aliud est quam ipsa veritas aeterna, sicut ostensum fuit in primo libro[^p308-6].
 
-4. Ad illud quod obiicitur, quod impossibile est, me lucem cognoscere aeternam, quin fiam ei conformis per influentiam luminis; dicendum, quod hoc verum est; sed quia Deus per idem ipsum, quod est[^p308-7] *lux* in se, est *exemplar* aliarum rerum; ideo non oportet, quod per aliud et aliud fiam conformis ipsi, ut est lux, et ut est exemplar, sed per idem alio modo se habens. Idem enim lumen gloriae habilitat ipsam animam ad cognoscendum ipsum Verbum aeternum, in quantum lumen comparatur ad ipsum Verbum sub ratione lucis; idem etiam habilitat ipsam animam ad cognoscendum alia a Verbo in ipso Verbo, in quantum comparatur ad ipsum Verbum, ut est exemplar aliorum. — Et quia Verbum est exemplar voluntarie repraesentans, ideo lumen illud non comparatur nisi ad illa quae ipsum divinum exemplar repraesentat voluntarie; hinc est, quod per illud lumen, etsi[^p308-8] cognoscat Verbum, non oportet, quod cognoscat omnia alia a Verbo, quorum ipsum Verbum est exemplar. — Et si tu obiicias, quod quamvis in Deo idem sit sapientia et bonitas, tamen aliud et aliud est in me, per quod ego conformor divinae sapientiae et bonitati: ergo pari ratione aliud[^p308-9] erit, per quod conformatur intellectus ipsi Verbo, secundum quod *lux*, et secundum quod *exemplar*;
+4. Ad illud quod obiicitur, quod impossibile est, me lucem cognoscere aeternam, quin fiam ei conformis per influentiam luminis; dicendum, quod hoc verum est; sed quia Deus per idem ipsum, quod est[^p308-7] *lux* in se, est *exemplar* aliarum rerum; ideo non oportet, quod per aliud et aliud fiam conformis ipsi, ut est lux, et ut est exemplar, sed per idem alio modo se habens. Idem enim lumen gloriae habilitat ipsam animam ad cognoscendum ipsum Verbum aeternum, in quantum lumen comparatur ad ipsum Verbum sub ratione lucis; idem etiam habilitat ipsam animam ad cognoscendum alia a Verbo in ipso Verbo, in quantum comparatur ad ipsum Verbum, ut est exemplar aliorum. — Et quia Verbum est exemplar voluntarie repraesentans, ideo lumen illud non comparatur nisi ad illa quae ipsum divinum exemplar repraesentat voluntarie; hinc est, quod per illud lumen, etsi[^p308-8] cognoscat Verbum, non oportet, quod cognoscat omnia alia a Verbo, quorum ipsum Verbum est exemplar. — Et si tu obiicias, quod quamvis in Deo idem sit sapientia et bonitas, tamen aliud et aliud est in me, per quod ego conformor divinae sapientiae et bonitati: ergo pari ratione aliud[^p308-9]
 
 <!-- page 309 -->
 
-dicendum, quod non est simile, quoniam ratio veritatis et exemplaritatis in eodem est differens sola comparatione. Ipsum enim exemplar non est aliud quam veritas aeterna, ut est ratio cognoscendi alia.
+erit, per quod conformatur intellectus ipsi Verbo, secundum quod *lux*, et secundum quod *exemplar*; dicendum, quod non est simile, quoniam ratio veritatis et exemplaritatis in eodem est differens sola comparatione. Ipsum enim exemplar non est aliud quam veritas aeterna, ut est ratio cognoscendi alia.
 
 5. Ad illud quod obiicitur ultimo de memoria, quae remanet; dicendum, quod si aliquis intellectus videt[^p309-1] aliqua in Verbo cognitione gloriae et desinat videre Verbum, non memoratur de cognitione illarum rerum, nisi eatenus, quatenus memoratur de cognitione Verbi, nisi alias habuerit[^p309-2] cognitionem illarum rerum impressam, vel nisi Deus ei dispensative imprimeret; tunc hoc non esset opportunum. Sed, sicut dictum est, ad hoc, quod aliquis intellectus creatus cognoscat res in Verbo, sive Christi, sive alius, sufficit, quod habeat deiformitatem gloriae, per quam sit similis ipsi Verbo; nec oportet, ei dari rerum similitudines, aut habitus particulares, quia magis sibi sufficit ipsa summa veritas ad cognoscendum omnia, quam omnes rerum similitudines speciales. Unde limpidius cognoscit Angelus, et etiam anima Christi, res in Verbo, quam cognoscat in se, vel in proprio genere.
 

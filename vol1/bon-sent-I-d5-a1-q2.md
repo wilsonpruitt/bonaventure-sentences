@@ -8,11 +8,11 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum Filius dicatur genitus de substantia Patris"
 title_en: "Whether the Son is said to be begotten of the substance of the Father"
-printed_pages: [114, 115]
-pdf_pages: [216, 217]
+printed_pages: [114, 115, 116]
+pdf_pages: [216, 217, 218]
 line_start: 26256
 line_end: 26511
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 114–115"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 114–116"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 26256-26511), fresh literal English translation, full apparatus from raw OCR (13 entries from p.114-115 footer blocks plus p.116 footer entries 1-3 merged into next chunk's footer block in OCR), scholion translated, all [?] flags resolved via 600dpi PDF eyes-on (2026-05-12 d.1-d.10 polish pass)"

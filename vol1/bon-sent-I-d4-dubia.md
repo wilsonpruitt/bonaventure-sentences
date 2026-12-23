@@ -6,9 +6,9 @@ distinctio: 4
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the Master's text"
-printed_pages: [105, 106, 107]
-pdf_pages: [207, 208, 209]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 105–107"
+printed_pages: [104, 105, 106]
+pdf_pages: [206, 207, 208]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 104–106"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 24634-25060), fresh literal English translation, full apparatus from raw OCR (33 entries from p.105-107 footer blocks: 11+13+9), 9 DUB present (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); 2026-05-10 sub-key cleanup — flattened [^1b]/[^p106-N]/[^p107-N] into sequential integer keys [^1]–[^33] per chunk-wide convention; 2026-05-12 polish pass — Dub. VII iungunt[?] resolved to iunctae via 600dpi PDF p.106 eyes-on (0 [?] remaining)"
@@ -23,7 +23,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 105 -->
+
+<!-- page 104 -->
 
 ### Dub. I.
 
@@ -43,11 +44,13 @@ Ad illud vero quod obiicitur, quod idem et diversum *sufficienter dividunt*[^6] 
 
 Item quaeritur de hac distinctione, quam ponit Magister de hoc praedicato *Deus Pater*, quod potest esse constructio appositiva et immediata, vel mediata[^9]. Primo enim videtur, quod ista distinctio non sit intelligibilis, quoniam quae ex eadem parte intransitive construuntur, videntur solum immediate construi. Item videtur, quod non solvat, quia recta solutio est, cuius dantem oppositum non contingit solvere[^10]; sed ista distinctione remota, adhuc manet sophisma, si loco eius quod est *Deus Pater*, solum ponatur *Pater*: ergo etc.
 
-**Respondeo:** Dicendum, quod distinctio Magistri bona est et secundum artem. Nam sicut vult Priscianus[^11], inter adiectivum et substantivum intelligitur media copula *est* vel *quod est ens*[^12]. Et quoniam hoc quod est *est* sive *quod est Pater* potest teneri implicative; et sic restringitur et tenet locum appositivae constructionis et aequivalet uni termino: ideo dicitur, quod potest teneri sive construi immediate; et sic *Deus Pater* non est aliud quam ipse Pater. Vel ipsum relativum potest intelligi relative, et ita in quadam distantia; et tunc non restringitur, et sensus est: *Deus Pater*, id est *Deus, qui est Pater*; quod tantum valet *est Deus, et ille est Pater*. Haec autem solutio Magistri solvit quidem sophisma quantum ad unam deceptionem, et ideo est bona. Sed rursus cadit ibi alia deceptio de relativo, et ideo adhuc oportet solvere, non ad illam deceptionem, sed ad aliam. Ideo Praepositivus[^13] solvit ad hoc argumentum alio modo: ergo Deum qui est Pater, vel qui non est Pater, et dicit, quod non sequitur, nec[^14] sunt contradictoriae, quia suppositio huius relativi non est eadem. In affirmativa enim supponit pro Deo genito, quia non confunditur[^15]; in negativa vero simpliciter. Unde sicut hae non contradicunt, sed ambae sunt falsae: *Nullus homo est Petrus, Ioannes est Petrus*, ita dicit in proposito, quia negatio confundit. Unde istae duae ambae sunt falsae: *Deus Filius est Pater, Deus non est Pater*. — Sed licet solutio Praepositivi locum habeat in proposito, quia non differt praeponere et postponere negationem huic termino *Deus*, tamen in aliis non habet locum. Negatio enim postposita relativo ipsum non confundit.
+**Respondeo:** Dicendum, quod distinctio Magistri bona est et secundum artem. Nam sicut vult Priscianus[^11], inter adiectivum et substantivum intelligitur media copula *est* vel *quod est ens*[^12]. Et quoniam hoc quod est *est* sive *quod est Pater*
+
+<!-- page 105 -->
+
+potest teneri implicative; et sic restringitur et tenet locum appositivae constructionis et aequivalet uni termino: ideo dicitur, quod potest teneri sive construi immediate; et sic *Deus Pater* non est aliud quam ipse Pater. Vel ipsum relativum potest intelligi relative, et ita in quadam distantia; et tunc non restringitur, et sensus est: *Deus Pater*, id est *Deus, qui est Pater*; quod tantum valet *est Deus, et ille est Pater*. Haec autem solutio Magistri solvit quidem sophisma quantum ad unam deceptionem, et ideo est bona. Sed rursus cadit ibi alia deceptio de relativo, et ideo adhuc oportet solvere, non ad illam deceptionem, sed ad aliam. Ideo Praepositivus[^13] solvit ad hoc argumentum alio modo: ergo Deum qui est Pater, vel qui non est Pater, et dicit, quod non sequitur, nec[^14] sunt contradictoriae, quia suppositio huius relativi non est eadem. In affirmativa enim supponit pro Deo genito, quia non confunditur[^15]; in negativa vero simpliciter. Unde sicut hae non contradicunt, sed ambae sunt falsae: *Nullus homo est Petrus, Ioannes est Petrus*, ita dicit in proposito, quia negatio confundit. Unde istae duae ambae sunt falsae: *Deus Filius est Pater, Deus non est Pater*. — Sed licet solutio Praepositivi locum habeat in proposito, quia non differt praeponere et postponere negationem huic termino *Deus*, tamen in aliis non habet locum. Negatio enim postposita relativo ipsum non confundit.
 
 Et ideo moderni aliter solvunt distinguendo, quod[^16] hoc relativum *qui* potest facere relationem simplicem vel personalem. Si simplicem, affirmativa vera est, negativa falsa; si personalem, e converso negativa vera, affirmativa falsa. Quod patet, quia haec est falsa: *persona Filii est Pater*, et haec est vera: «*persona Filii non est Pater*»[^17].
-
-<!-- page 106 -->
 
 ### Dub. IV.
 
@@ -61,7 +64,7 @@ Item quaeritur de hoc quod Magister dicit: *Unum solum Deum verum esse Trinitate
 
 **Respondeo:** Dicendum, quod hoc nomen *trinitas* est[^23] collectivum personarum; *unus* autem et *solus*, addita huic termino *Deus*, non dicunt discretionem personae, sed naturae ab aliis. Unde unus
 
-<!-- page 107 -->
+<!-- page 106 -->
 
 solus Deus dicitur una sola natura; et quoniam in divinis est idem natura et res naturae sive suppositum, ideo praedicatione per identitatem *Trinitas* de Deo[^25] praedicatur. Nec est simile de hoc quod est *omnis homo* et *unus solus homo*. Nam iste terminus *homo* est terminus, qui potest confundi et multiplicari, et ideo haec est vera: *omnis homo est homo*, nec stat simul pro pluribus[^26], nisi confundatur; et ideo haec est falsa: *homo est omnis homo*, quia nec ratione supponendi est vera, nec per identitatem, nec est idem in homine natura et res naturae[^27].
 
@@ -113,11 +116,13 @@ But to that which is objected, that the same and the diverse *sufficiently divid
 
 Likewise a question is raised about this distinction which the Master sets forth concerning this predicate *Deus Pater* ("God the Father"), namely that it can be an appositive and immediate construction, or a mediate one[^9]. For first it seems that this distinction is not intelligible, since [terms] which on the same side are intransitively constructed seem only to be immediately constructed. Likewise it seems that he does not resolve [the difficulty], because a correct solution is one whose opposite he who grants cannot resolve[^10]; but with this distinction removed, the sophism still remains, if in place of *Deus Pater* there be set only *Pater*: therefore etc.
 
-**I respond:** It must be said that the Master's distinction is good and according to art. For as Priscian wishes[^11], between an adjective and a substantive there is understood a mediating copula *est* ("is") or *quod est ens* ("which is being")[^12]. And since this *est* or *quod est Pater* can be taken implicatively; and so it is restricted and holds the place of an appositive construction and is equivalent to one term: therefore it is said that it can be taken or constructed immediately; and so *Deus Pater* is nothing other than the Father himself. Or the relative itself can be understood relatively, and thus at a certain distance; and then it is not restricted, and the sense is: *Deus Pater*, that is, *Deus, qui est Pater* ("God, who is the Father"); which amounts to: *est Deus, et ille est Pater* ("there is God, and that one is the Father"). Now this solution of the Master indeed resolves the sophism with respect to one deception, and therefore is good. But again another deception falls there concerning the relative, and therefore it is still necessary to resolve [it], not against that deception, but against another. Therefore Praepositivus[^13] resolves this argument in another way: therefore [he begot] God who is the Father, or who is not the Father, and he says that it does not follow, nor[^14] are they contradictories, because the supposition of this relative is not the same. For in the affirmative it supposits for the begotten God, because it is not confounded[^15]; in the negative, however, simply. Whence as these do not contradict, but both are false: *No man is Peter, John is Peter*, so he says in the matter at hand, because the negation confounds. Whence these two are both false: *God the Son is the Father, God is not the Father*. — But although Praepositivus's solution has place in the matter at hand, because it makes no difference to put the negation before or after the term *Deus*, nevertheless in other [cases] it has no place. For a negation placed after the relative does not confound it.
+**I respond:** It must be said that the Master's distinction is good and according to art. For as Priscian wishes[^11], between an adjective and a substantive there is understood a mediating copula *est* ("is") or *quod est ens* ("which is being")[^12]. And since this *est* or *quod est Pater* can be taken implicatively;
+
+<!-- page 105 -->
+
+and so it is restricted and holds the place of an appositive construction and is equivalent to one term: therefore it is said that it can be taken or constructed immediately; and so *Deus Pater* is nothing other than the Father himself. Or the relative itself can be understood relatively, and thus at a certain distance; and then it is not restricted, and the sense is: *Deus Pater*, that is, *Deus, qui est Pater* ("God, who is the Father"); which amounts to: *est Deus, et ille est Pater* ("there is God, and that one is the Father"). Now this solution of the Master indeed resolves the sophism with respect to one deception, and therefore is good. But again another deception falls there concerning the relative, and therefore it is still necessary to resolve [it], not against that deception, but against another. Therefore Praepositivus[^13] resolves this argument in another way: therefore [he begot] God who is the Father, or who is not the Father, and he says that it does not follow, nor[^14] are they contradictories, because the supposition of this relative is not the same. For in the affirmative it supposits for the begotten God, because it is not confounded[^15]; in the negative, however, simply. Whence as these do not contradict, but both are false: *No man is Peter, John is Peter*, so he says in the matter at hand, because the negation confounds. Whence these two are both false: *God the Son is the Father, God is not the Father*. — But although Praepositivus's solution has place in the matter at hand, because it makes no difference to put the negation before or after the term *Deus*, nevertheless in other [cases] it has no place. For a negation placed after the relative does not confound it.
 
 And therefore the moderns resolve [it] otherwise by distinguishing, that[^16] this relative *qui* can effect a simple or a personal relation. If simple, the affirmative is true, the negative false; if personal, conversely the negative is true, the affirmative false. Which is plain, because this is false: *the person of the Son is the Father*, and this is true: «*the person of the Son is not the Father*»[^17].
-
-<!-- page 106 -->
 
 ### Dub. IV.
 
@@ -131,7 +136,7 @@ Likewise a question is raised about what the Master says: *That one only true Go
 
 **I respond:** It must be said that this name *trinitas* is[^23] collective of the persons; but *unus* and *solus*, added to this term *Deus*, do not signify the distinction of person, but of nature from others. Whence one
 
-<!-- page 107 -->
+<!-- page 106 -->
 
 sole God is said [to be] one sole nature; and since in divine things the nature and the *res naturae* ("thing of the nature") or supposit are the same, therefore by predication through identity *Trinitas* is predicated of God[^25]. Nor is it like in the case of *every man* and *one sole man*. For this term *homo* is a term which can be confounded and multiplied, and therefore this is true: *every man is a man*, nor does it stand at once for many[^26] unless it is confounded; and therefore this is false: *man is every man*, because neither is it true by reason of supposition, nor by identity, nor is the nature and the *res naturae* the same in man[^27].
 

@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 724 -->
 
 ### Quaestio II. *Utrum coitus coniugalis causa fornicationis vitandae possit esse sine omni peccato veniali.*
@@ -33,9 +34,11 @@ Secundo quaeritur, utrum coitus coniugalis causa fornicationis vitandae possit e
 
 1. Ita dicit Augustinus, et habetur in littera[^1]: «Hoc, quod coniugati, victi concupiscentia, utuntur invicem ultra necessitatem procreandi liberos, ponam in his, pro quibus quotidie dicimus: *Dimitte nobis debita nostra*».
 
-2. Item, primae ad Corinthios septimo[^2]: *Iterum revertimini in id ipsum, ne tentet vos satanas propter incontinentiam; hoc autem dico secundum indulgentiam, non secundum imperium*; sed si meritorium esset et sine peccato sic uxorem cognoscere posset, non tantum deberet indulgeri, verum etiam praecipi.
+2. Item, primae ad Corinthios septimo[^2]: *Iterum revertimini in id ipsum, ne tentet vos satanas propter incontinentiam; hoc autem dico secundum indulgentiam, non secundum imperium*;
 
 <!-- page 725 -->
+
+sed si meritorium esset et sine peccato sic uxorem cognoscere posset, non tantum deberet indulgeri, verum etiam praecipi.
 
 3. Item, Gregorius[^3] dicit, quod vir, qui cognovit uxorem, non debet ecclesiam ingredi, nisi lavetur; et post dicit, hanc constitutionem non extendi ad eos qui uxores solo amore prolis cognoscunt: ergo aliqua culpa amplior est in his qui cognoscunt causa fornicationis vitandae; sed non nisi venialis: ergo etc.
 

@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 802 -->
 
 ### ARTICULUS I.
@@ -79,9 +80,11 @@ Ad obiectorum autem manifestationem intelligendum est, quod malum *culpae*, de q
 
 1. Ad illud vero quod obiicitur de auctoritate Domini in Matthaeo, et de Glossa, dicendum, quod tam textus quam Glossa intelligitur de malo, secundum quod consideratur circa actum exteriorem; et hoc quidem manifestum est per ipsum textum consequentem.
 
-2. Ad illud quod obiicitur de maxima illa: *Cuius causa bona* etc.: dicendum, quod illa maxima intelligenda est *per se* sive secundum se, videlicet si causat in quantum *bona*, et est bona, secundum quod *causat*. Hoc non est verum in proposito, quia si concedatur, quod bonum sit principium mali, non tamen conceditur, quod sit principium mali, secundum quod bonum. Quomodo autem debeat ipsum dici origo sive principium, patebit in sequenti problemate.
+2. Ad illud quod obiicitur de maxima illa: *Cuius causa bona* etc.: dicendum, quod illa maxima intelligenda est *per se* sive secundum se, videlicet si causat in quantum *bona*, et est bona, secundum quod *causat*. Hoc non est verum in proposito, quia si concedatur, quod bonum sit principium mali, non tamen conceditur, quod sit principium mali, secundum
 
 <!-- page 805 -->
+
+quod bonum. Quomodo autem debeat ipsum dici origo sive principium, patebit in sequenti problemate.
 
 3. Ad illud quod obiicitur, quod contrariorum contrariae sunt causae; dicendum, quod ista propositio habet veritatem, secundum quod intelligitur de contrariis, quorum utrumque est aliqua natura, et in causis agentibus naturaliter et quae sunt ad unum effectum determinatae; aliter manifestum est esse falsum. Nam idem Deus, etiam secundum Manichaeos, fecit calidum et frigidum; et eadem rationalis potentia, secundum Philosophum[^23], est causa oppositorum. Et ideo non habet locum in malis, quia malum non dicit naturam aliquam, secundum quod malum, et quia est a voluntate, secundum quod libera, quae non est determinata ad alterum contrariorum.
 
@@ -153,9 +156,11 @@ But for the clarification of the objections it must be understood that the evil 
 
 1. To that indeed which is objected from the authority of the Lord in Matthew, and from the Gloss, it must be said that both the text and the Gloss are understood of evil, insofar as it is considered about the exterior act; and this indeed is manifest from the text which follows.
 
-2. To that which is objected from that maxim: *That whose cause is good* etc.: it must be said that that maxim is to be understood *per se* or in itself, namely if it causes insofar as it is *good*, and is good insofar as it *causes*. This is not true in the case at hand, because, even if it be conceded that the good is the principle of evil, yet it is not conceded that it is the principle of evil insofar as it is good. But in what manner it ought to be called its origin or principle, will appear in the following problem.
+2. To that which is objected from that maxim: *That whose cause is good* etc.: it must be said that that maxim is to be understood *per se* or in itself, namely if it causes insofar as it is *good*, and is good insofar as it *causes*. This is not true in the case at hand, because, even if it be conceded that the good is the principle of evil, yet it is not conceded that it is the principle of evil insofar as it is good.
 
 <!-- page 805 -->
+
+But in what manner it ought to be called its origin or principle, will appear in the following problem.
 
 3. To that which is objected, that of contraries the causes are contrary; it must be said that that proposition has truth insofar as it is understood of contraries, of which each is some nature, and in causes acting naturally and which are determined to one effect; otherwise it is manifestly false. For the same God, even according to the Manichaeans, made hot and cold; and the same rational potency, according to the Philosopher[^23], is the cause of opposites. And therefore it has no place in evils, because evil does not state any nature, insofar as it is evil, and because it is from the will, insofar as it is free, which is not determined to one of the contraries.
 

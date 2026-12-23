@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Angelus possit moveri localiter sine corpore"
 title_en: "Whether an angel can be moved locally without a body"
-printed_pages: [658, 659]
-pdf_pages: [248, 249]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 658–659"
+printed_pages: [657, 658, 659]
+pdf_pages: [247, 248, 249]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 657–659"
 has_scholion: true
 has_apparatus: true
 line_start: 23927
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 658 -->
+<!-- page 657 -->
 
 ### Articulus II.
 #### *De mutabilitate Angelorum per locum.*
@@ -54,7 +54,11 @@ Quantum ad primum, quod Angelus non possit moveri sine corpore, ostenditur sic.
 
 3. Item, omne quod movetur, movetur propter indigentiam[^4]; sed in Angelis beatis nulla est indigentia: ergo etc. Si tu dicas, quod propter indigentiam nostram; ergo, circumscripta indigentia nostra, non videtur, quod Angelus possit moveri: si ergo indigentia nostra nullam dat virtutem Angelo, patet etc.
 
-4. Item, «omne quod movetur, differt a motore», sicut proponit *Philosophus*[^5]; sed Angelus non distat a se: ergo Angelus non movetur a se nec ab alio: ergo non potest moveri nisi movendo aliud, sicut movendo corpus.
+4. Item, «omne quod movetur, differt a motore», sicut proponit *Philosophus*[^5]; sed Angelus non distat a se: ergo Angelus non movetur a se
+
+<!-- page 658 -->
+
+nec ab alio: ergo non potest moveri nisi movendo aliud, sicut movendo corpus.
 
 **Contra:**
 
@@ -124,7 +128,11 @@ As to the first, it is shown thus that an angel cannot be moved without a body.
 
 3. Likewise, everything that is moved is moved on account of need[^4]; but in the blessed angels there is no need: therefore etc. If you say, on account of our need; therefore, our need set aside, it does not appear that an angel can be moved: if therefore our need confers no power on the angel, the conclusion is plain.
 
-4. Likewise, "everything that is moved differs from its mover," as the *Philosopher* proposes[^5]; but an angel is not distant from himself: therefore an angel is not moved by himself nor by another: therefore he cannot be moved except by moving something else, as by moving a body.
+4. Likewise, "everything that is moved differs from its mover," as the *Philosopher* proposes[^5]; but an angel is not distant from himself: therefore an angel is not moved by himself nor by another:
+
+<!-- page 658 -->
+
+therefore he cannot be moved except by moving something else, as by moving a body.
 
 **On the contrary:**
 
@@ -152,11 +160,11 @@ For the understanding of the objections it must be noted that, just as to be in 
 
 *To 2.* To that which is asked, whether *per se* or *per accidens*; it must be said, according to the aforesaid distinction[^7-bis] concerning motion, that according to the first kind of motion a spiritual thing is not moved except *per accidens*, by something else being moved. For just as a sailor, by the moved ship, is moved, so a spirit, by the moved body in which he is. As to the second kind of motion, just as an angel by himself and without a body is defined to a place, so by himself he is transferred, so that nothing else is the mover, nor is it through another motion. He himself, however, raises the objection only about the first motion, which belongs *per se* to body alone.
 
-*To 3.* To that which is objected, that everything which is moved is moved on account of need; it must be said that this is true in natural motion, in which nature does not move except by appetite for some thing, which posits imperfection in nature — because nature, having attained its perfection, comes to rest — but it is not true in voluntary motion, in which someone is moved either to acquire something else[^8-bis], or to display power, as a soldier is moved in the stadium. — Or it must be said that this is true in every motion, taking *need* generally as both one's own need and another's, and one's own as regards that whose privation posits imperfection, or whose privation does not posit imperfection but limitation[^9]; and so it is in the angel. For an angel, willing to do something on earth, needs to pass to earth, because he cannot be at the same time in heaven and on earth, on account of the fact that
+*To 3.* To that which is objected, that everything which is moved is moved on account of need; it must be said that this is true in natural motion, in which nature does not move except by appetite for some thing, which posits imperfection in nature — because nature, having attained its perfection, comes to rest — but it is not true in voluntary motion, in which someone is moved either to acquire something else[^8-bis], or to display power, as a soldier is moved in the stadium. — Or it must be said that this is true in every motion, taking *need* generally as both one's own need and another's, and one's own as regards that whose privation posits imperfection, or whose privation does not posit imperfection but limitation[^9]; and so it is in the angel. For an angel, willing to do something on earth, needs to pass to earth, because he cannot be at the same time in heaven and on earth, on account of the fact that he has finite power.
 
 <!-- page 659 -->
 
-he has finite power. And so that point is plain, that limitation does not contradict the highest perfection of a creature.
+And so that point is plain, that limitation does not contradict the highest perfection of a creature.
 
 *To 4.* To that which is objected, that everything which is moved differs from its mover; it must be said that in natural motion this is true, where nothing moves itself, because nothing is reflected upon itself on account of its bond with matter: but it is not true in the will, which is an instrument moving itself; and the power which is in a spiritual substance can be reflected upon the substance, and so the mover can be the same as the moved, yet not in the same respect: because an angel is apt to be moved on the part of his *quod est* (that which he is) or substance or matter, if he has matter, but to move on the part of form, that is, of his *quo est* (that by which he is) or active power.
 

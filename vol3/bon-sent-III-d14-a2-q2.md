@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 310 -->
 
 ### Quaestio II. *Utrum anima Christi actu cognoscat in Verbo omnia quae habitu cognoscit.*
@@ -50,9 +51,11 @@ Secundo quaeritur, utrum anima Christi cognoscat in Verbo actu omnia quae cognos
 
 5. Item, quando aliquid se extendit ad infinita, impossibile est, quod ipsum totaliter sit in actu, si differat in eo actus a potentia ; sed habitus cognitionis in Christo se extendit ad infinita : ergo impossibile est, ut omne quod cognoscit in habitu, cognoscat in actu. Maior manifesta est, quia, cum continuum sit divisibile in infinitum, impossibile est, ipsum totaliter divisum esse in actu[^p310-9]. Minor probatur per hoc, quod Christus in Verbo aeterno scit, omnes species numeri paris divisibiles esse in duo aequalia, et hoc novit in habitu de qualibet eius specie : si ergo species numeri sunt infinitae, ergo novit habitu infinita.
 
-6. Item, nihil novit anima Christi in actu, super quod non convertat se actualiter ; sed intellectus eius et aspectus simplex est et finitus ; sed simplex et finitum ad quod se convertit totaliter se convertit[^p311-1]: ergo si actu se convertit ad unum, impossibile est, quod simul et semel actu se convertat ad illud quod sit ab illo disparatum : igitur anima Christi non omnia cognoscit in actu, quae cognoscit in habitu.
+6. Item, nihil novit anima Christi in actu, super quod non convertat se actualiter ; sed intellectus eius et aspectus simplex est et finitus ; sed simplex et finitum ad quod se convertit totaliter se convertit[^p311-1]:
 
 <!-- page 311 -->
+
+ergo si actu se convertit ad unum, impossibile est, quod simul et semel actu se convertat ad illud quod sit ab illo disparatum : igitur anima Christi non omnia cognoscit in actu, quae cognoscit in habitu.
 
 ### Conclusio.
 

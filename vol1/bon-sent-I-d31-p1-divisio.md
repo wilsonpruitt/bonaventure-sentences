@@ -7,9 +7,9 @@ pars: 1
 type: divisio
 title_la: "Commentarius in Distinctionem XXXI — De relativis quae de Deo dicuntur communiter et aeternaliter. Pars I, divisio textus."
 title_en: "Commentary on Distinction XXXI — On relatives said of God commonly and eternally. Pars I, division of the text."
-printed_pages: [532]
-pdf_pages: [122]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 532"
+printed_pages: [532, 533]
+pdf_pages: [122, 123]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 532–533"
 has_scholion: false
 has_apparatus: false
 line_start: 11541
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 532 -->
 
 ## Commentarius in Distinctionem XXXI.
@@ -44,6 +45,8 @@ In praecedenti proxima particula egit Magister de relativis, quae dicuntur de De
 
 ### Tractatio quaestionum.
 
+<!-- page 533 -->
+
 Ad intelligentiam huius partis est quaestio de his nominibus *similis* et *aequalis*, et circa haec tria quaeruntur.
 
 Primo quaeritur, utrum haec nomina dicantur secundum positionem, an secundum privationem.
@@ -55,6 +58,7 @@ Tertio quaeritur, utrum dicant mutuam relationem in Patre et Filio.
 ---
 
 ## English
+
 <!-- page 532 -->
 
 ## Commentary on Distinction XXXI.
@@ -72,6 +76,8 @@ Tertio quaeritur, utrum dicant mutuam relationem in Patre et Filio.
 In the immediately preceding section the Master treated of relatives that are said of God properly and temporally. In this part he treats of those that are said of God commonly and eternally. And because these are appropriable, this part has two divisions. In the first he determines their signification; in the second their appropriation, at: *It must not be passed over here in silence* etc. The first part has two further divisions. In the first he determines the signification of this name *equal*; in the second of this name *like*, and this he does in the second chapter: *We say the same also of 'like' and 'likeness'*.
 
 ### Treatment of the questions.
+
+<!-- page 533 -->
 
 For the understanding of this part there is a question concerning these names *like* and *equal*, and concerning these three things are asked.
 

@@ -66,7 +66,11 @@ contra: sicut destrui dicit viam deveniendi in non-esse, ita creari in esse: si 
 
 **5.** Item, omnis mutatio fundatur super aliquod mobile[^9]; sed creatio non praeexigit aliquod mobile, quia omne mobile per creationem inducitur in esse: ergo creatio non est mutatio.
 
-**6.** Item, si creatio est mutatio, aut ergo secundum accidens, aut secundum substantiam[^10]. Non secundum accidens, quia tunc sola accidentia crearentur; sed nec secundum substantiam, quia tunc esset generatio, vel corruptio. Si dicas, quod sub nulla harum specierum continetur: obiicitur, quod non solum secundum Philosophum, sed secundum Augustinum[^11] «omnis motus aut est ad situm, aut ad formam»; sed creatio est ad materiam recte ac proprie: ergo videtur, quod non sit mutatio.
+**6.** Item, si creatio est mutatio, aut ergo secundum accidens, aut secundum substantiam[^10]. Non secundum accidens, quia tunc sola accidentia crearentur; sed nec secundum substantiam, quia tunc esset generatio, vel corruptio. Si dicas, quod sub nulla harum specierum continetur: obiicitur, quod non solum secundum Philosophum, sed secundum Augustinum[^11] «omnis motus aut est ad
+
+<!-- page 32 -->
+
+situm, aut ad formam»; sed creatio est ad materiam recte ac proprie: ergo videtur, quod non sit mutatio.
 
 **7.** Item, ex tanta potentia creat Deus, ex quanta generat, quia utrumque facit per potentiam infinitam[^12]; sed Deus potest generare sine mutatione sui et etiam personae genitae: ergo pari ratione potest creare sine mutatione sui et creaturae; aut si non, quaero, quare non?
 
@@ -75,8 +79,6 @@ contra: sicut destrui dicit viam deveniendi in non-esse, ita creari in esse: si 
 > Creatio est mutatio, sed distincta a mutatione naturali.
 
 **Respondeo:** Dicendum, quod quaedam est productio, in qua productum se habet aliter nunc et prius, quia secundum aliquid sui fuit prius sub una dispositione, et nunc est sub alia; et talis est productio, quae est ex materiali principio, ut naturalis generatio.
-
-<!-- page 32 -->
 
 Quaedam est productio, in qua productum omni modo se habet nunc et nullo modo prius; et talis est productio, quae est ex nihilo. Tertia est productio, in qua productum aeque omnino se habet nunc et prius, si tamen est ibi dicere prius; et talis est Filii generatio ab aeterno. Ab aeterno enim sic processit ut nunc[^13].
 

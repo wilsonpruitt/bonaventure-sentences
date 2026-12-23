@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum recte dici possit: Pater est potens potentia sive virtute, quam genuit"
 title_en: "Whether it can rightly be said: The Father is powerful with the power or virtue which he begot"
-printed_pages: [563, 564]
-pdf_pages: [153, 154]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 563–564"
+printed_pages: [563, 564, 565]
+pdf_pages: [153, 154, 155]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 563–565"
 line_start: 14645
 line_end: 14825
 has_scholion: true
@@ -76,6 +76,8 @@ Aliter potest dici, quod virtus dicit immediatiorem ordinationem ad actum quam p
 
 ### Scholion
 
+<!-- page 565 -->
+
 **I.** In solut. ad 4. respondetur ad quaestionem, quare non dicatur, Patrem operari per Spiritum S., sicut dicitur, ipsum operari per Filium. Certum est, Patrem communicare Spiritui S. eandem agendi virtutem, quam communicat Filio. Ratio igitur, quare unum dicatur, alterum non, inde tantum erui potest, quod soli Filio approprietur virtus, pro quo S. Bonav. duplicem affert rationem.
 
 **II.** De hac quaest. tractant B. Albert., hic a. 7. — Petr. a Tar., hic q. 2. a. 2. — Richard. a Med., hic a. 2. q. 1. ad 5. — Henr. Gand., S. a. 39. q. 7. — Dionys. Carth., hic q. 4.
@@ -99,9 +101,11 @@ Second, it is asked whether this locution is to be admitted: *The Father is powe
 
 4. Likewise, when it is said: *The Father works through the Son*, this preposition *per* ("through") imports either cause or instrument. Not instrument, because then the Son would not truly cooperate with the Father; and again, [the Father] would be in need[^4], if he were to act through an instrument: therefore [it is] in the account of cause. And if so, then the Son gives to the Father the power to work: therefore also the power of working[^5]. If you say that it does not state an account of causality but of sub-authority; then since the Holy Spirit likewise has sub-authority in working just as the Son does, by whatever account the Father is said to work through the Son, by the same account [he works] also through the Holy Spirit. If you say that this is said by appropriation; I ask the reason for the appropriation. For since operation is through power, and power is appropriated to the Father, not to the Son, it will not therefore be possible for *to work through the Son* to be appropriated[^6] to the Son.
 
+5.
+
 <!-- page 564 -->
 
-5. Likewise, since the immediate cause of operation is the will, and this is appropriated to the Holy Spirit, it seems that one ought rather to say[^7] *to work through the Holy Spirit*, than *through the Son*.
+Likewise, since the immediate cause of operation is the will, and this is appropriated to the Holy Spirit, it seems that one ought rather to say[^7] *to work through the Holy Spirit*, than *through the Son*.
 
 **On the contrary:**
 
@@ -130,6 +134,8 @@ Second, it is asked whether this locution is to be admitted: *The Father is powe
 In another way it can be said that virtue expresses a more immediate ordination to the act than power does, because power is ordained to the work through disposition, and disposition is appropriated to the Son, [and] therefore also disposed power[^16]. And thus all the points sought are clear.
 
 ### Scholion
+
+<!-- page 565 -->
 
 **I.** In the solution to [argument] 4, the question is answered why it is not said that the Father works through the Holy Spirit, just as it is said that he works through the Son. It is certain that the Father communicates to the Holy Spirit the same power of acting which he communicates to the Son. The reason therefore why the one is said and the other not, can only be drawn from this, that virtue is appropriated to the Son alone, for which St. Bonaventure offers a twofold reason.
 

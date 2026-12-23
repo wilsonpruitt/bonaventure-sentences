@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 649 -->
 
 ### Quaestio VI. *Utrum ordo caritatis attendatur penes effectum tantum, an simul penes affectum et effectum.*
@@ -31,9 +32,11 @@ Sexto et ultimo quaeritur, utrum ordo caritatis attendatur penes effectum tantum
 
 1. Primae Ioannis tertio[^1]: *Diligamus non verbo neque lingua, sed opere et veritate:* non est ergo vera dilectio, nisi sit in corde et opere, in affectu et in effectu: ergo pari ratione non est verus dilectionis ordo, nisi penes illorum utrumque attendatur.
 
-2. Item, Gregorius in quadam homilia[^2]: « Probatio dilectionis exhibitio est operis »: ergo ubi est maior operis exhibitio, ibi probatur maior esse dilectio, et e converso: si ergo caritas ordinata est in diligendo, videtur, quod ordinari debeat in corde et in facto.
+2. Item, Gregorius in quadam homilia[^2]: « Probatio
 
 <!-- page 650 -->
+
+dilectionis exhibitio est operis »: ergo ubi est maior operis exhibitio, ibi probatur maior esse dilectio, et e converso: si ergo caritas ordinata est in diligendo, videtur, quod ordinari debeat in corde et in facto.
 
 3. Item, ordinatio in *effectu* ortum habet ab ordinatione in *affectu:* si ergo caritas ordinari debet in *effectu,* necesse est, quod primo ordinetur in *affectu.* Sed caritas ordinata est quantum ad *effectum,* sicut patet per illud quod dicit Apostolus[^3]: *Operemur bonum ad omnes, maxime autem ad domesticos:* ergo necesse est, caritatem ordinatam esse quantum ad *affectum.*
 
@@ -67,9 +70,11 @@ Similiter et ex parte *effectus* distinguendum est. Nam quidam est effectus sive
 
 1. Ad illud enim quod primo obiicitur de affectu amicabili, qui est ad socium magis quam ad fratrem: iam patet responsio: quia illud intelligitur de affectu, qui est cuiusdam mulcebris complacentiae, ratione cuius plus delectatur homo habitare[^21] cum bono socio quam cum fratre vel cum consanguineo.
 
+2. Ad illud quod obiicitur de hoc, quod plus delectatur homo loqui cum amico quam loqui cum Deo; similiter iam patet responsio: quia talis delectatio
+
 <!-- page 652 -->
 
-2. Ad illud quod obiicitur de hoc, quod plus delectatur homo loqui cum amico quam loqui cum Deo; similiter iam patet responsio: quia talis delectatio sequitur sensibilem experientiam; et quia proximum suum videt, Deum autem non videt: hinc est, quod plus delectatur aliquando alloqui proximum quam orare Deum, licet multo plus Deum diligat quam amicum suum. Licet autem iste affectus in viris carnalibus, qui huic mundo dediti sunt, aliquo modo sit tolerabilis; in viris tamen spiritualibus, quorum est experiri, quam *suavis et dulcis est Dominus*[^22], valde est reprehensibilis et cum magna diligentia debet exstirpari.
+sequitur sensibilem experientiam; et quia proximum suum videt, Deum autem non videt: hinc est, quod plus delectatur aliquando alloqui proximum quam orare Deum, licet multo plus Deum diligat quam amicum suum. Licet autem iste affectus in viris carnalibus, qui huic mundo dediti sunt, aliquo modo sit tolerabilis; in viris tamen spiritualibus, quorum est experiri, quam *suavis et dulcis est Dominus*[^22], valde est reprehensibilis et cum magna diligentia debet exstirpari.
 
 3. Ad illud quod obiicitur, quod effectus non est in potestate nostra; dicendum, quod etsi non sit in potestate nostra effectum exterius impendere, est tamen in potestate nostra ipsum effectum velle; et quando voluntas perfecta est, pro facto reputatur[^23]: et ideo defectus potentiae in exsequendo non tollit ordinem caritatis, qui quantum ad effectum exteriorem habet attendi.
 

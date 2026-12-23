@@ -9,9 +9,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum nomen verbi recte sit translatum ad divina."
 title_en: "Whether the name 'word' is rightly transferred to divine matters"
-printed_pages: [489, 490, 491]
-pdf_pages: [79, 80, 81]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 489–491"
+printed_pages: [488, 489, 490, 491]
+pdf_pages: [78, 79, 80, 81]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 488–491"
 has_apparatus: true
 has_scholion: true
 line_start: 7142
@@ -29,7 +29,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 489 -->
+<!-- page 488 -->
 
 ### QUAESTIO IV. *Utrum nomen verbi recte sit translatum ad divina.*
 
@@ -38,6 +38,8 @@ Quarto quaeritur de translatione huius nominis *verbum* ad divina. Et quod nullo
 1. Omnis translatio est secundum similitudinem[^1]; sed nihil in creatura vanius est verbo, quia statim dum fit, transit et non est, *verbum autem Domini manet in aeternum*[^2]: ergo etc.
 
 2. Item, cum sit verbum intelligibile et sensibile secundum duplex *dicere*, quaeritur, quod istorum transferatur. Et quod non exterius, vult Augustinus decimo quinto *de Trinitate*[^3]: «Verbum exterius non est verbum, sed signum verbi»: ergo si Verbum divinum est verum verbum, ergo etc.
+
+<!-- page 489 -->
 
 3. Item, exterius verbum exit a dicente, Verbum autem divinum semper est in dicente, *ego in Patre*, dicit Veritas, Ioannis decimo quarto[^4]: ergo etc.
 
@@ -67,9 +69,11 @@ Translatio autem fit propter duo: una ratio est propter similitudinem expressam,
 
 Primum quidem est similitudo verbi creati ad increatum, ad quam insinuandam distinguit beatus Augustinus in libro decimo quinto *de Trinitate*[^13] verbum secundum triplicem differentiam. Nam unum est verbum sensibile, aliud est verbum intelligibile, tertium est verbum medium. Verbum sensibile attenditur in prolatione vocis, verbum intelligibile in cogitatione rei, verbum medium in cogitatione vocis. — Et est ordo, quia primo cogitat aliquid homo quid sit, secundo, qualiter debeat cogitatum pronuntiare, tertio pronuntiat.
 
-Sicut ergo ratio trinitatis reperitur in sensu, reperitur in ratione conversa ad sensum, reperitur et in ratione secundum se[^14], sic et ratio verbi. Et quemadmodum trinitas, in qua consistit expressa[^15] similitudo, non est in sensu, nec in inferiori parte rationis, sed in ratione secundum se; sic cum tripliciter dicatur *verbum*, in nullo consistit similitudo expressa, nisi in verbo intelligibili; et hoc est verbum, quod ad nullam pertinet linguam. Unde dicit[^16] quod «qui hoc potest videre, aliquo modo videt illius verbi similitudinem».
+Sicut ergo ratio trinitatis reperitur in sensu, reperitur in ratione conversa ad sensum, reperitur et in ratione secundum se[^14], sic et ratio verbi. Et quemadmodum trinitas, in qua consistit expressa[^15]
 
 <!-- page 490 -->
+
+similitudo, non est in sensu, nec in inferiori parte rationis, sed in ratione secundum se; sic cum tripliciter dicatur *verbum*, in nullo consistit similitudo expressa, nisi in verbo intelligibili; et hoc est verbum, quod ad nullam pertinet linguam. Unde dicit[^16] quod «qui hoc potest videre, aliquo modo videt illius verbi similitudinem».
 
 Similitudinem autem istius verbi ad illud assignat quantum ad tria, scilicet quantum ad emanationem sive originem, quantum ad dispositionem, quantum ad unionem. Nam haec tria in Filio Dei est considerare: originem, secundum quam dicitur filius; dispositionem aeternam, secundum quam dicitur mundus archetypus et ars plena omnium rationum viventium[^17]; et unionem, secundum quam dicitur homo factus.
 
@@ -91,7 +95,11 @@ Ad illud quod obiicitur ad oppositum, quod verbum intelligibile habet similitudi
 
 ### Scholion
 
-De translatione eiusque speciebus vide supra d. 22. q. 3, et S. Thom., S. I. q. 13. a. 6. — Cum argumenta ex utraque parte allata nimium importent, dum prima series probare nititur, quod nulla species creati verbi transferri debeat, alia vero, quod omnes species; hinc est quod S. Doctor ad utramque seriem argumentorum ponit aliquas restrictiones. — Responsio <!-- page 491 --> auctoris praeclara est, praesertim quod de similitudine et dissimilitudine inter verbum Dei et nostrum dicit; nonnulla magis explicantur per ea quae de differentia inter vestigium et imaginem etc. dicta sunt supra d. 3. p. I. q. 2, et p. II. a. 1. q. 1. 2.
+De translatione eiusque speciebus vide supra d. 22. q. 3, et S. Thom., S. I. q. 13. a. 6. — Cum argumenta ex utraque parte allata nimium importent, dum prima series probare nititur, quod nulla species creati verbi transferri debeat, alia vero, quod omnes species; hinc est quod S. Doctor ad utramque seriem argumentorum ponit aliquas restrictiones. — Responsio
+
+<!-- page 491 -->
+
+auctoris praeclara est, praesertim quod de similitudine et dissimilitudine inter verbum Dei et nostrum dicit; nonnulla magis explicantur per ea quae de differentia inter vestigium et imaginem etc. dicta sunt supra d. 3. p. I. q. 2, et p. II. a. 1. q. 1. 2.
 
 Alex. Hal., S. p. I. q. 62. m. 1. a. 1. 3. — S. Thom., quaestionem tangit hic q. 2. a. 1; S. 1. q. 34. a. 1; *de Veritate* q. 4. a. 1. — B. Albert., hic a. 3. 4. 7. — Petr. a Tar., hic q. 2. a. 1. quaestiunc. 1. 2. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., hic. 2. princ. q. 1. — Henr. Gand., a. 59. q. 2. passim, praesertim n. 41.
 

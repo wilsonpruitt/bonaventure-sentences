@@ -94,6 +94,7 @@ Quoad *primam* quaestionem annexam cfr. Alex. Hal., S. p. I. q. 18. m. 10. a. 2.
 ---
 
 ## English
+
 <!-- page 832 -->
 
 ### Question VI. *Whether evil is of the complement of the universe.*
@@ -114,7 +115,11 @@ Sixthly and lastly it is asked whether evil is of the complement of the universe
 
 2. Likewise, Augustine in book III *On Free Choice*[^7], speaking of the perfection of the universe, says: « Whatever better thing occurs to you by true reason, know that the Maker of all has made it ». If therefore he did not make the world with evils, but without evils, then the world without evils was more perfect than with evils: therefore evil is not of the perfection of the universe.
 
-3. Likewise, by *reason* [it appears so], because « that is whiter which is more unmixed with black »[^8], therefore [that is] more beautiful and better which is more unmixed with evil; but if in the world there were no evil, then the universe would be more unmixed with evils, therefore better, therefore more perfect: therefore the ordering of evil is not of the complement of the universe.
+3. Likewise, by *reason* [it appears so],
+
+<!-- page 833 -->
+
+because « that is whiter which is more unmixed with black »[^8], therefore [that is] more beautiful and better which is more unmixed with evil; but if in the world there were no evil, then the universe would be more unmixed with evils, therefore better, therefore more perfect: therefore the ordering of evil is not of the complement of the universe.
 
 4. Likewise, « *the good and the beautiful are the same* », as Dionysius says[^9]; therefore what is the privation of good is the privation of the beautiful; but evil is the privation of good: therefore [it] is the privation of the beautiful, therefore evil disfigures. But what disfigures and defiles does not pertain to beauty or to ornament: therefore neither [does] evil or the ordering of evil.
 

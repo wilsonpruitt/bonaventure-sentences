@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk. This quaestio opens a fresh per-page footer band at p.870 (nothing is carried over from a2-q1).
-
 <!-- page 870 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk. This quaestio opens a fresh per-page footer band at p.870 (nothing is carried over from a2-q1).
 
 ### Quaestio II. *Utrum liceat iurare per aliquod creatum.*
 

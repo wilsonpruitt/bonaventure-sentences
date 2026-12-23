@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 959 -->
 
 ### Articulus I. *De mitigatione poenae damnatorum.*
@@ -58,9 +59,11 @@ Rationes igitur ostendentes, quod est ibi mitigatio, omnes procedunt secundum is
 
 Ad oppositum responderi potest per unicam distinctionem.
 
-*Ad 1. 2. 3.* Ad illud ergo quod obiicitur de Scriptura, quae dicit, quod tantum, et quod duplum, et quod amplius; ad illa omnia respondendum, quod est comparare delectationem ad poenam secundum duplicem comparationem: aut secundum *intensionem huius* in genere *poenae,* et *illius* in genere *delectationis;* et sic multo maior est *poena* quam *delectatio*, nec est ibi proportio, sed excessus. Est iterum comparare hoc ad illud secundum rationem *meriti* vel *demeriti;* et sic dico, quod *meritum* delectationis inordinatae excedit *poenam*, quia dignus esset amplius puniri. Servatur ergo in punitione *proportionalitas*, quia magnae culpae magna infligitur poena; sed non *proportio*, quia quantum ad *intensionem* et *durationem* poena excedit culpam, sed quantum ad *meritum* culpa poenam[^p960-1].
+*Ad 1. 2. 3.* Ad illud ergo quod obiicitur de Scriptura, quae dicit, quod tantum, et quod duplum, et quod amplius; ad illa omnia respondendum, quod est comparare delectationem ad poenam secundum duplicem comparationem: aut secundum *intensionem huius* in genere *poenae,* et *illius* in genere *delectationis;* et sic multo maior est *poena* quam *delectatio*, nec est ibi proportio, sed excessus. Est iterum comparare hoc ad illud secundum rationem *meriti* vel *demeriti;*
 
 <!-- page 960 -->
+
+et sic dico, quod *meritum* delectationis inordinatae excedit *poenam*, quia dignus esset amplius puniri. Servatur ergo in punitione *proportionalitas*, quia magnae culpae magna infligitur poena; sed non *proportio*, quia quantum ad *intensionem* et *durationem* poena excedit culpam, sed quantum ad *meritum* culpa poenam[^p960-1].
 
 *Ad 4.* Et per hoc patet prima ratio: quia, etsi delectatio sit momentanea, quia tamen offenditur ea bonum infinitum, meretur poenam aeternam[^p960-2].
 

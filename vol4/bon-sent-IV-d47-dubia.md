@@ -24,12 +24,12 @@ format_version: 1
 
 ## Latin
 
+<!-- page 980 -->
+
 > **Nota de numeratione apparatus.** Quaracchi restarts its footnote numbering on every printed
 > page. This chunk spans two printed pages, so the apparatus below is page-qualified: notes 10 and
 > 11 of page 980, and notes 1 through 7 of page 981. Notes 1 through 9 of page 980 anchor in the
 > preceding chunk (art. II, q. 4) and are rendered there.
-
-<!-- page 980 -->
 
 ### Dubia circa litteram Magistri.
 
@@ -37,9 +37,11 @@ format_version: 1
 
 In parte ista sunt dubitationes circa litteram, et primo quaeritur de hoc quod dicit, quod *illi saltem verba iudicis audient, qui saltem fidem verbo tenuere.* Videtur enim falsum dicere: quia qui fidem habuit et non fecit quod fides dictavit, gravius peccavit, sicut dicitur secundae Petri secundo[^p980-10]; similiter Lucas: *Facta sunt novissima hominis illius peiora prioribus*: ergo ipsi sunt minus digni: ergo nec verba iudicis debent audire, sicut nec infideles.
 
-**Respondeo:** Dicendum, quod sicut Ecclesia iudicat illos quos aliquando regeneravit unda baptismatis — alios vero minime[^p980-11] — propter hoc quod aliquo modo sunt facti de Ecclesia; ita sponsus Ecclesiae filios, ut ostendat, eos falso gestasse characterem. Unde quia de aliis satis apparet, quod a Dei regno sint excludendi propter defectum signaculi Christi; hos necesse est argui, ut pateat, eos falso signaculum Christi gestasse.
+**Respondeo:** Dicendum, quod sicut Ecclesia iudicat illos quos aliquando regeneravit unda baptismatis — alios vero minime[^p980-11] — propter hoc quod aliquo modo sunt facti de Ecclesia; ita sponsus Ecclesiae
 
 <!-- page 981 -->
+
+filios, ut ostendat, eos falso gestasse characterem. Unde quia de aliis satis apparet, quod a Dei regno sint excludendi propter defectum signaculi Christi; hos necesse est argui, ut pateat, eos falso signaculum Christi gestasse.
 
 Quod obiicitur, quod minus merentur; dicendum, quod credentibus prodest ex parte credidisse pro tempore, quo fuerunt in fide, pro alio autem tempore nocet; et pro primo tempore, quia habuerunt assensum et crediderunt verbo Dei, merentur audire verbum Dei; sed quoniam in bono coepto non permanserunt, ideo verbum eruditionis convertitur eis in verbum redargutionis[^p981-1].
 
@@ -73,9 +75,11 @@ Item quaeritur de hoc quod dicit: *Quibusdam videtur, quod sint tortores in poen
 
 In this part there are doubts concerning the text, and first it is asked about this which he says, that *those at least will hear the words of the Judge, who at least held the faith in word.* For it seems that he says something false: because he who had faith and did not do what faith dictated sinned more gravely, as is said in the second [chapter] of the second [Epistle] of Peter[^p980-10]; likewise Luke: *The last things of that man are made worse than the first*: therefore they are less worthy: therefore neither ought they to hear the words of the Judge, just as neither do the unbelievers.
 
-**I respond:** It must be said that, just as the Church judges those whom the water of baptism at some time regenerated — but others by no means[^p980-11] — on account of this, that they have in some manner been made [members] of the Church; so the Bridegroom [judges] the sons of the Church, in order that He may show that they falsely bore the character. Hence, since concerning the others it is sufficiently evident that they are to be excluded from the kingdom of God on account of the lack of the seal of Christ, these must needs be arraigned, so that it may be manifest that they falsely bore the seal of Christ.
+**I respond:** It must be said that, just as the Church judges those whom the water of baptism at some time regenerated — but others by no means[^p980-11] — on account of this, that they have in some manner been made [members] of the Church;
 
 <!-- page 981 -->
+
+so the Bridegroom [judges] the sons of the Church, in order that He may show that they falsely bore the character. Hence, since concerning the others it is sufficiently evident that they are to be excluded from the kingdom of God on account of the lack of the seal of Christ, these must needs be arraigned, so that it may be manifest that they falsely bore the seal of Christ.
 
 To what is objected, that they merit less, it must be said that it profits believers to have believed in part, for the time in which they were in the faith, but for the other time it harms them; and for the first time, because they had assent and believed the word of God, they merit to hear the word of God; but since they did not remain in the good begun, therefore the word of instruction is turned for them into a word of reproof[^p981-1].
 

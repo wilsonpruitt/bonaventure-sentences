@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 173 -->
 
 ### Quaestio II. *Utrum haec sit admittenda: Deus factus est homo.*
@@ -60,9 +61,9 @@ Secundo quaeritur, utrum haec sit admittenda: Deus factus est homo. Et quod sic,
 
 (*Conclusio 1*) Et primus quidem sensus est verus et consuetus secundum sensum[^9b] communem, non tamen est secundum locutionis virtutem; quia hoc participium, quod est *factus*, cum sit masculini generis et adiectivum et adiective retentum, non potest ponere rem suam circa copulatum, sed necessario ponit, quantum est de virtute sermonis, circa subiectum, vel circa praedicatum.
 
-<!-- page 175 -->
-
 (*Conclusio 2*) Secundus autem sensus verus quidem est et haberi potest per sermonis virtutem et proprietatem, est tamen praeter usum communem. Cum enim dicimus, quod Deus factus est homo, non volumus dicere, quod Deus sit homo, qui productus est, sed volumus exprimere ipsam incarnationem sive unionem divinae naturae ad humanam.
+
+<!-- page 175 -->
 
 (*Conclusio 3*) Tertius vero sensus habetur et secundum usum communem et secundum locutionis proprietatem, habet tamen in se aliquid proprietatis et aliquid improprietatis. (*Notandum*) Et hoc patet, quia, cum dicitur: iste factus est bonus, vel huiusmodi, hoc participium *factus* tria importat, videlicet *antecessionem* ex parte subiecti, et *inceptionem* ex parte praedicati, et *transmutationem* ex parte utriusque, quantum[^1c] est ex vi sermonis, pro eo quod *factum esse* implicat *fieri*. In proposito autem est reperire *antecessionem* ex parte subiecti, et *inceptionem* ex parte praedicati, sed non est reperire *transmutationem* in supposito Dei; et ideo *factus* hic cadit a propria significatione quantum ad tertiam conditionem, nec importat *transmutationem*, sed *unionem*; nec significatur, quod Filius Dei sit suppositum transmutationis, cum dicitur: Deus factus est homo, sed quod est suppositum naturae factae et sibi unitae.
 

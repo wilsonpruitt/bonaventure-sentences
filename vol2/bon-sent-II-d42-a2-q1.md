@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum peccatum veniale et mortale conveniant in aversione"
 title_en: "Whether venial and mortal sin agree in aversion"
-printed_pages: [964, 965, 966]
-pdf_pages: [986, 987, 988]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 964–966"
+printed_pages: [964, 965, 966, 967]
+pdf_pages: [986, 987, 988, 989]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 964–967"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF (printed pp.964–966, PDF 986–988; ARTICULUS II opener folded in), fresh literal English, full per-page-restart apparatus (25 entries: p.964 ²–⁸ picked up, p.965 1–10, p.966 1–8), scholion I–II from PDF (2026-05-31)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 964 -->
 
 ### Articulus II. *De comparatione peccati venialis ad mortale.*
@@ -73,9 +74,11 @@ Et istud melius patet, si modum attendamus, per quem homo dicitur averti a Deo e
 
 1. Ad illud ergo quod primo obiicitur, quod peccatum est desertio; dicendum, quod si ista definitio detur pro peccato mortali, *desertio* stat ibi pro *aversione.* Si autem detur pro quolibet peccato, *desertio* dicit quandam *elongationem* et *retardationem*[^16]. — Posset tamen dici, quod non dicitur ibi peccatum desertio Dei, sed desertio cuiuscumque boni, quod spectat ad rectitudinem. Quamvis ergo in veniali peccato non sit desertio Dei, est tamen desertio alicuius *bonae circumstantiae* circa actum, ex cuius defectu incidit veniale peccatum[^17]. Et in hoc communicant tam veniale quam mortale peccatum, quia utrumque privat aliquod bonum. Sed in hoc differunt, quod mortale privat aliquem actum vel circumstantiam necessariam ad salutem, veniale vero non.
 
+2. Ad illud quod obiicitur, quod veniale est[^18] *contra Dei prohibitionem;* dicendum, quod illud *proprie* dicitur esse *contra Dei prohibitionem,* ad cuius oppositum obligat prohibitio; veniale autem non est huiusmodi, et ideo non est directe *prohibitum.*
+
 <!-- page 966 -->
 
-2. Ad illud quod obiicitur, quod veniale est[^18] *contra Dei prohibitionem;* dicendum, quod illud *proprie* dicitur esse *contra Dei prohibitionem,* ad cuius oppositum obligat prohibitio; veniale autem non est huiusmodi, et ideo non est directe *prohibitum.* Est tamen ipsi prohibitioni annexum, et magis proprie debet dici *cohibitum,* quam *prohibitum.* Et hoc patet, quia, cum Deus prohibet concupiscentiam dicens[^1]: *Non concupisces;* non prohibet primum motum concupiscentiae, sed concupiscentiae progressum, secundum illud Ecclesiastici decimo octavo: *Fili, post concupiscentias tuas non eas;* sed dum prohibet, hominem ire post motum concupiscentiae, hoc ipso manifestat, quod concupiscentiae motus non est bonus nec Deo placitus.
+Est tamen ipsi prohibitioni annexum, et magis proprie debet dici *cohibitum,* quam *prohibitum.* Et hoc patet, quia, cum Deus prohibet concupiscentiam dicens[^1]: *Non concupisces;* non prohibet primum motum concupiscentiae, sed concupiscentiae progressum, secundum illud Ecclesiastici decimo octavo: *Fili, post concupiscentias tuas non eas;* sed dum prohibet, hominem ire post motum concupiscentiae, hoc ipso manifestat, quod concupiscentiae motus non est bonus nec Deo placitus.
 
 3. Ad illud quod obiicitur, quod amor inferioris pulcritudinis polluit animam; dicendum, quod anima dupliciter habet pollui: aut macula *mortalis*[^2b] peccati, quae quidem *expellit* nitorem gratiae; aut macula *venialis* peccati, quae quodam modo *retardat* actum dilectionis gratuitae. Et prima pollutio est per mortale et facit ad deformationem imaginis, quia aufert ei formam, scilicet imaginem recreationis. Secunda vero est pollutio venialis, quae, etsi aliquo modo polluat, non tamen animam deformat, quia stat simul cum gratia, quae animam informat.
 
@@ -88,7 +91,11 @@ Et istud melius patet, si modum attendamus, per quem homo dicitur averti a Deo e
 ### Scholion
 **I.** Non omnia peccata ex natura sua esse mortalia, sed aliqua esse venialia, fide catholica constat (Concil. Trid. Sess. VI. c. 11.). Circa hunc articulum, praeter Wiclefum et novatores saeculi XVI, erravit etiam Baius, ut patet ex eius propositione 20. condemnata: « Nullum est peccatum ex natura sua veniale, sed omne peccatum meretur poenam aeternam ». — De divisionibus variis peccatorum cfr. hic dub. 2. — De triplici peccato veniali, et quomodo veniale fieri possit mortale, vide IV. Sent. d. 16. p. II. a. 3. q. 1, d. 17. p. II. dub. 7.
 
-Variis loquendi modis utuntur antiqui magistri, ut distinguant veniale peccatum a mortali, qui tamen, secundum mentem auctorum explicati, idem dicunt. Quod igitur hic in corp. dicitur, scilicet, veniale peccatum non esse directe contra Dei mandatum, sed praeter illud, quod etiam a S. Thoma (S. 1. II. q. 88. a. 1. ad 1.) repetitur; hoc explicatur per contextum ac in solutionibus ad 1. 2. 5. 6; et eo sensu intelligitur, quod non sit ita contra legem, ut finis legis et plenitudo eius, quae est caritas, elidatur. — Observatione autem digna est explicatio in solut. ad 4, quomodo voluntas in actu se convertere possit ad unum, et ad aliud in habitu.
+Variis loquendi modis utuntur antiqui magistri, ut distinguant
+
+<!-- page 967 -->
+
+veniale peccatum a mortali, qui tamen, secundum mentem auctorum explicati, idem dicunt. Quod igitur hic in corp. dicitur, scilicet, veniale peccatum non esse directe contra Dei mandatum, sed praeter illud, quod etiam a S. Thoma (S. 1. II. q. 88. a. 1. ad 1.) repetitur; hoc explicatur per contextum ac in solutionibus ad 1. 2. 5. 6; et eo sensu intelligitur, quod non sit ita contra legem, ut finis legis et plenitudo eius, quae est caritas, elidatur. — Observatione autem digna est explicatio in solut. ad 4, quomodo voluntas in actu se convertere possit ad unum, et ad aliud in habitu.
 
 De hac quaestione auctores (plerumque sub aliis titulis): Alex. Hal., S. p. II. q. 108. m. 2. 4. — Scot., in utroque Scripto, II. Sent. d. 21. q. 1. et aliis locis collectis ab Hier. de Montefortino, t. III. q. 88. a. 2. — S. Thom., hic q. 1. a. 3. 4; S. loc. et art. cit.; de Malo, q. 7. a. 1. — B. Albert., hic a. 3; S. p. II. tr. 18. q. 114. m. 4. a. 3. 4. — Petr. a Tor., hic q. 2. a. 2. — Richard. a Med., de hoc et seq. q. hic a. 2. q. 2. — Aegid. R., hic q. 1. a. 3. — Durand., hic q. 6. — Dionys. Carth., de hac et seq. q. hic q. 3.
 

@@ -52,9 +52,11 @@ Secundo quaeritur de numeratione illius nominis *essentia*. Et quod non numeretu
 
 > **Conclusio.** *Essentia non numeratur in divinis, quia una eademque natura non numerata est in tribus personis.*
 
-**Respondeo:** Dicendum, quod in omni substantia, cuius est esse et operari, necessario intelligimus naturam et habentem naturam. Cum ergo hoc[^10] sit in Deo, intelligimus in Deo naturam et habentem naturam. Et naturam dicimus substantiam vel essentiam; habentem naturam dicimus personam. Quoniam[^11] ergo in creatura rationali contingit, unam personam habere plures naturas, scilicet corporalem et spiritualem: sic a contrario sensu in Deo propter summam simplicitatem contingit, unam naturam haberi a pluribus, quoniam contingit eam haberi alio et alio modo; et hoc non potest esse ab eodem.
+**Respondeo:** Dicendum, quod in omni substantia, cuius est esse et operari, necessario intelligimus naturam et habentem naturam. Cum ergo hoc[^10] sit in Deo, intelligimus in Deo naturam et habentem naturam. Et naturam dicimus substantiam vel essentiam; habentem naturam dicimus personam. Quoniam[^11] ergo in creatura rationali contingit, unam personam habere plures naturas, scilicet corporalem et spiritualem: sic a contrario sensu in Deo propter summam simplicitatem contingit, unam naturam
 
 <!-- page 414 -->
+
+haberi a pluribus, quoniam contingit eam haberi alio et alio modo; et hoc non potest esse ab eodem.
 
 Quia ergo una tantum est natura habita et non numerata, ideo tantum dicitur una substantia et essentia; quia vero plures habentes, ideo plures personae, nulla omnino repugnantia existente.
 

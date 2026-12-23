@@ -8,9 +8,9 @@ quaestio: 3
 type: quaestio
 title_la: "Quibus modis facta sit missio visibilis"
 title_en: "By what modes the visible mission was made"
-printed_pages: [283, 284]
-pdf_pages: [385, 386]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 283–284"
+printed_pages: [283, 284, 285]
+pdf_pages: [385, 386, 387]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 283–285"
 has_scholion: true
 has_apparatus: true
 line_start: 51432
@@ -78,6 +78,8 @@ Si autem quaeratur, unde veniebat talis unio; dicendum, quod *dispositive* a pro
 *Ad 6.* Ad illud quod ultimo quaeritur, quare tot modis apparuit Spiritus sanctus; dicendum, quod apparitio Spiritus sancti fuit ad manifestandam plenitudinem redundantiae, ut prius habitum est[^23]; et quoniam redundantia potest esse tripliciter, ideo tribus modis apparuit. Potest enim esse haec plenitudo *per redemptionem*; et ita fuit in Christo, et haec est perfecta gratia per omnem modum. Ideo in Christo apparuit in columba, quia[^24] erat pretium redemptionis primogenitorum et erat animal integrum et perfectum. Potest etiam esse *per vitae influentiam* quantum ad sensum et motum, et hoc mediantibus Sacramentis; et haec plenitudo est in sacerdotibus, et ideo datus est eis Spiritus sanctus in specie flatus, Ioannis vigesimo[^25]: *Insufflavit in eos dicens: Accipite Spiritum sanctum: quorum remiseritis peccata* etc. Potest etiam tertio modo esse *per cognitionis administrationem* sive doctrinam; et haec plenitudo est in Apostolis et Doctoribus, et ideo Spiritus sanctus apparuit eis in linguis igneis[^26]. Ex his patet responsio et sufficientia modorum apparendi et obiectorum.
 
 ### Scholion
+
+<!-- page 285 -->
 
 **I.** In hac una quaestione quatuor problemata solvuntur: 1. quot sint missiones et Filii et Spiritus sancti; 2. quare Filio una et Spiritui sancto plures attribuantur; 3. quare et quo modo Filius apparuerit ut unitus, scilicet unione hypostatica, Spiritus sanctus autem tantum ut « signatum in signo »; 4. cur Filius, factus homo, sit se ipso minor, non vero Spiritus sanctus respectu sui signi (in solut. ad 2.).
 

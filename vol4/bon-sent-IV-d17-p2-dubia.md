@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 448 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -36,11 +37,7 @@ In parte ista sunt dubitationes circa litteram, et primo de hoc quod dicit Magis
 
 Item quaeritur de hoc quod dicit: *Quod defendi non potest absolvi potest sive ablui.* Videtur enim male dicere, quia nullum peccatum potest rationabiliter defendi; quare ergo dicit, quod defendi non potest?
 
-**Respondeo:** Dicendum, quod defensionem hic vocat excusationem[^p448-4]; et aliqua sunt peccata, quae sunt possibilia defendi, quia possunt excusari, et hoc ipso digna sunt venia; peccata vero, quae non possunt excusari de se, possunt habere ablutionem et absolutionem merito lacrymarum. Vult ergo dicere, quod non est aliquod peccatum tam grave, quod per lacrymas non fiat excusabile; nec aliquod ita pudorosum, quin verus dolor contritionis faciat confiteri. Et fletus et lacrymatio «consulit veniae»[^p448-5], dum impetrat veniam; «et verecundiae», dum reddit peccatorem excusabilem, vel facit eum verecundiam vincere, ob quam non audebat confiteri. Et ita Ambrosius non intendit excludere confessionem,
-
-<!-- page 449 -->
-
-sed persuadere veram contritionem. Et sic patet intellectus auctoritatis et continuatio litterae[^p448-6].
+**Respondeo:** Dicendum, quod defensionem hic vocat excusationem[^p448-4]; et aliqua sunt peccata, quae sunt possibilia defendi, quia possunt excusari, et hoc ipso digna sunt venia; peccata vero, quae non possunt excusari de se, possunt habere ablutionem et absolutionem merito lacrymarum. Vult ergo dicere, quod non est aliquod peccatum tam grave, quod per lacrymas non fiat excusabile; nec aliquod ita pudorosum, quin verus dolor contritionis faciat confiteri. Et fletus et lacrymatio «consulit veniae»[^p448-5], dum impetrat veniam; «et verecundiae», dum reddit peccatorem excusabilem, vel facit eum verecundiam vincere, ob quam non audebat confiteri. Et ita Ambrosius non intendit excludere confessionem, sed persuadere veram contritionem. Et sic patet intellectus auctoritatis et continuatio litterae[^p448-6].
 
 ### Dub. III
 
@@ -52,7 +49,11 @@ Item quaeritur de hoc quod dicit: *Non dico, quod confitearis conservo tuo, ut t
 
 Item quaeritur de hoc quod dicit: *Nescientibus aliis, ipsi in se voluntariae excommunicationis sententiam ferunt.* Videtur enim male dicere, quia nullus potest se ipsum excommunicare. — Item, quantumcumque aliquis se puniat, nisi per iudicium sacerdotis non potest reconciliari.
 
-**Respondeo:** Dicendum est, quod loquitur de notitia, qua quis novit ut homo. Aliquis tamen novit ut Deus, ad cuius arbitrium homo dicitur[^p448-9] ferre in se excommunicationis sententiam, quando ab aliquo se arcet propria voluntate, a quo arcetur excommunicatus invitus, utpote a locis sacratis et participatione eucharistiae. — Et si tu obiicias, quod nemo debet se privare illo Sacramento, cum sit medicina; dicendum, quod dilatio medicinae, ut melior fiat praeparatio, potius est promotio quam retractio a bono. Ad illud autem Sacramentum maxime praeparatur homo per desiderium et per reverentiam; et quando aliquamdiu[^p449-1] se retrahit, tunc desiderabilius sumit et reverentius accedit, maxime ille qui a peccato resurgit; et ideo hoc dicit.
+**Respondeo:** Dicendum est, quod loquitur de notitia, qua quis novit ut homo. Aliquis tamen novit ut Deus, ad cuius arbitrium homo dicitur[^p448-9] ferre in se excommunicationis sententiam, quando ab aliquo se arcet propria voluntate, a quo arcetur excommunicatus invitus, utpote a locis sacratis et participatione eucharistiae. — Et si tu obiicias, quod nemo debet se privare illo Sacramento, cum
+
+<!-- page 449 -->
+
+sit medicina; dicendum, quod dilatio medicinae, ut melior fiat praeparatio, potius est promotio quam retractio a bono. Ad illud autem Sacramentum maxime praeparatur homo per desiderium et per reverentiam; et quando aliquamdiu[^p449-1] se retrahit, tunc desiderabilius sumit et reverentius accedit, maxime ille qui a peccato resurgit; et ideo hoc dicit.
 
 ### Dub. V
 
@@ -98,11 +99,7 @@ In this section there are doubts concerning the text, and first about this, that
 
 Likewise it is asked about this, that he says: *That which cannot be defended can be absolved or washed away.* For it seems to be said badly, because no sin can be reasonably defended; why therefore does he say that it cannot be defended?
 
-**I respond:** It must be said that he here calls "defense" excuse[^p448-4]; and there are some sins which it is possible to defend, because they can be excused, and by this very fact are worthy of pardon; but sins which cannot be excused of themselves can have washing-away and absolution by the merit of tears. He means therefore to say that there is no sin so grave that it does not become excusable through tears; nor any so shameful but that true sorrow of contrition makes [one] confess [it]. And weeping and lamentation «is advisable for pardon»[^p448-5], while it obtains pardon; «and for shame», while it renders the sinner excusable, or makes him overcome the shame on account of which he did not dare to confess. And so Ambrose does not intend to exclude confession,
-
-<!-- page 449 -->
-
-but to persuade [to] true contrition. And thus the sense of the authority and the continuation of the text is plain[^p448-6].
+**I respond:** It must be said that he here calls "defense" excuse[^p448-4]; and there are some sins which it is possible to defend, because they can be excused, and by this very fact are worthy of pardon; but sins which cannot be excused of themselves can have washing-away and absolution by the merit of tears. He means therefore to say that there is no sin so grave that it does not become excusable through tears; nor any so shameful but that true sorrow of contrition makes [one] confess [it]. And weeping and lamentation «is advisable for pardon»[^p448-5], while it obtains pardon; «and for shame», while it renders the sinner excusable, or makes him overcome the shame on account of which he did not dare to confess. And so Ambrose does not intend to exclude confession, but to persuade [to] true contrition. And thus the sense of the authority and the continuation of the text is plain[^p448-6].
 
 ### Doubt III
 
@@ -114,7 +111,11 @@ Likewise it is asked about this, that he says: *I do not say that you should con
 
 Likewise it is asked about this, that he says: *Without others knowing, they bear against themselves the sentence of a voluntary excommunication.* For it seems to be said badly, because no one can excommunicate himself. — Likewise, however much one punishes himself, he cannot be reconciled except through the judgment of a priest.
 
-**I respond:** It must be said that he speaks of the knowledge by which one knows as a man. Yet someone knows as God, at whose judgment a man is said[^p448-9] to bear against himself the sentence of excommunication, when he debars himself from someone by his own will, from whom the excommunicate is debarred unwilling, namely from holy places and the participation of the Eucharist. — And if you object that no one ought to deprive himself of that Sacrament, since it is a medicine; it must be said that the deferring of the medicine, that a better preparation may be made, is rather a promotion than a withdrawal from the good. Now for that Sacrament a man is most prepared through desire and through reverence; and when he withdraws himself for some time[^p449-1], then he takes [it] more desirously and approaches more reverently, especially he who rises from sin; and therefore he says this.
+**I respond:** It must be said that he speaks of the knowledge by which one knows as a man. Yet someone knows as God, at whose judgment a man is said[^p448-9] to bear against himself the sentence of excommunication, when he debars himself from someone by his own will, from whom the excommunicate is debarred unwilling, namely from holy places and the participation of the Eucharist. — And if you object that no one ought to deprive himself of that Sacrament, since it is a medicine;
+
+<!-- page 449 -->
+
+it must be said that the deferring of the medicine, that a better preparation may be made, is rather a promotion than a withdrawal from the good. Now for that Sacrament a man is most prepared through desire and through reverence; and when he withdraws himself for some time[^p449-1], then he takes [it] more desirously and approaches more reverently, especially he who rises from sin; and therefore he says this.
 
 ### Doubt V
 

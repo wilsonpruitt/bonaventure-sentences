@@ -7,9 +7,9 @@ pars: 2
 type: divisio
 title_la: "Divisio textus distinctionis XIX partis secundae"
 title_en: "Division of the text of Distinction XIX, Part 2"
-printed_pages: [354, 355]
-pdf_pages: [456, 457]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 354–355"
+printed_pages: [354]
+pdf_pages: [456]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 354"
 has_scholion: false
 has_apparatus: true
 line_start: 62050
@@ -50,8 +50,6 @@ Item secunda pars, in qua ostendit, quod in divinis non cadit ratio universalis 
 *Quod autem Ioannes dicit* etc. Haec est tertia particula in qua ostendit, quod in divinis non cadit ratio numeri, et haec pars habet quatuor partes. In prima, praemisso quod in aequalitate personarum non cadit ratio numeri, ostendit, quibus modis differre numero non conveniat personis, et quibus modis conveniat. In secunda ostendit, quod in divinis personis tanta est magnitudo in una persona, quanta in tribus, ibi: *Sciendum est ergo.* In tertia ostendit, quod Deus non potest dici triplex sive multiplex, ibi: *Praeterea, cum Deus dicatur trinus.* In quarta ostendit differentiam inter pluralitatem, quae est in Trinitate, et pluralitatem[^9] quae est in creaturis corporalibus, ultimo capitulo: *In rebus corporeis non tantum* etc.
 
 Et notandum, quod tota summa et fundamentum totius distinctionis in hoc verbo consistit, quod divina essentia est magnitudo una non multiplicata, et tota non divisa est in qualibet personarum; ideo necesse est, quod personae sint omnino aequales in[^10] magnitudine. Nec potest ibi cadere ratio totius universalis, quia illud multiplicatur in partibus: nec totius integri, quia illud dividitur in partes nec est totum in qualibet parte; et ita nec ratio materialis principii, nec ratio numeri.
-
-<!-- page 355 -->
 
 ### TRACTATIO QUAESTIONUM.
 

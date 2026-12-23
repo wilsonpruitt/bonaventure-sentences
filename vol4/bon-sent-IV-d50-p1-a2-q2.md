@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1041 -->
 
 ### Quaestio II. *Utrum in damnatis erunt tenebrae spirituales quoad actum cognoscendi.*
@@ -36,9 +37,11 @@ Secundo quaeritur, utrum erunt ibi tenebrae spirituales quantum ad actum cognosc
 
 1. Quia caeco, ubicumque est, est tenebra; sed mali et damnati sunt excaecati per malitiam, Sapientiae secundo[^p1041-8]: *Excaecavit eos malitia eorum*: ergo si ibi crescit malitia, ergo et caecitas.
 
-2. Item, Augustinus dicit super Psalmum sextum[^p1041-9]: « Ibi tenebrae exteriores erunt, quia penitus extra Deum erunt. Quid enim est extra Deum esse, nisi in summa caecitate esse »? Ergo erunt in summa caecitate; et si hoc, nulla ergo erit ibi illuminatio spiritualis.
+2. Item, Augustinus dicit super Psalmum sextum[^p1041-9]: « Ibi tenebrae exteriores erunt, quia penitus extra Deum erunt. Quid enim est
 
 <!-- page 1042 -->
+
+extra Deum esse, nisi in summa caecitate esse »? Ergo erunt in summa caecitate; et si hoc, nulla ergo erit ibi illuminatio spiritualis.
 
 3. Item, sicut intellectiva nata est illuminari ad verum, ita affectiva inflammari ad bonum; sed affectiva omnino privatur calore sive amore boni: ergo cognitiva lumine veri[^p1042-1].
 

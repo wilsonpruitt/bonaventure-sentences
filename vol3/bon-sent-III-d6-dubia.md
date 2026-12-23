@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 164 -->
 
 ## DUBIA CIRCA LITTERAM MAGISTRI.
@@ -43,9 +44,12 @@ Item circa tertiam opinionem, quae ibi ponitur: *Sunt et alii, qui in incarnatio
 Primum vero, cum dicit: *Ex carne et anima aliquam substantiam compositam diffitentur.* (*Primum.*) Et illud convincitur esse[^6] improbabile, quoniam ex forma et materia resultat unum compositum. Si ergo anima habet naturalem inclinationem ad corpus sicut ad propriam materiam, quam perficit; necessarium erat, ex anima et carne in Christo aliquod tertium constitui. Illud autem aut est *substantia*, aut *accidens*; accidens non; constat, quia substantia non est pars accidentis[^7]: necesse est igitur, quod fiat inde substantia.
 
 Aliud improbabile est in hoc quod dicit: *Illis duobus velut indumento Verbum Dei vestiretur, ut mortalium oculis congruenter appareret.* (*Secundum.*) Si enim hoc verum esset, cum anima non appareat oculis, non assumsisset animam. Et iterum, si Christus apparebat esse homo, et non erat verus homo, alius apparebat, quam esset: ergo aliqua falsitas et aliqua deceptio fuit in Christo, quod omnino absurdissimum est. Veritas enim nec falli potest nec fallere[^8].
+
+Item, tertium improbabile est in hoc quod dicit, illa *duo in singularitatem personae Verbum Dei assumsisse, quia illis duobus accidentibus non est personarum numerus auctus.* (*Tertium.*) Si enim hoc verum esset, cum columba, in qua Spiritus sanctus apparuit, non auxerit numerum personarum in divinis; assumta est[^1b] in unitatem personae, quod nefarium
+
 <!-- page 165 -->
 
-Item, tertium improbabile est in hoc quod dicit, illa *duo in singularitatem personae Verbum Dei assumsisse, quia illis duobus accidentibus non est personarum numerus auctus.* (*Tertium.*) Si enim hoc verum esset, cum columba, in qua Spiritus sanctus apparuit, non auxerit numerum personarum in divinis; assumta est[^1b] in unitatem personae, quod nefarium est dicere. Et iterum, cum aliqua anima unitur Deo per voluntatis conformitatem, et nullo modo ex hoc crescat in Trinitate numerus personarum; quaelibet anima sancta assumeretur a Verbo in unitatem personae: ergo quilibet Sanctus esset Deus, quod quidem dicere est omnino perversum.
+est dicere. Et iterum, cum aliqua anima unitur Deo per voluntatis conformitatem, et nullo modo ex hoc crescat in Trinitate numerus personarum; quaelibet anima sancta assumeretur a Verbo in unitatem personae: ergo quilibet Sanctus esset Deus, quod quidem dicere est omnino perversum.
 
 Et propterea iste modus dicendi, sicut ex littera[^2b] colligitur, repudiatus est tanquam erroneus; (*Reprobatur opinio.*) nec credendum est, Magistrum fuisse de opinione ista, nec dicere hoc asserendo vel approbando, sed aliorum opinionem recitando. (*Excusatur Magister.*) Hanc autem opinionem, sicut et alias, nec omnino reprobat nec omnino approbat. Nondum enim claruerat eius falsitas, maxime cum videatur super verba Sanctorum esse fundata[^3b].
 
@@ -58,6 +62,7 @@ Item quaeritur de hoc quod dicit: *Multis modis habitum dicimus* etc. Primo enim
 Sed quia iste modus distinguendi parum valet ad propositum, ideo sumit Augustinus alium modum distinguendi per quatuor membra, qui respicit ipsum habitum quantum ad *fieri.* (*Secundus modus distinguendi quadrupliciter.*) Et haec divisio est quadrimembris secundum quatuor combinationes[^8b] sufficientes et immediatas. Omne enim quod accedit alicui, aut *mutat tantum et non mutatur*, sicut sapientia; aut *mutat et mutatur*, ut cibus; aut *nec mutat nec mutatur*, ut anulus; aut *mutatur, sed non mutat*, ut vestimentum. — Et illud quartum membrum valet ad propositum, et per hoc patet responsio ad primum obiectum. (*Ad 1. obiectionem.*) Istae enim quatuor differentiae reducuntur ad illas tres; ideo nec istae sunt superfluae, nec illae diminutae.
 
 Ad illud quod obiicitur, quod sapientia mutat, sed non mutatur; (*Ad 2. obi.*) dicendum, quod ad hoc, quod quis fiat *sapiens*, concurrit sapientia creata et increata, sicut ad hoc, quod fiat *gratus*, concurrit caritas creata et increata. Cum autem Augustinus dicit, quod « sapientia non mutatur »; non intelligit de sapientia *creata*, quae est accidens animae, sed de sapientia *increata.* — Et hoc frequenter advertendum est in verbis Augustini, cum loquitur de sapientia et gratia, quia modo loquitur de increata, modo de creata. (*Notandum de August.*) — Potest etiam hoc verbum intelligi de sapientia *creata.* (*Aliter.*) Sed tunc non loquitur Augustinus de quocumque genere mutationis, sed de illa mutatione, quae est de una dispositione ad alteram, utpote de mutatione, quae est secundum *formam*; et tunc non habet instantiam in sapientia, quia sapientia accidens non alteratur, quamvis sapiens secundum illam alteretur[^9b].
+
 <!-- page 166 -->
 
 Et per hoc patet tertium obiectum: (*Ad 3. obi.*) non enim excludit omnem motum Augustinus, sed illum motum alterationis, qui est secundum qualitatem absolutam. Haec autem non est in coniunctione anuli ad digitum, sed solum quae est mutatio secundum locum vel situm[^1c].
@@ -65,6 +70,7 @@ Et per hoc patet tertium obiectum: (*Ad 3. obi.*) non enim excludit omnem motum 
 ---
 
 ## English
+
 <!-- page 164 -->
 
 ## DOUBTS CONCERNING THE TEXT OF THE MASTER.
@@ -86,9 +92,12 @@ Likewise, concerning the third opinion, which is set down there: *There are also
 The first indeed, when he says: *They acknowledge from the flesh and the soul some composite substance.* (*The first.*) And that is shown to be[^6] improbable, since from form and matter there results one composite. If, then, the soul has a natural inclination toward the body as toward its proper matter, which it perfects; it was necessary that from the soul and the flesh in Christ some third thing be constituted. But that is either *a substance* or *an accident*; an accident it is not; this is established, because a substance is not a part of an accident[^7]: it is necessary, therefore, that thence a substance be made.
 
 Another improbable thing is in what he says: *That by those two, as by a garment, the Word of God was clothed, so that he might appear fittingly to mortal eyes.* (*The second.*) For if this were true, since the soul does not appear to the eyes, he would not have assumed a soul. And again, if Christ appeared to be a man, and was not a true man, another appeared than he was: therefore there was some falsity and some deception in Christ, which is altogether most absurd. For Truth can neither be deceived nor deceive[^8].
+
+Likewise, the third improbable thing is in what he says, that the *two were assumed into the singularity of the person of the Word of God, because by those two accidents the number of persons was not increased.* (*The third.*) For if this were true, since the dove, in which the Holy Spirit appeared, did not increase the number of persons in the divine; [yet] it was assumed[^1b] into the unity of the person,
+
 <!-- page 165 -->
 
-Likewise, the third improbable thing is in what he says, that the *two were assumed into the singularity of the person of the Word of God, because by those two accidents the number of persons was not increased.* (*The third.*) For if this were true, since the dove, in which the Holy Spirit appeared, did not increase the number of persons in the divine; [yet] it was assumed[^1b] into the unity of the person, which it is nefarious to say. And again, since some soul is united to God by conformity of will, and in no way does the number of persons in the Trinity thereby increase; any holy soul would be assumed by the Word into the unity of the person: therefore any saint would be God, which indeed to say is altogether perverse.
+which it is nefarious to say. And again, since some soul is united to God by conformity of will, and in no way does the number of persons in the Trinity thereby increase; any holy soul would be assumed by the Word into the unity of the person: therefore any saint would be God, which indeed to say is altogether perverse.
 
 And therefore this manner of speaking, as is gathered from the text[^2b], has been repudiated as erroneous; (*The opinion is reproved.*) nor is it to be believed that the Master was of this opinion, nor that he says this asserting or approving it, but rehearsing the opinion of others. (*The Master is excused.*) But this opinion, like the others also, he neither wholly reproves nor wholly approves. For its falsity had not yet become clear, especially since it seemed to be founded upon the words of the Saints[^3b].
 
@@ -101,6 +110,7 @@ Likewise, there is inquiry about what he says: *In many ways we speak of "habit,
 But because this way of distinguishing avails little for the matter at hand, therefore Augustine takes another way of distinguishing through four members, which regards the habit itself with respect to its *coming-to-be.* (*The second way of distinguishing, fourfold.*) And this division is four-membered according to four sufficient and immediate combinations[^8b]. For everything that accrues to something either *changes only and is not changed*, as wisdom; or *changes and is changed*, as food; or *neither changes nor is changed*, as a ring; or *is changed, but does not change*, as clothing. — And that fourth member avails for the matter at hand, and through this the response to the first objection is clear. (*To the first objection.*) For these four differences are reduced to those three; therefore neither are these superfluous, nor those deficient.
 
 To that which is objected, that wisdom changes but is not changed; (*To the second objection.*) it must be said that for this, that someone become *wise*, created and uncreated wisdom concur, just as for this, that he become *pleasing [to God]*, created and uncreated charity concur. But when Augustine says that « wisdom is not changed »; he does not understand it of *created* wisdom, which is an accident of the soul, but of *uncreated* wisdom. — And this is frequently to be noted in the words of Augustine, when he speaks of wisdom and grace, because now he speaks of the uncreated, now of the created. (*Note concerning Augustine.*) — This statement can also be understood of *created* wisdom. (*Otherwise.*) But then Augustine is not speaking of any kind of change whatsoever, but of that change which is from one disposition to another, as for example of the change which is according to *form*; and then it has no instance in wisdom, because wisdom, an accident, is not altered, although the wise person is altered according to it[^9b].
+
 <!-- page 166 -->
 
 And through this the third objection is clear: (*To the third objection.*) for Augustine does not exclude every motion, but that motion of alteration which is according to absolute quality. But this is not in the conjoining of a ring to a finger, but only that which is a change according to place or situation[^1c].

@@ -78,9 +78,11 @@ Quod obiicitur, quod creatura est capax, quia non habet resistens; dicendum, quo
 
 *Ad 3.* Quod obiicitur, quod causa universalis non potest in effectus proprios; dicendum, quod causa universalis, quae non est actus purus, indiget actualitate causae particularis; sed illa quae omnino est actus, simul habet in se rationem universalis causae et particularis, quia simul habet primitatem et actualitatem: ideo potest in multa, et secundum totum potest in illa[^19].
 
-*Ad 4.* Quod ultimo obiicitur, quod unitas non potest in numeros posteriores sine prioribus; dicendum, quod nec in puncto est omnino potentia activa et sufficiens ad lineam, nec in unitate ad numerum. Nam ipsa unitas est potentia omnis numeri[^20], non potentia sufficiens per se, et ideo non omnino actualis, verum etiam aliquo modo passiva, quoniam est pars numeri.
+*Ad 4.* Quod ultimo obiicitur, quod unitas non potest in numeros posteriores sine prioribus; dicendum, quod nec in puncto est omnino potentia activa et sufficiens ad lineam, nec in unitate ad numerum. Nam ipsa unitas est potentia omnis numeri[^20], non potentia
 
 <!-- page 30 -->
+
+sufficiens per se, et ideo non omnino actualis, verum etiam aliquo modo passiva, quoniam est pars numeri.
 
 Deus autem in omnia potest potentia omnino activa, et ideo sine omni medio potest creare omnia.
 

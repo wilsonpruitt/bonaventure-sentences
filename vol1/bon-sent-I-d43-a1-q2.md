@@ -92,9 +92,11 @@ infinitum dicitur in materia et in genere substantiae et in aliis generibus; et 
 
 ### Scholion
 
-**I.** Opinionem secundam, in respons. positam, S. Doctor ad 2. militat contra pantheismum. Alex. Hal. (*S.* p. I. q. 6. m. 1. ad 3.) in eodem sensu dicit, «quod aliquid non debet dici finitum, quia sit hoc et non aliud, sed quia terminatur ad aliud, vel est propter aliud, vel quia perficitur ab alio». Mitius censurat quam primam, quia error, ut videtur, potius in perverso modo loquendi, quam in pravo intellectu consistere potest (cfr. ad 3. 4. et supra d. 35. q. 5. ad 1.). — Solut. ad 3. S. Thom. (*S.* I. q. 7. a. 1. ad 3.) eandem obiectionem solvit ex hoc principio, quod esse Dei est per se subsistens, non receptum in aliquo, et ideo distinguitur ab omnibus aliis, licet sit infinitum.
+**I.** Opinionem secundam, in respons. positam, S. Doctor ad 2. militat contra pantheismum. Alex. Hal. (*S.* p. I. q. 6. m. 1. ad 3.) in eodem sensu dicit, «quod aliquid non debet dici finitum, quia sit hoc et non aliud, sed quia terminatur ad aliud, vel est propter aliud, vel quia perficitur ab alio». Mitius censurat quam primam, quia error, ut videtur, potius in perverso modo loquendi, quam in pravo intellectu consistere potest (cfr. ad 3. 4. et supra d. 35. q. 5. ad 1.). — Solut. ad 3. S. Thom. (*S.* I. q. 7. a. 1. ad 3.) eandem obiectionem solvit ex hoc
 
 <!-- page 771 -->
+
+principio, quod esse Dei est per se subsistens, non receptum in aliquo, et ideo distinguitur ab omnibus aliis, licet sit infinitum.
 
 **II.** Praeter laudatos: S. Thom., *S.* I. q. 7. a. 1; *S. c. Gent.* c. 43. — B. Albert., I. *Sent.* d. 2. a. 2. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., hic q. 1. — Henr. Gand., *S.* a. q. 1. 2.
 

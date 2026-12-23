@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
-
 <!-- page 845 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
 
 ### Quaestio III. *Utrum mendacium sit peccatum mortale ratione sui generis.*
 
@@ -99,9 +99,11 @@ Thirdly it is asked whether a lie is a mortal sin by reason of its kind. And tha
 
 **On the contrary:** 1. *First*, the Gloss on the first [chapter] of Exodus[^7]: « To the weak it is granted to lie »; but no mortal [sin] is granted to anyone: therefore a lie is not a mortal sin.
 
-2. Likewise, Gregory[^8], speaking of the lie of the midwives, says: « This kind of sin we readily believe to be remitted »; but a sin which is readily remitted is in the genus of the venial: therefore etc.
+2. Likewise, Gregory[^8], speaking of the lie of the midwives, says: « This kind of sin we readily believe to be remitted »; but a sin which is readily remitted is in the genus of the venial:
 
 <!-- page 846 -->
+
+therefore etc.
 
 3. Likewise, nothing is a mortal sin except where lust intervenes, or contempt[^9]; but an officious lie of its own account does not name lust nor contempt: therefore it does not seem that it is a mortal sin.
 
@@ -119,11 +121,11 @@ Thirdly it is asked whether a lie is a mortal sin by reason of its kind. And tha
 
 3. To that which is objected, that a man ought not to lie for the salvation of another, lest he kill his own soul; it can be said that that word extends only to the *perfect*, of whom Augustine speaks in the original[^15], whence that Gloss is taken. — It could also be said that that word is said *by way of counsel*, because a man is not bound to lie for anyone, nor is he bound to harm his own soul for the bodily welfare of another. Since therefore any lie whatever, even if it does not induce death, because nevertheless it is a sin, disposes toward death; therefore he counsels that one not lie for the preserving of the bodily welfare of another. And so from this it is not had that every lie is a mortal sin, but that it is a mortal sin, or prepares [for it].
 
-4. To that which is objected, that every lie is destructive of the virtue of truth; it must be said that the *virtue of truth* is rather the will of speaking the truth, when it is fitting and expedient, than that it is a continual enunciation of the true[^16]. But although the uttering of the lie itself is repugnant to the *act* of speaking the truth, nevertheless it is not repugnant to *truth* itself, by which one shuns the *pernicious* lie. — Nor is it similar concerning fornication with respect to chastity, since that act is universally prohibited; but not so every difference of a lie, and this is on account of the slipperiness of the tongue itself. Whence there are certain exterior lies which are not opposed to the virtue-of-truth itself, like venial sins, and like the first motions to chastity. But certain ones are opposed like mor-
+4. To that which is objected, that every lie is destructive of the virtue of truth; it must be said that the *virtue of truth* is rather the will of speaking the truth, when it is fitting and expedient, than that it is a continual enunciation of the true[^16]. But although the uttering of the lie itself is repugnant to the *act* of speaking the truth, nevertheless it is not repugnant to *truth* itself, by which one shuns the *pernicious* lie. — Nor is it similar concerning fornication with respect to chastity, since that act is universally prohibited; but not so every difference of a lie, and this is on account of the slipperiness of the tongue itself. Whence there are certain exterior lies which are not opposed to the virtue-of-truth itself, like venial sins, and like the first motions to chastity. But certain ones are opposed like mor- tal sins;
 
 <!-- page 847 -->
 
-tal sins; and these are prohibited in the fifth commandment, in which the Master says[^17] that lying and perjury are prohibited.
+and these are prohibited in the fifth commandment, in which the Master says[^17] that lying and perjury are prohibited.
 
 5. To that which is objected, that he who acts against conscience builds toward Gehenna; it must be said that conscience dictates that something be shunned as contrary to justice, and something as that which makes [one] in some way turn aside from justice. He who in the first way acts against the dictate of conscience sins mortally on account of the intervening contempt, and he is the one who builds toward Gehenna. But he who [acts] in the second way does not build toward Gehenna nor is he properly said to act against conscience, but *beside* conscience[^18]. And in the first way pernicious lies are against conscience, in the second way the *others*. For conscience does not dictate that all lies are equally to be avoided, but some as mortal, some as venial. And *if thou object* that everyone who lies, with whatever kind of lie he lies, always says directly the contrary of that which conscience dictates; it must be said that conscience dictates concerning something that it is true, and concerning something that it is[^19] to be said, or the contrary of it. And when someone utters what is false knowingly, although he acts directly against the conscience which dictates that something is true, nevertheless he does not act against that conscience which dictates that something is not to be said. And as regards the second dictate of conscience, which directs in things to be done, the magnitude of the sin is weighed, not as regards the judgment of conscience, which governs in things to be known[^20].
 

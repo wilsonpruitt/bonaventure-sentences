@@ -74,9 +74,11 @@ Ideo dicendum, sicut dictum fuit de scientia[^14], quod divina scientia, in se o
 
 *Ad 4.* Ad illud quod obiicitur ultimo — quia alia patent — ex hoc, quod divina potentia dominatur omnibus quae sunt; dicendum, quod omnia ei subsunt; tamen non sequitur, quod possit facere et quod factum est; potest tamen illud destruere, sed facere non potest, quia faciendo aut facit aliquid, aut nihil. Si aliquid: ergo aliquid plus est nunc quam prius: ergo non facit quod factum est. Si nihil: ergo faciendo nihil facit. Similiter, de eo quod fuit quod non fuerit, aut facit hoc quiescendo aut operando, aut destruendo. Quiescendo non: si enim Deus nihil faciat, cum hoc[^18] est praeteritum, semper est praeteritum.
 
+Si vero faciat operando, cum nihil ex hoc fiat — hoc enim non fuisse praeteritum non est aliquid — ergo faciendo nihil facit. Si vero destruendo, cum praeteritum
+
 <!-- page 792 -->
 
-Si vero faciat operando, cum nihil ex hoc fiat — hoc enim non fuisse praeteritum non est aliquid — ergo faciendo nihil facit. Si vero destruendo, cum praeteritum sive quod fuit non sit, nihil facit destruendo, et destruendo nihil destruit[^19]. — Concedendum est ergo, quod non potest quidquid potuit, quia fuit aliquando possibile quod factum est impossibile, non propter arctationem potentiae, sed propter hoc, quod necessario connotat impotentiam. Et sic patent obiecta.
+sive quod fuit non sit, nihil facit destruendo, et destruendo nihil destruit[^19]. — Concedendum est ergo, quod non potest quidquid potuit, quia fuit aliquando possibile quod factum est impossibile, non propter arctationem potentiae, sed propter hoc, quod necessario connotat impotentiam. Et sic patent obiecta.
 
 ### Scholion
 

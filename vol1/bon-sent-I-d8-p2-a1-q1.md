@@ -9,11 +9,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Deus sit summe simplex"
 title_en: "Whether God is supremely simple"
-printed_pages: [166, 167, 168]
-pdf_pages: [268, 269, 270]
+printed_pages: [165, 166, 167]
+pdf_pages: [267, 268, 269]
 line_start: 33900
 line_end: 34189
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 166–168"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 165–167"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin body, English body, scholion (I–III), 23-footnote apparatus rebuilt from raw OCR pp.166-167 (2026-05-10)"
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 166 -->
+<!-- page 165 -->
 
 ### Articulus unicus
 
@@ -53,7 +53,7 @@ Circa primum, quod in Deo sit summa simplicitas, sic probatur[^1].
 
 4. Item, maior est simplicitas ubi non tantum subiectum, sed etiam proprietas est eadem cum proprietate[^9] — quia quando proprietas differt a proprietate in uno, sunt plura differentia, ergo non est simplex. Sed in divinis personis in eadem persona
 
-<!-- page 167 -->
+<!-- page 166 -->
 
 differt proprietas a proprietate, unde *innascibilitas* differt a *paternitate*: ergo etc.
 
@@ -91,7 +91,7 @@ Quaedam autem est pluralitas, in qua *tantum in pluribus est quantum in uno*; et
 
 *Si respectu obiecti*, sic ponit subiectum comparari pluribus; et ex hoc[^23] non ponitur compositio, sed *distinctio*. Exemplum est in *puncto*, quod est principium et finis respectu diversarum linearum. Hoc modo est differentia proprietatum in divinis.
 
-<!-- page 168 -->
+<!-- page 167 -->
 
 ### Scholion
 
@@ -129,7 +129,7 @@ Concerning the first [question] — that there is supreme simplicity in God — 
 
 4. Likewise, greater is the simplicity where not only the subject, but also the property itself is the same as another property[^9] — because when property differs from property in one [subject], there are several things differing, therefore it is not simple. But in the divine persons, in the same person
 
-<!-- page 167 -->
+<!-- page 166 -->
 
 property differs from property — hence *innascibility* differs from *paternity*: therefore etc.
 
@@ -167,7 +167,7 @@ But there is another plurality, in which there is *as much in many as in one*; a
 
 *If with respect to object* — thus it posits the subject as compared to many; and from this[^23] no composition is posited, but *distinction*. The example is in a *point*, which is principle and end with respect to diverse lines. In this way is the difference of properties in God.
 
-<!-- page 168 -->
+<!-- page 167 -->
 
 ### Scholion
 

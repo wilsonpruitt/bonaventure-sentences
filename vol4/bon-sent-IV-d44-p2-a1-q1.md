@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 920 -->
 
 ### Articulus I. *De existentia et loco inferni.*
@@ -49,8 +50,11 @@ Primo ergo est quaestio, utrum sit ponere cruciatum aeternum, quem vocamus infer
 
 2. Item, Matthaei vigesimo quinto[^p920-8]: *Ite maledicti in ignem aeternum*; ignem autem aeternum vocamus aeternum supplicium: ergo etc.
 
+3. Item, ratione videtur: quia, si de duobus contrariis est reperire alterum extremorum et medium, necesse est ponere alterum extremum — hoc enim est radix et via stabiliendi contraria apud philosophos[^p921-1] —
+
 <!-- page 921 -->
-3. Item, ratione videtur: quia, si de duobus contrariis est reperire alterum extremorum et medium, necesse est ponere alterum extremum — hoc enim est radix et via stabiliendi contraria apud philosophos[^p921-1] — sed est ponere perfectam beatitudinem in patria et medium statum in via inter beatitudinem et perfectam miseriam: ergo est ponere perfectam miseriam post hanc vitam; hanc autem dicimus infernum: ergo etc.
+
+sed est ponere perfectam beatitudinem in patria et medium statum in via inter beatitudinem et perfectam miseriam: ergo est ponere perfectam miseriam post hanc vitam; hanc autem dicimus infernum: ergo etc.
 
 4. Item, peccatum opponitur merito iustitiae; sed merito debetur gloria aeterna, secundum quod dicitur secundae ad Corinthios quarto[^p921-2]: ergo et peccato poena aeterna, per *locum a commutata proportione*, sive *per consequentiam in ipso*; quia, sicut se habet meritum ad praemium, ita demeritum ad supplicium; et *iterum*, « *si oppositum in opposito, et propositum in proposito*[^p921-3] »:
 
@@ -69,7 +73,11 @@ Iste autem error Origenis[^p921-8] fuit et suorum sequacium, qui tanto est imman
 
 Et ideo est tertia positio rationabilis et fidelis, quod sit ponere cruciatum aeternum; et hoc manifeste dicit divina *Scriptura*, confirmat *fides* et concordat *ratio recta*. Et quod *Scriptura dicat*, et quod *fides consentiat*, hoc planum est ex obiectis[^p921-10]. — Quod etiam *ratio concordet*, hoc patet, quia hoc dictat et per modum *congruitatis* et *necessitatis*. Cruciatum enim aeternum ponere facit ad *complementum universi* et *iustum iudicium Dei*. Sed prima est ratio congruitatis, secunda necessitatis.
 
-Congruum enim est, ut pulcritudo universi decoretur quibusdam antithetis[^p921-11], ut, sicut bonis redduntur bona aeterna, ita et malis aeterna supplicia. — Necessarium est etiam ad servandum ordinem <!-- page 922 -->iustitiae, ut unicuique reddatur secundum merita sua, cum ventum fuerit ad iudicium. Peccator autem, cum peccat, peccat *contra bonum aeternum et infinitum*; et ex hoc dignus est cruciatu aeterno. Dum in peccato perseverat, peccat *in suo aeterno*[^p922-1], id est peccandi proposito aeterno; et dum decesserit, non est amplius locus meriti, ac per hoc nec remissionis peccati, et ideo semper est culpa; et quia culpa ordinatur in poena, semper debet esse in poena. Quia igitur peccat *in bonum aeternum*, ideo cruciatu aeterno est dignus, sed quia *in suo aeterno*, ideo cruciatum aeternum assequitur. — Et ista est una ratio completa, quae colligitur ex Gregorio et Augustino. Gregorius enim dicit in quarto Dialogorum[^p922-2], quod ideo peccator aeternaliter cruciandus est, quia peccat in suo aeterno. Augustinus vero dicit[^p922-3], quod ideo aeternaliter punitur, quia peccavit *contra bonum aeternum*. Et quod istud sit iustum, ostendit[^p922-4] per hoc exemplum in humanis iudiciis et legibus, ubi dicitur, quod peccans contra rempublicam « aliquo grandi crimine morte moriatur, non quia moram, qua occiditur, eius supplicium leges esse aestiment, cum sit hora perbrevis, sed quia eum in sempiternum auferunt a societate viventium ». — Sic igitur concedendae sunt rationes ostendentes, infernum esse.
+Congruum enim est, ut pulcritudo universi decoretur quibusdam antithetis[^p921-11], ut, sicut bonis redduntur bona aeterna, ita et malis aeterna supplicia. — Necessarium est etiam ad servandum ordinem
+
+<!-- page 922 -->
+
+iustitiae, ut unicuique reddatur secundum merita sua, cum ventum fuerit ad iudicium. Peccator autem, cum peccat, peccat *contra bonum aeternum et infinitum*; et ex hoc dignus est cruciatu aeterno. Dum in peccato perseverat, peccat *in suo aeterno*[^p922-1], id est peccandi proposito aeterno; et dum decesserit, non est amplius locus meriti, ac per hoc nec remissionis peccati, et ideo semper est culpa; et quia culpa ordinatur in poena, semper debet esse in poena. Quia igitur peccat *in bonum aeternum*, ideo cruciatu aeterno est dignus, sed quia *in suo aeterno*, ideo cruciatum aeternum assequitur. — Et ista est una ratio completa, quae colligitur ex Gregorio et Augustino. Gregorius enim dicit in quarto Dialogorum[^p922-2], quod ideo peccator aeternaliter cruciandus est, quia peccat in suo aeterno. Augustinus vero dicit[^p922-3], quod ideo aeternaliter punitur, quia peccavit *contra bonum aeternum*. Et quod istud sit iustum, ostendit[^p922-4] per hoc exemplum in humanis iudiciis et legibus, ubi dicitur, quod peccans contra rempublicam « aliquo grandi crimine morte moriatur, non quia moram, qua occiditur, eius supplicium leges esse aestiment, cum sit hora perbrevis, sed quia eum in sempiternum auferunt a societate viventium ». — Sic igitur concedendae sunt rationes ostendentes, infernum esse.
 
 1. Ad illud quod obiicitur de commensuratione poenae et culpae; dicendum, quod in poena duo sunt, scilicet *duratio* et *intensio*, et intensio respondet intensioni libidinis, duratio vero durationi peccati. Et quia peccatum, quamvis sit finitum, tamen durat in infinitum; ideo punitur poena *finita* acerbitate, tamen[^p922-5] *infinita* duratione.
 
@@ -79,7 +87,11 @@ Congruum enim est, ut pulcritudo universi decoretur quibusdam antithetis[^p921-1
 
 4. Ad illud quod obiicitur, quod misericordia superexaltat iudicium; dicendum, quod illud est verum, quando est tempus misericordiae, ut puta in praesenti, in futuro autem erit tempus iustitiae, iuxta illud[^p922-9]: *Cum accepero tempus, ego iustitias iudicabo*. — Aliter potest dici, quod intelligitur de misericordia in merito, per quam quis meretur evadere severitatem divinae iustitiae.
 
-5. Ad illud quod obiicitur, quod iustus animus non punit amore vindictae; dicendum, quod Deus punit amore *iustitiae*, non *vindictae*; et quamvis non puniat ad correctionem, punit tamen ad iustitiae manifestationem. Aliter enim sunt puniendi corrigibiles, aliter incorrigibiles. — Si quando tamen legatur, *quod Deus ulciscitur se de suis inimicis*[^p922-10] et vindicat se de eis; hoc non est in praeiudicium iustitiae: quia, cum ipse sit iustitia, *vindicare se* <!-- page 923 -->hoc non est aliud quam servare iustitiam. Hoc autem in homine non contingit, qui non est iustitia, licet sit iustus; ideo non debet appetere vindicare se.
+5. Ad illud quod obiicitur, quod iustus animus non punit amore vindictae; dicendum, quod Deus punit amore *iustitiae*, non *vindictae*; et quamvis non puniat ad correctionem, punit tamen ad iustitiae manifestationem. Aliter enim sunt puniendi corrigibiles, aliter incorrigibiles. — Si quando tamen legatur, *quod Deus ulciscitur se de suis inimicis*[^p922-10] et vindicat se de eis; hoc non est in praeiudicium iustitiae: quia, cum ipse sit iustitia, *vindicare se*
+
+<!-- page 923 -->
+
+hoc non est aliud quam servare iustitiam. Hoc autem in homine non contingit, qui non est iustitia, licet sit iustus; ideo non debet appetere vindicare se.
 
 6. Ad illud quod obiicitur ultimo, quod summe misericordis est summe misereri; dicendum, quod sicut Deus est summe misericors, ita etiam decet, ut sit summe iustus; et ideo effectus summae misericordiae non excludit effectum iustitiae; et propter hoc Deus duo tempora sibi distinxit[^p923-1]: unum, in quo ostenderet misericordiae suae infinitatem, tradendo unigenitum Filium suum pro omnibus inimicis suis et parcendo omnibus ad se redire volentibus; aliud, in quo ostenderet iustitiae suae immensitatem, et hoc est tempus, quod deputatum est aeternis cruciatibus.
 

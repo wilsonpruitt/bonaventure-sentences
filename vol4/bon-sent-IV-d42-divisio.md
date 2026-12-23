@@ -6,9 +6,9 @@ distinctio: 42
 type: divisio
 title_la: "Distinctio XLII — Divisio textus"
 title_en: "Distinction XLII — Division of the text"
-printed_pages: [867, 868]
-pdf_pages: [887, 888]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 867–868"
+printed_pages: [867]
+pdf_pages: [887]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 867"
 has_apparatus: true
 has_scholion: false
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw L92363–92470) + p.867–868 PDF bands, literal English, apparatus from OCR footers (2026-07-17)"

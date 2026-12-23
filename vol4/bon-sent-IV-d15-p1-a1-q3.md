@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum extra caritatem abstinentem a peccatis possibile sit satisfacere"
 title_en: "Whether it is possible to make satisfaction outside of charity, while abstaining from sins"
-printed_pages: [352, 353, 354]
-pdf_pages: [372, 373, 374]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 352–354"
+printed_pages: [353, 354]
+pdf_pages: [373, 374]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 353–354"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (raw lines 40211–40369), fresh literal English translation, full apparatus from PDF/raw OCR (10 entries: 7 on p.353, 3 on p.354), article-scholion (q3–q6) rendered in full (§I–§IV) (2026-06-22)"

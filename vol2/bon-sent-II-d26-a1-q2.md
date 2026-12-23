@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum id quod ponit gratia in gratificato sit creatum, vel increatum"
 title_en: "Whether what grace places in the justified is created or uncreated"
-printed_pages: [633, 634, 635, 636]
-pdf_pages: [655, 656, 657, 658]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 633–636"
+printed_pages: [633, 634, 635, 636, 637]
+pdf_pages: [655, 656, 657, 658, 659]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 633–637"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF per Vol II Override (cascade-shattered CONCLUSIO/Respondeo/Scholion/footers reflowed), fresh literal English translation, full apparatus from raw OCR footers (37 entries), SCHOLION I–IV from PDF (2026-05-29)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 633 -->
 
 ### Articulus unicus. *De gratiae quidditate.*
@@ -96,7 +97,11 @@ quin sint ab aliquo sicut *efficiente,* et ab aliquo sicut *informante.* Quomodo
 
 ### Scholion
 
-**I.** Solutio huius quaestionis improbat errorem Petri Lombardi, iam I. Sent. d. 17. p. I. q. 1. refutatum et ibi in scholio breviter indicatum. Sed eadem militat etiam contra fundamentalem errorem Lutheri, qui docuit, homines formaliter iustificari sive iustos esse sola imputatione iustitiae Christi, seclusa interiore gratia et caritate. Haec doctrina condemnata est ut haeretica a Concilio Tridentino (Sess. VI. can. 10. 11. 12.); e contrario (ibid. cap. 7.) ut catholica doctrina proposita est, quod iustificatio « non est sola peccatorum remissio, sed et iustificatio et renovatio interioris hominis per voluntariam susceptionem gratiae et donorum ». Enumeratis huius iustificationis causis, scilicet finali, efficiente, meritoria, instrumentali, additur: « Demum unica formalis causa est iustitia Dei, non qua ipse iustus est, sed qua nos iustos facit ». Docetur etiam, hoc fieri per caritatem Dei, diffusam in cordibus eorum qui iustificantur, atque ipsis inhaerentem. — Hinc sententia, quam S. Bonav. tantum ut « securiorem et rationabiliorem » profitetur, post Tridentinum tanquam certissima tenenda est; quae etiam fuit communissima inter Scholasticos, licet Durand. (I. Sent. d. 17. q. 1. 2.) quaedam singularia de necessitate gratiae habitualis, ut homo Deo reddatur gratus, in medium ferat, et Scot. (I. Sent. d. 17. q. 3. n. 21. seqq.) arguat contra varia argumenta rationis pro habitu creato caritatis ab aliis allata.
+**I.** Solutio huius quaestionis improbat errorem Petri Lombardi, iam I. Sent. d. 17. p. I. q. 1. refutatum et ibi in scholio breviter indicatum. Sed eadem militat etiam contra fundamentalem errorem Lutheri, qui docuit, homines formaliter iustificari sive iustos esse sola imputatione iustitiae Christi, seclusa interiore gratia et caritate. Haec doctrina condemnata est ut haeretica a Concilio Tridentino (Sess. VI. can. 10. 11. 12.); e contrario (ibid. cap. 7.) ut catholica doctrina proposita est, quod iustificatio « non est sola peccatorum remissio, sed et iustificatio et renovatio interioris hominis per voluntariam susceptionem gratiae et donorum ». Enumeratis huius iustificationis causis, scilicet finali, efficiente, meritoria, instrumentali, additur: « Demum unica formalis
+
+<!-- page 637 -->
+
+causa est iustitia Dei, non qua ipse iustus est, sed qua nos iustos facit ». Docetur etiam, hoc fieri per caritatem Dei, diffusam in cordibus eorum qui iustificantur, atque ipsis inhaerentem. — Hinc sententia, quam S. Bonav. tantum ut « securiorem et rationabiliorem » profitetur, post Tridentinum tanquam certissima tenenda est; quae etiam fuit communissima inter Scholasticos, licet Durand. (I. Sent. d. 17. q. 1. 2.) quaedam singularia de necessitate gratiae habitualis, ut homo Deo reddatur gratus, in medium ferat, et Scot. (I. Sent. d. 17. q. 3. n. 21. seqq.) arguat contra varia argumenta rationis pro habitu creato caritatis ab aliis allata.
 
 **II.** Principium illud in corp. positum, quod a pietate non recedatur, etiamsi quis, multa tribuendo gratiae Dei, aliquid subtrahat libero arbitrio, discrete intelligendum est, scil. ut tamen non negetur naturalis potestas liberi arbitrii, sive reducatur in negotio salutis ad rem « de solo titulo, immo titulum sine re » (cfr. Trid. Sess. VI. can. 5.), ut ab haereticis plurimis saeculi 16. et 17. factum est.
 

@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 688 -->
 
 ### Quaestio I. *Utrum consensus de futuro faciat matrimonium.*
@@ -42,13 +43,13 @@ Circa primum sic proceditur et ostenditur, quod consensus de futuro faciat matri
 
 **Contra:**
 
+<!-- page 689 -->
+
 1. Iura[^3] dicunt, quod si quis in aliquam consentiat per verba de futuro et in alteram per verba de praesenti, secunda est uxor: si ergo unius est una uxor, prima non fuit uxor.
 
 2. Item, ratione videtur: quia quod futurum est non est[^4]: ergo cum consentit de futuro, nondum consentit: ergo modo non est matrimonium. Quod autem nec in illo futuro, patet: simus in illo futuro et ponatur, quod tunc non consentiat; non est consensus tunc nec prius fuit: ergo non est matrimonium nec fuit.
 
 3. Item, qui semel consentit in aliquam non debet iterum consentire ad hoc, quod fiat matrimonium; sed consensus de futuro, cum dicitur: accipiam te in meam, obligat iterum consentire[^5]: ergo per verba de futuro non est consensus matrimonialis. Quod se obliget, patet, quia se obligat ad accipiendum in uxorem, et non aliter accipit quam per consensum.
-
-<!-- page 689 -->
 
 > **Conclusio.** Consensus non facit matrimonium, nisi exprimatur per verba de praesenti.
 

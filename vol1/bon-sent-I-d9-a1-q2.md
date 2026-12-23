@@ -8,11 +8,11 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum in divinis generatio distinguat inter gignentem et genitum"
 title_en: "Whether generation in God distinguishes between the one begetting and the one begotten"
-printed_pages: [182, 183]
-pdf_pages: [284, 285]
+printed_pages: [182, 183, 184]
+pdf_pages: [284, 285, 286]
 line_start: 36432
 line_end: 36759
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 182–183"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 182–184"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 36432-36759), fresh literal English translation, full apparatus from raw OCR (29 entries from p.182-183 footer blocks), scholion translated (2026-05-10 d.1-d.10 rechunk pipeline from-scratch; 2026-05-12 polish pass: 2 [?] flags resolved against 600dpi PDF p.183)"
@@ -78,7 +78,11 @@ Similiter ratione relationis est distinctio, quia nihil ad se refertur nec ordin
 
 5. Ad illud quod obiicitur de albedine et nigredine, dicendum, quod nulla est oppositio formarum, nisi considerentur[^25] respectu eiusdem temporis; et impossibile est, quod idem subiectum eodem tempore sit album et nigrum; relationes autem in divinis simul sunt.
 
-6. Ad illud quod ultimo quaeritur, quare magis relationes faciunt[^26] distinctionem in personis quam in essentia; patet ex iam dictis responsio. Potest etiam alia ratio reddi, quia pluralitas naturarum impedit simplicitatem personae, sed non sic e converso. Quod patet sic: si[^27] plures naturae sunt in una persona, aut ergo per gratiam, aut per naturam. Si per gratiam unimus, sic — quia natura unita consequitur unitatem personae — non impedit[^28]; sed si naturaliter, ut in Petro, est pluralitas essentiarum sive naturarum, tunc — cum intellectus naturae praecedat personam, et non natura ex personis, sed persona ex naturis sit[^29] — necesse est, personam esse compositam; et inde est, quod in divinis magis est unitas naturae cum pluralitate personarum, quam e converso.
+6. Ad illud quod ultimo quaeritur, quare magis relationes faciunt[^26] distinctionem in personis quam in essentia; patet ex iam dictis responsio. Potest etiam alia ratio reddi, quia pluralitas naturarum impedit
+
+<!-- page 184 -->
+
+simplicitatem personae, sed non sic e converso. Quod patet sic: si[^27] plures naturae sunt in una persona, aut ergo per gratiam, aut per naturam. Si per gratiam unimus, sic — quia natura unita consequitur unitatem personae — non impedit[^28]; sed si naturaliter, ut in Petro, est pluralitas essentiarum sive naturarum, tunc — cum intellectus naturae praecedat personam, et non natura ex personis, sed persona ex naturis sit[^29] — necesse est, personam esse compositam; et inde est, quod in divinis magis est unitas naturae cum pluralitate personarum, quam e converso.
 
 ### Scholion
 

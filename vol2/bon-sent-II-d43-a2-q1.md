@@ -98,6 +98,8 @@ hoc gravius est, quia in ipso amplius contemnitur trium personarum maiestas quam
 
 ## English
 
+<!-- page 986 -->
+
 ### Article II. *On the same sin as to its proper conditions.*
 
 It is asked next concerning this kind of sin as to its proper conditions, and concerning this two questions are raised.
@@ -126,6 +128,8 @@ Concerning the first one proceeds thus, and it is asked whether that kind of sin
 2. *Likewise*, although the majesty of the Three is one, and all are equally to be honored[^7]; nevertheless majesty is appropriated to the Father, and honor by appropriation is owed to Him: therefore the sin which is against the Father dishonors God either as much as, or more than, the sin which is against the Son or the Holy Spirit. If therefore the quality of a sin is weighed according to the quantity of contempt, it seems that the sin against the Holy Spirit is not more grave than the sin against the Father and the Son.
 
 3. *Likewise*, malice is a penalty inflicted for original sin, just as ignorance and infirmity are[^8]; but ignorance and infirmity, because they are penalties, in some way excuse the consequent sin: therefore by parity of reasoning malice does too.
+
+<!-- page 987 -->
 
 4. *Likewise*, that sin is graver in which lust more reigns[^9]; but in the sin which is from concupiscence lust reigns more than in the sin which is from malice — as is plain, because the lust in fornication is greater than in despair — therefore it seems that the sin which is from concupiscence is greater than that which is from malice: therefore the sin against the Holy Spirit is not the gravest sin.
 

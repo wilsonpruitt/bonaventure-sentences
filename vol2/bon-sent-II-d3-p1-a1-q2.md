@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum materia, ex qua compositi sunt Angeli, sit eadem cum materia corporalium"
 title_en: "Whether the matter of which the Angels are composed is the same as the matter of corporeal things"
-printed_pages: [93, 94, 95, 96, 97, 98, 99]
-pdf_pages: [115, 116, 117, 118, 119, 120, 121]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 93–99"
+printed_pages: [94, 95, 96, 97, 98, 99]
+pdf_pages: [116, 117, 118, 119, 120, 121]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 94–99"
 has_scholion: true
 has_apparatus: true
 line_start: 7221
@@ -27,7 +27,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 93 -->
+
+<!-- page 94 -->
 
 ### Quaestio II. *Utrum materia, ex qua compositi sunt Angeli, sit eadem cum materia corporalium.*
 
@@ -39,9 +40,11 @@ Secundo dato, quod habeant[^1] compositionem ex materia et forma, large sumto no
 
 3. Item, quandocumque aliqua passio communis inest aliquibus subiectis, necesse est, quod insit eis secundum aliquod commune; sed numerus est in spiritualibus et corporalibus uniformiter, quia eodem numero[^6], quo numeras decem homines, et decem Angelos — numerus enim Angelorum supplebitur ex hominibus — ergo necesse est, aliquam naturam communem in eis reperire, secundum quam haec passio insit. Sed hoc non potest esse forma: restat ergo, quod materia.
 
-4. Item, abstrahatur materia corporalium ab omni forma, iterum materia spiritualium[^7]; aut distinguitur, aut non. Si non: ergo sunt idem per essentiam; si sic: cum omnis distinctio sit a forma, ergo habebit formam. Si tu dicas, quod distinctio perfecta est a forma, sed sicut materia habet esse incompletum, ita et distinctionem incompletam; contra: illud in quo maxime differunt spiritualia et corporalia, est simplicitas et compositio: sed materia abstracta ab omni forma est ita simplex, ut punctus: ergo nullam partibilitatem habet: ergo si in hoc non differunt, non videtur, quod in alio. Si dicas, quod per capacitatem; contra: materia non est sua capacitas per essentiam[^8]: ergo contingit eam abstrahi a capacitate. Abstrahatur ergo materia spiritualium et corporalium a capacitate; quaero, per quid differant; nullam omnino est dare, nullam assignare differentiam: ergo essentia est eadem per naturam.
+4. Item, abstrahatur materia corporalium ab omni forma, iterum materia spiritualium[^7]; aut distinguitur, aut non. Si non: ergo sunt idem per essentiam; si sic: cum omnis distinctio sit a forma, ergo habebit formam. Si tu dicas, quod distinctio perfecta est a forma, sed sicut materia habet esse incompletum, ita et distinctionem incompletam; contra: illud in quo maxime differunt spiritualia et corporalia,
 
-<!-- page 94 -->
+<!-- page 95 -->
+
+est simplicitas et compositio: sed materia abstracta ab omni forma est ita simplex, ut punctus: ergo nullam partibilitatem habet: ergo si in hoc non differunt, non videtur, quod in alio. Si dicas, quod per capacitatem; contra: materia non est sua capacitas per essentiam[^8]: ergo contingit eam abstrahi a capacitate. Abstrahatur ergo materia spiritualium et corporalium a capacitate; quaero, per quid differant; nullam omnino est dare, nullam assignare differentiam: ergo essentia est eadem per naturam.
 
 5. Item, forma generis est abstrahibilis a formis specierum sive a differentiis; sed substantia dicit formam generis, corporeum et incorporeum sunt differentiae: ergo ab his potest abstrahi. Sed forma generis naturaliter est prior quam forma differentiarum, sicut dicit Philosophus[^9], quod prius est animal quam homo. Consideretur igitur materia spiritualium et corporalium sub forma generis: nec differunt quantum ad formam, quae consequitur ipsam essentiam materiae[^10]: ergo multo fortius non differunt quoad ipsam materiam, ut videtur.
 
@@ -57,11 +60,9 @@ Secundo dato, quod habeant[^1] compositionem ex materia et forma, large sumto no
 
 4. Item, partibilitas inest rebus corporalibus: aut ergo a parte formae, aut a parte materiae radicaliter. Non a parte formae, quia «omnis forma est in simplici essentia consistens[^17]»: ergo principaliter a parte materiae et originaliter. Aut igitur consequitur ipsam materiam secundum se, aut non; si non, ut si materia sit simplex, quantum est de se, ut punctus: ergo sicut punctus non potest esse materia vel pars superficiei, ita nec materia pars corporis. Quodsi hoc absurdum est[^18] — quia dimensiones secundum rationem infinitam consequuntur materiam secundum se: cum ergo sit in corporalibus et spiritualibus, patet etc.
 
-<!-- page 95 -->
+<!-- page 96 -->
 
 5. Item, ostenditur hoc a parte finis, quia Angeli facti sunt ad videndam claritatem summae lucis[^19]: sed materia corporalium de se tenebra est, quod magis permiscetur et magis unitur ei, tanto minus cognoscit et magis est tenebrosum. Si ergo forma Angeli unitur suae materiae maxima indivisione, substantia eius esset ineptissima ad contemplandam lucem. Si ergo propter hoc solum factus est, nunquam habet materiam conformem per unitatem naturae materiae corporali.
-
-<!-- page 96 -->
 
 6. Item, videtur, quod non sit ponere materiam tanquam mensuram generis substantiae rerum, quia quae magis participant de ratione materiae, minus sunt entia, et ipsa est quid ignobilissimum in genere entium, quia «prope nihil[^20]». Si ergo illud unum, quod est mensura generis, debet esse perfectissimum in genere illo, ut albedo in genere coloris: patet etc.
 
@@ -109,11 +110,13 @@ Concedendae igitur sunt rationes probantes materiam eandem per essentiam in spir
 
 6. Quod obiicitur, quod materia non est illud quo omnia mensurantur[^36]; dicendum, quod licet aliqui voluerint dicere, quod materia, ratione qua est fundamentum, dat esse fixum, et in ea ratione est ratio mensurandi, quia plus sapit et participat de natura generis substantiae, quod magis in se ipso fulcitum est; tamen illud non est conveniens dicere, quod ipsa materia sit illud unum, cum hoc debeat esse completissimum, sicut dicitur in decimo primae Philosophiae[^37], «quod albedo est mensura omnium colorum». Et ideo dicendum, quod non ponimus materiam unam, quia ipsa sit mensura, sed quia, si non est materia una, impossibile est ponere aliquod unum mensurans, cum illud praesupponat illam[^38]. Quid autem sit illud unum, quod est mensura omnium, quae sunt in genere substantiae, hoc est alterius inquisitionis.
 
-<!-- page 99 -->
-
 ### Scholion
 
-**I.** Circa unitatem materiae omnibus rebus, ut supponitur, communis, primo in hac q. 2. quaeritur, utrum sit unitas specifica, secundo in q. 3, utrum sit unitas numerica. Neutra quaestio potest habere locum in sententia eorum, qui materiam nullo modo in Angelis ponendam esse censent. Alteram sententiam sequentes disputabant de unitate materiae metaphysicae. S. Bonav. censet, ipsam secundum essentiam sive metaphysice esse unam in omnibus creatis, «unam non unitate universalitatis, nec singularitatis, sed medio modo» (supra d. 2. p. 1. a. 1. q. 2. in corp. circa med.), sed quatenus ipsa substat formis sive in sensu physico, eam esse diversam in spiritualibus et corporalibus creaturis, nec unam nisi secundum analogiam. Cfr. infra d. 12. a. 2. q. 1. in fine. Ex praedictis autem facile intelligitur, terminos *specifica* et *numerica* non posse accipi in sensu proprio, sed debere intelligi in sensu transcendentali i. e. extra decem genera praedicamentorum. Nam materia metaphysica est «ens omnino in potentia, ideo nec genus nec species esse potest, quae dicunt aliquo modo actum» (hic in corp.). Haec unitas magis explicatur infra q. 3. (in fine corp.) et vocatur a S. Doctore *unitas homogeneitatis*. *Homogeneum* autem dicitur proprie id quod habet partes omnes eiusdem rationis, ut aqua, et cuius quaelibet pars recipit praedicationem totius.
+**I.** Circa unitatem materiae omnibus rebus, ut supponitur, communis, primo in hac q. 2. quaeritur, utrum sit unitas specifica, secundo in q. 3, utrum sit unitas numerica. Neutra quaestio potest habere locum in sententia eorum, qui materiam nullo modo in Angelis ponendam esse censent. Alteram sententiam sequentes disputabant de unitate materiae metaphysicae. S. Bonav. censet, ipsam secundum essentiam sive metaphysice esse unam in omnibus creatis, «unam non unitate universalitatis, nec singularitatis, sed medio modo» (supra d. 2. p. 1. a. 1. q. 2. in corp. circa med.), sed quatenus ipsa substat formis sive in sensu physico, eam esse diversam in spiritualibus et corporalibus creaturis, nec unam nisi secundum analogiam. Cfr. infra d. 12. a. 2. q. 1. in fine. Ex praedictis autem facile intelligitur, terminos *specifica* et *numerica* non posse accipi in sensu proprio, sed debere intelligi in sensu transcendentali i. e. extra decem genera praedicamentorum.
+
+<!-- page 99 -->
+
+Nam materia metaphysica est «ens omnino in potentia, ideo nec genus nec species esse potest, quae dicunt aliquo modo actum» (hic in corp.). Haec unitas magis explicatur infra q. 3. (in fine corp.) et vocatur a S. Doctore *unitas homogeneitatis*. *Homogeneum* autem dicitur proprie id quod habet partes omnes eiusdem rationis, ut aqua, et cuius quaelibet pars recipit praedicationem totius.
 
 **II.** Auctores pauci, qui de his tractant, una quaestione hanc et sequentem absolvunt. In solutione consentiunt Scotus, de Rerum princip. q. 8. a. 1; Richard. a Med., hic a. 2. q. 1. — Sed Petr. a Tar., hic q. 1. a. 3. tantum argumenta pro responsione affirmativa et negativa affert et solvit, quin suum de his sententiis iudicium proferat.
 
@@ -131,9 +134,11 @@ It being secondly granted that they have[^1] a composition of matter and form, t
 
 3. Likewise, whenever some common passion is in some subjects, it is necessary that it be in them according to something common; but number is in spiritual and corporeal [things] uniformly, because by the same number[^6] by which you number ten men, also ten Angels — for the number of the Angels will be supplied from men — therefore it is necessary to find some common nature in them, according to which this passion is [in them]. But this cannot be form: it remains, therefore, that [it is] matter.
 
-4. Likewise, let the matter of corporeal things be abstracted from every form, again the matter of spiritual [things][^7]; either it is distinguished, or not. If not: then they are the same by essence; if so: since every distinction is from form, then it will have form. If you say that perfect distinction is from form, but that just as matter has incomplete being, so also incomplete distinction; on the contrary: that in which spiritual and corporeal [things] most differ is simplicity and composition: but matter abstracted from every form is as simple as a point: therefore it has no partibility: therefore if they do not differ in this, it does not seem [that they differ] in another. If you say [they differ] by capacity; on the contrary: matter is not its capacity by essence[^8]: therefore it happens to be abstracted from capacity. Let then the matter of spiritual and corporeal [things] be abstracted from capacity; I ask by what they differ; there is none at all to give, no difference to assign: therefore the essence is the same by nature.
+4. Likewise, let the matter of corporeal things be abstracted from every form, again the matter of spiritual [things][^7]; either it is distinguished, or not. If not: then they are the same by essence; if so: since every distinction is from form, then it will have form. If you say that perfect distinction is from form, but that just as matter has incomplete being, so also incomplete distinction; on the contrary: that in which spiritual and corporeal [things] most differ is simplicity and composition:
 
-<!-- page 94 -->
+<!-- page 95 -->
+
+but matter abstracted from every form is as simple as a point: therefore it has no partibility: therefore if they do not differ in this, it does not seem [that they differ] in another. If you say [they differ] by capacity; on the contrary: matter is not its capacity by essence[^8]: therefore it happens to be abstracted from capacity. Let then the matter of spiritual and corporeal [things] be abstracted from capacity; I ask by what they differ; there is none at all to give, no difference to assign: therefore the essence is the same by nature.
 
 5. Likewise, the form of the genus is abstractable from the forms of the species or from the differences; but substance states the form of the genus, corporeal and incorporeal are differences: therefore from these it can be abstracted. But the form of the genus is naturally prior to the form of the differences, as the Philosopher says[^9], that animal is prior to man. Let then the matter of spiritual and corporeal [things] be considered under the form of the genus: nor do they differ as to the form which follows the essence of matter itself[^10]: therefore much more strongly they do not differ as to matter itself, as it seems.
 
@@ -149,11 +154,9 @@ It being secondly granted that they have[^1] a composition of matter and form, t
 
 4. Likewise, partibility is in corporeal things: either then from the part of form, or from the part of matter radically. Not from the part of form, because «every form consists in a simple essence[^17]»: therefore principally from the part of matter and originally. Either then it follows matter itself in itself, or not; if not, [then] as if matter is simple, as far as is of itself, like a point: therefore just as a point cannot be matter or a part of a surface, so neither [can] matter [be] a part of a body. And if this is absurd[^18] — because dimensions according to an infinite character follow matter in itself: since therefore [matter] is in corporeal and spiritual [things], it is plain etc.
 
-<!-- page 95 -->
+<!-- page 96 -->
 
 5. Likewise, this is shown from the part of the end, because the Angels were made to see the brightness of the highest light[^19]: but the matter of corporeal things is of itself darkness; the more it is intermixed and the more it is united to it, the less it knows and the more it is dark. If therefore the form of the Angel is united to its matter by the greatest indivision, its substance would be most unfit for contemplating the light. If therefore for this alone it was made, it never has matter conformable [to it] by a unity of nature [with] corporeal matter.
-
-<!-- page 96 -->
 
 6. Likewise, it seems that matter is not to be posited as the measure of the genus of the substance of things, because the [things] which participate more of the character of matter are less beings, and it itself is the most ignoble [thing] in the genus of beings, since [it is] «near nothing[^20]». If therefore that one [thing] which is the measure of the genus must be the most perfect in that genus, like whiteness in the genus of color: it is plain etc.
 
@@ -201,11 +204,13 @@ The reasons proving matter the same by essence in spiritual and corporeal [thing
 
 6. To what is objected, that matter is not that by which all [things] are measured[^36]; it must be said that, although some have wished to say that matter, by reason of which it is a foundation, gives fixed being, and in that respect there is in it the character of measuring, because it savors and participates more of the nature of the genus of substance, which is more supported in itself; yet that is not fitting to say, that matter itself is that one [thing], since this must be the most complete, as is said in the tenth [book] of the First Philosophy[^37], «that whiteness is the measure of all colors». And therefore it must be said that we do not posit matter as one because it itself is the measure, but because, if matter is not one, it is impossible to posit some one measuring [thing], since that presupposes it[^38]. But what that one [thing] is, which is the measure of all [things] which are in the genus of substance, this [belongs] to another inquiry.
 
-<!-- page 99 -->
-
 ### Scholion
 
-**I.** Concerning the unity of matter common to all things, as is supposed, first in this q. 2 it is asked whether there is a specific unity, secondly in q. 3 whether there is a numerical unity. Neither question can have a place in the opinion of those who judge that matter is in no way to be posited in the Angels. Those following the other opinion disputed about the unity of metaphysical matter. St. Bonaventure judges that it, according to essence or metaphysically, is one in all created [things], «one not by a unity of universality, nor of singularity, but in a middle mode» (above d. 2, p. 1, a. 1, q. 2, in the body, about the middle), but in so far as it stands under forms or in the physical sense, that it is diverse in spiritual and corporeal creatures, nor one except according to analogy. Cf. below d. 12, a. 2, q. 1, at the end. From the aforesaid, however, it is easily understood that the terms *specific* and *numerical* cannot be taken in the proper sense, but must be understood in a transcendental sense, i.e. outside the ten genera of the predicaments. For metaphysical matter is «a being wholly in potency, therefore it cannot be either a genus or a species, which state act in some mode» (here in the body). This unity is more explained below q. 3 (at the end of the body) and is called by the holy Doctor *unity of homogeneity*. But *homogeneous* is properly said [of] that which has all its parts of the same character, like water, and any part of which receives the predication of the whole.
+**I.** Concerning the unity of matter common to all things, as is supposed, first in this q. 2 it is asked whether there is a specific unity, secondly in q. 3 whether there is a numerical unity. Neither question can have a place in the opinion of those who judge that matter is in no way to be posited in the Angels. Those following the other opinion disputed about the unity of metaphysical matter. St. Bonaventure judges that it, according to essence or metaphysically, is one in all created [things], «one not by a unity of universality, nor of singularity, but in a middle mode» (above d. 2, p. 1, a. 1, q. 2, in the body, about the middle), but in so far as it stands under forms or in the physical sense, that it is diverse in spiritual and corporeal creatures, nor one except according to analogy. Cf. below d. 12, a. 2, q. 1, at the end. From the aforesaid, however, it is easily understood that the terms *specific* and *numerical* cannot be taken in the proper sense, but must be understood in a transcendental sense, i.e. outside the ten genera of the predicaments.
+
+<!-- page 99 -->
+
+For metaphysical matter is «a being wholly in potency, therefore it cannot be either a genus or a species, which state act in some mode» (here in the body). This unity is more explained below q. 3 (at the end of the body) and is called by the holy Doctor *unity of homogeneity*. But *homogeneous* is properly said [of] that which has all its parts of the same character, like water, and any part of which receives the predication of the whole.
 
 **II.** The few authors who treat of these resolve this and the following [question] in one question. In the solution Scotus agrees, *On the Principles of Things* q. 8, a. 1; Richard of Middleton, here a. 2, q. 1. — But Peter of Tarentaise, here q. 1, a. 3, only brings forward and solves the arguments for the affirmative and negative response, without bringing forth his own judgment about these opinions.
 

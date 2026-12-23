@@ -7,11 +7,11 @@ pars: 1
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the Master's text (Part I)"
-printed_pages: [161, 162, 163, 164, 165]
-pdf_pages: [263, 264, 265, 266, 267]
+printed_pages: [162, 163, 164]
+pdf_pages: [264, 265, 266]
 line_start: 33452
 line_end: 33786
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 161–165"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 162–164"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 33452-33786), fresh literal English translation, full apparatus from raw OCR (19 entries from p.161-165 footer blocks), 10 DUB present, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); d.1-d.10 polish pass 2026-05-12 — 2 [?] flags resolved via 600dpi PDF eyes-on ([^7] verbatim, [^11] Vat. *de loco in* lemma confirmed)"
@@ -25,7 +25,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 161 -->
+<!-- page 162 -->
 
 ### DUB. I
 
@@ -103,7 +103,7 @@ Et dicendum, quod vicissitudo importat numerum vicis, et iste est numerus cum in
 
 ## English
 
-<!-- page 161 -->
+<!-- page 162 -->
 
 ### DOUBT I
 

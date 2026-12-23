@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 254 -->
 
 ### Articulus I. *De speciebus, in quibus nunc conficit Ecclesia.*
@@ -53,11 +54,13 @@ Et quod istud Sacramentum debeat confici in specie panis et vini, ipsa Domini in
 
 > **Conclusio.** Panis et vinum congrue exprimunt duplicem rem huius Sacramenti.
 
-**Respondeo:** Dicendum, quod istius Sacramenti duplex est res, scilicet corpus Christi verum et mysticum[^8]; et quia signa sunt instituta propter expressionem rei significatae, talia debuerunt esse, quae de sui natura nata essent utrumque exprimere. — Et quoniam corpus mysticum est ex multis aggregatis in unum, talia elementa esse debuerunt, quae ex multis facerent unum; tale autem est panis, quia est ex multis granis puris; tale etiam est vinum, quod est ex multis acinis puris[^9]: ideo recte unionem corporis mystici significant.
-
-Corpus autem Christi verum continetur in hoc Sacramento ut cibus — quia propter hoc institutum est Sacramentum[^10] — et ut cibus non qualiscumque, sed ut cibus conveniens, cibus efficax, cibus sanans, cibus omnibus communis: ideo debuit institui signum, quod quidem esset cibus habens istas proprietates. Cibus autem magis conveniens est panis de frumento et vinum; et huius signum est, quod naturae non generat ex frequentatione fastidium, quod non convenit de aliquo alio cibo. — Est etiam efficax in confirmando, quia panis confortat, et vinum laetificat[^11]. — Est etiam sanus, sicut dicit Isaac in *Dietis*[^12], quod uterque ad sanitatem facit. — Ulterius est cibus communis et usitatus, maxime inter gentes rationabiliter viventes. Unde Damascenus[^13]: « Consuetudo est hominibus panem comedere et bibere vinum; ideo coniugavit eis Dominus Divinitatem et fecit ea corpus et sanguinem suum, ut per haec quae sunt secundum naturam consueta, in quibus vita conservatur, ad ea quae sunt supra naturam, anima transferatur ».
+**Respondeo:** Dicendum, quod istius Sacramenti duplex est res, scilicet corpus Christi verum et mysticum[^8]; et quia signa sunt instituta propter expressionem rei significatae, talia debuerunt esse, quae de sui natura nata essent utrumque exprimere. — Et quoniam corpus mysticum est ex multis aggregatis in unum, talia elementa esse debuerunt,
 
 <!-- page 255 -->
+
+quae ex multis facerent unum; tale autem est panis, quia est ex multis granis puris; tale etiam est vinum, quod est ex multis acinis puris[^9]: ideo recte unionem corporis mystici significant.
+
+Corpus autem Christi verum continetur in hoc Sacramento ut cibus — quia propter hoc institutum est Sacramentum[^10] — et ut cibus non qualiscumque, sed ut cibus conveniens, cibus efficax, cibus sanans, cibus omnibus communis: ideo debuit institui signum, quod quidem esset cibus habens istas proprietates. Cibus autem magis conveniens est panis de frumento et vinum; et huius signum est, quod naturae non generat ex frequentatione fastidium, quod non convenit de aliquo alio cibo. — Est etiam efficax in confirmando, quia panis confortat, et vinum laetificat[^11]. — Est etiam sanus, sicut dicit Isaac in *Dietis*[^12], quod uterque ad sanitatem facit. — Ulterius est cibus communis et usitatus, maxime inter gentes rationabiliter viventes. Unde Damascenus[^13]: « Consuetudo est hominibus panem comedere et bibere vinum; ideo coniugavit eis Dominus Divinitatem et fecit ea corpus et sanguinem suum, ut per haec quae sunt secundum naturam consueta, in quibus vita conservatur, ad ea quae sunt supra naturam, anima transferatur ».
 
 1. Ex his patent obiecta. Quod enim obiicit, quod Sacramenta in nova lege sunt evidentiora; dicendum, quod evidentius factum est[^14] ratione verbi additi: *Hoc est corpus meum*; sed non oportuit a parte elementi, quia sufficiebat illa evidentia.
 
@@ -115,11 +118,13 @@ And that this Sacrament ought to be confected in the species of bread and wine, 
 
 > **Conclusion.** Bread and wine fittingly express the twofold reality of this Sacrament.
 
-**I respond:** It must be said that of this Sacrament there is a twofold reality, namely the true and the mystical body of Christ[^8]; and since signs are instituted for the sake of expressing the thing signified, such things ought to have been [chosen] as by their nature were apt to express both. — And since the mystical body is from many things aggregated into one, such elements ought to have been [chosen] as would make one out of many; and such is bread, because it is from many pure grains; such also is wine, which is from many pure berries[^9]: therefore they rightly signify the union of the mystical body.
-
-Now the true body of Christ is contained in this Sacrament as food — because for this the Sacrament was instituted[^10] — and as food not of any kind whatever, but as fitting food, efficacious food, healing food, food common to all: therefore a sign ought to have been instituted which would indeed be food having these properties. Now the more fitting food is bread of wheat and wine; and a sign of this is that nature does not breed disgust from its frequent use, which is not the case with any other food. — It is also efficacious in strengthening, because bread fortifies, and wine gladdens[^11]. — It is also healthful, as Isaac says in the *Diets*[^12], that each makes for health. — Further, it is common and customary food, especially among peoples living rationally. Whence Damascene[^13]: "It is the custom for men to eat bread and to drink wine; therefore the Lord joined Divinity to these and made them his body and blood, so that through these things which are according to nature customary, in which life is preserved, the soul might be carried over to those things which are above nature."
+**I respond:** It must be said that of this Sacrament there is a twofold reality, namely the true and the mystical body of Christ[^8]; and since signs are instituted for the sake of expressing the thing signified, such things ought to have been [chosen] as by their nature were apt to express both. — And since the mystical body is from many things aggregated into one,
 
 <!-- page 255 -->
+
+such elements ought to have been [chosen] as would make one out of many; and such is bread, because it is from many pure grains; such also is wine, which is from many pure berries[^9]: therefore they rightly signify the union of the mystical body.
+
+Now the true body of Christ is contained in this Sacrament as food — because for this the Sacrament was instituted[^10] — and as food not of any kind whatever, but as fitting food, efficacious food, healing food, food common to all: therefore a sign ought to have been instituted which would indeed be food having these properties. Now the more fitting food is bread of wheat and wine; and a sign of this is that nature does not breed disgust from its frequent use, which is not the case with any other food. — It is also efficacious in strengthening, because bread fortifies, and wine gladdens[^11]. — It is also healthful, as Isaac says in the *Diets*[^12], that each makes for health. — Further, it is common and customary food, especially among peoples living rationally. Whence Damascene[^13]: "It is the custom for men to eat bread and to drink wine; therefore the Lord joined Divinity to these and made them his body and blood, so that through these things which are according to nature customary, in which life is preserved, the soul might be carried over to those things which are above nature."
 
 1. From these things the objections are clear. For as to what it objects, that the Sacraments in the new law are more evident; it must be said that it was made more evident[^14] by reason of the word added: *This is my body*; but it was not necessary on the part of the element, because that evidence sufficed.
 

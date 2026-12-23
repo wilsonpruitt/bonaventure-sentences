@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 104 -->
 
 ## DUBIA CIRCA LITTERAM MAGISTRI.
@@ -39,9 +40,11 @@ In parte ista sunt dubitationes circa litteram, et primo dubitatur de hoc quod d
 
 Item quaeritur de hoc quod dicit Magister, quod *nec parvulis sine fide aliena, qui propriam habere nequeunt, datur in baptismo remissio.* Videtur enim male dicere, quia secundum hoc, si parentes sint infideles, tunc videtur, quod parvulus damnetur; hoc autem est inconveniens et contra Augustinum. Nam, sicut dicit Augustinus ad Bonifacium[^p104-5], esto quod parentes ducant filios suos per ignem, nihil obest parentum infidelitas. Si tu dicas, sicut dicit Augustinus ad Bonifacium, quod habet virtutem a fide Ecclesiae, quia adest; esto tunc, quod nullus sit fidelis, videtur, quod Sacramentum nullam habeat virtutem; sed hoc falsum est, quia baptizatus est et nullam fictionem habuit: ergo recipit effectum baptismi.
 
-**Respondeo:** Dicendum, quod ad salutem parvuli requiritur virtus passionis Christi cum fide proximi, sicut dicit Augustinus, et supra[^p104-6] ostensum fuit. Sed tamen non oportet, quod sit fides *offerentium,* sed sufficit, quod sit fides *Ecclesiae,* quae est; vel si haec defecerit, sufficeret meritum fidei, quod fuit in Ecclesia. Sicut enim orationibus Sanctorum in *via* Deus reconciliatur multis peccatoribus, sic meritis Sanctorum, qui sunt in *patria,* multa remittuntur nobis, quia prius meruerunt nobis. Et hoc dicit Augustinus ad Bonifacium[^p104-7]: «Offeruntur parvuli ad percipiendam gratiam non tam ab eis quorum gestantur manibus, quamvis et ab ipsis, si ipsi fideles sunt, quam ab universa societate Sanctorum atque fidelium. Ab omnibus namque offerri intelliguntur, quibus placet, quod offeruntur, et quorum sancta atque individua caritate ad communionem sancti Spiritus adiuvantur»; et ita *offerentes* possunt intelligi Sancti, non solum qui sunt in Ecclesia *militante,* sed etiam qui sunt in *triumphante.*
+**Respondeo:** Dicendum, quod ad salutem parvuli requiritur virtus passionis Christi cum fide proximi, sicut dicit Augustinus, et supra[^p104-6] ostensum fuit. Sed tamen non oportet, quod sit fides *offerentium,* sed sufficit, quod sit fides *Ecclesiae,* quae est; vel si haec defecerit, sufficeret meritum fidei, quod fuit in Ecclesia. Sicut enim orationibus Sanctorum in *via* Deus reconciliatur multis peccatoribus, sic meritis Sanctorum, qui sunt in *patria,* multa remittuntur nobis, quia prius meruerunt nobis. Et hoc dicit Augustinus ad Bonifacium[^p104-7]: «Offeruntur parvuli ad percipiendam gratiam non tam ab eis quorum gestantur manibus, quamvis et ab ipsis, si ipsi fideles sunt, quam ab universa societate Sanctorum atque fidelium. Ab omnibus namque offerri intelliguntur,
 
 <!-- page 105 -->
+
+quibus placet, quod offeruntur, et quorum sancta atque individua caritate ad communionem sancti Spiritus adiuvantur»; et ita *offerentes* possunt intelligi Sancti, non solum qui sunt in Ecclesia *militante,* sed etiam qui sunt in *triumphante.*
 
 Nihilominus tamen verum est, quod Sacramentum baptismi prodest parvulis merito fidei Ecclesiae militantis, quae, quamvis possit deficere in aliquibus personis specialiter, generaliter tamen nunquam deficit nec deficiet, iuxta illud Matthaei ultimo[^p104-1]: *Ecce ego vobiscum sum usque ad consummationem saeculi.* Unde sicut species semper salvatur in aliquo individuorum, sic fides in aliquo fidelium, et hoc, divina providentia faciente. Nec unquam fuit, postquam incepit Ecclesia, quin semper esset aliquis, qui Deo placeret; sic nec unquam erit[^p104-2].
 

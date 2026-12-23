@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 762 -->
 
 ### QUAESTIO II.
@@ -36,9 +37,11 @@ Secundo quaeritur, utrum originale peccatum per baptismum deleri habeat quantum 
 
 2. Item, potentior est Christus in satisfaciendo, quam fuerit Adam in corrumpendo, sicut dicitur ad Romanos quinto[^2]: *Non sicut delictum, ita et donum*; ex quo innuit, quod multo maius fuit donum quam delictum. Ergo si delictum Adae non tantum potuit inficere hominem in se, sed prout est principium alterius; videtur, quod baptismi Sacramentum non tantum curet hominem *in se*, sed etiam prout est *alterius principium.*
 
-3. Item, non removetur effectus, persistente causa[^3]: ergo si baptismus removet ipsum *originale* peccatum ab homine, necesse est, quod et causam originalis peccati excludat ab ipso; et si hoc, videtur tunc, quod baptizatus non transfundat in alterum originale peccatum.
+3. Item, non removetur effectus, persistente causa[^3]: ergo si baptismus removet ipsum *originale* peccatum ab homine, necesse
 
 <!-- page 763 -->
+
+est, quod et causam originalis peccati excludat ab ipso; et si hoc, videtur tunc, quod baptizatus non transfundat in alterum originale peccatum.
 
 4. Item, non sufficienter curat morbum qui relinquit radicem morbi: ergo aut Christus non est perfectus medicus, aut si perfectus medicus est, per medicinam Sacramenti baptismi non solum expiatur originale quantum ad culpam, sed etiam quantum ad causam; et si hoc, ergo baptizatus etc.
 
@@ -108,6 +111,8 @@ Haec et praecedens quaestio non parum servit ad intelligendam nostri Doctoris do
 
 ## English
 
+<!-- page 762 -->
+
 ### QUESTION II.
 ### *Whether original sin is deleted by baptism as to its cause.*
 
@@ -117,7 +122,11 @@ Secondly it is asked, whether original sin has to be deleted by baptism as to it
 
 2. Likewise, Christ is more powerful in making satisfaction than Adam was in corrupting, as it is said to the Romans, fifth [chapter][^2]: *Not as the offense, so also the gift*; from which he intimates that the gift was much greater than the offense. Therefore if Adam's offense was able to infect the human not only in himself, but insofar as he is the principle of another; it seems that the Sacrament of baptism should cure the human not only *in himself*, but also insofar as he is the *principle of another.*
 
-3. Likewise, the effect is not removed while the cause persists[^3]: therefore if baptism removes *original* sin itself from the human, it is necessary that it also exclude the cause of original sin from him; and if so, it seems then that the baptized [person] does not transfuse original sin into another.
+3. Likewise, the effect is not removed while the cause persists[^3]: therefore if baptism removes *original* sin itself from the human,
+
+<!-- page 763 -->
+
+it is necessary that it also exclude the cause of original sin from him; and if so, it seems then that the baptized [person] does not transfuse original sin into another.
 
 4. Likewise, he does not sufficiently cure the disease who leaves the root of the disease: therefore either Christ is not a perfect physician, or, if he is a perfect physician, then by the medicine of the Sacrament of baptism original [sin] is expiated not only as to guilt, but also as to its cause; and if so, then the baptized [person] etc.
 

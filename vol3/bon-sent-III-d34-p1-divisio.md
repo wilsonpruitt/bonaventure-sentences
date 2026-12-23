@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 734 -->
 
 ## Commentarius in Distinctionem XXXIV.
@@ -36,9 +37,11 @@ format_version: 1
 
 In praecedentibus egit Magister de habitibus virtutum theologicarum et etiam de habitibus virtutum cardinalium. In hac parte intendit determinare de habitibus donorum. Dividitur autem pars ista in partes tres. In quarum prima determinat de donis in sua generalitate. In secunda vero determinat de dono timoris specialiter, ibi: *Et quia de timore tractandi nobis occurrit locus.* In tertia vero breviter assignat differentiam inter reliqua dona, ibi: *Post praemissa diligenter considerandum est* etc., distinctione trigesima quinta.
 
+Prima pars spectat ad praesentem lectionem et dividitur in partes duas. In quarum prima Magister quasi ponit prooemium ad istam partem ostendens,
+
 <!-- page 735 -->
 
-Prima pars spectat ad praesentem lectionem et dividitur in partes duas. In quarum prima Magister quasi ponit prooemium ad istam partem ostendens, quae et quot velit determinare. In secunda vero exsequitur, ibi: *Haec dona virtutes esse* etc. Et illa secunda pars dividitur in duas partes. In quarum prima determinat veritatem. In secunda removet dubitationem, ibi: *His autem videtur obviare quod Beda de timore* etc.
+quae et quot velit determinare. In secunda vero exsequitur, ibi: *Haec dona virtutes esse* etc. Et illa secunda pars dividitur in duas partes. In quarum prima determinat veritatem. In secunda removet dubitationem, ibi: *His autem videtur obviare quod Beda de timore* etc.
 
 Prima pars dividitur in duas partes. In quarum prima determinat de donis in comparatione ad habitum virtutis, ostendens, dona esse virtutes, ibi: *Haec dona virtutes esse* etc. In secunda determinat de eisdem in comparatione ad Christum, ibi: *In Christo autem haec eadem fuisse* etc.
 
@@ -64,6 +67,7 @@ Tertio vero quaeritur de eisdem quantum ad praecellentiam.
 ### *De comparatione donorum ad virtutes.*
 
 ## English
+
 <!-- page 734 -->
 
 ## Commentary on Distinction XXXIV.
@@ -78,9 +82,11 @@ Tertio vero quaeritur de eisdem quantum ad praecellentiam.
 
 In the preceding [distinctions] the Master treated of the habits of the theological virtues and also of the habits of the cardinal virtues. In this part he intends to determine concerning the habits of the gifts. Now this part is divided into three parts. In the first of these he determines concerning the gifts in their generality. In the second he determines specifically concerning the gift of fear, there: *And since the occasion now presents itself to us for treating of fear.* In the third he briefly assigns the difference among the remaining gifts, there: *After these matters it must be diligently considered* etc., in the thirty-fifth distinction.
 
+The first part pertains to the present lecture and is divided into two parts. In the first of these the Master sets down, as it were, a preface to this part,
+
 <!-- page 735 -->
 
-The first part pertains to the present lecture and is divided into two parts. In the first of these the Master sets down, as it were, a preface to this part, showing what and how many things he wishes to determine. In the second he carries it out, there: *That these gifts are virtues* etc. And that second part is divided into two parts. In the first of these he determines the truth [of the matter]. In the second he removes a doubt, there: *But to this there seems to be an objection in what Beda [says] concerning fear* etc.
+showing what and how many things he wishes to determine. In the second he carries it out, there: *That these gifts are virtues* etc. And that second part is divided into two parts. In the first of these he determines the truth [of the matter]. In the second he removes a doubt, there: *But to this there seems to be an objection in what Beda [says] concerning fear* etc.
 
 The first part is divided into two parts. In the first of these he determines concerning the gifts in comparison to the habit of virtue, showing that the gifts are virtues, there: *That these gifts are virtues* etc. In the second he determines concerning the same in comparison to Christ, there: *But that these same [gifts] were in Christ* etc.
 

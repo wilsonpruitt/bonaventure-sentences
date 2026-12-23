@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 238 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -29,7 +30,9 @@ format_version: 1
 #### Dub. I.
 
 In parte ista sunt quaestiones circa litteram, et primo quaeritur de illa distinctione, quam ponit Magister: *Secundum* aliquando exprimit conditionem naturae[^238-1], aliquando unitatem personae, aliquando habitum, aliquando causam. Videtur enim ista distinctio esse *inartificialis* et *superflua* et *diminuta*. *Inartificialis*, quia membra ista nullam videntur habere convenientiam. *Superflua* videtur,
+
 <!-- page 239 -->
+
 quia eadem vi, qua importat proprietatem[^239-1] naturae, importat unitatem et proprietatem personae. *Diminuta* etiam videtur distinctio, quia, sicut potest importare *habitum*, ita etiam potest importare *novem genera accidentium*[^239-2]: ergo videtur, quod his membris octo membra debuerunt adiungi. — Item quaeritur, ubi sic diversimode accipiatur, cum non videatur habere tot intellectus.
 
 **Respondeo:** Dicendum, quod haec distinctio (*Notandum*), etsi videatur esse rudis, tamen est multum rationabilis, et hoc, si attenditur, super quid fundatur. Nam (*Distinctio*) prima divisione[^239-3] haec praepositio *secundum* potest importare *concomitantiam*, vel *causam*. Si causam importet, tunc est quartum membrum; si concomitantiam, sic (*Subdistinctio*) tripliciter potest[^239-4] importare: aut secundum *inhaerentiam*, aut secundum *unionem*, aut secundum *adiacentiam* sive assistentiam. Si secundum *inhaerentiam*, sic importat proprietatem naturae; nam proprietas inhaeret ei, cuius est proprietas. Si secundum *unionem*, sic importat proprietatem personae. Si secundum *assistentiam* sive adiacentiam, sic dicit habitum. — Quartum autem membrum, quod est secundum principalis divisionis, Magister non subdividit. Potest tamen dividi secundum quatuor genera causarum. — Omnibus enim modis haec dictio *secundum* consuevit accipi[^239-5], sicut (*Exempla*) potest per exempla monstrari. Si enim dicatur: Christus, secundum quod homo, fuit passibilis; sic importat *conditionem naturae*. Si dicatur: Christus, secundum quod homo, creavit stellas[^239-6]; sic importat *unitatem personae*. Si dicatur: Christus, secundum quod homo, fuit vestitus et calceatus et *ut homo inventus*[^239-7]; sic importat habitum. Si dicatur: Christus, secundum quod Deus, creavit mundum, et secundum quod homo, praedicavit divinum verbum; sic importat *causam efficientem*. Si dicatur: Christus, secundum quod Deus, est suppositum divinae naturae, et secundum quod homo, est animal rationale; sic importat *causam formalem*. Si dicatur: Christus, secundum quod Deus et homo, est praemium nostrum; sic importat *causam finalem*. — Possunt autem multa huiusmodi exempla congruentia inveniri. De *causa* autem *materiali* secundum *divinam* naturam non contingit invenire[^239-8]; secundum autem *humanam* contingit, ut si dicatur: Christus, secundum quod homo, conceptus fuit de purissimis sanguinibus Virginis[^239-9].
@@ -45,11 +48,14 @@ Item quaeritur de hoc quod dicit, quod *nos dicimur filii adoptivi, quia, cum na
 Item quaeritur de hoc quod dicit, *Christum esse filium Virginis naturaliter et per gratiam*. Videtur enim, quod ista duo non sint compossibilia. Si enim hoc est *naturale*, iam non est *gratuitum*, et e converso.
 
 **Respondeo:** Dicendum, quod gratia unionis non repugnat nec incompossibilis est cum proprietate naturali, immo facit eam communicari. Et Magister loquitur hic de gratia unionis. — Vel potest dici (*Aliter*), quod *gratia* et *natura* bene possunt de eadem re dici per comparationem ad diversa; et sic est in proposito. Nam Christus, in quantum homo, est naturalis filius Virginis; in quantum autem Deus, est filius Virginis, non per naturam nec per adoptionem, sed per gratiam unionis[^239-13].
-<!-- page 240 -->
 
 #### Dub. IV.
 
-Item quaeritur de hoc quod dicit Hilarius, quod ille, scilicet Christus, est *filius origine, non adoptione; veritate, non nuncupatione* etc. Videtur enim, quod sit ibi *verborum inculcatio*. Idem enim est esse filium origine et nativitate. — Item videtur, quod sit *superfluitas*. Nam omnis filiatio aut est naturalis, aut gratuita: ergo per *originem*, vel *adoptionem*: igitur superfluunt alia membra. — Item, quid est quod dicitur aliquis filius *nuncupatione*? Aut enim *vera* est nuncupatio, aut *falsa*; si vera: ergo vel per adoptionem, vel per generationem; si falsa: ergo non debet inter membra praedicta reponi. — Item, si ob[^240-1] creationem dicuntur filii, cum ergo asini sint a Deo creati, erunt filii Dei, quod absurdum est.
+Item quaeritur de hoc quod dicit Hilarius, quod ille, scilicet Christus, est *filius origine, non adoptione; veritate, non nuncupatione* etc. Videtur enim, quod
+
+<!-- page 240 -->
+
+sit ibi *verborum inculcatio*. Idem enim est esse filium origine et nativitate. — Item videtur, quod sit *superfluitas*. Nam omnis filiatio aut est naturalis, aut gratuita: ergo per *originem*, vel *adoptionem*: igitur superfluunt alia membra. — Item, quid est quod dicitur aliquis filius *nuncupatione*? Aut enim *vera* est nuncupatio, aut *falsa*; si vera: ergo vel per adoptionem, vel per generationem; si falsa: ergo non debet inter membra praedicta reponi. — Item, si ob[^240-1] creationem dicuntur filii, cum ergo asini sint a Deo creati, erunt filii Dei, quod absurdum est.
 
 **Respondeo:** Dicendum, quod in praedicto verbo (*Differentiae*) Hilarius innuit nobis quatuor filiationis differentias, quarum sufficientia haberi potest sic. Ille enim dicitur filius alicuius, qui ab ipso est et ei conformatur; hoc autem potest esse dupliciter: aut emanatione naturali et in unitate essentiae, et sic est (*Notandum*) filius unigenitus Patris, quem dicit Hilarius esse filium *origine*, contra Photinum; *veritate*, contra Sabellium; *nativitate*, contra Arium. Et hoc in primo libro[^240-2] fuit expositum. Aut potest esse ab alio in diversitate substantiae; et hoc potest esse tripliciter secundum triplicem modum conformitatis. Aut enim conformatur quantum ad rationem imaginis naturalis, et sic est filius creatione; aut quantum ad rationem imaginis et similitudinis, quae attenditur in gratia et donis gratuitis, et sic est filius per adoptionem; aut conformatur in natura imaginis, sed discordat per deordinationem voluntatis, sicut homo peccator, et sic est filius nuncupatione.
 
@@ -66,7 +72,9 @@ Ad illud quod ultimo obiicitur, quod si pater est per creationem, debet dici pat
 Item quaeritur de illo verbo Ambrosii in littera: *Per adoptionem sumus filii, ille vero per veritatem naturae*. Cum enim *factum* per veritatem et *dictum* per similitudinem non univocentur, sed aequivocentur, sicut homo pictus et homo verus in homine[^240-7]; tunc filiatio nobis et Christo competit aequivoce. Et hoc ipsum videtur confirmari per illud quod dicitur Ioannis vigesimo[^240-8]: *Ascendo ad Patrem meum et Patrem vestrum*; Gregorius ibi: « Aliter *meum*, et aliter *vestrum* ». Sed *contra hoc* est, quod Christus dicitur *frater noster*; sed non diceretur ex hoc *frater*, si aequivoce essemus filii: ergo etc. — Item, cum dicitur: Deus est[^240-9] *pater Christi* et *pater noster*, aut *eadem* paternitate, aut *alia*. Si *eadem*: ergo si paternitas dicitur uniformiter, pari ratione et filiatio. Si *alia*: ergo in persona Patris sunt duae paternitates, quod simpliciter absurdum est.
 
 **Respondeo:** Dicendum, quod nos et Christus (*Notandum*) dicimur filii Dei, nec omnino *aequivoce*, nec omnino *univoce*; non *univoce*, quia una est filiatio temporalis et gratuita, alia naturalis et aeterna; non *aequivoce*, quia mediante illa filiatione et per conformationem ad illam filii efficimur adoptivi. Sicut enim a Patre *omnis paternitas in caelo et in terra nominatur*[^240-10], sic a Filio omnis filiatio. — Similiter si quaeratur, utrum uniformiter dicatur Deus pater noster et Filii; dicendum, quod nec omnino *uniformiter*, nec omnino *difformiter*, quia pater dicitur
+
 <!-- page 241 -->
+
 tur Filii paternitate aeternali et personali, pater vero noster ex tempore et essentialiter. Et sicut essentia non ponit in numerum cum persona, ut sint res duae; sic nec una paternitas cum alia, ut sint duae paternitates. Et sic patent rationes et obiectiones ad utramque partem. Non enim valet illa obiectio de homine picto et vero; nam homo pictus nihil habet de veritate hominis, filius autem adoptivus aliquid habet de veritate filii, quamvis non sit filius naturalis[^241-1].
 
 ---

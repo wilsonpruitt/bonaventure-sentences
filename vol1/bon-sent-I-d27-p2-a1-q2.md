@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum Verbum aeternum connotet aliquid ex parte creaturae."
 title_en: "Whether the eternal Word connotes anything on the side of the creature"
-printed_pages: [482, 483, 484, 485, 486]
-pdf_pages: [72, 73, 74, 75, 76]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 482–486"
+printed_pages: [484, 485, 486, 487]
+pdf_pages: [74, 75, 76, 77]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 484–487"
 has_apparatus: true
 has_scholion: true
 line_start: 6691
@@ -29,7 +29,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 482 -->
+<!-- page 484 -->
 
 ### QUAESTIO II. *Utrum Verbum aeternum connotet aliquid ex parte creaturae.*
 
@@ -47,7 +47,7 @@ Secundo quaeritur de Verbi aeterni connotatione, et est quaestio, utrum Verbum a
 
 1. Omne quod connotat temporale, dicitur temporaliter; sed Verbum non dicitur temporaliter in divinis, quia *in principio erat Verbum*[^7]: ergo Verbum non connotat temporale, quia omnis creatura vel creatum temporaliter incipit, accipiendo large tempus: ergo Verbum nihil connotat in comparatione ad creaturas. Si tu dicas, quod connotat in
 
-<!-- page 483 -->
+<!-- page 485 -->
 
 habitu, non in actu, sicut aeterna dispositio et praedestinatio; contra: si nunquam aliquid fieret vel fiendum esset, adhuc Pater se ipsum diceret, ergo et Verbum mente[^8] conciperet: ergo Verbum esset, si nunquam ulla creatura esset futura vel praesens: ergo etc.
 
@@ -69,7 +69,7 @@ Et ita patet, quod Verbum divinum dicit respectum ad Patrem, dicentem ipsum, a q
 
 Concedendae igitur sunt rationes probantes, quod dicit respectum; sed non connotat effectum actualiter. Unde prima ratio[^16], quae probat de effectu actuali, solvenda est, sicut in opponendo tactum est, quia ibi loquitur de dicere, secundum quod ei respondet verbum creatum, quod est quasi verbum prolatum; sed tamen illud dicere est per Verbum increatum, sicut Pater dicitur operari per Filium; et hoc est quod dicit Augustinus, «quod aeterno Verbo dicis quaecumque dicis, et fit quidquid dicis». — Potest tamen dici, quod illud dicere est aeternum, et tantum valet, quantum disponere; sed hoc non dicit effectum, sed respectum in habitu; et hoc concessum est, quod Verbum dicit. Et quod iste sit intellectus Augustini, patet per litteram sequentem:
 
-<!-- page 484 -->
+<!-- page 486 -->
 
 «Et simul et sempiterne dicis. Nec tamen simul et sempiterna sunt[^17] quaecumque facis». Ex hac auctoritate patet veritas responsionis, quod Verbum dicit habitualem respectum.
 
@@ -83,15 +83,15 @@ Concedendae igitur sunt rationes probantes, quod dicit respectum; sed non connot
 
 5. Ad illud quod obiicitur, quod nomen dicens respectum ad creaturam non est notionale; dicendum, quod verum est, si illum pure dicat; sed Verbum non tantum ipsum dicit nec principaliter dicit, sed principaliter dicit respectum ad Patrem, sicut et de Dono dictum est[^22]. Magis autem Filius et Spiritus sanctus nominantur nominibus dicentibus respectum ad creaturam quam Pater, quoniam secundum rationem intelligendi et appropriandi quasi medium sunt inter nos et Deum, et secundum rationem appropriandi sunt reducentes ad Deum. Unde secundum Augustinum[^23]: «Pater est principium, ad quod reducimur; Filius forma, quam sequimur; et Spiritus sanctus gratia, qua reconciliamur». Unde et ipsi magis proprie nobis dari dicuntur quam Pater.
 
-<!-- page 485 -->
-
 ### Scholion
 
 **I.** In respons. distinguitur in Verbo triplex similitudo, scilicet Patris imitativa (expressiva), rerum creatarum exemplativa, et earundem operativa. Haec accepta sunt ex August., 83 *Quaest.* q. 63, et approbata ab Alex., S. p. I. q. 62. m. 1. a. 3, et ab Angelico, S. q. 34. a. 3; cfr. etiam quaest. seq. ad 2. argum. 1. — Pro fundam. eget explicatione quae fit in respons. dupliciter, incipiendo a verbis: *Concedendae igitur sunt*. Pro tota quaestione cfr. supra d. 18. q. 5, et pro solut. ad 1. ibid. q. 6.
 
-**II.** Cum hac quaestione cohaeret controversia quaedam praecipue inter scholam Thomisticam et Scotisticam agitata, scilicet ex qua cognitione producatur Verbum, utrum ex aliqua cognitione actuali essentiae personarum et creaturarum, an ex praesupposita cognitione divinae essentiae et personarum, non autem creaturarum; et utrum ista cognitio praesupponatur ut principium *quo* Verbi, an solum ordine naturae praesupponatur, quin sit principium productionis. Haec differentia oritur ex illo diverso modo loquendi, de quo in Scholio ad praeced. quaest. locuti sumus. S. Bonav. ad utramque partem trahitur a suis interpretibus, qui verba egregia (in corp.): *Summus autem Spiritus* etc. sibi favere ex utraque parte putant. Probabilius autem (ut nobis videtur) Barth. de Barberiis (disput. 14. q. 9.) asserit, eum ad modum Scoti loqui. Sed res exigui est momenti.
+**II.** Cum hac quaestione cohaeret controversia quaedam praecipue inter scholam Thomisticam et Scotisticam agitata, scilicet ex
 
-<!-- page 486 -->
+<!-- page 487 -->
+
+qua cognitione producatur Verbum, utrum ex aliqua cognitione actuali essentiae personarum et creaturarum, an ex praesupposita cognitione divinae essentiae et personarum, non autem creaturarum; et utrum ista cognitio praesupponatur ut principium *quo* Verbi, an solum ordine naturae praesupponatur, quin sit principium productionis. Haec differentia oritur ex illo diverso modo loquendi, de quo in Scholio ad praeced. quaest. locuti sumus. S. Bonav. ad utramque partem trahitur a suis interpretibus, qui verba egregia (in corp.): *Summus autem Spiritus* etc. sibi favere ex utraque parte putant. Probabilius autem (ut nobis videtur) Barth. de Barberiis (disput. 14. q. 9.) asserit, eum ad modum Scoti loqui. Sed res exigui est momenti.
 
 **III.** In ipsa quaestione solvenda omnes consentire videntur. Alex. Hal., S. p. I. q. 62. m. I. a. i. — Scot., de hac et seqq. qq. hic q. 3; *Report.* hic q. 6. — S. Thom., hic q. 2. a. 3; S. q. 34. a. 3, et q. 37. a. 2. ad 3. — B. Albert., de hac et seq. q. I. *Sent.* d. 28. a. 10; S. p. I. tr. 8. q. 35. m. 3. a. 5. — Petr. a Tar., hic q. 2. a. 3. — Richard. Med., a hic a. 2. q. 3. — Aegid. R., hic 2. princ. q. 4. — Henr. Gand., S. a. 59. q. 5. — Dionys. Carth., hic q. 3. circa finem. — Durand., hic q. 3. — Dionys. Carth., de hac et seqq. qq. hic q. 3. — Biel, de hac et seq. q. hic q. 3.
 
@@ -99,7 +99,7 @@ Concedendae igitur sunt rationes probantes, quod dicit respectum; sed non connot
 
 ## English
 
-<!-- page 482 -->
+<!-- page 484 -->
 
 ### Question II. *Whether the eternal Word connotes anything on the side of the creature.*
 
@@ -115,11 +115,11 @@ Secondly, inquiry is made concerning the connotation of the eternal Word, and th
 
 **On the contrary:**
 
-1. Everything which connotes a temporal thing is said temporally; but the Word is not said temporally in divine matters, because *in the beginning was the Word*[^7]: therefore the Word does not connote anything temporal, since every creature or created thing temporally begins, taking *time* broadly: therefore the Word connotes nothing in relation to creatures. If you say that it connotes in
+1. Everything which connotes a temporal thing is said temporally; but the Word is not said temporally in divine matters, because *in the beginning was the Word*[^7]: therefore the Word does not connote anything temporal, since every creature or created thing temporally begins, taking *time* broadly: therefore the Word connotes nothing in relation to creatures. If you say that it connotes in habit,
 
-<!-- page 483 -->
+<!-- page 485 -->
 
-habit, not in act, like the eternal disposition and predestination; on the contrary: if nothing were ever made or to be made, the Father would still speak Himself, and so would conceive the Word in His mind[^8]: therefore the Word would be, even if no creature were ever to be future or present: therefore etc.
+not in act, like the eternal disposition and predestination; on the contrary: if nothing were ever made or to be made, the Father would still speak Himself, and so would conceive the Word in His mind[^8]: therefore the Word would be, even if no creature were ever to be future or present: therefore etc.
 
 2. Likewise, to speak the Word is necessary, since, as was proved in what precedes, in distinction six[^9], the production of a Person is necessary; but the production of a creature is voluntary, whence when He produces it, He could not produce it. If therefore the simply necessary does not include in itself the contingent, the Word does not bear any relation to the creature.
 
@@ -139,7 +139,7 @@ And so it is clear that the divine Word bears a relation to the Father, who spea
 
 The arguments proving that it bears a relation are therefore to be conceded; but it does not connote an effect actually. Hence the first argument[^16], which proves about an actual effect, is to be solved as was touched on in the objection, because there it speaks of saying according as the created word — which is, as it were, an uttered word — corresponds to it; but nevertheless that saying is through the uncreated Word, just as the Father is said to operate through the Son; and this is what Augustine says, «that by an eternal Word thou sayest whatever thou sayest, and whatever thou sayest comes to be». — Yet it can be said that that saying is eternal, and amounts to as much as disposing; but this does not bespeak an effect, but rather relation in habit; and this has been conceded, that the Word bespeaks. And that this is the meaning of Augustine, is clear from the following text:
 
-<!-- page 484 -->
+<!-- page 486 -->
 
 «And both together and eternally thou sayest. Nor however are they together and eternal[^17] whatsoever things thou makest». From this authority is plain the truth of the response, that the Word bespeaks habitual relation.
 
@@ -153,15 +153,15 @@ The arguments proving that it bears a relation are therefore to be conceded; but
 
 5. To that which is objected, that a name bearing a relation to the creature is not notional; it must be said that this is true if it bespeaks it purely; but the Word does not only bespeak it, nor does it bespeak it principally, but principally it bespeaks the relation to the Father, as has also been said of the Gift[^22]. The Son and the Holy Spirit are however more named by names bespeaking a relation to the creature than the Father, since by the account of understanding and appropriation they are, as it were, a middle between us and God, and by the account of appropriation they are reducing us to God. Whence according to Augustine[^23]: «The Father is the principle, to whom we are reduced; the Son the form, whom we follow; and the Holy Spirit the grace, by which we are reconciled». Whence also they themselves are more properly said to be given to us than the Father.
 
-<!-- page 485 -->
-
 ### Scholion
 
 **I.** In the response there is distinguished in the Word a threefold likeness, namely the imitative (expressive) likeness of the Father, the exemplative likeness of created things, and the operative likeness of the same. These are taken from Augustine, 83 *Questions*, q. 63, and approved by Alexander, *Summa* p. I. q. 62. m. 1. a. 3, and by the Angelic Doctor, *Summa* q. 34. a. 3; see also the following question, reply to argument 1. — As to the foundation, it requires the explanation which is given in the response in two ways, beginning with the words: *The arguments are therefore to be conceded*. For the whole question, see above d. 18. q. 5, and for the solution to the first, ibid. q. 6.
 
-**II.** With this question coheres a certain controversy, agitated chiefly between the Thomistic and Scotistic schools, namely from what cognition the Word is produced — whether from some actual cognition of the essence, of the persons, and of creatures, or from a presupposed cognition of the divine essence and persons, but not of creatures; and whether this cognition is presupposed as the principle *by which* of the Word, or only in the order of nature is presupposed, without being the principle of production. This difference arises from that diverse manner of speaking of which we spoke in the Scholion to the preceding question. St. Bonaventure is drawn to either side by his interpreters, who think that the excellent words (in the body): *But the supreme Spirit* etc. favor them on either side. More probably however (as it seems to us) Barth. de Barberiis (*disput.* 14. q. 9.) asserts that he speaks after the manner of Scotus. But the matter is of small moment.
+**II.** With this question coheres a certain controversy, agitated chiefly between the Thomistic and Scotistic schools,
 
-<!-- page 486 -->
+<!-- page 487 -->
+
+namely from what cognition the Word is produced — whether from some actual cognition of the essence, of the persons, and of creatures, or from a presupposed cognition of the divine essence and persons, but not of creatures; and whether this cognition is presupposed as the principle *by which* of the Word, or only in the order of nature is presupposed, without being the principle of production. This difference arises from that diverse manner of speaking of which we spoke in the Scholion to the preceding question. St. Bonaventure is drawn to either side by his interpreters, who think that the excellent words (in the body): *But the supreme Spirit* etc. favor them on either side. More probably however (as it seems to us) Barth. de Barberiis (*disput.* 14. q. 9.) asserts that he speaks after the manner of Scotus. But the matter is of small moment.
 
 **III.** In the resolution of the question itself all seem to agree. Alex. Hal., *Summa* p. I. q. 62. m. I. a. i. — Scotus, on this and the following questions, here q. 3; *Reportata*, here q. 6. — St. Thomas, here q. 2. a. 3; *Summa* q. 34. a. 3, and q. 37. a. 2. ad 3. — Bl. Albert, on this and the following question, I. *Sent.* d. 28. a. 10; *Summa* p. I. tr. 8. q. 35. m. 3. a. 5. — Petrus a Tarantasia, here q. 2. a. 3. — Richardus Mediavilla, here a. 2. q. 3. — Aegidius Romanus, here 2. *princ.* q. 4. — Henr. Gand., *Summa* a. 59. q. 5. — Dionys. Carth., here q. 3. near the end. — Durand., here q. 3. — Dionys. Carth., on this and the following questions, here q. 3. — Biel, on this and the following question, here q. 3.
 

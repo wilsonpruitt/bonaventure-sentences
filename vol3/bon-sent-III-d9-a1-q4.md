@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 207 -->
 
 ### Quaestio IV. *Utrum cultus latriae cruci Christi exhibendus sit.*
@@ -61,9 +62,11 @@ Sed augere iustitiam et dare veniam est solius Dei: ergo etc.
 
 **Respondeo:** Dicendum ad praedictorum intelligentiam[^7], quod hic est multiplex modus dicendi. — Quidam enim dicere voluerunt, quod ipsi cruci debetur honor, qui dicitur hyperdulia (*opinio 1*). Et ratio huius est, quia ipsa crux fuit instrumentum totius redemptionis humanae; in ipsa enim salus et redemptio totius humani generis est facta; et ideo omnes homines debent ei esse subiecti subiectione notabili et speciali. Et propterea dicunt, debere adorari eam excellentiori adoratione, quam sit dulia, quae debetur rationali creaturae. Quia tamen crux ista nec est Deus nec ipsi divinitati aliquid unitum; ideo non est ei cultus latriae exhibendus. Propter hoc tenet medium inter latriam et duliam adoratio crucis, ut dicatur hyperdulia[^8].
 
+Sed quoniam adoratio sicut allocutio videtur esse solummodo inter res rationis capaces — adoratio enim quaedam oratio est ad aliquid ordinata; unde adorare est ad aliquid orare — crux autem Christi omnino caret ratione: ideo alii dixerunt (*opinio 2*), eam non esse adorandam, nisi in quantum in ea adoratur Christus, nec aliqua est ei honoris reverentia exhibenda nisi ratione Crucifixi, sicut nec imagini nisi ratione
+
 <!-- page 208 -->
 
-Sed quoniam adoratio sicut allocutio videtur esse solummodo inter res rationis capaces — adoratio enim quaedam oratio est ad aliquid ordinata; unde adorare est ad aliquid orare — crux autem Christi omnino caret ratione: ideo alii dixerunt (*opinio 2*), eam non esse adorandam, nisi in quantum in ea adoratur Christus, nec aliqua est ei honoris reverentia exhibenda nisi ratione Crucifixi, sicut nec imagini nisi ratione imaginati. Et ideo dixerunt, quod cruci Christi est cultus latriae exhibendus et nullus alius, nec duliae nec hyperduliae. Rem enim insensibilem stultum est honorare, cum pro indifferenti habeat honorem et vituperium. Et hoc nituntur confirmare per Damascenum, in capitulo de sanctis Imaginibus[^9], ubi dicit, quod non crucem adoramus, sed typum, id est figurationem. Et sic non videtur, quod crux adoretur, in quantum est res aliqua, sed in quantum est signum (*non probatur*). —
+imaginati. Et ideo dixerunt, quod cruci Christi est cultus latriae exhibendus et nullus alius, nec duliae nec hyperduliae. Rem enim insensibilem stultum est honorare, cum pro indifferenti habeat honorem et vituperium. Et hoc nituntur confirmare per Damascenum, in capitulo de sanctis Imaginibus[^9], ubi dicit, quod non crucem adoramus, sed typum, id est figurationem. Et sic non videtur, quod crux adoretur, in quantum est res aliqua, sed in quantum est signum (*non probatur*). —
 
 Verumtamen si consideremus verba Damasceni in capitulo de Cruce[^10], videtur, quod non solummodo cruci Christi, prout est signum, sive in quantum typus est, sed etiam ratione materiae exhibenda sit reverentia, quia non solum est veneranda figura, sed etiam verum lignum crucis, in quo Dominus pependit. In aliis vero crucibus veneranda est solum figura, non materia (*distinguitur lignum crucis ab aliis crucibus*). Ait enim sic: «Ipsum quidem pretiosum lignum crucis venerabile, in quo se ipsum pro nobis Christus obtulit, ut sanctificatum tactu corporis et sanguinis decenter est adorandum». Et post: «Si autem ex alia materia facta est, non materiam adoramus, absit; sed typum. Unde et si aurum et pretiosi lapides fuerint, post typi dissolutionem non sunt adoranda». Ex quo colligitur, quod aliqua ipsi cruci sit reverentia exhibenda, excepta adoratione latriae. Et huius signum est, quia Ecclesia solemnizat in crucis inventione et exaltatione[^11] sicut in festivitatibus Sanctorum. Et ideo neuter praedictorum modorum videtur omnino sufficiens.
 

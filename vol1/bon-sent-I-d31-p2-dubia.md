@@ -37,9 +37,11 @@ format_version: 1
 
 In parte ista sunt dubitationes circa litteram et primo de situ huius partis, quia cum Magister agat de appropriatione distinctione trigesima quarta, et de appropriatis distinctione trigesima quinta usque ad finem, videtur, quod male situet hic[^1] tractatum de appropriatis.
 
-**Respondeo:** Dicendum, quod duplici de causa ponit hic Magister tractatum de appropriatis. Una *[Ratio 1]* est, quia egerat de nominibus, quae dicunt relationem secundum[^2] relationem communem, secundum quae attenditur appropriatio, sicut sunt *similis* et *aequalis*; et ita incidenter haec pars hic introducitur. Alia *[Ratio 2]* ratio est, quia appropriata faciunt ad evidentiam propriorum; et ideo statim post tractatum de propriis, egit de appropriatis, et hoc maxime prout faciunt ad evidentiam propriorum. Ideo de his agit hic, quae non dicunt respectum ad creaturas; infra vero agit de his appropriatis, quae respectum ad creaturas dicunt: et ita patet distinctio huius partis ab illa. Unde tria appropriata Hilarii manifestant nobis personarum emanationem, tria vero appropriata Augustini nobis manifestant personarum ordinem, si quis inspiciat.
+**Respondeo:** Dicendum, quod duplici de causa ponit hic Magister tractatum de appropriatis. Una *[Ratio 1]* est, quia egerat de nominibus, quae dicunt relationem secundum[^2] relationem communem, secundum
 
 <!-- page 550 -->
+
+quae attenditur appropriatio, sicut sunt *similis* et *aequalis*; et ita incidenter haec pars hic introducitur. Alia *[Ratio 2]* ratio est, quia appropriata faciunt ad evidentiam propriorum; et ideo statim post tractatum de propriis, egit de appropriatis, et hoc maxime prout faciunt ad evidentiam propriorum. Ideo de his agit hic, quae non dicunt respectum ad creaturas; infra vero agit de his appropriatis, quae respectum ad creaturas dicunt: et ita patet distinctio huius partis ab illa. Unde tria appropriata Hilarii manifestant nobis personarum emanationem, tria vero appropriata Augustini nobis manifestant personarum ordinem, si quis inspiciat.
 
 #### DUB. II.
 
@@ -89,9 +91,11 @@ Item quaeritur de hoc quod dicit: *Si quis innascibilem et sine initio dicat Fil
 
 #### DUB. VII.
 
-Item quaeritur de hoc quod dicit: *Caput enim omnium Filius est*. Videtur enim male dicere, quia aut dicitur *caput* ratione deitatis, aut ratione conformitatis in natura. Si ratione deitatis, eadem ratione Spiritus sanctus potest dici caput. Item, si ratione deitatis, tunc Filii caput non potest dici Deus, quia caput superexcellit et maioritatem tenet nobilitatis, quam non habet Pater respectu Filii. Si tu dicas, quod *caput* non dicit nobilitatem sive superexcellentiam; obiicitur ex littera sequenti ubi dicitur: «hoc gradu omnia referuntur»; sed constat, quod inter Patrem et Filium ratione deitatis non est gradus: ergo non potest accipi ratione deitatis. — Si ratione conformitatis, cum Filius non habeat conformitatem in natura cum omnibus, sed tantum cum hominibus, non erit caput omnium.
+Item quaeritur de hoc quod dicit: *Caput enim omnium Filius est*. Videtur enim male dicere, quia aut dicitur *caput* ratione deitatis, aut ratione conformitatis in natura. Si ratione deitatis, eadem ratione Spiritus sanctus potest dici caput. Item, si ratione deitatis, tunc Filii caput non potest dici Deus, quia caput superexcellit et maioritatem tenet nobilitatis, quam non habet Pater respectu Filii. Si tu dicas, quod *caput* non dicit nobilitatem sive superexcellentiam;
 
 <!-- page 552 -->
+
+obiicitur ex littera sequenti ubi dicitur: «hoc gradu omnia referuntur»; sed constat, quod inter Patrem et Filium ratione deitatis non est gradus: ergo non potest accipi ratione deitatis. — Si ratione conformitatis, cum Filius non habeat conformitatem in natura cum omnibus, sed tantum cum hominibus, non erit caput omnium.
 
 **Respondeo:** Dicendum, quod *caput*, secundum quod proprie accipitur, importat rationem influentiae et conformitatis naturae: et sic dicitur Christus caput esse totius Ecclesiae; sed Hilarius extensiori modo accipit, prout *caput* dicit originale principium. Et quoniam Deus Pater est principium Filii, et Filius principium omnium, ita quod Filius producitur et producit, ideo est caput, et habet caput. Sed Pater, quoniam caput non habet, cum sit innascibilis, est caput omnium: et ideo dicitur fontale principium, a quo omnia et in quem omnia per Filium reducuntur. Et in hac reductione gradus est, comparando creaturas ad Filium; sed ultra comparando Filium ad Patrem non est gradus, sed ordo et origo. Et ideo Hilarius non dicit *his gradibus*, sed *hoc gradu*. — Quod obiicitur de Spiritu sancto, dicendum, quod ipse Spiritus sanctus, cum procedat a Filio, per Filium cum aliis ad Patrem reducitur: et propterea Filio appropriatur reductio.
 

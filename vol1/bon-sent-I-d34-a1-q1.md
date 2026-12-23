@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum in divinis res naturae addat supra naturam"
 title_en: "Whether in the divine the thing of the nature adds anything beyond the nature"
-printed_pages: [585, 586, 587, 588]
-pdf_pages: [175, 176, 177, 178]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 585–588"
+printed_pages: [586, 587, 588, 589]
+pdf_pages: [176, 177, 178, 179]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 586–589"
 has_scholion: true
 has_apparatus: true
 line_start: 16970
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 585 -->
+<!-- page 586 -->
 
 ### Articulus Unicus.
 #### *De comparatione personae ad naturam et de appropriatione et translatione.*
@@ -59,9 +59,11 @@ Quantum ergo ad primum quaeritur, utrum sit ponere in divinis additionem, utrum 
 
 3. Item, quaecumque duo sic se habent, quod quidquid est in uno, est alterum per essentiam, unum nihil addit super reliquum; sed quidquid est in persona, est deitas: ergo etc. Maior manifesta est, minor patet sic: in persona non est nisi substantia et proprietas, et substantia illa est deitas, quia est Deus, et Deus non alio quam se ipso — quia tunc[^9] esset per participationem — ergo se ipso est Deus et deitate est Deus; et substantia, quae est de intellectu personae, est ipsa natura per essentiam, et similiter proprietas est essentia, ut supra[^10] probatum est. Restat ergo primum, quod nihil addit.
 
-4. Item, si addit, aut addit aliud, aut idem. Addere idem sibi non est intelligibile. Si aliud, aut ergo aliud substantialiter, aut accidentaliter: non accidentaliter, quia non est accidens in divinis; nec substantialiter, quia tunc essent ibi diversae substantiae. Ergo natura secundum essentiam non differt a persona, et hoc est manifestum.
+4. Item, si addit, aut addit aliud, aut idem. Addere idem sibi non est intelligibile. Si aliud,
 
 <!-- page 587 -->
+
+aut ergo aliud substantialiter, aut accidentaliter: non accidentaliter, quia non est accidens in divinis; nec substantialiter, quia tunc essent ibi diversae substantiae. Ergo natura secundum essentiam non differt a persona, et hoc est manifestum.
 
 5. Item, si addit aliquid, aut illud est materiale, aut formale: non materiale, quia Deus est purus actus; non formale, quia formale non est nisi respectu materialis. Ergo cum in Deo non sit aliquid materiale, non poterit addi aliquid formale: ergo nullo modo.
 
@@ -101,6 +103,8 @@ Concedendae igitur sunt rationes probantes, quod persona sive res naturae nihil 
 
 ### Scholion
 
+<!-- page 589 -->
+
 **I.** *Natura* hic dicitur ipsa essentia divina, quatenus est communicabilis tribus personis; *res naturae* secundum S. Hilarium a Scholasticis dicitur *hypostasis* sive *suppositum* (cfr. supra d. 23. a. 1. q. 2. *Scholion*). — De additione ad naturam, quam ratio personae importat, cfr. supra d. 25. a. 1. q. 1. *Scholion*. — Sub duplici respectu hoc loco quaestionem solvi, ex ipso textu patet. Sub secundo respectu (a parte rei) nullam differentiam secundum rem inter naturam et personam poni posse, manifestum est. Sed tunc oritur dubium, ab intellectu humano, saltem adaequate, non solvendum, quomodo cum tali suppositione stare possit realis distinctio personarum. Ad hoc dubium aliquatenus solvendum S. Doctor recurrit ad hoc principium, quod persona creata valde differt ab increata, quod pluribus rationibus evincitur. Principalis tamen differentia haec est (ad 1.), quod hypostasis creata a natura differt per aliquid absolutum, divina autem hypostasis differt a natura per aliquid relativum, quod nullam inducit compositionem. Hoc Richard. a Med. (hic a. 1. q. 1.) sic explanat: «Differt persona ab essentia secundum rationem, non sicut dicimus attributa secundum rationem differre, sed propter differentem modum se habendi, quia in modo se habendi ad alterum differunt secundum affirmationem et negationem, quia persona se habet ad alium, essentia vero non, et essentia se habet absolute, persona vero non». Tota hac quaestione, praesertim solutione ad 6, et isto loco Richardi ea quae supra (d. 26. q. 1. *Scholion*) de distinctione attributionis diximus, confirmantur.
 
 **II.** Alex. Hal., *S.* p. I. q. 56. m. 7. a. 1. 2. — Scot., in utroque Scripto hic q. 1. — S. Thom., hic q. 1. a. 1; *S.* I. q. 39. a. 1. — B. Albert., hic a. 1. 2; *S.* p. I. tr. 10. q. 44. m. 4, et q. 43. m. 2. a. 1. — Petr. a Tar., hic q. 1. a. 1. 2. — Richard. a Med., hic a. 1. q. 1. 2. — Ægid. R., hic 1. *princ.* q. 1. — Durand., hic q. 1. 2, et d. 33. q. 1. — Dionys. Carth., hic q. 1. — Biel, hic q. unica.
@@ -109,7 +113,7 @@ Concedendae igitur sunt rationes probantes, quod persona sive res naturae nihil 
 
 ## English
 
-<!-- page 585 -->
+<!-- page 586 -->
 
 ### Article Unique.
 #### *On the comparison of person to nature, and on appropriation and translation.*
@@ -139,9 +143,11 @@ So as to the first, it is asked whether addition is to be posited in the divine,
 
 3. Likewise, whatever two so behave that whatever is in one is the other by essence, the one adds nothing over the rest; but whatever is in the person is deity: therefore etc. The major is manifest; the minor is clear thus: in the person there is nothing but substance and property, and that substance is deity, since it is God, and God [is so] not by anything other than himself — for then[^9] he would be [God] by participation — therefore by himself he is God and by deity he is God; and the substance, which is of the understanding of the person, is the very nature by essence, and likewise the property is the essence, as has been proved above[^10]. There remains therefore the first [point], that it adds nothing.
 
-4. Likewise, if it adds, it either adds something other or the same. To add the same to itself is not intelligible. If something other, then either substantially other or accidentally other: not accidentally, since there is no accident in the divine; nor substantially, since then there would be diverse substances there. Therefore nature according to essence does not differ from person, and this is manifest.
+4. Likewise, if it adds, it either adds something other or the same. To add the same to itself is not intelligible.
 
 <!-- page 587 -->
+
+If something other, then either substantially other or accidentally other: not accidentally, since there is no accident in the divine; nor substantially, since then there would be diverse substances there. Therefore nature according to essence does not differ from person, and this is manifest.
 
 5. Likewise, if it adds something, that thing is either material or formal: not material, since God is pure act; not formal, since formal is only with respect to material. Therefore since in God there is nothing material, nothing formal can be added: therefore in no way [can anything be added].
 
@@ -177,7 +183,11 @@ The reasons proving that the person, or thing of the nature, adds nothing whatev
 
 5. *To that which is objected*, that affirmation and negation are not at the same time true of the same; it must be said that any difference of reason, however small, suffices for affirmation and negation. Whence the proposition must be understood of the same in thing and in reason; and the person in some way differs from the nature, although not by a real addition.
 
-6. *To that which is objected*, that whatever things are the same as one and the same are also the same among themselves etc.; it must be said that this fails where there is a coming-together of several as in something common, as of differentiae in a genus. It also fails where several things are distinguished by their origins, as the rays of various stars are united in one point of air, and yet are distinguished from one another. Since therefore the divine persons come together in nature as in one common [thing], and besides are distinguished from one another by origin; therefore it is clear that [the rule] does not hold. — It can however be said that the rule is everywhere true, if it be soundly understood. On account of which it must be noted that some things are absolute, some relative. But diversity in relatives comes not only from the side of the subject, but also of the term; in these the rule does not hold, unless it be understood with reference to the same. Since therefore the persons are referred by their properties, although they are one in nature, since nevertheless they are not [referred] to one [thing], therefore it does not follow that they are the same. And so that is clear.
+6. *To that which is objected*, that whatever things are the same as one and the same are also the same among themselves etc.; it must be said that this fails where there is a coming-together of several as in something common, as of differentiae in a genus. It also fails where several things are distinguished by their origins, as the rays of various stars are united in one point of air, and yet are distinguished from one another. Since therefore the divine persons come together in nature as in one common [thing], and besides are distinguished from one another by origin; therefore it is clear that [the rule] does not hold. — It can however be said that the rule is everywhere true, if it be soundly understood. On account of which it must be noted that some things are absolute, some relative. But diversity in relatives comes not only from the side of the subject, but also of the term; in these the rule does not hold, unless it be understood with reference to the same. Since therefore the persons are referred by their properties, although they are one in nature, since nevertheless they are not [referred] to one [thing], therefore it does not follow that they are the same.
+
+<!-- page 589 -->
+
+And so that is clear.
 
 ### Scholion
 

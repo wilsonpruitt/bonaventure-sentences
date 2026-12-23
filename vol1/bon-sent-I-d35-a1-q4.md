@@ -8,9 +8,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum ideae plurificentur per comparationem ad ideata, quatenus haec in specie vel in individuo diversa sunt"
 title_en: "Whether the ideas are pluralized by comparison to the ideated, insofar as these differ in species or in individual"
-printed_pages: [609, 610]
-pdf_pages: [199, 200]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 609–610"
+printed_pages: [609, 610, 611]
+pdf_pages: [199, 200, 201]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 609–611"
 has_scholion: true
 has_apparatus: true
 line_start: 19252
@@ -69,6 +69,8 @@ Quarto quaeritur, utrum ideae plurificentur per comparationem ad ideata secundum
 
 3. 4. *Ad illud quod obiicitur* de compositione et prioritate, dicendum, quod nec secundum rem nec secundum rationem oportet quod idea habeat ideati proprietates. Nam corporalis[^11] est similitudo spiritualis, et compositi est similitudo simplex, etiam in creaturis; ideo non oportet, quod una idea sit altera simplicior vel prior. Similitudo tamen secundum rationem intelligendi habet proprietatem ideati secundum distinctionem, tum propter correlationem, quia oportet quod, uno relativorum[^12] multiplicato, multiplicetur et reliquum, saltem secundum rationem, ubi est relatio secundum rationem; tum etiam, quia similitudo illa est ratio exprimendi et distinguendi; et ideo, quamvis recipiatur proprietas distinctionis, non oportet tamen de aliis[^13].
 
+<!-- page 611 -->
+
 ### Scholion
 
 **I.** Conclusio est contra nonnullos, qui Platonem secuti «omnium singularium in Deo ideas esse negant, dicentes, singularia non habere aliam ideam quam ideam speciei, et Deum cognoscere per ideam specierum omnia singularia contenta sub specie» (ita dicit Richard. a Med., I. *Sent.* d. 36. a. 2. q. 4.). Huic sententiae favere videtur Henr. Gand. (Quodl. 5. q. 3.). Sed communis sententia cum S. Bonav. et S. Thom. (*S.* I. q. 15. a. 3. *ad* 4.) et eodem Richardo illam opinionem reprobat. Attamen S. Thom. in alio loco (*de Verit.* q. 3. a. 8. *ad* 2.) utramque sententiam sic conciliat: «Si loquamur de idea proprie, secundum quod est rei eo modo quo est in esse producibilis; sic una idea respondet singulari, speciei et generi, individualis in ipso singulari, eo quod Socrates, homo, et animal, non distinguitur secundum esse. Si autem accipiamus ideam communiter pro similitudine vel ratione, sic, cum diversa sit consideratio Socratis, ut Socrates est, et ut homo est, et ut est animal, respondebunt ei plures ideae vel similitudines». Hoc convenit cum principiis S. Bonaventurae. In *solut. ad* 3. 4. notanda est exceptio ibi facta in regula generali, quod idea non habeat proprietates ideati; excipitur enim proprietas distinctionis. Simul attendenda est probatio huius exceptionis, duplici ratione firmata. Difficultas circa prioritatem idearum magis explicatur hic q. 6.
@@ -119,6 +121,8 @@ Fourthly it is asked whether the ideas are pluralized by comparison to the ideat
 2. *To that therefore which is objected*, that a created artisan produces many things through one idea; it must be said that he does this through the application of [the idea] to diverse matters. Hence if he has only one idea, it is impossible to understand that according to it he should know diverse things by a single regard; but God by a single regard knows the singulars as diverse[^10], in such a way that [he knows them] according to the whole and according to their proper differences and properties; therefore the case is not similar.
 
 3. 4. *To that which is objected* concerning composition and priority, it must be said that neither according to the thing nor according to reason is it necessary that the idea have the properties of the ideated. For the likeness of the spiritual is corporeal[^11], and the likeness of the composite is simple, even in creatures; therefore it is not necessary that one idea be simpler or prior to another. The likeness, however, according to the mode of understanding, has the property of the ideated as to distinction, both on account of the correlation — since it is necessary that, with one of the correlatives multiplied[^12], the other also be multiplied, at least according to reason, where the relation is according to reason — and also, because that likeness is the ground of expressing and distinguishing; and therefore, although the property of distinction be received [into the idea], it is not necessary nevertheless concerning the others[^13].
+
+<!-- page 611 -->
 
 ### Scholion
 

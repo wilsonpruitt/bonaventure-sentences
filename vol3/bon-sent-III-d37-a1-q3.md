@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
-
 <!-- page 818 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
 
 ### Quaestio III. *Utrum obligatio mandatorum Decalogi attendatur secundum legem naturae, an secundum legem scriptam.*
 
@@ -127,11 +127,11 @@ Likewise, it is asked: for what reason did the Lord propose the ten words of the
 
 And according to this threefold mode, the obligation of the commandments of the Decalogue regards a threefold state, namely the state of nature-as-instituted and the state of nature-as-fallen and the state of the written law, so that it regards the state of the written law *simply explicitly*, where lucidly or distinctly those ten commandments were pronounced and written by God[^11]. — But the obligation of the commandments of the Decalogue regards the state of fallen nature *implicitly*, according to the two precepts of natural right which nature always dictated, namely that one should do to another what he would wish to be done to himself, and should not do to another what he would not wish to be done to himself[^12]. — But it regarded the state of instituted nature in one way implicitly, in another way explicitly. For certain precepts order toward God, but certain order toward neighbor. For to those precepts which order toward God, man was *explicitly* obligated[^13] in the state of instituted nature, where he was fit and disposed to worship God wholly and perfectly. But to the commandments which order toward neighbor, he was obligated *implicitly*, for the reason that the necessity of explicating those commandments arose from the manifold disorder which followed upon the first transgression. And this can be gathered from what is said in Ecclesiasticus 17[^14], speaking of the condition of man: *He filled their heart with sense, and showed them both good and evil, he set his eyes upon their hearts* etc., up to where: *Beware of all iniquity, and he gave to every one of them commandment concerning his neighbor*; where there is gathered the explicit obligation of man with respect to divine worship, and the implicit with respect to avoiding the harm of one's neighbor.
 
-According to this, therefore, it is plain that the obligation of the commandments of the Decalogue radically follows the law of nature, but as to its explication follows the law of Scripture. — For the full explication of the commandments of the Decalogue was opportune according to the state of sin, on account of the obscuration of the light of reason and on account of the obli-
+According to this, therefore, it is plain that the obligation of the commandments of the Decalogue radically follows the law of nature, but as to its explication follows the law of Scripture. — For the full explication of the commandments of the Decalogue was opportune according to the state of sin, on account of the obscuration of the light of reason and on account of the obli- gation of the will.
 
 <!-- page 820 -->
 
-gation of the will. For since the corrupt will was prompt to manifold disorder, it was fitting that it be bound[^15] by manifold commandments. Again, since the interior writing of the heart was overshadowed on account of sin, and man, who had been endowed with a spiritual mind, was made sensual and carnal; it was opportune that he should read and hear exteriorly through the senses of the body those things by which he could be regulated unto the rectitude of justice[^16]. And therefore the explication and distinction of the commandments of the Decalogue pertained to the written law, although the obligation pertained to the implanted law, as the reasons brought forward for the first part show, which can be granted, since they conclude what is true.
+For since the corrupt will was prompt to manifold disorder, it was fitting that it be bound[^15] by manifold commandments. Again, since the interior writing of the heart was overshadowed on account of sin, and man, who had been endowed with a spiritual mind, was made sensual and carnal; it was opportune that he should read and hear exteriorly through the senses of the body those things by which he could be regulated unto the rectitude of justice[^16]. And therefore the explication and distinction of the commandments of the Decalogue pertained to the written law, although the obligation pertained to the implanted law, as the reasons brought forward for the first part show, which can be granted, since they conclude what is true.
 
 1. To that which is objected first to the contrary, that the words of the Decalogue were heard in the giving of the Law; the response is already plain: because this was not for the sake of introducing a new obligation, but rather for the sake of the explication of the obligation itself, which indeed was necessary on account of the overshadowing caused by sin[^17].
 
@@ -143,11 +143,11 @@ gation of the will. For since the corrupt will was prompt to manifold disorder, 
 
 To that which is asked, why these ten words were written on tablets of stone rather than the others, since they pertained less to the written law; it must be said that this was because in them especially consisted[^22] the rule of justice, and the others had to be reduced to these; and these indeed were stable and were not to be made void by a supervening law: therefore they were written on tablets of stone, so that their prerogative might be shown as to dignity and as to stability[^23].
 
-To that which is asked, why the commandments of the Decalogue were given to the people itself immediately by God rather than the judicial and[^24] ceremonial ones; it must be said that this
+To that which is asked, why the commandments of the Decalogue were given to the people itself immediately by God rather than the judicial and[^24] ceremonial ones;
 
 <!-- page 821 -->
 
-was because, since the commandments of the Decalogue were from the dictate of the law of nature, they needed little exposition, whence the simple could grasp them at once. But the ceremonial and judicial ones needed greater instruction; whence the knowledge of them pertained more principally to judges and priests; therefore they were not so given to the people immediately, but by the mediation of the lawgiver[^25].
+it must be said that this was because, since the commandments of the Decalogue were from the dictate of the law of nature, they needed little exposition, whence the simple could grasp them at once. But the ceremonial and judicial ones needed greater instruction; whence the knowledge of them pertained more principally to judges and priests; therefore they were not so given to the people immediately, but by the mediation of the lawgiver[^25].
 
 ---
 

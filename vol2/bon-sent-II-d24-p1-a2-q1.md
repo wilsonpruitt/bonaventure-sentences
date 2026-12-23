@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 558 -->
 
 ### Articulus II. *De divisione potentiarum animae.*
@@ -52,9 +53,11 @@ Circa primum sic proceditur et quaeritur, utrum intellectus et affectus, sive ra
 
 5. Item, ad omnem delectationem necessario concurrit sensus — « delectatio enim est coniunctio convenientis cum convenienti et sensus eiusdem[^4] » — sed constans est, quod voluntas habet delectari: ergo habet delectabile cognoscere et sentire: ergo ipsa erit potentia sensitiva.
 
-6. Item, ad omnem habitum virtutis necessario concurrit amor et medii inspectio. Sicut enim vult Augustinus, de Moribus Ecclesiae[^5], « omnis virtus est amor »; et sicut vult Philosophus, virtus est inspectrix medii. Si ergo virtutes sunt in voluntate, ergo actus voluntatis est medium inspicere et amare. Sed primum pertinet ad vim cognitivam, secundum ad affectivam: ergo eadem est potentia cognitiva et affectiva.
+6. Item, ad omnem habitum virtutis necessario concurrit amor et medii inspectio. Sicut enim vult Augustinus, de Moribus Ecclesiae[^5], « omnis virtus est
 
 <!-- page 559 -->
+
+amor »; et sicut vult Philosophus, virtus est inspectrix medii. Si ergo virtutes sunt in voluntate, ergo actus voluntatis est medium inspicere et amare. Sed primum pertinet ad vim cognitivam, secundum ad affectivam: ergo eadem est potentia cognitiva et affectiva.
 
 7. Item, lumini et calori in corporibus correspondet cognitio et amor in spiritibus; sed sol per eandem virtutem illuminat et calefacit — calefactio enim generatur ex radiorum multiplicatione — ergo multo fortius videtur, si substantia spiritualis potentior est, quod per eandem virtutem cognoscat et diligat: ergo etc.
 

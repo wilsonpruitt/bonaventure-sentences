@@ -8,11 +8,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum potentia generandi dicat aliquid absolutum vel relativum"
 title_en: "Whether the power of begetting signifies something absolute or relative"
-printed_pages: [135, 136, 137]
-pdf_pages: [237, 238, 239]
+printed_pages: [134, 135, 136, 137, 138]
+pdf_pages: [236, 237, 238, 239, 240]
 line_start: 29245
 line_end: 29831
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 135–137"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 134–138"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 29245-29831), fresh literal English translation, full apparatus from raw OCR (36 entries from p.135-137 footer blocks), scholion translated; 1 site / 2 mirrored inline flags resolved via 600dpi PDF eyes-on 2026-05-12 (apparatus [^20] confirmed verbatim, no truncation) (2026-05-10 d.1-d.10 rechunk pipeline; 2026-05-12 polish pass)"
@@ -26,7 +26,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 135 -->
+
+<!-- page 134 -->
 
 ### Quaestio I. *Utrum potentia generandi dicat aliquid absolutum, vel relativum.*
 
@@ -36,7 +37,11 @@ Circa primum, quod posse generare dicat *quid*, ostenditur:
 
 2. *Item*[^3], ratione ostenditur sic: generare est sibi simile in natura producere; sed secundum Philosophum[^4] « natura est vis insita rebus similia ex similibus procreans »: ergo vis generandi respicit ipsam naturam sive essentiam de se, non personam; sed omne tale dicit *quid*: ergo etc.
 
-3. *Item*, « in perpetuis non differt esse et posse »[^5]: ergo multo fortius in aeternis; ergo idem est esse et posse, et potentia et essentia; sed esse et essentia in divinis dicunt *quid*, non *ad aliquid*, sive per se dicatur, sive cum adiuncto; unde essentia Patris dicit *quid*: ergo pari ratione potentia generandi.
+3. *Item*, « in perpetuis non differt esse et posse »[^5]: ergo multo fortius in aeternis; ergo idem
+
+<!-- page 135 -->
+
+est esse et posse, et potentia et essentia; sed esse et essentia in divinis dicunt *quid*, non *ad aliquid*, sive per se dicatur, sive cum adiuncto; unde essentia Patris dicit *quid*: ergo pari ratione potentia generandi.
 
 4. *Item*, in divinis idem est secundum rem posse scire et velle; sed non est in divinis scientia propria sive *ad aliquid*[^6], immo scientia dicit *quid* et est trium, similiter et voluntas: ergo potentia generandi dicit *quid* sive essentiam.
 
@@ -50,8 +55,6 @@ Circa primum, quod posse generare dicat *quid*, ostenditur:
 
 4. *Item*, Pater generat et potest generare: aut ergo ideo potest, quia generat; aut ideo generat, quia potest. Constat quod non ideo potest generare, quia generat: ergo ideo generat, quia potest generare[^10]. Si ergo ratio proprii debet esse propria, ergo potentia generandi debet esse propria; et nihil est proprium in divinis, nisi quod dicit *ad aliquid*: ergo etc.
 
-<!-- page 136 -->
-
 5. *Item*, omnis potentia activa, quae inest creaturae, inest secundum aliquas conditiones sive[^11] proprietates, ut patet. Posse enim illuminare inest luminoso per lucem, posse calefacere calido per caliditatem. Quamvis autem potentia generandi non sit activa, tamen activae similis est: ergo cum insit Patri, inest per aliquam proprietatem; illa autem proprietas aut dicit *quid*, aut *ad aliquid*. Si *quid*: ergo[^12] inest omnibus personis, et ita posse generare, quod manifeste negat Magister: ergo dicit *ad aliquid*: ergo et potentia, quae inest secundum illam: ergo etc.
 
 > **Conclusio.** Inter tres de hac re opiniones videtur probabilior ea quae asserit, potentiam generandi significare tam relationem quam substantiam, sed in recto relationem.
@@ -62,7 +65,11 @@ Circa primum, quod posse generare dicat *quid*, ostenditur:
 
 **Reprobatur.** Sed verba istius positionis non videntur vera nec sana. Non, inquam, vera, quoniam cuius potentia est nuda, nata est pariter esse disposita; si ergo trium[^16] est potentia generandi, ut est potentia nuda, similiter et disposita; et ita quaelibet posset generare. Praeterea non videtur sana: ponere enim potentiam nudam, quae similiter se habet ad esse et non esse respectu generationis, quam omnino necessarium est esse, non videtur sane dictum esse sive proprie.
 
-**Opinio 2.** Fuerunt etiam alii, qui dixerunt, quod cum in divinis sit idem posse et esse, et potentia et essentia, quod, quemadmodum potentia et essentia dicunt *quid*, similiter esse et posse. Et quemadmodum, cum dico essentiam Patris et essentiam Filii et Spiritus sancti, sive esse Patrem[^17], esse Filium, esse Spiritum sanctum, non dico aliam essentiam nec aliud esse, sed alterius et alterius; ita quando dico potentiam Patris, sive Patrem posse generare et Filium posse gigni, non dico aliud et aliud posse, sed alterius. Et huius positionis fuit Magister, sicut evidenter apparet in littera[^18]. Unde isti dicebant, quod posse generare dicit *quid*, sed secundum respectum *ad aliquid*, quia est essentiale tractum ad personam. Cum enim non sit omnimodae abstractionis, potest ad personam trahi.
+**Opinio 2.** Fuerunt etiam alii, qui dixerunt, quod cum in divinis sit idem posse et esse, et potentia et essentia, quod, quemadmodum potentia et essentia dicunt *quid*, similiter esse et posse. Et quemadmodum, cum dico essentiam Patris et essentiam Filii et Spiritus sancti, sive esse Patrem[^17], esse Filium, esse Spiritum sanctum, non dico aliam essentiam nec aliud esse, sed alterius et alterius; ita quando dico potentiam Patris, sive Patrem posse generare et Filium posse
+
+<!-- page 136 -->
+
+gigni, non dico aliud et aliud posse, sed alterius. Et huius positionis fuit Magister, sicut evidenter apparet in littera[^18]. Unde isti dicebant, quod posse generare dicit *quid*, sed secundum respectum *ad aliquid*, quia est essentiale tractum ad personam. Cum enim non sit omnimodae abstractionis, potest ad personam trahi.
 
 Et ista positio Magistri[^19] satis est probabilis et satis bene videtur sustineri posse.
 
@@ -97,6 +104,8 @@ habitudinem ad[^30] originem, et ideo potest dicere habitudinem propriam et pers
 ### Scholion
 
 **I.** In productione divinarum emanationum distinguitur *principium quod* et *principium quo*. Ipsae personae producentes sunt *principium quod*, cum actiones sint suppositorum. *Principium quo* (sive ratio, qua suppositum agit) divinarum productionum communiter asseritur esse potentiam generandi et spirandi. Sed disputatur, quid sit haec potentia, et circa hoc inquirit hic S. Bonaventura. Aliis verbis haec quaestio sic exprimitur: *utrum potentia generandi dicat quid absolutum (essentiam), an relativum sive relationem*. Eadem difficultas est circa potentiam spirandi, quae communis est Patri et Filio, de qua infra d. 29. a. 2. q. 1. et 2. Quaestio utraque est potius de modo loquendi quam de gravi aliqua differentia in re. — Si autem quaeritur de principio *quo* utriusque emanationis, quid sit in se, et quomodo alterum ab altero differat, communiter nunc respondetur, esse duplicem fecunditatem, scilicet per modum naturae sive intellectus et per modum voluntatis; de quo vide infra d. 13. q. 3. et Scholion. — Quoad quaestionem hoc loco tractatam recte observat Scotus (*Report.*, hic q. 1.), quod « diversae sententiae forte possunt conciliari nec videntur contrariari nisi verbis ». Quia tamen contrarii modi loquendi, quos doctores in hac quaestione adhibent, non parum influunt in solutiones aliarum de Trinitate quaestionum, quae infra tractantur, iuvat hic aliqua de variis solutionibus huius quaestionis dicere. — S. Thom. (*S.* I. q. 41. a. 5.) secundae opinioni hic in corp. positae favens asserit, quod potentia generandi significat « in recto naturam divinam, sed in obliquo relationem », et in *Comment.* (hic q. 1. a. 1.) cum B. Albert. (hic a. 2.) affirmat, eam « esse quasi mediam inter essentiale et personale ». Hanc opinionem S. Bonav. dicit esse « satis probabilem, et satis bene videtur sustineri posse », immo ipse in fine solutionis obiectorum argumenta contra eam allata nititur solvere. — Huic positioni directe opponitur sententia Gulielmi Altissiodorensis (vel melius Autissiodorensis, quia nomen Latinum civitatis Auxerre est *Autissiodorum* vel *Autessiodorum*) et Durand. (hic q. 1.), qui volunt, hanc potentiam dicere solam relationem. Dionys. Carth. eandem hanc sententiam attribuit S. Bonaventurae ipsamque approbat his verbis: « Videtur verior, quod potentia generativa dicatur pure ad aliquid... cum enim dicitur generativa potentia, complexum hoc sumitur in virtute unius dictionis aut nominis; ideo quantumcumque potentia secundum se diceretur absolute, tamen ex tali limitatione et contractione sumitur respective ». Sed qui attente ponderat verba S. Doctoris, hic et in dubiis circa litteram §. 6. 7. scripta, iam perspiciet, ipsum mediam quandam viam eligere. Haec eius sententia clarius apparet ex anecdoto Prologo Seraphici ad II. Sent., ex quo supra d. 3. p. II. a. 2. q. 1. in *Schol.*, iam aliquid exscripsimus, et nunc prosequimur: « Similiter nec in alio, scil. in potentia generandi, discordavi ab ipso. Quod idem Magister d. VII. innuit, potentiam generandi esse dictam secundum substantiam, et quod alii dicunt, esse dictam secundum relationem et esse proprium, non est controversia, immo utrumque verum est, si quis attendat. Nam si divisim loquimur de potentia generandi, secundum quod significatur per haec duo nomina, sic, cum nomen *potentiae* de se sit essentiale et nomen *virtutis generativae* sit personale, dicit essentiam vel naturam ut in persona. Si autem loquimur de eo quod per illa duo vocabula significatur, ita quod connectantur in unius vocabuli intellectum, tunc, cum nihil aliud sit potentia generandi quam fecunditas potentiae, et fecunditas in producendo personam aliquam omnino sit dictum secundum relationem nec sit commune, sed proprium, sic absque dubio potentia generandi vel posse generare dicitur secundum relationem. Et sic patet quod utraque istarum opinionum est vera, alteri. Sed hanc sententiam magis approbavi, quia plus attingit ad veritatem rei, licet ad plenam veritatis expressionem utramque oporteat sustinere. In his igitur et aliis verbis Magistri adhaerens, debita servata reverentia (dicsunt aliqua verba) et proposui et propono iuxta tenuitatem ingenii et paupertatem scientiae in his, in quibus potero, sustinere, his tantum exceptis, in quibus magis communiter non sustinetur, immo communis opinio tenet contrarium. Haec autem sunt octo, ita quod in quolibet libro sunt duo » etc.
+
+<!-- page 138 -->
 
 Secundum hanc explicationem essentia et proprietas personae constituunt *principium quo* productionum totale, et quidem sic, ut essentia sit quasi fundamentum et initium, proprietas vero ratio completiva et quasi formalis, sive ut Richard. a Med. (hic q. 1.) dicit: « Potentia generandi in divinis dicit *quid* et *ad aliquid*, formalius tamen *ad aliquid* videtur significare ». Consentiunt Petr. a Tar. (hic q. 1. a. 2.), Alex. Hal. (*S.* p. 1. q. 42. m. 3. a. 2. ad ult.). Nec Henr. Gand. (*S.* a. 53. q. 8. n. 27. et *Quodl.* 3. q. 14.) et ipse Scotus aliter sentire videntur, licet hic sub aliis distinctionibus respondeat. Et cum etiam S. Thom. doceat, potentiam generandi importare tum essentiam tum relationem, liquet, eos non dissentire nisi in quaestione, quid per prius intelligi debeat. Ceterum solutio S. Bonaventurae cohaeret cum principiis, quae infra d. 27. p. I. q. 2. diffuse defendit.
 

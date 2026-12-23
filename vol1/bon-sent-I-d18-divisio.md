@@ -6,9 +6,9 @@ distinctio: 18
 type: divisio
 title_la: "Divisio textus distinctionis XVIII"
 title_en: "Division of the text of Distinction XVIII"
-printed_pages: [321, 322]
-pdf_pages: [423, 424]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 321–322"
+printed_pages: [322]
+pdf_pages: [424]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 322"
 has_scholion: false
 has_apparatus: true
 line_start: 57198
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 321 -->
+<!-- page 322 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XVIII.
 
@@ -47,8 +47,6 @@ In tertia quaerit[^2], cum non solum Spiritus sanctus, sed etiam Filius sit datu
 In quarta et ultima quaerit, cum Spiritus sanctus sit donum relative, quomodo possit a se dari; si enim a se donatur[^3], videtur Spiritus sanctus ad se relative dici, et hoc facit ibi: *Post haec quaeritur, utrum Spiritus sanctus ad se ipsum referatur.*
 
 Ceteris partibus indivisis remanentibus, quia specialiter prosequitur quaestiones praedictas, media sive secunda pars, quae est de differentia doni vel[^4] dati, habet quatuor partes. In prima quaerit et determinat, quod non eadem ratione Spiritus sanctus dicitur donum et datum, quia donum est ab aeterno, sed datum ex tempore. In secunda vero contra hoc, scilicet quod Spiritus sanctus sit donum aeternaliter, obiicit, ibi: *Sed quaeritur, cui donabilis, utrum Patri, vel Filio.* In tertia vero, quia in solutione dixerat quoddam dubium, ideo incidenter movet et determinat illud, ibi: *Hic oritur quaestio, si Filius nascendo* etc. In quarta vero et ultima redit ad primam solutionem, ostendens, quod Spiritus sanctus aeternaliter donum est, quia eo ipso est donum, quo procedit a Patre et Filio[^5], et hoc facit ibi: *Ex praedictis patet, quod Spiritus sanctus sempiterne donum est.*
-
-<!-- page 322 -->
 
 ### TRACTATIO QUAESTIONUM.
 

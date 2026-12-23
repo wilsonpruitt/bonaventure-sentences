@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 883 -->
 
 ### Quaestio II. *Quis sit ille finis, ex cuius bonitate voluntas est bona, et ad quem debent referri nostrae voluntates, ut sint rectae.*
@@ -35,11 +36,13 @@ Secundo quaeritur, quis sit ille finis, ex cuius bonitate voluntas est bona, et 
 
 2. Item, ad Romanos decimo tertio[^3]: *Qui diligit proximum legem implevit*; et iterum: *Plenitudo legis est dilectio*; sed ad illud referendae sunt voluntates, in quo consistit plenitudo et consummatio legis; si ergo caritas et dilectio est huiusmodi, patet etc.
 
-<!-- page 884 -->
-
 3. Item, hoc videtur ratione. Omnis bona voluntas ad hoc ordinatur, ut homo fruatur Deo, et ad hoc, quod habeat Deum; sed nos non fruimur Deo nec habemus ipsum nisi per caritatem; ergo habere caritatem non est aliud quam habere Deum; si ergo omnis bona voluntas est ordinata ad hoc, quod habeat Deum; videtur, quod finis omnis bonae voluntatis sit ipsa caritas[^4].
 
-4. Item, natura in operando finaliter intendit formam perficientem in esse naturae[^5]: ergo voluntas in operando principaliter intendit formam perfectivam in esse moris; sed forma vel habitus perfectivus voluntatis in esse moris est ipsa caritas: ergo caritas est finis principalis omnis bonae voluntatis.
+4. Item, natura in operando finaliter intendit formam perficientem in
+
+<!-- page 884 -->
+
+esse naturae[^5]: ergo voluntas in operando principaliter intendit formam perfectivam in esse moris; sed forma vel habitus perfectivus voluntatis in esse moris est ipsa caritas: ergo caritas est finis principalis omnis bonae voluntatis.
 
 **Sed contra:**
 1. Ad Romanos decimo[^6]: *Finis legis Christus*; sed idem est finis legis et bonae voluntatis: ergo videtur, quod Christus sit principalis finis bonae voluntatis: non ergo caritas.
@@ -60,11 +63,13 @@ Secundo quaeritur, quis sit ille finis, ex cuius bonitate voluntas est bona, et 
 
 **Respondeo:** Dicendum, quod Magister[^13] recte dicit in eo, quod finem omnis bonae voluntatis caritatem assignat; secutus est enim in hoc doctrinam Apostoli et beati Augustini. Nam Apostolus expresse dicit, quod caritas est consummatio praecepti, et plenitudo legis. Augustinus etiam dicit in Enchiridio, quod «omnia praecepta divina referuntur ad caritatem». Et in libro de Doctrina christiana[^14] ostendit, quod ad caritatis mandatum commendandum ordinatur tota Scriptura; et ita caritas non tantummodo est finis bonae voluntatis, sed etiam totius sacrae Scripturae et cognitionis secundum pietatem. — Licet autem Deus, vel beatitudo, sive Christus possit dici finis bonae voluntatis; maluit tamen Magister dicere, quod caritas sit finis, pro eo quod completa ratio finiendi[^15] competit ipsi caritati. Cum enim tripliciter dicatur finis, videlicet finis, in quo quiescitur, et finis, quo quiescitur; et finis, quo quiescitur, dicitur dupliciter: vel simpliciter, vel ut nunc; quolibet istorum modorum caritas est finis bonae voluntatis. Nam caritas increata, quae Deus est, de qua dicitur primae Canonicae Ioannis[^16]: *Deus caritas est*, est finis, in quo quiescitur. Caritas vero creata et consummata, utpote caritas patriae, est finis, quo quiescitur simpliciter in Deo. Caritas vero inchoata, utpote caritas viae, est finis, quo quiescitur in Deo ut nunc. Sicut enim locatum non quiescit in loco nisi mediante pondere, sic anima in Deo non habet quietari, qui est eius locus et finis ultimus nisi mediante dilectione, quae habet considerare bonum sub ratione boni. Bonum autem sub ratione boni simul tenet rationem finis et amabilis[^17]; et propterea intentio finis potissime attribuitur caritati. — Concedendae sunt igitur rationes, quae hoc ostendunt.
 
-<!-- page 885 -->
-
 **Ad argumenta in oppositum:**
 
-1. Ad illud ergo quod obiicitur, quod Christus est finis praecepti; dicendum, quod per hoc non excluditur, quin caritas sit finis. Nam etsi Christus sit finis, in quo quiescitur, nihilominus caritas potest esse finis, quo quiescimus in Christo. Rursus, caritas, secundum quod est finis, in quo quiescimus, convenit toti Trinitati; et ideo simul possunt haec duo stare, quod Christus sit finis legis et caritas similiter[^18].
+1. Ad illud ergo quod obiicitur, quod Christus est finis praecepti; dicendum, quod per hoc non excluditur, quin caritas sit finis. Nam etsi Christus sit finis, in quo quiescitur, nihilominus caritas
+
+<!-- page 885 -->
+
+potest esse finis, quo quiescimus in Christo. Rursus, caritas, secundum quod est finis, in quo quiescimus, convenit toti Trinitati; et ideo simul possunt haec duo stare, quod Christus sit finis legis et caritas similiter[^18].
 
 2. Ad illud quod obiicitur, quod de caritate pervenitur ad sapientiam, ergo sapientia est excellentior; dicendum, quod secundum quod Bernardus loquitur ibi de sapientia, sapientia non dicit aliud donum quam caritas, sed novum statum eiusdem doni, ita quod caritas communiter accepta distinguitur contra caritatem dictam appropriate. Prout tamen caritas describitur communiter, sic continet et amorem et sapientiam; et hoc modo ponitur esse finis praecepti[^19].
 
@@ -79,6 +84,7 @@ Secundo quaeritur, quis sit ille finis, ex cuius bonitate voluntas est bona, et 
 ---
 
 ## English
+
 <!-- page 883 -->
 
 ### Question II. *What is that end from whose goodness the will is good, and to which our wills ought to be referred so that they may be right.*
@@ -89,11 +95,13 @@ Secondly it is asked, what is that end from whose goodness the will is good, and
 
 2. Likewise, to the Romans, chapter thirteen[^3]: *He who loves his neighbor has fulfilled the law*; and again: *The fullness of the law is love*; but wills are to be referred to that in which consists the fullness and consummation of the law; if therefore charity and love are of this kind, it is evident, etc.
 
-<!-- page 884 -->
-
 3. Likewise, this is seen by reason. Every good will is ordered to this, that man may enjoy God, and to this, that he may have God; but we do not enjoy God nor have him except through charity; therefore to have charity is nothing other than to have God; if therefore every good will is ordered to this, that it may have God; it is seen that the end of every good will is charity itself[^4].
 
-4. Likewise, nature in acting intends finally the form perfecting in the being of nature[^5]: therefore the will in acting principally intends the form perfective in the being of morals; but the form or perfective habit of the will in the being of morals is charity itself: therefore charity is the principal end of every good will.
+4. Likewise, nature in acting intends finally the form perfecting in the being of nature[^5]:
+
+<!-- page 884 -->
+
+therefore the will in acting principally intends the form perfective in the being of morals; but the form or perfective habit of the will in the being of morals is charity itself: therefore charity is the principal end of every good will.
 
 **On the contrary:**
 1. To the Romans, chapter ten[^6]: *Christ is the end of the law*; but the end of the law and of the good will is the same: therefore it seems that Christ is the principal end of the good will: therefore not charity.
@@ -114,11 +122,13 @@ Secondly it is asked, what is that end from whose goodness the will is good, and
 
 **I respond:** It must be said that the Master[^13] rightly says, in that he assigns charity as the end of every good will; for in this he followed the doctrine of the Apostle and of blessed Augustine. For the Apostle expressly says that charity is the consummation of the precept and the fullness of the law. Augustine also says in the *Enchiridion* that «all the divine precepts are referred to charity». And in the book *On Christian Doctrine*[^14] he shows that the whole of Scripture is ordered to commending the commandment of charity; and thus charity is not only the end of the good will, but also of all sacred Scripture and of the knowledge that is according to piety. — But although God, or beatitude, or Christ can be called the end of the good will; the Master nevertheless preferred to say that charity is the end, because the complete character of ending[^15] belongs to charity itself. For since "end" is said in three ways, namely the end in which one rests, and the end by which one rests; and the end by which one rests is said in two ways: either simply, or as for now; in each of these ways charity is the end of the good will. For uncreated charity, which is God, of which it is said in the first Canonical [Epistle] of John[^16]: *God is charity*, is the end in which one rests. But created and consummated charity, such as the charity of the homeland, is the end by which one rests simply in God. But inchoate charity, such as the charity of the way, is the end by which one rests in God as for now. For just as the thing located does not rest in its place except through the mediation of weight, so the soul cannot be brought to rest in God, who is its place and ultimate end, except through the mediation of love, which has to consider the good under the character of good. But the good under the character of good holds at once the character of end and of the lovable[^17]; and therefore the intention of the end is most chiefly attributed to charity. — The reasons therefore which show this are to be conceded.
 
-<!-- page 885 -->
-
 **To the arguments to the contrary:**
 
-1. To that which is objected, that Christ is the end of the precept; it must be said that by this it is not excluded that charity is the end. For although Christ is the end in which one rests, nonetheless charity can be the end by which we rest in Christ. Again, charity, insofar as it is the end in which we rest, belongs to the whole Trinity; and therefore these two can stand together, that Christ is the end of the law and charity likewise[^18].
+1. To that which is objected, that Christ is the end of the precept; it must be said that by this it is not excluded that charity is the end. For although Christ is the end in which one rests,
+
+<!-- page 885 -->
+
+nonetheless charity can be the end by which we rest in Christ. Again, charity, insofar as it is the end in which we rest, belongs to the whole Trinity; and therefore these two can stand together, that Christ is the end of the law and charity likewise[^18].
 
 2. To that which is objected, that from charity one arrives at wisdom, therefore wisdom is more excellent; it must be said that according as Bernard speaks there of wisdom, wisdom does not name a different gift than charity, but a new state of the same gift, so that charity taken commonly is distinguished from charity called [such] by appropriation. Yet according as charity is described commonly, so it contains both love and wisdom; and in this way it is set as the end of the precept[^19].
 

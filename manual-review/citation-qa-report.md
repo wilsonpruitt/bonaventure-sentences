@@ -13,17 +13,14 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-apol-prol` | apparatus:p234-6 | `tom. V. pag. 209, nota 1` | no chunk owns printed page 209 of tom. 5 |
 | `bon-brev-p5-c2` | apparatus:p253-5 | `supra pag. 209` | no chunk owns printed page 209 of tom. 5 |
 | `bon-brev-p6-c7` | apparatus:p272-6 | `Col. 6, 12` | chapter 6 exceeds Col's 4 — digit-confusion candidate |
-| `bon-brev-p6-c8` | apparatus:p273-6 | `tom. I. pag. 155` | no chunk owns printed page 155 of tom. 1 |
 | `bon-eccl-c3-v16-22` | apparatus:p36-6 | `d. 45. dub. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-eccl-c7-v1` | apparatus:p55-1 | `d. 7. p. II. a. 1. q. 3.` | target locus does not exist — digit-confusion candidate |
 | `bon-fest-add2` | apparatus:p97-4 | `Marc. 66, 22` | chapter 66 exceeds Marc's 16 — digit-confusion candidate |
 | `bon-ioan-c1-v15-18` | apparatus:p256-3 | `d. 14. a. 1. q. 3.` | target locus does not exist — digit-confusion candidate |
 | `bon-ioan-c20-v26-31` | apparatus:p518-11 | `II. Cor. 15, 53` | chapter 15 exceeds 2Cor's 13 — digit-confusion candidate |
-| `bon-itin-c3` | apparatus:p303-6 | `tom. I. pag. 155, nota 10` | no chunk owns printed page 155 of tom. 1 |
 | `bon-itin-c3` | apparatus:p303-7 | `d. 49. p. I. q. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-itin-scholion` | latin_body | `ibid. pag. 1` | no chunk owns printed page 1 of tom. 5 |
 | `bon-luc-c12-v13-34` | apparatus:p320-3 | `pag. 860` | no chunk owns printed page 860 of tom. 7 |
-| `bon-luc-c7-v36-50` | apparatus:p187-13 | `tom. I. pag. 104, nota 11` | no chunk owns printed page 104 of tom. 1 |
 | `bon-luc-c9-v32-36` | apparatus:p237-8 | `Ioan. 44` | chapter 44 exceeds Ioan's 21 — digit-confusion candidate |
 | `bon-praec-c6` | apparatus:p528-9 | `IV. Sent. d. 25. a. 4. q. 3.` | target locus does not exist — digit-confusion candidate |
 | `bon-qmt-q6-a1` | apparatus:p97-12 | `d. 49. p. II. sect. 2. a. 4. q. 1.` | target locus does not exist — digit-confusion candidate |
@@ -37,7 +34,6 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-sent-I-d18-a1-q4` | apparatus:11 | `supra d. 13. p. I. q. 4.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d18-a1-q5` | scholion | `infra d. 26. q. 5.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d19-p1-a1-q1` | scholion | `infra d. 24. dub. 1.` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-I-d19-p2-a1-q4` | apparatus:4 | `supra pag. 104` | no chunk owns printed page 104 of tom. 1 |
 | `bon-sent-I-d22-a1-q3` | scholion | `infra d. 31. q. 4.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d25-a2-q1` | apparatus:21 | `supra d. 6. p. II. q. 1.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d26-a1-q1` | scholion | `I. Sent. d. 2. q. 7.` | target locus does not exist — digit-confusion candidate |
@@ -53,9 +49,7 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-sent-I-d40-a2-q1` | scholion | `d. 14. p. I. a. 3. q. 1.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d40-a2-q1` | scholion | `d. 26. q. 6` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d40-a2-q1` | scholion | `d. 28. p. II. q. 4.` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-I-d40-a4-q2` | apparatus:3 | `supra pag. 718, nota 2` | no chunk owns printed page 718 of tom. 1 |
 | `bon-sent-I-d43-a1-q3` | scholion | `II. Sent. d. 1. q. 3.` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-I-d44-a2-q1` | apparatus:12 | `supra pag. 104` | no chunk owns printed page 104 of tom. 1 |
 | `bon-sent-I-d45-a1-q1` | apparatus:10 | `supra d. 10. p. I. q. 1.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d45-a2-q2` | scholion | `II. Sent. d. 1. q. 5` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-I-d46-a1-q6` | scholion | `d. 1. a. 2. q. 2.` | target locus does not exist — digit-confusion candidate |
@@ -120,7 +114,6 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-sent-III-d1-a2-q3` | apparatus:11 | `Sent. d. 27. p. II. q. 4.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-III-d1-a2-q3` | apparatus:20 | `Sent. d. 20. a. 2. q. 2` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-III-d1-a2-q3` | apparatus:6 | `Sent. d. 15. p. I. q. 1.` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-III-d11-a2-q1` | apparatus:19 | `tom. I. pag. 155, nota 10` | no chunk owns printed page 155 of tom. 1 |
 | `bon-sent-III-d12-a2-q2` | apparatus:p269-6 | `II. Sent. d. 33. a. 2. q. 3.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-III-d12-a3-q2` | apparatus:p273-3 | `d. 4. p. I. a. 1. q. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-III-d14-a2-q1` | scholion | `Sent. d. 36. a. 2. q. 4` | target locus does not exist — digit-confusion candidate |
@@ -158,7 +151,6 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-sent-IV-d1-p1-a1-q1` | apparatus:1 | `infra d. 8. a. 3 q. 1.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d1-p1-a1-q3` | apparatus:10 | `infra d. 1. p. I. a. 2. q. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d10-p1-a1-q5` | apparatus:3 | `Sent. d. 8. p. II. q. 3` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-IV-d10-p2-a2-q1` | apparatus:4 | `tom. I. pag. 155, nota 10` | no chunk owns printed page 155 of tom. 1 |
 | `bon-sent-IV-d11-p1-a1-q4` | apparatus:6 | `Sent. d. 37. p. 1. a. 1.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d11-p2-a1-q1` | apparatus:12 | `Reg. 130` | chapter 130 exceeds Reg*'s 31 — digit-confusion candidate |
 | `bon-sent-IV-d13-dubia` | apparatus:7 | `Tit. 41` | chapter 41 exceeds Tit's 3 — digit-confusion candidate |
@@ -194,9 +186,6 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-sent-IV-d21-p2-a1-q1` | scholion | `supra d. 17. q. 15.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d22-a2-q1` | scholion | `supra d. 14. q. 4.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d22-a3-q1` | scholion | `supra d. 14. a. 10. q. 1.` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-IV-d24-p1-a2-q4` | apparatus:4 | `supra pag. 508, nota 11` | no chunk owns printed page 508 of tom. 4 |
-| `bon-sent-IV-d24-p2-a2-q4` | apparatus:p634-9 | `supra pag. 508, nota 10` | no chunk owns printed page 508 of tom. 4 |
-| `bon-sent-IV-d25-a1-q2` | apparatus:8 | `supra pag. 508, nota 11` | no chunk owns printed page 508 of tom. 4 |
 | `bon-sent-IV-d25-a2-q2` | apparatus:7 | `supra d. 1. p. 1. a. 2. q. 1.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d27-a1-q1` | scholion | `supra d. 26. a. 4.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d27-dubia` | apparatus:12 | `Tit. 32` | chapter 32 exceeds Tit's 3 — digit-confusion candidate |
@@ -217,19 +206,15 @@ Each line is a citation whose target should exist and does not, or a scripture c
 | `bon-sent-IV-d48-a1-q1` | scholion | `d. 47. a. 1. q. 8.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d48-a1-q1` | scholion | `supra d. 43. a. 6. q. 2` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d49-p1-a1-q4` | scholion | `infra d. 50. q. 5.` | target locus does not exist — digit-confusion candidate |
-| `bon-sent-IV-d49-p2-s1-a2-q2` | apparatus:p1017-1 | `supra pag. 394, nota 6` | no chunk owns printed page 394 of tom. 4 |
-| `bon-sent-IV-d49-p2-s1-a2-q2` | apparatus:p1017-7 | `supra pag. 394, nota 6` | no chunk owns printed page 394 of tom. 4 |
 | `bon-sent-IV-d5-a3-q1` | apparatus:p129-5 | `supra d. 1. p. I. a. 2. q. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d50-p2-a1-q1` | scholion | `II. Sent. d. 3. q. 10.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d6-p2-a2-q1` | apparatus:3p153 | `I. Sent. d. 43. a. 2. q. 2.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d7-a1-q3` | apparatus:15 | `infra d. 25. p. II. a. 2. q. 3.` | target locus does not exist — digit-confusion candidate |
 | `bon-sent-IV-d8-p1-dubia` | apparatus:7 | `d. 36. q. 6.` | target locus does not exist — digit-confusion candidate |
 | `bon-sol-c4-n20-27` | apparatus:p67-4 | `pag. 236` | no chunk owns printed page 236 of tom. 6 |
-| `bon-ssanct-franciscus-s5` | apparatus:p593-1 | `tom. I. pag. 155, nota 10` | no chunk owns printed page 155 of tom. 1 |
 | `bon-stemp-ascensio-s4` | apparatus:p320-4 | `Gal. 9, 26` | chapter 9 exceeds Gal's 6 — digit-confusion candidate |
 | `bon-stemp-pentecoste-s9` | apparatus:p342-9 | `I. Ioan. 9` | chapter 9 exceeds 1Ioan's 5 — digit-confusion candidate |
 | `bon-stemp-pentecoste-s9` | latin_body | `Regum trigesimo tertio` | chapter 33 exceeds 2Reg's 24 — digit-confusion candidate |
-| `bon-trip-c3` | apparatus:p17-9 | `tom. I. pag. 589, nota 2` | no chunk owns printed page 589 of tom. 1 |
 
 ## Unresolved anaphora (`ibid.` / `loc. cit.` with no antecedent)
 
@@ -239,7 +224,7 @@ An anaphor carries no target of its own, so it is resolved from the printed sequ
 
 Two classes are deliberately NOT chained across a chunk boundary: an anaphor in a **scholion or running body** (a different discourse from the previous chunk's), and one whose predecessor **shares no printed page** (no common footnote register). Chaining either would be inference, not reading.
 
-**737 total** — vol 1: 56 · vol 2: 51 · vol 3: 29 · vol 4: 58 · vol 5: 17 · vol 6: 97 · vol 7: 142 · vol 8: 222 · vol 9: 65
+**736 total** — vol 1: 55 · vol 2: 51 · vol 3: 29 · vol 4: 58 · vol 5: 17 · vol 6: 97 · vol 7: 142 · vol 8: 222 · vol 9: 65
 
 | Chunk | Section | Raw |
 |---|---|---|
@@ -252,6 +237,7 @@ Two classes are deliberately NOT chained across a chunk boundary: an anaphor in 
 | `bon-sent-I-d10-dubia` | latin_body | `ibid` |
 | `bon-sent-I-d13-a1-q1` | latin_body | `loc. cit.` |
 | `bon-sent-I-d14-a1-q1` | scholion | `loc. cit.` |
+| `bon-sent-I-d15-p1-dubia` | apparatus:9 | `ibid.` |
 | `bon-sent-I-d17-littera` | apparatus:16 | `loc. cit.` |
 | `bon-sent-I-d17-littera` | apparatus:18 | `loc. cit.` |
 | `bon-sent-I-d17-littera` | apparatus:7 | `loc. cit.` |
@@ -263,7 +249,6 @@ Two classes are deliberately NOT chained across a chunk boundary: an anaphor in 
 | `bon-sent-I-d22-littera` | apparatus:7 | `loc. cit.` |
 | `bon-sent-I-d23-littera` | apparatus:12 | `loc. cit.` |
 | `bon-sent-I-d24-a1-q1` | scholion | `loc. cit.` |
-| `bon-sent-I-d24-a1-q2` | apparatus:2 | `ibid.` |
 | `bon-sent-I-d24-a2-q1` | scholion | `loc. cit.` |
 | `bon-sent-I-d25-a1-q2` | scholion | `loc. cit.` |
 | `bon-sent-I-d27-p1-a1-q3` | scholion | `loc. cit.` |
@@ -272,11 +257,11 @@ Two classes are deliberately NOT chained across a chunk boundary: an anaphor in 
 | `bon-sent-I-d3-p2-a1-q2` | scholion | `ibid` |
 | `bon-sent-I-d30-a1-q2` | scholion | `loc. cit.` |
 | `bon-sent-I-d30-a1-q3` | scholion | `loc. cit.` |
-| `bon-sent-I-d31-p1-a1-q2` | apparatus:2 | `ibid.` |
+| `bon-sent-I-d31-littera` | apparatus:3 | `ibid.` |
+| `bon-sent-I-d31-littera` | apparatus:5 | `ibid.` |
 | `bon-sent-I-d31-p1-a1-q2` | scholion | `loc. cit.` |
 | `bon-sent-I-d32-a1-q1` | latin_body | `ibid` |
 | `bon-sent-I-d35-a1-q4` | latin_body | `ibid` |
-| `bon-sent-I-d36-a2-q2` | apparatus:9 | `ibid.` |
 | `bon-sent-I-d37-p1-a1-q1` | scholion | `ibid.` |
 | `bon-sent-I-d37-p1-a3-q1` | scholion | `ibid.` |
 | `bon-sent-I-d37-p2-a2-q2` | scholion | `loc. cit.` |
@@ -296,7 +281,6 @@ Two classes are deliberately NOT chained across a chunk boundary: an anaphor in 
 | `bon-sent-I-d5-a1-q2` | scholion | `ibid.` |
 | `bon-sent-I-d5-littera` | apparatus:22 | `ibid.` |
 | `bon-sent-I-d5-littera` | latin_body | `ibid` |
-| `bon-sent-I-d6-littera` | apparatus:7 | `ibid` |
 | `bon-sent-I-d8-p2-a1-q1` | scholion | `loc. cit.` |
 | `bon-sent-I-d8-p2-a1-q4` | scholion | `loc. cit.` |
 | `bon-sent-II-d1-p2-a1-q1` | scholion | `loc. cit.` |
@@ -1235,18 +1219,18 @@ Quaracchi's own wrong book, chapter or verse, transcribed as printed (rulings 37
 | `bon-apol-prol` | apparatus:p233-1 | `ibid. pag. 497, nota 1` | printed slip, kept as printed; was chunk `bon-memor-spec`, now `unresolvable` (`ibid. pag. 497, nota 1` continues the Chartularium (Denifle), not this volume's p. 497; a wrong `forward` edge retired (bon-apol-prol; J-40)) |
 | `bon-apol-prol` | apparatus:p233-1 | `pag. 415, nota 2` | printed slip, kept as printed; was chunk `bon-exreg-c4-n1-11`, now `unresolvable` (`Chartular. pag. 415, nota 2` cites Denifle's Chartularium, not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)) |
 | `bon-apol-prol` | apparatus:p233-1 | `ibid. pag. 415, nota 2` | printed slip, kept as printed; was chunk `bon-exreg-c4-n1-11`, now `unresolvable` (`ibid. pag. 415, nota 2` continues the Chartularium (Denifle), not this volume's p. 415; a wrong `forward` edge retired (bon-apol-prol; J-40)) |
-| `bon-apol-c1` | apparatus:p235-8 | `tom. I. pag. 239` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d13-dubia`, now `unresolvable` (`Analecta Franciscana, tom. I. pag. 239. 270. et 272.` cites the Analecta (an outside work), but the scanner read `tom. I. pag. 239` as Vol I of this edition and filed it to bon-sent-I-d13-dubia; NOT a printed slip, a wrong `chunk` edge retired (bon-apol-c1; J-40)) |
+| `bon-apol-c1` | apparatus:p235-8 | `tom. I. pag. 239` | unresolvable cross-reference, NOT a printed slip; was page-multi `bon-sent-I-d13-a1-q4+bon-sent-I-d13-dubia`, now `unresolvable` (`Analecta Franciscana, tom. I. pag. 239. 270. et 272.` cites the Analecta (an outside work), but the scanner read `tom. I. pag. 239` as Vol I of this edition and filed it to bon-sent-I-d13-dubia; NOT a printed slip, a wrong `chunk` edge retired (bon-apol-c1; J-40)) |
 | `bon-det-p2-q17-22` | apparatus:p369-3 | `tom. III. pag. 330` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-III-d15-a1-q1`, now `unresolvable` (`Chronica XXIV Generalium (Analecta Franciscana, Quaracchi 1897 tom. III. pag. 330)` cites the Analecta (an outside work), but the scanner read `tom. III. pag. 330` as Vol III of this edition and filed it to bon-sent-III-d15-a1-q1; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)) |
 | `bon-det-p2-q17-22` | apparatus:p369-3 | `ibid. pag. 359` | printed slip, kept as printed; was page-multi `bon-sent-III-d16-a2-q3+bon-sent-III-d16-dubia`, now `unresolvable` (`ibid. pag. 359` continues the Analecta Franciscana vol. III (the same note, the Chronicle of the XXIV Generals), not p. 359 of this volume; a wrong `page-multi` edge retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)) |
 | `bon-det-p2-q17-22` | apparatus:p374-1 | `supra pag. 356, nota 1` | printed slip, kept as printed; was chunk `bon-det-p1-q20-27`, now `unresolvable` (p. 374 n. 1 prints `nota 1` where the editors mean p. 356 n. 6 (their long note on the Liber apologeticus; p. 356 n. 1 is a Vat. variant of Pars I q. 27): a Quaracchi slip kept as printed (ruling 420); the standing `chunk` edge to p. 356 n. 1 retired (Vol VIII Opusc. XIII, bon-det-p2-q17-22)) |
 | `bon-exreg-c4-n12-22` | apparatus:p418-3 | `pag. 250` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-II-d9-a1-q5`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* vol. II (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d9-a1-q5`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n12-22; J-40 class)) |
 | `bon-quare` | apparatus:p377-7 | `pag. 58` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d2-a1-q4`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d2-a1-q4`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)) |
 | `bon-quare` | apparatus:p380-1 | `pag. 2` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-proem`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-proem`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)) |
-| `bon-quare` | apparatus:p380-1 | `pag. 214` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d11-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d11-a1-q2`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)) |
+| `bon-quare` | apparatus:p380-1 | `pag. 214` | unresolvable cross-reference, NOT a printed slip; was page-multi `bon-sent-I-d11-a1-q1+bon-sent-I-d11-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d11-a1-q2`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)) |
 | `bon-quare` | apparatus:p380-1 | `pag. 29` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-II-d1-p1-a2-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d1-p1-a2-q2`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XIV, bon-quare; J-40 class, item 453)) |
 | `bon-sand` | apparatus:p387-1 | `pag. 497` | unresolvable cross-reference, NOT a printed slip; was forward `tom11:p497`, now `unresolvable` (cites the Bollandists' *Acta Sanctorum* tom. XI (an outside work); the scanner read the page as a page of this edition and filed it to `tom11:p497`; NOT a printed slip, a wrong `page` edge retired (Vol VIII Opusc. XV, bon-sand; J-44 class, item 477)) |
 | `bon-sand` | apparatus:p387-4 | `ibid.` | printed slip, kept as printed; was forward `tom11:p497`, now `unresolvable` (the *ibid.* means the Gloss of n. 3 (`nota praecedens`), not the Bollandist page; wrong coordinate-ibid. edge retired (Vol VIII Opusc. XV, bon-sand; item 477)) |
-| `bon-exreg-c2-n13-26` | apparatus:p402-1 | `pag. 605` | unresolvable cross-reference, NOT a printed slip; was page-multi `bon-sent-I-d35-a1-q1+bon-sent-I-d35-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d35-a1-q1+bon-sent-I-d35-a1-q2`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)) |
+| `bon-exreg-c2-n13-26` | apparatus:p402-1 | `pag. 605` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d35-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d35-a1-q1+bon-sent-I-d35-a1-q2`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)) |
 | `bon-exreg-c2-n13-26` | apparatus:p402-1 | `pag. 134` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-II-d4-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d4-a1-q2`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)) |
 | `bon-exreg-c2-n13-26` | apparatus:p402-1 | `pag. 219` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-II-d8-p1-a3-q1`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-II-d8-p1-a3-q1`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)) |
 | `bon-exreg-c2-n13-26` | apparatus:p402-9 | `ibid` | printed slip, kept as printed; was chunk `bon-apol-c10`, now `unresolvable` (the `ibid` is the word *ibidem* inside the Vat. quotation (*Quae autem ibidem dicuntur…*), not a back-reference; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n13-26)) |
@@ -1260,9 +1244,9 @@ Quaracchi's own wrong book, chapter or verse, transcribed as printed (rulings 37
 | `bon-exreg-c7-9` | apparatus:p429-14 | `pag. 287` | printed slip, kept as printed; was chunk `bon-sent-I-d17-littera`, now `unresolvable` (`Sbaralea, Bullar. Franciscan. tom. I. n. 325. pag. 287` is a page of the Bullarium Franciscanum, an outside work, not p. 287 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)) |
 | `bon-exreg-c7-9` | apparatus:p429-14 | `pag. 312` | printed slip, kept as printed; was chunk `bon-sent-I-d17-p2-a1-q2`, now `unresolvable` (`Sbaralea, loc. cit. n. 13. pag. 312` is a page of the Bullarium Franciscanum, an outside work, not p. 312 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)) |
 | `bon-exreg-c7-9` | apparatus:p429-14 | `pag. 347` | printed slip, kept as printed; was page-multi `bon-sent-I-d19-p1-a1-q3+bon-sent-I-d19-p1-a1-q4`, now `unresolvable` (`Sbaralea, loc. cit. n. 60. pag. 347` is a page of the Bullarium Franciscanum, an outside work, not p. 347 of this edition; wrong page edge retired (Vol VIII Opusc. XVI, bon-exreg-c7-9)) |
-| `bon-exreg-c2-n1-12` | apparatus:p401-1 | `pag. 198` | unresolvable cross-reference, NOT a printed slip; was page-multi `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)) |
+| `bon-exreg-c2-n1-12` | apparatus:p401-1 | `pag. 198` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d10-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)) |
 | `bon-exreg-c2-n1-12` | apparatus:p401-3 | `pag. 6` | unresolvable cross-reference, NOT a printed slip; was page-multi `bon-sent-I-proem-q1+bon-sent-I-proem`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-proem-q1+bon-sent-I-proem`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)) |
-| `bon-exreg-c2-n1-12` | apparatus:p401-3 | `pag. 198` | unresolvable cross-reference, NOT a printed slip; was page-multi `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)) |
+| `bon-exreg-c2-n1-12` | apparatus:p401-3 | `pag. 198` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d10-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d10-a1-q2+bon-sent-I-d10-a1-q3`; NOT a printed slip, a wrong `page-multi` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)) |
 | `bon-exreg-c2-n1-12` | apparatus:p401-3 | `pag. 312` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d17-p2-a1-q2`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d17-p2-a1-q2`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c2-n1-12; item 502, J-44 class)) |
 | `bon-exreg-c11-12` | apparatus:p435-9 | `pag. 400` | unresolvable cross-reference, NOT a printed slip; was chunk `bon-sent-I-d22-dubia`, now `unresolvable` (cites Sbaralea's *Bullarium Franciscanum* tom. I (an outside work), but the scanner read the page as a page of this edition and filed it to `bon-sent-I-d22-dubia`; NOT a printed slip, a wrong `chunk` edge retired (Vol VIII Opusc. XVI, bon-exreg-c11-12; item 502, J-44 class)) |
 | `bon-exreg-c4-n12-22` | apparatus:p417-3 | `ibid` | printed slip, kept as printed; was chunk `bon-apol-c7-a`, now `unresolvable` (the `ibid` is the word *ibidem* inside the Vat. variant (*et subinde D omittit ibidem*), not a back-reference; a wrong coordinate-ibid. edge retired (Vol VIII Opusc. XVI, bon-exreg-c4-n12-22; item 502)) |

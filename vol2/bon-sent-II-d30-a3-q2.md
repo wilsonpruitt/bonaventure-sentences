@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 734 -->
 
 ### Quaestio II. *Utrum aliquid transeat in veritatem humanae naturae opere nutritivae.*
@@ -46,13 +47,15 @@ Secundo quaeritur circa hoc, utrum aliquid transeat in veritatem humanae naturae
 
 3. *Item*, veritas carnis non est aliud quam vera caro; sed vera caro est, cui debetur operatio carnis[^8]; potissima autem carnis operatio est vivere per animam; sed in hanc carnem transit alimentum mediante vi nutritiva, quia tota caro hominis vivit: ergo etc.
 
-4. *Item*, ubicumque est nutritio, ibi est conversio et assimilatio et unio; sed ubi est assimilatio et unio, eiusdem naturae fit illud cui unitur, et illud quod unitur: ergo si hoc facit virtus nutritiva convertendo alimentum, videtur, quod per ipsam aliquid de alimento in veritatem humanae naturae transit[^9].
+4. *Item*, ubicumque est nutritio, ibi est conversio et assimilatio et unio; sed ubi est assimilatio et
+
+<!-- page 735 -->
+
+unio, eiusdem naturae fit illud cui unitur, et illud quod unitur: ergo si hoc facit virtus nutritiva convertendo alimentum, videtur, quod per ipsam aliquid de alimento in veritatem humanae naturae transit[^9].
 
 5. *Item*, sicut se habet generativa ad productionem prolis sive generati, sic se habet nutritiva et augmentativa ad perfectionem et conservationem nutriti et augmentati: ergo si aliquid transit in veritatem humanae naturae generati mediante generativa, similiter et aliquid transibit in veritatem humanae naturae nutriti mediante nutritiva et augmentativa.
 
 Est igitur quaestio, quid sit veritas humanae naturae, et quae differentia sit inter veritatem humanae naturae et carnem *secundum speciem*. Et rursus, quae sit differentia inter carnem *secundum speciem* et carnem *secundum materiam*; et quare magis dicatur veritas humanae naturae quam veritas naturae asininae. Haec omnia valent ad intelligenda ea quae dicuntur in quarto[^10], in quaestione de resurrectione.
-
-<!-- page 735 -->
 
 ### Conclusio.
 

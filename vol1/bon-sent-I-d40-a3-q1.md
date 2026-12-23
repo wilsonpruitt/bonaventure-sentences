@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum electio sit in Deo ab aeterno, an ex tempore"
 title_en: "Whether election is in God from eternity or from time"
-printed_pages: [714, 715]
-pdf_pages: [304, 305]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 714–715"
+printed_pages: [713, 714, 715]
+pdf_pages: [303, 304, 305]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 713–715"
 has_scholion: true
 has_apparatus: true
 line_start: 29361
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 714 -->
+<!-- page 713 -->
 
 ### Articulus III.
 #### *De divina electione.*
@@ -42,6 +42,8 @@ Secundo quaeritur, quid sit electio secundum rem.
 #### *Utrum electio sit in Deo ab aeterno, an ex tempore.*
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives first the Latin source text (**La.**), then the English rendering (**En.**).
+
+<!-- page 714 -->
 
 Quod autem electio in Deo sit aeternaliter, ostenditur:
 
@@ -77,9 +79,11 @@ Quaeritur ergo, cum vocatio sit temporalis, praedestinatio vero aeterna, unde ho
 
 **Ad argumenta:**
 
-*Ad 2.* Ad illud quod obiicitur, quod voluntas Dei et dilectio est sine discretione; dicendum, quod est voluntas antecedens et consequens: antecedens, qua vult quantum in se est, consequens, qua vult cum praescientia nostrae salutis; et prima quidem est omnium, secunda vero non[^12]. Secundum hunc modum est dilectio duplex: una, quae respicit voluntatem antecedentem, et hac diligit omnes; est et alia, quae respicit consequentem, et hac diligit omnes salvandos, et haec est electio.
+*Ad 2.* Ad illud quod obiicitur, quod voluntas Dei et dilectio est sine discretione; dicendum, quod est voluntas antecedens et consequens: antecedens, qua vult quantum in se est, consequens, qua vult cum praescientia nostrae salutis; et prima quidem est omnium, secunda vero non[^12]. Secundum hunc modum est dilectio duplex: una, quae respicit voluntatem
 
 <!-- page 715 -->
+
+antecedentem, et hac diligit omnes; est et alia, quae respicit consequentem, et hac diligit omnes salvandos, et haec est electio.
 
 *Ad 3.* Ad illud quod obiicitur, quod electio non esset, nisi homo peccasset; dicendum, quod est electio, qua eligitur et separatur bonus a malo, et est electio, qua separatur melior a minus bono. Haec secunda esset, si homo non peccasset; prima autem non esset, si homo non peccasset, non quia lapsus aliquid faciat ad rationem eligendi, sed praevisio lapsus; et quamvis lapsus hominis fuerit temporalis, praevisio tamen eius fuit aeterna.
 
@@ -103,7 +107,7 @@ Quod ergo obiicitur de vocatione, quod in plus est, ergo prior; dicendum, quod p
 
 ## English
 
-<!-- page 714 -->
+<!-- page 713 -->
 
 ### Article III.
 #### *On divine election.*
@@ -118,6 +122,8 @@ Second, it is asked what election is according to the thing.
 #### *Whether election is in God from eternity, or from time.*
 
 That election is in God eternally is shown:
+
+<!-- page 714 -->
 
 1. *First, by authority*, [from] the Apostle to the Ephesians 1[^2]: "*He chose us before the foundation of the world, that we should be holy and unspotted in his sight.*"
 
@@ -151,9 +157,11 @@ It is asked therefore, since calling is temporal, but predestination eternal, wh
 
 **To the arguments:**
 
-*Ad 2.* To that which is objected, that the will of God and [his] love is without discretion; it must be said that there is an antecedent will and a consequent: the antecedent, by which he wills [salvation] insofar as it is in itself; the consequent, by which he wills with foreknowledge of our salvation; and the first indeed [regards] all, but the second not[^12]. According to this mode, love is twofold: one which regards the antecedent will, and by this he loves all; there is also another, which regards the consequent, and by this he loves all those to be saved, and this is election.
+*Ad 2.* To that which is objected, that the will of God and [his] love is without discretion; it must be said that there is an antecedent will and a consequent: the antecedent, by which he wills [salvation] insofar as it is in itself; the consequent, by which he wills with foreknowledge of our salvation; and the first indeed [regards] all, but the second not[^12]. According to this mode, love is twofold: one which regards the antecedent will, and by this he loves all;
 
 <!-- page 715 -->
+
+there is also another, which regards the consequent, and by this he loves all those to be saved, and this is election.
 
 *Ad 3.* To that which is objected, that there would be no election if man had not sinned; it must be said that there is an election by which the good is chosen and separated from the bad, and there is an election by which the better is separated from the less good. This second [election] would have been even if man had not sinned; the first however would not have been if man had not sinned — not because the fall does anything to the *ratio* of choosing, but the foresight of the fall [does]; and although the fall of man was temporal, the foresight of it was nevertheless eternal.
 

@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 442 -->
 
 ### Articulus II. *De effectu illius separationis.*
@@ -43,9 +44,11 @@ Circa primum sic proceditur et quaeritur, utrum post instans separationis anima 
 
 **Sed contra:** 1. Sicut passibilitas inerat animae Christi praeter peccati debitum, ita et carni[^p442-5]: ergo sicut velociter collata est impassibilitas animae, ita velociter debuit conferri ipsi corpori; sed impassibilitas non est collata ipsi corpori usque ad triduum, quo resurrexit: ergo similiter videtur quod nec animae ante tempus illud.
 
+2. Item, ponatur, quod anima iterum uniretur corpori illi secundum statum, in quo ipsum deseruit; tunc arguitur sic: si anima passibili corpori uniretur,
+
 <!-- page 443 -->
 
-2. Item, ponatur, quod anima iterum uniretur corpori illi secundum statum, in quo ipsum deseruit; tunc arguitur sic: si anima passibili corpori uniretur, esset passibilis; sed anima Christi poterat uniri illi corpori ante glorificationem, quia nihil eam impediebat: ergo adhuc poterat pati: non ergo erat impassibilis.
+esset passibilis; sed anima Christi poterat uniri illi corpori ante glorificationem, quia nihil eam impediebat: ergo adhuc poterat pati: non ergo erat impassibilis.
 
 3. Item, nihil novum collatum est animae in ipso instanti separationis a corpore: ergo si prius non habebat impassibilitatem, videtur, quod nec tunc habuit[^p443-1] ante diem resurrectionis.
 

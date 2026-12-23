@@ -70,13 +70,15 @@ Et ratio huius est, quoniam in eius cognitione non est *receptio*, non est *succ
 
 *Ad 1.* Et per hoc patet responsio ad primo obiectum de hoc quod scit fuisse, et esse. Dicendum enim, quod hoc dicit mutationem a parte *scibilis*, non *scientiae*.
 
-*Ad 2.* Ad illud quod obiicitur de proportione, dicendum, quod in specialibus conditionibus non oportet proportionari etiam scientiam causatam, quia rei corporalis est scientia spiritualis; sed sufficit, quod sit proportio in veritate.
+*Ad 2.* Ad illud quod obiicitur de proportione, dicendum, quod in specialibus conditionibus non oportet
+
+<!-- page 695 -->
+
+proportionari etiam scientiam causatam, quia rei corporalis est scientia spiritualis; sed sufficit, quod sit proportio in veritate.
 
 *Ad 3.* Ad illud quod obiicitur, quod quidquid scitur, est verum; ergo quod scitur immutabiliter, immutabiliter est verum; dicendum, quod hoc est *accidens*. Quamvis enim scientia respectu veritatis in scito de ratione suae intentionis generalis, maxime scientia respectu enuntiabilis; tamen scientia non dicit semper conformitatem in immutabilitate, maxime divina scientia, quae a scibili non dependet.
 
 *Ad 4.* Ad illud quod obiicitur, quod futurum contingens non praescit Deus necessario; dicendum, quod non est simile tum ex parte *actus praesciendi*, tum ex parte *dispositionis*. Ex parte *actus* non est simile, quia *praescire* semper notat rei eventum; sed *scire* non semper connotat rei existentiam; scit enim Deus quae potest facere, et nunquam faciet. *Praeterea*, non est simile de *dispositione*, quia *modus* immutabilitatis respicit *actum*, sed *contingens* respicit non tantum *actum*, sed *ordinationem* ad futurum; et *actus* quidem divinae cognitionis est immutabilis et necessarius, sed comparatio ad futurum contingens est contingens.
-
-<!-- page 695 -->
 
 ### Scholion
 
@@ -129,13 +131,15 @@ And the reason for this is that in his cognition there is no *reception*, no *su
 
 *To 1.* And by this is plain the reply to what was first objected, concerning the fact that he knows it to have been and to be. For it must be said that this expresses change on the side of the *knowable*, not of the *knowledge*.
 
-*To 2.* To that which is objected concerning proportion, it must be said that in special conditions it is not necessary that the caused knowledge also be proportioned, since of a corporeal thing there is spiritual knowledge; but it suffices that there be proportion in truth.
+*To 2.*
+
+<!-- page 695 -->
+
+To that which is objected concerning proportion, it must be said that in special conditions it is not necessary that the caused knowledge also be proportioned, since of a corporeal thing there is spiritual knowledge; but it suffices that there be proportion in truth.
 
 *To 3.* To that which is objected, that whatever is known is true; therefore what is known unchangeably is unchangeably true; it must be said that this is *accidental*. For although knowledge has respect to the truth in the known by reason of its general intention, especially knowledge concerning the enunciable; yet knowledge does not always express conformity in unchangeability — most especially divine knowledge, which does not depend on the knowable.
 
 *To 4.* To that which is objected, that God does not foreknow the contingent future of necessity; it must be said that the case is not similar, both on the side of the *act of foreknowing* and on the side of the *disposition*. On the side of the *act* it is not similar, because *to foreknow* always notes the event of the thing; but *to know* does not always connote the existence of the thing; for God knows the things which he can do and which he will never do. *Moreover*, it is not similar concerning the *disposition*, because the *mode* of unchangeability respects the *act*, but the *contingent* respects not only the *act* but also the *ordering* toward the future; and the *act* indeed of divine cognition is unchangeable and necessary, but [its] comparison to a contingent future is contingent.
-
-<!-- page 695 -->
 
 ### Scholion
 

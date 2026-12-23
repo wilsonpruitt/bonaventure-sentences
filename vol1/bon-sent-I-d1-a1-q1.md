@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum uti sit actus voluntatis, an rationis, vel omnis potentiae"
 title_en: "Whether use is an act of the will, of reason, or of every faculty"
-printed_pages: [30, 31, 32]
-pdf_pages: [132, 133, 134]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 30–32"
+printed_pages: [30, 31]
+pdf_pages: [132, 133]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 30–31"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 13383-13668), fresh literal English translation, full apparatus from raw OCR (22 entries from p.30-32 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); d.1-d.10 polish-blocker scholion pass — resolved 4 [?] flags via 600dpi PDF eyes-on read of p.32 (2026-05-12)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 30 -->
 
 ### Articulus I. *Quid sit uti et de utibili.*
@@ -80,8 +81,6 @@ Si ergo quaeratur, cuius potentiae est[^17] actus: dicendum, quod, communissime 
 
 4. Ad illud quod obiicitur de arte, dicendum, quod ars dicit quod est operationis, et quod est speculationis. Secundum quod dicit[^22] quod est speculationis, non habet uti, et sic est rationis; secundum vero quod dicit quod est operationis, sic extenditur ad voluntatem et eam regulat in utendo.
 
-<!-- page 32 -->
-
 ### Scholion
 
 Plurimi scholastici satis consentiunt. Scot., I. *Sent.* d. 1. q. 2. et 5. in fine. — S. Thom., hic q. 1; S. *Theol.* 1. 2. q. 16. a. 1. — B. Albert. M., hic a. 13. 16. et 17. — Petr. a Tar., hic q. 1. a. 1. qui doctrinam S. Bonavent. breviter repetit. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., hic a. 1. principalis q. 3. — Henr. Gand., S. a. 6. q. 1. — Durand., hic q. 3. — Dionys. Carth., hic q. 1. — Brul., hic q. 1.
@@ -89,6 +88,7 @@ Plurimi scholastici satis consentiunt. Scot., I. *Sent.* d. 1. q. 2. et 5. in fi
 ---
 
 ## English
+
 <!-- page 30 -->
 
 ### Article I. *What use is, and concerning the useful.*
@@ -143,8 +143,6 @@ If, then, it be asked of which faculty it is[^17] the act: it must be said that,
 3. To what is objected, that to refer belongs to reason: it must be said that to refer is twofold, namely by collation and by inference, as premises are referred to a conclusion; and this belongs to reason, and this is not to use. And there is to refer by[^20] inclination and ordering to another; and this belongs properly to the will, because it can take up something either by resting in it or by directing it toward another; and this is to refer[^21] by which use is defined, and so on.
 
 4. To what is objected concerning art, it must be said that art expresses both what belongs to operation and what belongs to speculation. According to what it says[^22] belongs to speculation, it has no use, and so it belongs to reason; but according to what it says belongs to operation, it extends to the will and regulates it in using.
-
-<!-- page 32 -->
 
 ### Scholion
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 777 -->
 
 ### Quaestio III. *Utrum donum intellectus simul consistat in contemplatione Creatoris et creaturae.*
@@ -44,13 +45,15 @@ Tertio quaeritur de actu et obiecto ipsius doni intellectus, et est quaestio, ut
 
 3. Item, aut donum intellectus consistit in *cognoscendo tantum,* aut in *cognoscendo et afficiendo.* Si consistit in *cognoscendo tantum:* ergo non videtur, quod sit donum gratuitum, cum actus pure cognitivus non sit meritorius. Si in *cognoscendo et afficiendo:* ergo doni *intellectus* est aeterna cognoscere et circa illa affici; sed iste est actus doni *sapientiae:* ergo aut donum *intellectus* non est circa aeterna, aut si est, non differt ab ipsa *sapientia.*
 
-4. Item, sicut contingit Deum cognoscere et contemplari in imagine, ita contingit Deum cognoscere et contemplari in eius vestigio: ergo sicut donum intellectus est ordinatum ad cognitionem ipsius creaturae spiritualis[^6], ita ad cognitionem creaturae corporalis; sed non dirigit ad cognitionem corporalis creaturae: ergo pari ratione non videtur, donum intellectus ordinari ad cognitionem alicuius creaturae.
+4. Item, sicut contingit Deum cognoscere et contemplari in imagine, ita contingit Deum cognoscere et contemplari in eius vestigio: ergo sicut donum intellectus est ordinatum ad cognitionem
+
+<!-- page 778 -->
+
+ipsius creaturae spiritualis[^6], ita ad cognitionem creaturae corporalis; sed non dirigit ad cognitionem corporalis creaturae: ergo pari ratione non videtur, donum intellectus ordinari ad cognitionem alicuius creaturae.
 
 5. Item, dona, quae sibi invicem correspondent et ad se combinantur, ad idem et circa idem versantur; sed donum *intellectus* et *sapientiae* combinantur ad invicem[^7]: ergo cum donum sapientiae sit circa aeterna, et non circa creata; videtur, quod et donum intellectus.
 
 6. Item, si simul est circa Creatorem et creaturam: ergo videtur, quod donum intellectus intelligat et cognoscat Deum per speculum[^8]: ergo non videtur differre a cognitione fidei.
-
-<!-- page 778 -->
 
 ### Conclusio.
 
@@ -83,6 +86,7 @@ Et ex hoc patet, quis sit actus et obiectum proprium ipsius doni intellectus: qu
 ---
 
 ## English
+
 <!-- page 777 -->
 
 ### Question III. *Whether the gift of understanding consists at once in the contemplation of the Creator and of the creature.*
@@ -103,13 +107,15 @@ Thirdly there is inquiry concerning the act and object of the gift of understand
 
 3. Likewise, either the gift of understanding consists *in knowing only,* or *in knowing and affecting.* If it consists *in knowing only:* then it does not seem to be a gratuitous gift, since a purely cognitive act is not meritorious. If *in knowing and affecting:* then it belongs to the gift of *understanding* to know eternal things and to be affected concerning them; but this is the act of the gift of *wisdom:* therefore either the gift of *understanding* is not concerned with eternal things, or, if it is, it does not differ from *wisdom* itself.
 
-4. Likewise, just as it happens that God is known and contemplated in the image, so it happens that God is known and contemplated in his vestige: therefore just as the gift of understanding is ordered to the cognition of the spiritual creature itself[^6], so [it would be ordered] to the cognition of the corporeal creature; but it does not direct toward the cognition of the corporeal creature: therefore by parity of reasoning it does not seem that the gift of understanding is ordered to the cognition of any creature.
+4. Likewise, just as it happens that God is known and contemplated in the image, so it happens that God is known and contemplated in his vestige: therefore just as the gift of understanding is ordered to the cognition of the spiritual creature itself[^6],
+
+<!-- page 778 -->
+
+so [it would be ordered] to the cognition of the corporeal creature; but it does not direct toward the cognition of the corporeal creature: therefore by parity of reasoning it does not seem that the gift of understanding is ordered to the cognition of any creature.
 
 5. Likewise, gifts which correspond to one another and are combined together are occupied with the same thing and concerning the same thing; but the gift of *understanding* and [the gift] of *wisdom* are combined with one another[^7]: therefore since the gift of wisdom is concerned with eternal things, and not with created things, it seems that the gift of understanding is too.
 
 6. Likewise, if it is at once concerned with the Creator and the creature: then it seems that the gift of understanding understands and knows God through a mirror[^8]: therefore it does not seem to differ from the cognition of faith.
-
-<!-- page 778 -->
 
 ### Conclusion.
 

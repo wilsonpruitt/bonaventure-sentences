@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 245 -->
 
 ### Quaestio II. *Utrum praedestinatio Christi respectu nostrae praedestinationis sit forma exemplaris.*
@@ -52,11 +53,9 @@ Secundo quaeritur, utrum praedestinatio Christi respectu nostrae praedestination
 
 > Praedestinatio Christi quoad connotatum et exemplar exterius potest dici exemplar nostrae praedestinationis, non respectu summi artificis, sed respectu nostri.
 
-**Respondeo:** Dicendum, quod est loqui de praedestinatione Christi et nostra[^9] dupliciter: aut quantum ad *principale significatum*, aut quantum ad
-
 <!-- page 246 -->
 
-*connotatum*. Si loquamur quantum ad *principale significatum*, quod quidem est divina essentia; sic nulla praedestinatio exemplar habet ab alia, cum omnes unum sint, scilicet divina essentia. — Si autem loquamur quantum ad *connotatum*, quod quidem est gratia et gloria; tunc distinguendum est, quod duplex est exemplar: quoddam *interius* in mente artificis, sicut ratio, secundum quam artifex producit sua opera; quoddam *exterius*, ad quod aspiciens ille qui ignorat artem, aliquo modo regulatur; sicut isti artifices mechanici aliquas formas exterius habent, secundum quas dirigunt opera sua, sicut patet in his qui faciunt calceamenta.
+**Respondeo:** Dicendum, quod est loqui de praedestinatione Christi et nostra[^9] dupliciter: aut quantum ad *principale significatum*, aut quantum ad *connotatum*. Si loquamur quantum ad *principale significatum*, quod quidem est divina essentia; sic nulla praedestinatio exemplar habet ab alia, cum omnes unum sint, scilicet divina essentia. — Si autem loquamur quantum ad *connotatum*, quod quidem est gratia et gloria; tunc distinguendum est, quod duplex est exemplar: quoddam *interius* in mente artificis, sicut ratio, secundum quam artifex producit sua opera; quoddam *exterius*, ad quod aspiciens ille qui ignorat artem, aliquo modo regulatur; sicut isti artifices mechanici aliquas formas exterius habent, secundum quas dirigunt opera sua, sicut patet in his qui faciunt calceamenta.
 
 Si ergo *primo* modo loquamur de praedestinatione Christi ratione *connotati*, adhuc praedestinatio Christi non est nostrae praedestinationis exemplar. Deus enim non praedestinavit nos, aspiciens ad aliquod *aliud a se*, sed unumquodque praevidit *in se* et *disposuit* secundum *rationem propriam*. — Si vero loquamur de exemplari *secundo* modo, sic praedestinatio Christi est exemplar nostrae praedestinationis, exemplar, inquam, directivum non respectu summi artificis, sed respectu nostri, tam in credendis quam in exspectandis quam etiam in operandis. Tunc enim est in nobis recte *gratia* Dei, quando Christo efficimur conformes; et talia etiam per gratiam futura sunt *corpora* nostra, quale Christus sua resurrectione monstravit, secundum quod Sancti dicunt[^10]; et nos ipsi, si volumus ad ultimum praedestinationis terminum pervenire, necesse habemus *in auctorem fidei et consummatorem* aspicere[^11], qui *exemplum dedit, ut quemadmodum ipse fecit, et nos faciamus*. Quemadmodum enim Petrus dicit primae secundo, *Christus passus est pro nobis, vobis relinquens exemplum*. Et pro tanto dicit Augustinus, quod ipse est « praeclarissimum lumen nostrae praedestinationis », quasi Deus ad unumquemque nostrum dicat: *Aspice et fac secundum exemplar, quod tibi in monte monstratum est*[^12], hoc est in Christo, cuius omnia illa veteris Testamenti apparamenta fuerunt signa. — Et in hoc sensu concedi potest, quod praedestinatio Christi exemplaris forma sit nostrae praedestinationis.
 

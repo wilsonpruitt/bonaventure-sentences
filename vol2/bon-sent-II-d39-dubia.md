@@ -57,11 +57,17 @@ Ad illud quod obiicitur, quod naturale non assuescit in contrarium; dicendum, qu
 
 ## English
 
+<!-- page 915 -->
+
 ### Doubts concerning the text of the Master.
 
 ### Doubt I.
 
-In this section there are questions concerning the text, and first it is asked about what he says, that *to will evil is evil, but to understand evil is not evil.* It is asked whence this is so. And it seems that it is the same in the act of understanding and in the act of willing. For the act receives its denomination from its object[^1]: therefore just as to will evil is evil, so also is to understand it. — Likewise, to understand denotes a motion from things to the soul, and to will denotes a motion from the soul to things[^2]: therefore it seems that the act of understanding depends more upon the thing understood than the act of willing upon the thing willed: therefore if malice is from the thing willed and understood, the act of understanding ought rather to be depraved than the act of willing.
+In this section there are questions concerning the text, and first it is asked about what he says, that *to will evil is evil, but to understand evil is not evil.* It is asked whence this is so. And it seems that it is the same in the act of understanding and in the act of willing. For the act receives its denomination from its object[^1]: therefore just as to will evil is evil, so also is to understand it. — Likewise, to understand denotes a motion from things to the soul, and to will denotes a motion from the soul to things[^2]: therefore it seems that the act of understanding depends more upon the thing understood than the act of willing upon the thing willed:
+
+<!-- page 916 -->
+
+therefore if malice is from the thing willed and understood, the act of understanding ought rather to be depraved than the act of willing.
 
 **I respond:** It must be said that by a malice existing in the object the act of willing is more depraved than the act of understanding. — And the reason for this is taken in two ways: *First reason.* both on the part of the power[^3], because so great is the force of love that it transforms the lover into the beloved; whence he who loves justice becomes just, and he who loves iniquity becomes iniquitous; and on this account it is said of the wicked, that *they became abominable, like the things which they loved*[^4]. It is not so with the act of understanding; for although it conforms in some manner, yet it does not transform. And this comes about on account of the greater force of union, which consists in love itself; for as Dionysius says[^5]: « We call love a unitive force »; on this account it is said in First Corinthians, chapter six: *He who cleaves to God becomes one spirit.* — *Second reason.* The other reason is on the part of the object. For the good, insofar as it is good, is the object of the affection, not of the intellect. But the object of the intelligence and the memory is the true under the aspect of the true, or the good under the aspect of the true; and hence it is that the intellect, when it understands the false, is false; yet not, when it understands the good, is it good[^6]. But the affection is not said to be false because it wills the false, although it is said to be evil because it wills evil, or good when it wills the good; for a power takes its denomination from its proper object.
 

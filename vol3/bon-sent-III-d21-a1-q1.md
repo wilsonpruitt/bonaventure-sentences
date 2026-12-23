@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 436 -->
 
 ### Articulus I. *De separatione, facta in morte, per comparationem ad unionis vinculum.*
@@ -60,9 +61,11 @@ Circa primum sic proceditur et quaeritur, utrum in morte anima separata fuerit a
 
 *Ad 2.* Ad illud quod obiicitur de idiomatum communicatione, dicendum, quod unio facit, idiomata communicari non *partibus* rei unibilis, sed magis ipsi *rei naturae,* quae nominat totam naturam, ut in supposito; unde idiomata Filii Dei non communicantur ipsi *animae,* sed communicantur ipsi *homini;* et quoniam anima unitur ipsi Verbo ut *pars* humanae naturae, ideo non oportet ipsi idiomata communicari[^p437-12].
 
+*Ad 3.* Ad illud quod obiicitur, quod illa dividuntur in morte, quae coniuncta sunt in nativitate; dicendum, quod est coniunctio *naturalis,* et est coniunctio *supernaturalis.*
+
 <!-- page 438 -->
 
-*Ad 3.* Ad illud quod obiicitur, quod illa dividuntur in morte, quae coniuncta sunt in nativitate; dicendum, quod est coniunctio *naturalis,* et est coniunctio *supernaturalis.* Quando ergo dicitur, quod illa in morte dividuntur, quae in nativitate coniuncta sunt, hoc intelligitur de unione *naturali.* Unio autem Divinitatis ad animam non erat *naturalis,* sed *supernaturalis;* et ideo de ista unione verbum illud non habet intelligi.
+Quando ergo dicitur, quod illa in morte dividuntur, quae in nativitate coniuncta sunt, hoc intelligitur de unione *naturali.* Unio autem Divinitatis ad animam non erat *naturalis,* sed *supernaturalis;* et ideo de ista unione verbum illud non habet intelligi.
 
 *Ad 4.* Ad illud quod obiicitur, quod remota est delectatio in morte ab anima; dicendum, quod sicut *lux* potest dupliciter offuscari: vel *in se,* vel *in sua irradiatione;* sic et *delectatio* potest dupliciter removeri ab anima rationali: aut quia ipsa desinit in se delectari, aut quia desinit redundare in partem inferiorem. Cum ergo dicitur, quod delectatio Deitatis remota fuit in morte ab anima Christi, hoc non intelligitur ea ratione, quod mens eius desineret frui Divinitate, sed quod dispensative subtracta fuit redundantia in partem sensibilem et exposita fuit passioni acerbissimae. Propter quod clamat in passione: *Deus meus, Deus meus! ut quid dereliquisti me*[^p438-1]? quod non intelligitur, quia dereliquerit solvendo vinculum unionis, sed exponendo ad supplicium passionis.
 

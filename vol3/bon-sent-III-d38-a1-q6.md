@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
-
 <!-- page 852 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
 
 ### Quaestio VI. *De gradibus specierum mendacii.*
 
@@ -121,9 +121,11 @@ It is also asked whether he does better who lies, in order to draw another from 
 
 5. To that which is objected further, that a *jocose* lie is lighter than an *officious* one; it must be said that it is false, because in neither of those lies does someone intend to *deceive* another; he intends nevertheless *to say what is false* in the one, in order to delight, in the other, in order to benefit[^13]. But the intention is less disordered when it intends to *benefit* than when it intends to *be delighted*. When therefore he says that a jocose lie is not made in earnest; it must be said that it is false, because someone lies in earnest by that lie, not however for the purpose of seducing, but for the purpose of delighting.
 
-6. To that which is objected, that it is more pious to lie for the preservation of life than for the preservation of continence; it must be said that it is false. For although one cannot take from someone unwilling the virtue of continence, as regards that which is of the *mind*; yet because one can take away that which is *annexed to it*, namely the continence of the *flesh*, in the taking-away of which there is the greatest danger on account of the slipperiness of the flesh: from this it is that it draws nearer to piety to lie for the preservation of that continence than for life, according as the spiritual life is preferred to the carnal life. Whence although *natural* piety in some way moves more to the preservation of the life of nature, yet *gratuitous* piety, which is moved according to the rule of faith, moves more to the conservation of the life of grace and of virtue.
+6. To that which is objected, that it is more pious to lie for the preservation of life than for the preservation of continence; it must be said that it is false. For although one cannot take from someone unwilling the virtue of continence, as regards that which is of the *mind*; yet because one can take away that which is *annexed to it*, namely the continence of the *flesh*, in the taking-away of which there is the greatest danger on account of the slipperiness of the flesh: from this it is that it draws nearer to piety to lie for the preservation of that continence than for life, according as the spiritual life is preferred to the carnal life.
 
 <!-- page 854 -->
+
+Whence although *natural* piety in some way moves more to the preservation of the life of nature, yet *gratuitous* piety, which is moved according to the rule of faith, moves more to the conservation of the life of grace and of virtue.
 
 7. To that indeed which it objects, that he who takes away life takes away the space of repenting and of meriting; it must be said that together with this he also takes away the space of sinning, and it is not known whether a man delivered from death would spend his future life in good things, or in evil things; therefore it is not similar on the one side and on the other.
 

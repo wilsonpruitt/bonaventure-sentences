@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Quid sit missio visibilis"
 title_en: "What the visible mission is"
-printed_pages: [279, 280]
-pdf_pages: [381, 382]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 279–280"
+printed_pages: [278, 279, 280]
+pdf_pages: [380, 381, 382]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 278–280"
 has_scholion: true
 has_apparatus: true
 line_start: 50751
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 279 -->
+<!-- page 278 -->
 
 ### Articulus Unicus. *De missione visibili Spiritus sancti.*
 
@@ -47,7 +47,7 @@ Ostenditur primo, quod visibilis missio non est aliud quam apparitio exterior.
 
 1. Quod missionis visibilis non sit tota ratio ipsa apparitio visibilis, videtur, quia[^3] Pater in subiecta creatura apparuit, et tamen non di-
 
-<!-- page 280 -->
+<!-- page 279 -->
 
 citur visibiliter missus: ergo plus est missio quam apparitio. *Maior* patet, quia Augustinus dicit secundo de Trinitate[^4]: « Temerarium est dicere, Deum Patrem Prophetis et Patribus per aliquas visibiles formas nunquam apparuisse ».
 
@@ -73,7 +73,11 @@ Unde concedo, quod visibilis missio est apparitio; sed haec non est tota ratio, 
 
 *Ad 3.* Ad illud quod obiicitur tertio, quod non sit apparitio, quia Deus est invisibilis; dicendum, quod *apparere* est dupliciter: vel in se, et sic convenit corporali; vel in alio, et hoc dupliciter: vel sicut causa in effectu, vel sicut signatum in signo; et hoc tertio modo missio est apparitio: et secundum hunc modum non convenit omni creaturae.
 
-*Ad 4.* Ad illud quod ultimo obiicitur, quod apparitio non est manifestatio; dicendum, quod cum dicitur: *missio[^15] est manifestatio*, non intelligitur actu, sed habitu, quia aliquid fit vel ostenditur, in quo potest personae emanatio manifestari, et hoc quidem de se importat apparitio.
+*Ad 4.* Ad illud quod ultimo obiicitur, quod apparitio non est manifestatio; dicendum, quod cum dicitur: *missio[^15] est manifestatio*, non intelligitur actu, sed habitu, quia aliquid fit
+
+<!-- page 280 -->
+
+vel ostenditur, in quo potest personae emanatio manifestari, et hoc quidem de se importat apparitio.
 
 **Ad rationes pro parte affirmativa:**
 

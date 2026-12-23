@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Per qualia opera debeat fieri satisfactio"
 title_en: "By what kind of works satisfaction ought to be made"
-printed_pages: [364, 365, 366]
-pdf_pages: [384, 385, 386]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 364–366"
+printed_pages: [364, 365, 366, 367]
+pdf_pages: [384, 385, 386, 387]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 364–367"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (raw lines 41657–42013), fresh literal English translation, full apparatus from PDF/raw OCR (14 entries: q3 owns notes 6–11 on p.364 and notes 1–7 on p.365; p.366 carries no footers), Art. I scholion rendered with Quaestio I (cross-ref note here) (2026-06-22)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 364 -->
 
 ### Quaestio III. *Per qualia opera debeat fieri satisfactio.*
@@ -41,6 +42,8 @@ Tertio quaeritur, per qualia opera debeat fieri satisfactio. Et videtur, quod ta
 5. Item, in poenitentia et eius partibus sumit peccator de se iustitiam et vindictam, sicut supra[^10] patuit; sed vindicta non nisi per poenam sumitur de peccato: ergo etc.
 
 **Contra:** 1. Anselmus in libro *Cur Deus homo*[^11]: «Non sufficit solum reddere quod sublatum est, sed etiam pro contumelia illata plus oportet impendere»; et de hoc sunt plura exempla manifesta in Lege. *Proprie* ergo non fit satisfactio ex operibus bonis, secundum quod bona sunt, praecise loquendo, sed ulterius oportet in his aliquid intelligere, per quae [quod] fiant satisfactoria pro offensa; sed aliud quam poena non videtur, quod hoc posset intelligi in eis. Et hoc etiam maxime congruere videtur, quia, cum ad culpam essentialiter consequatur poena, manifestum est, quod peccator ex ratione culpae factus est debitor poenae. Ad hoc ergo, ut satisfaciat, exiguntur non solum bona opera, sed etiam poenalia bona, quia aliter non essent meritoria poenalia, quia aliter per haec non fieret satisfactio.
+
+<!-- page 365 -->
 
 2. Item, non delectatur Deus in poenis nostris[^1d], ergo non magis placent opera poenalia Deo quam alia; sed per id quod magis placet, ei cui debetur satisfactio, melius satisfit: ergo etc.
 
@@ -64,7 +67,7 @@ Tertio quaeritur, per qualia opera debeat fieri satisfactio. Et videtur, quod ta
 
 Scholion in articulum primum (q. 1–3) cum Quaestione I huius articuli editur. — *The scholion on this article (covering questions 1–3) is rendered with Question I of this article.*
 
-<!-- page 365 -->
+<!-- page 366 -->
 
 II. Item videtur, quod per quaecumque bona opera indifferenter contingit satisfacere, sicut patet in parabola vulnerati[^1f] [Luc. 10, 30.]: peccator non solum est spoliatus gratuitis, sed etiam vulneratus in naturalibus. Ex huiusmodi autem vulneratione redditur inhabilis ad bonum et pronus ad malum; sed licet per contritionem reddantur ei gratuita, nihilominus tamen oportet actu cooperari ad sanationem vulnerationis praedictae; hoc autem fit in satisfactione, quia per opera satisfactoria magis ac magis redditur homo habilis ad bonum et minus ac minus pronus ad malum. Cum ergo per quaecumque bona opera posset fieri huiusmodi sanatio, videtur, quod per quaecumque bona opera contingat satisfacere.
 
@@ -77,8 +80,6 @@ Ad illud quod obiicitur in contrarium, dicendum, quod licet per quaecumque bona 
 III. Si quaeritur: cum poena sit malum, et Deus non delectetur in hoc, sed solum in bono, cuius est in ipso exemplar; unde est hoc, quod ab hominibus exigit bonum opus poenale ex parte qua poenale? est dicendum, quod in illis, prout sunt poenalia *simpliciter* et *absolute*, non delectatur, sed quod hoc scilicet, secundum quod dicit Augustinus in libro *de Libero Arbitrio*, quod ordinatum est in poena quod inordinatum erat in culpa. Quia ergo huiusmodi ordinatio a sapientia Dei procedit, ideo, prout poena voluntarie *suscepta* sic poenitentem ordinat, dicitur Deo delectabile. Et dico *voluntarie suscepta*, quia per involuntarie susceptam non contingit satisfacere (sic enim contingeret poenam gehennae posse esse satisfactoriam); sed oportet, quod sit voluntaria *rationi*, etsi sit involuntaria *carni* et sensualitati. Et sic patet, quod non per quodcumque bonum opus contingit satisfacere, sed solum per poenale voluntarie secundum rationem susceptum, quod, quia poenitentem sic ordinat, est Deo delectabile.
 
 Quod autem poena ordinet, patet etiam in poena gehennae. Secundum enim quod determinat alibi, [infra d. 45. a. 1. q. 1.] peccatori ratione peccati mortalis debetur locus infimus, et qui sit infra omnem creaturam; sed per poenam gehennae ordinatur in tali loco decedens in mortali. Similiter patet hoc in poena, qua affliguntur ipsi poenitentes.
-
-<!-- page 366 -->
 
 Quia enim peccator se deordinavit in peccando, non subiiciendo voluntatem suam voluntati divinae nec eam sequendo, sed propriam; ideo ordinatur in poena quod prius inordinatum erat in culpa, quando in sustinendo voluntarie poenam ordinat se infra statum, quem habuit ad nunc. Et ex hoc patet quaestio: in hoc honoratur Deus, quia in hoc, quod isto in Deum deliquit, sic infra statum suum se humiliat.
 
@@ -96,7 +97,11 @@ Si dicas, quod ibi fuit voluntas *rationis*, ut tactum est, et voluntas *sensual
 
 IV. Item videtur, quod omnis satisfactio debet fieri per contrarium, ut si quis peccavit peccato avaritiae, debet satisfacere per effusionem pecuniae; quia constat, quod medicina debet fieri per contrarium morbo, quia habet iuvari per huiusmodi respondens; videtur, quod satisfactio debet fieri per contrarium. Sed tunc quaeritur, qualiter ieiunium, eleemosyna et oratio frequenter imponantur pro quolibet peccato, cum non habeant contrarietatem ad quodlibet peccatum.
 
-Dicendum, quod sicut medicina corporalis non solum respicit morbum, sed etiam causam morbi et accidens eiusdem, quod a medicis dicitur *symtoma*; similiter medicina spiritualis non solum debet respicere morbum, scilicet ipsum peccatum, sed etiam occasiones eius et accidentia. Et sicut in medicina corporali quantum ad sanationem ipsius morbi debet dari medicina per contrarium, non tamen tantum quantum ad causam vel accidens morbi, sicut in medicina praeservativa, sed oportet, quod componantur ad invicem calida et frigida secundum debitam mensuram, ne omnino fiant intemperantia; similiter per congruentiam [?] satisfactio, et si debet fieri per contrarium peccato, nihilominus tamen occasiones eius oportet rescindere per alia, quae magis sunt ei contraria quam ipsi peccato. Unde Glossa: *in quo peccavit peccato luxuriae, debet iniungi quoad satisfactionem huius peccati maceratio carnis*. Et tamen divitiae dederunt ei occasionem peccandi vel luxuriandi, sicut patet de filio prodigo [Luc. 15, 12. 13.], tunc quoad hoc debet ei iniungi satisfactio contraria huic actioni; et similiter intelligendum est in aliis.
+Dicendum, quod sicut medicina corporalis non solum respicit morbum, sed etiam causam morbi et accidens eiusdem, quod a medicis dicitur *symtoma*; similiter medicina spiritualis non solum debet respicere morbum, scilicet ipsum peccatum, sed etiam occasiones eius et accidentia. Et sicut in medicina corporali quantum ad sanationem ipsius morbi debet dari medicina per contrarium, non tamen tantum quantum ad causam vel accidens morbi, sicut in medicina praeservativa, sed oportet, quod componantur ad invicem calida et frigida secundum debitam mensuram, ne omnino fiant intemperantia; similiter per congruentiam [?] satisfactio, et si debet fieri per contrarium peccato, nihilominus tamen occasiones eius oportet rescindere per alia, quae magis sunt ei contraria quam ipsi peccato. Unde Glossa: *in quo peccavit peccato luxuriae, debet iniungi quoad satisfactionem huius peccati maceratio carnis*. Et tamen divitiae dederunt ei occasionem peccandi vel luxuriandi, sicut patet de
+
+<!-- page 367 -->
+
+filio prodigo [Luc. 15, 12. 13.], tunc quoad hoc debet ei iniungi satisfactio contraria huic actioni; et similiter intelligendum est in aliis.
 
 V. Item quaeritur, si uno et eodem opere contingat satisfacere et mereri. Videtur, quod non; quia qui debitum suo creditori cedit ex hoc non obligat eum sibi, sed solum se deobligat. Ex quo videtur, quod uno et eodem opere non potest aliquis se deobligare, et alterum sibi obligare; sed qui satisfacit se deobligat, qui meretur quasi Deum sibi obligat: ergo eodem opere non contingit satisfacere et mereri; et ita verum, quod [cod. cc] idem opus non potest esse satisfactorium et meritorium; quod suppositum est supra.
 
@@ -128,6 +133,8 @@ Thirdly it is asked by what kind of works satisfaction ought to be made. And it 
 
 **On the contrary:** 1. Anselm, in the book *Cur Deus homo*[^11]: "It does not suffice only to render what was taken away, but for the affront inflicted one must expend more besides"; and of this there are many manifest examples in the Law. *Properly*, therefore, satisfaction is not made from good works according as they are good, speaking precisely, but one must further understand something in them by which [they] become satisfactory for the offense; but nothing other than punishment seems [to be that] which could be understood in them. And this also seems most fitting, because, since punishment essentially follows upon fault, it is manifest that the sinner, by reason of his fault, has been made a debtor of punishment. To this end, therefore, that he may satisfy, there are required not only good works, but also penal good [works], because otherwise penal [works] would not be meritorious, because otherwise satisfaction would not be made through these.
 
+<!-- page 365 -->
+
 2. Likewise, God does not take delight in our punishments[^1d], therefore penal works please God no more than others; but by that which pleases more, He to whom satisfaction is owed is better satisfied: therefore etc.
 
 3. Likewise, certain sins are perpetrated with sadness; but satisfaction ought to be by the contrary: therefore satisfaction for these sins ought to be made without punishment, as, for instance, are envy and sloth.
@@ -150,7 +157,7 @@ Thirdly it is asked by what kind of works satisfaction ought to be made. And it 
 
 The scholion on this article (covering questions 1–3) is rendered with Question I of this article. — *Scholion in articulum primum (q. 1–3) cum Quaestione I huius articuli editur.*
 
-<!-- page 365 -->
+<!-- page 366 -->
 
 II. Likewise it seems that by any good works indifferently it is possible to satisfy, as appears in the parable of the wounded man[^1f] [Luke 10, 30]: the sinner is not only despoiled of the gratuitous [gifts], but also wounded in the natural [endowments]. By such a wounding, however, he is rendered unfit for good and prone to evil; but although through contrition the gratuitous [gifts] are restored to him, nevertheless it is still necessary actually to cooperate toward the healing of the aforesaid wounding; but this is done in satisfaction, because through satisfactory works a man is rendered more and more fit for good and less and less prone to evil. Since, therefore, by any good works such a healing could be effected, it seems that by any good works it is possible to satisfy.
 
@@ -163,8 +170,6 @@ To the objection [made] to the contrary, it must be said that, although through 
 III. If it is asked: since punishment is an evil, and God does not take delight in this, but only in good, of which there is the exemplar in Him; whence is it that He exacts from men a penal good work as to the respect in which it is penal? it must be said that in them, insofar as they are penal *simply* and *absolutely*, He does not take delight, but that [He takes delight] in this, namely, according as Augustine says in the book *On Free Choice*, that what was disordered in fault is ordered in punishment. Since, therefore, such an ordering proceeds from the wisdom of God, therefore, insofar as punishment *voluntarily assumed* thus orders the penitent, it is called delightful to God. And I say *voluntarily assumed*, because by [punishment] involuntarily assumed it is not possible to satisfy (for thus it would happen that the punishment of hell could be satisfactory); but it must be that it be voluntary to *reason*, even though it be involuntary to *flesh* and sensuality. And thus it is plain that it is not by any good work whatever that one satisfies, but only by a penal [work] voluntarily assumed according to reason, which, because it thus orders the penitent, is delightful to God.
 
 That punishment orders, however, is plain also in the punishment of hell. For according to what he determines elsewhere, [below, d. 45, a. 1, q. 1] to a sinner, by reason of mortal sin, the lowest place is owed, and one that is below every creature; but through the punishment of hell one departing in mortal [sin] is ordered in such a place. Likewise this is plain in the punishment by which the penitents themselves are afflicted.
-
-<!-- page 366 -->
 
 For since the sinner disordered himself in sinning, by not subjecting his will to the divine will nor following it, but his own; therefore there is ordered in punishment what was previously disordered in fault, when, in voluntarily enduring punishment, he orders himself below the state which he had hitherto. And from this the question is made clear: in this God is honored, because in this — that he so transgressed against God — he humbles himself below his own state.
 
@@ -182,7 +187,11 @@ If you say that there was there a will of *reason*, as was touched on, and a wil
 
 IV. Likewise it seems that all satisfaction ought to be made by the contrary, as, if someone has sinned by the sin of avarice, he ought to satisfy by the pouring out of money; because it is evident that medicine ought to be made by the contrary to the disease, because [the disease] is to be helped by such a corresponding [remedy]; it seems that satisfaction ought to be made by the contrary. But then it is asked how fasting, almsgiving, and prayer are frequently imposed for every sin, since they do not have contrariety to every sin.
 
-It must be said that, just as bodily medicine regards not only the disease, but also the cause of the disease and its accident, which by physicians is called a *symptom*; so likewise spiritual medicine ought to regard not only the disease, namely sin itself, but also its occasions and accidents. And just as in bodily medicine, as to the healing of the disease itself, medicine ought to be given by the contrary, yet not so much as to the cause or accident of the disease, as in preventive medicine, but it must be that hot and cold things be composed with one another according to due measure, lest they become altogether intemperate; so likewise by congruence [?] satisfaction, even if it ought to be made by the contrary to the sin, nevertheless its occasions must be cut off by other [means], which are more contrary to it than to the sin itself. Whence the Gloss: *in whatever [sin] one has sinned by the sin of luxury, there ought to be enjoined, as to the satisfaction of this sin, a maceration of the flesh*. And yet riches gave him the occasion of sinning or of being lustful, as is plain in the case of the prodigal son [Luke 15, 12. 13], then as to this there ought to be enjoined for him a satisfaction contrary to this action; and likewise it is to be understood in other [cases].
+It must be said that, just as bodily medicine regards not only the disease, but also the cause of the disease and its accident, which by physicians is called a *symptom*; so likewise spiritual medicine ought to regard not only the disease, namely sin itself, but also its occasions and accidents. And just as in bodily medicine, as to the healing of the disease itself, medicine ought to be given by the contrary, yet not so much as to the cause or accident of the disease, as in preventive medicine, but it must be that hot and cold things be composed with one another according to due measure, lest they become altogether intemperate; so likewise by congruence [?] satisfaction, even if it ought to be made by the contrary to the sin, nevertheless its occasions must be cut off by other [means], which are more contrary to it than to the sin itself. Whence the Gloss: *in whatever [sin] one has sinned by the sin of luxury, there ought to be enjoined, as to the satisfaction of this sin, a maceration of the flesh*. And yet riches gave him the occasion of sinning or of being lustful, as is plain in the case of the prodigal son [Luke 15,
+
+<!-- page 367 -->
+
+12. 13], then as to this there ought to be enjoined for him a satisfaction contrary to this action; and likewise it is to be understood in other [cases].
 
 V. Likewise it is asked whether by one and the same work it is possible to satisfy and to merit. It seems that [it is] not; because he who remits a debt to his creditor does not by this oblige him to himself, but only frees himself. From which it seems that by one and the same work someone cannot free himself and oblige another to himself; but he who satisfies frees himself, [whereas] he who merits, as it were, obliges God to himself: therefore by the same work it is not possible to satisfy and to merit; and so [it is] true that [cod. cc] the same work cannot be satisfactory and meritorious; which was supposed above.
 

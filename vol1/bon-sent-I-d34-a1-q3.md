@@ -8,9 +8,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum in divinis sit ponere appropriationem"
 title_en: "Whether appropriation is to be posited in the divine"
-printed_pages: [591, 592]
-pdf_pages: [181, 182]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 591–592"
+printed_pages: [592, 593]
+pdf_pages: [182, 183]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 592–593"
 has_scholion: true
 has_apparatus: true
 line_start: 17543
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 591 -->
+<!-- page 592 -->
 
 ### Quaestio III.
 #### *Utrum in divinis sit ponere appropriationem.*
@@ -60,7 +60,7 @@ Si autem loquamur quantum ad ordinem vel originem quem connotant, sic approprian
 
 2. *Ad illud quod quaeritur*, utrum appropriatio sit secundum rem vel secundum intellectum;
 
-<!-- page 592 -->
+<!-- page 593 -->
 
 dicendum, quod per hoc quod est *secundum* potest dici vis appropriativa sive principium approprians, vel potest hoc quod est *secundum* importare rationem appropriandi. Si primo modo, sic cum appropriare sit virtutis cognoscentis, sic appropriatio est secundum intellectum nostrum. Si autem secundum dicat rationem appropriandi, sic uno modo est secundum rem, scilicet quantum ad ordinem connotatum; alio modo secundum intellectum quantum ad significatum. Unde intellectus appropriat[^8] propter intellectum, sed non idem intellectus propter se, sed intellectus sanus et fidelis propter intellectum carnalem, non ut cum eo concordet, sed ut ei obviet. Et ideo cum intellectus carnalis credat parum de potentia in Patre, spiritualis appropriat ei potentiam. Nec tamen intellectus est falsus, quia non intelligit plus esse de potentia in Patre, sed non minus quam[^9] in Filio. Si autem potentiam appropriaret Filio, tunc intellectus carnalis plus crederet esse in Filio, et ideo falsus esset; et sic patet illud.
 
@@ -76,7 +76,7 @@ dicendum, quod per hoc quod est *secundum* potest dici vis appropriativa sive pr
 
 ## English
 
-<!-- page 591 -->
+<!-- page 592 -->
 
 ### Question III.
 #### *Whether appropriation is to be posited in the divine.*
@@ -107,7 +107,7 @@ But if we speak as to the order or origin which they connote, then they are appr
 
 2. *To that which is asked*, whether appropriation is according to the thing or according to the understanding;
 
-<!-- page 592 -->
+<!-- page 593 -->
 
 it must be said, that by this [word] which is *according to* there can be meant the appropriative power or the principle which appropriates, or this [word] which is *according to* can convey the ground of appropriating. If in the first way, then since to appropriate belongs to a knowing power, in this way appropriation is according to our understanding. But if *according to* states the ground of appropriating, then in one way it is according to the thing, namely as to the connoted order; in another way according to the understanding as to the signified. Whence the understanding appropriates[^8] on account of [the] understanding, but not the same understanding on account of itself, but the sound and faithful understanding on account of the carnal understanding, not that it may agree with it, but that it may go to meet it. And therefore since the carnal understanding believes [there to be] little of power in the Father, the spiritual [understanding] appropriates power to him. Nor however is the understanding false, because it does not understand more of power to be in the Father, but not less than[^9] in the Son. But if it appropriated power to the Son, then the carnal understanding would believe there to be more in the Son, and therefore would be false; and so this is clear.
 

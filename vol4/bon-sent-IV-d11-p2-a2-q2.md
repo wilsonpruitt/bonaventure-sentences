@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 263 -->
 
 ### Quaestio II. *Quale corpus Christus in Coena dederit discipulis.*
@@ -47,8 +48,6 @@ Secundo quaeritur de modo, quo Christus confecit quoad contentum interius; et qu
 
 2. Item, si dedit impassibile et immortale; cum haberet in se[^6] passibile et mortale: ergo aliter dedit in signo quam in se: ergo fuit ibi fictio.
 
-<!-- page 264 -->
-
 3. Item, si immortale — esto quod reservaretur, simul esset vivus et mortuus: ergo simul viveret et non viveret; et si hoc, duo contradictorie opposita essent simul vera de eodem; quod non potest credi nec intelligi[^7].
 
 4. Item, cum dicitur: *Hoc est corpus meum*, panis solum convertitur in corpus; sed anima est ibi solum per concomitantiam[^8]: ergo si in triduo fuisset confectum cum anima esset separata: ergo similiter, si esset reservatum: ergo passibile et mortale.
@@ -57,7 +56,11 @@ Secundo quaeritur de modo, quo Christus confecit quoad contentum interius; et qu
 
 **Respondeo:** Circa hoc duplex est opinio: una[^9] magistri Hugonis[^10] et suorum sequacium, quod Christus corpus suum immortale et impassibile dedit sub Sacramento. Et non est inconveniens, quod sit habens alterum et alterum modum essendi *habitu* et *actu*. *Habitu* quidem erat mortale, sed ex aliqua causa sumsit ad tempus immortalitatem; sicut subtilitatem in nativitate, agilitatem in mari, claritatem in monte[^11], sic immortalitatem sub Sacramento. Nec est ibi contradictio vera, quia corpus Christi ex hoc, quod in pluribus locis est, oppositas habet proprietates, sicut *portare* et *portari*, *quiescere* et *moveri*; sic *pati* et *non pati*. Quantum enim ad hoc accipit rationem *universalis*, licet vere sit *singulare*[^12]. Et secundum opinionem istorum, si reservatum fuisset, non esset mortuum in pyxide. — Sed quia haec opinio simul contradictoria ponit dici de eodem, secundum quod idem; et hoc non est necessarium ponere in hoc Sacramento: ideo minus est rationabilis.
 
-Propterea est alia opinio Magistri[^13] et Innocentii et sequacium, quod « dedit tale corpus discipulis, quale habuit ». Quamvis enim corpus Christi simul virtute Sacramenti sit in pluribus locis, easdem tamen habet absolutas proprietates, tanquam unum numero. Et propterea ad intelligentiam obiectorum in contrarium dicendum, quod duplex est proprietas, quae convenit corpori Christi: quaedam *absoluta*, quaedam *relata ad locum*[^14]. Proprietas absoluta, quae convenit corpori Christi, ut in uno loco est, cum sit una, convenit tamen ut in omnibus. Sed proprietas relata ad locum, cum sit in diversis locis, etsi conveniat ei in uno loco, non tamen oportet, quod in omnibus. Unde non oportet, quod — si corpus Christi sit in multis locis — quodsi movetur in uno, moveatur in altero. Similiter non oportet, quodsi aliquis percutit ipsum in uno loco, quod in alio similiter percutiat, quia talis operatio respicit praesentiam localem agentis. Ita similiter non oportet, quodsi videatur in uno loco, quod in alio videatur, quia hoc respicit praesentiam visibilis.
+Propterea est alia opinio Magistri[^13] et Innocentii et sequacium, quod « dedit tale corpus discipulis, quale habuit ». Quamvis enim corpus Christi simul
+
+<!-- page 264 -->
+
+virtute Sacramenti sit in pluribus locis, easdem tamen habet absolutas proprietates, tanquam unum numero. Et propterea ad intelligentiam obiectorum in contrarium dicendum, quod duplex est proprietas, quae convenit corpori Christi: quaedam *absoluta*, quaedam *relata ad locum*[^14]. Proprietas absoluta, quae convenit corpori Christi, ut in uno loco est, cum sit una, convenit tamen ut in omnibus. Sed proprietas relata ad locum, cum sit in diversis locis, etsi conveniat ei in uno loco, non tamen oportet, quod in omnibus. Unde non oportet, quod — si corpus Christi sit in multis locis — quodsi movetur in uno, moveatur in altero. Similiter non oportet, quodsi aliquis percutit ipsum in uno loco, quod in alio similiter percutiat, quia talis operatio respicit praesentiam localem agentis. Ita similiter non oportet, quodsi videatur in uno loco, quod in alio videatur, quia hoc respicit praesentiam visibilis.
 
 Concedendum ergo, quod Christus corpus passibile et mortale habebat sub Sacramento, sed tamen non poterat ibi sibi passio inferri, quantumcumque homo percuteret. Unde dicendum, quod sub speciebus illis erat passibilis, sed erat ibi impassibiliter. — Unde loquendo de passione illata, si quaeratur, utrum posset ibi pati; ista distinguenda est: aut enim hoc quod est *ibi* determinat *actum*, aut compositionem intellectam circa subiectum. Si determinat *actum*; falsa est, quia sensus est, quod sub Sacramento poterat ei passio inferri; et hoc est falsum, quia, sicut ibi non poterat sentiri[^15], ita nec poterat ei passio inferri. Si autem determinat *compositionem intellectam circa subiectum*; sic locutio est vera, et est sensus: *existens ibi* poterat pati; quia, si passio in alio loco ei inferatur, etiam ibi passionem sentiret et moreretur. Unde si fuisset reservatum corpus illud, habuisset plagas sub Sacramento, sicut extra; sed tamen non esset illi illata passio sub tali modo existendi. Propter hoc dicunt magistri, quod ibi existens erat passibilis passione illata sibi alibi, tamen erat impassibiliter. — Et si hoc magister Hugo intellexit, habet veritatem; sed tunc illa adaptatio de *dotibus* non valet. Si enim *dotes* dicunt *qualitates* aliquas, non video, quomodo corpus non sit alteratum, saltem ad tempus. Constat autem, quod quando dedit Sacramentum, corpus eius *actu* et *habitu* habebat proprietatem passibilitatis: ergo non habebat oppositum; *modum* tamen existendi in alio alium habebat, qui modus sublimabat ipsum supra *habere positionem*, ac per hoc supra possibilitatem sentiendi, ut erat ibi, vel contingendi. Unde quamvis esset passibile, tamen nunquam poterat palpari ibi; similiter nec passio ibi inferri.
 

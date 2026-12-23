@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum memoria, intelligentia et voluntas sint idem in essentia cum anima"
 title_en: "Whether memory, understanding, and will are the same in essence as the soul"
-printed_pages: [85, 86, 87, 88]
-pdf_pages: [187, 188, 189, 190]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 85–88"
+printed_pages: [84, 85, 86, 87, 88]
+pdf_pages: [186, 187, 188, 189, 190]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 84–88"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 21664-22244), fresh literal English translation, full apparatus from raw OCR (36 entries from p.85-88 footer blocks), scholion translated, [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch)"
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 85 -->
+<!-- page 84 -->
 
 ### Quaestio III.
 ### *Utrum memoria, intelligentia et voluntas sint idem in essentia cum anima.*[^1]
@@ -42,7 +42,7 @@ Tertio loco quaeritur de comparatione istarum potentiarum ad animam sive ad subi
 
 4. Item, ratione ostenditur: Sicut materia prima nata est recipere omnia per veritatem, sic anima secundum similitudinem[^6]; sed potentia materiae primae respectu formarum suscipiendarum non differt per essentiam ab ipsa[^7]: ergo similiter videtur, quod potentia animae. Probatio: si enim per essentiam differret, aut esset substantia, aut accidens. Non accidens, quia antecedit omnem formam et omne
 
-<!-- page 86 -->
+<!-- page 85 -->
 
 accidens; si *substantia*, aut ergo materia, aut forma. Praeterea, si differret, illius esset materia capax[^8].
 
@@ -70,7 +70,7 @@ accidens; si *substantia*, aut ergo materia, aut forma. Praeterea, si differret,
 
 **Respondeo:** Ad praedictorum intelligentiam notandum est, quod potentia naturalis dicitur dupliciter[^18]. Uno modo, prout dicit modum existendi naturalis potentiae in subiecto, secundum quem dicitur subiectum facile vel difficile ad aliquid agendum; et sic naturalis potentia dicit modum qualitatis et est generaliter in secunda specie qualitatis, ut patet, cum dicitur cursor et pugillator, quorum utrumque dicit facilitatem, quae consequitur[^19] modum existendi potentiae gradiendi vel resistendi sive agendi in subiecto. Alio modo potentia naturalis dicitur potentia naturaliter egrediens a subiecto[^20]. Et hoc potest esse dupliciter. Nam aliqua potentia egreditur a substantia cum accidente, ut
 
-<!-- page 87 -->
+<!-- page 86 -->
 
 potentia calefaciendi. Ignis enim per suam substantiam non calefacit sine caliditate; et haec potentia non est alterius generis quam sit qualitas, a qua egreditur; unde potentia[^21] calefaciendi est in eodem genere cum caliditate. Alio modo dicitur naturalis potentia, quae naturaliter egreditur a[^22] substantia et immediate, sicut potentia generandi quantum ad inductionem ultimae formae; et haec quidem non est alterius generis quam substantia, sed reducitur ad genus substantiae tanquam substantialis differentia. Per hunc modum intelligendum est in potentiis animae. Nam uno modo contingit nominare potentias animae secundum primum modum, ut dicunt facilitatem, quae dicit modum potentiae existendi in subiecto, sicut ingeniositas et tarditas; et haec quidem sunt in secunda specie qualitatis. Alio modo contingit nominare potentias, prout dicunt ordinem substantiae ad actum, qui est mediante aliqua proprietate accidentali, ut potentia syllogizandi, quae est in anima, cum habet habitum syllogizandi; et haec est in eodem genere, in quo est scientia syllogizandi, ut[^23] in prima specie qualitatis. Contingit iterum nominare potentias animae, ut immediate egrediuntur a substantia, ut per[^24] haec tria: memoriam, intelligentiam et voluntatem. Et hoc patet, quia omni accidente circumscripto[^25], intellecto quod anima sit substantia spiritualis, hoc ipso quod est sibi praesens et sibi coniuncta, habet potentiam ad memorandum et intelligendum et diligendum se[^27]. Unde istae potentiae sunt animae consubstantiales[^26] et sunt in eodem genere per reductionem, in quo est anima. Attamen, quoniam egrediuntur ab anima — potentia enim se habet per modum egredientis — non sunt omnino idem per essentiam, nec tamen adeo differunt, ut sint alterius generis, sed sunt in eodem genere per reductionem.
 
@@ -84,7 +84,7 @@ Propter quod notandum, quod essentiale dicitur quatuor modis. Primo modo essenti
 
 *Ad 3.* Ad illud quod obiicitur, quod idem est principium essendi et operandi; dicendum, quod verum est de principio remoto, sed de proximo est impos-
 
-<!-- page 88 -->
+<!-- page 87 -->
 
 sibile. Nam si idem omnino esset principium proximum, tunc idem esset in re esse et operari. Similiter, si idem esset principium proximum, cum res semper habeat esse, semper haberet operari. Quoniam igitur[^33] forma dicit proximum et immediatum principium essendi, potentia vero proximum et immediatum principium operandi, patet quod impossibile est esse omnino idem.
 
@@ -104,7 +104,11 @@ Quartam sententiam adiunxit Scot. (II. Sent. d. 16. q. unica I *Dico igitur*), q
 
 De quaestione hac cfr. praeter iam citatos B. Albert., S. p. 1. tr. 3. q. 15. m. 2. a. 2. subp. 1. — Ægid. R., hic 3. princ. q. 1. a. 2. — Durand., hic p. II. q. 2. et seqq. — Dionys. Carth., hic q. 13. — Biel, II. Sent. d. 24. et 25.
 
-**II.** Ut facilius intelligantur verba Doctoris in fine conclusionis posita: « Loquor de similitudine secundum rationem similitudinis, non intentionis », haec notamus. Praeter similitudinem *accidentalem*, quae est v. g. in figura exteriori, et essentialem, quae est in convenientia in natura et specie, aliam similitudinem duplicem distinguit S. Doctor, scil. similitudinem secundum rationem, qua aliqua sunt similia in ratione quadam essentiali, ut splendor respectu lucis, et similitudinem secundum intentionem, quae est inter aliqua, quorum unum est factum ad imitationem alterius. Ex hoc patet, quod splendor, qui est similitudo lucis, licet exeat a luce, tamen non recedit ab ea, manens in eodem genere lucis.
+**II.** Ut facilius intelligantur verba Doctoris in fine conclusionis posita: « Loquor de similitudine secundum rationem similitudinis, non intentionis », haec notamus. Praeter similitudinem *accidentalem*, quae est v. g. in figura exteriori, et essentialem, quae est in convenientia in natura et specie, aliam similitudinem
+
+<!-- page 88 -->
+
+duplicem distinguit S. Doctor, scil. similitudinem secundum rationem, qua aliqua sunt similia in ratione quadam essentiali, ut splendor respectu lucis, et similitudinem secundum intentionem, quae est inter aliqua, quorum unum est factum ad imitationem alterius. Ex hoc patet, quod splendor, qui est similitudo lucis, licet exeat a luce, tamen non recedit ab ea, manens in eodem genere lucis.
 
 **III.** In solut. ad 1. et 2. distinguit S. Doctor *triplicem* praedicationem. Praedicatio per essentiam tunc fit, quando praedicatum est de intrinseca ratione subiecti. Haec est iterum duplex, nempe secundum duplicem sensum vocabuli *essentialis*, a S. Doctore hic distinctum. Etenim tum essentia metaphysica, quam moderni vocant (scil. genus et differentia), tum partes constitutivae physicae (scil. forma et materia) sunt de essentia rei et de subiecto essentialiter praedicantur. Huic opponitur praedicatio accidentalis, quando praedicatum subiecto tantum accidentaliter convenit, ut, homo est sapiens. — Circa tertiam praedicationem, quae hic distinguitur, notandum est, quod aliud est « esse de essentia alicuius rei », aliud « esse idem in essentia cum aliquo ». « *Proprium* enim alicuius rei non est de essentia rei, sed ex principiis essentialibus speciei causatur, unde medium est inter essentiam et accidens » (S. Thomas, S. I. q. 77. a. 1. ad 5.). Etiam potentiae animae non sunt de essentia animae, nec praedicantur de ea in primo dicendi modo per se, sicut genus praedicatur de specie. Nihilominus participant potentiae eandem naturam cum essentia animae, sive sunt « idem in essentia cum ipsa ». De quo cfr. Alex. Hal., S. p. I. q. 18. m. 2. et B. Albert., hic q. 34.
 
@@ -114,7 +118,7 @@ Notatu digna est doctrina Seraphici in solut. ad 4. de potentia materiae. Idem d
 
 ## English
 
-<!-- page 85 -->
+<!-- page 84 -->
 
 ### Question III.
 ### *Whether memory, understanding, and will are the same in essence as the soul.*[^1]
@@ -129,7 +133,7 @@ In the third place there is asked, concerning the comparison of these powers to 
 
 4. Likewise, it is shown by reason: As prime matter is by nature fitted to receive all things in truth, so is the soul according to likeness[^6]; but the power of prime matter with respect to forms to be received does not differ in essence from it[^7]: therefore likewise it seems concerning the power of the soul. Proof: for if it differed in essence, it would either be a substance or an accident. Not an accident, because it precedes every form and every
 
-<!-- page 86 -->
+<!-- page 85 -->
 
 accident; if a *substance*, then either matter or form. Furthermore, if it differed, matter would be capable of receiving it[^8].
 
@@ -157,7 +161,7 @@ accident; if a *substance*, then either matter or form. Furthermore, if it diffe
 
 **Respondeo:** For the understanding of the foregoing it must be noted that natural power is said in two ways[^18]. In one way, insofar as it denotes the mode of existence of a natural power in a subject, according to which a subject is said to be easy or difficult for doing something; and thus natural power denotes a mode of quality and is generally in the second species of quality, as is clear when one says "runner" and "boxer," each of which denotes a facility which follows[^19] the mode of existence of the power of stepping or resisting or acting in the subject. In another way, natural power is said to be a power naturally going forth from the subject[^20]. And this can be in two ways. For one power goes forth from the substance with an accident, as
 
-<!-- page 87 -->
+<!-- page 86 -->
 
 the power of heating. For fire does not heat through its own substance without heat; and this power is not of another genus than the quality from which it goes forth; hence the power[^21] of heating is in the same genus as heat. In another way natural power is said [to be] that which naturally goes forth from[^22] the substance and immediately, like the power of generating with respect to the induction of the ultimate form; and this indeed is not of another genus than substance, but is reduced to the genus of substance as a substantial difference. According to this mode it must be understood with respect to the powers of the soul. For in one way it happens to name the powers of the soul according to the first mode, as they denote a facility which denotes the mode of a power of existing in the subject, like cleverness and slowness; and these indeed are in the second species of quality. In another way it happens to name the powers insofar as they denote the order of substance toward act, which is by the mediation of some accidental property, like the power of syllogizing which is in the soul when it has the habit of syllogizing; and this is in the same genus as the knowledge of syllogizing, namely[^23] in the first species of quality. Again it happens to name the powers of the soul insofar as they go forth immediately from substance, as by[^24] these three: memory, understanding, and will. And this is clear, because, with every accident set aside[^25], it being understood that the soul is a spiritual substance, by the very fact that it is present to itself and conjoined to itself, it has the power of remembering and understanding and loving itself[^27]. Hence these powers are consubstantial[^26] with the soul, and are in the same genus by reduction as the soul. Yet, since they go forth from the soul — for power has the manner of one going forth — they are not altogether the same in essence, nor however do they so differ as to be of another genus, but they are in the same genus by reduction.
 
@@ -171,7 +175,7 @@ For which reason it must be noted that "essential" is said in four ways. In the 
 
 *Ad 3.* To that which is objected, that the principle of being and of operating is the same; it must be said that this is true of the remote principle, but of the proximate principle it is impos-
 
-<!-- page 88 -->
+<!-- page 87 -->
 
 sible. For if the proximate principle were altogether the same, then in the thing to-be and to-operate would be the same. Likewise, if the proximate principle were the same, since the thing always has being, it would always have operation. Since therefore[^33] form denotes the proximate and immediate principle of being, while power [denotes] the proximate and immediate principle of operating, it is clear that it is impossible [for them] to be altogether the same.
 
@@ -191,7 +195,11 @@ A fourth opinion Scotus added (II Sent. d. 16, q. unica I, *Dico igitur*), who h
 
 On this question, beyond those already cited, see Blessed Albert, S. p. 1, tr. 3, q. 15, m. 2, a. 2, subp. 1. — Giles of Rome, here 3 princ., q. 1, a. 2. — Durandus, here p. II, q. 2 and following. — Dionysius Carthusianus, here q. 13. — Biel, II Sent. d. 24 and 25.
 
-**II.** That the words of the Doctor placed at the end of the conclusion may be more easily understood — "I speak of likeness according to the formal character of likeness, not of intention" — we note these things. Besides *accidental* likeness, which is e.g. in external figure, and the essential, which is in agreement in nature and species, the Holy Doctor distinguishes another twofold likeness, namely likeness according to formal character, by which some things are alike in a certain essential character, like splendor with respect to light, and likeness according to intention, which is between things one of which is made in imitation of the other. From this it is clear that splendor, which is a likeness of light, although it goes out from light, nevertheless does not recede from it, remaining in the same genus of light.
+**II.** That the words of the Doctor placed at the end of the conclusion may be more easily understood — "I speak of likeness according to the formal character of likeness, not of intention" — we note these things. Besides *accidental* likeness, which is e.g. in external figure, and the essential, which is in agreement in nature and species, the Holy Doctor distinguishes another twofold likeness,
+
+<!-- page 88 -->
+
+namely likeness according to formal character, by which some things are alike in a certain essential character, like splendor with respect to light, and likeness according to intention, which is between things one of which is made in imitation of the other. From this it is clear that splendor, which is a likeness of light, although it goes out from light, nevertheless does not recede from it, remaining in the same genus of light.
 
 **III.** In the solution to 1 and 2 the Holy Doctor distinguishes a *threefold* predication. Predication by essence occurs when the predicate is from the intrinsic character of the subject. This is again twofold, namely according to the twofold sense of the word *essential*, distinguished here by the Holy Doctor. For both the metaphysical essence, as the moderns call it (namely genus and difference), and the constitutive physical parts (namely form and matter) are of the essence of the thing and are predicated essentially of the subject. To this is opposed accidental predication, when the predicate belongs to the subject only accidentally, as in "the man is wise." — Concerning the third predication which is here distinguished, it must be noted that "to be of the essence of some thing" is one thing, and "to be the same in essence with something" is another. "For the *proper* of some thing is not of the essence of the thing, but is caused from the essential principles of the species, whence it is intermediate between essence and accident" (St. Thomas, *Summa* I, q. 77, a. 1, Ad 5). Likewise the powers of the soul are not of the essence of the soul, nor are they predicated of it in the first mode of predication *per se*, as the genus is predicated of the species. Nevertheless the powers participate the same nature with the essence of the soul, or are "the same in essence with it." Concerning which cf. Alexander of Hales, S. p. I, q. 18, m. 2, and Blessed Albert, here q. 34.
 

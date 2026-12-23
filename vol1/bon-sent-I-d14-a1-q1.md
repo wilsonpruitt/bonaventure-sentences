@@ -83,9 +83,11 @@ Et quod[^21] dicitur, quod denominatio debet fieri a digniori; dicendum, quod no
 
 **I.** Posito hoc principio, quod in processione amoris praeter principium *a quo* sit etiam terminus *ad quem*, quia amor tendit in alium, unde est in amante ut in subiecto, in amato vero ut in obiecto seu termino, ipse terminus processionis iterum distinguitur. Aut enim est simpliciter obiectum sive terminus, aut est aliquod susceptivum, i. e. tale subiectum, quod aliquid recipit. Hic secundus modus propter suam imperfectionem non convenit divinis personis in se spectatis, invenitur tamen in missione temporali, quatenus creatura rationalis per gratiam fit habitaculum Spiritus sancti.
 
+Tunc enim Spiritus sanctus in hac creatura de novo incipit esse vel alio modo esse, quam antea erat; per quod, ut dicit Richard. a Med. (hic q. 1.), «importatur
+
 <!-- page 247 -->
 
-Tunc enim Spiritus sanctus in hac creatura de novo incipit esse vel alio modo esse, quam antea erat; per quod, ut dicit Richard. a Med. (hic q. 1.), «importatur nova realis habitudo ipsius termini ad Spiritum sanctum, cui respondet nova habitudo secundum dici in Spiritu sancto ad ipsum terminum. Sic cum talis habitudo sit ex tempore, dico, quod secundum hanc habitudinem vel ratione huius habitudinis Spiritus sanctus procedit ex tempore».
+nova realis habitudo ipsius termini ad Spiritum sanctum, cui respondet nova habitudo secundum dici in Spiritu sancto ad ipsum terminum. Sic cum talis habitudo sit ex tempore, dico, quod secundum hanc habitudinem vel ratione huius habitudinis Spiritus sanctus procedit ex tempore».
 
 **II.** Ut solut. ad 2. melius intelligatur, supponendum est, quod idem Richard. (loc. cit. ad 1.) dicit: «Non est simile de generatione et processione, quia generatio importat tantum habitudinem ad principium *a quo*, sed processio Spiritus sancti non tantum importat habitudinem ad principium *a quo*, sed etiam ad terminum *ad quem*. Divina autem persona non potest importare habitudinem ad aliquid temporale sicut ad principium *a quo*; ergo non potest esse aliqua generatio divinae personae nisi ratione humanae naturae, quae non sit aeterna etc.».
 

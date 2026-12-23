@@ -21,6 +21,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 856 -->
 
 ### Dubia circa litteram Magistri.
@@ -28,6 +29,7 @@ format_version: 1
 **Dub. I.** In parte ista sunt quaestiones circa litteram, et primo quaeritur de hoc quod dicitur in primo capitulo, quod *peccatum est causa peccati.* Sed contra: aut peccatum est causa peccati *voluntaria*, aut *necessaria.* Non *voluntaria*, quia nihil voluntarie operatur, nisi quod cognoscit et appetit[^1]; talis autem est rationalis creatura, non culpa: ergo non est voluntaria causa. Item, non est causa *necessaria*,
 
 <!-- page 857 -->
+
 quia qui peccavit uno peccato, non est necesse, quod peccet altero[^2]: ergo non videtur, quod aliquo modo sit causa. — Item, si peccatum est causa peccati, aut ratione alicuius *boni substrati*, aut ratione *defectus.* Non ratione *boni substrati*, quia tunc magis deberet dici bonum esse causa mali, quam peccatum causa peccati. Non ratione *defectus*, quia quod nihil est nullius est causa; intentio enim causalitatis in solis entibus reperitur.
 
 Propter quod est quaestio, quod peccatum sit *causa peccati*, et ratione *cuius* peccatum sit causa peccati.
@@ -45,6 +47,7 @@ Ad illud quod quaeritur, utrum sit causa ratione *positionis*, vel *defectus*; d
 **Dub. III.** Item quaeritur de hoc quod dicit: *Si quis dicat, ea quae peccata sunt, essentialiter poenas esse, in nullo praeiudicium fit veritati.* Et postea subiungit,
 
 <!-- page 858 -->
+
 quod *huiusmodi punitiones iustae sunt et a Deo sunt, nec tamen*[^12] *peccata a Deo sunt.* Videtur enim esse implicatio contradictionis. Primo enim dicit, unum et idem, *essentialiter* loquendo, est poena et culpa; et post dicit, quod idem ipsum et *est a Deo* et *non est a Deo.*
 
 **Respondeo:** Dicendum est ad hoc, quod illud et consimilia intelligenda sunt *cum reduplicatione*, ut quando dicitur, quod aliquod peccatum est poena peccati, et quod poena illa est a Deo; hoc intelligitur, secundum quod poena, hoc est secundum rationem ordinationis. Et hoc innuit Magister in littera[^13], cum dicit, quod non *in quantum peccata sunt*, poenae sunt, nec *in quantum peccata sunt*, a Deo sunt, quasi dicat: cum in idem concurrant ratio *deordinationis* et *ordinationis* per relationem[^14] ad diversa, ordinatio est a Deo, deordinatio vero minime.
@@ -61,10 +64,11 @@ Est igitur quaestio, pro quanto dicatur aliquid esse *bonum in genere.* Quaestio
 
 Et sic patet sufficientia, quia omnis actus aut comparatur ad suum principium *efficiens* solum; aut comparatur ad suum principium *efficiens*, prout respicit debitum obiectum; aut comparatur ad suum principium *efficiens*, prout respicit debitum obiectum et finem congruum. Bonum autem, secundum quod respicit materiam debitam, dicitur esse *bonum in genere*, pro eo quod, sicut genus dicit esse in potentia ad esse completum, quae completur per adventum *differentiarum*[^18], sic in actu transeunte super materiam debitam quodam modo inchoatur bonum *moris*; illud autem bonum *moris* specificatur et completur per adventum circumstantiarum, unde potest fieri et bene et male. Similiter intelligendum est de malo in genere. — Quamvis autem bonum et malum possint differenter fieri et bene et male; nihilominus tamen bonum, quantum est de se, dicit inchoationem boni, et malum similiter mali; et ideo nomen boni tenet, quia in ipso salvatur ratio generis. Unde *bonum naturae* respectu *boni moris* est quasi in potentia *materiali*, quae est potentia passiva; *bonum* autem *in genere* aliquo modo est *bonum moris* ex hoc, quod transit supra materiam debitam: et ideo assimilatur potentiae generis, quae est aliquo modo activa. Genus enim est forma, ut dicit Philosophus[^19], licet per comparationem ad differentias in definitione, sit sicut materia.
 
-Et per hoc patet responsio ad obiecta. Nam bonum ex circumstantia contineri potest sub *bono perfecto*, vel sub *bono in genere.* Si enim est indutum omnibus bonis circumstantiis, continetur sub *bono perfecto.* Si autem deficit in aliqua circumstantia,
+Et per hoc patet responsio ad obiecta. Nam bonum ex
 
 <!-- page 859 -->
-reducitur ad *bonum in genere.* Sub *bono* autem *perfecto* comprehenditur actus *gratuitus* et *gloriosus.*
+
+circumstantia contineri potest sub *bono perfecto*, vel sub *bono in genere.* Si enim est indutum omnibus bonis circumstantiis, continetur sub *bono perfecto.* Si autem deficit in aliqua circumstantia, reducitur ad *bonum in genere.* Sub *bono* autem *perfecto* comprehenditur actus *gratuitus* et *gloriosus.*
 
 Possent autem plura quaeri de hac materia, sed alibi magis habent locum quam hic[^20].
 
@@ -77,6 +81,7 @@ Possent autem plura quaeri de hac materia, sed alibi magis habent locum quam hic
 **Doubt I.** In this part there are questions concerning the text, and first it is asked about that which is said in the first chapter, that *sin is the cause of sin.* But on the contrary: sin is the cause of sin either as a *voluntary* cause, or as a *necessary* one. Not as *voluntary*, because nothing acts voluntarily except what it knows and desires[^1]; but such is the rational creature, not fault: therefore it is not a voluntary cause. Likewise, it is not a *necessary* cause,
 
 <!-- page 857 -->
+
 because he who has sinned by one sin, it is not necessary that he sin by another[^2]: therefore it does not seem that in any way it is a cause. — Likewise, if sin is the cause of sin, [it is so] either by reason of some *underlying good*, or by reason of *defect.* Not by reason of an *underlying good*, because then good ought rather to be called the cause of evil, than sin the cause of sin. Not by reason of *defect*, because what is nothing is the cause of nothing; for the intention of causality is found only in beings.
 
 On account of which there is the question, whether sin be the *cause of sin*, and by reason of *what* sin is the cause of sin.
@@ -94,6 +99,7 @@ To that which is asked, whether it be a cause by reason of *position* or of *def
 **Doubt III.** Likewise it is asked about that which he says: *If anyone should say that those things which are sins are essentially punishments, in no way is prejudice done to the truth.* And afterward he subjoins,
 
 <!-- page 858 -->
+
 that *such chastisements are just and are from God, nor nevertheless*[^12] *are sins from God.* For it seems to be an implication of contradiction. For first he says that one and the same thing, speaking *essentially*, is punishment and fault; and afterward he says that the same very thing both *is from God* and *is not from God.*
 
 **I respond:** It must be said to this, that this and like statements are to be understood *with reduplication*, as when it is said that some sin is the punishment of sin, and that that punishment is from God; this is understood according as it is punishment, that is, according to the formal character of ordination. And the Master intimates this in the text[^13], when he says that not *insofar as they are sins* are they punishments, nor *insofar as they are sins* are they from God, as if to say: since in the same thing there concur the account of *deordination* and of *ordination* through a relation[^14] to diverse things, the ordination is from God, but the deordination by no means.
@@ -110,10 +116,11 @@ There is therefore a question, for how much something is said to be *good in gen
 
 And thus the sufficiency is plain, because every act either is compared to its *efficient* principle alone; or is compared to its *efficient* principle, insofar as it regards a due object; or is compared to its *efficient* principle, insofar as it regards a due object and a fitting end. But good, according as it regards a due matter, is said to be *good in genus*, for the reason that, just as genus bespeaks being in potency to a complete being, which is completed by the advent of *differences*[^18], so in an act passing over upon a due matter the good of *conduct* is in a certain manner begun; but that good of *conduct* is specified and completed by the advent of circumstances, whence it can be done both well and ill. Likewise is it to be understood of evil in genus. — But although good and evil can be done differently both well and ill; nevertheless good, as regards itself, bespeaks the inchoation of good, and evil likewise of evil; and therefore it holds the name of good, because in it the account of genus is preserved. Hence the *good of nature* with respect to the *good of conduct* is as it were in *material* potency, which is passive potency; but *good in genus* is in some manner the *good of conduct*, from this, that it passes over upon a due matter: and therefore it is likened to the potency of genus, which is in some manner active. For genus is form, as the Philosopher says[^19], although by comparison to the differences in the definition it is as matter.
 
-And by this the answer to the objections is plain. For good from circumstance can be contained under *perfect good*, or under *good in genus.* For if it is clothed in all good circumstances, it is contained under *perfect good.* But if it is deficient in some circumstance,
+And by this the answer to the objections is plain.
 
 <!-- page 859 -->
-it is reduced to *good in genus.* But under *perfect good* is comprehended the *gratuitous* and *glorious* act.
+
+For good from circumstance can be contained under *perfect good*, or under *good in genus.* For if it is clothed in all good circumstances, it is contained under *perfect good.* But if it is deficient in some circumstance, it is reduced to *good in genus.* But under *perfect good* is comprehended the *gratuitous* and *glorious* act.
 
 But more could be asked concerning this matter, but elsewhere they have place more than here[^20].
 

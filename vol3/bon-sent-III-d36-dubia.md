@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 808 -->
 
 # DUBIA CIRCA LITTERAM MAGISTRI.
@@ -44,11 +45,13 @@ Ad illud quod obiicitur, quod peccatum nihil est; dicendum, quod etsi nihil sit,
 
 Ad illud quod obiicitur, quod totaliter privat gratiam et inducit mortem; dicendum, quod licet omne peccatum totaliter privet *gratiam,* non tamen totaliter tollit *habilitatem* ad gratiam; licet omne peccatum *inducat mortem,* non tamen *tollit habilitatem ad vitam:* et ideo, licet aliquid non sit magis et minus mortuum et magis et minus gratia privatum per diversa peccata quantum ad ipsam gratiam et vitam gratiae in se; est tamen magis et minus quantum ad habilitatem naturae respectu gratiae; et ratione illius diversa peccata habent sese invicem excedere. Unde non est simile de corporali morte, in qua totaliter fit privatio et impossibilitas redeundi ad vitam[^9].
 
-<!-- page 809 -->
-
 ### Dub. III.
 
-Item quaeritur de hoc quod dicit: *Omnia ad duo mandata caritatis pertinent, quia per caritatem implentur et ad caritatem tanquam ad finem referri debent.* Videtur enim duo opposita in se implicare. Si enim per caritatem implentur, potius debent referri ad caritatem sicut ad *principium* quam sicut ad *finem.*
+Item quaeritur de hoc quod dicit: *Omnia ad duo mandata caritatis pertinent, quia per caritatem implentur et ad caritatem tanquam ad finem referri debent.* Videtur enim duo opposita in se implicare. Si enim per caritatem implentur, potius debent referri ad caritatem
+
+<!-- page 809 -->
+
+sicut ad *principium* quam sicut ad *finem.*
 
 **Respondeo:** Dicendum, quod, sicut tactum fuit supra, distinctione vigesima septima[^10], caritas simul ponitur ipsarum virtutum quantum ad opera meritoria *principium* sive caput, et *forma* sive vinculum, et *finis,* ad quem ordinantur; et hoc est, quia ipsa caritas, dum immediate coniungit ipsi summo Bono, quodam modo supereminet ceteris et ceteras virtutes movet et imperat; et ideo caput et principium est earum. Ulterius, quia movendo facit opera eorum meritoria; ideo dicitur esse *forma*[^11]. Postremo, quia ideo facimus opera meritoria, ut Deo fruamur et per caritatem in Deo quiescamus; hinc est, quod caritas ceterarum virtutum et praeceptorum est *finis.* — Et sic « tres causae incidunt in unum et idem[^12] »; nec mirum, cum caritas faciat Deo conformem, qui habet in se respectu creaturae intentionem triplicis causae. Unde nulla est contrarietas cum eo quod Magister dicit in littera[^13].
 
@@ -67,6 +70,7 @@ Item quaeritur de hoc quod ultimo concludit, quod *omnium divinarum Scripturarum
 Et si tu obiicias, quod *qui diligit proximum Legem implevit*[^20]: ergo illud solum mandatum deberet in Lege contineri; dicendum, quod mandata et documenta in sacra Scriptura multiplicantur propter duo, videlicet propter *removendam caecitatem* ex parte intellectus, et propter *excludendum fastidium* ex parte ipsius affectus. Necesse est enim, quod sciamus modos, secundum quos debemus ordinari ad proximum et ad Deum; et quia illi varii sunt, et nos ignorantes sumus nec possumus simul illa capere: ideo oportuit divisim per diversa documenta distinguere. — Rursus, quia affectus noster fastidit unum et delectatur in varietate[^21]: ideo diversis modis Scriptura docet et insinuat unum et idem, ut affectus noster, dum in diversis et variis idem invenit, proficiat in unitate et delectetur in varietate, ut tanto profectus sit maior, quanto delectabilior. Et propterea modo in ipsa sacra Scriptura reperiuntur *mandata obligatoria,* modo *exempla*[^22] *attractiva,* modo *monita salutaria,* modo *documenta Prophetarum,* modo *Evangelistarum,* ut ex omnibus his excludatur *fastidium,* et homo perfectius dirigatur ad unum. Et ex hoc convinci potest, quod sacra Scriptura, etsi magna sit, tamen optime tradita est et nihil continet superfluum, nihil etiam diminutum[^23].
 
 ## English
+
 <!-- page 808 -->
 
 # DOUBTS ON THE LETTER OF THE MASTER.
@@ -89,11 +93,13 @@ To that which is objected, that sin is nothing; it must be said that even if it 
 
 To that which is objected, that it totally deprives [one] of grace and brings on death; it must be said that, although every sin totally deprives [one] of *grace,* yet it does not totally take away the *capacity* for grace; although every sin *brings on death,* yet it does not *take away the capacity for life:* and therefore, although a thing is not more and less dead and more and less deprived of grace through diverse sins as regards grace itself and the life of grace in itself; yet it is more and less as regards the capacity of nature with respect to grace; and by reason of this, diverse sins have [the property] of exceeding one another. Hence it is not like bodily death, in which the privation occurs totally, and the impossibility of returning to life[^9].
 
-<!-- page 809 -->
-
 ### Doubt III.
 
-Likewise it is asked about this which he says: *All things pertain to the two commandments of charity, because they are fulfilled through charity and ought to be referred to charity as to their end.* For it seems to imply two opposites in itself. For if they are fulfilled through charity, they ought rather to be referred to charity as to a *principle* than as to an *end.*
+Likewise it is asked about this which he says: *All things pertain to the two commandments of charity, because they are fulfilled through charity and ought to be referred to charity as to their end.* For it seems to imply two opposites in itself. For if they are fulfilled through charity,
+
+<!-- page 809 -->
+
+they ought rather to be referred to charity as to a *principle* than as to an *end.*
 
 **I respond:** It must be said that, as was touched upon above, in the twenty-seventh distinction[^10], charity is at once posited as, with respect to meritorious works, the *principle* or head of the virtues themselves, and their *form* or bond, and their *end,* to which they are ordered; and this is because charity itself, while it immediately joins [the soul] to the highest Good, in a certain manner rises above the others and moves and commands the other virtues; and therefore it is their head and principle. Further, because by moving it makes their works meritorious; therefore it is said to be their *form*[^11]. Lastly, because we do meritorious works in order that we may enjoy God and through charity rest in God; hence it is that charity is the *end* of the other virtues and precepts. — And thus « three causes coincide in one and the same thing[^12] »; nor is it to be wondered at, since charity makes [one] conformed to God, who has in himself, with respect to the creature, the intention of the threefold cause. Hence there is no contrariety with that which the Master says in the letter[^13].
 

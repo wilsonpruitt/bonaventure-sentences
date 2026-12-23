@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 702 -->
 
 ### Articulus Unicus.
@@ -48,10 +49,14 @@ Tertio quaeritur, utrum aliquis possit ad matrimonium compelli per praeceptum pa
 
 2. Item, patre imperante matrimonium, filius sine peccato potest castitatem vovere: ergo non tenetur patri obedire.
 
-3. Item, si filius vult religionem intrare, non tenetur patri determinanti religionem obedire, immo in quamcumque potest sine peccato intrare, quia tale votum est spontaneum: si ergo matrimonium debet esse liberum, patet etc.
+3. Item, si filius vult religionem intrare, non tenetur patri determinanti religionem obedire, immo in quamcumque potest
+
+<!-- page 703 -->
+
+sine peccato intrare, quia tale votum est spontaneum: si ergo matrimonium debet esse liberum, patet etc.
 
 4. Item, nemo potest me compellere ad perpetuam servitutem; sed vir, eo quod contrahit cum uxore, dat ei sui corporis perpetuam potestatem: ergo non videtur, quod in hoc teneatur quis alicui obedire.
-<!-- page 703 -->
+
 5. Item, si teneretur obedire, tunc sponsalia per parentes contracta absque consensu filiorum nubentium essent stabilia; sed hoc est contra iura canonica et civilia[^5]: ergo etc.
 
 > **Conclusio.** *Contractus matrimonii debet esse liber nec ordinarie subiicitur praecepto parentum obligatorio.*
@@ -69,6 +74,7 @@ Tertio quaeritur, utrum aliquis possit ad matrimonium compelli per praeceptum pa
 ---
 
 ## English
+
 <!-- page 702 -->
 
 ### Article, the Only One.
@@ -91,10 +97,14 @@ Third it is asked, whether someone can be compelled to marriage by a father's pr
 
 2. Likewise, with a father commanding marriage, a son can vow chastity without sin: therefore he is not bound to obey his father.
 
-3. Likewise, if a son wishes to enter religious life, he is not bound to obey his father determining a religious order for him — indeed he can enter whichever order he wishes without sin, because such a vow is spontaneous: if therefore marriage ought to be free, it is clear, etc.
+3. Likewise, if a son wishes to enter religious life, he is not bound to obey his father determining a religious order for him — indeed he can enter whichever order he wishes without sin,
+
+<!-- page 703 -->
+
+because such a vow is spontaneous: if therefore marriage ought to be free, it is clear, etc.
 
 4. Likewise, no one can compel me to perpetual servitude; but a husband, by the fact that he contracts with a wife, gives her perpetual power over his body: therefore it does not seem that anyone is bound in this matter to obey another.
-<!-- page 703 -->
+
 5. Likewise, if one were bound to obey, then betrothals contracted by parents without the consent of the children who are to marry would be binding; but this is contrary to the canon and civil laws[^5]: therefore, etc.
 
 > **Conclusion.** *The contract of marriage ought to be free, and is not ordinarily subject to a binding precept of parents.*

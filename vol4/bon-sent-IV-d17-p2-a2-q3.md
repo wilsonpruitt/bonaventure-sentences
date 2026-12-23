@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 446 -->
 
 ### Quaestio III. *An quis quoad modum obligetur confiteri ex caritate.*
@@ -38,12 +39,12 @@ Tertio quaeritur de obligatione ad confessionem quantum ad modum, et quaeritur, 
 
 4. Item, in confessione est absolutio, et illa est absolutio a poena, non a culpa, sicut melius patebit infra[^4]; haec autem absolutio nulla est, nisi praecedat absolutio culpae: ergo in nullo habet illud Sacramentum efficaciam, nisi in eo qui habet gratiam. Sed qui recipit Sacramentum tenetur se disponere ad efficaciam Sacramenti, alioquin ficte accedit, et omnis talis peccat mortaliter; sed efficacia confessionis non est nisi in habente caritatem: ergo tenetur homo confiteri ex caritate.
 
+<!-- page 447 -->
+
 **Contra:**
 1. Sacramentum poenitentiae est contra morbum mortalis culpae efficax medicamentum: ergo in eo morbus ille curatur: ergo recipitur ibi salus mentis et corporis: ergo videtur, quod non oporteat ad illud afferre sanitatem, sed quaerere; ergo non oportet, quod accedat[^5] ad confessionem ex caritate, nec ad hoc tenetur.
 
 2. Item, ad opera praeceptorum et etiam virtutum, sicut continere, obedire, parentes honorare, non tenemur ex caritate[^6]: ergo videtur, quod nec ad confessionem.
-
-<!-- page 447 -->
 
 3. Item, nullus scit, se habere caritatem[^7]: ergo si tenemur confiteri ex caritate; cum nemo hoc sciat, utrum hoc fecerit, nemo est absolutus: ergo adhuc tenetur, ergo semper debet iterare. *Praeterea*, si accedit sine caritate, videtur peccare mortaliter.
 

@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Spiritus sanctus detur in propria persona an tantum in effectu"
 title_en: "Whether the Holy Spirit is given in his proper person, or only in his effect"
-printed_pages: [279, 280]
-pdf_pages: [381, 382]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 279–280"
+printed_pages: [249, 250]
+pdf_pages: [351, 352]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 249–250"
 has_scholion: true
 has_apparatus: true
 line_start: 46356
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 279 -->
+<!-- page 249 -->
 
 ### Articulus II. *De datione Spiritus sancti.*
 ### Quaestio I. *Utrum Spiritus sanctus detur in propria persona, an tantum in effectu.*
@@ -57,7 +57,7 @@ Quod detur in propria persona, sic ostenditur:
 
 **Respondeo:** Dicendum, quod *dare* est ad aliquid habendum vel possidendum; *habere* autem aliquid vel *possidere* est, cum aliquid est in facultate habentis vel possidentis. Esse autem in facultate habentis vel possidentis est *esse praesto ad fruendum vel utendum*. Perfecta autem possessio est, cum homo habet illud, quo possit uti et quo possit frui[^11]. Sed recte frui non est nisi Deo, et recte uti non contingit nisi per gratiam gratum facientem:
 
-<!-- page 280 -->
+<!-- page 250 -->
 
 ergo perfecta possessio est, in qua Deus habetur et eius gratia. Sed perfectum donum est ad perfectam possessionem: ergo non est *datum optimum et donum perfectum*, nisi detur Donum increatum, quod est Spiritus sanctus, et donum creatum, quod est gratia. Concedendum ergo est utrumque dari.
 

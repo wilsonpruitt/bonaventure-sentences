@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 219 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XII.
@@ -38,11 +39,11 @@ Haec est secunda pars, in qua Magister determinat, qualiter Spiritus sanctus pro
 
 Nam *primo* quaerit et determinat, utrum Spiritus sanctus prius procedat a Patre, et determinat, quod *non*.
 
-<!-- page 220 -->
-
 *Secundo*, utrum *principalius et plenius*, ibi: *Nunc tractandum est quod secundo quaerebatur.*
 
 *Tertio* vero determinat, utrum *proprie* a Patre procedat, et dicit quod *sic*, ibi: *Ex eodem sensu dicitur etiam proprie procedere de Patre.*
+
+<!-- page 220 -->
 
 *Quarto* determinat, utrum Spiritus sanctus *proprie procedat a Patre per Filium*, ibi: *Forte etiam iuxta hanc intelligentiam*, ubi confirmat auctoritate Hilarii, quod Spiritus sanctus mittitur a Patre per Filium et procedit.
 

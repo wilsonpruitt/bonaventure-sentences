@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 65 -->
 
 ### Quaestio II. *Utrum anima beatae Virginis sanctificata fuerit ante originalis peccati contractionem.*
@@ -63,9 +64,11 @@ habuit divinae gratiae: ergo nunquam habuit infectionem originalis culpae[^6].
 
 > Cum opinione tunc communi auctor putat esse probabilius, beatae Virginis sanctificationem fuisse post originalis peccati contractionem.
 
-**Respondeo:** Ad praedictorum intelligentiam est notandum, quod quidam dicere voluerunt, in anima gloriosae Virginis gratiam sanctificationis praevenisse maculam peccati originalis. — Rationem autem huius assignant: quia decebat animam gloriosae Virginis sanctificari excellentissime super animas aliorum Sanctorum, non solum quantum ad *abundantiam* sanctitatis, sed etiam quantum ad *accelerationem* temporis; ideo in instanti suae creationis fuit sibi gratia infusa, et in eodem instanti anima infusa est carni. Sed quia *omnium mobilium mobilior est sapientia*[^13], et « nescit tarda molimina Spiritus sancti gratia », et multo potentior est gratia quam natura; hinc est, quod effectus gratiae sanctitatis magis praevaluit in carnem quam effectus foeditatis in animam; et ideo culpam non contraxit.
+**Respondeo:** Ad praedictorum intelligentiam est notandum, quod quidam dicere voluerunt, in anima gloriosae Virginis gratiam sanctificationis praevenisse maculam peccati originalis. — Rationem autem huius assignant: quia decebat animam gloriosae Virginis sanctificari excellentissime super animas aliorum Sanctorum, non solum quantum ad *abundantiam* sanctitatis, sed etiam quantum ad *accelerationem* temporis; ideo in instanti suae creationis fuit sibi gratia infusa, et in eodem instanti anima infusa est carni. Sed quia *omnium mobilium mobilior est sapientia*[^13], et « nescit tarda molimina Spiritus sancti gratia », et multo potentior
 
 <!-- page 67 -->
+
+est gratia quam natura; hinc est, quod effectus gratiae sanctitatis magis praevaluit in carnem quam effectus foeditatis in animam; et ideo culpam non contraxit.
 
 Haec autem positio videtur posse fulciri multiplici congruentia, tum propter *Christi praecipuum honorem*, quem decebat de matre purissima fieri; tum propter *Virginis praerogativam singularem*, quae debuit in dignitate sanctificationis ceteros Sanctos et Sanctas praeire; tum etiam propter *ordinis decorem*, ut, sicut fuit persona[^14] immunis ab originali et in carne et in anima, sive in causa et in effectu, et persona utroque modo habens originale, sic esset persona media, quae quodam modo haberet et quodam modo non haberet; et ista est beata Virgo, quae mediatrix est inter nos et Christum, sicut Christus inter nos et Deum.
 

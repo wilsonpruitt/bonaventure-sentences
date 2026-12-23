@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 149 -->
 
 ### Articulus I. *De idoneitate ex parte baptizati.*
@@ -51,9 +52,11 @@ Et quod aliquis possit baptizari in utero, ostenditur sic.
 
 Fuerunt enim qui dixerunt, quod ratio sumitur ex parte *aequitatis divini iudicii*, quae[^6] « nec parvulum nec adultum iustificat sine aliquantula poena; et ideo debuit circa parvulum aliquid fieri poenale ad hoc, ut iustificaretur; et illud dicunt fuisse omni tempore. » — Sed ista ratio non videtur conveniens, quia non est generalis. Nam tempore legis naturae, ut dicit Gregorius[^7], iustificabantur in sola fide parentum. Praeterea, esto quod parvulus baptizetur in aqua calida sive tepida, potius esset ei solatium quam poena, et ita haec ratio non sufficit.
 
+Fuerunt alii, qui dixerunt, quod ratio sumitur ex parte *Sacramenti.* Quia enim in originali peccato et est caro infecta et anima deformata; ideo Sacramentum baptismi duo habet, scilicet aquam et Spiritum, ut
+
 <!-- page 150 -->
 
-Fuerunt alii, qui dixerunt, quod ratio sumitur ex parte *Sacramenti.* Quia enim in originali peccato et est caro infecta et anima deformata; ideo Sacramentum baptismi duo habet, scilicet aquam et Spiritum, ut dicit Damascenus[^8], et quodam modo est ibi purificatio et generatio carnis et spiritus: et ideo non tantum praesupponit nativitatem *in utero*, quae est in infusione animae, verum etiam nativitatem *ex utero*, quae est in egressu. — Et ista quidem ratio bona est, sed particularis, quia non valet ad remedium legis naturae, quod non respiciebat parvuli carnem[^9].
+dicit Damascenus[^8], et quodam modo est ibi purificatio et generatio carnis et spiritus: et ideo non tantum praesupponit nativitatem *in utero*, quae est in infusione animae, verum etiam nativitatem *ex utero*, quae est in egressu. — Et ista quidem ratio bona est, sed particularis, quia non valet ad remedium legis naturae, quod non respiciebat parvuli carnem[^9].
 
 Fuerunt et alii, qui sumserunt rationem ex parte *culpae.* Quia enim culpa originalis contracta est ex carne infecta et ex carne parentum secundum actum generationis; totum tempus generationis et cibationis ex illa carne infecta, ut puta ex sanguine menstruo, est tempus deputatum peccato, non remedio: et ideo ante necesse est, a carne matris parvulum separari, et totam generationis actionem consummari, quam superveniat benedictio, quoniam illud totum est tempus maledictionis. — Et ista quidem ratio bona est, nisi etiam repugnaret sanctificationi, quoniam ibi datur gratia mundans a culpa originali.
 

@@ -24,13 +24,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 159 -->
 
 ### Quaestio II. *Utrum modus unionis duarum naturarum sit singularis, an reperiatur aliquis unionis modus ei consimilis.*
 
 Secundo quaeritur de illa unione quantum ad modum; et est quaestio, utrum modus illius unionis sit singularis, an reperiatur aliquis unionis modus ei consimilis. Et quod sit singularis, videtur:
 
-1. (*Fundamenta.*) *Auctoritate* ipsius Algazelis in sua Metaphysica[^3], ubi ponit modos unius. Ibi enim dividit *unum simpliciter* et *unum secundum quid*. Unum sim<!-- page 160 -->pliciter dividit in tres differentias: primo in unum, (*Modi unius.*) in quo non est multitudo nec actu nec potentia, ut punctus et unitas; secundo in unum, in quo non est multitudo actu, quamvis sit potentia, sicut est linea; tertio in unum, in quo est multitudo actu et potentia, ut lectus et membrum, in quibus sunt actu multa. Unum autem secundum quid in quinque differentias habet dividi, videlicet: in unum genere, ut est homo et bos; in unum specie, ut Socrates et Plato; in unum accidente, ut est nix et cerussa; in unum proportione, ut sunt auriga et nauta; in unum subiecto, sicut dulce et album in aliqua substantia una. Sed nullo istorum modorum, ut patet discurrenti per singula, est illa unio, quae est in Christo: ergo videtur, quod modus illius unionis excedat omnes unionis modos.
+1. (*Fundamenta.*) *Auctoritate* ipsius Algazelis in sua Metaphysica[^3], ubi ponit modos unius. Ibi enim dividit *unum simpliciter* et *unum secundum quid*. Unum simpliciter dividit in tres differentias: primo in unum, (*Modi unius.*) in quo non est multitudo nec actu nec potentia, ut punctus et unitas; secundo in unum, in quo non est multitudo actu, quamvis sit potentia, sicut est linea; tertio in unum, in quo est multitudo actu et potentia, ut lectus et membrum, in quibus sunt actu multa. Unum autem secundum quid in quinque differentias
+
+<!-- page 160 -->
+
+habet dividi, videlicet: in unum genere, ut est homo et bos; in unum specie, ut Socrates et Plato; in unum accidente, ut est nix et cerussa; in unum proportione, ut sunt auriga et nauta; in unum subiecto, sicut dulce et album in aliqua substantia una. Sed nullo istorum modorum, ut patet discurrenti per singula, est illa unio, quae est in Christo: ergo videtur, quod modus illius unionis excedat omnes unionis modos.
 
 2. Item, hoc ipsum videtur auctoritate Aristotelis, qui dividit unum in *Prima Philosophia*[^1b] (*Modi unius sec. Aristot.*) in *unum per se* et *unum per accidens*. Unum per accidens dicitur sicut duo accidentia in uno subiecto. Unum autem per se dicitur decem modis, scilicet continuatione, quorum terminus unus; unum specie vel forma, ut Socrates et Plato in homine; unum genere, ut homo et bos in animali; unum definitione, ut illa quae habent eandem definitionem, vel quorum unum est definitio alterius; unum indivisibilitate, ut punctus; unum numero, ut singulare; unum simplicitate vel essentia, ut universale[^2b]; unum totalitate vel perfectione, ut circulus; unum proportione, ut auriga et nauta; unum materia, ut omnia corporalia. Sed nullo istorum modorum est unio in persona in Christo: ergo videtur, quod sit unio modo singulari et proprio.
 
@@ -43,7 +48,11 @@ Secundo quaeritur de illa unione quantum ad modum; et est quaestio, utrum modus 
 
 2. Item, illa unitas, qua Verbum est unitum carni, est unitas personalis, sicut supra[^9b] ostensum est; sed unitas illa, qua anima unitur carni, quae est unitas nativa, est unitas personalis: ergo videtur, quod illa unitas communis sit cum aliis creaturis.
 
-3. Item, unitas illa, qua Deus unitur carni, est ex summa potestate Dei — unde in quadam Sequentia[^1c]: « Potestate, non natura, fit Creator creatura »:<!-- page 161 --> — ergo videtur, quod illa sit unitas potestativa; sed ille modus competit et reperitur in creatura: ergo etc.
+3. Item, unitas illa, qua Deus unitur carni, est ex summa potestate Dei — unde in quadam Sequentia[^1c]: « Potestate, non natura, fit Creator creatura »:
+
+<!-- page 161 -->
+
+— ergo videtur, quod illa sit unitas potestativa; sed ille modus competit et reperitur in creatura: ergo etc.
 
 4. Item, aut illa unio, qua divinitas unitur humanitati, est naturalis, aut gratuita; si naturalis: ergo continetur sub unitatibus illis, quae a Philosopho[^2c] assignantur; si gratuita: ergo cum unitas gratuita sit unitas votiva, sicut dicit Bernardus, videtur, quod iste modus unitatis divinae non faciat specialem unitatis differentiam.
 
@@ -66,7 +75,11 @@ Et ideo concedendum est, quod talis unio superexcellit[^6c] (*Conclusio 3.*) omn
 
 *Ad 4.* Ad illud quod obiicitur, quod est similis unitati votivae, cum sit per gratiam; dicendum, quod est alia gratiae differentia, qua anima unitur Deo per caritatem perfectam, et qua natura humana unitur Verbo in unitatem personae; nec tantum quantum ad hoc est differentia, sed etiam quantum ad vinculum et quantum ad terminum; et ideo ista unio facit singularem modum[^7c].
 
-Si autem quaeratur sufficientia unitatum modorum assignatorum; (*Quaestio incidens.*) dicendum, quod ista quaestio alibi[^8c] habet suum locum, et singula suis locis tractanda sunt. (*Solvitur ex parte.*) Illorum tamen novem modorum unitatum, quos Bernardus assignat, potest sic sumi sufficientia. Est enim unitas naturalis et gratuita, et unitas super utramque constituta. (*Unitas naturalis.*) Unitas autem naturalis est in quadruplici differentia. Quaedam enim est per aggregationem rerum differentium distinctarum, sicut unitas collectiva. Quaedam[^9c] est per colligationem rerum formaliter differentium, sive partium heterogenearum; et sic est unitas constitutiva. Quaedam per coniunctionem differentium sexu, operatione convenientium; et sic est unitas coniugativa. Quaedam per unionem differentium naturarum in unionem concurrentium; et sic est unitas nativa. (*Unitas gratuita.*) — Unitas autem gratuita similiter quatuor habet differentias: aut enim est unitas eiusdem animae ad se secundum statuum diversitatem, et sic est<!-- page 162 --> unitas potestativa; aut multorum hominum ad invicem secundum caritatem, et sic est unitas consentanea; aut animae ad Deum per voluntatis conformitatem, et sic est unitas votiva; aut humanae naturae ad divinam secundum personae unitatem, et sic est unitas dignativa. (*Unitas super utramque constituta.*) — Unitas autem super utramque constituta, videlicet super naturalem et gratuitam, est una sola, videlicet unitas Trinitatis, quam quidem unam esse decet solam, ut in ea sit status omnium unitatum.
+Si autem quaeratur sufficientia unitatum modorum assignatorum; (*Quaestio incidens.*) dicendum, quod ista quaestio alibi[^8c] habet suum locum, et singula suis locis tractanda sunt. (*Solvitur ex parte.*) Illorum tamen novem modorum unitatum, quos Bernardus assignat, potest sic sumi sufficientia. Est enim unitas naturalis et gratuita, et unitas super utramque constituta. (*Unitas naturalis.*) Unitas autem naturalis est in quadruplici differentia. Quaedam enim est per aggregationem rerum differentium distinctarum, sicut unitas collectiva. Quaedam[^9c] est per colligationem rerum formaliter differentium, sive partium heterogenearum; et sic est unitas constitutiva. Quaedam per coniunctionem differentium sexu, operatione convenientium; et sic est unitas coniugativa. Quaedam per unionem differentium naturarum in unionem concurrentium; et sic est unitas nativa. (*Unitas gratuita.*) — Unitas autem gratuita similiter quatuor habet differentias: aut enim est unitas eiusdem animae ad se secundum statuum diversitatem, et sic est
+
+<!-- page 162 -->
+
+unitas potestativa; aut multorum hominum ad invicem secundum caritatem, et sic est unitas consentanea; aut animae ad Deum per voluntatis conformitatem, et sic est unitas votiva; aut humanae naturae ad divinam secundum personae unitatem, et sic est unitas dignativa. (*Unitas super utramque constituta.*) — Unitas autem super utramque constituta, videlicet super naturalem et gratuitam, est una sola, videlicet unitas Trinitatis, quam quidem unam esse decet solam, ut in ea sit status omnium unitatum.
 
 ### Scholion
 
@@ -79,13 +92,18 @@ Si autem quaeratur sufficientia unitatum modorum assignatorum; (*Quaestio incide
 ---
 
 ## English
+
 <!-- page 159 -->
 
 ### Question II. *Whether the mode of the union of the two natures is singular, or whether some mode of union like it is to be found.*
 
 Secondly, inquiry is made concerning that union with respect to its mode; and the question is whether the mode of that union is singular, or whether some mode of union like it is to be found. And that it is singular seems to be the case:
 
-1. (*Fundamenta.*) By the *authority* of Algazel himself in his *Metaphysics*[^3], where he sets out the modes of the one. For there he divides *the one absolutely* and *the one in a qualified sense*. The one absolutely he divides<!-- page 160 --> into three differences: first into a one (*The modes of the one.*) in which there is no multitude either in act or in potency, as a point and a unit; secondly into a one in which there is no multitude in act, although there is in potency, as is a line; thirdly into a one in which there is a multitude both in act and in potency, as a bed and a limb, in which there are many things in act. But the one in a qualified sense is to be divided into five differences, namely: into a one in genus, as a man and an ox; into a one in species, as Socrates and Plato; into a one in accident, as snow and white-lead; into a one in proportion, as a charioteer and a sailor; into a one in subject, as the sweet and the white in some one substance. But by none of these modes, as is plain to one running through them singly, is that union which is in Christ: therefore it seems that the mode of that union exceeds all the modes of union.
+1. (*Fundamenta.*) By the *authority* of Algazel himself in his *Metaphysics*[^3], where he sets out the modes of the one. For there he divides *the one absolutely* and *the one in a qualified sense*. The one absolutely he divides into three differences: first into a one (*The modes of the one.*) in which there is no multitude either in act or in potency, as a point and a unit; secondly into a one in which there is no multitude in act, although there is in potency, as is a line; thirdly into a one in which there is a multitude both in act and in potency, as a bed and a limb, in which there are many things in act.
+
+<!-- page 160 -->
+
+But the one in a qualified sense is to be divided into five differences, namely: into a one in genus, as a man and an ox; into a one in species, as Socrates and Plato; into a one in accident, as snow and white-lead; into a one in proportion, as a charioteer and a sailor; into a one in subject, as the sweet and the white in some one substance. But by none of these modes, as is plain to one running through them singly, is that union which is in Christ: therefore it seems that the mode of that union exceeds all the modes of union.
 
 2. Likewise, this same thing seems to hold by the authority of Aristotle, who in the *First Philosophy*[^1b] divides the one (*The modes of the one according to Aristotle.*) into *one per se* and *one per accidens*. One per accidens is said as two accidents in one subject. But one per se is said in ten modes, namely: by continuation, of which the terminus is one; one in species or form, as Socrates and Plato in man; one in genus, as a man and an ox in animal; one in definition, as those things which have the same definition, or of which one is the definition of the other; one in indivisibility, as a point; one in number, as a singular; one in simplicity or essence, as a universal[^2b]; one in totality or perfection, as a circle; one in proportion, as a charioteer and a sailor; one in matter, as all corporeal things. But by none of these modes is the union in the person in Christ: therefore it seems that it is a union in a singular and proper mode.
 
@@ -98,7 +116,11 @@ Secondly, inquiry is made concerning that union with respect to its mode; and th
 
 2. Likewise, that unity by which the Word is united to the flesh is a personal unity, as was shown above[^9b]; but that unity by which the soul is united to the flesh, which is the native unity, is a personal unity: therefore it seems that that unity is common with other creatures.
 
-3. Likewise, that unity by which God is united to the flesh is from the highest power of God — whence in a certain Sequence[^1c]: « By power, not by nature, the Creator becomes a creature »:<!-- page 161 --> — therefore it seems that it is a potestative unity; but that mode is found and met with in a creature: therefore etc.
+3. Likewise, that unity by which God is united to the flesh is from the highest power of God — whence in a certain Sequence[^1c]: « By power, not by nature, the Creator becomes a creature »:
+
+<!-- page 161 -->
+
+— therefore it seems that it is a potestative unity; but that mode is found and met with in a creature: therefore etc.
 
 4. Likewise, either that union, by which the divinity is united to the humanity, is natural or gratuitous; if natural: then it is contained under those unities which are assigned by the Philosopher[^2c]; if gratuitous: then, since the gratuitous unity is the votive unity, as Bernard says, it seems that this mode of the divine unity does not make a special difference of unity.
 
@@ -121,7 +143,11 @@ And therefore it must be conceded that such a union superexcels[^6c] (*Conclusio
 
 *To 4.* To that which is objected, that it is like the votive unity, since it is through grace; it must be said that there is another difference of grace, by which the soul is united to God through perfect charity, and by which the human nature is united to the Word into the unity of the person; nor is there only a difference as to this, but also as to the bond and as to the terminus; and therefore this union makes a singular mode[^7c].
 
-But if it be asked concerning the sufficiency of the modes of unity assigned; (*An incidental question.*) it must be said that this question has its place elsewhere[^8c], and the singulars are to be treated in their own places. (*Resolved in part.*) Nevertheless, of those nine modes of unities which Bernard assigns, the sufficiency can be gathered thus. For there is a natural and a gratuitous unity, and a unity constituted over both. (*Natural unity.*) But the natural unity is in a fourfold difference. For one is by an aggregation of distinct differing things, as the collective unity. One[^9c] is by a binding-together of things formally differing, or of heterogeneous parts; and thus it is the constitutive unity. One is by a conjunction of things differing in sex, agreeing in operation; and thus it is the conjugal unity. One is by a union of differing natures concurring into one union; and thus it is the native unity. (*Gratuitous unity.*) — But the gratuitous unity likewise has four differences: for either it is a unity of the same soul to itself according to the diversity of states, and thus it is<!-- page 162 --> the potestative unity; or of many men to one another according to charity, and thus it is the consentaneous unity; or of the soul to God through conformity of will, and thus it is the votive unity; or of the human nature to the divine according to the unity of the person, and thus it is the dignative unity. (*Unity constituted over both.*) — But the unity constituted over both, namely over the natural and the gratuitous, is one alone, namely the unity of the Trinity, which alone indeed it befits to be one, that in it may be the rest of all unities.
+But if it be asked concerning the sufficiency of the modes of unity assigned; (*An incidental question.*) it must be said that this question has its place elsewhere[^8c], and the singulars are to be treated in their own places. (*Resolved in part.*) Nevertheless, of those nine modes of unities which Bernard assigns, the sufficiency can be gathered thus. For there is a natural and a gratuitous unity, and a unity constituted over both. (*Natural unity.*) But the natural unity is in a fourfold difference. For one is by an aggregation of distinct differing things, as the collective unity. One[^9c] is by a binding-together of things formally differing, or of heterogeneous parts; and thus it is the constitutive unity. One is by a conjunction of things differing in sex, agreeing in operation; and thus it is the conjugal unity. One is by a union of differing natures concurring into one union; and thus it is the native unity. (*Gratuitous unity.*) — But the gratuitous unity likewise has four differences: for either it is a unity of the same soul to itself according to the diversity of states, and thus it is
+
+<!-- page 162 -->
+
+the potestative unity; or of many men to one another according to charity, and thus it is the consentaneous unity; or of the soul to God through conformity of will, and thus it is the votive unity; or of the human nature to the divine according to the unity of the person, and thus it is the dignative unity. (*Unity constituted over both.*) — But the unity constituted over both, namely over the natural and the gratuitous, is one alone, namely the unity of the Trinity, which alone indeed it befits to be one, that in it may be the rest of all unities.
 
 ### Scholion
 

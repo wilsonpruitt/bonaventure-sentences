@@ -7,9 +7,9 @@ pars: 1
 type: divisio
 title_la: "Divisio textus distinctionis XVII partis primae"
 title_en: "Division of the text of Distinction XVII, Part 1"
-printed_pages: [291]
-pdf_pages: [393]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 291"
+printed_pages: [291, 292]
+pdf_pages: [393, 394]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 291–292"
 has_scholion: false
 has_apparatus: true
 line_start: 52652
@@ -47,7 +47,11 @@ Prima iterum pars habet duas: in prima, missionem Spiritus sancti invisibilem no
 
 Item, prima pars, in qua notificat, habet duas, in quarum prima praedicit suam intentionem, ibi: *Iam nunc accedamus ad assignandam*; in secunda, supposito, quod Spiritus sanctus sit amor, quo diligimus Deum et proximum, ostendit, ipsum invisibiliter mitti, quando in nobis efficit hunc effectum; et hoc facit ibi: *Hoc autem ut intelligibilius doceri* etc.
 
-*Ne autem in tanta re.* Haec est[^2] secunda pars, in qua positionem suam confirmat; et dividitur haec pars in quatuor partes. In prima ostendit, quod amor, quo diligimus Deum, est Deus, et[^3] similiter amor, quo diligimus proximum. In secunda vero ostendit, quod amor ille proprie est Spiritus sanctus, ibi: *Cum autem fraterna dilectio sit Deus* etc. In tertia ostendit, quod Spiritus sanctus est caritas, non causaliter, sed essentialiter et formaliter loquendo, ibi: *Sed ne forte aliquis dicat, illud dictum*. Quarto et ultimo concludit[^4], tanquam manifestatum iam, quod Spiritus sanctus tunc mittitur invisibiliter, quando nos facit Dei et proximi dilectores, ibi: *Ex praedictis clarescit, quod Spiritus sanctus caritas est* etc.
+*Ne autem in tanta re.* Haec est[^2] secunda pars, in qua positionem
+
+<!-- page 292 -->
+
+suam confirmat; et dividitur haec pars in quatuor partes. In prima ostendit, quod amor, quo diligimus Deum, est Deus, et[^3] similiter amor, quo diligimus proximum. In secunda vero ostendit, quod amor ille proprie est Spiritus sanctus, ibi: *Cum autem fraterna dilectio sit Deus* etc. In tertia ostendit, quod Spiritus sanctus est caritas, non causaliter, sed essentialiter et formaliter loquendo, ibi: *Sed ne forte aliquis dicat, illud dictum*. Quarto et ultimo concludit[^4], tanquam manifestatum iam, quod Spiritus sanctus tunc mittitur invisibiliter, quando nos facit Dei et proximi dilectores, ibi: *Ex praedictis clarescit, quod Spiritus sanctus caritas est* etc.
 
 ### TRACTATIO QUAESTIONUM.
 

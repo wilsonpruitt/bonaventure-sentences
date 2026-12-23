@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 931 -->
 
 ### Articulus II.
@@ -47,9 +48,11 @@ Tertio quaeritur, utrum bonitas operum addat ad bonae intentionis meritum quantu
 
 4. Item, peccatum non est magis efficax ad merendum poenam, quam sit bonum opus ad merendum gloriam[^8]; sed peccatum sequens, additum praecedenti, si sit aequale ei, meretur duplo maiorem poenam: ergo bonum opus, additum praecedenti, meretur duplo maiorem gloriam.
 
-5. Item, qui servit homini, quanto diutius ei servit, tanto maiorem assequitur mercedem: si ergo Deus in retribuendo et est iustior et liberalior, quam sit homo; videtur, quod quanto aliquis in pluribus ei servit et quanto plura opera pro Christo facit, tanto maiorem ab ipso recipiat retributionem.
+5. Item, qui servit homini, quanto diutius ei servit, tanto maiorem assequitur mercedem: si ergo Deus in retribuendo et est iustior et liberalior, quam
 
 <!-- page 932 -->
+
+sit homo; videtur, quod quanto aliquis in pluribus ei servit et quanto plura opera pro Christo facit, tanto maiorem ab ipso recipiat retributionem.
 
 6. Item, iste qui multiplicat opera bona, *seminat in terra bona*[^9]: ergo necessario oportet, quod aliquem fructum praemii ex eo accipiat, aut igitur praemium substantiale, aut accidentale, aut aureae, aut aureolae. Sed non aureolae, cum illa debeatur operibus excellentibus: ergo recipiet maius praemium substantiale sive aureae.
 

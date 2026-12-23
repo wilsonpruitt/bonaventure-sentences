@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum sit ponere totum universale."
 title_en: "Whether a universal whole is to be posited"
-printed_pages: [357, 358, 359, 360]
-pdf_pages: [459, 460, 461, 462]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 357–360"
+printed_pages: [357, 358, 359]
+pdf_pages: [459, 460, 461]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 357–359"
 has_scholion: true
 has_apparatus: true
 line_start: 62532
@@ -82,8 +82,6 @@ Quoniam igitur in divinis non est additio ad materiam nec tractio in[^21] partem
 4. Ad illud quod quaeritur, utrum eodem sit[^24] communicabile et incommunicabile; dicendum, quod alio et alio; quia, sicut dicit Augustinus[^25], «alio est Deus, et alio Pater»; sed non alio et alio secundum *rem*, sed secundum *rationem*: quia deitate est Deus, paternitate Pater, et paternitas non est aliud re ab essentia, quoniam paternitas est essentia; est tamen aliud ratione. Et quia ablativus dicit rationem, ideo non eodem est Deus, quo Pater[^26]. — Et si obiicias: aut rationi illi respondet aliquid in re, aut nihil; dicendum, quod ratio illa per comparationem ad essentiam non est nisi modus, sed per comparationem ad aliam personam est res. Et hoc patet, quoniam habere essentiam ab alio et non habere non dicit rem aliam, sed solum modum; habere autem ab alio et habere non ab alio dicit realem differentiam, quia nulla res est a se et ab alio[^27].
 
 5. Ad illud quod ultimo obiicitur de simplici, dicendum, quod est simplex possibile ad additionem, et tali modo universale est simplex; alio modo simplex, quia privat compositionem et additionem, et haec repugnantia non consonat universalitati: et tali modo divina essentia est simplex, quae nullo modo trahibilis est in partem per additionem, sicut trahitur universale: et ideo non est universale.
-
-<!-- page 360 -->
 
 ### Scholion
 

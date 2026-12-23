@@ -9,9 +9,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum de notionibus sive proprietatibus liceat contrarie opinari."
 title_en: "Whether it is permitted to hold opposing opinions concerning the notions or properties"
-printed_pages: [478, 479]
-pdf_pages: [68, 69]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 478–479"
+printed_pages: [477, 478, 479]
+pdf_pages: [67, 68, 69]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 477–479"
 has_apparatus: true
 has_scholion: true
 line_start: 5971
@@ -29,7 +29,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 478 -->
+<!-- page 477 -->
 
 ### QUAESTIO IV. *Utrum de notionibus sive proprietatibus liceat contrarie opinari.*
 
@@ -53,7 +53,11 @@ Et quod non, videtur:
 
 3. Item, cum proprietates sint ipse Deus, qui dicit vel credit, quod non sunt proprietates esse vel non esse quod sunt, dicit de Deo quod non est; sed qui dicit, Deum non esse quod est, vel e converso, errat errore peccati: ergo cum alter sic[^6] opinantium sit huiusmodi, ergo etc.
 
-4. Item, sicut dicit Augustinus[^7]: «Non solum ille mentitur qui dicit falsum, sed etiam qui asserit dubium»; sed uterque opinantium dicit quid dubium, quia nulla opinio duorum est certa: ergo mentitur uterque. Sed qui mentitur circa Deum peccat mortaliter vel venialiter, sed ut plus mortaliter: ergo uterque peccat.
+4. Item, sicut dicit Augustinus[^7]: «Non solum ille mentitur qui dicit falsum, sed etiam qui asserit dubium»; sed uterque opinantium dicit quid dubium, quia nulla opinio duorum est certa: ergo mentitur uterque. Sed qui mentitur circa Deum
+
+<!-- page 478 -->
+
+peccat mortaliter vel venialiter, sed ut plus mortaliter: ergo uterque peccat.
 
 > **CONCLUSIO.** *In iis quae circa notiones ab Ecclesia non sunt determinata, licet contraria opinari, non autem praesumtuose asserere.*
 
@@ -62,8 +66,6 @@ Et quod non, videtur:
 Circa ea quae sunt de necessitate fidei, opinari contraria simpliciter est peccatum in altero, scilicet qui falsum opinatur. Et si sit simplex opinio, est peccatum erroris; si autem assertio et defensio, non tantum error, sed haeresis dicenda est.
 
 In his autem quae sunt de certitudine Scripturae, ignorantes Scripturas licet contrarie opinari; nec est culpa, ut si unus simplex homo credat, quod Iacob fuit pater Isaac, alter non, sed e converso. Et primus, licet quidem hoc suspicetur vel opinetur, non peccat[^10], quia ignorat Scripturam. Scientes autem Scripturam non licet, immo alter peccat si simpliciter opinetur. Si autem defendat, haereticus est iudicandus, quoniam contradicit Scripturae sacrae.
-
-<!-- page 479 -->
 
 In his autem quae sunt annexa fidei vel Scripturae, aut una opinio sequitur ad fidem et Scripturam, et ad alteram sequitur oppositum; et tunc dicendum, quod ante pertractationem[^11] licet contrarie opinari, sed post pertractationem non licet, immo peccatum est, sicut fuit de opinione Porretani circa proprietates. Dicebat enim, illas non esse Deum, et ad hoc consequitur contrarium fidei. Cum enim Ecclesia adoret proprietatem, tunc adoraret non Deum et non Deus esset adorandus. Unde si, postquam ostensum est sibi inconveniens, non retractasset errorem, fuisset ab Ecclesia haereticus iudicatus; sed retractavit in concilio Rhemensi, ut dicit Bernardus[^12]. — In his autem quae sunt annexa fidei et non sequuntur nec repugnant[^13], quia dubia sunt, licet opinari; sed non licet asserere, quia opinari est rationis conferentis, sed asserere dubium circa Deum est rationis superbientis.
 
@@ -76,6 +78,8 @@ In his autem quae sunt annexa fidei vel Scripturae, aut una opinio sequitur ad f
 *2.* Ad illud quod obiicitur, quod error ille est periculosus; dicendum, quod verum est, in quantum est contrarius fidei; sed si est de his quae non spectant ad fidem, non est verum.
 
 *3.* Ad illud quod obiicitur, quod peccat qui dicit, Deum non esse quod est etc.; dicendum, quod illud verum est, si sit determinatum per fidem vel Scripturam; aliter non peccat, nisi asserat vel defendat.
+
+<!-- page 479 -->
 
 *4.* Ad illud quod ultimo obiicitur, dicendum, quod concedendum est. Nam qui propria auctoritate de Deo asserit vel affirmat, quod nec Scriptura nec fides dicit nec ad eas sequitur, praesumtuosus est iudicandus etiam si verum dicat; et si dubitat corde et affirmat ore, mendax est; si utroque modo asserit, superbus est.
 

@@ -24,6 +24,7 @@ format_version: 1
 # bon-sent-II-d3-p2-a2-q2
 
 ## Latin
+
 <!-- page 122 -->
 
 ### QUAESTIO II.
@@ -74,9 +75,11 @@ Si autem quaeratur ratio huius, sane dici potest, quod divina lux propter sui em
 
 4. Ad illud quod obiicitur, quod aut per speciem, aut per essentiam etc.; dicendum, quod adhuc est tertius modus cognoscendi, scilicet per effectus. Cognoscitur autem Deus per effectus visibiles et per substantias spirituales et per influentiam luminis connaturalis potentiae cognoscenti, quod «est similitudo quaedam Dei non abstracta, sed infusa, inferior Deo, quia in inferiori natura», sicut dicit Augustinus in nono de Trinitate, et habitum est in primo[^15]. Et ita respondetur illi rationi, quod procedit ex divisione insufficienti.
 
-5. Ad illud quod obiicitur de velatione, dicendum, quod non posse pertingere ad alicuius cognitionem, hoc est dupliciter: vel propter cordis obscuritatem, vel propter cognoscibilis profunditatem. Si primo modo, sic dicitur impediri velatione; si secundo modo, sic impeditur non propter interpositionem velaminis, sed propter sublimitatem cognoscibilis. Primo modo impeditur homo peccator, secundo modo Angelus. Unde nec videbat sub velamine aenigmatis, nec tamen facie ad faciem, quia medium est inter utrumque, videlicet Deum videre in speculo absque aenigmate[^16].
+5. Ad illud quod obiicitur de velatione, dicendum, quod non posse pertingere ad alicuius cognitionem, hoc est dupliciter: vel propter cordis obscuritatem, vel propter cognoscibilis profunditatem. Si primo modo, sic dicitur impediri velatione; si secundo modo, sic impeditur non propter interpositionem velaminis, sed propter sublimitatem cognoscibilis. Primo modo impeditur homo peccator, secundo modo Angelus. Unde nec videbat sub velamine aenigmatis, nec tamen
 
 <!-- page 124 -->
+
+facie ad faciem, quia medium est inter utrumque, videlicet Deum videre in speculo absque aenigmate[^16].
 
 6. Ad illud quod obiicitur, quod aut cognoscebat Deum per medium, aut sine medio; dicendum, quod per medium, scilicet per effectum: non quia illud medium magis esset proportionale Deo, sed quia magis erat proportionale intellectui angelico; unde naturaliter videbatur per speculum et per vestigium, quamvis non per aenigma. Nec illud est contra Augustinum, quia, sicut infra melius patebit[^17], Augustinus vult, quod inter mentem et Deum non cadit medium in ratione causae efficientis, vel influentis, cadit tamen medium manuductionis, quod tamen non habet rationem medii proprie, quia magis subservit potentiae cognoscenti, quam praesit.
 
@@ -87,6 +90,7 @@ I. Conclusio et principia hic clare exposita conveniunt cum iis quae dicuntur in
 II. Consentiunt quoad conclusionem: Alex. Hal., S. p. II. q. 23. m. 3, et q. 24. m. 1. — Scot., hic q. 9; Report. hic q. 4; IV. Sent. d. 49. q. 2. et 11. — S. Thom., II. Sent. d. 23. q. 2. a. 1; IV. Sent. d. 49. q. 2. a. 6; S. I. q. 56. a. 3; S. c. Gent. III. c. 49; de Verit. q. 8. a. 5. — B. Albert., S. p. II. tr. 4. q. 14. a. 2. partic. 2. et quaest. incid. — Petr. a Tar., hic q. 4. a. 1. quaestiunc. 1. — Richard. a Med., II. Sent. d. 4. a. 1. q. 1. — Aegid. R., I. Sent. d. 4. q. 1. a. 1. — Henr. Gand., Quodl. 4. q. 9. — Durand., I. Sent. Prolog. q. 3. — Dionys. Carth., hic q. 6. — Biel, hic q. 2. circa finem.
 
 ## English
+
 <!-- page 122 -->
 
 ### QUESTION II.

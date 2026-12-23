@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Quid sint in divinis proprietates personarum."
 title_en: "What the properties of the persons are in divine matters"
-printed_pages: [454, 455, 456]
-pdf_pages: [44, 45, 46]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 454–456"
+printed_pages: [455, 456]
+pdf_pages: [45, 46]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 455–456"
 has_apparatus: true
 has_scholion: true
 line_start: 3700
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 454 -->
+<!-- page 455 -->
 
 ### QUAESTIO II. *Quid sint in divinis proprietates personarum.*
 
@@ -45,8 +45,6 @@ Secundo quaeritur de proprietatibus, quid sint. Et quod sint relationes, videtur
 **Contra:**
 
 1. Sicut paternitas est relatio, ita magnitudo quantitas, et ita bonitas qualitas; sed magnitudo Dei non est quantitas, nec bonitas qualitas[^5]: ergo nec paternitas est relatio. Sed paternitas est proprietas: ergo etc. Si dicas, quod non est simile, quia alia transeunt in substantiam, relatio non; contrarium ostenditur primo sic:
-
-<!-- page 455 -->
 
 2. Sicut quantitas est unum genus accidentis[^6] distinctum a substantia, ita et relatio; sed quia in Deo non cadit diversitas, ideo necessario genus quantitatis transit in substantiam, cum ibi non sit accidens nec diversitas generum: ergo pari ratione relatio.
 

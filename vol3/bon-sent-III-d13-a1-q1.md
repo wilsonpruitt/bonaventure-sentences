@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 276 -->
 
 ### Articulus I. *De gratia Christi ut singularis personae.*
@@ -45,9 +46,11 @@ Circa primum sic proceditur et quaeritur, utrum in Christo gratia singularis per
 
 3. Item, ad hoc datur nobis gratia singularis personae, ut per illam efficiamur Deo similes; sed ille non tantum est Deo similis, immo etiam Deus: ergo videtur, quod non egeat dono creatae gratiae[^p276-8].
 
-4. Item, Verbum increatum, unitum animae Christi et eius potentiis, potest eas efficacissime regere et ad bona perficienda elevare; sed non oportet fieri per plura quod sufficienter et perfecte fieri potest per pauciora[^p277-1]: videtur ergo, quod in Christo non sit ponenda gratia creata.
+4. Item, Verbum increatum, unitum animae Christi et eius potentiis, potest eas efficacissime regere et ad bona perficienda elevare; sed non oportet
 
 <!-- page 277 -->
+
+fieri per plura quod sufficienter et perfecte fieri potest per pauciora[^p277-1]: videtur ergo, quod in Christo non sit ponenda gratia creata.
 
 > **Conclusio.** In Christo ponendum est donum gratiae, quae dicitur singularis personae, et quae est donum creatum.
 

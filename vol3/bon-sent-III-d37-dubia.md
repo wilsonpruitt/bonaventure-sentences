@@ -22,15 +22,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 829 -->
 
 # DUBIA CIRCA LITTERAM MAGISTRI.
 
 ### Dub. I.
 
-In parte ista sunt quaestiones circa litteram, et primo quaeritur de his quae dicuntur in explicatione primi mandati. Dicit enim Origenes, quod *idolum est quod nihil habet simile sui.* Hoc enim videtur esse falsum, quia idolum est fabricatum ab artifice, artifex autem non fabricat nisi secundum similitudinem, quam habet in anima; sed « nihil est in intellectu, quod prius non fuerit in sensu[^1] »: nihil autem est in sensu, quod non fuerit in re extra: ergo videtur, quod idolum nullum sit, quod non habeat similitudinem in rebus exterioribus. — Item, videtur falsum dicere in hoc quod subdit, quod idolum nihil est, quia *nihil habet simile:* quoniam, si aliquis artifex facit aliquod novum, cuius non est reperire similitudinem extra, non propter hoc non est aliquid. — Item, omne artificiatum est aliquid; sed idolum est artificiatum: ergo est aliquid. Quomodo ergo dicitur, quod idolum nihil est? — Item, facere idola et sculptilia, hoc est solum artificum: ergo videtur, quod mandatum illud non se extendat nisi ad artifices.
+In parte ista sunt quaestiones circa litteram, et primo quaeritur de his quae dicuntur in explicatione primi mandati. Dicit enim Origenes, quod *idolum est quod nihil habet simile sui.* Hoc enim videtur esse falsum, quia idolum est fabricatum ab artifice, artifex autem non fabricat nisi secundum similitudinem, quam habet in anima; sed « nihil est in intellectu, quod prius non fuerit in sensu[^1] »: nihil autem est in sensu, quod non fuerit in re extra: ergo videtur, quod idolum nullum sit, quod non habeat similitudinem in rebus exterioribus. — Item, videtur falsum dicere in hoc quod subdit, quod idolum nihil est, quia *nihil habet simile:* quoniam, si aliquis artifex facit aliquod novum, cuius non est reperire similitudinem
 
 <!-- page 830 -->
+
+extra, non propter hoc non est aliquid. — Item, omne artificiatum est aliquid; sed idolum est artificiatum: ergo est aliquid. Quomodo ergo dicitur, quod idolum nihil est? — Item, facere idola et sculptilia, hoc est solum artificum: ergo videtur, quod mandatum illud non se extendat nisi ad artifices.
 
 **Respondeo:** Dicendum, quod Dominus in mandato primo praecipit, se adorari et se solum adorari; ideo praecipit latriam et prohibet idololatriam. Et quoniam idololatria dupliciter consuevit apud antiquos committi: vel in hoc, quod fingebant novam sculpturam, cuius non erat reperire omnino simile *extra,* ut ostenderetur, quod specialis et singularis cultus esset ei exhibendus; vel quando fiebat aliqua imago, quae esset repraesentatio alicuius rei *extra,* quam quis crederet in illa imagine esse venerandam: ideo, ut haec duo prohibeat, tangit illa duo in prohibitione idololatriae, secundum quod Magister dicit in littera[^2].
 
@@ -147,15 +150,18 @@ Item quaeritur de hoc quod dicit: *Non loqueris contra proximum tuum falsum test
 Ad illud vero quod obiicitur, quod quis mentitur contra Deum; dicendum, quod mendacium, quod est in doctrina fidei et religionis et est contra veritatem divinam et ordinatur ad nocumentum proximi, ex diversis causis potest prohiberi, et in mandatis primae tabulae et in mandatis secundae, sicut dictum est de periurio[^61]. Et quia cognitio periurii pendet ex cognitione mendacii — periurium enim includit mendacium — hinc est, quod quamvis prohibeatur et in secundo mandato primae tabulae et in quinto secundae, Magister reservat determinare de periurio in explicatione quinti mandati. — Et per hoc potest ad obiecta responderi[^62].
 
 ## English
+
 <!-- page 829 -->
 
 # DOUBTS CONCERNING THE TEXT OF THE MASTER.
 
 ### Doubt I.
 
-In this section there are questions concerning the letter, and first it is asked about those things which are said in the explanation of the first commandment. For Origen says that *an idol is something that has nothing like itself.* For this seems to be false, because an idol is fabricated by a craftsman, and the craftsman fabricates only according to a likeness which he has in the soul; but « there is nothing in the intellect which was not first in the senses[^1] »: and there is nothing in the senses which was not in a thing outside: therefore it seems that there is no idol which does not have a likeness in exterior things. — Likewise, it seems that he speaks falsely in this which he adds, that an idol is nothing because it *has nothing like itself:* since, if some craftsman makes something new, the likeness of which is not to be found outside, it is not on that account a nothing. — Likewise, every artifact is something; but an idol is an artifact: therefore it is something. How then is it said that an idol is nothing? — Likewise, to make idols and graven images is a thing belonging only to craftsmen: therefore it seems that that commandment does not extend except to craftsmen.
+In this section there are questions concerning the letter, and first it is asked about those things which are said in the explanation of the first commandment. For Origen says that *an idol is something that has nothing like itself.* For this seems to be false, because an idol is fabricated by a craftsman, and the craftsman fabricates only according to a likeness which he has in the soul; but « there is nothing in the intellect which was not first in the senses[^1] »: and there is nothing in the senses which was not in a thing outside: therefore it seems that there is no idol which does not have a likeness in exterior things. — Likewise, it seems that he speaks falsely in this which he adds, that an idol is nothing because it *has nothing like itself:* since, if some craftsman makes something new, the likeness of which is not to be found outside,
 
 <!-- page 830 -->
+
+it is not on that account a nothing. — Likewise, every artifact is something; but an idol is an artifact: therefore it is something. How then is it said that an idol is nothing? — Likewise, to make idols and graven images is a thing belonging only to craftsmen: therefore it seems that that commandment does not extend except to craftsmen.
 
 **I respond:** It must be said that the Lord, in the first commandment, enjoins that he be adored and that he alone be adored; therefore he enjoins worship (*latria*) and forbids idolatry. And since idolatry was wont to be committed among the ancients in two ways: either in this, that they fashioned a new sculpture, the likeness of which was not to be found at all *outside,* so that it might be shown that a special and singular worship was to be exhibited to it; or when some image was made which was a representation of some thing *outside,* which someone might believe was to be venerated in that image: therefore, in order to forbid these two, he touches upon those two in the prohibition of idolatry, according to what the Master says in the letter[^2].
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 612 -->
 
 ### Quaestio II. *Utrum liberum arbitrium sit actuum contingentium et necessariorum, an contingentium tantum.*
@@ -54,9 +55,11 @@ Et quod sit contingentium tantum, videtur:
 
 **Respondeo:** Dicendum, quod liberum arbitrium dupliciter potest considerari: aut secundum quod liberum, aut secundum quod deliberans. — Si loquamur de ipso, secundum quod liberum, sic concedo, quod potest esse non solum respectu contingentis, sed etiam necessarii, sicut patet in Deo et in Christo et in Angelis et in hominibus beatis. Cum enim duplex sit necessitas, videlicet coactionis et immutabilitatis, necessitas coactionis repugnat libertati arbitrii, necessitas vero immutabilitatis non, pro eo quod arbitrium dicitur liberum, non quia sic velit hoc, ut possit velle eius oppositum, sed quia omne quod vult, appetit ad sui ipsius imperium, quia sic vult aliquid, ut velit, se velle illud; et ideo in actu volendi se ipsum movet et sibi dominatur, et pro tanto dicitur *liberum*, quamvis immutabiliter ordinetur ad illud[^7].
 
+Si autem loquamur de libero arbitrio, secundum quod deliberans, utrum hoc fiat, vel non fiat; sic actus eius, de quo deliberat, est *contingens*; nullus enim deliberat de necessario et impossibili; actus tamen ille potest esse circa necessarium, vel circa contingens. In libero enim arbitrio est considerare actum volendi et ipsum volitum. Et in quantum liberum
+
 <!-- page 613 -->
 
-Si autem loquamur de libero arbitrio, secundum quod deliberans, utrum hoc fiat, vel non fiat; sic actus eius, de quo deliberat, est *contingens*; nullus enim deliberat de necessario et impossibili; actus tamen ille potest esse circa necessarium, vel circa contingens. In libero enim arbitrio est considerare actum volendi et ipsum volitum. Et in quantum liberum arbitrium est *deliberans*, necesse est, quod contingentia[^8] sit circa *utrumque* istorum, vel circa *alterum*: circa *utrumque*, ut cum quis deliberat, utrum velit intrare religionem, vel diligere inimicum; circa *alterum*, ut cum quis deliberat, utrum debeat sibi placere, vel displicere malum, quod fecit; vel utrum debeat consentire, vel dissentire appetitui naturaliter inserto, utpote appetitui beatitudinis. Sic igitur actus liberi arbitrii *deliberantis*, quamvis possit esse *circa necessarium*, semper est *contingens*; actus vero liberi arbitrii, ut *liberum* est, non solum potest esse *circa necessarium*, sed[^9] etiam *necessarius in se*.
+arbitrium est *deliberans*, necesse est, quod contingentia[^8] sit circa *utrumque* istorum, vel circa *alterum*: circa *utrumque*, ut cum quis deliberat, utrum velit intrare religionem, vel diligere inimicum; circa *alterum*, ut cum quis deliberat, utrum debeat sibi placere, vel displicere malum, quod fecit; vel utrum debeat consentire, vel dissentire appetitui naturaliter inserto, utpote appetitui beatitudinis. Sic igitur actus liberi arbitrii *deliberantis*, quamvis possit esse *circa necessarium*, semper est *contingens*; actus vero liberi arbitrii, ut *liberum* est, non solum potest esse *circa necessarium*, sed[^9] etiam *necessarius in se*.
 
 **Ad argumenta:** Et per hoc patet responsio ad quaestionem propositam, patet etiam responsio ad obiecta. Nam rationes, quae ostendunt, quod liberum arbitrium potest esse respectu actus *necessarii*, concludunt de libero arbitrio, secundum quod *liberum*, sicut manifeste apparet pertractanti. Auctoritates vero et rationes ad oppositum intelliguntur de libero arbitrio, secundum quod *deliberans* et consilians; aliter non cogunt.
 
@@ -69,6 +72,7 @@ Si autem loquamur de libero arbitrio, secundum quod deliberans, utrum hoc fiat, 
 ---
 
 ## English
+
 <!-- page 612 -->
 
 ### Question II. *Whether free choice concerns acts that are contingent and necessary, or only contingent ones.*
@@ -99,9 +103,11 @@ And that it concerns only contingent ones, it seems:
 
 **I respond:** It must be said that free choice can be considered in two ways: either as it is free, or as it is deliberating. — If we speak of it as it is free, then I concede that it can concern not only the contingent, but also the necessary, as is clear in God and in Christ and in the Angels and in the blessed. For since necessity is twofold, namely of coercion and of immutability, the necessity of coercion is repugnant to the liberty of choice, but the necessity of immutability is not, for the reason that choice is called free, not because it so wills this that it could will its opposite, but because everything that it wills, it desires under its own command, since it so wills something that it wills to will it; and therefore in the act of willing it moves itself and is master of itself, and to that extent it is called *free*, although it is immutably ordered to that thing[^7].
 
+But if we speak of free choice as it is deliberating, whether this be done or not be done; then its act, about which it deliberates, is *contingent*; for no one deliberates about the necessary and the impossible; yet that act can be about something necessary, or about something contingent. For in free choice there is the act of willing and the thing willed itself to consider.
+
 <!-- page 613 -->
 
-But if we speak of free choice as it is deliberating, whether this be done or not be done; then its act, about which it deliberates, is *contingent*; for no one deliberates about the necessary and the impossible; yet that act can be about something necessary, or about something contingent. For in free choice there is the act of willing and the thing willed itself to consider. And insofar as free choice is *deliberating*, it is necessary that the contingency[^8] be about *each* of these, or about *one*: about *each*, as when one deliberates whether he wills to enter religious life, or to love an enemy; about *one*, as when one deliberates whether he ought to take pleasure in, or be displeased by, an evil which he has done; or whether he ought to consent to, or dissent from, an appetite naturally implanted, such as the appetite for beatitude. Thus therefore the act of free choice as *deliberating*, although it can be *about something necessary*, is always *contingent*; but the act of free choice, as it is *free*, can not only be *about something necessary*, but[^9] even *necessary in itself*.
+And insofar as free choice is *deliberating*, it is necessary that the contingency[^8] be about *each* of these, or about *one*: about *each*, as when one deliberates whether he wills to enter religious life, or to love an enemy; about *one*, as when one deliberates whether he ought to take pleasure in, or be displeased by, an evil which he has done; or whether he ought to consent to, or dissent from, an appetite naturally implanted, such as the appetite for beatitude. Thus therefore the act of free choice as *deliberating*, although it can be *about something necessary*, is always *contingent*; but the act of free choice, as it is *free*, can not only be *about something necessary*, but[^9] even *necessary in itself*.
 
 **To the arguments:** And by this the answer to the question proposed is clear, and the answer to the objections is also clear. For the reasons which show that free choice can concern a *necessary* act conclude about free choice as it is *free*, as is manifestly apparent to one who examines them. But the authorities and reasons to the contrary are understood of free choice as it is *deliberating* and taking counsel; otherwise they do not compel.
 

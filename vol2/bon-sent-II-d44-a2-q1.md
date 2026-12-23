@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1005 -->
 
 ### Articulus II. *De potestate praesidendi.*
@@ -78,9 +79,11 @@ Concedendum est igitur, quod omnis potestas praesidendi secundum *id quod est*, 
 
 5. Ad illud quod obiicitur, quod nihil quod est a Deo datum, est auferendum; dicendum, quod illud verum est, si Deus simpliciter ei dedit; si autem solum ad *tempus* datum est, sicut Dominus voluit dare, ita etiam voluit per ministerium humanum auferre. Hoc autem cognoscimus, quod Deus velit, quando videmus, ordinem iustitiae sic exigere. Deus enim dedit vitam latroni, et tamen iudex iuste illam aufert ei, exigente hoc mandato iustitiae, quo dicitur[^17]: *Maleficum non patieris vivere*. Sic etiam intelligendum est se habere in potestate nostra et principum, quia secundum iuris rectitudinem tam dominium quam potestatis privilegium meretur amittere qui concessa sibi abutitur potestate.
 
-6. Ad illud quod obiicitur, quod nulla potestas a Deo collata est usurpata; dicendum, quod verum est, si *totaliter* detur a Deo. Sed Deus sic dat potestatem, quod frequenter *homo cooperatur* in illius potestatis adeptione; et cum recte cooperatur ad illius potestatis adeptionem, tunc dicitur dominari ea ex *iustitia*; quando vero iniuste, tunc dicitur illa potestas *usurpata*, in qua non praeest de *iure*, quamvis praesit de *facto*; nihilominus tamen, quia talis potestas non caret omnino ordine iustitiae, conceditur esse a Deo. Et simul sunt haec duo vera secundum diversos respectus, videlicet quod eadem potestas sit usurpata et a Deo collata, absque aliqua repugnantia.
+6. Ad illud quod obiicitur, quod nulla potestas a Deo collata est usurpata; dicendum, quod verum est, si *totaliter* detur a Deo. Sed Deus sic dat potestatem, quod frequenter *homo cooperatur* in illius potestatis adeptione; et cum recte cooperatur ad illius potestatis adeptionem, tunc dicitur dominari ea ex *iustitia*; quando
 
 <!-- page 1007 -->
+
+vero iniuste, tunc dicitur illa potestas *usurpata*, in qua non praeest de *iure*, quamvis praesit de *facto*; nihilominus tamen, quia talis potestas non caret omnino ordine iustitiae, conceditur esse a Deo. Et simul sunt haec duo vera secundum diversos respectus, videlicet quod eadem potestas sit usurpata et a Deo collata, absque aliqua repugnantia.
 
 ### Scholion
 **I.** Ut haec et sequentes quaestiones solvantur, tria secundum communem doctrinam distinguenda sunt, scilicet *essentia potestatis*, *modus eam acquirendi* et *modus ea utendi*. Primum, scilicet ordo superioris ad inferiorem, semper et bonum est et a Deo. Sed *modus acquirendi* et *utendi* potest esse malus et non a Deo nisi secundum permissionem. Haec principia valent respectu potestatis tum spiritualis tum saecularis.

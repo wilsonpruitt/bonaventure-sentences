@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 529 -->
 
 ### DISTINCTIO XXIII.
@@ -30,9 +31,11 @@ format_version: 1
 
 #### *Quare Deus permiserit, hominem tentari, quem sciebat casurum.*
 
-Praeterea quaeri solet, « cur Deus hominem tentari permiserit, quem decipiendum esse[^1] praesciebat. — Sed non esset laudabile homini, si ideo bene vivere posset, quia nemo male vivere suaderet, cum in natura posse et in potestate haberet velle non consentire suadenti, Deo iuvante[^2] »; « et est gloriosius non consentire quam tentari non posse ». — Moventur etiam quidam dicentes: « Cur creavit Deus quos futuros malos praesciebat? — Quia praevidit quid boni de malis eorum esset facturus. Sic enim eos fecit, ut relinqueret eis unde aliquid facerent; et si culpabiliter aliquid facerent, illum de se laudabiliter operantem invenirent. A se habent voluntatem malam, ab illo naturam bonam et iustam poenam ». « Frustra igitur dicitur, non deberet Deus creare quos praesciebat malos futuros; sciebat enim, bonis profuturos et iuste pro mala voluntate puniendos »: — Addunt etiam, « talem hominem deberet facere, qui nollet omnino peccare. — Concedimus quidem, meliorem naturam esse, quae omnino peccare nollet. Concedant et ipsi, non esse malam, quae talis facta est, ut posset non peccare, si vellet; et iuste punitam, quae voluntate, non necessitate peccavit. Cum ergo haec bona sit, illa melior, cur non utramque faceret, ut uberius laudaretur de utraque? Illa enim in[^3] sanctis Angelis, haec in hominibus est ». — Item inquiunt: « Si Deus vellet, et illi boni essent. — Et hoc quidem concedimus; sed melius voluit, ut quod vellent essent, et boni quidem non infructuose, mali vero non impune essent ». — Item inquiunt: « Posset Deus voluntatem eorum vertere in bonum, quia omnipotens est. — Posset revera. Cur non fecit? Quia noluit. Cur noluit? Ipse novit. Non debemus plus sapere, quam oportet ».
+Praeterea quaeri solet, « cur Deus hominem tentari permiserit, quem decipiendum esse[^1] praesciebat. — Sed non esset laudabile homini, si ideo bene vivere posset, quia nemo male vivere suaderet, cum in natura posse et in potestate haberet velle non consentire suadenti, Deo iuvante[^2] »; « et est gloriosius non consentire quam tentari non posse ». — Moventur etiam quidam dicentes: « Cur creavit Deus quos futuros malos praesciebat? — Quia praevidit quid boni de malis eorum esset facturus. Sic enim eos fecit, ut relinqueret eis unde aliquid facerent; et si culpabiliter aliquid facerent, illum de se laudabiliter operantem invenirent. A se habent voluntatem malam, ab illo naturam bonam et iustam poenam ». « Frustra igitur dicitur,
 
 <!-- page 530 -->
+
+non deberet Deus creare quos praesciebat malos futuros; sciebat enim, bonis profuturos et iuste pro mala voluntate puniendos »: — Addunt etiam, « talem hominem deberet facere, qui nollet omnino peccare. — Concedimus quidem, meliorem naturam esse, quae omnino peccare nollet. Concedant et ipsi, non esse malam, quae talis facta est, ut posset non peccare, si vellet; et iuste punitam, quae voluntate, non necessitate peccavit. Cum ergo haec bona sit, illa melior, cur non utramque faceret, ut uberius laudaretur de utraque? Illa enim in[^3] sanctis Angelis, haec in hominibus est ». — Item inquiunt: « Si Deus vellet, et illi boni essent. — Et hoc quidem concedimus; sed melius voluit, ut quod vellent essent, et boni quidem non infructuose, mali vero non impune essent ». — Item inquiunt: « Posset Deus voluntatem eorum vertere in bonum, quia omnipotens est. — Posset revera. Cur non fecit? Quia noluit. Cur noluit? Ipse novit. Non debemus plus sapere, quam oportet ».
 
 #### Cap. II.
 

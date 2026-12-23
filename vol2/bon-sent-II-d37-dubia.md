@@ -21,6 +21,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 876 -->
 
 ## DUBIA CIRCA LITTERAM MAGISTRI.
@@ -39,9 +40,11 @@ Item quaeritur de hoc quod dicit: *Quod natura non est Deus non fecit.* Videtur 
 
 ### Dub. III.
 
-Item quaeritur de illa ratione, quam Magister in littera dimittit insolutam. Ait enim sic: *Quid mirum, si Deus non dicitur esse actor[^10] peccatorum, in quantum nihil sunt, cum nihili nullus actor existere queat.* Videtur enim efficaciter arguere. Cum enim peccatum aliquo modo habeat actorem, et non possit habere, secundum quod nihil est: habet ergo, secundum quod aliquid est. Si ergo nullo modo habet Deum actorem, videtur, quod peccatum, in quantum actus est, a Deo non sit.
+Item quaeritur de illa ratione, quam Magister in littera dimittit insolutam. Ait enim sic: *Quid mirum, si Deus non dicitur esse actor[^10] peccatorum, in quantum nihil sunt, cum nihili nullus actor existere queat.*
 
 <!-- page 877 -->
+
+Videtur enim efficaciter arguere. Cum enim peccatum aliquo modo habeat actorem, et non possit habere, secundum quod nihil est: habet ergo, secundum quod aliquid est. Si ergo nullo modo habet Deum actorem, videtur, quod peccatum, in quantum actus est, a Deo non sit.
 
 **Respondeo:** Dicendum est ad hoc, quod illud argumentum deficit, quia aliter peccatum est nihil, aliter est nihil illud quod nullo modo est. Peccatum enim formaliter nihil est, nihilominus tamen circa aliquid est, et alicuius boni privatio est. Et quamvis illud quod *nullo modo* est, non possit habere actorem, tamen illud quod dicit defectum circa ens, potest habere actorem, non, inquam, actorem efficientem, sed deficientem. Et sic patet, quod ratio illa non recte procedit[^11].
 
@@ -59,9 +62,11 @@ Item quaeritur de hoc quod dicit: *Poenarum Deus actor est.* Videtur enim hoc es
 
 Ad aliud dicendum, quod voluntas in Deo duplex est, videlicet antecedens et consequens; et quamvis poena non sit a voluntate antecedente, nihilominus tamen est a voluntate consequente.
 
-Qualiter autem poena sit a Deo et quae, hoc determinatum est supra distinctione praecedenti[^18]. Licet enim Magister dicat, poenas a Deo esse, non tamen hoc intelligendum est universaliter. — Ideo ad hoc, quod ista verba, quae dicuntur in hac distinctione, intelligantur sane, necessario oportet istas quatuor propositiones tanquam regulas[^19] infallibiles supponere. Quarum prima est, quod omne illud quod dicit positionem aliquam, est a Deo. Secunda est, quod omne illud quod aliquem ordinem dicit, in quantum huiusmodi, est a Deo. Tertia est, quod nullus defectus, secundum quod huiusmodi, est a Deo, propter hoc quod hoc repugnat divinae potentiae. Quarta est haec, quod nullum inordinatum, secundum quod huiusmodi, est a Deo, quia repugnat divinae sapientiae.
+Qualiter autem poena sit a Deo et quae, hoc determinatum est supra distinctione praecedenti[^18]. Licet enim Magister dicat, poenas a Deo esse, non tamen hoc intelligendum est universaliter. — Ideo ad hoc, quod ista verba, quae dicuntur in hac distinctione, intelligantur sane, necessario oportet istas quatuor propositiones tanquam regulas[^19] infallibiles supponere. Quarum prima est, quod omne illud quod dicit positionem aliquam, est a Deo. Secunda est, quod omne illud quod aliquem ordinem dicit, in quantum huiusmodi, est a Deo. Tertia est, quod nullus defectus, secundum quod huiusmodi,
 
 <!-- page 878 -->
+
+est a Deo, propter hoc quod hoc repugnat divinae potentiae. Quarta est haec, quod nullum inordinatum, secundum quod huiusmodi, est a Deo, quia repugnat divinae sapientiae.
 
 His autem tanquam manifestis praesuppositis, oportet etiam scire distinguere. Primo circa poenam quantum ad rationem poenae, et quantum ad illud quod substernitur. Secundo oportet scire, quod aliqua poena est *acta*, aliqua *contracta*, aliqua *inflicta*. Tertio oportet intelligere distinctionem huius nominis *res*, quoniam dicitur tripliciter. Quarto oportet intelligere distinctionem huius nominis *natura* et *substantia*, secundum quod distincta sunt supra[^20]. Et his intellectis, manifestantur ea quae dicuntur in littera.
 

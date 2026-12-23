@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 776 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -41,9 +42,11 @@ In parte ista sunt dubitationes circa litteram et primo de responsione Magistri,
 
 Item quaeritur de hac expositione Magistri: *Poterat per potentiam, non per iustitiam*, quia iustitia stat ibi pro voluntate. Videtur enim male dicere, quia nihil potest Deus facere, quod non possit velle: ergo si iustitia Dei est voluntas, omne quod potest simpliciter, potest de iustitia, et e converso. — Item, *«possibili posito in esse, non sequitur impossibile»*: si ergo Deus poterat per potentiam Loth subvertere sive comburere; ponatur. Tunc quaero: aut hoc fuit iustum, aut non. Si sic: ergo poterat per iustitiam; si non: ergo fecit contra iustitiam, ergo inique; quod est omnino impossibile.
 
-**Respondeo:** Dicendum, quod *iustitia* non stat ibi pro voluntate divina simpliciter considerata — sic enim poterat velle quod[^6] et poterat facere — sed stat ibi pro voluntate pensante merita et volente retribuere secundum merita. Et quoniam Loth non meruerat submergi cum illis peccatoribus, non poterat iuste submergi, quantum fuit de exigentia meritorum. Nihilominus tamen poterat Deus hoc facere, quia ex hoc laudem suam et Loth utilitatem poterat elicere, cum non sit malum secundum se vere[^7] iustum affligere; potest enim hoc Deus facere ad bonum suum. — Et per hoc patet responsio ad illud quod obiicit. Posito enim, quod hoc factum fuerit, ponitur etiam, fuisse iustum quantum ad condecentiam, licet non quantum ad merita. Contra enim exigentiam meritorum Deus potest facere et facit; Ieremiae vigesimo, Glossa: *«Quod facere cogitabam propter iustitiam, non feci propter clementiam»*.
+**Respondeo:** Dicendum, quod *iustitia* non stat ibi pro voluntate divina simpliciter considerata — sic enim poterat velle quod[^6] et poterat facere —
 
 <!-- page 777 -->
+
+sed stat ibi pro voluntate pensante merita et volente retribuere secundum merita. Et quoniam Loth non meruerat submergi cum illis peccatoribus, non poterat iuste submergi, quantum fuit de exigentia meritorum. Nihilominus tamen poterat Deus hoc facere, quia ex hoc laudem suam et Loth utilitatem poterat elicere, cum non sit malum secundum se vere[^7] iustum affligere; potest enim hoc Deus facere ad bonum suum. — Et per hoc patet responsio ad illud quod obiicit. Posito enim, quod hoc factum fuerit, ponitur etiam, fuisse iustum quantum ad condecentiam, licet non quantum ad merita. Contra enim exigentiam meritorum Deus potest facere et facit; Ieremiae vigesimo, Glossa: *«Quod facere cogitabam propter iustitiam, non feci propter clementiam»*.
 
 #### DUB. III.
 
@@ -87,6 +90,8 @@ Et propter hoc, dicendum, quod quando quaeritur, utrum Deus posset salvare Iudam
 
 ## English
 
+<!-- page 776 -->
+
 ### DOUBTS CONCERNING THE TEXT OF THE MASTER.
 
 #### Doubt I.
@@ -99,7 +104,11 @@ In this part there are doubts concerning the text, and first concerning the Mast
 
 Likewise, it is asked concerning this exposition of the Master: *"He was able by power, not by justice,"* because justice there stands for will. For it seems to speak ill, because nothing can God do, which he cannot will: therefore if God's justice is will, everything which he can do absolutely, he can do of justice, and conversely. — Likewise, *"with a possible posited in being, no impossibility follows"*: if therefore God was able by power to overthrow or burn Lot; let it be posited. Then I ask: either this was just, or not. If so: therefore he was able by justice; if not: therefore he did against justice, therefore unjustly; which is altogether impossible.
 
-**I respond:** It must be said that *"justice"* there does not stand for the divine will considered simply — for thus he was able to will what[^6] he was also able to do — but stands there for the will weighing merits and willing to repay according to merits. And since Lot had not merited to be submerged with those sinners, he could not justly be submerged, as far as concerns the exigence of merits. Nonetheless God could do this, because from it he could elicit his own praise and Lot's utility, since it is not evil in itself to afflict one truly[^7] just; for God can do this for his own good. — And by this is plain the response to that which he objects. For granted that this had been done, it is also granted that it was just as to fittingness, although not as to merits. For God can do, and does, contrary to the exigence of merits; Jeremiah twenty, the Gloss: *"What I had thought to do by justice, I did not, on account of clemency."*
+**I respond:** It must be said that *"justice"* there does not stand for the divine will considered simply — for thus he was able to will what[^6] he was also able to do — but stands there for the will weighing merits and willing to repay according to merits.
+
+<!-- page 777 -->
+
+And since Lot had not merited to be submerged with those sinners, he could not justly be submerged, as far as concerns the exigence of merits. Nonetheless God could do this, because from it he could elicit his own praise and Lot's utility, since it is not evil in itself to afflict one truly[^7] just; for God can do this for his own good. — And by this is plain the response to that which he objects. For granted that this had been done, it is also granted that it was just as to fittingness, although not as to merits. For God can do, and does, contrary to the exigence of merits; Jeremiah twenty, the Gloss: *"What I had thought to do by justice, I did not, on account of clemency."*
 
 #### Doubt III.
 

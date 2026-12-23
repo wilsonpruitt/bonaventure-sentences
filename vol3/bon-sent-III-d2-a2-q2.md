@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 46 -->
 
 ### Quaestio II. *Utrum Christus assumserit animam rationalem.*
@@ -59,9 +60,11 @@ Sed contra: 1. Ioannis primo[^3]: *Verbum caro factum est*; ibi Ioannes sufficie
 
 *Opinio 1, haeretica.*
 
-Quidam namque dixerunt, sicut Eunomius[^7], quod Filius Dei assumsit carnem sine anima, quia divinitas erat ei in loco animae; et cum Verbum Dei vivificaret ipsam carnem, non indigebat alio spiritu vivificante.
+Quidam namque dixerunt, sicut Eunomius[^7], quod Filius Dei
 
 <!-- page 47 -->
+
+assumsit carnem sine anima, quia divinitas erat ei in loco animae; et cum Verbum Dei vivificaret ipsam carnem, non indigebat alio spiritu vivificante.
 
 *Reprobatur.*
 

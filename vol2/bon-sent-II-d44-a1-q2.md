@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1002 -->
 
 ### Articulus I. *Unde habeat ortum potestas peccandi.*
@@ -34,9 +35,11 @@ Secundo quaeritur, utrum potentia peccandi, secundum quod huiusmodi, sit mala. E
 
 2. Item, « cuius usus malus est, ipsum quoque malum est », sicut « cuius usus bonus est, ipsum bonum[^1] »; sed usus potentiae peccandi est peccare, et peccare est malum: ergo et potentia peccandi est mala.
 
-3. Item, sicut se habet potentia bene faciendi[^2] respectu boni, ita se habet potentia male faciendi respectu mali; sed omnis potentia bene faciendi, in quantum huiusmodi, est bona: ergo potentia male faciendi, in quantum huiusmodi, est mala.
+3. Item, sicut se habet potentia bene faciendi[^2] respectu boni, ita se habet
 
 <!-- page 1003 -->
+
+potentia male faciendi respectu mali; sed omnis potentia bene faciendi, in quantum huiusmodi, est bona: ergo potentia male faciendi, in quantum huiusmodi, est mala.
 
 4. Item, unaquaeque potentia completior est, quando est suo actui coniuncta[^3]; sed potentia male faciendi, dum est coniuncta actui male faciendi, mala est: ergo si minus completa est, quando est separata ab actu, ergo videtur, quod etiam separata ab actu mala sit.
 

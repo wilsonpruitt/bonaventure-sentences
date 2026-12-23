@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 520 -->
 
 ### Quaestio III. *Quis gravius peccaverit, utrum vir, an mulier.*
@@ -49,9 +50,11 @@ Tertio quaeritur, quis eorum gravius peccaverit, utrum vir, aut mulier. Et quod 
 
 **Respondeo:** Dicendum, quod, sicut praedictum fuit supra[^8], peccatum potest dici gravius alterum altero tribus modis, videlicet ingratitudine, libidine et ex consequenti corruptione. — Si igitur loquamur de maiori gravitate quantum ad ingratitudinem, gravius peccavit vir quam mulier, pro eo quod abundantiora dona suscepit; et ideo, cum beneficiorum oblitus, benefactorem suum contempsit et offendit, magis ingratus fuit et in sui ingratitudine maiori culpabilior exstitit. — Si autem loquamur de maioritate quantum ad libidinem, sic amplius peccavit mulier quam vir, pro eo quod magis improba voluntate peccavit, dum concupivit Deo assimilari; et ardentius appetiit, dum credidit, hoc se obtinere posse quod diabolus ei suggessit; et ideo propter voluntatem magis improbam mulier peccavit ex maiori libidine, et quantum ad hoc culpabilior viro fuit. — Si autem loquamur de maioritate culpae quantum ad corruptionem consequentem, distinguendum est, quia aliquid potest dici corrumpere dupliciter: aut per modum causae, aut per modum occasionis. Si per modum causae, sic, quia peccatum viri fuit causa transfusionis peccati in posteros, et ita corrupit se et alios, maior consecuta est ex peccato viri corruptio, et quantum ad hoc culpa viri dicitur fuisse gravior. Si vero per modum occasionis, sic, quia peccatum mulieris fuit occasio peccati viri et ita per consequens omnium aliorum, hoc modo mulier potest dici ceteros corrupisse, non solum posteros, sed etiam virum suum. Unde non solum peccavit in se, sed etiam in proximum. Et quantum ad hoc dici potest, in muliere gravius fuisse peccatum. — Per hanc distinctionem responderi potest ad rationes, quae ad utramque partem adducuntur, pro eo quod secundum diversa membra huius distinctionis procedunt.
 
+Aliter posset dici, et quasi in idem redit, quod peccatum potest dici gravius altero, aut pensatis conditionibus ex parte peccantis, aut pensatis conditionibus ex parte peccati. Si igitur pensemus conditiones ex parte peccantis, gravius peccasse dicitur vir
+
 <!-- page 521 -->
 
-Aliter posset dici, et quasi in idem redit, quod peccatum potest dici gravius altero, aut pensatis conditionibus ex parte peccantis, aut pensatis conditionibus ex parte peccati. Si igitur pensemus conditiones ex parte peccantis, gravius peccasse dicitur vir quam mulier, tum propter donorum praecellentiam, tum etiam propter status praesidentiam, quia mulieri quodam modo praelatus erat. — Si autem pensantur conditiones ex parte peccati, gravius peccavit mulier quam vir, tum propter impietatem in Deum, tum propter iniquitatem in proximum. Deum enim sua ambitione exhonoravit[^9] et proximum sua suggestione deiecit. — Et secundum hoc procedunt rationes similiter ad oppositas partes.
+quam mulier, tum propter donorum praecellentiam, tum etiam propter status praesidentiam, quia mulieri quodam modo praelatus erat. — Si autem pensantur conditiones ex parte peccati, gravius peccavit mulier quam vir, tum propter impietatem in Deum, tum propter iniquitatem in proximum. Deum enim sua ambitione exhonoravit[^9] et proximum sua suggestione deiecit. — Et secundum hoc procedunt rationes similiter ad oppositas partes.
 
 Quod autem dicit Augustinus, quod pari fastu peccaverunt; hoc intelligitur non quantum ad interiorem affectionem, sed quantum ad exteriorem mandati transgressionem, ad quod uterque eorum aequaliter obligabatur. — Vel *par fastus* dicitur non per omnimodam aequalitatem, sed per quandam conformitatem.
 

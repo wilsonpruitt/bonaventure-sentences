@@ -7,11 +7,11 @@ pars: 2
 type: divisio
 title_la: "Commentarius in Distinctionem VIII — Pars II, Divisio Textus et Tractatio Quaestionum"
 title_en: "Commentary on Distinction VIII — Part II, Division of the Text and Treatment of the Questions"
-printed_pages: [165, 166]
-pdf_pages: [267, 268]
+printed_pages: [164, 165]
+pdf_pages: [266, 267]
 line_start: 33787
 line_end: 33899
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 165–166"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 164–165"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 33787-33899), fresh literal English translation, apparatus from raw OCR (3 entries from p.165-166 footer blocks), [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); polish-pass 2026-05-12 resolved [^2] codices = I Z via 600dpi p.164 footer note 7, accepted-illegible [^3] editorial gloss (no corresponding PDF apparatus entry — entry retained as plausible editorial note flagging body word 'pure')"
@@ -25,7 +25,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 165 -->
+<!-- page 164 -->
 
 ## COMMENTARIUS IN DISTINCTIONEM VIII
 
@@ -40,7 +40,7 @@ TEXTUM MAGISTRI VIDE SUPRA P. 147.
 
 Supra ostendit Magister duas proprietates divinae essentiae, scilicet veritatem et incommutabilitatem; hic ostendit simplicitatem divinae essentiae vel naturae. Et habet haec pars tres partes. In prima ostendit, quod proprie est simplex; in secunda, quod vere, ibi: *Hic diligenter notandum est, cum dicat*
 
-<!-- page 166 -->
+<!-- page 165 -->
 
 *Augustinus etc.* In tertia, quod summe, ibi: *Huius autem sinceritatis et simplicitatis.*
 
@@ -66,7 +66,7 @@ Quarto quaeritur, utrum Deus sit in aliquo determinato genere.
 
 ## English
 
-<!-- page 165 -->
+<!-- page 164 -->
 
 ## COMMENTARY ON DISTINCTION VIII
 
@@ -81,7 +81,7 @@ FOR THE TEXT OF THE MASTER SEE ABOVE, P. 147.
 
 Above the Master showed two properties of the divine essence, namely truth and incommutability; here he shows the simplicity of the divine essence or nature. And this part has three parts. In the first he shows that [God] is properly simple; in the second, that [he is] truly [simple], there: *Here it is to be diligently noted, since*
 
-<!-- page 166 -->
+<!-- page 165 -->
 
 *Augustine says, etc.* In the third, that [he is] supremely [simple], there: *But of this purity and simplicity.*
 

@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum electio sit idem quod praedestinatio"
 title_en: "Whether election is the same as predestination"
-printed_pages: [715, 716]
-pdf_pages: [305, 306]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 715–716"
+printed_pages: [716, 717]
+pdf_pages: [306, 307]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 716–717"
 has_scholion: true
 has_apparatus: true
 line_start: 29590
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 715 -->
+<!-- page 716 -->
 
 ### Quaestio II.
 #### *Utrum electio sit idem quod praedestinatio.*
@@ -64,7 +64,11 @@ Quaeritur ergo, quae sit *differentia*, et *quod sit prius secundum rationem int
 
 *Ad 2.* Ad illud quod obiicitur, quod electio respicit malum, et convenit omni agenti a proposito, non sic praedestinatio; notandum, quod in Deo idem sunt propositum, praedestinatio et electio secundum rem, tamen differunt secundum rationem intelligendi. Nam *propositum* simpliciter dicit voluntatem faciendi aliquid. Ille enim dicitur proponere, qui firmiter vult facere aliquid. *Electio* vero et *praedestinatio* addunt supra conceptionem[^7], sed differenter, quia praedestinatio addit ordinem et directionem in finem, sed electio discretionem sive separationem a suo opposito. Unde *propositum* dicit firmam voluntatis[^8] conceptionem, *praedestinatio* cum conceptione dicit praeordinationem, et *electio* quandam discretionem. Secundum hoc igitur patet, quod propositum est prius secundum rationem intelligendi, et deinde electio, quia prius est intelligendum aliquid separari a malo sive a *massa*[^9], quam dirigi in finem; et sic patet diversitas et ordo.
 
-*Ad 3.* Et ex hoc patet illud quod ultimo quaeritur, quare agens a proposito non semper dicitur agens <!-- page 716 -->secundum praedestinationem, sicut secundum electionem; quia omnis agens a proposito deliberans alteram partem contradictionis praeaccipit, ideo omnis talis dicitur eligere; sed non omnis agens sic ordinat effectum in finem, sed ut plurimum se ipsum. Praedestinare autem est praeordinare alterum in finem, et hoc quidem competit Deo proprie; et ideo patet illud. Praedestinatio enim tria connotat, scilicet *praeordinatum*, et hic est homo; et *rationem praeordinandi*, et haec est gratia; et *rationem finis*, et haec est gloria: et sic sunt tria, scilicet *quod*, et *per quod*, et *ad quod*.
+*Ad 3.* Et ex hoc patet illud quod ultimo quaeritur, quare agens a proposito non semper dicitur agens
+
+<!-- page 717 -->
+
+secundum praedestinationem, sicut secundum electionem; quia omnis agens a proposito deliberans alteram partem contradictionis praeaccipit, ideo omnis talis dicitur eligere; sed non omnis agens sic ordinat effectum in finem, sed ut plurimum se ipsum. Praedestinare autem est praeordinare alterum in finem, et hoc quidem competit Deo proprie; et ideo patet illud. Praedestinatio enim tria connotat, scilicet *praeordinatum*, et hic est homo; et *rationem praeordinandi*, et haec est gratia; et *rationem finis*, et haec est gloria: et sic sunt tria, scilicet *quod*, et *per quod*, et *ad quod*.
 
 ### Scholion
 
@@ -76,7 +80,7 @@ Quaeritur ergo, quae sit *differentia*, et *quod sit prius secundum rationem int
 
 ## English
 
-<!-- page 715 -->
+<!-- page 716 -->
 
 ### Question II.
 #### *Whether election is the same as predestination.*
@@ -111,7 +115,11 @@ It is asked therefore what is the *difference*, and *what is prior according to 
 
 *To 2.* To that which is objected, that election regards evil and is fitting to every agent acting from purpose, but predestination does not; it is to be noted that in God *purpose*, *predestination*, and *election* are the same in reality, yet they differ according to the order of understanding. For *purpose* simply expresses the will of doing something. For he is said to purpose who firmly wills to do something. But *election* and *predestination* add upon the [will's] conception[^7], yet differently, because predestination adds order and direction toward an end, while election adds discretion or separation from its opposite. Hence *purpose* expresses a firm conception of the will[^8], *predestination* together with conception expresses pre-ordination, and *election* expresses a certain discretion. According to this, then, it is clear that purpose is prior in the order of understanding, and election follows, since it must first be understood that something is separated from evil or from the *mass*[^9], and then directed toward an end; and so the diversity and order are clear.
 
-*To 3.* And from this is clear what is asked last, namely why an agent from purpose is not always called acting <!-- page 716 -->according to predestination as he is according to election; because every agent who deliberates from purpose seizes upon one part of the contradiction beforehand, and therefore every such agent is said to elect; but not every such agent thus orders the effect toward an end, but for the most part toward himself. To predestine, however, is to pre-ordain another toward an end, and this properly belongs to God; and so the matter is clear. For predestination connotes three things, namely the *one pre-ordained*, and this is a human being; the *ground of pre-ordaining*, and this is grace; and the *ground of the end*, and this is glory: and so there are three, namely *that which*, *through which*, and *toward which*.
+*To 3.* And from this is clear what is asked last, namely why an agent from purpose is not always called acting
+
+<!-- page 717 -->
+
+according to predestination as he is according to election; because every agent who deliberates from purpose seizes upon one part of the contradiction beforehand, and therefore every such agent is said to elect; but not every such agent thus orders the effect toward an end, but for the most part toward himself. To predestine, however, is to pre-ordain another toward an end, and this properly belongs to God; and so the matter is clear. For predestination connotes three things, namely the *one pre-ordained*, and this is a human being; the *ground of pre-ordaining*, and this is grace; and the *ground of the end*, and this is glory: and so there are three, namely *that which*, *through which*, and *toward which*.
 
 ### Scholion
 

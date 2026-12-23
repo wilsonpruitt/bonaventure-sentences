@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 885 -->
 
 ### Articulus I.
@@ -32,9 +33,11 @@ Tertio quaeritur, utrum bonae voluntatis sit unus solus finis, an possint esse p
 
 1. Deuteronomii sexto: *Diliges Dominum Deum tuum* etc.; Glossa: «Non vult Deus suum amorem partiri, ut simul cum ipso aliud diligamus»[^1]: ergo quicumque sibi diversos constituit fines, non facit quod Deus vult; et si non facit quod Deus vult, non habet bonam voluntatem.
 
-2. Item, super illud ad Philippenses primo[^2]: *Sive per occasionem, sive per bonam voluntatem;* Glossa: «Quisquis a Deo aliud quam Deum quaerit, non caste diligit»; sed nulla voluntas est bona, nisi illa quae eum caste diligit: ergo nulla voluntas est bona, quae aliud quam Deum quaerit.
+2. Item, super illud ad Philippenses primo[^2]: *Sive per occasionem, sive per bonam voluntatem;*
 
 <!-- page 886 -->
+
+Glossa: «Quisquis a Deo aliud quam Deum quaerit, non caste diligit»; sed nulla voluntas est bona, nisi illa quae eum caste diligit: ergo nulla voluntas est bona, quae aliud quam Deum quaerit.
 
 3. Item, sicut status est in primo principio, ita in fine ultimo; sed primum principium, in quo est status, non est nisi unicum[^3]: ergo si finis debet respondere principio, videtur, quod bonae voluntatis non debet statui nisi finis unus: ergo si voluntas statuit sibi fines plures, non facit quod debet: ergo non est bona.
 

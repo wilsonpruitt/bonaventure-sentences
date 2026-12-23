@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum obduratio sit poena, an culpa"
 title_en: "Whether obduration is punishment or fault"
-printed_pages: [716, 717]
-pdf_pages: [306, 307]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 716–717"
+printed_pages: [717, 718]
+pdf_pages: [307, 308]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 717–718"
 has_scholion: true
 has_apparatus: true
 line_start: 29719
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 716 -->
+<!-- page 717 -->
 
 ### Articulus IV.
 #### *De reprobatione et specialiter de obduratione.*
@@ -57,6 +57,8 @@ Quod autem obduratio sit poena, ostenditur sic:
 
 1. Super illud ad Romanos secundo[^3]: *Secundum duritiam* etc., Glossa: «*Induratio est induratae mentis in malitia pertinacia, per quam fit homo impoenitens*»; sed hoc dicit culpam: ergo etc.
 
+<!-- page 718 -->
+
 2. Item, Augustinus *de Praedestinatione Sanctorum*[^4]: «*Obduratio nihil aliud est quam Dei obviare mandatis*»; sed obviare mandatis dicit inobedientiam: sed «*peccatum*, ut dicit Ambrosius, *nihil aliud est quam praevaricatio legis divinae et caelestium inobedientia mandatorum*»: ergo obduratio dicit peccatum.
 
 3. Item, ratione videtur, quia nulla poena temporalis, secundum quod huiusmodi, opponitur gratiae gratificanti; sed obduratio opponitur gratiae gratificanti et maxime gratiae finali: ergo obduratio non est poena, sed culpa.
@@ -68,8 +70,6 @@ Quod autem obduratio sit poena, ostenditur sic:
 > *Obduratio, ut dicit cor inhabile ad impressionem gratiae, est poena peccati; ut significat cor in peccato stabilitum, est dispositio praecedentis peccati; ut vero dicit cor rebelle, est peccatum in Spiritum sanctum.*
 
 **Respondeo:** Dicendum, quod obduratio in spiritibus est translative dicta ab obduratione in corporibus. In corporibus autem duritiam consequitur triplex proprietas, quamvis insit corpori per eandem naturam, non sic spiritui[^7]. *Durum* enim est inhabile ad suscipiendum, est stabile ad permanendum, est iterum forte ad rebellandum sive resistendum. Secundum hunc triplicem modum cor obdurari dicitur tripliciter. Primo modo dicitur cor obduratum ex hoc, quod est inhabile ad impressionem gratiae suscipiendam; et hoc modo sonat in passionem et est poena consequens culpam. Secundo modo dicitur cor obduratum, quod est in peccato stabilitum, quod scilicet est multum compactum ad amorem peccati; et hoc modo obduratio est peccatum cum dispositione sive dispositio peccati praecedentis. Tertio modo dicitur cor obduratum cor rebelle quod vult Deum et eius mandata et gratiam impugnare; et hoc modo est speciale peccati genus, scilicet peccatum in Spiritum sanctum.
-
-<!-- page 717 -->
 
 **Ad argumenta:**
 
@@ -85,7 +85,7 @@ Quod autem obduratio sit poena, ostenditur sic:
 
 ## English
 
-<!-- page 716 -->
+<!-- page 717 -->
 
 ### Article IV.
 #### *On reprobation, and especially on obduration.*
@@ -113,6 +113,8 @@ That obduration is punishment is shown thus:
 
 1. Upon that passage in Romans two[^3]: *According to your hardness* etc., the Gloss: «*Induration is the obstinacy of a hardened mind in malice, by which a man becomes impenitent*»; but this signifies fault: therefore etc.
 
+<!-- page 718 -->
+
 2. Likewise, Augustine *On the Predestination of the Saints*[^4]: «*Obduration is nothing else than God's standing in the way of the commandments*»; but to stand in the way of the commandments signifies disobedience: but «*sin*, as Ambrose says, *is nothing else than the transgression of the divine law and disobedience to the heavenly commandments*»: therefore obduration signifies sin.
 
 3. Likewise, by reason it appears, because no temporal punishment, insofar as such, is opposed to gratifying grace; but obduration is opposed to gratifying grace, and most of all to final grace: therefore obduration is not punishment, but fault.
@@ -124,8 +126,6 @@ That obduration is punishment is shown thus:
 > *Obduration, insofar as it signifies a heart unfit to receive the impress of grace, is the punishment of sin; insofar as it signifies a heart established in sin, it is the disposition of preceding sin; but insofar as it signifies a rebellious heart, it is sin against the Holy Spirit.*
 
 **I respond:** It must be said that obduration in spirits is spoken of by transference from obduration in bodies. In bodies, however, hardness is followed by a threefold property, although it is in the body through the same nature, which is not the case in spirit[^7]. For *the hard* is unfit for receiving, is stable for remaining, and again is strong for rebelling or resisting. According to this threefold mode the heart is said to be hardened in three ways. In the first way the heart is called hardened from this, that it is unfit for receiving the impress of grace; and in this way it sounds as a passion and is punishment following fault. In the second way the heart is called hardened, when it is established in sin, namely when it is much compacted in love of sin; and in this way obduration is sin together with disposition, or the disposition of preceding sin. In the third way the heart is called hardened as a rebellious heart which wills to assail God and his commandments and grace; and in this way it is a special kind of sin, namely sin against the Holy Spirit.
-
-<!-- page 717 -->
 
 **To the arguments:**
 

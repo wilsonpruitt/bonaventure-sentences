@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Angeli naturali dilectione dilexerint Deum propter ipsum et super omnia."
 title_en: "Whether the Angels by natural love loved God for His own sake and above all things."
-printed_pages: [124, 125, 126, 127]
-pdf_pages: [146, 147, 148, 149]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 124–127"
+printed_pages: [124, 125, 126]
+pdf_pages: [146, 147, 148]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 124–126"
 has_scholion: true
 has_apparatus: true
 line_start: 9323
@@ -24,6 +24,7 @@ format_version: 1
 # bon-sent-II-d3-p2-a3-q1
 
 ## Latin
+
 <!-- page 124 -->
 
 ### ARTICULUS III.
@@ -44,9 +45,11 @@ Quaeritur ergo primo de modo naturalis dilectionis ad Deum. Et est quaestio, utr
 
 3. Item, actus dilectionis est nobilissimus inter omnes actus animae, et motus iste, scilicet diligere propter se et super omnia, est motus, quo nullus potest cogitari nobilior[^3]: ergo si natura potest in hunc sine gratia, multo fortius et in quemlibet alium, et ita nulla est opportunitas gratiae naturae institutae. Et iterum, si nobilissimus est, Deo est placitus et acceptus: ergo dignus remuneratione: ergo gratia non est necessaria ad merendum.
 
-4. Item, naturalis dilectio diligit quod diligit per modum desiderii sive concupiscentiae: sed omnis concupiscentia naturalis supponit aliquam indigentiam; sed quandocumque aliquis diligit aliquid propter suam indigentiam, magis diligit illud in quo est indigentia, quam illud quod supplet — ut cum appeto vestimentum propter indigentiam corporis et similiter cibum, magis diligo corpus quam vestimentum vel cibum — ergo si Angelus naturaliter diligit Deum propter suam indigentiam, ergo magis diligit se quam Deum.
+4. Item, naturalis dilectio diligit quod diligit per modum desiderii sive concupiscentiae: sed omnis concupiscentia naturalis supponit aliquam indigentiam; sed quandocumque aliquis diligit aliquid propter suam indigentiam, magis diligit illud in quo est indigentia, quam illud quod supplet — ut cum appeto vestimentum propter indigentiam corporis et
 
 <!-- page 125 -->
+
+similiter cibum, magis diligo corpus quam vestimentum vel cibum — ergo si Angelus naturaliter diligit Deum propter suam indigentiam, ergo magis diligit se quam Deum.
 
 CONTRA: 1. Augustinus de Fide ad Petrum[^4]: «Tales Deus creavit Angelos, ut ipsum prae se diligerent, cuius opere se tales creatos esse cognovissent».
 
@@ -64,9 +67,11 @@ CONCLUSIO.
 
 Respondeo: Dicendum, quod absque dubio tempore naturae institutae tam homo quam Angelus habilis erat ad diligendum Deum propter se et super omnia. Et hoc patet: impossibile enim erat, eum aliter esse rectum[^10]. Rectitudo enim mentis consistit radicaliter in amore. Amor autem rectus esse non potest, si aliquid diligat supra Deum vel aeque, vel aliquid diligat propter se, et Deum propter aliud. Si ergo Deus fecit hominem et Angelum rectum[^11], patet, quod unicuique dedit habilitatem ad amandum se, Deum, super omnia et propter se.
 
-Patet etiam hoc planius, si attendamus, quid est diligere propter se, et super omnia. — Contingit enim, aliquid diligi dilectione concupiscentiae, sicut aliquis amat vinum, vel amicitiae, sicut aliquis amat socium[^12]. — Propter se vero aliquid diligere amore concupiscentiae est non alterius gratia, sed ibi sistere, sicut ebriosus diligit vinum propter se. Propter aliud, est alterius gratia, sicut sobrius diligit potum propter salutem. — Similiter in amore amicitiae propter se diligere est non alterius gratia velle alteri bonum, sicut dicit Philosophus[^13], quod «diligimus amicos propter se, etsi nihil omnino boni debeat nobis ab ipsis esse». Propter aliud vero est alterius gratia, sicut aliquis diligit hominem propter commodum suum, sicut dicit idem[^14], quod «inimicos nostros volumus esse iustos, ut nihil nobis noceant». — Diligere vero aliquid super omnia amore amicitiae est nullo commodo vel incommodo velle ipsum offendere nec amicitiam solvere; similiter diligere[^15] dilectione concupiscentiae est nullo commodo vel incommodo velle illud perdere.
+Patet etiam hoc planius, si attendamus, quid est diligere propter se, et super omnia. — Contingit enim, aliquid diligi dilectione concupiscentiae, sicut aliquis amat vinum, vel amicitiae, sicut aliquis amat socium[^12]. — Propter se vero aliquid diligere amore concupiscentiae est non alterius gratia, sed ibi sistere, sicut ebriosus diligit vinum propter se. Propter aliud, est alterius gratia, sicut sobrius diligit potum propter salutem. — Similiter in amore amicitiae propter se diligere est non alterius gratia velle alteri bonum, sicut dicit Philosophus[^13], quod «diligimus amicos propter se, etsi nihil omnino boni debeat nobis ab ipsis esse». Propter aliud vero est alterius gratia, sicut aliquis diligit hominem propter commodum suum, sicut dicit idem[^14], quod «inimicos nostros volumus esse iustos, ut nihil nobis noceant». — Diligere vero aliquid super omnia amore amicitiae est
 
 <!-- page 126 -->
+
+nullo commodo vel incommodo velle ipsum offendere nec amicitiam solvere; similiter diligere[^15] dilectione concupiscentiae est nullo commodo vel incommodo velle illud perdere.
 
 Quoniam igitur affectus Angeli Deum habere cupiebat propter se, quia summe bonum et summe reficiens, non alterius boni gratia, et Deo volebat bonum propter se, multo magis quam amicus amico; similiter nullo commodo vel incommodo volebat Deum offendere vel perdere, ut manifestum est et patet intuenti; dico, quod Deum diligebat propter se et super omnia.
 
@@ -90,11 +95,10 @@ I. Vocabulum *naturali* in titulo quaestionis intelligitur, quatenus distinguitu
 
 II. Quaestio solvitur a Seraphico affirmative quoad amorem tum concupiscentiae tum benevolentiae. Consentiunt S. Thom., Petr. a Tar., Richard. a Med., Aegid. R. et etiam Scotus (cfr. H. de Montefortino, Sum. Scoti, t. III. p. II. q. 26. a. 3, et t. II. p. 1. q. 60. a. 5.), licet (III. Sent. d. 27. q. unica) arguat contra argumentum principale S. Thomae, unde a nonnullis pro opposita sententia citatur. — Alii autem affirmative respondent quoad amorem concupiscentiae, negative quoad amorem benevolentiae. Ita, teste Dionysio Carth., Gulielm. Antissiodorensis, quem sequuntur Alex. Hal., B. Albert. aliique, qui putant, quod amare Deum propter ipsum et super omnia sit caritas supernaturalis. — De differentia autem caritatis sive amoris gratuiti a naturali amore bene loquitur Seraphicus in solut. ad 3; quam doctrinam Petr. a Tar. iisdem fere verbis in compendium redegit.
 
-<!-- page 127 -->
-
 III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. et Report. III. Sent. d. 27. n. 11-13. — S. Thom., hic q. 4; S. I. q. 60. a. 5. — B. Albert., hic a. 18; S. p. II. tr. 4. q. 14. m. 4. a. 2. — Petr. a Tar., hic q. 3. a. 1. — Richard. a Med., hic a. 7. q. 1. — Aegid. R., hic p. II. q. 3. a. 1. dub. lit. 2. — Henr. Gand., Quodl. 4. q. 11. — Dionys. Carth., de hac et seq. q. hic q. 7.
 
 ## English
+
 <!-- page 124 -->
 
 ### ARTICLE III.
@@ -115,9 +119,11 @@ The first inquiry, then, is about the mode of natural love toward God. And the q
 
 3. Likewise, the act of love is the noblest among all the acts of the soul, and that motion, namely to love for His own sake and above all things, is a motion than which none nobler can be conceived[^3]: therefore if nature can attain to this without grace, much more strongly can it attain to any other, and so there is no occasion for the grace of instituted nature. And again, if it is the noblest, it is pleasing and acceptable to God: therefore worthy of remuneration: therefore grace is not necessary for meriting.
 
-4. Likewise, natural love loves what it loves by way of desire or concupiscence: but every natural concupiscence supposes some indigence; but whenever anyone loves something on account of his own indigence, he loves more that in which the indigence is than that which supplies it — as when I seek clothing on account of the body's indigence and likewise food, I love the body more than the clothing or the food — therefore if the Angel naturally loves God on account of his own indigence, then he loves himself more than God.
+4. Likewise, natural love loves what it loves by way of desire or concupiscence: but every natural concupiscence supposes some indigence; but whenever anyone loves something on account of his own indigence, he loves more that in which the indigence is than that which supplies it — as when I seek clothing on account of the body's indigence and likewise food,
 
 <!-- page 125 -->
+
+I love the body more than the clothing or the food — therefore if the Angel naturally loves God on account of his own indigence, then he loves himself more than God.
 
 ON THE CONTRARY: 1. Augustine, *On the Faith to Peter*[^4]: «God created the Angels such that they should love Him before themselves, by whose work they had come to know that they were created such».
 
@@ -160,8 +166,6 @@ SCHOLION.
 I. The word *natural* in the title of the question is understood insofar as it is distinguished from *gratuitous*, i.e. supernatural. In another sense the natural is distinguished from the deliberative and free act; thus «natural love regards the very inclination of nature, which is determined to one thing» (III. Sent. d. 31. a. 1. q. 1. ad 1; cfr. below d. 5. a. 3. q. 1. ad 4, d. 6. a. 1. q. 2. ad 3, d. 24. p. 1. a. 2. q. 3.). On natural love in both senses this question has been treated by later theologians. — Besides the things which are said in the body concerning the love of concupiscence and of benevolence (friendship), and concerning loving for one's own sake and for the sake of another, cfr. on these I. Sent. d. 17. p. 1. a. 1. q. 2; III. Sent. d. 27. a. 2. q. 2. ad 2, d. 26. a. 2. q. 3. ad 3, d. 29. a. 1. q. 2. ad 4.
 
 II. The question is resolved by the Seraphic Doctor affirmatively as to love both of concupiscence and of benevolence. Agreeing are St. Thomas, Petr. a Tar., Richard a Med., Aegid. R. and also Scotus (cfr. H. de Montefortino, Sum. Scoti, t. III. p. II. q. 26. a. 3, and t. II. p. 1. q. 60. a. 5.), although (III. Sent. d. 27. q. unica) he argues against the principal argument of St. Thomas, whence by some he is cited for the opposite opinion. — But others answer affirmatively as to the love of concupiscence, negatively as to the love of benevolence. So, on the testimony of Dionysius Carth., William of Auxerre, whom Alex. of Hales, B. Albert and others follow, who hold that to love God for His own sake and above all things is supernatural charity. — But concerning the difference of charity or gratuitous love from natural love the Seraphic Doctor speaks well in the solution to argument 3; which doctrine Petr. a Tar. reduced to a compendium in nearly the same words.
-
-<!-- page 127 -->
 
 III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. and Report. III. Sent. d. 27. n. 11-13. — S. Thom., here q. 4; S. I. q. 60. a. 5. — B. Albert, here a. 18; S. p. II. tr. 4. q. 14. m. 4. a. 2. — Petr. a Tar., here q. 3. a. 1. — Richard a Med., here a. 7. q. 1. — Aegid. R., here p. II. q. 3. a. 1. dub. lit. 2. — Henr. Gand., Quodl. 4. q. 11. — Dionys. Carth., on this and the following q. here q. 7.
 

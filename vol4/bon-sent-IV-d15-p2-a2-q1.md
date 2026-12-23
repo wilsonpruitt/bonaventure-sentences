@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum eleemosyna sit facienda de rebus propriis, iuste acquisitis et necessariis"
 title_en: "Whether almsgiving must be done from one's own goods, justly acquired and necessary"
-printed_pages: [369, 370, 371]
-pdf_pages: [389, 390, 391]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 369–371"
+printed_pages: [369, 370, 371, 372]
+pdf_pages: [389, 390, 391, 392]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 369–372"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from Vol IV two-column PDF bands (pp. 369–371, cascade-shattered OCR; VOL II OVERRIDE), fresh literal English translation, full apparatus from page footers (20 entries) plus the Articulus II scholion (covering q1–q4), with [?] flags on ambiguous spots (2026-06-22)"
@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 369 -->
 
 ### Articulus II. *De modo satisfaciendi in speciali.*
@@ -52,7 +53,9 @@ Quod autem solum de iuste acquisitis, ostenditur.
 3. Ecclesiastici trigesimo quarto[^3]: *Immolantis ex iniquo oblatio est maculata;* et infra: *Dona iniquorum non probat Altissimus.*
 
 4. Item, Gregorius in Moralibus[^4]: «Eleemosyna Redemptoris oculis placet, quae non ex illicitis, vel
+
 <!-- page 370 -->
+
 iniquitate congeritur, sed quae de rebus concessis et iuste acquisitis». Et iterum ipse dicit: «Non est computanda eleemosyna, si pauperibus dispensetur quod ex illicitis rebus acquiritur».
 
 Item, quod de necessariis, videtur.
@@ -90,6 +93,7 @@ Quod ergo quaeritur, utrum necesse sit eleemosynam dare de proprio; dicendum, qu
 5. Si ergo obiiciatur de filiis Israel, qui furati sunt; dicendum, quod Dominus transtulit dominium, et revera non fuit ibi furtum.
 
 6. Ad illud quod obiicitur, quod sunt malae conditionis monachi; dicendum, quod non, quia unica temporalium dimissione, si vere dimiserunt temporalia, meruerunt tantum, quantum in multis; et praeterea, bona voluntas supplet quod deest ex manu.
+
 <!-- page 371 -->
 
 Ad illud quod quaeritur de male acquisitis, dicendum, quod quaedam sunt male acquisita, in quibus transfertur dominium, et non competit repetitio; et talia non est necesse restitui et possunt licite retineri, ut pretium prostibuli et lucrum histrionis. Et talia possunt dari in eleemosynam, sed tamen non debent recipi in oblationem, si sit publicum, propter reverentiam altaris et confusionem peccati, ut resipiscant. Et hoc est quod dicitur Deuteronomii vigesimo tertio[^13]: *Non offeres mercedem prostibuli.* — Quaedam autem sunt, in quibus non transfertur dominium, sed competit repetitio, ut in furto et rapina; et de talibus non potest fieri nec oblatio nec eleemosyna, sed debet fieri restitutio. — Ad huiusmodi autem genus reducuntur omnia, quae iniusto titulo et mala fide possidentur, quia iniustus titulus pro nullo habendus est. Malae autem fidei possessor dicitur qui contra legum interdicta mercatur[^14]; talia sunt quae habentur per simoniam et usuram; et ideo de talibus nullo modo nec potest nec debet fieri eleemosyna.
@@ -106,6 +110,8 @@ Ad illud quod quaeritur[^18] de necessariis et superfluis, dicendum, quod necess
 
 ### Scholion
 **I.** In solutione quatuor quaestionum huius articuli antiqui Scholastici satis conveniunt, etiam quoad casus de restitutione in I. quaestione factos, si excipias ea quae paulo severius docet S. Bonav. de obligatione restituendi lucri in ludis et torneamentis facti. Nam Alex. Hal. (S. p. IV. q. 24. m. 3. a. 3. § 6.) aliique antiqui et recentiores casuistae cum S. Alphonso (Theol. moral. III. tr. 5. dub. 13. n. 887. seqq.) communissime docent, contractus ludorum vetitorum ante sententiam iudicis non esse per se irritos, nec lucrum inde perceptum esse restituendum. De his annexisque quaestionibus diffuse disputat Alex. Hal. S. p. IV. qq. 24-35, aliique Scholastici de tribus operum bonorum speciebus plures quaestiones solvunt.
+
+<!-- page 372 -->
 
 **II.** De I. quaestione sive de eleemosyna vide hic dub. 2-7; super: Alex. Hal., loc. cit. q. 33. m. 2. a. 1-6; S. Thom., hic q. 2. a. 1-6; S. II. II. q. 32. a. 1-10. — IB. Albert., hic a. 14-26. — Petr. a Tar., de hac et 2 seqq. qq. hic q. 2. a. 2. — Richard. a Med., hic n. 2. q. 1-8; — Durand., hic q. 7. 8. — Dionys. Carth., hic q. 5. — De eadem: Alex. Hal., loc. cit. q. 26. m. 1-5, praesertim m. 3. a. 4. — Scot., Quodl. q. 20. n. 3. — S. Thom., hic q. 4. a. 1-7; S. II. II. q. 33. a. 1-17. — Richard. a Med., hic a. 4. q. 1-8. — Durand., hic q. 12. — Dionys. Carth., hic q. 7. — De 2. quaestione: Alex. Hal., loc. cit. q. 28. m. 1-5. — S. Thom., hic q. 3. a. 1-4; S. II. II. q. 147. a. 1-8. — Richard. a Med., hic a. 8. q. 1-8. — Durand., hic q. 9. 10. 11. — Dionys. Carth., hic q. 6. — In 3. quaestione solvenda Gulielm. Antissiod. (Sum. p. IV. tr. 6. q. 2.) a Ss. Bonav., Thoma aliisque dissentit, cum distinguat inter orationem doceatque: «Quaedam enim oratio totaliter delectabilis est, sicut oratio viri contemplativi, quae est immediate ad gaudia aeterna; et talis oratio non est poenalis, unde non est satisfactoria». Quoad 4. quaestionem etiam S. Thom. primum opinionem et praesertim rationem adiectam improbat, et similiter secundam; convenit autem cum S. Bonav., quod restitutio sit satisfactio improprie accepta et quoddam praeambulum ad eam. Sed Dionys. Carth. sustinet, actum restitutionis, dummodo fiat in caritate, semper habere vim satisfactoriam; quod, ut videtur, nec illi antiqui doctores penitus negare voluerunt. De 4. quaestione: Alex. Hal., loc. cit. q. 24. m. 3. a. 1. — S. Thom., hic q. 1. a. 3. quaestiunc. 1. — B. Albert., hic a. 4-3. — Petr. a Tar., hic q. 2. a. 3. quaestiunc. 1. — Richard. a Med., hic a. 5. q. 1; cfr. q. 2-8. — Dionys. Carth., hic q. 4. in principio.
 
@@ -138,7 +144,9 @@ That it must be only from goods justly acquired is shown.
 3. Ecclesiasticus the thirty-fourth chapter[^3]: *The offering of one who sacrifices from what is unjust is defiled;* and below: *The Most High does not approve the gifts of the unjust.*
 
 4. Likewise, Gregory in the *Morals*[^4]: «That alms pleases the eyes of the Redeemer which is gathered not from unlawful things, or
+
 <!-- page 370 -->
+
 from iniquity, but which is from things granted and justly acquired». And again he says: «It is not to be reckoned as alms, if what is acquired from unlawful things is dispensed to the poor».
 
 Likewise, that it must be from necessary goods, seems [the case].
@@ -176,6 +184,7 @@ As to what is asked, then, whether it is necessary to give alms from one's own: 
 5. If, then, the objection is made concerning the children of Israel, who stole; it must be said that the Lord transferred the ownership, and in truth there was no theft there.
 
 6. To the objection that monks are of an evil condition; it must be said that they are not, because by the single renunciation of temporal things, if they have truly renounced temporal goods, they have merited as much as in many things; and besides, good will supplies what is lacking from the hand.
+
 <!-- page 371 -->
 
 To what is asked concerning ill-gotten goods, it must be said that some things are ill-gotten in which ownership is transferred and there is no right of recovery; and such things need not be restored and can lawfully be retained, like the wage of prostitution and the gain of a stage-player. And such things can be given in alms, but nevertheless ought not to be received as an offering, if it is public, on account of reverence for the altar and the shame of the sin, that they may come to their senses. And this is what is said in Deuteronomy the twenty-third chapter[^13]: *Thou shalt not offer the hire of a strumpet.* — But some things are such in which ownership is not transferred, but there is a right of recovery, as in theft and robbery; and from such things neither an offering nor an alms can be made, but restitution must be made. — And to this kind are reduced all things that are possessed by an unjust title and in bad faith, since an unjust title is to be held as nothing. But a possessor in bad faith is said to be one who trades contrary to the prohibitions of the laws[^14]; such are the things had through simony and usury; and therefore from such things in no way can or ought alms be made.
@@ -192,6 +201,8 @@ To what is asked[^18] concerning necessary and superfluous goods, it must be sai
 
 ### Scholion
 **I.** In the solution of the four questions of this article the ancient Scholastics agree well enough, even as to the cases of restitution treated in the first question, if you except those things which St. Bonaventure teaches somewhat more severely concerning the obligation of restoring gain made in games and tournaments. For Alexander of Hales (*Summa* p. IV. q. 24. m. 3. a. 3. § 6.) and other ancient and more recent casuists, together with St. Alphonsus (*Theol. moral.* III. tr. 5. dub. 13. n. 887. ff.) most commonly teach that the contracts of forbidden games before the judge's sentence are not of themselves void, nor is the gain thence received to be restored. On these and connected questions Alexander of Hales disputes at length, *Summa* p. IV. qq. 24-35, and other Scholastics solve several questions concerning the three kinds of good works.
+
+<!-- page 372 -->
 
 **II.** On the first question, that is, on almsgiving, see here dub. 2-7; above: Alexander of Hales, loc. cit. q. 33. m. 2. a. 1-6; St. Thomas, here q. 2. a. 1-6; *Summa* II-II q. 32. a. 1-10. — Likewise Albert, here a. 14-26. — Peter of Tarentaise, on this and the two following questions, here q. 2. a. 2. — Richard of Mediavilla, here n. 2. q. 1-8; — Durandus, here q. 7. 8. — Dionysius the Carthusian, here q. 5. — On the same: Alexander of Hales, loc. cit. q. 26. m. 1-5, especially m. 3. a. 4. — Scotus, *Quodl.* q. 20. n. 3. — St. Thomas, here q. 4. a. 1-7; *Summa* II-II q. 33. a. 1-17. — Richard of Mediavilla, here a. 4. q. 1-8. — Durandus, here q. 12. — Dionysius the Carthusian, here q. 7. — On the second question: Alexander of Hales, loc. cit. q. 28. m. 1-5. — St. Thomas, here q. 3. a. 1-4; *Summa* II-II q. 147. a. 1-8. — Richard of Mediavilla, here a. 8. q. 1-8. — Durandus, here q. 9. 10. 11. — Dionysius the Carthusian, here q. 6. — In solving the third question William of Auxerre (*Summa* p. IV. tr. 6. q. 2.) dissents from Saints Bonaventure, Thomas, and others, since he distinguishes among kinds of prayer and teaches: «For some prayer is wholly delightful, such as the prayer of a contemplative man, which is directly toward eternal joys; and such prayer is not penal, hence it is not satisfactory». As to the fourth question, St. Thomas too disapproves first the opinion and especially the reason added to it, and likewise the second; but he agrees with St. Bonaventure that restitution is satisfaction improperly understood and a certain preamble to it. But Dionysius the Carthusian holds that the act of restitution, provided it be done in charity, always has satisfactory force; which, as it seems, not even those ancient doctors wished altogether to deny. On the fourth question: Alexander of Hales, loc. cit. q. 24. m. 3. a. 1. — St. Thomas, here q. 1. a. 3. quaestiunc. 1. — Bl. Albert, here a. 4-3. — Peter of Tarentaise, here q. 2. a. 3. quaestiunc. 1. — Richard of Mediavilla, here a. 5. q. 1; cfr. q. 2-8. — Dionysius the Carthusian, here q. 4. at the beginning.
 

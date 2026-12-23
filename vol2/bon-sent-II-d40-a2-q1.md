@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum opera exteriora aliquid addant supra bonam intentionem ratione suae excellentiae et dignitatis"
 title_en: "Whether exterior works add anything beyond a good intention by reason of their excellence and dignity"
-printed_pages: [926, 927, 928]
-pdf_pages: [948, 949, 950]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 926–928"
+printed_pages: [926, 927, 928, 929]
+pdf_pages: [948, 949, 950, 951]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 926–929"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw lines 64399–64592) with PDF column-band verification (printed pp.926–928), fresh literal English translation, full apparatus from raw OCR footers (18 entries, per-page restart 926/927/928), ARTICULUS II opener folded in, article-level scholion (I–III) included (2026-05-31)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 926 -->
 
 ### Articulus II. *De bonitate, quam opera superaddunt bonitati intentionis.*
@@ -47,6 +48,7 @@ Circa primum sic proceditur et quaeritur, utrum opera exteriora aliquid addant s
 1. De beato Martino cantat Ecclesia[^4]: « O beata anima, quam etsi gladius persecutoris non abstulit, palmam tamen martyrii non amisit »: ergo ita videtur, quod beatus Martinus habuit palmam martyrii per bonitatem intentionis, sicut si sustinuisset acerbitatem passionis; ergo non videtur, quod opus excellens aliquid addat supra bonitatem intentionis.
 
 <!-- page 927 -->
+
 2. Item, operans non placet propter operationem, sed magis operatio propter operantem, quantumcumque operatio illa sit nobilis[^5]: ergo quantumcumque Deus approbat operantem, tantum approbat operationem: ergo non videtur, quod homo maioris praemii efficiatur apud Deum dignus propter operationem excellentem, superadditam bonitati voluntatis.
 
 3. Item, si aliquis sustineret mortem pro mundo, potius demereretur apud Deum, quam aliquid mereretur: ergo sustinentia mortis pro Christo, si quomodo placet Deo, hoc non est ob aliud, nisi quia ordinatur ad Christum; sed illa ordinatio est mediante intentione: ergo tota bonitas operationis, quantumcumque excellentis, ex intentione habet ortum et propter illam Deo placet. Sed ubi unum propter alterum, utrobique tantum unum[^6]: igitur tantundem placet intentio perfecta et bona cum opere, quantum placet sine opere.
@@ -67,6 +69,7 @@ Si igitur loquamur de additione quantum ad exemplum; sic absque dubio opus privi
 *Ad 1.* Ad illud vero quod obiicitur de beato Martino, quod palmam martyrii non amisit; dicendum, quod ibi palma martyrii non accipitur pro praemio accidentali, quod est aureola, sed pro praemio substantiali, quod est aurea. Utrumque enim est martyrii palma; sed unum, scilicet aurea, respondet martyrio, quia sustinetur ex caritate; alterum vero, scilicet aureola, respondet ei, quia est specialis privilegii et praerogativae[^13].
 
 <!-- page 928 -->
+
 *Ad 2.* Ad illud quod obiicitur, quod operatio[^14] placet propter operantem; dicendum, quod verum est; attamen, dum operans bene utitur dono, per quod placet Deo, hoc ipso disponit se ad maius et aliquo dignus est, quo quidem non esset, si non ita bene uteretur. Et ideo non sequitur, quod si operatio placet Deo propter operantem, quod non magis placeat operans propter operationem quam sine; nihil enim impedit de duobus bonis, quorum unum habet bonitatem ab altero, quin ambo melius valeant, quam valeat alterum illorum per se.
 
 *Ad 3.* Ad illud quod obiicitur, quod mori pro mundo displicet Deo; dicendum, quod verum est; sed tamen ex hoc non sequitur, quod tota bonitas operis privilegiati veniat ex intentione, sed quod non potest esse opus perfecte bonum absque intentione. Nihilominus tamen opera privilegiata aliquam bonitatem de natura sui habent, quae, iuncta cum bonitate intentionis, aliquam excellentiam tribuunt bene operanti, quam non tribuerent alia genera operum. Et ideo illud verbum, quo dicitur, quod ubi unum propter alterum, utrobique tantum unum, non habet hic locum. Hoc enim intelligitur, quando illud, propter quod alterum participat aliquam proprietatem, est tota ratio illius participationis. Non sic autem est in proposito, ut visum est.
@@ -81,6 +84,8 @@ Si igitur loquamur de additione quantum ad exemplum; sic absque dubio opus privi
 2. Actus exterior et interior sub diverso respectu sibi invicem communicant suam propriam bonitatem. Si enim actus interior ordinatur ad exteriorem ut eius obiectum, tunc actus interior ab exteriore, ut intentus et volitus est (non autem ut exercitus) sumit bonitatem vel malitiam obiectivam et specificam; exterior autem, ut est exercitus, ab interiore sumit rationem tum libertatis tum moralitatis.
 3. Omnes concedunt, quod per accidens actus externus plerumque addat ad moralitatem actus interioris, vel ratione aedificationis sive scandali, vel quia intensive augeat bonitatem vel malitiam voluntatis. Supposita eadem voluntatis intensione, remanet quaestio de extensiva additione, sive utrum actus externus in eodem operante habeat aliquam bonitatem vel malitiam, distinctam a bonitate vel malitia interioris actus, ita ut, utraque iuncta, actus extensive maiorem exhibeat bonitatem vel malitiam.
 4. Ad hoc affirmative respondet Scotus cum suis, et prorsus negative Nominales. Etiam S. Thom. (hic a. 3.) docet: « Loquendo igitur de illa bonitate, quam voluntas actui exteriori praebet, actus exterior nihil bonitatis addit, dummodo voluntas aeque intensa sit » (cfr. S. I. II. q. 20. a. 4. et 3.). Tamen ibid. duo addit; primo dicit: « Si autem loquamur de bonitate actus, quam actus exterior secundum se habet, sic actus exterior complet interiorem in bonitate vel malitia, sicut terminus motus complet motum ». Et concludit: « Ideo actus exterior nihil adiungit ad praemium essentiale » etc. Secundo addit: « Ad praemium autem accidentale ordinatur per bonitatem, quae est ipsius actus exterioris secundum se; et ideo actus exterior adiungit aliquid ad praemium accidentale ». — S. Bonav. ab hac Angelici doctrina vix discedit, licet (hic ad 3. et infra d. 42. q. 2.) asserat, quod opus exterius aliquo modo addat interiori in ratione bonitatis et malitiae. Nam quoad praemium accidentale S. Thomas disertis verbis ipsi consentit; nec putamus, eundem dissentire quoad dispositionem, quam (secundum S. Bonaventuram) opus privilegiatum respectu praemii substantialis ex congruo habere potest. Cfr. etiam alia quaest. infra d. 42. a. 1. q. 1. — In modo loquendi cum S. Bonav. conveniunt Alex. Hal., Petr. a Tar., Richard. a Med., Aegid. R., et, ut dicit Dionys. Carth., etiam Guliel. Antissiodorensis.
+
+<!-- page 929 -->
 
 **II.** Alex. Hal., S. p. II. q. 96. m. 3. a. 2. § 1. et a. 1. § 3. — Scot., in utroque Scripto, d. 42. q. unica, et Quodl. 18. a. 3. — S. Thom., locc. citt. — B. Albert., S. p. II. tr. 22. q. 138. m. 2. 3. — Petr. a Tar., hic q. 1. a. 3. quaestiunc. 3. — Richard. a Med., hic a. 1. q. 4. — Aegid. R., hic q. 1. a. 2, d. 42. q. 1. a. 1. dub. lat. — Durand., II. Sent. d. 42. q. 2. — Dionys. Carth., hic q. 2. — Biel, hic q. unica.
 

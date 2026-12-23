@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum in divinis sit ponere aequalitatem."
 title_en: "Whether equality is to be posited in divine things"
-printed_pages: [341, 342, 343, 344]
-pdf_pages: [443, 444, 445, 446]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 341–344"
+printed_pages: [342, 343]
+pdf_pages: [444, 445]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 342–343"
 has_scholion: true
 has_apparatus: true
 line_start: 60286
@@ -29,7 +29,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 341 -->
+<!-- page 342 -->
 
 ### ARTICULUS UNICUS. *De divinarum personarum aequalitate et eius proprietatibus.*
 ### QUAESTIO I. *Utrum in divinis ponenda sit aequalitas.*
@@ -56,15 +56,13 @@ Circa primum, quod sit ibi aequalitas, ostenditur:
 
 **Respondeo:** Dicendum, quod aequalitas ponitur in divinis, secundum quod dicitur in Symbolo, et dicit Augustinus[^8].
 
-<!-- page 342 -->
+<!-- page 343 -->
 
 Et ad hoc intelligendum notandum[^9], quod aequale et inaequale est propria passio consequens quantitatem. Quantitas autem dicitur dupliciter: proprie, scilicet quantitas molis, et translative, quantitas virtutis. Et quia illa[^10] est propria passio quantitatis, consequitur utramque quantitatem: ubi ergo est ponere quantitatem virtutis, ibi est ponere aequalitatem vel inaequalitatem. Haec autem quantitas virtutis ponitur in spiritualibus et summe reperitur in divinis, quia haec quantitas non repugnat simplicitati, sed consonat; similiter nec aequalitas consequens istam quantitatem. Et quia altera pars contradictionis completior attribuenda est Deo, et aequalitas praeit inaequalitatem: ideo ponenda est aequalitas in divinis; et concedendae sunt rationes ad hoc.
 
 1. Ad illud ergo quod obiicitur in contrarium, quod, ubi aequalitas, ibi divisibilitas: dicendum, quod verum est de aequalitate, quae consequitur quantitatem molis.
 
 2. Ad illud quod secundo obiicitur: ubi aequalitas, ibi quantitas; dicendum, quod verum est vel[^11] secundum genus, vel secundum speciem; et quamvis nomen quantitatis non transferatur, transfertur tamen nomen speciei, ut magnitudo[^12].
-
-<!-- page 343 -->
 
 3. Ad illud quod obiicitur: ubi aequalitas, ibi finitas; dicendum, quod aequalitas in creaturis duo importat, scilicet conterminationem[^13] et excessus privationem; primum est incompletionis ratione limitationis, secundum perfectionis: ideo transfertur ratione secundi, non primi.
 
@@ -75,8 +73,6 @@ Posset tamen dici, quod infinitum, quod est incomprehensibile, secundum veritate
 ### Scholion
 
 **I.** Ex sententia communi hae tres communes relationes identitatis, aequalitatis et similitudinis correspondent his tribus generibus: substantiae, quantitati et qualitati. Hanc doctrinam explicat Alex. Hal. (loc. infra cit.): «In his inferioribus ex unitate in substantia causatur identitas, ex unitate in quantitate aequalitas, ex unitate in qualitate similitudo, unde identitas, aequalitas, similitudo dicunt relationes fundatas super tria praedicamenta. Iuxta istam similitudinem, quoniam est significare divinam substantiam ut essentiam et ut quantam et ut qualem, est ponere in divinis identitatem, aequalitatem et similitudinem. Sed quantitas in divinis transit in genus substantiae, et qualitas similiter, quia in divinis non est ponere nisi duo genera, scil. substantiae et ad aliquid. Aequalitas et similitudo dicunt relationes ut fundatas in substantia». Insuper, sicut est duplex quantitas, propria scilicet sive quantitas molis, et impropria sive quantitas virtutis vel perfectionis (cfr. S. Thom., S. I. q. 42. a. 1. ad 1.), ita etiam duplex distinguitur aequalitas, «quatenus consequitur utramque quantitatem». Et sicut quantitas virtutis (quam S. Augustinus maluit nominare nomine magnitudinis, quam nomine quantitatis, ne insipientes accipiant occasionem errandi, existimando in Deo esse quantitatem molis orbem replentem) nobilior est quantitate molis, ita nobilior est aequalitas fundata super quantitatem virtutis, quam quae fundatur super quantitatem molis. Dici etiam potest, quod altera est aequalitas proprie dicta, altera vero improprie. Aequalitas proprie sumta est quaedam relatio praedicamentalis, fundata super unitate, quam res habent in genere quantitatis. Aequalitas vero large sumta est relatio extra genus quantitatis et potest fundari in quolibet ente, tam finito quam infinito, quatenus habet certum gradum in entibus. De Deo autem, qui est extra omne genus, relationes identitatis, aequalitatis et similitudinis praedicantur tantum in sensu transcendentali.
-
-<!-- page 344 -->
 
 **II.** Quoad solut. ad 2. et assertionem ibi positam, quod[?] «quamvis nomen quantitatis non transferatur, transfertur tamen nomen speciei», cfr. supra d. 8. p. II. dub. 1. — Quoad vero loquendi modum «non est in divinis suppositis proprie diversitas, sed distinctio», cfr. infra d. 24. dub. 1.[?] Magis autem explicat Alex. Hal. (loc. cit. ad 2.) his verbis: «Ad aequalitatem et similitudinem in suppositis requiritur diversitas suppositorum secundum essentiam in suppositis; non sic est in divinis, propter quam diversitatem suppositorum concomitatur identitas essentiae; et propter hanc unitionem non est ponere diversitatem, sed distinctionem, ut dicit Ambrosius. Unde aequalitas in divinis personis non dicit diversitatem, sed distinctionem; distinctio enim non tollit unitatem, sive identitatem; unde licet in divinis sit summa identitas, quia illam concomitatur distinctio, huiusmodi identitas non tollit aequalitatem».
 

@@ -6,11 +6,11 @@ distinctio: 6
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the Master's text"
-printed_pages: [131, 132]
-pdf_pages: [233, 234]
+printed_pages: [130, 131, 132]
+pdf_pages: [232, 233, 234]
 line_start: 28640
 line_end: 28910
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 131–132"
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 130–132"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 28640-28910), fresh literal English translation, full apparatus from raw OCR (19 entries from p.131-132 footer blocks: 13 on p.131 + 6 on p.132), 5 DUB present, all [?] flags resolved via 600dpi PDF eyes-on (2026-05-12 d.1-d.10 polish pass)"
@@ -24,13 +24,19 @@ format_version: 1
 
 ## Latin
 
+<!-- page 130 -->
+
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation; each entry begins with **La.** for the Latin gloss as printed in the Quaracchi apparatus and **En.** for our English rendering.
 
 ### DUB. I.
 
-In parte ista circa litteram dubitatur de ratione Augustini ad Orosium, quod nec voluntate nec necessitate, quia necessitas in Deo non est etc. Videtur enim sufficiens[^1] divisio. Omne enim quod Deus facit, aut facit naturaliter, et sic necessario, aut voluntarie: ergo etc. Si tu dicas, quod ipse respondet ad intellectum haeretici, et haereticus intelligit de voluntate antecedente et necessitate inevitabilitatis: obiicitur, quod oratio nihilominus in se est multiplex. Sed qui respondet orationi multiplici simpliciter affirmando vel negando, male respondet, secundum quod dicit Philosophus[^2]: ergo, etc.
+In parte ista circa litteram dubitatur de ratione Augustini ad Orosium, quod nec voluntate nec necessitate, quia necessitas in Deo non est etc. Videtur enim sufficiens[^1] divisio. Omne enim quod Deus facit, aut facit naturaliter, et sic necessario, aut voluntarie: ergo etc. Si tu dicas, quod ipse respondet ad intellectum haeretici, et haereticus intelligit de voluntate antecedente et necessitate inevitabilitatis: obiicitur, quod oratio nihilominus in se est multiplex. Sed qui respondet orationi multiplici simpliciter affirmando
+
+<!-- page 131 -->
+
+vel negando, male respondet, secundum quod dicit Philosophus[^2]: ergo, etc.
 
 **Respondeo:** Dicendum, quod Augustinus respondet secundum intellectum haeretici. Quamvis autem oratio in se sit multiplex, quia tamen haereticus in uno sensu eam accipit, iam multiplicitas illa non faceret[^3] ad solvendum, quia non procedit secundum illam. Sed distinctio propositionis multiplicis, quando secundum illam multiplicitatem non cadit deceptio, magis est ad ostentationem quam ad veram responsionem.
 
@@ -74,7 +80,11 @@ Item quaeritur de hoc quod dicit[^16] in notula: *quod sancta Ecclesia anathemat
 
 ### Doubt I.
 
-In this part, concerning the text, a doubt is raised about Augustine's argument *to Orosius*, namely that [the Son was generated] neither by will nor by necessity, because necessity is not in God, etc. For the division seems to be sufficient[^1]: indeed, whatever God does, he either does naturally, and so necessarily, or voluntarily; therefore, etc. If you say that he himself is responding according to the heretic's understanding, and the heretic understands [the question] of an antecedent will and a necessity of unavoidableness — it is objected that the proposition is nonetheless in itself ambiguous. But one who responds to an ambiguous proposition by simply affirming or denying responds badly, according to what the Philosopher says[^2]: therefore, etc.
+In this part, concerning the text, a doubt is raised about Augustine's argument *to Orosius*, namely that [the Son was generated] neither by will nor by necessity, because necessity is not in God, etc. For the division seems to be sufficient[^1]: indeed, whatever God does, he either does naturally, and so necessarily, or voluntarily; therefore, etc. If you say that he himself is responding according to the heretic's understanding, and the heretic understands [the question] of an antecedent will and a necessity of unavoidableness — it is objected that the proposition is nonetheless in itself ambiguous.
+
+<!-- page 131 -->
+
+But one who responds to an ambiguous proposition by simply affirming or denying responds badly, according to what the Philosopher says[^2]: therefore, etc.
 
 **I respond:** It must be said that Augustine responds according to the heretic's understanding. For although the proposition is in itself ambiguous, since nevertheless the heretic takes it in one sense, that ambiguity would not bear[^3] upon the solution, because [the heretic] does not proceed according to it. But the distinguishing of an ambiguous proposition, when no deception arises through that ambiguity, belongs more to ostentation than to a true response.
 

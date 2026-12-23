@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 692 -->
 
 ### Articulus Unicus.
@@ -57,7 +58,9 @@ Quarto quaeritur, utrum consensus tacitus faciat matrimonium. Et quod sic, videt
 > **Conclusio.** Matrimonium non contrahitur, nisi interior consensus exterius exprimatur vel verbis, vel nutibus, vel scripto.
 
 **Respondeo:** Dicendum, quod ad omnis Sacramenti esse necessario requiritur significatio sive expressio.
+
 <!-- page 693 -->
+
 Omne enim Sacramentum signum est et ut signum administratur; et ideo istud est necessarium[^7]. Sed in aliquibus est materia determinata et forma verborum praescripta, quae vim habent sibi ad hoc datam; et talia Sacramenta nunquam fiunt, nisi illa verba pronuntientur. In aliquibus autem non venit vis a verbo exteriori, sed ab intrinseco, ut in poenitentia quantum ad confessionem et in matrimonio; et in talibus sufficit, qualiscumque fiat expressio, sive verbo, sive scripto, sive etiam quocumque nutu[^8] alio. — Concedendum est igitur, quod matrimonium non contrahitur, nisi consensus exterius exprimatur, vel per verba convenientia, vel per nutus idem importantes.
 
 1. Et per hoc patet primum ad primam partem, scilicet quod de decretali obiiciebatur. Patet etiam, quod inter mutos potest contrahi, non tamen sine aliquo signo[^9]. — Similiter ultimum ad oppositum, quod non est simile de baptismo.
@@ -79,8 +82,12 @@ Omne enim Sacramentum signum est et ut signum administratur; et ideo istud est n
 De hac 5. quaestione: Scot., supra d. 26. q. unica n. 14–15. — S. Thom., hic q. unica a. 3; Suppl. q. 45. a. 5. — B. Albert., hic a. 3. — Petr. a Tar., hic q. 2. a. 2. — Richard. a Med., hic a. 2. q. 3.
 
 **III.** De 6. quaestione cfr. supra d. 26. a. 2. q. 3. et de matrimonio B. Virginis infra d. 30. q. 2. et dub. 4. 5; in qua distinctione etiam alii commentatores Lombardi de eodem agunt, cum quadam differentia circa votum virginitatis, ut ibi (q. 2.) in scholio exponitur.
+
+Cum purissimum matrimonium B. Virginis cum S. Iosepho sit verum matrimonium (ut fere omnes certum esse putant); supponitur quidem, ipsam consensisse in ea quae essentialia sunt matrimonio; ast non usus potestatis traditae, sed tantum vinculum est ei essentiale, ut loc. cit. probatum est; hinc consensus debet habere hoc vinculum cum traditione potestatis pro obiecto, non vero expresse actum coniugalem. Hinc I. opinio repudianda est. — S. Thom. (hic a. 4; Suppl. q. 48. a. 1.) favet 2. et 3. opinioni his verbis: «Patet, quod dixerunt illi qui dixerunt, quod consentire in matrimonium est consentire in carnalem copulam implicite, non explicite. Non enim debet intelligi, nisi sicut implicite continetur effectus in sua causa, quia potestas carnalis copulae, in quam consentitur, est causa carnalis copulae, sicut potestas utendi re sua est
+
 <!-- page 694 -->
-Cum purissimum matrimonium B. Virginis cum S. Iosepho sit verum matrimonium (ut fere omnes certum esse putant); supponitur quidem, ipsam consensisse in ea quae essentialia sunt matrimonio; ast non usus potestatis traditae, sed tantum vinculum est ei essentiale, ut loc. cit. probatum est; hinc consensus debet habere hoc vinculum cum traditione potestatis pro obiecto, non vero expresse actum coniugalem. Hinc I. opinio repudianda est. — S. Thom. (hic a. 4; Suppl. q. 48. a. 1.) favet 2. et 3. opinioni his verbis: «Patet, quod dixerunt illi qui dixerunt, quod consentire in matrimonium est consentire in carnalem copulam implicite, non explicite. Non enim debet intelligi, nisi sicut implicite continetur effectus in sua causa, quia potestas carnalis copulae, in quam consentitur, est causa carnalis copulae, sicut potestas utendi re sua est causa usus». Idem in Sum. (III. q. 29. a. 2.) dicit: «Non expresse in copulam carnalem (consensit) nisi sub conditione, si Deo placeret».
+
+causa usus». Idem in Sum. (III. q. 29. a. 2.) dicit: «Non expresse in copulam carnalem (consensit) nisi sub conditione, si Deo placeret».
 
 De 6. quaestione: B. Albert., hic a. 6. — Petr. a Tar., hic q. 2. a. 3. — Richard. a Med., hic a. 2. q. 4. — Dionys. Carth., infra d. 30. q. 2.
 

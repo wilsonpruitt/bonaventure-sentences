@@ -21,15 +21,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 668 -->
 
 ## DUBIA CIRCA LITTERAM MAGISTRI.
 
 ### DUB. I.
 
-In parte ista sunt dubitationes circa litteram, et primo quaeritur de hoc quod dicit: *Operans gratia dicitur, in quantum voluntatem hominis liberat; coo*perans vero, in quantum eandem adiuvat. Gregorius enim in Moralibus[^1], distinguens gratiam praevenientem et subsequentem, dicit ita, quod gratia praeveniens attenditur quantum ad dona naturae; subsequens vero quantum ad dona gratiae: ergo si idem est gratia operans et cooperans[^2], videtur, quod operans non dicatur illa quae hominis voluntatem liberat. — *Si forte tu dicas*, quod alio modo accipitur ibi *praeveniens* et *subsequens*; tunc est quaestio de ratione istorum[^3] nominum, quare scilicet sic nominatur, ut dicatur quaedam *praeveniens*, quaedam *subsequens*, quaedam *operans*, quaedam *cooperans*. Videtur enim, quod omnis gratia sit *cooperans*, quia nulla operatio debetur formae alicui per se, nisi cum subiecto[^4]. Videtur etiam, quod nulla debeat dici *praeveniens*; aut enim praeveniens dicitur per comparationem ad *actum*, aut per comparationem ad *subiectum*. Si per comparationem ad *actum*, sic omnis forma debet dici[^5] *praeveniens*, quia omnis forma praecedit actum suum. Si per comparationem ad *subiectum*, sic nulla debet dici *praeveniens*, cum nulla sit ante subiectum suum.
+In parte ista sunt dubitationes circa litteram, et primo quaeritur de hoc quod dicit: *Operans gratia dicitur, in quantum voluntatem hominis liberat; coo*perans vero, in quantum eandem adiuvat. Gregorius enim in Moralibus[^1], distinguens gratiam praevenientem et subsequentem, dicit ita, quod gratia praeveniens attenditur quantum ad dona naturae; subsequens vero quantum ad dona gratiae: ergo si idem est gratia operans et cooperans[^2], videtur, quod
 
 <!-- page 669 -->
+
+operans non dicatur illa quae hominis voluntatem liberat. — *Si forte tu dicas*, quod alio modo accipitur ibi *praeveniens* et *subsequens*; tunc est quaestio de ratione istorum[^3] nominum, quare scilicet sic nominatur, ut dicatur quaedam *praeveniens*, quaedam *subsequens*, quaedam *operans*, quaedam *cooperans*. Videtur enim, quod omnis gratia sit *cooperans*, quia nulla operatio debetur formae alicui per se, nisi cum subiecto[^4]. Videtur etiam, quod nulla debeat dici *praeveniens*; aut enim praeveniens dicitur per comparationem ad *actum*, aut per comparationem ad *subiectum*. Si per comparationem ad *actum*, sic omnis forma debet dici[^5] *praeveniens*, quia omnis forma praecedit actum suum. Si per comparationem ad *subiectum*, sic nulla debet dici *praeveniens*, cum nulla sit ante subiectum suum.
 
 Est igitur quaestio, cum gratia a diversis diversimode dicatur, et huiusmodi nomina diversimode exponantur, unde haec diversitas veniat.
 
@@ -86,15 +89,18 @@ Ad ultimum dicendum, quod *sine nobis* non privat ex parte liberi arbitrii dispo
 ---
 
 ## English
+
 <!-- page 668 -->
 
 ## DOUBTS CONCERNING THE TEXT OF THE MASTER.
 
 ### Doubt I.
 
-In this part there are doubts concerning the text, and first the question is raised about what he says: *Grace is called* operating *insofar as it frees the will of man;* and *cooperating insofar as it assists that same will.* For Gregory, in the *Morals*[^1], distinguishing prevenient and subsequent grace, says thus, that prevenient grace is regarded with respect to the gifts of nature; but subsequent grace with respect to the gifts of grace: therefore if operating and cooperating grace are the same[^2], it seems that operating grace would not be called that which frees the will of man. — *But if perhaps you say* that *prevenient* and *subsequent* are taken there in another way; then there is a question about the meaning of these names[^3], namely why it is so named, that one is called *prevenient*, another *subsequent*, another *operating*, another *cooperating*. For it seems that all grace is *cooperating*, because no operation is due to any form of itself, except together with a subject[^4]. It also seems that none ought to be called *prevenient*; for either prevenient is said by comparison to the *act*, or by comparison to the *subject*. If by comparison to the *act*, then every form ought to be called[^5] *prevenient*, because every form precedes its own act. If by comparison to the *subject*, then none ought to be called *prevenient*, since none is before its own subject.
+In this part there are doubts concerning the text, and first the question is raised about what he says: *Grace is called* operating *insofar as it frees the will of man;* and *cooperating insofar as it assists that same will.* For Gregory, in the *Morals*[^1], distinguishing prevenient and subsequent grace, says thus, that prevenient grace is regarded with respect to the gifts of nature; but subsequent grace with respect to the gifts of grace: therefore if operating and cooperating grace are the same[^2],
 
 <!-- page 669 -->
+
+it seems that operating grace would not be called that which frees the will of man. — *But if perhaps you say* that *prevenient* and *subsequent* are taken there in another way; then there is a question about the meaning of these names[^3], namely why it is so named, that one is called *prevenient*, another *subsequent*, another *operating*, another *cooperating*. For it seems that all grace is *cooperating*, because no operation is due to any form of itself, except together with a subject[^4]. It also seems that none ought to be called *prevenient*; for either prevenient is said by comparison to the *act*, or by comparison to the *subject*. If by comparison to the *act*, then every form ought to be called[^5] *prevenient*, because every form precedes its own act. If by comparison to the *subject*, then none ought to be called *prevenient*, since none is before its own subject.
 
 There is therefore a question, since grace is spoken of in diverse ways by diverse authors, and such names are expounded in diverse ways, whence this diversity comes.
 

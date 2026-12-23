@@ -6,9 +6,9 @@ distinctio: 18
 type: littera
 title_la: "Distinctio XVIII littera Magistri"
 title_en: "Lombard's text on Distinction XVIII"
-printed_pages: [318, 319, 320, 321]
-pdf_pages: [420, 421, 422, 423]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 318–321 (Petri Lombardi Sententiarum Lib. I, Dist. XVIII, capp. I–VI)"
+printed_pages: [319, 320, 321]
+pdf_pages: [421, 422, 423]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 319–321 (Petri Lombardi Sententiarum Lib. I, Dist. XVIII, capp. I–VI)"
 has_scholion: false
 has_apparatus: true
 line_start: 56764
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 318 -->
+<!-- page 319 -->
 
 ### DISTINCTIO XVIII.
 
@@ -40,9 +40,11 @@ Praeterea diligenter considerandum est, cum Spiritus sanctus dicatur donum et da
 
 Ad quod dicimus, quia Spiritus sanctus et donum dicitur et datum sive donatum; sed datum sive donatum ex eo tantum dicitur, quia datur vel donatur, quod habet tantum ex tempore.
 
-Donum vero dicitur non ex eo tantum, quod donetur, sed ex proprietate, quam habuit ab aeterno; unde et ab aeterno fuit donum. Sempiterne enim donum fuit, non quia daretur, sed quia processit a Patre et Filio. Unde Augustinus in quarto libro *de Trinitate*[^5] ait: «Sicut natum esse est Filio a Patre esse, ita Spiritui sancto donum Dei esse est a Patre procedere et a[^6] Filio». Hic aperte ostenditur, quod Spiritus sanctus eo donum est, quod procedit a Patre et a Filio, sicut Filius eo est a Patre, quod natus est ab eo. Non est enim idem Filio esse a Patre et Spiritui sancto, id est, non ea proprietate Filius dicitur esse a Patre, qua Spiritus sanctus. Nam Filius dicitur esse a Patre, quia genitus est ab eo; Spiritus sanctus vero dicitur esse a Patre et a Filio, quia Spiritus sanctus est donum Patris et Filii, id est, quia procedit ab utroque. Eo enim[^7] dicitur Spiritus sanctus, quo donum; et eo donum, quo procedens. Unde Augustinus in quinto libro *de Trinitate*[^8] ait: «Spiritus sanctus, qui non Trinitas, sed in Trinitate intelligitur, in eo quod proprie dicitur Spiritus sanctus, relative dicitur, cum et ad Patrem et ad Filium refertur, quia Spiritus sanctus et Patris et Filii Spiritus est. Sed ipsa relatio non apparet in hoc nomine, apparet autem, cum dicitur donum Dei: donum enim est Patris et Filii, quia et a Patre procedit et a Filio». Ecce his verbis aperte ostenditur, eadem relatione dici Spiritum sanctum et donum; donum autem, quia procedit a Patre et Filio. Proprietas ergo, qua dicitur Spiritus sanctus vel donum, processio ipsa est, de qua post plenius agemus cum aliis[^9]. Cum ergo ab aeterno processerit ab utroque, et ab aeterno donum fuit. Non ergo Spiritus sanctus eo tantum dicitur donum, quia donatur; nam et ante fuit donum, quam donaretur. Unde Augustinus in quinto libro *de Trinitate*[^10]: «Semper procedit Spiritus sanctus, et non ex tempore, sed ab aeternitate procedit; sed quia sic procedebat, ut esset donabile, iam donum erat, antequam esset cui daretur. Aliter enim intelligitur, cum dicitur donum, aliter cum dicitur donatum: nam donum potest esse etiam, antequam detur; donatum autem, nisi datum fuerit, nullo modo dici potest». «Sempiterne ergo Spiritus sanctus est donum, temporaliter autem donatum». His verbis aperte ostenditur, quod sicut Spiritus sanctus ab aeterno procedit, ita ab aeterno donum est; non quia donaretur a Patre Filio, vel a Filio Patri, sed quia ab aeterno processit donabilis.
+Donum vero dicitur non ex eo tantum, quod donetur, sed ex proprietate, quam habuit ab aeterno; unde et ab aeterno fuit donum. Sempiterne enim donum fuit, non quia daretur, sed quia processit a Patre et Filio. Unde Augustinus in quarto libro *de Trinitate*[^5] ait: «Sicut natum esse est Filio a Patre esse, ita Spiritui sancto donum Dei esse est a Patre procedere et a[^6] Filio». Hic aperte ostenditur, quod Spiritus sanctus eo donum est, quod procedit a Patre et a Filio, sicut Filius eo est a Patre, quod natus est ab eo. Non est enim idem Filio esse a Patre et Spiritui sancto, id est, non ea proprietate Filius dicitur esse a Patre, qua Spiritus sanctus. Nam Filius dicitur esse a Patre, quia genitus est ab eo; Spiritus sanctus vero dicitur esse a Patre et a Filio, quia Spiritus sanctus est donum Patris et Filii, id est, quia procedit ab utroque. Eo enim[^7] dicitur Spiritus sanctus, quo donum; et eo donum, quo procedens. Unde Augustinus in quinto libro *de Trinitate*[^8] ait: «Spiritus sanctus, qui non Trinitas, sed in Trinitate intelligitur, in eo quod proprie dicitur Spiritus sanctus, relative dicitur, cum et ad Patrem et ad Filium refertur, quia Spiritus sanctus et Patris et Filii Spiritus est. Sed ipsa relatio non apparet in hoc nomine, apparet autem, cum dicitur donum Dei: donum enim est Patris et Filii, quia et a Patre procedit et a Filio». Ecce his verbis aperte ostenditur, eadem relatione dici Spiritum sanctum et donum; donum autem, quia procedit a Patre et Filio. Proprietas ergo, qua dicitur Spiritus sanctus vel donum, processio ipsa est, de
 
-<!-- page 319 -->
+<!-- page 320 -->
+
+qua post plenius agemus cum aliis[^9]. Cum ergo ab aeterno processerit ab utroque, et ab aeterno donum fuit. Non ergo Spiritus sanctus eo tantum dicitur donum, quia donatur; nam et ante fuit donum, quam donaretur. Unde Augustinus in quinto libro *de Trinitate*[^10]: «Semper procedit Spiritus sanctus, et non ex tempore, sed ab aeternitate procedit; sed quia sic procedebat, ut esset donabile, iam donum erat, antequam esset cui daretur. Aliter enim intelligitur, cum dicitur donum, aliter cum dicitur donatum: nam donum potest esse etiam, antequam detur; donatum autem, nisi datum fuerit, nullo modo dici potest». «Sempiterne ergo Spiritus sanctus est donum, temporaliter autem donatum». His verbis aperte ostenditur, quod sicut Spiritus sanctus ab aeterno procedit, ita ab aeterno donum est; non quia donaretur a Patre Filio, vel a Filio Patri, sed quia ab aeterno processit donabilis.
 
 Sed quaeritur, cui donabilis: utrum Patri et Filio, an tantum nobis, qui nondum eramus? Si autem non erat donabilis Patri et Filio, sed tantum nobis, et ex eo donum erat, quia sic donabilis procedebat, videtur quod Filius eadem ratione semper donum fuerit; quia ab aeterno processit a Patre donabilis nobis in tempore. Nam et de Filio legitur[^11], quod *datus est nobis*. Ad quod dicimus, quia Spiritus sanctus nobis tantum, non Patri vel Filio, donabilis processit, sicut et nobis tantum datus est. Et Filius vere datus est nobis et ab aeterno processit a Patre, non ut donabilis tantum, sed ut genitus, qui et donari posset. Processit ergo ut genitus et donabilis; sed Spiritus sanctus non procedit ut genitus, sed tantum ut donum. Donum autem semper fuit, non solum quia donabilis, sed quia ab utroque processit, et quia[^12] donabilis fuit. Unde Augustinus in quinto libro *de Trinitate*[^13] ait: «Eo ipso, quod daturus erat eum Deus, iam donum erat, etiam antequam daretur», et ideo donabilis[^14]; sed aliter donabilis quam Filius; nam et aliter datus et aliter processit quam Filius. Filii enim processio genitura est vel nativitas, Spiritus sancti vero processio nativitas non est; utraque vero ineffabilis est.
 
@@ -56,7 +58,7 @@ Ad quod breviter respondentes dicimus, quia nec Filius nativitate essentia est, 
 
 Quod ita intelligi potest: ex Patre, qui est virtus ingenita, naturam, quam habet, eandem Filius nativitate, id est nascendo, et Spiritus sanctus processione, id est procedendo habet. Unde ipse idem apertius eloquens,
 
-<!-- page 320 -->
+<!-- page 321 -->
 
 quod dixerat aperit, subdens[^21]: «Nativitas, inquit, Dei non potest non eam, de qua profecta est, tenere naturam. Non enim aliud quam Deus subsistit, quod non aliunde quam de Deo subsistit». Ecce his verbis aperitur, quomodo accipiendum sit illud[^22]: «De Patre generatio praestat essentiam Filio, et de utroque processio praestat essentiam Spiritui sancto»; non quia ille essentia sit Filius, et iste essentia sit Spiritus sanctus, immo proprietate personali, sed quia et ille nascendo, et iste procedendo essentiam habet eandem et totam, quae in Patre est.
 
@@ -74,7 +76,6 @@ Hic quaeritur, utrum et Filius, cum sit nobis datus, dicatur vel possit dici *no
 
 Post haec quaeritur, utrum Spiritus sanctus ad se ipsum referatur: hoc enim videtur ex praedictis posse probari. Si enim quod datur refertur ad eum qui dat, et ad eum cui datur, et Spiritus sanctus datur a se ipso, ut praedictum est, ergo refertur ad se ipsum. Huius quaestionis determinationem in posterum differimus, donec tractemus de his quae relative dicuntur de Deo ex tempore[^34], in quibus *datum* et *donatum* continentur.
 
-<!-- page 321 -->
 
 ---
 

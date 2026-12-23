@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 750 -->
 
 ### Articulus unicus.
@@ -44,7 +45,9 @@ Tertio quaeritur, utrum divina potentia se extendat ad omne illud quod alii agen
 
 3. Item, Hilarius[^5]: «Perfectae potestatis est id naturam posse facientis, quod potest significare sermo dicentis».
 
-4. Item, Basilius[^6]: «Plus potest Deus facere, quam tu potes intelligere». — Ergo per auctoritates Canonis et Sanctorum videtur, quod Deus possit omne impossibile. <!-- page 751 -->
+4. Item, Basilius[^6]: «Plus potest Deus facere, quam tu potes intelligere». — Ergo per auctoritates Canonis et Sanctorum videtur, quod Deus possit omne impossibile.
+
+<!-- page 751 -->
 
 5. Item, ratione videtur, quia illud est potentius, cui nihil omnino est impossibile, quam cui aliquid est impossibile; sed Deus est potentissimus in summo: ergo nihil omnino est ei impossibile.
 
@@ -68,7 +71,11 @@ Tertio quaeritur, utrum divina potentia se extendat ad omne illud quod alii agen
 
 4. Item, Augustinus in vigesimo sexto libro contra Faustum[^13]: «Hanc sententiam, qua dicimus, praeteritum fuisse, Deus falsam facere non potest». Et rationem reddit: «Si enim hoc faceret, hoc esset facere, ut ea quae vera sunt, eo ipso quod vera sunt, essent falsa, et ita esset contrarius veritati».
 
-5. Item, quod non possit impossibile secundum disciplinam, scilicet ut duo opposita sint simul in eodem, videtur: quia sicut se habent opposita ad unionem, ita unita ad divisionem; sed Deus non potest facere, quod duo et tria non sint quinque, quia dicit Augustinus[^14], quod est verum veritate, quae non incipit nec desinit: ergo pari ratione non potest facere, quod opposita sint simul.
+5. Item, quod non possit impossibile secundum disciplinam, scilicet ut duo opposita sint simul in eodem, videtur: quia sicut se habent opposita ad unionem, ita unita ad divisionem; sed Deus non potest facere, quod duo et tria non sint quinque, quia dicit Augustinus[^14], quod est verum veritate, quae non incipit nec desinit: ergo pari ratione non potest
+
+<!-- page 752 -->
+
+facere, quod opposita sint simul.
 
 6. Item, Deus non potest facere contra veritatem iustitiae. Secundae ad Timotheum secundo[^15]: *Fidelis permanet, negare se ipsum non potest*, ergo non potest facere contra ordinem sapientiae: sed confundere opposita est facere contra ordinem sapientiae: ergo etc.
 
@@ -80,7 +87,7 @@ Tertio quaeritur, utrum divina potentia se extendat ad omne illud quod alii agen
 
 Uno modo per limitationem naturalis potentiae, ut de trunco fieri vitulum, et virginem parere; mulier enim sine semine non potest concipere naturaliter. Item partus, clausa porta, propter corpulentiam non potest exire; similiter natura statim non potest truncum in vitulum convertere, cum habeat potentiam limitatam.
 
-Secundo modo dicitur impossibile non propter limitationem potentiae, sed propter limitationem nostrae intelligentiae, ut duo corpora esse in eodem loco, vel idem corpus esse in diversis, vel maius corpus in minori loco, quia nullo modo possumus capere, cum nostra imaginatio semper dicat oppositum. Unde etiam, quando Deus sic facit in Sacramento altaris, necesse est, ut ratio contra se elevetur[^17], ut credat. <!-- page 752 -->
+Secundo modo dicitur impossibile non propter limitationem potentiae, sed propter limitationem nostrae intelligentiae, ut duo corpora esse in eodem loco, vel idem corpus esse in diversis, vel maius corpus in minori loco, quia nullo modo possumus capere, cum nostra imaginatio semper dicat oppositum. Unde etiam, quando Deus sic facit in Sacramento altaris, necesse est, ut ratio contra se elevetur[^17], ut credat.
 
 Tertio modo dicitur impossibile propter privationem omnis existentiae secundum omnem comparationem, scilicet principii, medii et ultimi, ut praeteritum non fuisse praeteritum. Omnis enim potentia, quae intelligitur aliquid facere, respicit ens vel in ratione principii, vel termini, vel utroque modo[^18]. Unde de ente potest facere non-ens, et e converso, et de uno aliud; sed de non-ente facere non-ens, nullius omnino potentiae est. Unde quamvis Deus de omni ente creato possit facere quod non sit, sive de oratione sive de re, tamen de eo quod fuit et non est, facere, quod non fuerit, hoc omnino Deo est impossibile, quia hoc facere est nihil facere, sicut iam melius patebit.
 
@@ -88,15 +95,19 @@ Quarto modo dicitur impossibile, secundum illustrationem veritatis aeternae et o
 
 Quando ergo argumentatur[^20], utrum Deo sit possibile omne impossibile; dicendum de impossibili, quod est impossibile propter limitationem potentiae, vel[^21] propter limitationem intelligentiae, quod Deo est possibile, propter hoc quod eius potentia non est limitata, sed infinita; et ideo supra naturam et intelligentiam potest, quarum utraque est arctata. Illud autem impossibile, quod est impossibile propter privationem omnis existentiae, et quod propter illustrationem veritatis aeternae, non potest omnino. Primum quidem non potest, quia illud posse est nihil posse. Secundum non potest, quia illud est posse inordinate et contra ordinem sapientiae posse. Et quoniam Deus sic est omnipotens, ut nihil possit, nisi quod decet suam potentiam et non deordinat sapientiam: ideo haec impossibilia non potest.
 
+<!-- page 753 -->
+
 Sed obiiciet aliquis, quod illud est falsum, scilicet quod impossibile per accidens sit impossibile propter privationem omnis existentiae. Nam propositio de praeterito est vera, et veritas illa non fundatur super nihil nec super ens increatum, cum incipiat esse vera, ergo super ens creatum; et illud est praeteritum: ergo praeteritum dicit aliquo modo ens; sed omne creatum, quantumcumque habeat parum de ente, Deus potest illud amittere, si velit: ergo Deus potest facere, quod illud quod fuit, non fuerit. — Et iterum, cum dico, hoc esse praeteritum, aut dico aliquid, aut nihil. Si aliquid: ergo responsio nulla; si autem nihil dico: ergo potest dici[^22], quod chimaera sit praeterita, et quod non praeteritum, quod nihil est, sit praeteritum, quod manifeste falsum est: non igitur dicit privationem omnis existentiae. — Praeterea, illud[^23] non videtur subtrahere, quin subiaceat potentiae divinae. Nam futurum non dicit ens, et tamen Deus potest facere, quod futurum secundum veritatem nunquam sit futurum. — Similiter, non praesens nihil dicit entitatis; et Deus potest facere, quod illud quod nunquam est praesens, unquam[^24] sit praesens. — Nec adhuc videtur posse evadi: quaeri enim potest, utrum Deus possit facere de praeterito praesens; et constat, quod in altero extremo ponitur ens: si ergo potest facere, quod praeteritum sit praesens — et quod est praesens non est praeteritum — potest facere de praeterito, quod non sit praeteritum.
 
-Propter haec et his similia fuit opinio Gilberti Porretani[^25], quod Deus potest super impossibile per accidens; potest enim facere, quod praeteritum nunquam fuerit. Et illud beati Hieronymi exponunt qui sequuntur eum, quod non potest facere de corrupta virginem, id est, non ostendit se posse, cum nunquam fecerit. Et similiter illud de Augustino, quod Deus sententiam de praeterito non potest facere falsam, hoc intelligitur, salva re[^26]. <!-- page 753 -->
+Propter haec et his similia fuit opinio Gilberti Porretani[^25], quod Deus potest super impossibile per accidens; potest enim facere, quod praeteritum nunquam fuerit. Et illud beati Hieronymi exponunt qui sequuntur eum, quod non potest facere de corrupta virginem, id est, non ostendit se posse, cum nunquam fecerit. Et similiter illud de Augustino, quod Deus sententiam de praeterito non potest facere falsam, hoc intelligitur, salva re[^26].
 
 Sed certe huiusmodi expositiones valde sunt extraneae. Si enim Hieronymus dicit, quod non potest de corrupta facere virginem, id est non ostendit, similiter non potest de trunco vitulum facere, cum non ostendat; non recte igitur dicit[^27]: «cum cetera possit Deus» etc. — Et iterum, si sermo Augustini intelligitur, quod non potest facere Deus illam sententiam falsam, supposito praeterito, similiter nec sententiam de futuro, salva futuritione.
 
 Et propter hoc, cum auctoritates hoc dicant magnorum doctorum, quod Deus de eo quod fuit, non potest facere, quod non fuerit; et intellectus in nullo dicat contrarium; nec fides ad hoc nos moveat vel compellat: tanquam rationabilius et securius dicendum est cum Sanctis, quod Deus de eo quod fuit, non potest facere, quod non fuerit. — Et huius rationem ad praesens aliam nescio, nisi quae praedicta est[^28]; nisi forte dicatur, hoc esse propter omnimodam indivisionem[^29], ut, sicut opposita, manentia opposita, non potest unire, sic nec idem a se dividere; et ideo quod fuit pro tempore, quo fuit, omnimode est unitum, et similiter praesens in tempore, in quo est, sive in instanti. Unde hoc esset idem a se dividere, facere scilicet, quod praeteritum non fuerit praeteritum: et hoc repugnat ordini divinae sapientiae, sicut facere, quod sit triangulus et non sit figura; et hoc claudit in se duo contradictorie opposita.
 
-Ratio tamen praedicta satis est conveniens, si quis recte intelligat. Cum enim dicitur, praeteritum carere existentia, non dico propter hoc, quod cum dicitur aliquid fuisse, dicatur omnino nihil, sed propter hoc, quod aliquid est verum fuisse, quod habuit aliquando esse, etiam si de eius esse nihil omnino remanserit. Unde si totus Caesar cesserit in nihil, verum est, Caesarem fuisse. Et hoc dicit Anselmus[^30], quod si omnia creata omnino cedant in nihil, verum est, mundum fuisse. <!-- page 754 -->
+Ratio tamen praedicta satis est conveniens, si quis recte intelligat. Cum enim dicitur, praeteritum carere existentia, non dico propter hoc, quod cum dicitur aliquid fuisse, dicatur omnino nihil, sed propter hoc, quod aliquid est verum fuisse, quod habuit aliquando esse, etiam si de eius esse nihil omnino remanserit. Unde si totus Caesar cesserit in nihil, verum est, Caesarem fuisse. Et hoc dicit Anselmus[^30], quod si omnia creata omnino cedant in nihil, verum est, mundum fuisse.
+
+<!-- page 754 -->
 
 Ob aliam etiam rationem dicitur carere existentia, quia nec est nec est ordinatum ad praesens. Unde veritas propositionis de praeterito non dicit a parte rei nihil omnino nec vere ens in actu[^31], sed illud quod fuit et non est; et hoc quidem non dicit quid neutrum, quod *sit*, sed quod *fuit*. Si ergo Deus dicatur posse aliquid super hoc, quod non fuerit, aut quiescendo[^32] sive nihil operando, aut faciendo aliquid, aut destruendo. Si quiescit et nihil facit, propter hoc nihilominus hoc praeteriit nec fuisse desinit: quia, cum non sit nec actu nec potentia, nec indiget conservante nec indiget producente. Non sic est de futuro, quia futurum[^33] est ordinatum ad esse, ideo indiget producente: et ideo, si Deus non velit facere futurum, non fit, et illi non erit futurum[^34]. — Si ergo potest aliquid, ut faciat, hoc quod fuit non fuisse; aut hoc erit faciendo, aut destruendo. Sed facere, quod non fuisset[^35], est nihil facere, cum non fuisse non dicat ens: ergo Deus faciendo nihil facit, quod est imperfectio et contradictionis implicatio[^36]. — Similiter non est aliquid destruere, cum *fuisse* non dicat aliquid esse: ergo si destruendo hoc facit, destruendo nihil destrueret, quod est simile inconveniens. Non ergo potest nihil agendo, nec faciendo, nec destruendo: ergo de praeterito quod non fuerit praeteritum, non potest facere.
 
@@ -110,7 +121,11 @@ Ex his quae dicta sunt, satis potest praehabita responsio roborari.
 
 *Ad 5.* Ad illud quod obiicitur, quod potentius est illud, cui omnia sunt possibilia; dicendum, quod verum est de his quae posse est potentiae nobilis: nam si posset aliquid, quod non sit de nobilitate potentiae, quanto magis illud posset, tanto magis adversitas et perversitas possent in illum[^40], et ita tanto minus esset potens.
 
-*Ad 6.* Ad illud quod obiicitur: aut propter privationem etc.; dicendum, quod propter privationem omnis existentiae in utroque extremo, et propter privationem distinguimus, et propter positionem ex parte Dei; quia potentia Dei respicit aliquid <!-- page 755 -->ut obiectum effectum, et sapientia respicit ordinatum.
+*Ad 6.* Ad illud quod obiicitur: aut propter privationem etc.; dicendum, quod propter privationem omnis existentiae in utroque extremo, et propter privationem distinguimus, et propter positionem ex parte Dei; quia potentia Dei respicit aliquid
+
+<!-- page 755 -->
+
+ut obiectum effectum, et sapientia respicit ordinatum.
 
 *Ad 7.* Ad illud quod obiicitur, quod possit impossibile secundum naturam; dicendum, quod illud verum est.
 
@@ -135,6 +150,7 @@ Praescindendo ab ista subtili quaestione de impossibili per accidens, plura prin
 ---
 
 ## English
+
 <!-- page 750 -->
 
 ### Article unique.
@@ -151,9 +167,13 @@ Thirdly it is asked, whether the divine power extends to everything which is imp
 
 3. Likewise, Hilary[^5]: "It belongs to perfect power, the [power] of him acting can make [be the case] that which the speech of the speaker can signify."
 
-4. Likewise, Basil[^6]: "God can do more than you can understand." — Therefore by the authorities of the Canon [of Scripture] and of the Saints it appears that God can [do] every impossible [thing]. <!-- page 751 -->
+4. Likewise, Basil[^6]: "God can do more than you can understand." — Therefore by the authorities of the Canon [of Scripture] and of the Saints it appears that God can [do] every impossible [thing].
 
-5. Likewise, by reason it appears, since that is more powerful to which nothing whatever is impossible, than [that] to which something is impossible; but God is most powerful in the highest [degree]: therefore nothing at all is impossible to him.
+5.
+
+<!-- page 751 -->
+
+Likewise, by reason it appears, since that is more powerful to which nothing whatever is impossible, than [that] to which something is impossible; but God is most powerful in the highest [degree]: therefore nothing at all is impossible to him.
 
 6. Likewise, if any impossible [thing] is not possible to God, this is either on account of privation, or on account of position [i.e. some positive determination]. If on account of privation; on the contrary: no privation is greater than [that] of utter non-being; but God makes something from nothing[^7]: therefore not on account of privation. If on account of position: therefore it appears that there is something which does not lie under the divine power and does not obey it: therefore the power of God has something resisting [it].
 
@@ -175,7 +195,11 @@ Thirdly it is asked, whether the divine power extends to everything which is imp
 
 4. Likewise, Augustine in the twenty-sixth book *contra Faustum*[^13]: "This judgment, by which we say [that] a past [thing] has been, God cannot make false." And he gives the reason: "For if he did this, this would be to make [it the case] that those [things] which are true should, by the very fact that they are true, be false, and so he would be contrary to truth."
 
-5. Likewise, that he cannot [do] the impossible according to discipline, namely that two opposites be at the same time in the same [thing], appears [thus]: since as opposites stand toward union, so [things] united [stand] toward division; but God cannot make [it the case] that two and three are not five, since Augustine says[^14] that this is true with the truth which does not begin and does not cease: therefore by parity of reasoning he cannot make [it the case] that opposites be at the same time [in the same].
+5. Likewise, that he cannot [do] the impossible according to discipline, namely that two opposites be at the same time in the same [thing], appears [thus]: since as opposites stand toward union, so [things] united [stand] toward division; but God cannot make [it the case] that two and three are not five, since Augustine says[^14] that this is true with the truth which does not begin and does not cease:
+
+<!-- page 752 -->
+
+therefore by parity of reasoning he cannot make [it the case] that opposites be at the same time [in the same].
 
 6. Likewise, God cannot act against the truth of justice. Second to Timothy, chapter two[^15]: *He [Christ] remains faithful, he cannot deny himself*, therefore he cannot act against the order of wisdom: but to confound opposites is to act against the order of wisdom: therefore etc.
 
@@ -187,7 +211,7 @@ Thirdly it is asked, whether the divine power extends to everything which is imp
 
 In one mode, through the limitation of natural power, as that from a stump a calf should come to be, or that a virgin should bear; for a woman cannot conceive naturally without seed. Likewise birth, with the door closed, cannot come out through corporeality; similarly nature cannot at once convert a stump into a calf, since it has a limited power.
 
-In a second mode something is called impossible not on account of the limitation of [created] power, but on account of the limitation of our understanding, as that two bodies should be in the same place, or the same body in different [places], or a larger body in a smaller place, since we can in no way grasp [this], as our imagination always says the opposite. Hence also, when God thus acts in the Sacrament of the altar, it is necessary that reason raise itself against itself[^17] in order to believe. <!-- page 752 -->
+In a second mode something is called impossible not on account of the limitation of [created] power, but on account of the limitation of our understanding, as that two bodies should be in the same place, or the same body in different [places], or a larger body in a smaller place, since we can in no way grasp [this], as our imagination always says the opposite. Hence also, when God thus acts in the Sacrament of the altar, it is necessary that reason raise itself against itself[^17] in order to believe.
 
 In a third mode something is called impossible on account of the privation of all existence according to every comparison, namely [comparison] to a beginning, to a middle, and to an ultimate [term], as that a past thing should not have been past. For every power which is understood to make something regards being either in the account of beginning, or of term, or in both modes[^18]. Hence from a being it can make a non-being, and conversely, and from one [thing] another; but to make non-being from non-being belongs to no power whatever. Hence although God can make [it the case] that any created being should not be, whether [a being] of speech or of [the] thing [itself], nevertheless concerning that which has been and is not, to make [it the case] that it should not have been, this is utterly impossible to God, since to do this is to do nothing, as will become better clear presently.
 
@@ -195,15 +219,19 @@ In a fourth mode something is called impossible according to the illumination of
 
 When therefore it is argued[^20] whether every impossible is possible for God; it must be said concerning the impossible which is impossible on account of the limitation of [created] power, or[^21] on account of the limitation of [created] understanding, that this is possible for God, because his power is not limited, but infinite; and therefore he can [reach] above nature and above [created] understanding, both of which are restricted. But that impossible which is impossible on account of the privation of all existence, and that [which is so] on account of the illumination of the eternal truth, he cannot [do] at all. The first he cannot, since to be able to do that is to be able to do nothing. The second he cannot, since that is to be able [to act] disorderedly and to be able [to act] against the order of wisdom. And since God is so omnipotent that he can do nothing except what is fitting to his power and does not derange his wisdom: therefore he cannot [do] these impossibles.
 
+<!-- page 753 -->
+
 But someone will object that this is false, namely that the impossible *per accidens* is impossible on account of the privation of all existence. For a proposition about a past [thing] is true, and that truth is not founded upon nothing nor upon an uncreated being, since it begins to be true, therefore upon a created being; and this [created being] is the past [thing]: therefore the past [thing] says in some way being; but every created [thing], however little of being it has, God can make perish, if he wills: therefore God can make [it the case] that that which has been should not have been. — And again, when I say "this is past," either I say something or nothing. If something: therefore the [foregoing] response is null; if I say nothing: therefore it can be said[^22] that a chimera is past, and that a not-past, which is nothing, is past, which is manifestly false: therefore [past] does not denote the privation of all existence. — Moreover, that [namely, that the past should not have been][^23] does not seem to be withdrawn from being subject to the divine power. For "future" does not say being, and yet God can make [it the case] that what is future according to truth should never be future. — Similarly, "not-present" says no entity at all; and God can make [it the case] that what is never present should ever[^24] be present. — Nor yet does it seem possible to escape [thus]: for one can ask whether God can make [the] present out of [the] past; and it is established that in one extreme [of the comparison] a being is posited: if therefore he can make [it the case] that the past should be present — and [since] what is present is not past — he can make [it the case] concerning a past [thing] that it should not be past.
 
-On account of these and similar [arguments] there was the opinion of Gilbert of Poitiers[^25], that God can [act] upon the impossible *per accidens*; for he can make [it the case] that a past [thing] should never have been. And the [saying] of blessed Jerome those who follow him expound, that he cannot make a virgin out of one corrupted, that is, he does not show himself able [to do this], since he has never done it. And similarly that [saying] from Augustine, that God cannot make false a judgment about the past — this is understood, the thing being kept [unchanged][^26]. <!-- page 753 -->
+On account of these and similar [arguments] there was the opinion of Gilbert of Poitiers[^25], that God can [act] upon the impossible *per accidens*; for he can make [it the case] that a past [thing] should never have been. And the [saying] of blessed Jerome those who follow him expound, that he cannot make a virgin out of one corrupted, that is, he does not show himself able [to do this], since he has never done it. And similarly that [saying] from Augustine, that God cannot make false a judgment about the past — this is understood, the thing being kept [unchanged][^26].
 
 But certainly such expositions are exceedingly foreign [to the truth]. For if Jerome says that he cannot make a virgin out of one corrupted, that is, he does not show [it], similarly he cannot make a calf out of a stump, since he does not show [it]; therefore he is not speaking rightly[^27] [when he says]: "although God can [do] the rest" etc. — And again, if the saying of Augustine is understood [to mean] that God cannot make false that judgment, the past [event] being granted [as past], similarly he cannot [do this] with the judgment about the future, the futurition being kept [unchanged].
 
 And on account of this, since the authorities of the great doctors do say this, that God cannot make [it the case] concerning that which has been, that it should not have been; and the intellect in nothing says the contrary; and faith neither moves nor compels us to this: as more reasonable and more safe it must be said with the Saints that God cannot make [it the case] concerning that which has been, that it should not have been. — And of this reason at present I know no other than that which has been said[^28]; unless perhaps it be said [that] this is on account of utter indivision[^29], so that, just as he cannot unite opposites, [the opposites] remaining opposites, so neither can he divide the same from itself; and therefore what has been for the time at which it was, is utterly united [with itself], and similarly the present [is utterly united with itself] in the time in which it is, that is, in [its] instant. Hence this would be to divide the same from itself, namely to make [it the case] that the past not have been past: and this is repugnant to the order of the divine wisdom, as [it would be to make it the case] that there should be a triangle and not a figure; and this encloses in itself two contradictorily opposed [things].
 
-Yet the aforesaid reason is sufficiently fitting, if one understands [it] rightly. For when it is said [that] the past lacks existence, I do not mean on account of this, that when it is said that something "has been," [we mean] that [it is] utterly nothing, but on account of this, that something is true *to have been*, which once had being, even if of its being nothing at all has remained. Hence if Caesar in his entirety should pass into nothing, it is [still] true that Caesar has been. And this Anselm says[^30], that if all created [things] should utterly pass into nothing, it is [still] true that the world has been. <!-- page 754 -->
+Yet the aforesaid reason is sufficiently fitting, if one understands [it] rightly. For when it is said [that] the past lacks existence, I do not mean on account of this, that when it is said that something "has been," [we mean] that [it is] utterly nothing, but on account of this, that something is true *to have been*, which once had being, even if of its being nothing at all has remained. Hence if Caesar in his entirety should pass into nothing, it is [still] true that Caesar has been. And this Anselm says[^30], that if all created [things] should utterly pass into nothing, it is [still] true that the world has been.
+
+<!-- page 754 -->
 
 For another reason also is the past said to lack existence, since it neither is nor is ordered to [the] present. Hence the truth of a proposition about a past [thing] does not denote, on the side of the thing, sheer nothing nor a being truly in act[^31], but that which has been and is not; and this indeed does not denote some neuter thing which *is*, but [something] which *has been*. If then God be said able [to do] something concerning this — that it should not have been — either [this will be] by his being-quiet[^32], that is, by his doing nothing, or by his doing something, or by his destroying. If he is quiet and does nothing, on account of this nonetheless this thing has gone-by [as past] and does not cease to have been: since, as it is neither in act nor in potency, it neither needs anything conserving [it] nor anything producing [it]. It is not so with the future, since the future[^33] is ordered to being, [and] therefore needs something producing [it]: and therefore, if God does not will to make a future [thing], it does not come to be, and it will not be future [to itself][^34]. — If therefore he can [do] something, in order that he may make [it the case] that what was should not have been; either this will be by [his] doing or by [his] destroying. But to make [it the case] that it should not have been[^35] is to do nothing, since "not-to-have-been" does not say being: therefore God by doing does nothing, which is an imperfection and an implication of contradiction[^36]. — Similarly to destroy is not [to destroy] something, since "has-been" does not say something to be: therefore if he does this by destroying, by destroying he would destroy nothing, which is a similar incongruity. Therefore he cannot [do this] by no acting, nor by doing, nor by destroying: therefore concerning the past, [namely] that it not have been past, he cannot do [it].
 
@@ -217,7 +245,9 @@ From these things that have been said the preceding response can be sufficiently
 
 *To 5.* To that which is objected, that more powerful is that to which all things are possible; it must be said that this is true of those things to be able [which] belongs to a noble power: for if it were able [to do] something which is not of the nobility of power, the more it were able [to do that], the more would adversity and perversity be able [to act] against it[^40], and so the less powerful would it be.
 
-*To 6.* To that which is objected: either on account of privation etc.; it must be said that we distinguish on account of the privation of all existence in both extremes, and on account of privation, and on account of position on the part of God; since the power of God regards something <!-- page 755 -->as object of [its] effect, and wisdom regards what is ordered.
+*To 6.* To that which is objected: either on account of privation etc.; it must be said that we distinguish on account of the privation of all existence in both extremes, and on account of privation, and on account of position on the part of God; since the power of God regards something as object of [its] effect, and wisdom regards what is ordered.
+
+<!-- page 755 -->
 
 *To 7.* To that which is objected, that he can [do] the impossible according to nature; it must be said that this is true.
 

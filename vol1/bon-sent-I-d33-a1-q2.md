@@ -46,9 +46,11 @@ Secundo quaeritur de comparatione proprietatis ad essentiam, et quaeritur, utrum
 
 **Contra:**
 
-1. Augustinus dicit et habetur supra, distinctione decima octava[^5]: «Non eo est Deus quo Pater, sed deitate est Deus, paternitate est Pater»: ergo deitas non est paternitas, immo aliud et aliud.
+1. Augustinus dicit et habetur supra, distinctione decima octava[^5]: «Non eo est Deus
 
 <!-- page 575 -->
+
+quo Pater, sed deitate est Deus, paternitate est Pater»: ergo deitas non est paternitas, immo aliud et aliud.
 
 2. Item, hoc videtur ratione. Haec est conceptio animi per se vera[^6], quod non est idem principium distinguendi et uniendi, formaliter loquendo; sed essentia est ratio uniendi, proprietas autem ratio distinguendi: ergo essentia et proprietas non sunt idem.
 
@@ -113,9 +115,11 @@ Second, inquiry is made concerning the comparison of property to essence, and it
 
 **On the contrary:**
 
-1. Augustine says, and it is held above in distinction eighteen[^5]: «It is not by that by which he is Father that he is God, but by deity he is God, by paternity he is Father»: therefore deity is not paternity, but rather one thing and another.
+1. Augustine says, and it is held above in distinction eighteen[^5]:
 
 <!-- page 575 -->
+
+«It is not by that by which he is Father that he is God, but by deity he is God, by paternity he is Father»: therefore deity is not paternity, but rather one thing and another.
 
 2. Likewise, this seems by reason. This is a conception of the mind true through itself[^6], that the principle of distinguishing and of uniting is not the same, formally speaking; but essence is the ground of uniting, while property is the ground of distinguishing: therefore essence and property are not the same.
 
@@ -139,11 +143,11 @@ For this reason, for the understanding of the objections, it must be understood,
 
 *To 2.* Likewise to that which is objected, that the principle of distinguishing and of uniting is not the same; the response is plain, because property distinguishes in this — that what differs does so not by essence, but by mode; which mode does not state composition, because it passes into substance; nor does it state only an intellectual concept, because it is a thing and remains in respect to the object.
 
-*To 3.* To that which is objected, that nothing is predicated of substance unless[^13] it is in substance; it must be
+*To 3.* To that which is objected, that nothing is predicated of substance unless[^13] it is in substance;
 
 <!-- page 576 -->
 
-said that it is not predicated of substance as of a subject, nor by inherence, but only of the person it is so predicated. Whence it is predicated of the essence, because essence and property are one in the person, not because the one is in the other.
+it must be said that it is not predicated of substance as of a subject, nor by inherence, but only of the person it is so predicated. Whence it is predicated of the essence, because essence and property are one in the person, not because the one is in the other.
 
 *To 4.* To that which is objected, whether it is predicated *per se* or *per accidens*; it must be said *per se*, because through the person; not *per accidens*, because the person is not other than the essence. Therefore, since divine things exceed inferior things, so also predication exceeds predication.
 

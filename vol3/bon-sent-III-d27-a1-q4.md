@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 599 -->
 
 ### Quaestio IV. *Utrum habitus caritatis possit esse informis, an semper sit formatus.*
@@ -42,9 +43,11 @@ Quarto quaeritur, utrum habitus caritatis possit esse informis, an semper sit fo
 
 **Sed contra:**
 
-1. Cum aliquis peccat, qui in Deum credidit et amavit, sicut in eo remanet credulitas, sic remanet in eo quaedam dilectio; sed non est minus nobilis illa dilectio vel amor, quam sit illa credulitas: ergo si credulitas illa sortitur nomen virtutis[^p600-1], pari ratione videtur, quod et illa dilectio. Sed non sortitur rationem et nomen alterius virtutis quam caritatis: ergo caritas potest esse informis.
+1. Cum aliquis peccat, qui in
 
 <!-- page 600 -->
+
+Deum credidit et amavit, sicut in eo remanet credulitas, sic remanet in eo quaedam dilectio; sed non est minus nobilis illa dilectio vel amor, quam sit illa credulitas: ergo si credulitas illa sortitur nomen virtutis[^p600-1], pari ratione videtur, quod et illa dilectio. Sed non sortitur rationem et nomen alterius virtutis quam caritatis: ergo caritas potest esse informis.
 
 2. *Item*, aut potest aliquis diligere Deum informiter, aut non. Si non: ergo cum homo sciat, se Deum diligere, homo sciet, se habere caritatem et esse in gratia, quod apud multos est inconveniens[^p600-2]. Si potest; sed quales sunt actus, tales sunt habitus: ergo si actus diligendi potest esse informis, videtur, quod et habitus.
 

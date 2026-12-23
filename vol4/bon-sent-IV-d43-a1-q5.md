@@ -26,9 +26,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body and the English translation. Quaracchi restarts footnote numbering on each printed page, so the markers are page-qualified (p891, p892, p893, p894).
-
 <!-- page 891 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body and the English translation. Quaracchi restarts footnote numbering on each printed page, so the markers are page-qualified (p891, p892, p893, p894).
 
 Quinto quaeritur, utrum resurrectio sit naturalis, an miraculosa. Et quod *non sit naturalis*, ostenditur:
 

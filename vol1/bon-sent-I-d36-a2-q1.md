@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum omnia sint in Deo vita"
 title_en: "Whether all things are in God as life"
-printed_pages: [623, 624]
-pdf_pages: [213, 214]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 623–624"
+printed_pages: [623, 624, 625]
+pdf_pages: [213, 214, 215]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 623–625"
 has_scholion: true
 has_apparatus: true
 line_start: 20546
@@ -75,7 +75,11 @@ Et propterea aliter dicendum, quod res tripliciter sunt in Deo, videlicet ut in 
 
 ### Scholion
 
-**I.** Quaestio haec aliquatenus cohaeret cum verbis S. Ioannis (1, 3. 4.), quae in multis antiquis s. Scripturae exemplaribus et a multis Patribus, praesertim Latinis (ut a Tertulliano, S. Ambrosio, S. Augustino) sic distribuebantur, ut legeretur *quod factum est in ipso vita erat* (vide arg. 1. in fundam.). Vulgata nunc cum S. Irenaeo, S. Hieronymo aliisque Patribus habet: *quod factum est. In ipso vita erat*. — Notanda est differentia (in solut. ad 4. posita) inter *vivere* et *esse vita*. Illud dici potest etiam de rationibus in mente artificis creati; hoc autem non nisi de rationibus in exemplari divino. Consentit S. Thom., *de Verit.* q. 4. a. 8. ad 2.
+**I.** Quaestio haec aliquatenus cohaeret cum verbis S. Ioannis (1, 3. 4.), quae in multis antiquis s. Scripturae exemplaribus et a multis Patribus, praesertim Latinis (ut a Tertulliano, S. Ambrosio, S. Augustino) sic distribuebantur, ut legeretur *quod factum est in ipso vita erat* (vide arg. 1. in fundam.). Vulgata nunc cum S. Irenaeo, S. Hieronymo aliisque Patribus habet: *quod factum est. In ipso vita erat*. — Notanda est differentia (in solut. ad 4. posita) inter *vivere* et *esse vita*. Illud dici
+
+<!-- page 625 -->
+
+potest etiam de rationibus in mente artificis creati; hoc autem non nisi de rationibus in exemplari divino. Consentit S. Thom., *de Verit.* q. 4. a. 8. ad 2.
 
 **II.** Primam opinionem in respons. positam cum Seraphico etiam Angelicus aliique doctores plurimi improbant. Communi opinioni conformis est etiam distinctio, quod res «uno modo sint in Deo ut in *principio producente*, ratione potentiae, alio modo sicut in cognoscente sive ut in *exemplari exprimente* (et hoc modo res sunt vita in Deo), tertio modo, ut in *fine conservante*, ratione voluntatis, quia dispositio voluntatis spectat ad causam finalem, ut docetur infra d. 40. dub. 7. — Notabilis est solutio ad 4. Quod rationes rerum in Deo «sunt etiam ratio intelligendi», S. Thom. (*de Verit.* loc. cit. ad 4.) sic explanat: «Similitudines rerum in Verbo, sicut sunt rebus causa existendi, ita sunt rebus causa cognoscendi, in quantum scilicet imprimuntur intellectualibus mentibus, ut sic res cognoscere possint; et ideo, sicut dicuntur vita, prout sunt principia existendi, ita dicuntur *lux*, prout sunt principia cognoscendi». — Definitio vitae hic posita invenitur etiam apud Alex. Hal. *S.* p. II. q. 87. m. 1. a. 1, et a. 2., § 3 (cfr. supra pag. 624, nota 7.).
 
@@ -132,7 +136,11 @@ And therefore it must be said otherwise, that things are in God in three ways, n
 
 ### Scholion
 
-**I.** This question is somewhat connected with the words of St. John (1:3-4), which in many ancient exemplars of holy Scripture, and by many Fathers, especially the Latin (as by Tertullian, St. Ambrose, St. Augustine), were so divided that there should be read *quod factum est in ipso vita erat* ("that which was made, in him was life") (see arg. 1 in the foundations). The Vulgate now, with St. Irenaeus, St. Jerome, and the other Fathers, has: *quod factum est. In ipso vita erat* ("that which was made. In him was life"). — The difference (set out in the solution to [argument] 4) between *to live* and *to be life* is to be noted. The former can be said also of the grounds in the mind of a created artificer; but the latter only of the grounds in the divine exemplar. St. Thomas, *de Verit.* q. 4, a. 8, ad 2, agrees.
+**I.** This question is somewhat connected with the words of St. John (1:3-4), which in many ancient exemplars of holy Scripture, and by many Fathers, especially the Latin (as by Tertullian, St. Ambrose, St. Augustine), were so divided that there should be read *quod factum est in ipso vita erat* ("that which was made, in him was life") (see arg. 1 in the foundations). The Vulgate now, with St. Irenaeus, St. Jerome, and the other Fathers, has: *quod factum est. In ipso vita erat* ("that which was made. In him was life"). — The difference (set out in the solution to [argument] 4) between *to live* and *to be life* is to be noted.
+
+<!-- page 625 -->
+
+The former can be said also of the grounds in the mind of a created artificer; but the latter only of the grounds in the divine exemplar. St. Thomas, *de Verit.* q. 4, a. 8, ad 2, agrees.
 
 **II.** The first opinion set forth in the response is rejected, with the Seraphic [Doctor], also by the Angelic [Doctor] and by very many other doctors. To the common opinion the distinction also conforms, that things "are in God in one way as in a *producing principle*, by reason of power; in another way as in [something] knowing or as in an *expressing exemplar* (and in this way things are life in God); in a third way, as in a *conserving end*, by reason of will, since the disposition of will pertains to the final cause, as is taught below at d. 40, dub. 7." — Notable is the solution to [argument] 4. That the grounds of things in God "are also a ground of understanding," St. Thomas (*de Verit.* loc. cit. ad 4) explains thus: "The likenesses of things in the Word, just as they are to things a cause of existing, so they are to things a cause of being known, insofar namely as they are impressed upon intellectual minds, that thus they may be able to know things; and therefore, just as they are called *life* inasmuch as they are principles of existing, so they are called *light* inasmuch as they are principles of knowing." — The definition of life here laid down is found also in Alex. Hal., *S.* p. II, q. 87, m. 1, a. 1, and a. 2, § 3 (cf. above p. 624, note 7).
 

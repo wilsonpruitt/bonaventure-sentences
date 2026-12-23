@@ -7,11 +7,11 @@ pars: 2
 type: divisio
 title_la: "Commentarius in Distinctionem III, Pars II — Divisio textus et Tractatio quaestionum"
 title_en: "Commentary on Distinction III, Part II — Division of the text and Treatment of the questions"
-printed_pages: [76, 77]
-pdf_pages: [96, 97]
+printed_pages: [76]
+pdf_pages: [96]
 line_start: 8854
 line_end: 8902
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 76–77"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), p. 76"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 8854–8902) collated column-by-column against 450 dpi PDF bands (pp.76–77, Vol II override), fresh literal English translation, full apparatus from raw OCR footers (1 entry: p.76 R-column note 2 'Hic c. 5.' keyed to the Tractatio's Magister marker; p.76 notes 1, 3, 4 forward to a1-q1), no scholion (divisio) (2026-06-19)"

@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 416 -->
 
 ### QUAESTIO III.
@@ -38,11 +39,11 @@ Tertio quaeritur, utrum anima Adae producta fuerit ante corpus, vel postea. Et q
 
 3. Item, anima Adae se habet ad corpus sicut aeviternum ad temporale, et sicut aevum ad tempus[^3]; sed aevum est prius tempore, et aeviternum prius temporali: ergo prius videtur debuisse produci anima Adae quam corpus, cui debebat uniri.
 
-<!-- page 417 -->
-
 4. Item, substantia spiritualis, a corpore non dependens quantum ad *esse,* non dependet quantum ad *productionem;* sed spiritus rationalis Adae ab eius corpore non dependebat quantum ad *esse:* ergo nec quantum ad *productionem.* Corpus autem a spiritu dependebat, quia sine illo permanere non poterat: ergo si *absolutum* est ante *dependens*[^4], prius debuit produci anima quam corpus.
 
 5. Item, maior est distantia inter spirituale et corporale, quam sit inter corpora miscibilia; sed corpora miscibilia prius producta sunt separatim, quam sint ad invicem mixta ad constitutionem tertii: ergo anima prius debuit produci quam corpori uniri: ergo non est creata in corpore, sed extra[^5].
+
+<!-- page 417 -->
 
 6. Item, tanto aliquid prius debet produci, quanto magis appropinquat primariae rerum origini; sed anima plus appropinquat ad Deum, qui est principium omnium, quam corpus humanum, cum sit ei similior in simplicitate et spiritualitate: ergo etc.
 
@@ -96,6 +97,7 @@ De hac speciali quaestione tractant: S. Thom., S. I. q. 91. a. 4. ad 3. — B. A
 ---
 
 ## English
+
 <!-- page 416 -->
 
 ### Question III.
@@ -111,11 +113,11 @@ Thirdly it is asked whether the soul of Adam was produced before the body, or af
 
 3. Likewise, the soul of Adam stands to the body as the aeviternal stands to the temporal, and as aevum stands to time[^3]; but aevum is prior to time, and the aeviternal prior to the temporal: therefore the soul of Adam seems to have had to be produced before the body, to which it was to be united.
 
-<!-- page 417 -->
-
 4. Likewise, a spiritual substance, not depending on the body as to *being,* does not depend as to *production;* but the rational spirit of Adam did not depend on his body as to *being:* therefore not as to *production* either. The body, however, depended on the spirit, because it could not endure without it: therefore if the *absolute* is prior to the *dependent*[^4], the soul ought to have been produced before the body.
 
 5. Likewise, the distance between the spiritual and the corporeal is greater than that between miscible bodies; but miscible bodies are first produced separately, before they are mixed together for the constitution of a third: therefore the soul ought first to have been produced before being united to the body: therefore it was not created in the body, but outside[^5].
+
+<!-- page 417 -->
 
 6. Likewise, a thing ought to be produced earlier in proportion as it more nearly approaches the primary origin of things; but the soul approaches God, who is the principle of all things, more closely than the human body, since it is more like Him in simplicity and spirituality: therefore etc.
 

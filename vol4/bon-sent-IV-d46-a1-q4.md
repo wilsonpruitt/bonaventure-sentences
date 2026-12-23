@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 961 -->
 
 ### Articulus I. *De mitigatione poenae damnatorum.*
@@ -58,9 +59,9 @@ Quarto quaeritur, utrum Deus agat iustius cum uno quam cum altero. Et quod *sic*
 
 *Ad 3.* Quod vero obiicitur, quod quantum quis meruit, tantum iustum est praemiari; dico, quod concedendum est, et hoc similiter: iustius est, unum praemiari quam alterum, comparando ad idem praemium; unde si Deus tantum praemium daret Petro, quantum Lino; dico, quod iustius agit cum Petro. Sed maius praemium dat Petro et minus Lino, ita quod Petrus non est magis dignus suo praemio quam Linus suo. Quoniam ergo *iustitia* dicit ordinationem secundum diversitatem praemiorum, correspondentem diversitati meritorum; ideo *non iustius* agit cum uno quam cum alio.
 
-*Ad 4.* Ad illud quod obiicitur de remissione, dico, quod si remittit duo ei qui meruit sex, remittit quatuor ei qui meruit duodecim, nec magis remittit *comparando* ad meritum sive ad quantitates diversas, licet *absolute* magis. — Quod ergo dicit, quod reportat commodum; dicendum, quod falsum est, quia semper duplo punitur. Misericordia enim, quando currit cum iustitia, *magis remittit quantitate absoluta*, ubi est maior miseria; sed tamen *aequaliter*, loquendo proportionaliter, quia, sicut uni[^p962-1], ita et alteri.
-
 <!-- page 962 -->
+
+*Ad 4.* Ad illud quod obiicitur de remissione, dico, quod si remittit duo ei qui meruit sex, remittit quatuor ei qui meruit duodecim, nec magis remittit *comparando* ad meritum sive ad quantitates diversas, licet *absolute* magis. — Quod ergo dicit, quod reportat commodum; dicendum, quod falsum est, quia semper duplo punitur. Misericordia enim, quando currit cum iustitia, *magis remittit quantitate absoluta*, ubi est maior miseria; sed tamen *aequaliter*, loquendo proportionaliter, quia, sicut uni[^p962-1], ita et alteri.
 
 **Ad argumenta pro parte opposita:** Rationes vero ad partem oppositam procedunt de iustitia, secundum quod dicit *ordinem*; et sic, quemadmodum sapientia optime producit secundum ordinem conditionum, ita iustitia iustissime remunerat secundum ordinem retributionum[^p962-2].
 

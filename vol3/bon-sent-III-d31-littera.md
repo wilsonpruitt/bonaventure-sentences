@@ -21,6 +21,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 671 -->
 
 ### DISTINCTIO XXXI.
@@ -39,9 +40,11 @@ Quod vero Apostolus ait: *Caritas nunquam excidit,* nullatenus pro illis facit. 
 
 ### Cap. II. *Quare fides, spes, scientia dicuntur evacuari, et non caritas, cum et ipsa sit ex parte.*
 
-Advertendum etiam est, quomodo fides, spes et scientia dicantur *evacuari*[^10], quia ex parte sunt, et non caritas, cum et ipsa *ex parte* sit. *Ex parte* enim, id est imperfecte, diligimus, sicut *ex parte* scimus, ut ait Hesychius super Leviticum[^11]. Cum igitur omne quod *ex parte* est, *evacuetur;* cur caritas excipitur, quae dicitur *nunquam excidere?* Caritas quidem etiam *ex parte* est, ut saepe Sancti docent, quia *ex parte* diligimus nunc; et ideo ipsa evacuabitur, in quantum *ex parte* est, quia tolletur imperfectio, et addetur perfectio; remanebitque ipsa aucta et actus eius et *modus diligendi,* ut diligas Deum propter se ex toto corde et proximum tuum sicut te ipsum, sed imperfectionis modus eliminabitur. *Fides* vero et *spes* penitus evacuabuntur; *scientia* vero secundum *actum* et *modum* suum, qui nunc est, non secundum sui *essentiam* tolletur. Ipsa enim virtus scientiae remanebit, sed alium tenebit usum et modum.
+Advertendum etiam est, quomodo fides, spes et scientia dicantur *evacuari*[^10], quia ex parte sunt, et non caritas, cum et ipsa *ex parte* sit. *Ex parte* enim, id est imperfecte, diligimus, sicut *ex parte* scimus, ut ait Hesychius super Leviticum[^11]. Cum igitur omne quod *ex parte* est, *evacuetur;* cur caritas excipitur, quae dicitur *nunquam excidere?* Caritas quidem etiam *ex parte* est, ut saepe Sancti docent, quia *ex parte* diligimus nunc; et ideo ipsa evacuabitur, in quantum *ex parte* est, quia tolletur imperfectio, et addetur perfectio; remanebitque ipsa aucta et actus eius et *modus diligendi,* ut diligas Deum propter se ex toto corde et proximum tuum sicut te ipsum, sed imperfectionis modus
 
 <!-- page 673 -->
+
+eliminabitur. *Fides* vero et *spes* penitus evacuabuntur; *scientia* vero secundum *actum* et *modum* suum, qui nunc est, non secundum sui *essentiam* tolletur. Ipsa enim virtus scientiae remanebit, sed alium tenebit usum et modum.
 
 ### Cap. III. *Si Christus ordinem diligendi servavit, quem nos.*
 

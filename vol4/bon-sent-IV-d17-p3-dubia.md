@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 463 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
@@ -42,9 +43,11 @@ Item quaeritur de hoc quod dicit: *Qui confitetur sacerdoti meliori quam potest 
 
 Item quaeritur de hoc quod dicit: *Quaerendus est sacerdos sapiens et discretus*; quare hoc debeat fieri. Nam cum simplex sacerdos ita bonam Missam cantet, sicut et sapiens, et ita bene baptizet: ergo videtur, quod ita bene absolvat. — Quaeritur etiam, utrum simplex sacerdos peccet in absolvendo, vel etiam in audiendo confessiones. Et quod sic, videtur per illud quod ante praedixit[^4]: «Talem oportet esse, qui aliorum crimina iudicat». Item, qui intromittit se facere quod nescit, usurpat alienum; et omnis talis peccat mortaliter sive graviter: ergo etc.
 
-**Respondeo:** Dicendum, quod sive scientia sit clavis, sive non[^5], tamen necessaria est sacerdoti tanta scientia, quod sciat discernere in peccatis communibus, et quod sit veniale, et quod mortale; et quod sciat semper, ad quae peccata potestas sua potest se extendere; et hoc, quia alia poenitentia danda est pro veniali, alia pro mortali; et si ad aliquod genus peccati non potest extendere manum[^6], illud necessarium est ei cognoscere, alioquin in periculum animae suae et confitentium audit confessiones. Et si subditi cognoscunt eius simplicitatem, tenentur discretos consulere, alioquin utrique peccant graviter. Et de hac discretione loquitur Augustinus[^7]. — Alia est discretio, qua sciat per habitum acquisitum discernere inter perplexitates peccatorum, et haec est de bene esse; in talibus autem debet securiorem viam semper eligere et sapientes consulere.
+**Respondeo:** Dicendum, quod sive scientia sit clavis, sive non[^5], tamen necessaria est sacerdoti tanta scientia, quod sciat discernere in peccatis communibus, et quod sit veniale, et quod mortale; et quod sciat semper, ad quae peccata potestas sua potest se extendere; et hoc, quia alia poenitentia danda est pro veniali, alia pro mortali; et si ad aliquod genus peccati non potest extendere manum[^6], illud necessarium est ei cognoscere, alioquin in periculum animae suae et confitentium audit confessiones. Et si subditi cognoscunt eius simplicitatem, tenentur discretos consulere, alioquin utrique peccant graviter. Et de hac discretione loquitur Augustinus[^7]. — Alia est discretio, qua sciat per habitum acquisitum discernere inter perplexitates peccatorum, et
 
 <!-- page 464 -->
+
+haec est de bene esse; in talibus autem debet securiorem viam semper eligere et sapientes consulere.
 
 Ad illud quod obiicitur de Missa, dicendum, quod non est simile: quia ibi est vis in verbis a Domino statutis, hic autem requiritur, ut consulat et iudicet secundum conscientiam, quae est in ipso. Quod quaeritur, utrum peccet; dicendum, quod carens discretione necessaria peccat ipse, et qui eum sustinet; de alia non credo.
 

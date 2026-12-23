@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 781 -->
 
 ### Articulus I. *De possibilitate mundi melioris.*
@@ -72,13 +73,13 @@ Et sic patet, ultimo obiectum ad primam partem[^10] esse sophisticum, pro eo quo
 
 *Ad 1.* Ad illud ergo quod obiicitur in contrarium per auctoritatem Augustini *de Libero Arbitrio*, iam patet responsio, quia intelligit de hoc mundo, et de melioritate secundum essentiam, ut patet ex textu[^11].
 
-*Ad 2.* Ad illud quod obiicitur, quod summa distantia est in universo; dicendum, quod *prope Deum* potest dupliciter intelligi, scilicet quantum
+*Ad 2.* Ad illud quod obiicitur, quod summa distantia est in universo; dicendum, quod *prope Deum* potest dupliciter intelligi, scilicet quantum ad immediatam receptionem et conversionem in Deum, aut quantum ad summam imitationem et assimilationem. Primo modo est natura angelica prope Deum, simpliciter loquendo; sed secundo modo non nisi in *comparatione*, quia magis est dissimilis quam similis, et plus deficit quam exprimit, immo infinitis gradibus distat[^12]; et ideo maior propinquitas est nobis cogitabilis et Deo possibilis, quamvis nunc non sit.
+
+*Ad 3.* Ad illud quod obiicitur, quod materia est creata in omnimoda possibilitate; dicendum, quod possibilitatem obedientiae nulla creatura Deus in complet totaliter, quia hoc est secundum omnimodum imperium Creatoris, sed complet capacitatem et possibilitatem, ut
 
 <!-- page 783 -->
 
-ad immediatam receptionem et conversionem in Deum, aut quantum ad summam imitationem et assimilationem. Primo modo est natura angelica prope Deum, simpliciter loquendo; sed secundo modo non nisi in *comparatione*, quia magis est dissimilis quam similis, et plus deficit quam exprimit, immo infinitis gradibus distat[^12]; et ideo maior propinquitas est nobis cogitabilis et Deo possibilis, quamvis nunc non sit.
-
-*Ad 3.* Ad illud quod obiicitur, quod materia est creata in omnimoda possibilitate; dicendum, quod possibilitatem obedientiae nulla creatura Deus in complet totaliter, quia hoc est secundum omnimodum imperium Creatoris, sed complet capacitatem et possibilitatem, ut disponitur per aliquas dispositiones. Et sic Deus complet materiam, quia eius capacitatem debitis dispositionibus limitavit et illis formas completivas et perfectivas adiunxit, ita quod nihil dimisit incompletum. Quis tamen audeat dicere, quin Deus nobilius disponere et nobilioribus formis perficere posset, secundum suae sapientiae et potentiae infinitatem? Quod ergo dicitur: *dedit unicuique* bonitatis quantum erat capax; hoc intelligitur de capacitate, non prout dicit longinquam possibilitatem et obedientiam respectu Creatoris, sed prout cum hoc dicit dispositionem et exigentiam; et hanc constans est Deum potuisse maiorem facere.
+disponitur per aliquas dispositiones. Et sic Deus complet materiam, quia eius capacitatem debitis dispositionibus limitavit et illis formas completivas et perfectivas adiunxit, ita quod nihil dimisit incompletum. Quis tamen audeat dicere, quin Deus nobilius disponere et nobilioribus formis perficere posset, secundum suae sapientiae et potentiae infinitatem? Quod ergo dicitur: *dedit unicuique* bonitatis quantum erat capax; hoc intelligitur de capacitate, non prout dicit longinquam possibilitatem et obedientiam respectu Creatoris, sed prout cum hoc dicit dispositionem et exigentiam; et hanc constans est Deum potuisse maiorem facere.
 
 *Ad 4.* Ad illud quod obiicitur, quod in creaturis est stare; dicendum, quod sicut nummus semper habet statum in actu, tamen nunquam est dare statum aliquem, ultra quem divina potentia non possit se extendere; sic intelligendum est in magnitudine molis et bonitatis, quod quantumcumque sit in creatura, status est semper, quia finita; et bene agit Deus hucusque, ita quod non agit amplius, sed quin possit amplius, nunquam est dare, ut credo. Et ideo, si alium mundum meliorem hoc fecisset, adhuc erit ultra quaerere, quare non fecit meliorem, cum possit, et sic procedendo ulterius; et ideo talis quaestio est irrationalis, et solutio non potest dari nisi haec, quia voluit, et rationem ipse novit. Attamen si non fecit, nemo potest arguere, quia hoc totum, quod fecit, fuit gratia; nec erat aliqua exigentia, ratione cuius possit poni in eo fuisse invidia.
 
@@ -93,6 +94,7 @@ ad immediatam receptionem et conversionem in Deum, aut quantum ad summam imitati
 ---
 
 ## English
+
 <!-- page 781 -->
 
 ### Article I. *On the possibility of a better world.*
@@ -140,13 +142,13 @@ And thus it is clear that the last objection to the first part[^10] is sophistic
 
 *Ad 1.* To that which is objected on the contrary side from the authority of Augustine *On Free Will*, the response is already clear, because he understands it of this world, and of betterment according to essence, as is plain from the text[^11].
 
-*Ad 2.* To that which is objected, that there is the greatest distance in the universe; it must be said that *near to God* can be understood in two ways, namely as to
+*Ad 2.* To that which is objected, that there is the greatest distance in the universe; it must be said that *near to God* can be understood in two ways, namely as to immediate reception and conversion into God, or as to supreme imitation and assimilation. In the first way the angelic nature is near to God, absolutely speaking; but in the second way only by *comparison*, because it is more unlike than like, and falls short more than it expresses — indeed it is distant by infinite grades[^12]; and therefore a greater nearness is thinkable by us and possible for God, although it is not at present.
+
+*Ad 3.* To that which is objected, that matter is created in every possibility; it must be said that no creature does God fully complete as to the possibility of obedience, because that belongs to the all-encompassing dominion of the Creator, but he completes its capacity and possibility,
 
 <!-- page 783 -->
 
-immediate reception and conversion into God, or as to supreme imitation and assimilation. In the first way the angelic nature is near to God, absolutely speaking; but in the second way only by *comparison*, because it is more unlike than like, and falls short more than it expresses — indeed it is distant by infinite grades[^12]; and therefore a greater nearness is thinkable by us and possible for God, although it is not at present.
-
-*Ad 3.* To that which is objected, that matter is created in every possibility; it must be said that no creature does God fully complete as to the possibility of obedience, because that belongs to the all-encompassing dominion of the Creator, but he completes its capacity and possibility, as it is disposed by certain dispositions. And thus God completes matter, because he has limited its capacity by due dispositions, and to those [dispositions] he has joined completive and perfective forms, so that he has left nothing incomplete. Yet who would dare to say that God could not dispose more nobly and perfect by nobler forms, according to the infinity of his wisdom and power? When therefore it is said: *he gave to each* as much goodness as it was capable of — this is understood of the capacity, not as it expresses remote possibility and obedience with respect to the Creator, but as together with this it expresses disposition and exigency; and this disposition God could certainly have made greater.
+as it is disposed by certain dispositions. And thus God completes matter, because he has limited its capacity by due dispositions, and to those [dispositions] he has joined completive and perfective forms, so that he has left nothing incomplete. Yet who would dare to say that God could not dispose more nobly and perfect by nobler forms, according to the infinity of his wisdom and power? When therefore it is said: *he gave to each* as much goodness as it was capable of — this is understood of the capacity, not as it expresses remote possibility and obedience with respect to the Creator, but as together with this it expresses disposition and exigency; and this disposition God could certainly have made greater.
 
 *Ad 4.* To that which is objected, that in creatures there must be a stopping-point; it must be said that, just as a coin always has a stopping-point in act, yet there is never given any stopping-point beyond which the divine power could not extend itself; so it must be understood in magnitude of mass and of goodness — that, however much it be in a creature, there is always a stopping-point, because it is finite; and God acts well thus far, so that he does not act further — but that he could not act further, this is never to be granted, as I believe. And therefore, if he had made another world better than this one, it would still remain further to ask why he did not make a still better one, since he can; and so on indefinitely; and therefore such a question is irrational, and no solution can be given except this: that he willed, and he himself knows the reason. Yet even if he did not make it, no one can argue [against him], because this whole that he made was grace; nor was there any exigency by reason of which envy could be supposed to have been in him.
 

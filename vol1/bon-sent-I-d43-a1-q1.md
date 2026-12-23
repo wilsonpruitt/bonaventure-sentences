@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum potentia Dei, secundum quod huiusmodi, sit infinita"
 title_en: "Whether the power of God, considered as such, is infinite"
-printed_pages: [764, 765, 766, 767, 768]
-pdf_pages: [354, 355, 356, 357, 358]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 764–768"
+printed_pages: [764, 765, 766, 767]
+pdf_pages: [354, 355, 356, 357]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 764–767"
 has_scholion: true
 has_apparatus: true
 line_start: 34241
@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 764 -->
 
 ### Articulus Unicus. *De infinitate divinae potentiae.*
@@ -95,11 +96,7 @@ inest materiae; secundum est infinitum actu, et ideo in illo solo vere est et pr
 
 **I.** Definitiones et variae species infiniti, quae in hac distinctione occurrunt, plerumque ex Aristotele sumtae sunt, ut videri potest in notis nostris; vide etiam infra q. 2. — Pro explicatione terminorum servire potest locus Alexandri Hal. (S. p. I. q. 6. m. 1.): « Infinitum dicitur tripliciter, scil. negative, privative, contrarie sive disparate. Infinitum negative dicitur per abnegationem finis, et sic dicitur infinitum id quod non finitur: et hoc modo infinitum est quod non est natum finiri. Infinitum *privative* est quod natum est finiri, non tamen finitur. Infinitum *contrarie* est quod habet contrariam dispositionem sive disparatam ad finiendum. Primo modo essentia divina est infinita, quia non habet finem, sed est finiens omnia, neque est nata finiri. Similiter, si dicatur infinitum *disparate*, sic adhuc est infinita, quia habet disparatam dispositionem respectu simplicis; dicimus enim aliquid infinitum, quod in tot est, quod non potest esse in plura » etc. Et ibid. ad 1: « Cum finitum dicatur per inductionem finis, infinitum per ablationem finis; *finis* autem dicitur tripliciter, et *finitum* et *infinitum*. *Finis* enim dicitur *terminus*, et *finitum* et *infinitum*, secundum quod a fine accipiantur ; soli *quantitati* congruunt; ratione enim *termini* in quantitate sumuntur. Quia enim in continuo non est terminus suae *divisionis*, dicimus ipsum divisibile in infinitum sive *infinitum decisione*. Similiter, qui in numero non est terminus *additionis*, dicimus ipsum esse *infinitum additione*. Similiter iuxta formam dicitur finitum et infinitum *circumscriptione*; et circa tempus finitum et infinitum *duratione*. — Alio modo *finis* dicitur idem quod *perfectio*; nec dicitur sic infinitum nisi in habitudine ad finem; et sic dicitur materia secundum se infinita, quia caret perfectione. — Tertio modo dicitur *finis* secundum rationem propriam, quae quidem est id, propter quod unumquodque, et sic *finitum* dicitur a fine per ordinem ad finem, infinitum vero per deordinationem; et sic malum *culpae* dicitur infinitum. » Deinde auctor distinguit infinitatem secundum quantitatem dimensivam et aliam secundum quantitatem virtutis, quia illa Deo potest convenire. Infinitatem quae attribuitur materiae, S. Bonav., supra d. 30. a. 1. ad 1, nominat infinitatem per defectum, cui opponitur *infinitas per excessum*. S. Thomas (hic q. 2, a. 1; S. 1. q. 7. a. 1.) in eodem sensu distinguit infinitum ex parte materiae quod competit quantitati, et infinitum ex parte formae non determinatae per materiam quod habet rationem perfecti, unde Deo convenit. — De conceptu formali infiniti, quod convenit Deo, controvertitur inter scholam S. Thomae et Scoti, utrum consistat in negatione, quae tamen fundata sit in perfectione immensa Dei, ut prima schola vult, an potius in perfectione positiva omnis entitalis, ut Scotus dicit. Scoto favet S. Bonav., hic q. 2. praecipue ad 6. (cfr. quod idem supra d. 29. q. 1. docet de innascibilitate). Tamen Seraphicus non facit Scotisticam distinctionem inter infinitatem *intensivam*, ex qua Scotistae inferunt simplicitatem Dei, et infinitatem *formalem*; sed ipse (arg. 5. in fundam.) potius ex simplicitate divina ut priori infert infinitam potentiam (de quo cfr. supra d. 37. p. 1. a. 1. q. 1. in corp. et ad 3, et d. 8. p. II. q. 1, 2.).
 
-**II.** Deum « intellectu ac voluntate omnique perfectione infinitum » esse (Vatican. const. *de Fide*, c. 1.), ipsa quoque ratio docet. — Distinctio (in principio resp.) inter potentiam
-
-<!-- page 768 -->
-
-infinitam *in actu* et *in habitu*, explicatur infra q. 3, in corp., et accipitur tantum secundum nostrum modum intelligendi, cum consideremus omnia in Deo esse per modum actus puri. — Arg. 1. in fundam., explicatur hic ad 1, et infra q. 3. ad 1, et II. Sent. d. 1. p. 1. a. 2, q. 2. Scotus autem (IV. Sent. d. 1. q. 1.) cum aliis negat, distantiam infinitam esse inter *aliquid* et *nihil*.
+**II.** Deum « intellectu ac voluntate omnique perfectione infinitum » esse (Vatican. const. *de Fide*, c. 1.), ipsa quoque ratio docet. — Distinctio (in principio resp.) inter potentiam infinitam *in actu* et *in habitu*, explicatur infra q. 3, in corp., et accipitur tantum secundum nostrum modum intelligendi, cum consideremus omnia in Deo esse per modum actus puri. — Arg. 1. in fundam., explicatur hic ad 1, et infra q. 3. ad 1, et II. Sent. d. 1. p. 1. a. 2, q. 2. Scotus autem (IV. Sent. d. 1. q. 1.) cum aliis negat, distantiam infinitam esse inter *aliquid* et *nihil*.
 
 **III.** Alex. Hal., loc. cit. — Scot., de hac et seq. q. 1. Sent. d. 2. q. 2. q. 1. 2; I. Report. d. 2. q. 3; Quodl. q. 7. — S. Thom., hic q. 1. a. 1; S. 1. q. 25. a. 2. — B. Albert., hic a. 1; S. p. I. tr. 19. q. 77. m. 3. — Petr. a Tar., hic q. 1. a. 2. — Richard. a Med., hic q. 2. — Aegid. R., hic 1. princ. q. 1. — Henr. Gand., S. a. 45. q. 5. — Durand., hic q. 1. — Dionys. Carth., hic q. 1. — Biel, hic q. 1. in fine.
 

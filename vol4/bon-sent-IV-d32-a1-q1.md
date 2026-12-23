@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 731 -->
 
 ### Articulus I. *De obligatione coniugum per comparationem ad votum continentiae.*
@@ -58,11 +59,13 @@ Quantum ad primum ostenditur, quod non:
 
 1. Ad illud quod obiicitur, quod potest accipere crucem; dicendum, quod hoc factum est in favorem et necessitatem Terrae sanctae; nec facta est omnino derogatio iuri mulieris, quia debet mulier velle pro necessitate tanta continere ad tempus; quod si nolit, potest virum suum sequi[^8]. Sed cum vovetur continentia, tunc omnino mulier iure suo privatur et secundum tempus totius vitae.
 
-<!-- page 732 -->
-
 2. Ad illud quod obiicitur de martyrio, dicendum, quod mori potest pro Christo, si necessitas immineat, quia mulier tenetur hoc velle; et si vir voluntarie se offerat, mulier non potest vetare[^9], quia, ipso mortuo, poterit cum alio contrahere. Sed non sic est, cum vovet, uxore vivente.
 
-3. Ad illud quod obiicitur, quod semper licet facere quod melius est, nec potest se homo obligare ad minus bonum; dicendum, quod verum est de eo qui habet sui corporis potestatem. — Vel dicendum, quod si continet non petendo, sed solum reddendo, non minus meretur, quam si omnino contineret. Unde Augustinus dicit, et habetur in littera[^10]: « Pro sanctificatione perfecta Deus tibi reputabit, si non quod tibi debetur exigis, sed reddis quod debes uxori ».
+3. Ad illud quod obiicitur, quod semper licet facere quod melius est, nec potest se homo obligare ad minus bonum; dicendum, quod verum est de eo qui habet sui corporis potestatem. — Vel dicendum, quod si continet non petendo, sed solum reddendo, non minus meretur, quam si omnino contineret. Unde Augustinus dicit, et habetur in littera[^10]: « Pro sanctificatione perfecta Deus tibi reputabit, si
+
+<!-- page 732 -->
+
+non quod tibi debetur exigis, sed reddis quod debes uxori ».
 
 4. Ad illud quod obiicitur de eo qui impedit aliquem etc., dicendum, quod peccat qui impedit aliquem ea ratione, qua in illo exstinguit bonum propositum et sancti Spiritus donum; sed mulier in hoc non potest consentire, quin sit sibi in praeiudicium, quia, si concedit viro, quod voveat continentiam, tenetur et ipsa continere. Quoniam igitur ipsa non potest cogi ad continentiam, quia hoc est bonum consilium; ideo dico, quod ipsa non peccat, sed si *alia* mulier impediret, tunc peccatum esset.
 

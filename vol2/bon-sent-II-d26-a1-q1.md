@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 630 -->
 
 ### Articulus Unicus. *De gratiae quidditate.*
@@ -40,9 +41,11 @@ Circa primum sic proceditur et ostenditur, quod gratia Dei aliquid ponat circa g
 
 5. Item, contingit, aliquem, qui non est gratus Deo, fieri gratum; sed hoc non est propter mutationem aliquam factam ex parte Dei acceptantis: ergo hoc est propter mutationem aliquam factam ex parte hominis acceptati. Sed talis mutatio nihil ab homine tollit: ergo aliquid circa hominem acceptatum ponit.
 
-6. Item, Deus est *aequus ponderator*[^6]: ergo non magis acceptat unum hominem quam alium, nisi aliquod donum et aliquod bonum sit in uno, quod non est in altero; hoc autem vocamus ipsam gratiam: ergo gratia Dei aliquid ponit circa ipsum gratificatum et acceptatum a Deo.
+6. Item, Deus est *aequus ponderator*[^6]: ergo non magis acceptat unum hominem quam alium, nisi aliquod donum et aliquod bonum sit in uno, quod non
 
 <!-- page 631 -->
+
+est in altero; hoc autem vocamus ipsam gratiam: ergo gratia Dei aliquid ponit circa ipsum gratificatum et acceptatum a Deo.
 
 **Sed contra:** 1. Danielis primo[^7]: *Dedit Dominus gratiam Danieli in conspectu principis eunuchorum* etc.; sed constat, quod tunc nihil novum collatum est Danieli ad hoc, quod acceptaretur ab illo eunuchorum principe: si ergo Deus est benignior et ad acceptandum promptior, videtur, quod nihil oporteat in homine poni ad hoc, quod acceptetur a Deo. Si igitur gratiam Dei habere non est aliud quam Deo esse acceptum, videtur etc.
 
@@ -66,9 +69,11 @@ Circa primum sic proceditur et ostenditur, quod gratia Dei aliquid ponat circa g
 
 *Ad 1, 2.* Ad illud autem quod primo obiicitur in contrarium de gratia humana, de qua dicitur, quod *Deus dedit gratiam Danieli* etc.; dicendum, quod illud simile deficit in tribus conditionibus praeassignatis: tum quia homo in acceptando *afficitur;* tum quia iudicium eius frequenter *decipitur;* tum etiam quia, cum de non acceptante fit acceptans, in se ipso *mutatur.* Hoc autem in Deo non ponitur; et ideo non est simile. Et per hoc patet primum et secundum obiectum.
 
+*Ad 3.* Ad illud quod obiicitur de dilectione, quod non ponit aliquid in dilecto; dicendum, quod non est simile, pro eo quod *dilectio* se extendit non solummodo ad praesens, verum etiam ad futurum[^12] — unde non tantum diligit nos Deus
+
 <!-- page 632 -->
 
-*Ad 3.* Ad illud quod obiicitur de dilectione, quod non ponit aliquid in dilecto; dicendum, quod non est simile, pro eo quod *dilectio* se extendit non solummodo ad praesens, verum etiam ad futurum[^12] — unde non tantum diligit nos Deus dilectione temporali, sed etiam aeterna — *acceptatio* vero et gratificatio solum ad praesens se extendit; et ideo effectum non solum in habitu, sed etiam in actu ponit circa ipsum acceptatum et gratificatum.
+dilectione temporali, sed etiam aeterna — *acceptatio* vero et gratificatio solum ad praesens se extendit; et ideo effectum non solum in habitu, sed etiam in actu ponit circa ipsum acceptatum et gratificatum.
 
 *Ad 4.* Ad illud quod obiicitur, quod solae preces reconciliant; dicendum, quod illud locum habet, ubi reconciliatio fit per mutationem *affectionis,* ut cum aliquis, qui alicui prius erat iratus, per preces alicuius mitigatur. Hoc autem circa Deum non ponitur; et si aliquando in Scriptura[^13] dici videatur, figurative intelligendum est, videlicet *per anthropopathon.*
 
@@ -101,9 +106,11 @@ Concerning the first the procedure is thus, and it is shown that the grace of Go
 
 5. Likewise, it happens that someone who is not pleasing to God is made pleasing; but this is not on account of any change made on the part of God who accepts: therefore it is on account of some change made on the part of the man who is accepted. But such a change takes nothing away from the man: therefore it places something in the man who is accepted.
 
-6. Likewise, God is *a just weigher*[^6]: therefore he does not accept one man more than another, unless some gift and some good is in the one which is not in the other; but this we call grace itself: therefore the grace of God places something in the very one made pleasing and accepted by God.
+6. Likewise, God is *a just weigher*[^6]: therefore he does not accept one man more than another, unless some gift and some good is in the one which is not in the other;
 
 <!-- page 631 -->
+
+but this we call grace itself: therefore the grace of God places something in the very one made pleasing and accepted by God.
 
 **On the contrary:** 1. Daniel, chapter one[^7]: *The Lord gave Daniel grace in the sight of the prince of the eunuchs* etc.; but it is plain that at that time nothing new was conferred upon Daniel that he should be accepted by that prince of the eunuchs: if therefore God is more benign and more ready to accept, it seems that nothing need be placed in a man that he should be accepted by God. If, therefore, to have the grace of God is nothing other than to be acceptable to God, it seems etc.
 
@@ -127,9 +134,11 @@ Concerning the first the procedure is thus, and it is shown that the grace of Go
 
 *To 1 and 2.* As for that which is objected to the contrary concerning human grace, of which it is said that *God gave grace to Daniel* etc.; it must be said that that comparison fails in the three conditions assigned beforehand: both because man in accepting is *affected;* and because his judgment is frequently *deceived;* and also because, when from a non-accepter he becomes an accepter, he is *changed* in himself. But this is not posited in God; and therefore it is not similar. And by this the first and second objections are answered.
 
+*To 3.* As for that which is objected concerning love, that it does not place anything in the beloved; it must be said that it is not similar, for the reason that *love* extends not only to the present, but also to the future[^12] — whence God loves us not only with a temporal love,
+
 <!-- page 632 -->
 
-*To 3.* As for that which is objected concerning love, that it does not place anything in the beloved; it must be said that it is not similar, for the reason that *love* extends not only to the present, but also to the future[^12] — whence God loves us not only with a temporal love, but also with an eternal one — whereas *acceptance* and making-pleasing extends only to the present; and therefore it places an effect in the one accepted and made pleasing not only in habit, but even in act.
+but also with an eternal one — whereas *acceptance* and making-pleasing extends only to the present; and therefore it places an effect in the one accepted and made pleasing not only in habit, but even in act.
 
 *To 4.* As for that which is objected, that prayers alone reconcile; it must be said that that holds where reconciliation is brought about through a change of *affection*, as when someone who was previously angry at another is mollified through someone's prayers. But this is not posited in the case of God; and if at times in Scripture[^13] it seems to be said, it must be understood figuratively, namely *by anthropopathy.*
 

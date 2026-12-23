@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 59 -->
 
 ## DUBIA CIRCA LITTERAM MAGISTRI.
@@ -91,11 +92,13 @@ Item obiicitur de hoc quod dicit: *Ille etiam maximus Prophetarum*, quia super i
 
 **Respondeo:** Spiritus prophetiae, in maiori abundantia datus, prophetam Domini facit excellentiorem. Potest ergo dupliciter dari in maiori abundantia: aut quia ad plura, aut quia ad altiora. Eliae datus est ad plura, quia ad futurorum praevisionem et miraculorum operationem; sed David ad altiora, quia, sicut patet ex eius prophetia, plura vidit et[^30] clarius, quia prophetia intellectuali.
 
-<!-- page 62 -->
-
 ### Dub. X.
 
-Item obiicitur de hoc quod dicit: *Dominus possedit me*; quia possessio est rei inferioris, ordo rei posterioris, conceptio similiter sonat in sexus fragilitatem et partus similiter; quae[^31] non conveniunt divinis.
+Item obiicitur de hoc quod dicit: *Dominus possedit me*; quia possessio est rei inferioris, ordo rei posterioris, conceptio similiter sonat in sexus
+
+<!-- page 62 -->
+
+fragilitatem et partus similiter; quae[^31] non conveniunt divinis.
 
 **Respondeo:** Sapientia describitur per comparationem ad effectus et per comparationem ad principium. Et quoniam per comparationem ad effectus habet in se thesaurum infinitum in numerositate, et habet ordinem in discretione, ideo describitur per verbum *possidendi* et *ordinandi*[^32]. Per comparationem ad suum principium emanat emanatione intrinseca in eo, quod est de substantia emanantis; ideo describitur per verbum *conceptionis* et *parturitionis*.
 

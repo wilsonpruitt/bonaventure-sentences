@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 632 -->
 
 ### Quaestio III. *Utrum episcopatus sit ordo.*
@@ -42,9 +43,11 @@ Tertio quaeritur, utrum episcopatus sit ordo. Et quod sic, videtur.
 
 5. Item, hoc videtur per definitionem ordinis. «Ordo enim est, ut dicit Magister[^5], signaculum, quo spiritualis potestas traditur ordinato»; sed hoc totum est in episcopatu, ut patet: ergo etc. *Minor* patet per ipsam ordinationem episcopi, in qua traditur sibi baculus, qui significat potestatem spiritualem; unde dicitur sibi, cum traditur ei baculus: «Accipe baculum pastoralis officii, id est potestatem ligandi et solvendi; et sis in corrigendis vitiis saeviens pie, in fovendis virtutibus animos auditorum demulcens, in tranquillitate severitatis censuram non deferens».
 
-6. Item, solemnior inunctio, solemnior benedictio et manuum impositio fit in consecratione episcopi quam sacerdotis[^6]; sed talis inunctio non potest esse vacua a significatione et efficacia, cum sit novae legis: ergo est amplioris efficaciae. Si ergo sacerdotium est ordo, multo fortius videtur, quod episcopatus.
+6. Item, solemnior inunctio, solemnior benedictio et
 
 <!-- page 633 -->
+
+manuum impositio fit in consecratione episcopi quam sacerdotis[^6]; sed talis inunctio non potest esse vacua a significatione et efficacia, cum sit novae legis: ergo est amplioris efficaciae. Si ergo sacerdotium est ordo, multo fortius videtur, quod episcopatus.
 
 **Contra:**
 1. Magister Hugo de sancto Victore[^7], distinguens gradus ordinum, dicit sic: «Primus est ostiariorum, secundus lectorum, tertius exorcistarum, quartus acolythorum, quintus subdiaconorum, sextus diaconorum, septimus sacerdotum. Hic gradus dispares in eodem ordine habet dignitates, scilicet episcopi» etc.: ergo episcopatus solum dicit dignitatem, non ordinem: ergo etc.
@@ -91,9 +94,11 @@ Thirdly it is asked whether the episcopate is an order. And that it is, seems [t
 
 5. Likewise, this seems [so] from the definition of order. «For an order is, as the Master says[^5], a seal by which spiritual power is handed on to the one ordained»; but all this is in the episcopate, as is clear: therefore etc. The *minor* [premise] is clear through the very ordination of the bishop, in which the staff is handed to him, which signifies spiritual power; whence it is said to him, when the staff is handed to him: «Receive the staff of the pastoral office, that is, the power of binding and loosing; and be, in correcting vices, piously severe, in fostering virtues soothing the minds of the hearers, in the tranquillity of severity not laying aside censure».
 
-6. Likewise, a more solemn unction, a more solemn benediction and imposition of hands is made in the consecration of a bishop than of a priest[^6]; but such an unction cannot be void of signification and efficacy, since it is of the new law: therefore it is of greater efficacy. If, then, the priesthood is an order, much more strongly does it seem that the episcopate [is].
+6. Likewise, a more solemn unction,
 
 <!-- page 633 -->
+
+a more solemn benediction and imposition of hands is made in the consecration of a bishop than of a priest[^6]; but such an unction cannot be void of signification and efficacy, since it is of the new law: therefore it is of greater efficacy. If, then, the priesthood is an order, much more strongly does it seem that the episcopate [is].
 
 **On the contrary:**
 1. Master Hugh of St. Victor[^7], distinguishing the grades of orders, speaks thus: «The first is that of doorkeepers, the second of readers, the third of exorcists, the fourth of acolytes, the fifth of subdeacons, the sixth of deacons, the seventh of priests. This [seventh] grade has, within the same order, unequal dignities, namely that of the bishop» etc.: therefore the episcopate bespeaks only a dignity, not an order: therefore etc.

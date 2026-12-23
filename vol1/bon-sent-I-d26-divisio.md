@@ -6,9 +6,9 @@ distinctio: 26
 type: divisio
 title_la: "Divisio textus distinctionis XXVI"
 title_en: "Division of the text of Distinction XXVI"
-printed_pages: [450, 451]
-pdf_pages: [40, 41]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 450–451"
+printed_pages: [450]
+pdf_pages: [40]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 450"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw/bonaventure_vol1_pt2_raw.txt lines 3219–3274), de-interleaved from two-column page-bottom layout, fresh literal English, 4-footnote apparatus from p.450 NOTAE AD COMMENTARIUM band (2026-05-04)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 450 -->
 
 ## Commentarius in Distinctionem XXVI.
@@ -46,8 +47,6 @@ Prima iterum pars dividitur in duas. In prima assignat proprietates personarum, 
 
 Prima pars habet duas. In prima Magister assignat proprietates personarum. In secunda vero circa assignationem movet dubitationem, ibi: *Hic quaeritur, quomodo proprium dicatur esse nato etc.*
 
-<!-- page 451 -->
-
 Prima pars habet tres partes secundum tria capitula[^3]. In prima determinat, quibus assignentur proprietates, quia hypostasibus. In secunda assignat, quae sint illae proprietates, ibi: *Iam de proprietatibus personarum videamus.* Tertio ostendit, quid sint illae proprietates, quoniam sunt relationes sive dictae secundum relationem, non tamen secundum accidens, et hoc tertio capitulo facit, ibi: *Quocirca sciendum est, non omne etc.*
 
 *Hic quaeritur, quomodo dicatur esse proprium nato Deo.* Haec est secunda pars, in qua movet dubitationes iuxta praedictas assignationes, et haec pars habet duas. In prima movet dubitationem contra assignationem proprietatis Filii. In secunda contra assignationem proprietatis Spiritus sancti, ibi: *Hic quaeri potest, utrum Pater.* Prima pars habet duas. In prima proponit quaestionem et solvit auctoritate[^4] Hilarii. In secunda illam solutionem applicat etiam circa proprietatem Spiritus sancti, quae est donum, ibi: *Ita etiam de Spiritu sancto dicendum est.*
@@ -57,6 +56,7 @@ Similiter secunda pars habet duas partes. In prima quaerit et solvit; in secunda
 ---
 
 ## English
+
 <!-- page 450 -->
 
 ## Commentary on Distinction XXVI.
@@ -76,8 +76,6 @@ The first part is again divided into two; for certain properties or relations ar
 The first part is again divided into two. In the first he assigns the properties of the persons, insofar as they are assigned within the persons themselves. In the second, however, he treats of them insofar as they may be expressed by various names, below in the twenty-seventh distinction: *"Here it can be asked whether the properties etc."*
 
 The first part has two [subdivisions]. In the first the Master assigns the properties of the persons. In the second, however, he raises a difficulty concerning their assignment, there: *"Here it is asked how a property is said to belong to the begotten etc."*
-
-<!-- page 451 -->
 
 The first part has three parts according to three chapters[^3]. In the first he determines to whom the properties are to be assigned — namely, to the hypostases. In the second he assigns what those properties are, there: *"Now let us consider the properties of the persons."* In the third he shows what those properties are, since they are relations, or said according to relation, yet not according to accident; and this he does in the third chapter, there: *"Wherefore it should be known that not every etc."*
 

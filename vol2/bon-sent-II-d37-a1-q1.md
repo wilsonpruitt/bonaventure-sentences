@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 861 -->
 
 ### ARTICULUS I.
@@ -53,9 +54,11 @@ Circa primum sic proceditur et quaeritur, utrum omnis actio, secundum quod actio
 
 **Sed contra:**
 
+1. Deus non facit contra suam prohibitionem, quia tunc sibi ipsi contrarius esset; sed Deus prohibet aliquam actionem, secundum quod
+
 <!-- page 862 -->
 
-1. Deus non facit contra suam prohibitionem, quia tunc sibi ipsi contrarius esset; sed Deus prohibet aliquam actionem, secundum quod actio est, sicut prohibuit Adae non comedere de pomo[^7]: ergo videtur, quod illa comestio Adae non fuerit a Deo. Quod autem illa actio prohibita fuerit, secundum quod actio, apparet, quia comedere de pomo illo de se erat bonum, et nulla erat in eo deformitas, nisi postquam fuit prohibitum.
+actio est, sicut prohibuit Adae non comedere de pomo[^7]: ergo videtur, quod illa comestio Adae non fuerit a Deo. Quod autem illa actio prohibita fuerit, secundum quod actio, apparet, quia comedere de pomo illo de se erat bonum, et nulla erat in eo deformitas, nisi postquam fuit prohibitum.
 
 2. Item, omnis actio, quae est a bona voluntate, ut est operans per caritatem, est bona bonitate perfecta in genere moris[^8]; sed omnis actio, quae egreditur a Deo, egreditur a voluntate optima, in qua est summa caritas: ergo omnis actio, cuius Deus principium est, est bona bonitate moris. Sed actio substrata peccato non est bona bonitate moris: ergo non est a Deo.
 
@@ -133,9 +136,11 @@ Concerning the first point one proceeds thus and it is asked, whether every acti
 
 **On the contrary:**
 
+1. God does not act against his own prohibition, because then he would be contrary to himself; but God prohibits some action, insofar as it is an action,
+
 <!-- page 862 -->
 
-1. God does not act against his own prohibition, because then he would be contrary to himself; but God prohibits some action, insofar as it is an action, just as he prohibited Adam not to eat of the apple[^7]: therefore it seems that that eating of Adam was not from God. But that that action was prohibited, insofar as it is an action, appears, because to eat of that apple was of itself good, and there was no deformity in it, except after it was prohibited.
+just as he prohibited Adam not to eat of the apple[^7]: therefore it seems that that eating of Adam was not from God. But that that action was prohibited, insofar as it is an action, appears, because to eat of that apple was of itself good, and there was no deformity in it, except after it was prohibited.
 
 2. Likewise, every action which is from a good will, as is one operating through charity, is good with a perfect goodness in the genus of morals[^8]; but every action which goes forth from God goes forth from the best will, in which is the highest charity: therefore every action of which God is the principle is good with the goodness of morals. But the action subjected to sin is not good with the goodness of morals: therefore it is not from God.
 

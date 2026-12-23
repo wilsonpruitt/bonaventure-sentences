@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum in divinis nomine substantiae et subsistentiae convenienter utendum sit."
 title_en: "Whether in divine matters the names substance and subsistence are to be fittingly used"
-printed_pages: [405, 406, 407]
-pdf_pages: [507, 508, 509]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 405–407"
+printed_pages: [406, 407, 408]
+pdf_pages: [508, 509, 510]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 406–408"
 has_apparatus: true
 has_scholion: true
 line_start: 69792
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 405 -->
+<!-- page 406 -->
 
 ### QUAESTIO II.
 
@@ -40,7 +40,7 @@ Secundo quaeritur, utrum nomen substantiae dici debeat in divinis vel etiam subs
 
 2. Item, tam Boethius[^2] quam Augustinus *de Trinitate* dicunt, quod aliorum nominum genera, ut
 
-<!-- page 406 -->
+<!-- page 407 -->
 
 magnitudo, bonitas etc., transeunt in substantiam: si ergo substantia non transit in aliud, constat substantiae nomen proprie dici; nam si non proprie, aeque bene diceretur, quod substantia transit in alia, sicut e converso.
 
@@ -60,7 +60,7 @@ magnitudo, bonitas etc., transeunt in substantiam: si ergo substantia non transi
 
 **Respondeo:** Dicendum, quod nomen substantiae a duplici proprietate potest dici, videlicet a per se stando, non per aliud; et[^9] sic proprie est in divinis, et magis etiam proprie quam in creaturis; vel a substando alii vel aliis, et hoc est[^10] tripliciter: vel alii inhaerenti, et sic falso et improprie dicitur in divinis, quia proprietates in divinis non sunt accidentes nec inhaerentes; vel alii distinguenti, et sic dicitur in divinis non omnino improprie nec omnino proprie, quia proprietas illa non inhaeret, sed distinguit[^11], et ideo non facit subsistere sive substare, quasi sub alio stare, sed existere, quasi ab alio esse — et hinc est, quod Richardus dicit in libro *de Trinitate*[^12], quod «melius dicitur existentia quam substantia» — vel quia substat alii ut perficienti, et sic dicitur res naturae substare respectu essentiae. Et iste modus magis est circa nostrum intelligere quam circa divinum esse, quia[^13], sicut patebit in sequenti problemate, ex nostro intellectu evenit talis modus dicendi, non ex proprietate divini esse.
 
-<!-- page 407 -->
+<!-- page 408 -->
 
 ### Scholion
 

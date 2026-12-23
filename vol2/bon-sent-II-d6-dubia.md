@@ -55,6 +55,7 @@ RESPONDEO: Dicendum, quod circa hoc difficile est veritatem determinare. Quod en
 ---
 
 ## English
+
 <!-- page 169 -->
 
 ### DOUBTS CONCERNING THE TEXT OF THE MASTER.
@@ -69,7 +70,11 @@ I RESPOND: It must be said that the divine clemency and providence provided a se
 
 Likewise it is asked concerning that which he says: *In this murky air, which is a prison for them.* For it seems that it is in no way a prison, because they run about wherever they will. — And again, they are spiritual, therefore they are neither hindered nor detained by a body. — Likewise, the wind cannot move nor disturb a ray [of light][^4], therefore much less a spirit. — Likewise, since they do not have bodily sight, it seems that no place is murky for them, nor do they seem to be punished by bodily darkness.
 
-I RESPOND: It must be said that, just as by a certain fittingness the empyrean heaven is for the holy Angels a suitable and apt place, both from [its] light and from [its] spaciousness, so that it can rightly be called a *palace,* attesting to the brightness and tranquility and amplitude of charity[^5]; so, conversely, this murky air is a prison, because [it is] small and narrow and dark, not by a darkness which darkens, or a narrowness which constrains, but rather [one] which attests to the straitness of mind and the cold of iniquity and the agitation of the affections. And therefore it is rightly called a *prison.* And just as in one manner a corporeal place locates spirits, in another bodies; so also in one and another manner it imprisons. And thus the objections are clear.
+I RESPOND: It must be said that, just as by a certain fittingness the empyrean heaven is for the holy Angels a suitable and apt place, both from [its] light and from [its] spaciousness, so that it can rightly be called a *palace,* attesting to the brightness and tranquility and amplitude of charity[^5]; so, conversely, this murky air is a prison, because [it is] small and narrow and dark, not by a darkness which darkens, or a narrowness which constrains, but rather [one] which attests to the straitness of mind and the cold of iniquity and the agitation of the affections. And therefore it is rightly called a *prison.*
+
+<!-- page 170 -->
+
+And just as in one manner a corporeal place locates spirits, in another bodies; so also in one and another manner it imprisons. And thus the objections are clear.
 
 #### DOUBT III.
 

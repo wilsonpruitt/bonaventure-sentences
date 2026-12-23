@@ -21,6 +21,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 957 -->
 
 ## DISTINCTIO XLII.
@@ -71,11 +72,16 @@ Ex superbia tamen omnia mala oriuntur, et haec et alia; quia, ut ait Gregorius[^
 ### Cap. VIII.
 ### *Quomodo superbia dicatur radix omnium malorum et cupiditas, cum superbia non sit cupiditas.*
 
-Sed « utrumque recte dictum esse intelligitur, si *genera peccatorum singulorum*, non *singula generum* utraque locutione intelligantur includi; nullum quippe genus peccati est, quod interdum ex superbia non proveniat; nullum etiam est, quod ex cupiditate aliquando non descendat. Sunt enim nonnulli hominum, qui ex cupiditate fiunt superbi; et aliqui ex superbia fiunt cupidi. Est enim, ut ait Augustinus[^16], homo, qui non esset amator pecuniae, nisi per hoc putaret, se excellentiorem esse, ideoque, ut excellat, divitias cupit; tali ex superbia oboritur cupiditas. Et est aliquis, qui non amaret excellere, nisi putaret, per hoc maiores divitias habere ». Ideo ergo excellere laborat, quia divitias habere amat. Huic innascitur superbia, id est amor excellentiae, ex cupiditate. Patet ergo, quod ex superbia aliquando cupiditas, et ex cupiditate aliquando superbia oritur; et ideo de utraque recte dicitur, quod sit radix omnis mali.
+Sed « utrumque recte dictum esse intelligitur, si *genera peccatorum singulorum*, non *singula generum* utraque locutione intelligantur includi; nullum quippe genus peccati est, quod interdum ex superbia non proveniat; nullum etiam est, quod ex cupiditate aliquando non descendat. Sunt enim nonnulli hominum, qui ex cupiditate fiunt superbi; et aliqui ex superbia fiunt cupidi. Est enim, ut ait Augustinus[^16], homo, qui non esset amator pecuniae, nisi per hoc putaret, se excellentiorem esse, ideoque, ut excellat, divitias cupit; tali ex superbia oboritur
+
+<!-- page 959 -->
+
+cupiditas. Et est aliquis, qui non amaret excellere, nisi putaret, per hoc maiores divitias habere ». Ideo ergo excellere laborat, quia divitias habere amat. Huic innascitur superbia, id est amor excellentiae, ex cupiditate. Patet ergo, quod ex superbia aliquando cupiditas, et ex cupiditate aliquando superbia oritur; et ideo de utraque recte dicitur, quod sit radix omnis mali.
 
 ---
 
 ## English
+
 <!-- page 957 -->
 
 ## DISTINCTION XLII.
@@ -126,7 +132,11 @@ Yet from pride all evils arise, both these and others; for, as Gregory says[^13]
 ### Chapter VIII.
 ### *How pride is called the root of all evils, and also covetousness, although pride is not covetousness.*
 
-But « both are understood to be rightly said, if both expressions are understood to include the *kinds of individual sins*, not the *individual kinds*; for there is no kind of sin which does not sometimes arise from pride; there is also none which does not at some time descend from covetousness. For there are some men who become proud from covetousness; and some who become covetous from pride. For there is, as Augustine says[^16], a man who would not be a lover of money, unless he thought through this to be more excellent, and therefore, in order to excel, desires riches; in such a one covetousness arises from pride. And there is another who would not love to excel, unless he thought to have greater riches through it ». Therefore he labors to excel because he loves to have riches. In this man pride is born, that is, the love of excellence, from covetousness. It is plain, therefore, that from pride covetousness sometimes arises, and from covetousness pride sometimes arises; and so of each it is rightly said that it is the root of all evil.
+But « both are understood to be rightly said, if both expressions are understood to include the *kinds of individual sins*, not the *individual kinds*; for there is no kind of sin which does not sometimes arise from pride; there is also none which does not at some time descend from covetousness. For there are some men who become proud from covetousness; and some who become covetous from pride. For there is, as Augustine says[^16], a man who would not be a lover of money, unless he thought through this to be more excellent, and therefore, in order to excel, desires riches; in such a one covetousness arises from pride.
+
+<!-- page 959 -->
+
+And there is another who would not love to excel, unless he thought to have greater riches through it ». Therefore he labors to excel because he loves to have riches. In this man pride is born, that is, the love of excellence, from covetousness. It is plain, therefore, that from pride covetousness sometimes arises, and from covetousness pride sometimes arises; and so of each it is rightly said that it is the root of all evil.
 
 ---
 

@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 782 -->
 
 ### Quaestio V. *Utrum actus doni fortitudinis consistat principaliter circa passiones tolerandas, an circa cupiditates reprimendas.*
@@ -60,9 +61,11 @@ Est igitur quaestio, quis sit actus, et quod obiectum doni fortitudinis, et quar
 
 > Doni fortitudinis actus principalis consistit circa promptam tolerantiam passionum secundum libertatem consilii et imitationem Christi.
 
-**Respondeo:** Dicendum, quod fortitudo, quantum est de sua prima ratione, attenditur respectu ardui. Arduum autem dicitur aliquid dupliciter: aut quia laboriosum et difficile, quodam modo excellens et aggravans facultatem ipsius potentiae; aut quia est ultra necessitatem et excedit statum communem. Et fortitudo habet attendi respectu utriusque, sed respectu primi attenditur et ordinatur secundum necessitatem praecepti, respectu secundi secundum libertatem consilii. Et primum spectat ad fortitudinem-virtutem, secundum vero ad fortitudinem-donum. — Quoniam autem arduitas maxime attenditur circa excellentiam passionum; hinc est, quod tam fortitudinis-doni quam fortitudinis-virtutis est habilitare secundum principalem sui ordinationem ad sufferentiam passionum, sed aliter et aliter: quia sustinere et aggredi passiones potest aliquis aut propter iustitiae et honestatis conservationem, aut propter perfectam Christi imitationem; ita quod primum spectat ad dictamen iuris naturalis et honestatis moralis, secundum vero spectat ad consilium Dei. Et quoniam imitatio Christi attenditur in crucifixione sui, secundum quod ipse dicit Matthaei decimo sexto[^11]: *Qui vult venire post me, abneget semetipsum* etc.; hinc est, quod actus fortitudinis-doni attenditur circa promptam et expeditam passionum tolerantiam, per hoc quod quodam modo nos mundo et mundum nobis crucifigit, iuxta illud quod dicit Apostolus ad Galatas ultimo[^12]: *Mihi mundus crucifixus est, et ego mundo.* Et hoc est quod dicit Augustinus in libro *de Doctrina christiana*: «Assurgant deinceps ad fortitudinem, ut mundus eis crucifigatur, et ipsi mundo, et ut in huius vitae perversitate et abundantia iniquitatis non refrigescat caritas». — Et sic patet, quod fortitudinis-doni actus consistit circa passionum tolerantiam secundum imitationem Christi; et hic est eius actus principalis, sicut rationes ad primam partem inductae ostendunt, quae verum concludunt, et ideo concedendae sunt.
+**Respondeo:** Dicendum, quod fortitudo, quantum est de sua prima ratione, attenditur respectu ardui. Arduum autem dicitur aliquid dupliciter: aut quia laboriosum et difficile, quodam modo excellens et aggravans facultatem ipsius potentiae; aut quia est ultra necessitatem et excedit statum communem. Et fortitudo habet attendi respectu utriusque, sed respectu primi attenditur et ordinatur secundum necessitatem praecepti, respectu secundi secundum libertatem consilii. Et primum spectat ad fortitudinem-virtutem, secundum vero ad fortitudinem-donum. — Quoniam autem arduitas maxime attenditur circa excellentiam passionum; hinc est, quod tam fortitudinis-doni quam fortitudinis-virtutis est habilitare secundum principalem sui ordinationem ad sufferentiam passionum, sed aliter et aliter: quia sustinere et aggredi passiones potest aliquis aut propter iustitiae et honestatis conservationem, aut propter perfectam Christi imitationem; ita quod primum spectat ad dictamen iuris naturalis et honestatis moralis, secundum vero spectat ad consilium Dei. Et quoniam imitatio Christi attenditur in crucifixione sui, secundum quod ipse dicit Matthaei decimo sexto[^11]: *Qui vult venire post me, abneget semetipsum* etc.; hinc est, quod actus fortitudinis-doni attenditur circa promptam et expeditam passionum tolerantiam, per hoc quod quodam modo nos mundo et mundum nobis crucifigit, iuxta illud quod dicit Apostolus ad Galatas ultimo[^12]: *Mihi mundus crucifixus est, et ego mundo.* Et hoc est quod dicit Augustinus in libro *de Doctrina christiana*: «Assurgant deinceps ad fortitudinem, ut mundus eis crucifigatur, et ipsi mundo, et ut in huius vitae perversitate et abundantia iniquitatis non refrigescat caritas». — Et sic patet, quod fortitudinis-doni actus consistit
 
 <!-- page 784 -->
+
+circa passionum tolerantiam secundum imitationem Christi; et hic est eius actus principalis, sicut rationes ad primam partem inductae ostendunt, quae verum concludunt, et ideo concedendae sunt.
 
 1. 2. 3. Ad illud vero quod obiicitur, quod est circa delectationum repressionem, per auctoritates Augustini; dicendum quod Augustinus in illis auctoritatibus non assignat proprium et principalem actum ipsius fortitudinis-doni, sed quasi praeambulum. Nemo enim promptus est et expeditus ad passionum tolerantiam secundum imitationem Christi, nisi qui carnem suam cum vitiis et concupiscentiis crucifixit[^13].
 
@@ -81,6 +84,7 @@ Et per hoc patet illud quod ultimo quaerebatur, videlicet de differentia reali f
 ---
 
 ## English
+
 <!-- page 782 -->
 
 ### Question V. *Whether the act of the gift of fortitude consists principally in enduring passions, or in repressing desires.*

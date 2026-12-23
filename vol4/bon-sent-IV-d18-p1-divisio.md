@@ -22,6 +22,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 468 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XVIII.
@@ -36,9 +37,11 @@ format_version: 1
 
 Supra egit Magister de confessione quantum ad necessitatem a parte poenitentis; hic secundo agit de ipsa quantum ad potestatem ex parte absolventis[^1]. Habet autem haec pars duas. In prima agit de potestate in se, in secunda in comparatione ad suscipientes, infra distinctione decima nona: *Postquam ostensum est, quae sint claves apostolicae* etc. Prima pars habet duas. In prima determinat de clavibus et earum usu in foro poenitentiali; in secunda vero in foro iudiciali, ibi: *Est et alius modus ligandi et solvendi* etc.
 
+Prima pars habet duas. In prima quaerit et determinat veritatem. In secunda ad maiorem enodationem opponit, et hoc ibi: *Sed quaeritur, utrum a peccato solvere valeat.* Prima pars duas habet. In prima movet suam quaestionem. In secunda determinat, ibi: *Claves istae non sunt corporales.* Similiter secunda pars duas habet. In prima
+
 <!-- page 469 -->
 
-Prima pars habet duas. In prima quaerit et determinat veritatem. In secunda ad maiorem enodationem opponit, et hoc ibi: *Sed quaeritur, utrum a peccato solvere valeat.* Prima pars duas habet. In prima movet suam quaestionem. In secunda determinat, ibi: *Claves istae non sunt corporales.* Similiter secunda pars duas habet. In prima opponit ad utramque partem, ostendens primo, quod sacerdotes non possunt solvere a peccato et ligare; secundo, quod possunt a peccato solvere et ligare[^2]. In secunda determinat modum, per quem solvunt et ligant, ibi: *Non autem hoc sacerdotibus concessit, quibus tamen* etc., ubi ostendit, quod sacerdotes dicuntur ligare et solvere vel quantum ad ostensionem, vel quantum ad poenam temporalem.
+opponit ad utramque partem, ostendens primo, quod sacerdotes non possunt solvere a peccato et ligare; secundo, quod possunt a peccato solvere et ligare[^2]. In secunda determinat modum, per quem solvunt et ligant, ibi: *Non autem hoc sacerdotibus concessit, quibus tamen* etc., ubi ostendit, quod sacerdotes dicuntur ligare et solvere vel quantum ad ostensionem, vel quantum ad poenam temporalem.
 
 ### TRACTATIO QUAESTIONUM.
 
@@ -67,6 +70,7 @@ Secundo, supposito quod sic, quaeritur, ad quid datae sunt.
 ---
 
 ## English
+
 <!-- page 468 -->
 
 ### COMMENTARY ON DISTINCTION XVIII.
@@ -81,9 +85,11 @@ Secundo, supposito quod sic, quaeritur, ad quid datae sunt.
 
 Above the Master treated of confession with respect to its necessity on the part of the penitent; here, secondly, he treats of it with respect to the power on the part of the one absolving[^1]. Now this part has two [parts]. In the first he treats of the power in itself, in the second in comparison to those who receive [it], below in the nineteenth distinction: *After it has been shown, what the apostolic keys are,* etc. The first part has two [parts]. In the first he determines concerning the keys and their use in the penitential forum; in the second, however, in the judicial forum, there: *There is also another mode of binding and loosing,* etc.
 
+The first part has two [parts]. In the first he inquires into and determines the truth. In the second, for the sake of fuller unfolding, he argues to the contrary, and this there: *But it is asked, whether [the priest] is able to loose from sin.* The first part has two [parts]. In the first he raises his question. In the second he determines [it], there: *These keys are not corporeal.*
+
 <!-- page 469 -->
 
-The first part has two [parts]. In the first he inquires into and determines the truth. In the second, for the sake of fuller unfolding, he argues to the contrary, and this there: *But it is asked, whether [the priest] is able to loose from sin.* The first part has two [parts]. In the first he raises his question. In the second he determines [it], there: *These keys are not corporeal.* Likewise the second part has two [parts]. In the first he argues to both sides, showing first, that priests cannot loose from sin and bind; second, that they can loose from sin and bind[^2]. In the second he determines the mode by which they loose and bind, there: *Yet this was not conceded to the priests, to whom nevertheless* etc., where he shows, that priests are said to bind and loose either with respect to the showing [of it], or with respect to temporal punishment.
+Likewise the second part has two [parts]. In the first he argues to both sides, showing first, that priests cannot loose from sin and bind; second, that they can loose from sin and bind[^2]. In the second he determines the mode by which they loose and bind, there: *Yet this was not conceded to the priests, to whom nevertheless* etc., where he shows, that priests are said to bind and loose either with respect to the showing [of it], or with respect to temporal punishment.
 
 ### TREATMENT OF THE QUESTIONS.
 

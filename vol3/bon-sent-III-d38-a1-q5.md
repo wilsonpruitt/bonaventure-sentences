@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
-
 <!-- page 850 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the markers here are renumbered continuously across the chunk.
 
 ### Quaestio V. *De ipsius mendacii divisione.*
 
@@ -115,11 +115,11 @@ And thus it is plain that there are three primary genera of lies, which are subd
 
 5. To that which is objected, that to be *pernicious* belongs to every kind of mortal sin; it must be said that *pernicious* is assigned to be a difference of the sin itself, not because it is proper to it *simply*; but this is by reason of the *officious* lie, against which the *pernicious* is distinguished, because that one *benefits* and this one *harms*[^14]; and since the other kinds of sins are not so distinguished by the *officious*, as a lie [is]: hence it is that neither are they so distinguished by the *pernicious*.
 
-6. To that which is objected, whether it be distinguished by reason of *matter*, or of *will*; it must be said that [it is distinguished] by reason of *will*[^15] principally, although it could also be said that [it is] by reason of *matter* as regards that difference of the *pernicious* lie which indeed consists
+6. To that which is objected, whether it be distinguished by reason of *matter*, or of *will*; it must be said that [it is distinguished] by reason of *will*[^15] principally, although it could also be said that [it is] by reason of *matter* as regards that difference of the *pernicious* lie which indeed consists in the *teaching of religion*.
 
 <!-- page 852 -->
 
-in the *teaching of religion*. And if thou object that this depraved will can be in every kind of lie; the response is already plain, because that is false, according to what was explained: because, according as words serve the *intention*, the diversification of the species of a lie comes about[^16].
+And if thou object that this depraved will can be in every kind of lie; the response is already plain, because that is false, according to what was explained: because, according as words serve the *intention*, the diversification of the species of a lie comes about[^16].
 
 ---
 

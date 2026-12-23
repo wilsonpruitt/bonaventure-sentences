@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 690 -->
 
 ### Quaestio II. *Utrum consensus ad tempus faciat matrimonium.*
@@ -61,9 +62,9 @@ Ratio autem, quare oportet simpliciter consentire, et quod nihil valet consensus
 
 *Ad 3.* Ad illud quod obiicitur de servitute, dicendum, quod non est simile, quia servitutis vinculum potest esse temporale et perpetuum, sed matrimonium est perpetuum[^9].
 
-*Ad 4.* Ad illud quod obiicitur, quod potestas corporis potest dari ad tempus; dicendum, quod non potest dari ad tempus, nisi detur simpliciter; et est simile: quia Deus non acceptat bonam voluntatem vel servitium alicuius, nisi velit vel proponat semper sibi servire.
-
 <!-- page 691 -->
+
+*Ad 4.* Ad illud quod obiicitur, quod potestas corporis potest dari ad tempus; dicendum, quod non potest dari ad tempus, nisi detur simpliciter; et est simile: quia Deus non acceptat bonam voluntatem vel servitium alicuius, nisi velit vel proponat semper sibi servire.
 
 Ad illud quod obiicitur, quod Dominus non debuit instituere; dicendum, quod in huius Sacramenti institutione magis congruitas in significando et necessitas quam aliud consideratur; et haec exigunt, ipsum esse perpetuum[^10].
 

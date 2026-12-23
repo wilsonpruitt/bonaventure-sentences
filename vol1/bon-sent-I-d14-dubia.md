@@ -6,9 +6,9 @@ distinctio: 14
 type: dubia
 title_la: "Dubia circa litteram Magistri (Distinctio XIV)"
 title_en: "Doubts concerning the Letter of the Master (Distinction XIV)"
-printed_pages: [233, 234, 235]
-pdf_pages: [335, 336, 337]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 233–235"
+printed_pages: [253, 254, 255]
+pdf_pages: [355, 356, 357]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 253–255"
 line_start: 47036
 line_end: 47319
 word_count_latin: 1626
@@ -26,7 +26,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 233 -->
+<!-- page 253 -->
 
 ### DUBIA CIRCA LITTERAM MAGISTRI.
 
@@ -44,13 +44,13 @@ Item quaeritur de ratione processionis temporalis, de qua dicit Magister, quod *
 
 #### Dub. III.
 
+<!-- page 254 -->
+
 Item quaeritur de hoc quod dicit Magister de Spiritu sancto: *Et ipse est virtus, quae de illo exibat*[^5]. Videtur enim male dicere, quia aut virtus accipitur proprie, aut appropriate. Primo modo non, constat; secundo modo non, videtur, quia primae ad Corinthios primo[^6] dicimus *Christum Dei virtutem et Dei sapientiam* etc.
 
 **Ad hoc** potest dici, quod Spiritui sancto non appropriatur virtus simpliciter, sed virtus sanativa, et hoc, quia *gratia sanitatum* est donum Spiritus sancti[^7], et gratia eius est medicina ipsius animae; sed Filio appropriatur virtus operandi, quia *omnia per ipsum facta sunt*[^8].
 
 Aliter potest dici, quod virtus habet comparationem ad illud ad[^9] quod est, et sic tenet rationem *principii*; vel ad id cuius est, et sic tenet rationem *complementi*; vel ad utrumque, et sic tenet rationem *medii*. Sicut ergo *ex ipso* appropriatur Patri, *per ipsum* Filio, *in ipso* Spiritui sancto: ita virtus, in quantum tenet rationem principii, appropriatur Patri, in quantum[^10] rationem medii, Filio, in quantum rationem completionis, Spiritui sancto; quia completio est in bonitate et delectatione Spiritus sancti; sed hoc infra melius dicetur.[^11]
-
-<!-- page 234 -->
 
 #### Dub. IV.
 
@@ -68,7 +68,7 @@ Item quaeritur de illo verbo Apostoli: *Unum Spiritum potavimus*; quo tropo dict
 
 Item quaeritur de alio verbo[^23]: *Caritas Dei diffusa est in cordibus nostris*. Videtur enim impro-
 
-<!-- page 235 -->
+<!-- page 255 -->
 
 prie dictum, quia quod diffusum est, dispersum est, et virtus dispersa minor est: si ergo caritas potens est, non ergo debet dici diffusa.
 

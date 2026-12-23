@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Quae vis animae sit subiectum virtutis poenitentiae"
 title_en: "Which power of the soul is the subject of the virtue of penance"
-printed_pages: [323, 324, 325, 326]
-pdf_pages: [343, 344, 345, 346]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 323–326"
+printed_pages: [322, 323, 324, 325, 326]
+pdf_pages: [342, 343, 344, 345, 346]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 322–326"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from Vol IV PDF bands (printed pp. 323–326, pdf pp. 343–346 at +20) per the Vol II/IV PDF-priority override, with raw IA djvu OCR base (raw lines 37086–37514) for clean running prose and footnote-marker spacing, fresh literal English translation, full apparatus (15 entries anchoring in this q's body), Articulus II scholion (I–III, covering article q1–q3) from PDF bands p.326 ending just before QUAESTIO II (2026-06-22)"
@@ -24,7 +24,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 323 -->
+
+<!-- page 322 -->
 
 ### Articulus II. *De poenitentia in comparatione.*
 ### Quaestio I. *Quae vis animae sit subiectum virtutis poenitentiae.*
@@ -32,6 +33,8 @@ format_version: 1
 Consequenter quantum ad secundum articulum quaeritur de poenitentia in comparatione. Et circa hoc quaeruntur tria. Primo quaeritur de ipsa per comparationem ad subiectum. Secundo, quantum ad actum sive originem. Tertio, quantum ad ordinem.
 
 Primo quaeritur, quae vis animae sit subiectum virtutis poenitentiae; et ostenditur, quod sit in vi animae irascibili.
+
+<!-- page 323 -->
 
 1. Augustinus in libro de Poenitentia[^1], poenitentiam definiens, dicit, quod est « quaedam dolentis vindicta »; constans autem est, quod vindicta est ipsius irascibilis et vindictam appetere: ergo etc.
 
@@ -112,6 +115,8 @@ De 3. quaestione praeter locos citt.: Alex. Hal., loc. cit. m. 3. a. 2. — Scot
 Consequently, as to the second article, it is asked concerning penance in comparison. And concerning this three matters are asked. First, it is asked concerning it by comparison to its subject. Second, as to its act or origin. Third, as to its order.
 
 First, it is asked which power of the soul is the subject of the virtue of penance; and it is shown that it is in the irascible power of the soul.
+
+<!-- page 323 -->
 
 1. Augustine in the book *On Penance*[^1], defining penance, says that it is "a certain vengeance of one grieving"; but it is agreed that vengeance and to desire vengeance belong to the irascible [power]: therefore etc.
 

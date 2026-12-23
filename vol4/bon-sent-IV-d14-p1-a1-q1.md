@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 318 -->
 
 ### Tractatio Quaestionum.
@@ -67,11 +68,11 @@ Circa primum proceditur sic:
 
 > **Conclusio.** Poenitentia recte dici potest gratia, virtus, Sacramentum, actus et passio, et hoc sensu analogo.
 
-**Respondeo:** Dicendum, quod circa hoc multiplex fuit opinio. — Quidam enim dicere voluerunt, quod poenitentia non est virtus, sed actus virtutis, non unius, sed omnium, et concurrunt omnes ad hunc actum; sicut chordae citharae ad unum sonum secundum regulam tangentis, sic omnes virtutes secundum dictamen prudentiae[^10]. — Sed ista positio non est conveniens. Si enim iste actus est bonus et difficilis, et circa quem contingit errare;
+**Respondeo:** Dicendum, quod circa hoc multiplex fuit opinio. — Quidam enim dicere voluerunt, quod poenitentia non est virtus, sed actus virtutis, non unius, sed omnium, et concurrunt omnes ad hunc actum; sicut chordae citharae ad unum sonum secundum regulam tangentis, sic omnes virtutes secundum dictamen prudentiae[^10]. — Sed ista positio non est conveniens. Si enim iste actus est bonus et difficilis, et circa quem contingit errare; sicut ira per zelum est habitus, quo homo irascitur vitiis alienis[^1b]; sic poenitentia est habitus, quo homo irascitur vitiis *propriis*. Si
 
 <!-- page 319 -->
 
-sicut ira per zelum est habitus, quo homo irascitur vitiis alienis[^1b]; sic poenitentia est habitus, quo homo irascitur vitiis *propriis*. Si enim non esset habitus, tunc non diceretur habere poenitentiam nisi actu poenitens.
+enim non esset habitus, tunc non diceretur habere poenitentiam nisi actu poenitens.
 
 Secunda opinio fuit, quod est *habitus*, non[^2b] virtutis, sed *gratiae*; nec tantum nominat gratiam secundum *substantiam*, sed etiam secundum *actum*, ut sicut *gratia baptismalis* dicitur innocentia, sic *gratia iustificationis* poenitentia. — Sed haec positio non debet stare: quia gratia non dirigit liberum arbitrium ad aliquem motum specialem per se, nisi mediante *virtute*[^3b]; quod facit poenitentia.
 
@@ -89,7 +90,11 @@ Ad intelligentiam autem obiectorum notandum, quod poenitentia est expulsiva pecc
 
 ### Scholion
 
-**I.** Vocabulum *poenitentiae* communiter sumitur quadrupliciter, scilicet ut *passio* sensibilis doloris pro peccatis, ut *habitus* virtutis habilitans ad debito modo poenitendum, ut *actus* eiusdem virtutis, denique ut *Sacramentum*; quibus S. Bonav. (hic in fine corp.) quintum addit, quod est *gratia* reformans. De essentia huius virtutis vide infra dub. 1. et p. II. dubia 2-6; quibus locis contra Lutherum, qui veram poenitentiam in sola emendatione vitae futurae posuit, iam stabilitur doctrina Concilii Trident. (Sess. 14. c. 4.) docentis, «contritionem non solum cessationem a peccato et vitae novae propositum et inchoationem, sed veteris etiam odium continere». S. Bonav. docet etiam (infra p. I. et II. dub. 4.), detestationem mali praeteriti esse actum poenitentiae principalem, alterum vero ex consequenti huic annexum. Quod detestatio et displicentia de peccato praeterito sit actus principalis poenitentiae approbat S. Thom. (S. III. q. 85. a. 2); Scot. autem vult (hic q. 2. n. 5.), principalem actum eius esse velle vindicare peccatum (cfr. Bonav., hic p. II. dub. 6.).
+**I.** Vocabulum *poenitentiae* communiter sumitur quadrupliciter, scilicet ut *passio* sensibilis doloris pro peccatis, ut *habitus* virtutis habilitans ad debito modo poenitendum, ut *actus* eiusdem virtutis, denique ut *Sacramentum*; quibus S. Bonav. (hic in fine corp.) quintum addit, quod est *gratia* reformans. De essentia huius virtutis vide infra dub. 1. et p. II. dubia 2-6; quibus locis contra Lutherum, qui veram poenitentiam in sola emendatione vitae futurae posuit, iam stabilitur doctrina Concilii Trident. (Sess. 14. c. 4.) docentis, «contritionem non solum cessationem a peccato et vitae novae propositum et inchoationem, sed veteris
+
+<!-- page 320 -->
+
+etiam odium continere». S. Bonav. docet etiam (infra p. I. et II. dub. 4.), detestationem mali praeteriti esse actum poenitentiae principalem, alterum vero ex consequenti huic annexum. Quod detestatio et displicentia de peccato praeterito sit actus principalis poenitentiae approbat S. Thom. (S. III. q. 85. a. 2); Scot. autem vult (hic q. 2. n. 5.), principalem actum eius esse velle vindicare peccatum (cfr. Bonav., hic p. II. dub. 6.).
 
 **II.** Quoad 1. quaestionem notamus, B. Albertum tenere 3. opinionem hic relatam, refragante sententia communi. — De eadem quaestione: Alex. Hal., S. p. IV. q. 12. m. 1. a. 1. § 1. — Scot. de hac et 2 seqq. qq. in utroque Scripto hic q. 2. — S. Thom., hic q. 1. a. 1. quaestiunc. 2; S. III. q. 85. a. 1. — B. Albert., hic a. 3. — Petr. a Tar., hic q. unica a. 2. — Richard. a Med. hic, a. 1. q. 1. — Durand., hic q. 1. — Dionys. Carth., de hac et 2 seqq. qq. hic q. 1.
 
@@ -142,11 +147,11 @@ Concerning the first [point], one proceeds thus:
 
 > **Conclusion.** Penance can rightly be called grace, virtue, Sacrament, act, and passion, and this in an analogous sense.
 
-**I respond:** It must be said that concerning this there was a manifold opinion. — For certain men wished to say that penance is not a virtue, but an act of virtue — not of one [virtue], but of all, and all concur toward this act; just as the strings of a harp [concur] toward one sound according to the rule of the one playing, so all the virtues [concur] according to the dictate of prudence[^10]. — But this position is not fitting. For if this act is good and difficult, and one in which one happens to err;
+**I respond:** It must be said that concerning this there was a manifold opinion. — For certain men wished to say that penance is not a virtue, but an act of virtue — not of one [virtue], but of all, and all concur toward this act; just as the strings of a harp [concur] toward one sound according to the rule of the one playing, so all the virtues [concur] according to the dictate of prudence[^10]. — But this position is not fitting. For if this act is good and difficult, and one in which one happens to err; just as anger through zeal is a habit by which a man is angry at the vices of others[^1b], so penance is a habit by which a man is angry at his *own* vices.
 
 <!-- page 319 -->
 
-just as anger through zeal is a habit by which a man is angry at the vices of others[^1b], so penance is a habit by which a man is angry at his *own* vices. For if it were not a habit, then one would not be said to have penance except while actually repenting.
+For if it were not a habit, then one would not be said to have penance except while actually repenting.
 
 The second opinion was that it is a *habit*, not[^2b] of virtue, but of *grace*; nor does it name grace only according to *substance*, but also according to *act*, so that just as *baptismal grace* is called innocence, so *the grace of justification* [is called] penance. — But this position cannot stand: because grace does not direct free choice toward any special motion of itself, except by the mediation of *virtue*[^3b]; which penance does.
 
@@ -164,7 +169,11 @@ But for the understanding of the objections it must be noted that penance is exp
 
 ### Scholion
 
-**I.** The word *penance* is commonly taken in four ways, namely as the *passion* of sensible grief for sins, as the *habit* of virtue enabling [one] to do penance in the due manner, as the *act* of the same virtue, and finally as a *Sacrament*; to which S. Bonaventure (here at the end of the body) adds a fifth, which is *reforming grace*. On the essence of this virtue see below dub. 1 and p. II, dubia 2–6; in which places, against Luther — who placed true penance in the mere amendment of future life — the doctrine of the Council of Trent (Sess. 14, c. 4) is now established, teaching that «contrition embraces not only cessation from sin and the purpose and beginning of a new life, but also a hatred of the old». S. Bonaventure also teaches (below p. I and II, dub. 4) that the detestation of past evil is the principal act of penance, the other [being] annexed to this consequentially. That the detestation of and displeasure at past sin is the principal act of penance S. Thomas approves (S. III, q. 85, a. 2); but Scotus holds (here q. 2, n. 5) that its principal act is to will to punish sin (cf. Bonav., here p. II, dub. 6).
+**I.** The word *penance* is commonly taken in four ways, namely as the *passion* of sensible grief for sins, as the *habit* of virtue enabling [one] to do penance in the due manner, as the *act* of the same virtue, and finally as a *Sacrament*; to which S. Bonaventure (here at the end of the body) adds a fifth, which is *reforming grace*. On the essence of this virtue see below dub. 1 and p. II, dubia 2–6; in which places, against Luther — who placed true penance in the mere amendment of future life — the doctrine of the Council of Trent (Sess. 14, c. 4) is now established, teaching that «contrition embraces not only cessation from sin and the purpose and beginning of a new life,
+
+<!-- page 320 -->
+
+but also a hatred of the old». S. Bonaventure also teaches (below p. I and II, dub. 4) that the detestation of past evil is the principal act of penance, the other [being] annexed to this consequentially. That the detestation of and displeasure at past sin is the principal act of penance S. Thomas approves (S. III, q. 85, a. 2); but Scotus holds (here q. 2, n. 5) that its principal act is to will to punish sin (cf. Bonav., here p. II, dub. 6).
 
 **II.** As to the 1st question we note that Bl. Albert holds the 3rd opinion here reported, the common opinion gainsaying [it]. — On the same question: Alex. of Hales, S. p. IV, q. 12, m. 1, a. 1, § 1. — Scotus on this and the 2 following questions here in both Writings, q. 2. — S. Thomas, here q. 1, a. 1, little-question 2; S. III, q. 85, a. 1. — Bl. Albert, here a. 3. — Peter of Tarentaise, here q. unica, a. 2. — Richard of Mediavilla here, a. 1, q. 1. — Durandus, here q. 1. — Denis the Carthusian, on this and the 2 following questions, here q. 1.
 

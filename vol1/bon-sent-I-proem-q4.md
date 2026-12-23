@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 14 -->
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation; Quaracchi restart their numbering on every printed page, so the labels are qualified by page.
@@ -46,9 +47,11 @@ Item, si auctoritas Magistri in hac causa recipitur, ipse dicit in littera[^p14-
 
 > *Petrus Lombardus, Episcopus Parisiensis, est auctor huius libri.*
 
-**Respondeo:** Ad intelligentiam dictorum notandum, quod quadruplex est modus faciendi librum. Aliquis enim scribit aliena[^p14-10], nihil addendo vel mutando; et iste mere dicitur *scriptor.* Aliquis scribit aliena, addendo, sed non de suo; et iste *compilator* dicitur. Aliquis scribit et aliena et sua, sed aliena tamquam principalia, et sua tamquam annexa ad evidentiam; et iste dicitur *commentator,* non auctor[^p15-1]. Aliquis scribit et sua et aliena, sed sua tamquam principalia, aliena tamquam annexa ad confirmationem; et talis debet dici *auctor.* Talis fuit Magister, qui[^p15-2] sententias suas ponit et Patrum sententiis confirmat. Unde vere debet dici auctor huius libri.
+**Respondeo:** Ad intelligentiam dictorum notandum, quod quadruplex est modus faciendi librum. Aliquis enim scribit aliena[^p14-10], nihil addendo vel mutando; et iste mere dicitur *scriptor.* Aliquis scribit aliena, addendo, sed non de suo; et iste *compilator* dicitur. Aliquis scribit et aliena et sua, sed aliena
 
 <!-- page 15 -->
+
+tamquam principalia, et sua tamquam annexa ad evidentiam; et iste dicitur *commentator,* non auctor[^p15-1]. Aliquis scribit et sua et aliena, sed sua tamquam principalia, aliena tamquam annexa ad confirmationem; et talis debet dici *auctor.* Talis fuit Magister, qui[^p15-2] sententias suas ponit et Patrum sententiis confirmat. Unde vere debet dici auctor huius libri.
 
 1. Quod ergo obiicitur, quod solus Christus est doctor et auctor; dicendum, quod sicut dicit Augustinus in libro de Doctrina christiana[^p15-3], docere est dupliciter, sicut dicitur dupliciter aliquis facere videre. Aliter enim facit videre qui visum restituit, aliter, qui visibile digito ostendit; et[^p15-4] primum facit Deus, secundum homo. Similiter aliter docet qui scientiam, quam habet in anima[^p15-5], verbo vel scripto offert vel ostendit, aliter, qui habitum scientiae imprimit; uterque tamen dicitur doctor et auctor, sed Deus principalius; sic[^p15-6] in proposito.
 
@@ -57,6 +60,7 @@ Item, si auctoritas Magistri in hac causa recipitur, ipse dicit in littera[^p14-
 ---
 
 ## English
+
 <!-- page 14 -->
 
 ### QUESTION IV.
@@ -78,9 +82,11 @@ Likewise, if the Master's authority is received in this cause, he himself says i
 
 > *Peter Lombard, Bishop of Paris, is the author of this book.*
 
-**I respond:** For the understanding of what has been said it must be noted that there is a fourfold manner of making a book. For someone writes another's matter[^p14-10], adding or changing nothing; and he is called merely a *scribe.* Someone writes another's matter, adding, but nothing of his own; and he is called a *compiler.* Someone writes both another's and his own, but another's as the principal matter and his own as annexed for clarification; and he is called a *commentator,* not an author[^p15-1]. Someone writes both his own and another's, but his own as the principal matter and another's as annexed for confirmation; and such a one ought to be called an *author.* Such was the Master, who[^p15-2] sets down his own sentences and confirms them by the sentences of the Fathers. Hence he ought truly to be called the author of this book.
+**I respond:** For the understanding of what has been said it must be noted that there is a fourfold manner of making a book. For someone writes another's matter[^p14-10], adding or changing nothing; and he is called merely a *scribe.* Someone writes another's matter, adding, but nothing of his own; and he is called a *compiler.*
 
 <!-- page 15 -->
+
+Someone writes both another's and his own, but another's as the principal matter and his own as annexed for clarification; and he is called a *commentator,* not an author[^p15-1]. Someone writes both his own and another's, but his own as the principal matter and another's as annexed for confirmation; and such a one ought to be called an *author.* Such was the Master, who[^p15-2] sets down his own sentences and confirms them by the sentences of the Fathers. Hence he ought truly to be called the author of this book.
 
 1. As to what is objected, then, that Christ alone is teacher and author; it must be said that, as Augustine says in the book *On Christian Doctrine*[^p15-3], to teach is twofold, just as someone is said in two ways to make another see. For one makes another see in one way who restores his sight, in another way who points out the visible thing with his finger; and[^p15-4] the first God does, the second man. Similarly, one teaches in one way who offers or shows, by word or by writing, the knowledge which he has in his soul[^p15-5], in another way he who imprints the habit of knowledge; yet each is called teacher and author, but God more principally; so[^p15-6] in the case before us.
 

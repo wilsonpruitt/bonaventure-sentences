@@ -8,9 +8,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum Christus manducaverit utroque modo"
 title_en: "Whether Christ ate in both modes"
-printed_pages: [205, 206, 207]
-pdf_pages: [225, 226, 227]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 205–207"
+printed_pages: [205, 206]
+pdf_pages: [225, 226]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 205–206"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (pp. 205–207, PDF-priority inversion in cascade-shattered Respondeo/Solutio), raw OCR base (lines 23179–23366), fresh literal English, full apparatus from page footers (10 entries), no q4-keyed scholion (cross-refers q1 scholion) (2026-06-20)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 205 -->
 
 ### Quaestio IV. *Utrum Christus manducaverit utroque modo.*
@@ -62,8 +63,6 @@ Item, quod non sacramentaliter manducaverit, videtur:
 Sed de spirituali quidam dicunt, quod sic; dicunt enim, quod fuit ibi unio per actum amoris, et effectus fuit non in se, sed in membris, ut, sicut Christus non sibi meruit, sed nobis, sic virtute illius manducationis meruit, ut membra corporis sui magis unirentur sibi. — Sed si istud verum esset, tunc haberet effectum in non manducante et etiam[^8] in dormiente. Amplius, ipso baptizato, non sunt alii baptizati. Postremo, spiritualis manducatio dicit intentionem unionis manducantis ad manducatum actu vel habitu; quorum neutrum fuit in Christo.
 
 Propterea dicendum, quod sicut baptismum tantum sacramentaliter suscepit et non rem; sic et hoc Sacramentum; et hoc quidem in exemplum fecit.
-
-<!-- page 207 -->
 
 1. Ad illud ergo quod obiicitur, quod manducavit spiritualiter, quia fuit in eo cognitio et dilectio; dicendum, quod hoc non sufficit, nisi etiam sit ibi incorporatio, quae non potuit esse in ipso, quia non erat diversus ab eo cui incorporat ista manducatio.
 

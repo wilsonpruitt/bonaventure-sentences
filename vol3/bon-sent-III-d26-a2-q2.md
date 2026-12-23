@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 571 -->
 
 ### Quaestio II. *Utrum spes ex bonis meritis habeat ortum.*
@@ -39,9 +40,11 @@ Secundo quaeritur de spe per comparationem ad meriti usum, et est quaestio, utru
 
 **Sed contra:** 1. Augustinus[^5]: « Virtus est bona qualitas mentis, quam Deus in nobis sine nobis operatur »: ergo si spes virtus est, sicut ostensum est in praecedentibus, Deus eam in nobis operatur sine nobis: ergo non habet ortum ex meritis nostris.
 
-2. Item, nihil quod est principium meritorum, ortum habet ex meritis[^6]; sed spes est principium meritorum; nullus enim potest mereri apud Deum, nisi qui sperat: ergo spes ex meritis non habet ortum.
+2. Item, nihil quod est principium meritorum,
 
 <!-- page 572 -->
+
+ortum habet ex meritis[^6]; sed spes est principium meritorum; nullus enim potest mereri apud Deum, nisi qui sperat: ergo spes ex meritis non habet ortum.
 
 3. Item, omnes virtutes simul infunduntur[^7]: ergo si aliqua virtus praecedat merita, necesse est, quod omnes praecedant; et si aliqua subsequitur, necesse est, quod omnes subsequantur: igitur aut spes non procedit ex meritis, aut ceterae virtutes procedunt ex meritis. Sed impossibile est, ceteras virtutes ex meritis oriri: ergo impossibile est, ipsam spem ex meritis oriri.
 
@@ -57,9 +60,11 @@ Et sic patet, quod spes secundum primam acceptionem simpliciter praecedit merita
 
 Ad illud enim quod obiicitur de desperatione, potest responderi, quod non est simile, pro eo quod, cum desperatio dicat profunditatem peccati[^12], nullus illic demergitur, nisi per aliquam culpam praecedentem disponatur; non sic autem spes dicit meriti perfectionem secundum generalem sui acceptionem. Ideo non oportet, quod procedat ex meritis, prout nominat ipsam virtutem, vel eius actum, sicut desperatio, quae est vitium demergens in profundum, praeexigit aliud peccatum. — Praeterea, alia de causa non est simile, quia nos et ea quae sunt in nobis et a nobis, sunt principia vitiorum nostrorum; non sic autem est de bonis, quia *omne datum optimum et omne donum perfectum de sursum est*[^13]; ideo non sic oportet, spem ex nostro oriri merito, sicut desperatio oritur ex vitio.
 
+Ad illud similiter quod ultimo obiicitur ex alia parte, quod vir humilis merita non intuetur; dicendum, quod merita intueri contingit dupliciter: vel attribuendo sibi, vel attribuendo gratiae divinae. Intueri autem merita attribuendo
+
 <!-- page 573 -->
 
-Ad illud similiter quod ultimo obiicitur ex alia parte, quod vir humilis merita non intuetur; dicendum, quod merita intueri contingit dupliciter: vel attribuendo sibi, vel attribuendo gratiae divinae. Intueri autem merita attribuendo sibi, hoc est superbiae et vanitatis; et sic intuentur superbi, qui dicunt: *Manus nostra excelsa, et non Dominus fecit haec omnia*[^14]. Contra quos dicitur Deuteronomii nono: *Ne dicas in corde tuo: Propter iustitiam meam introduxit me Dominus, ut terram hanc possiderem.* Intueri autem merita referendo ad divinam gratiam, hoc est humilitatis et veritatis; et hoc modo motus spei ex intuitu meritorum habet oriri; per quem modum intuebatur Paulus merita sua, primae ad Corinthios decimo quinto[^15]: *Abundantius omnibus laboravi; non autem ego, sed gratia Dei mecum.* — Alia vero, quae obiiciuntur, satis sunt manifesta[^16].
+sibi, hoc est superbiae et vanitatis; et sic intuentur superbi, qui dicunt: *Manus nostra excelsa, et non Dominus fecit haec omnia*[^14]. Contra quos dicitur Deuteronomii nono: *Ne dicas in corde tuo: Propter iustitiam meam introduxit me Dominus, ut terram hanc possiderem.* Intueri autem merita referendo ad divinam gratiam, hoc est humilitatis et veritatis; et hoc modo motus spei ex intuitu meritorum habet oriri; per quem modum intuebatur Paulus merita sua, primae ad Corinthios decimo quinto[^15]: *Abundantius omnibus laboravi; non autem ego, sed gratia Dei mecum.* — Alia vero, quae obiiciuntur, satis sunt manifesta[^16].
 
 ---
 

@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum mali ministri dent Sacramentum et rem Sacramenti"
 title_en: "Whether wicked ministers give the Sacrament and the reality of the Sacrament"
-printed_pages: [124, 125, 126]
-pdf_pages: [144, 145, 146]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 124–126"
+printed_pages: [124, 125]
+pdf_pages: [144, 145]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 124–125"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from PDF column bands (Vol IV PDF-priority inversion) + IA djvu OCR base (raw L14168–14341), with the short Article-II opener folded in; fresh literal English translation, full apparatus from PDF footers (15 entries: p.124 notes 9–10 + p.125 notes 1–13), Article-II scholion (covering q1+q2) body-last (2026-06-20)"
@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 124 -->
 
 ### Articulus II. *De intensione sive efficacia potestatis baptizantibus collatae.*
@@ -68,7 +69,6 @@ Ad illud quod quaeritur, utrum peccet qui accedit ad malum sacerdotem; dicendum,
 Ad illud quod obiicitur de simoniaco, dicunt quidam, quod *prius*[^13] debet quis se baptizari facere a laico. Sed esto quod non esset alius; dicunt, quod non potest dare pretium, ut sacrum emat, sed ut emat aquam. Sed esto, quod aqua sit consecrata: tunc dicunt, quod ante debet dimittere, parvulum mori sine baptismo, quia non sunt facienda *mala, ut eveniant bona*[^14]. — Melius tamen est dicere, quod dari potest pretium non ad emendum Sacramentum vel aquam, sed ad redimendam vexationem iuris sui[^15]. Et hoc magis videtur consonare pietati et rationi et etiam iuri.
 
 ### Scholion
-<!-- page 126 -->
 
 **I.** *Res* Sacramenti intelligitur hic gratia cum remissione peccatorum. De duabus huius articuli quaestionibus a pluribus simul tractatur. Principia iam in praecedenti art. tacta sunt. De utraque quaestione: Alex. Halens., S. p. IV. q. 8. m. 6. — Scot., in utroque Scripto hic q. 1. et de casibus q. 2. — S. Thom., hic q. 2. a. 2, d. 6. q. 1. a. 3. quaestiunc. 3. — B. Albert., hic a. 2. 3. — Petr. a Tar., hic q. 3. a. 1. quaestiunc. 2, d. 6. q. 1. a. 1. quaestiunc. 2. — Richard. a Med., hic a. 3. q. 1, d. 6. a. 1. q. 1. — Durand., hic q. 1. — Dionys., Carth., hic q. 1.
 

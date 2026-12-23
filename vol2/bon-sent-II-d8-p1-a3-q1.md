@@ -26,6 +26,8 @@ format_version: 1
 
 ## Latin
 
+<!-- page 218 -->
+
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation; each entry gives the Quaracchi note in Latin followed by an English rendering.
 
 ### ARTICULUS III.
@@ -111,10 +113,10 @@ First, whether he there exercises the operations of the vegetative soul[^1].
 
 Second, whether he there exercises the operations of the sensitive power.
 
-<!-- page 219 -->
-
 ### Question I.
 ### *Whether the Angel in assumed bodies exercises the operations of the vegetative power.*
+
+<!-- page 219 -->
 
 *On the opposite side.* The procedure on the first [question] is as follows, and it is shown that he exercises the operations of the vegetative power in the assumed body — both the good Angel and the evil.
 
@@ -152,9 +154,11 @@ Second, whether he there exercises the operations of the sensitive power.
 
 *Reason as to feeding.* And this is plain if the nature of feeding and of generation be considered. For in feeding there is *taking* and *consuming* of food, and there is moreover *conversion* and *union*; and as to the first, feeding or eating belongs to the Angel in an assumed body not feignedly but truly, because the food placed before them they truly took and consumed.
 
+But the food taken was not restoring their need or loss, because such feeding is in the Angels by *power*, not by *need*; whereas in those things which are nourished, there is not only *power* but also *need*. And this is what Augustine[^12] says, that just as «the thirsty earth absorbs water in one way,
+
 <!-- page 220 -->
 
-But the food taken was not restoring their need or loss, because such feeding is in the Angels by *power*, not by *need*; whereas in those things which are nourished, there is not only *power* but also *need*. And this is what Augustine[^12] says, that just as «the thirsty earth absorbs water in one way, the warming ray of sun in another», so in one way feeding befits man, in another it befits the Angel — or, in one way the wayfaring man, in another the blessed. — *Reason as to generation.* In this same way also, concerning the act of generation, the spirit that assumes a body conforms to it in some respects and not in others. For in the act of generation there is both the *constitution* of seed according to nerves and powers and heats appropriate to such a species, and there is the *transfusion* and *reception* of the seed thus made perfect. The first belongs only to him to whom God has given the power of propagation; and this in no way befits the demons assuming a body. The second, however — namely the *reception* and *transfusion* of seed — can befit them. For first they submit to men in the form of a woman and from them receive the seed of pollution, and by a certain craftiness preserve it in its own power; and afterwards, with God permitting, they become incubi and pour it into the wombs of women, by which transfusion human beings can be generated[^13].
+the warming ray of sun in another», so in one way feeding befits man, in another it befits the Angel — or, in one way the wayfaring man, in another the blessed. — *Reason as to generation.* In this same way also, concerning the act of generation, the spirit that assumes a body conforms to it in some respects and not in others. For in the act of generation there is both the *constitution* of seed according to nerves and powers and heats appropriate to such a species, and there is the *transfusion* and *reception* of the seed thus made perfect. The first belongs only to him to whom God has given the power of propagation; and this in no way befits the demons assuming a body. The second, however — namely the *reception* and *transfusion* of seed — can befit them. For first they submit to men in the form of a woman and from them receive the seed of pollution, and by a certain craftiness preserve it in its own power; and afterwards, with God permitting, they become incubi and pour it into the wombs of women, by which transfusion human beings can be generated[^13].
 
 *Epilogue.* These things being seen, the question proposed and the arguments are easily answered: as to the question, because it must be straightforwardly conceded that they do not have the operations of the generative and nutritive[^14] power — which are to *generate* and to *use food* — as the arguments adduced to this point show. They have, however, some operations conformed to these, not wholly but in part; and this the arguments on the opposite side prove, namely showing that the good Angels eat, and that the evil ones generate. For it is true that the good Angels took food[^15], but not for their own refreshment, but for the consolation of those giving; and therefore there was no error nor deception nor illusion there, as far as concerned the Angels themselves — although one ignorant of their nature might take occasion from this to opine something false.
 

@@ -6,9 +6,9 @@ distinctio: 13
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts on the Master's text"
-printed_pages: [239, 240, 241, 242]
-pdf_pages: [341, 342, 343, 344]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 239–242"
+printed_pages: [239, 240, 241]
+pdf_pages: [341, 342, 343]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 239–241"
 line_start: 44977
 line_end: 45343
 word_count_latin: 2210
@@ -64,9 +64,11 @@ Item quaeritur de hoc quod dicit: «*Distinguere inter illam generationem et ist
 
 ### DUB. VI.
 
-Item obiicitur de hoc quod dicit: «*Appellatur ingenitus, non quidem in Scripturis, sed in consuetudine disputantium*». Contra: Dionysius[^11]: «*Non est audendum aliquid dicere de illa supersubstantiali et sancta divinitate praeter ea quae divinitus nobis ex sacris eloquiis claruerunt*»: ergo male fecerunt qui hoc nomen invenerunt.
+Item obiicitur de hoc quod dicit: «*Appellatur ingenitus, non quidem in Scripturis, sed in consuetudine disputantium*». Contra: Dionysius[^11]: «*Non est audendum aliquid dicere de illa supersubstantiali et sancta divinitate praeter ea quae divinitus nobis ex sacris eloquiis claruerunt*»:
 
 <!-- page 241 -->
+
+ergo male fecerunt qui hoc nomen invenerunt.
 
 **Respondeo:** Quamvis istud verbum non dicatur in Scripturis, dicitur tamen verbi huius intellectus. Et quia verbum non est profanum nec errori coniunctum, cum intellectus verbi ex Scriptura et fide habeatur, non fuit contra fas illud Deo attribuere, ut ipsam Trinitatem conferendo[^12] apertius possimus intelligere.
 

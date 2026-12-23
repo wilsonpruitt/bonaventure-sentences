@@ -36,7 +36,11 @@ format_version: 1
 
 Primo ergo quaeritur, utrum debuerit ibi[^1] transferri nomen personae ad divina. Quod autem[^2] nomen personae non debeat dici in divinis, ostenditur sic:
 
-1. Augustinus quinto *de Trinitate*, et habetur in opposito in littera[^3]: «Dictum est: tres personae, non ut illud diceretur, sed ne taceretur»: ergo videtur, quod solum ad fugam haereticorum et non secundum veritatem et proprietatem dicatur persona in divinis.
+1. Augustinus quinto *de Trinitate*, et habetur in opposito in littera[^3]: «Dictum est: tres personae, non ut illud diceretur, sed ne taceretur»: ergo videtur,
+
+<!-- page 405 -->
+
+quod solum ad fugam haereticorum et non secundum veritatem et proprietatem dicatur persona in divinis.
 
 2. Item, hoc ipsum videtur ratione, quia persona nominat particulare[^4], et non quodcumque, sed rationalis naturae; sed a quocumque removetur superius, et inferius: ergo cum in divinis non sit dicere particulare, similiter nec erit dicere personam.
 

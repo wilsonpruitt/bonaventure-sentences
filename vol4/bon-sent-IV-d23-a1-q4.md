@@ -8,9 +8,9 @@ quaestio: 4
 type: quaestio
 title_la: "Utrum forma verbi sit de essentia Sacramenti"
 title_en: "Whether the form of the word belongs to the essence of the Sacrament"
-printed_pages: [594, 595, 596]
-pdf_pages: [614, 615, 616]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 594–596"
+printed_pages: [594, 595]
+pdf_pages: [614, 615]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 594–595"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 64882–65058) corrected against 450 dpi PDF column bands (p594–595 L/R), fresh literal English translation, full apparatus from raw OCR footers (14 entries: p594 notes 1–4, p595 notes 1–10), no scholion in this chunk (Art. I's second scholion covers q3+q4 and is assigned to a1-q3) (2026-07-05)"

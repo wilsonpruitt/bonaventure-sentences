@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum homo in omni statu cognoscat Deum per creaturas"
 title_en: "Whether the human being in every state knows God through creatures"
-printed_pages: [73, 74, 75]
-pdf_pages: [175, 176, 177]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 73–75"
+printed_pages: [74, 75]
+pdf_pages: [176, 177]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 74–75"
 has_scholion: true
 has_apparatus: true
 line_start: 20074
@@ -26,11 +26,10 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 73 -->
-
-### Quaestio III. *Utrum homo in omni statu cognoscat Deum per creaturas.*
 
 <!-- page 74 -->
+
+### Quaestio III. *Utrum homo in omni statu cognoscat Deum per creaturas.*
 
 Tertio quaeritur, utrum cognitio Dei per creaturas sit hominis quantum ad omnem[^1] statum. Quod sit hominis quantum ad primum statum, sic ostenditur.
 

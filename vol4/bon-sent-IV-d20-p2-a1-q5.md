@@ -25,15 +25,18 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 537 -->
 
 ### Quaestio V. *Utrum relaxationes possint fieri existenti in purgatorio, an solum viventi in hoc saeculo.*
 
 Quinto quaeritur, cui relaxationes possint fieri, et quaeritur, utrum existenti in purgatorio, an solum viventi in hoc saeculo. Et quod extendant se ad eos qui sunt in purgatorio, videtur:
 
+1. Quia dicit Chrysostomus[^1] super illud Matthaei decimo sexto[^2]: *Tibi dabo claves regni caelorum*: « Homini mortali caeli et terrae et omnium quae in eo sunt, potestatem commisit Dominus et Ecclesiam
+
 <!-- page 538 -->
 
-1. Quia dicit Chrysostomus[^1] super illud Matthaei decimo sexto[^2]: *Tibi dabo claves regni caelorum*: « Homini mortali caeli et terrae et omnium quae in eo sunt, potestatem commisit Dominus et Ecclesiam validiorem caelo demonstravit »: ergo videtur, quod Summus Pontifex habeat *posse* super eos qui sunt in purgatorio.
+validiorem caelo demonstravit »: ergo videtur, quod Summus Pontifex habeat *posse* super eos qui sunt in purgatorio.
 
 2. Item, suffragia Ecclesiae prosunt his qui sunt in purgatorio, sicut melius patebit infra[^3], alioquin frustra oraret Ecclesia pro mortuis; sed indulgentiae sunt de nobilissimis suffragiis Ecclesiae: ergo etc.
 

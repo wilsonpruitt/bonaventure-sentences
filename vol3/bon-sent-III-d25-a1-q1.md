@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum in Symbolo apostolico sufficienter contineantur omnia illa, quae opportunum est credere ad salutem"
 title_en: "Whether in the Apostles' Creed are sufficiently contained all those things which it is fitting to believe for salvation"
-printed_pages: [534, 535, 536, 537, 538]
-pdf_pages: [556, 557, 558, 559, 560]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 534–538"
+printed_pages: [534, 535, 536, 537, 538, 539]
+pdf_pages: [556, 557, 558, 559, 560, 561]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 534–539"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (vol3 p.534–538 L/R) over IA djvu OCR base (raw lines 37131–37485), fresh literal English translation, full apparatus from raw OCR (NOTAE AD COMMENTARIUM, 33 footers: p.534 ×6 + p.535 ×7 + p.536 ×7 + p.537 ×7 + p.538 ×6), scholion I–IV from OCR/PDF (SCHOLION header OCR-garbled SCHOLIOK) with no [?] flags (2026-06-10)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 534 -->
 
 ### Articulus I. *De fidei sufficientia.*
@@ -136,6 +137,8 @@ Hinc est etiam, quod quia Symbolum Apostolorum continet ipsum fidei fundamentum,
 
 ### Scholion
 **I.** Communiter docetur, quod «doctrina fidei quaedam habet antecedentia, quaedam consequentia, quaedam principalia sua obiecta» (hic in corp.), et quod, sicut in aliis scientiis sunt quaedam principia, ad quae alia reducuntur, articuli fidei exhibent ea dogmata, «ad quae reducantur omnia credenda tanquam ad illa, in quibus stet resolutio omnium credendorum» etc. (supra d. 24. a. 3. q. 1.); vel, ut dicit S. Thom. (S. II. II. q. 1. a. 6. ad 1.), articuli sunt ea «credibilia, de quibus est fides secundum se», dum ex altera parte «aliqua sunt credibilia, de quibus non est fides secundum se, sed solum in ordine ad alia».
+
+<!-- page 539 -->
 
 **II.** Plura hic dicuntur de Symbolis, de nominis etymologia, de ratione, qua compilatum est Symbolum apostolicum, et de eius sufficientia. A parte auctorum Symboli distinguuntur duodecim articuli, a parte vero articulorum constituentium sunt quatuordecim; scilicet septem circa Divinitatem, septem circa humanitatem Christi; quod confirmat S. Thom. (loc. cit. a. 8.). Tamen idem addit: «Quidam tamen distinguunt duodecim articulos fidei, sex pertinentes ad Divinitatem et sex pertinentes ad humanitatem. Tres enim articulos trium personarum comprehendunt sub uno... Articulum vero de opere glorificationis distinguunt in duos, scilicet resurrectionem carnis et gloriam animae. Similiter articulum conceptionis et nativitatis coniungunt in unum». — In Breviloq. p. V. c. 7. eadem doctrina repetitur.
 

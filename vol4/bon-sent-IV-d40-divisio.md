@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 845 -->
 
 ### Commentarius in Distinctionem XL.
@@ -58,9 +59,11 @@ His visis, notandae sunt hic tres notulae. — Prima est, quod nulli licet contr
 
 Secunda notula est, quod « toto gradu personae descendentes a stipite distant a se invicem, quoto distant a stipite[^p846-7] »; et ideo, si aliquis vult scire, quoto gradu aliqui sibi attineant; cum talis attinentia originem ducat a stipite, oportet, quod ad illam personam recurrat, cui immediatius coniungitur. Exempla manifesta sunt, ut si ab A procedant B et G, et B generet C, et C D, et D E, et E F; similiter G generet H, et H generet I, et I generet K, et K L; si vis scire, quoto gradu distant F et I, oportet utriusque generationem reducere ad A, quia toto gradu differunt ab invicem, quoto a stipite.
 
-Tertia regula est, quod quando personae inaequaliter distant a stipite, utpote quando una in secundo gradu, et altera in quinto, quod linea consanguinitatis et gradus debet computari secundum distantiam magis remoti. Et ista regula confirmatur per illud quod dicitur Extra, de Consanguinitate, in ultima decretali[^p846-8], quae est Gregoriana. — Ratio autem huius est, quod tota ratio proximitatis ortum habet a stipite: ergo nullus proximior est alicui collaterali quam stipiti. Si ergo distat a stipite per quinque gradus, pari ratione distat a collaterali — sive distet per unum gradum, sive per duos distet gradus — in quinto. Quodsi amplius distat, secundum magis distantem oportet computari; et ideo ille qui distat in quinto gradu, potest contrahere cum eo qui distat in secundo.
+Tertia regula est, quod quando personae inaequaliter distant a stipite, utpote quando una in secundo gradu, et altera in quinto, quod linea consanguinitatis et gradus debet computari secundum distantiam magis remoti. Et ista regula confirmatur per illud quod dicitur Extra, de Consanguinitate, in ultima decretali[^p846-8], quae est Gregoriana. — Ratio autem
 
 <!-- page 847 -->
+
+huius est, quod tota ratio proximitatis ortum habet a stipite: ergo nullus proximior est alicui collaterali quam stipiti. Si ergo distat a stipite per quinque gradus, pari ratione distat a collaterali — sive distet per unum gradum, sive per duos distet gradus — in quinto. Quodsi amplius distat, secundum magis distantem oportet computari; et ideo ille qui distat in quinto gradu, potest contrahere cum eo qui distat in secundo.
 
 His autem praesuppositis per modum narrationis, per modum inquisitionis circa tria potest hic esse dubitatio.
 
@@ -73,6 +76,7 @@ Tertio, dato quod praestet, quaeritur, usque ad quem gradum.
 ---
 
 ## English
+
 <!-- page 845 -->
 
 ### Commentary on Distinction XL.
@@ -84,9 +88,11 @@ Tertio, dato quod praestet, quaeritur, usque ad quem gradum.
 
 Above the Master treated of the impediment which comes from disparity [of cult]. In this part he treats of the impediment which comes from nearness. And since nearness is twofold, namely carnal and spiritual, therefore he first treats of nearness or carnal kinship; but secondly of the spiritual, below, in the forty-second distinction: *On the degrees of parentage,* etc.
 
-The first part has two [parts]. In the first he treats of consanguinity. In the second, of affinity, below, in the forty-first distinction: *Now affinity must be considered.* — The first part has three. In the first part he determines the truth, showing that consanguinity is to be observed up to the seventh degree. In the second he determines how the degrees are to be reckoned, there: *But how the degrees of consanguinity,* etc. In the third he removes a doubt, there: *But to these there occurs that,* etc.
+The first part has two [parts]. In the first he treats of consanguinity. In the second, of affinity, below, in the forty-first distinction: *Now affinity must be considered.* — The first part has three. In the first part he determines the truth, showing that consanguinity is to be observed up to the seventh degree. In the second he determines how the degrees are to be reckoned, there: *But how the degrees of consanguinity,* etc.
 
 <!-- page 846 -->
+
+In the third he removes a doubt, there: *But to these there occurs that,* etc.
 
 ### Treatment of the questions
 
@@ -106,9 +112,11 @@ These things having been seen, three notes are here to be noted. — The first i
 
 The second note is that "persons descending from a stock stand apart from one another by as great a degree as that by which they stand apart from the stock[^p846-7]"; and therefore, if anyone wishes to know in what degree certain persons are related to one another, since such relatedness draws its origin from the stock, it is necessary that he go back to that person to whom he is more immediately joined. Manifest examples: as if from A there proceed B and G, and B beget C, and C [beget] D, and D E, and E F; similarly, let G beget H, and H beget I, and I beget K, and K L; if you wish to know by how great a degree F and I stand apart, you must trace back the generation of each to A, because they differ from one another by as great a degree as that by which they stand apart from the stock.
 
-The third rule is that when persons stand unequally distant from the stock — as, for instance, when one is in the second degree and the other in the fifth — then the line of consanguinity and the degree ought to be reckoned according to the distance of the more remote. And this rule is confirmed by that which is said in the *Extra*, *On Consanguinity*, in the last decretal[^p846-8], which is Gregory's. — Now the reason for this is that the whole account of nearness has its rise from the stock: therefore no one is nearer to any collateral than to the stock. If, then, he stands apart from the stock by five degrees, by parity of reasoning he stands apart from the collateral — whether that one stand apart by one degree, or stand apart by two degrees — in the fifth. But if he stands apart by more, the reckoning must be made according to the more distant; and therefore he who stands apart in the fifth degree can contract [marriage] with him who stands apart in the second.
+The third rule is that when persons stand unequally distant from the stock — as, for instance, when one is in the second degree and the other in the fifth — then the line of consanguinity and the degree ought to be reckoned according to the distance of the more remote. And this rule is confirmed by that which is said in the *Extra*, *On Consanguinity*, in the last decretal[^p846-8], which is Gregory's.
 
 <!-- page 847 -->
+
+— Now the reason for this is that the whole account of nearness has its rise from the stock: therefore no one is nearer to any collateral than to the stock. If, then, he stands apart from the stock by five degrees, by parity of reasoning he stands apart from the collateral — whether that one stand apart by one degree, or stand apart by two degrees — in the fifth. But if he stands apart by more, the reckoning must be made according to the more distant; and therefore he who stands apart in the fifth degree can contract [marriage] with him who stands apart in the second.
 
 These things, however, having been presupposed by way of narration, by way of inquiry a doubt can arise here concerning three matters.
 

@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum aequalitas et similitudo in divinis dicantur secundum substantiam an secundum relationem"
 title_en: "Whether equality and likeness in divine matters are said according to substance or according to relation"
-printed_pages: [535, 536, 537, 538]
-pdf_pages: [125, 126, 127, 128]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 535–538"
+printed_pages: [534, 535, 536]
+pdf_pages: [124, 125, 126]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 534–536"
 line_start: 11719
 line_end: 11962
 has_scholion: true
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 535 -->
+<!-- page 534 -->
 
 ### Quaestio II.
 #### *Utrum aequalitas et similitudo in divinis dicantur secundum substantiam an secundum relationem.*
@@ -39,7 +39,7 @@ Secundo quaeritur, utrum nomina supradicta dicantur secundum substantiam an secu
 
 1. Auctoritate Magistri in littera[^1]: «Aequalitas, inquit, non est relatio vel notio, sed naturae unitas vel identitas»; et Hilarius *de Trinitate*[^2]: «Similitudo est indifferens essentia»: ergo tam similitudo quam aequalitas dicit divinam essentiam.
 
-<!-- page 536 -->
+<!-- page 535 -->
 
 2. Item, aequalitas dicitur secundum quantitatem, et similitudo secundum qualitatem[^3]; sed in divinis qualitas et quantitas transeunt in substantiam: ergo etc.
 
@@ -67,7 +67,7 @@ Quidam enim dicunt quod huiusmodi nomina, secundum concretionem significata, dic
 
 Secunda opinio est, quod huiusmodi nomina et in concretione et in abstractione dicuntur principaliter secundum substantiam, et connotant distinctionem in suppositis. Et ratio ipsorum est, quia cum *similitudo* respiciat ista duo, scilicet convenientiam et differentiam[^17], immediatius et completius respicit convenientiam[^10]. Dicuntur enim differentes esse similes, in quantum conveniunt, convenientes vero non dicuntur similes, in quantum differunt. Respicit ergo *similitudo* distinctionem per modum materiae[^11][^18], sed per modum formae respicit unitatem essentiae; et ideo completive dicitur secundum substantiam tam *similitudo* quam *similis*. — Sed ista positio non potest stare. Certum enim est, quod *similitudo* dicitur respectus aliquorum ad invicem; sed in divinis non est nisi respectus personae ad personam. Respectus autem personae ad personam non potest dici secundum substantiam: ergo necesse est, quod hoc nomen *simile*, quod a *similitudine* imponitur, secundum substantiam non dicatur.
 
-<!-- page 537 -->
+<!-- page 536 -->
 
 Et ideo est tertia opinio, quod huiusmodi nomina dicuntur secundum relationem, formaliter loquendo. Dicunt enim respectum suppositorum distinctorum convenientium in aliquo uno; et ita respectus cadit ibi per modum formalis, sed unitas essentiae et pluralitas suppositorum[^12] cadit per modum causae. Ideo proprie et principaliter secundum relationem, ex consequenti vero secundum substantiam causaliter loquendo dicuntur. Et hoc magis patet, si consideremus significationem horum nominum in creaturis, unde fit translatio. Similitudo enim est[^13] secundum qualitatem, similiter et aequalitas secundum quantitatem; et similitudo dicit relationem formaliter, sed qualitatem causaliter, similiter aequalitas dicit quantitatem causaliter sed relationem formaliter. Non enim est similitudo qualitas, sed relatio, quae attenditur secundum qualitatem.
 
@@ -80,8 +80,6 @@ Et ideo est tertia opinio, quod huiusmodi nomina dicuntur secundum relationem, f
 *3.* Ad illud vero quod obiicitur, quod relativa important distinctionem; dicendum, quod quaedam in divinis dicuntur secundum relationem, quae sunt distinctiva relatorum, ut *Pater* et *Filius*; et talia[^14] important respectum distinguentem, et talia important distinctionem ut exercitam. Quaedam autem dicuntur secundum relationem, quae sunt relativa distinctorum, ut *similis* et *aequalis*; et talia important respectum, sed ille respectus non est notio distinguens, sed consequens distinguentem. Importat enim distinctionem non ut exercitam, sed ut conceptam. Nam respectus distinguens est unius personae ad aliam, secundum quod est ab illa. In huiusmodi vero nominibus importatur respectus unius personae ad aliam, secundum quod communicant unam naturam. Et quia respectus est relatio, ideo plurificatur; quia vero respectus unius essentiae, ideo dicitur de pluribus.
 
 *4.* Et ideo patet ultimum quod dicitur, quod nullum relativum dicitur de pluribus, nisi dicat relationem in communi. Dicendum enim, quod hoc non solum est in his nominibus, quae important distinctionem in communi, ut *relatus* et *distinctus*, verum etiam in his[^15] quae dicunt respectum plurium, ut communicant in aliquo. Tale enim nomen dicit respectum in communi, specificatum tamen ratione communicationis in uno; unde *similes* dicuntur ad invicem relati, participantes unam qualitatem.
-
-<!-- page 538 -->
 
 ### Scholion
 
@@ -97,7 +95,7 @@ Et ideo est tertia opinio, quod huiusmodi nomina dicuntur secundum relationem, f
 
 ## English
 
-<!-- page 535 -->
+<!-- page 534 -->
 
 ### Question II. *Whether equality and likeness in divine matters are said according to substance or according to relation.*
 
@@ -105,7 +103,7 @@ Secondly it is asked whether the aforesaid names are said according to substance
 
 1. By the authority of the Master in the text[^1]: "Equality," he says, "is not relation or notion, but unity or identity of nature"; and Hilary, *On the Trinity*[^2]: "Likeness is undifferentiated essence": therefore both likeness and equality express the divine essence.
 
-<!-- page 536 -->
+<!-- page 535 -->
 
 2. Likewise, equality is said according to quantity, and likeness according to quality[^3]; but in the divine, quality and quantity pass over into substance: therefore etc.
 
@@ -133,7 +131,7 @@ For some say that names of this sort, signified according to concretion, are sai
 
 The second opinion is that names of this sort, both in concretion and in abstraction, are said principally according to substance, and connote distinction in supposits. And their reason is that, since *likeness* looks to these two, namely agreement and difference[^17], more immediately and more completely it looks to agreement[^10]. For different things are said to be alike insofar as they agree, but agreeing things are not said to be alike insofar as they differ. *Likeness* therefore looks to distinction by way of matter[^11][^18], but by way of form it looks to the unity of essence; and therefore completively both *likeness* and *like* are said according to substance. — But this position cannot stand. For it is certain that *likeness* is said [as] a respect of some things to one another; but in the divine there is only the respect of person to person. But the respect of person to person cannot be said according to substance: therefore it is necessary that this name *like*, which is imposed from *likeness*, not be said according to substance.
 
-<!-- page 537 -->
+<!-- page 536 -->
 
 And therefore there is a third opinion, that names of this sort are said according to relation, formally speaking. For they express the respect of distinct supposits agreeing in some one thing; and so the respect falls there by way of the formal, but the unity of essence and the plurality of supposits[^12] falls by way of cause. Therefore properly and principally [they are said] according to relation, consequently however according to substance, speaking causally. And this is more clear, if we consider the signification of these names in creatures, whence the transfer is made. For likeness is[^13] according to quality, likewise equality according to quantity; and *likeness* expresses relation formally, but quality causally, likewise *equality* expresses quantity causally but relation formally. For likeness is not a quality, but a relation, which is regarded according to quality.
 
@@ -146,8 +144,6 @@ And therefore there is a third opinion, that names of this sort are said accordi
 *3.* To that which is objected, that relatives import distinction; it must be said that some [names] in the divine are said according to relation, which are distinctive of the related, as *Father* and *Son*; and such[^14] import a distinguishing respect, and such import distinction as exercised. But some are said according to relation, which are relative of the distinct, as *like* and *equal*; and such import a respect, but that respect is not a distinguishing notion, but consequent on the one distinguishing. For it imports distinction not as exercised, but as conceived. For the distinguishing respect is of one person to another, insofar as it is from that one. But in names of this sort there is imported the respect of one person to another, insofar as they share one nature. And since respect is relation, therefore it is pluralized; but since [it is] a respect of one essence, therefore it is said of more than [one].
 
 *4.* And therefore the last [point] which is said is clear, that no relative is said of more than [two], unless it expresses relation in general. For it must be said that this is not only [the case] in those names which import distinction in general, as *related* and *distinct*, but also in those[^15] which express the respect of many, insofar as they share in something. For such a name expresses respect in general, specified however by reason of communication in one [thing]; whence *like* are said [to be] related to one another, sharing one quality.
-
-<!-- page 538 -->
 
 ### Scholion
 

@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum Deus sit nominabilis."
 title_en: "Whether God is nameable"
-printed_pages: [390, 391]
-pdf_pages: [492, 493]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 390–391"
+printed_pages: [390, 391, 392]
+pdf_pages: [492, 493, 494]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 390–392"
 has_apparatus: true
 has_scholion: true
 line_start: 67360
@@ -79,6 +79,8 @@ Si vero dicatur effabile et nominabile secundum qualemcumque narrationem[^18], s
 *Ad 5.* Ad illud quod obiicitur, quod nomen significat substantiam et qualitatem; dicendum, quod substantia et qualitas non accipiuntur ibi[^24] proprie, sed communiter; substantia dicitur *quod cognoscitur*, qualitas dicitur *quo cognoscitur*[^25], et hoc per modum quietis; et hoc dico propter verbum et participium et adverbium, quod est dispositio verbi. Et quoniam in creaturis, ut plurimum differt quod cognoscitur et quo, ideo nomen in creaturis ut plurimum haec[^26] importat per diversitatem. In Deo vero idem est cognitum et ratio cognoscendi quantum est de se: ideo significat nomen divinum illa duo per indifferentiam secundum rem; et ita salvatur ibi ratio substantiae et qualitatis, ut congruit nomini[^27].
 
 ### Scholion
+
+<!-- page 392 -->
 
 **I.** Distinctio et duae conclusiones in corp. positae per se sunt manifestae. — In solut. ad 1. conceditur, aliquam proportionem esse inter vocem et rem nominatam, sed tantum quatenus cognoscibilis est. Infinitus autem Deus tantum finite a nobis est cognoscibilis. Huic finitae cognitioni proportionabile potest esse etiam *nomen positum*, «loquendo de proportione, quae est inter aliqua duo sub ratione, qua unum est signum et aliud signatum». Ita Richard. a Med., hic q. I. ad 3. — Notanda est sententia in solut. ad 3, quod nos Deum cognoscimus «in forma creata; unde a forma creata nos nomina imponimus, quam intelligimus et videmus»; de quo cfr. supra d. 3. p. I. q. 2. Addit Alex. Hal. (loc. infr. cit.), quod a creaturis secundum Ioan. Damascenum tribus modis nomina imponimus, scil. «*imaginibus* et *formis* et *notis*. *Notis* nominatur Deus privationibus, cum dicitur immensus Deus, infinitus, incircumscriptibilis; *imaginibus*, cum nominatur dispositionibus spiritualium creaturarum, ut cum dicitur spiritus, sapiens, intelligens; *formis*, cum nominatur similitudinibus corporalium creaturarum, ut cum dicitur leo, ignis et huiusmodi».
 

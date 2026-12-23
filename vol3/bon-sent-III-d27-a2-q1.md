@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 602 -->
 
 ### Articulus II. *De caritate quantum ad actum et modum.*
@@ -56,9 +57,11 @@ Circa primum sic proceditur et quaeritur, utrum motus caritatis per prius sit me
 
 5. *Item*, nullum obsequium est meritorium apud Deum, nisi quod fit liberaliter[^7]; sed nihil fit liberaliter, nisi quod fit ex amore, quoniam amor est donum, in quo omnia alia dona donantur: si ergo efficacia merendi consistit in liberalitate, et liberalitas primo et principaliter reperitur in motu caritatis et amoris; videtur idem quod prius, videlicet quod motus caritatis primo et principaliter sit meritorius.
 
-6. *Item*, actus fidei non est meritorius, nisi secundum quod fides credit *in Deum* — nam credere *Deo* et credere *Deum* commune est fidei informi et fidei formatae — sed quod fides credat *in Deum*, hoc habet ratione caritatis adiunctae — « credere enim in Deum, sicut dicit Augustinus[^8], est credendo amare » — ergo videtur, quod actus fidei non sit meritorius nisi mediante actu caritatis. Si ergo actus fidei est primus inter actus omnium virtutum, videtur, quod circa actum caritatis primo et principaliter consistat meritum.
+6. *Item*, actus fidei non est meritorius, nisi secundum quod fides credit *in Deum* — nam credere *Deo* et credere *Deum* commune est fidei informi et fidei formatae — sed quod fides credat *in Deum*, hoc habet ratione caritatis adiunctae — « credere enim in Deum, sicut dicit Augustinus[^8], est credendo amare » — ergo videtur, quod actus fidei
 
 <!-- page 603 -->
+
+non sit meritorius nisi mediante actu caritatis. Si ergo actus fidei est primus inter actus omnium virtutum, videtur, quod circa actum caritatis primo et principaliter consistat meritum.
 
 **Sed contra:**
 
@@ -97,6 +100,8 @@ His ergo de causis per caritatem efficitur homo maxime Deo conformis secundum tr
 5. *Ad illud* quod obiicitur, quod actus fidei est maioris difficultatis et magis contra naturam quam actus caritatis; dicendum, quod etsi actus fidei sit magis contra naturam *iudicantem*, non tamen magis est contra, vel supra naturam[^8c] *exsequentem*, immo multo minus. Multo enim facilius est credere summae Veritati propter se et super omnia, quam ipsam propter se et super omnia diligere et ei soli adhaerere et omnia propter eam contemnere. Et quia hoc est maximum, quod homo possit Deo impendere; et hoc facit ipsa caritas: ideo primo et principaliter vindicat sibi merendi efficaciam.
 
 6. *Ad illud* quod ultimo obiicitur, quod sicut se habet prudentia respectu virtutum cardinalium, sic fides respectu theologicarum; dicendum, quod non est omnino simile, pro eo quod virtutes theologicae, cum habeant obiectum increatum, tanto perfectiores sunt, quanto magis intime illi uniunt et coniungunt. Et propterea spirituale aedificium dicitur *fundari* in fide et *erigi* in spe et *consummari* in caritate, quia caritas inter virtutes theologicas est maxime unitiva, et ideo actus eius maxime facit homines deiformes[^9c]. Et hinc est, quod respectu obiecti increati nobilior est modus apprehendendi per modum tactus et amplexus, quam per modum visus et intuitus; econtra est circa corporalia et circa materialia; et ideo non cogit illa ratio.
+
+<!-- page 605 -->
 
 ### Scholion
 **I.** De hac (1.) quaestione diffuse disputat Guliel. Antissiodorensis (Sum. III. tr. 16. q. 1.) et resolvit, quod « potius est meritum in fide quam in caritate ». Sed de hoc antiquo auctore, licet sit acutus et doctus, iure observat Dionysius Carth. (III. Sent. d. 30. q. 3.), quod est « in opinionibus suis frequenter singularis et extremus: nam et proprium corpus dicit esse plus diligendum quam proximum ». Commentatores autem Lombardi hanc quaestionem plerumque tractant infra in distinctione 30, et resolvunt, quod principalitas meriti est in caritate, in aliis virtutibus, secundum quod caritate informantur. Principia autem hic posita tanguntur in aliis quaestionibus, praesertim de conditione ad meritum requisita, quod scilicet ad plenum meritum actus virtutum aliarum saltem virtualiter debeant esse imperati a caritate, de quo cfr. S. Thom., S. I. II. q. 114. a. 4; Bonav., II. Sent. d. 29. a. 3. q. 2, d. 38. a. 1. q. 1. 2, d. 40. a. 1. q. 1. 2. 3, d. 41. a. 1. q. 3. ad 6; III. Sent. d. 36. q. 6; IV. Sent. d. 20. p. II. a. 1. q. 1. ad 5. — Quae hic dicuntur de *excellentia* caritatis approbant S. Thom., S. II. II. q. 23. a. 6, aliique commentatores Petri Lombardi infra d. 36. in quaestione de aequalitate virtutum. Concordant verba Alexandri Hal. (S. p. IV. q. 10. m. 2. a. 1. § 3.): « Caritas in virtutibus est complementum, eo quod idem est, in quod transit *actus* et *finis*; quia idem est in unitate quod diligitur et propter quod, quia diligitur summum Bonum et propter summum Bonum. Nec sic est in aliis, ut in fide et iustitia; sed caritas est ratio in aliis. Diffusio enim sive communicatio boni sive finis est ratio in omnibus virtutibus ».

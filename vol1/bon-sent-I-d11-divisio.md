@@ -6,9 +6,9 @@ distinctio: 11
 type: divisio
 title_la: "Commentarius in Distinctionem XI — Divisio textus et tractatio quaestionum"
 title_en: "Commentary on Distinction XI — Division of the text and treatment of the questions"
-printed_pages: [208]
-pdf_pages: [310]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 208"
+printed_pages: [209]
+pdf_pages: [311]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 209"
 has_scholion: false
 has_apparatus: true
 line_start: 40498
@@ -24,7 +24,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 208 -->
+<!-- page 209 -->
 
 ## Commentarius in Distinctionem XI
 
@@ -50,7 +50,7 @@ Secundo, *utrum procedat a Patre et Filio, in quantum sunt unum, aut in quantum 
 
 ## English
 
-<!-- page 208 -->
+<!-- page 209 -->
 
 ## Commentary on Distinction XI
 

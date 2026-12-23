@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum nomen ingenitus sive innascibilis secundum substantiam vel relationem dicatur"
 title_en: "Whether the name 'ingenerate' or 'unbegotten' is said according to substance or according to relation"
-printed_pages: [497, 498, 499]
-pdf_pages: [87, 88, 89]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 497–499"
+printed_pages: [496, 497, 498, 499]
+pdf_pages: [86, 87, 88, 89]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 496–499"
 has_apparatus: true
 has_scholion: true
 line_start: 7869
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 497 -->
+<!-- page 496 -->
 
 ### ARTICULUS UNICUS. *De proprietate innascibilitatis.*
 
@@ -58,7 +58,11 @@ Quantum ergo ad primum, quod hoc nomen *ingenitus* dicatur secundum relationem, 
 
 **Respondeo:** Dicendum est, quod circa hoc diversae sunt positiones. Omnes enim posuerunt, quod hoc quod est *ingenitus* dicitur secundum relationem, sed differenter.
 
-Quidam enim dixerunt, quod *ingenitus* solum dicit *relationis privationem*; et illud solum sufficit ad hoc quod dicatur notionaliter, quoniam privatio potest esse principium distinguendi et innotescendi, sicut ovis non signata a signata. Et iterum, negatio dicit nobilitatem, sicut *non regi* in rege, *non causari* in causa, *non produci* in principio. — Sed ista positio non potest stare, quia pura negatio nec distinguit nec dicit nobilitatem[^7]: non distinguit, nam negatio relationis dicitur de essentia; non dicit nobilitatem, nam omnis nobilitas ponit aliquid per modum positionis.
+Quidam enim dixerunt, quod *ingenitus* solum dicit *relationis privationem*; et illud solum sufficit ad hoc quod dicatur notionaliter, quoniam privatio potest esse principium distinguendi et innotescendi, sicut ovis
+
+<!-- page 497 -->
+
+non signata a signata. Et iterum, negatio dicit nobilitatem, sicut *non regi* in rege, *non causari* in causa, *non produci* in principio. — Sed ista positio non potest stare, quia pura negatio nec distinguit nec dicit nobilitatem[^7]: non distinguit, nam negatio relationis dicitur de essentia; non dicit nobilitatem, nam omnis nobilitas ponit aliquid per modum positionis.
 
 Alii posuerunt, quod hoc quod est *ingenitus* dicitur secundum relationem et positive, quia privando unam ponit aliam: sicut *inaequale* privat aequalitatem et ponit relationem illi oppositam, similiter et hoc quod est *dissimile*, unde et relationem importat positive; sic hoc quod est *ingenitus* privando relationem ad genitorem ponit relationem oppositam ad non-genitorem. Et hoc dicunt sensisse Augustinum, qui dicit, quod « sicut genitus ad genitorem, ita non-genitus ad non-genitorem dicitur »[^8]. — Sed ista positio non potest stare, quia *non-genitus* aut dicitur ad principium, aut ad principiatum. Si ad principiatum, ergo respectu illius non potest dici hoc nomen *ingenitus*, cum *genitus* dicatur in respectu ad principium, et idem significatum sit in hoc nomine *genitus* et *ingenitus*, et *ingenitus* differat sola negatione: ergo necesse est, quod hoc nomen *ingenitus* dicatur respectu principii. Si autem hoc est verum: ergo secundum hoc poneretur[^9] Pater habere principium, respectu cuius dicatur. Et iterum, illud principium diceretur *non-genitor*; sed *non generare* non dicit principium, sed privationem illius.
 

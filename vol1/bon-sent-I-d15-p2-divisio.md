@@ -7,9 +7,9 @@ pars: 2
 type: divisio
 title_la: "Divisio textus"
 title_en: "Division of the text"
-printed_pages: [313, 314]
-pdf_pages: [415, 416]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 313–314"
+printed_pages: [269]
+pdf_pages: [371]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 269"
 has_scholion: false
 has_apparatus: true
 line_start: 49426
@@ -27,7 +27,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 313 -->
+<!-- page 269 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XV.
 
@@ -45,8 +45,6 @@ Supra egit Magister de missione quantum ad principium; hic agit de ea quantum ad
 
 Prima pars habet quatuor partes. In prima ostendit auctoritate Augustini, quod Filius duobus modis missus est, scilicet visibiliter et invisibiliter. In secunda assignat duplicem differentiam istorum duorum modorum[^1], ibi: *Ecce distincti sunt duo modi missionis Filii*. In tertia vero movet dubium quoddam, quod habet ortum ex praedeterminatis, ibi: *Hic quaeritur, cur Pater non dicitur missus*. In quarta vero removet sive docet errorem cavere, procedentem ex illius dubii solutione, ibi: *Ideoque putaverunt quidam haeretici*. Ex hoc enim, quod dixerat, Patrem non mitti, posset quis credere, in divinis non esse aequalitatem. Ad hoc respondens Magister dicit, quod hoc non est propter inaequalitatem, sed propter principii auctoritatem sive connotationem.
 
-<!-- page 314 -->
-
 ### TRACTATIO QUAESTIONUM.
 
 Ad intelligentiam eorum quae dicuntur in parte ista[^2], tria quaeruntur de missione Filii invisibili, quia de visibili agetur in tertio. Et quia missio invisibilis Filii similis est missioni invisibili Spiritus sancti, ideo simul quaeritur de utraque.
@@ -61,7 +59,7 @@ Tertio, utrum utraque missio sit secundum eadem dona gratiae augmentata.
 
 ## English
 
-<!-- page 313 -->
+<!-- page 269 -->
 
 ### COMMENTARY ON DISTINCTION XV.
 
@@ -78,8 +76,6 @@ Tertio, utrum utraque missio sit secundum eadem dona gratiae augmentata.
 Above the Master treated of mission with regard to its principle; here he treats of it with regard to its mode, which is twofold — namely, visible and invisible. And since these modes belong to both the mission of the Son and the mission of the Holy Spirit, the Master first assigns them with respect to the mission of the Son; secondly, with respect to the mission of the Holy Spirit, below at the beginning of the sixteenth distinction: *Now we must consider the Holy Spirit*, etc.
 
 The first part has four sub-parts. In the first he shows on the authority of Augustine that the Son has been sent in two modes — namely, visibly and invisibly. In the second he assigns a twofold difference between these two modes[^1], at: *Behold, two modes of the mission of the Son have been distinguished*. In the third he raises a certain doubt arising from what has been determined, at: *Here it is asked why the Father is not said to be sent*. In the fourth he removes — that is, teaches how to avoid — an error proceeding from the solution of that doubt, at: *Hence certain heretics have supposed*. For from his having said that the Father is not sent, one might come to believe that there is no equality in the divine [persons]. Responding to this, the Master says that this is not on account of inequality but on account of the authority of the principle, or its connotation.
-
-<!-- page 314 -->
 
 ### THE TREATMENT OF QUESTIONS.
 

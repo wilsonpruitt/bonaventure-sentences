@@ -6,9 +6,9 @@ distinctio: 16
 type: divisio
 title_la: "Commentarius in Distinctionem XVI — Qualiter Deus produxerit hominem ad suam imaginem"
 title_en: "Commentary on Distinction XVI — How God produced man unto his own image"
-printed_pages: [392, 393]
-pdf_pages: [414, 415]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 392–393"
+printed_pages: [393]
+pdf_pages: [415]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), p. 393"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from 450 dpi PDF column-band read (p.392 R band 2 COMMENTARIUS opener + p.393 L+R bands 0–1 DIVISIO TEXTUS + TRACTATIO QUAESTIONUM + Articulus I sub-divisio fold-in), fresh literal English translation, 2 apparatus entries from p.393 L band 2 footer (footnotes 1–2; footnotes 3–5 anchor in d16-a1-q1) (2026-05-25)"
@@ -22,15 +22,14 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 392 -->
+
+<!-- page 393 -->
 
 # COMMENTARIUS IN DISTINCTIONEM XVI.
 
 ### *Qualiter Deus produxerit hominem ad suam imaginem.*
 
 *His excursis, quae supra de hominis creatione etc.*
-
-<!-- page 393 -->
 
 ### DIVISIO TEXTUS.
 
@@ -61,15 +60,14 @@ Tertio, utrum sit imago Dei proprie.
 ---
 
 ## English
-<!-- page 392 -->
+
+<!-- page 393 -->
 
 # COMMENTARY ON DISTINCTION XVI.
 
 ### *How God produced man unto his own image.*
 
 *These things having been gone through, which were said above concerning the creation of man, etc.*
-
-<!-- page 393 -->
 
 ### DIVISION OF THE TEXT.
 

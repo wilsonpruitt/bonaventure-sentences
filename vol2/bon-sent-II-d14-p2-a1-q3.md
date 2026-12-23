@@ -29,9 +29,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation that follows.
-
 <!-- page 354 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation that follows.
 
 ### Quaestio III. *Utrum conveniat alicui orbi moveri absque stellis.*
 

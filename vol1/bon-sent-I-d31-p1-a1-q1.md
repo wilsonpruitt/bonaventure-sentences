@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum aequalitas et similitudo positive vel privative de Deo dicantur"
 title_en: "Whether equality and likeness are said of God positively or privatively"
-printed_pages: [532, 533, 534, 535]
-pdf_pages: [122, 123, 124, 125]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 532–535"
+printed_pages: [533, 534]
+pdf_pages: [123, 124]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 533–534"
 has_scholion: true
 has_apparatus: true
 word_count_latin: 812
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 532 -->
+<!-- page 533 -->
 
 ### Articulus Unicus.
 #### *De nominibus similis et aequalis.*
@@ -51,8 +51,6 @@ Et quod dicantur secundum privationem, videtur:
 **Sed contra:**
 
 1. Similitudo et aequalitas in his inferioribus dicuntur positive; sed haec completius sunt in Deo, quia, ut dicit Augustinus[^5] in Filio primo reperitur ratio similitudinis et aequalitatis: ergo multo fortius in Deo dicunt positionem.
-
-<!-- page 533 -->
 
 2. Item, omnis negatio, quae non est pura negatio, fundatur supra positionem: ergo cum hoc quod dico *aequale* importet remotionem excessus et non importet puram negationem — quia tunc chimaera esset aequalis Deo — oportet quod importet positionem.
 
@@ -78,8 +76,6 @@ Et quod dicantur secundum privationem, videtur:
 
 Aliter potest dici, quod *aequale* et *simile* de natura, suo primo intellectu ponunt unitatem quantitatis et qualitatis; quod autem ponat commensurationem hoc quod est *aequale*, est, quia quantitas illa est mensurata. Quoniam ergo in divinis est immensa, dicit ibi convenientiam in quantitate virtutis, quamvis non ponat ibi commensurationem.
 
-<!-- page 535 -->
-
 ### Scholion
 
 **I.** S. Bonav., qui iam d. 19. p. I. q. I. 2. de aequalitate in divinis tractavit, hic, Magistrum secutus, ad eandem rem, sed sub alia ratione, discutiendam redit ob causam infra in dub. 1. dictam. — Quoad rationem similitudinis notandum, nonnullos Patres eam noluisse in Deo admittere, ad cautelam, quia Ariani ecclesiastico termino ὁμοούσιον (*consubstantiale*) fraudulenter substituerant ὁμοιούσιον (*similis substantiae*). At cessante erroris periculo, haec locutio communiter recipitur (cfr. S. Thom., S. I. q. 42. a. 1. ad 2. 3.).
@@ -92,7 +88,7 @@ Nec obstat, quod in Deo, in quo eadem est natura, excludi videatur ratio aequali
 
 ## English
 
-<!-- page 532 -->
+<!-- page 533 -->
 
 ### Articulus Unicus. *On the names "like" and "equal."*
 ### Question I. *Whether equality and likeness are said of God positively or privatively.*
@@ -110,8 +106,6 @@ That they are said by way of privation is shown:
 **On the contrary:**
 
 1. Likeness and equality among lower things are said positively; but these are more completely in God, since, as Augustine says[^5], in the Son is first found the account of likeness and equality: therefore much more strongly do they express position in God.
-
-<!-- page 533 -->
 
 2. Likewise, every negation that is not a pure negation is founded upon position: therefore since this which I call *equal* imports a removal of excess and does not import a pure negation — for then a chimaera would be equal to God — it must be that it imports position.
 
@@ -136,8 +130,6 @@ That they are said by way of privation is shown:
 *4.* To that which is objected, that insofar as they are said positively, they express commensuration; it must be said that in the divine there is no commensuration absolutely, but nevertheless there is commensuration with respect to the infinite, and this does not posit commensuration absolutely.
 
 Otherwise it can be said that *equal* and *like*, by [their] nature, in their primary understanding posit a unity of quantity and quality; but that *equal* posits commensuration is because that quantity is measured. Since therefore in the divine [the quantity] is immense, [*equal*] there expresses an agreement in the quantity of power, although it does not posit commensuration there.
-
-<!-- page 535 -->
 
 ### Scholion
 

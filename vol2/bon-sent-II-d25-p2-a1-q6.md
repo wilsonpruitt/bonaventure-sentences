@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 620 -->
 
 ### Quaestio VI. *Utrum liberum arbitrium propter ineptitudinem corporis ligari possit quoad usum.*
@@ -80,11 +81,13 @@ Ex hac eadem ratione colligitur, quare magis impeditur ratio quantum ad usum lib
 **Ad argumenta in contrarium:**
 1. Ad illud quod primo obiicitur in contrarium de petitione Salomonis, quae fuit in somnis; dicendum, quod illud fuit aut gratiae specialis et privilegii, non legis communis, quod in somnis potuit mereri, et dignus fuit exaudiri; aut certe hoc dicitur, non quia Deo placuerit dormiendo, sed quia ante vigilando et[^26] illud praecogitando Deo placuit, et quod in vigilia placuerat, Dominus per revelationem manifestare voluit in somnis; frequentius enim in somnis quam in vigilia apparere consuevit.
 
-<!-- page 624 -->
-
 2. Et per hoc patet responsio ad sequens verbum Gregorii. Quod enim dicit, sanctos viros in somnis mereri; hoc dictum est, quia occasione sumta ab eo, quod patiuntur in somnis, postmodum merentur in vigilia; sicut vir peccator demereri dicitur in pollutione nocturna, quam sua cogitatione[^27] provocavit, vel de cuius recordatione postmodum delectatur.
 
-3. Ad illud quod obiicitur, quod anima secundum operationem intellectivam non est actus alicuius partis corporis; iam patet responsio ex praedictis. Quamvis enim non operetur per organum corporale, nihilominus tamen ad hoc, quod anima operetur in corpore, necesse est, corpus secundum nobiles spiritus et nobilia organa in debita actualitate et dispositione esse, sicut prius ostensum est. Et quoniam haec dispositio tollitur per corporis ineptitudinem, ideo per consequens actus rationis et usus liberi arbitrii impeditur.
+3. Ad illud quod obiicitur, quod anima secundum operationem intellectivam non est actus alicuius partis corporis; iam patet responsio ex praedictis. Quamvis
+
+<!-- page 624 -->
+
+enim non operetur per organum corporale, nihilominus tamen ad hoc, quod anima operetur in corpore, necesse est, corpus secundum nobiles spiritus et nobilia organa in debita actualitate et dispositione esse, sicut prius ostensum est. Et quoniam haec dispositio tollitur per corporis ineptitudinem, ideo per consequens actus rationis et usus liberi arbitrii impeditur.
 
 4. Ad illud quod obiicitur, quod anima in somnis revocatur ab exterioribus ad interiora; dicendum, quod verum est, sed non quantum ad omnes operationes interiores, sed quantum ad operationes naturales. Nam somnus est quies virtutum animalium cum intensione naturalium[^28]; et ideo non sequitur, quod usus rationis vel liberi arbitrii in somnis intendatur, cum haec potius contineantur sub viribus animalibus quam naturalibus.
 

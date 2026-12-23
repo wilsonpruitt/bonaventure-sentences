@@ -90,6 +90,8 @@ divinam naturam tantum, est ibi repugnantia intellectuum. Et ideo non tenet ille
 
 ## English
 
+<!-- page 177 -->
+
 ### Article II. *On the locutions expressing the predestination of the union.*
 
 Next, with regard to the second article, inquiry is made concerning the locutions expressing the predestination of the union. And concerning this three things are asked. First it is asked whether this is to be conceded: the Son of God is predestined. Second, inquiry is made concerning this: the Son of God is predestined to be man. Third, inquiry is made concerning this: the man is predestined to be the Son of God.
@@ -115,6 +117,8 @@ Concerning the first one proceeds thus, and it is asked whether the Son of God i
 2. Likewise, upon that text of Romans 8[^8]: *Whom he predestined, them he also called;* the Gloss: "He predestined those not existing, he called them before they had turned away": if therefore predestination is of the non-existent, and the Son of God always exists, he never seems to be predestined.
 
 3. Likewise, predestination by the meaning of the name says a precedence of the one predestining over the one predestined[^9]; but nothing precedes the Son of God, since he is eternal: therefore in no way does it befit him to be numbered among the predestined.
+
+<!-- page 178 -->
 
 4. Likewise, no one predestined himself[^1b] — for just as one is who is created, another who creates; so also one who predestines, and another who is predestined — but all, however many are predestined, are predestined by the Son of God: therefore it is in no way to be conceded: the Son of God is predestined.
 

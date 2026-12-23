@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 554 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XXVI.
@@ -36,9 +37,11 @@ In praecedentibus determinavit Magister de prima virtutum theologicarum, videlic
 
 Prima pars posset dividi in duas secundum duas notificationes, quas ponit. Prima ponitur ibi: *Est autem spes virtus*; secunda ibi: *Est enim spes certa exspectatio etc.*
 
+Secunda vero pars principalis dividitur in partes duas. In quarum prima determinat de ipsa spe per comparationem ad alterius virtutis habitum. In secunda determinat de ipsa in comparatione ad proprium subiectum, ibi: *Post haec superest investigare etc.* In prima parte
+
 <!-- page 555 -->
 
-Secunda vero pars principalis dividitur in partes duas. In quarum prima determinat de ipsa spe per comparationem ad alterius virtutis habitum. In secunda determinat de ipsa in comparatione ad proprium subiectum, ibi: *Post haec superest investigare etc.* In prima parte duo facit. Primo comparat spem ad ipsam fidem secundum convenientiam, secundo vero secundum differentiam, ibi: *Distinguitur tamen fides a spe.* Similiter et in parte reliqua duo facit. Primo inquirit, utrum spes et fides[^p555-1] fuerit in Christo. Secundo inquirit, utrum fuerit in illis Patribus, qui fuerunt in limbo, ibi: *De antiquis vero Patribus, qui apud inferos etc.*
+duo facit. Primo comparat spem ad ipsam fidem secundum convenientiam, secundo vero secundum differentiam, ibi: *Distinguitur tamen fides a spe.* Similiter et in parte reliqua duo facit. Primo inquirit, utrum spes et fides[^p555-1] fuerit in Christo. Secundo inquirit, utrum fuerit in illis Patribus, qui fuerunt in limbo, ibi: *De antiquis vero Patribus, qui apud inferos etc.*
 
 ### TRACTATIO QUAESTIONUM.
 
@@ -65,6 +68,7 @@ Quinto quaeritur, utrum in actu suo sit certitudinalis, an dubia.
 *De spe secundum considerationem absolutam.*
 
 ## English
+
 <!-- page 554 -->
 
 ### COMMENTARY ON DISTINCTION XXVI.
@@ -78,9 +82,11 @@ In the foregoing the Master determined concerning the first of the theological v
 
 The first part could be divided into two according to the two descriptions which he sets down. The first is set down there: *Now hope is a virtue*; the second there: *For hope is a certain expectation, etc.*
 
+But the second principal part is divided into two parts. In the first of these he determines concerning hope itself by comparison to the disposition of another virtue. In the second he determines concerning it in comparison to its proper subject, there: *After these things it remains to investigate, etc.*
+
 <!-- page 555 -->
 
-But the second principal part is divided into two parts. In the first of these he determines concerning hope itself by comparison to the disposition of another virtue. In the second he determines concerning it in comparison to its proper subject, there: *After these things it remains to investigate, etc.* In the first part he does two things. First he compares hope to faith itself according to their agreement, but second according to their difference, there: *Yet faith is distinguished from hope.* Likewise in the remaining part also he does two things. First he inquires whether hope and faith[^p555-1] were in Christ. Second he inquires whether they were in those Fathers who were in limbo, there: *But concerning the ancient Fathers, who were among those below, etc.*
+In the first part he does two things. First he compares hope to faith itself according to their agreement, but second according to their difference, there: *Yet faith is distinguished from hope.* Likewise in the remaining part also he does two things. First he inquires whether hope and faith[^p555-1] were in Christ. Second he inquires whether they were in those Fathers who were in limbo, there: *But concerning the ancient Fathers, who were among those below, etc.*
 
 ### TREATMENT OF THE QUESTIONS.
 

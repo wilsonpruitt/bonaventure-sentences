@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum liberum arbitrium, destitutum gratia gratis data, possit ad gratiam gratum facientem sufficienter se disponere"
 title_en: "Whether free choice, deprived of freely given grace, can sufficiently dispose itself to the grace that makes pleasing"
-printed_pages: [681, 682, 683]
-pdf_pages: [703, 704, 705]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 681–683"
+printed_pages: [681, 682, 683, 684]
+pdf_pages: [703, 704, 705, 706]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 681–684"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (Vol II inversion; raw OCR lines 47508–47712 for clean prose), fresh literal English translation, full apparatus from raw OCR + PDF footer bands (19 entries [^1]–[^19]), SCHOLION I–II from OCR, no [?] flags (2026-05-29)"
@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 681 -->
 
 ### Articulus II. *De potestate liberi arbitrii absque gratia gratis data.*
@@ -50,9 +51,11 @@ Circa primum sic proceditur et quaeritur, utrum liberum arbitrium, destitutum gr
 
 5. Item, liberum arbitrium, destitutum gratia gratis data, aut potest aliquid, aut nihil. Si nihil potest: ergo nemo[^5] esset inculpandus ex hoc, quod non se praeparat ad gratiam. Si *aliquid* potest, vocetur illud quod potest A, tunc verum est dicere, quod liberum arbitrium potest in A; sed faciendo A toto suo posse se praeparat ad gratiam; et quicumque sic se praeparat, sufficienter se disponit: ergo etc.
 
-6. Item, omne peccatum non tantum est expulsivum gratiae, sed etiam nocivum naturae[^6]; sed omnis natura refugit sibi contrarium et nocivum: ergo liberum arbitrium, omni gratia destitutum et sibi relictum, per naturam habet detestari peccatum et refugere; sed detestando et refugiendo culpam se disponit homo ad gratiam: ergo etc.
+6. Item, omne peccatum non tantum est expulsivum gratiae, sed etiam nocivum naturae[^6]; sed omnis natura refugit sibi contrarium et nocivum: ergo liberum arbitrium, omni gratia destitutum et
 
 <!-- page 682 -->
+
+sibi relictum, per naturam habet detestari peccatum et refugere; sed detestando et refugiendo culpam se disponit homo ad gratiam: ergo etc.
 
 **Sed contra:**
 
@@ -98,7 +101,11 @@ Et sic patent quaesita. Patet etiam, qualiter erraverit Pelagius, qui liberum ar
 
 Haec prima quaestio intelligitur de praeparatione ad gratiam suscipiendam *sufficiente* (ut declaratur in corp.) sive de dispositione *positiva* (solut. ad 4.). — Quo sensu hoc loco accipienda sit locutio *gratia gratis data,* perspicue in corp. declaratur (vide etiam supra d. 26. a. I. schol.); et dignum est observatione, quod eadem dicitur tenere « quasi medium inter donum gratiae gratum facientis et naturalem libertatem voluntatis ». Cfr. etiam hic dub. 1. — Quo sensu haec dispositio vocetur *de congruo,* explicatur IV. Sent. d. 15. p. I. q. 5. et q. 2. (cfr. etiam supra d. 9. q. 3.). Plura de praeparatione ad gratiam vide IV. Sent. d. 17. p. I. a. 1. q. 2. 3, a. 2. q. 2. 3. Concordat autem respons. optime cum decretis Concilii Trident. (Sess. VI. c. 5. et can. 4.) et Arausicani II. (can. 6. 7.). — Notatu digna est etiam in solut. ad 4. duplex explicatio celebris axiomatis: *Facienti quod est in se* etc.
 
-**II.** Petr. a Tar. (hic q. 2. a. 4.) distinguit duplicem praeparationem; remotam « per quodlibet opus de genere bonorum; et tali dispositione potest se homo per se disponere »; et propinquam « per appetitum seu desiderium seu consensum gratiae; et tali non potest se homo per se disponere sine gratia gratis data ». Idem docent Richard. a Med. (hic a. 1. q. 2.) aliique antiqui magistri; quod secundum doctrinam nostri Doctoris in solut. ad 4. exponendum est. S. Thom. in Comment. (hic a. 4.) quaedam obscura profert, quae ipse alibi, et praesertim in S. I. II. q. 109. a. 6, declarat, « dicta sua in II. Sent. ad meliorem sensum reducens declarando et addendo » (ita Caietanus in locum cit.). Sed Durand. (hic q. 5.) omnino corrigendus est; qui dicit, quod speciale adiutorium et immediata motio a Deo non requiratur, et quod bonum morale iam habeat ad gratiam immediatum ordinem. Similiter iudicandum de pluribus Nominalibus. Etiam Scoti verba (IV. Sent. d. 14. q. 2. n. 14.) explicatione egent et a multis carpuntur, ut videri potest ibid. in scholio ad defensionem eius scripto. In Summa Hier. a Montefortino (p. III. q. 109. a. 6.) afferuntur dicta Scoti, quae non discordant a doctrina communi.
+**II.** Petr. a Tar. (hic q. 2. a. 4.) distinguit duplicem praeparationem; remotam « per quodlibet opus de genere bonorum; et tali dispositione potest se homo per se disponere »; et propinquam « per appetitum seu desiderium seu consensum gratiae; et tali non potest se homo
+
+<!-- page 684 -->
+
+per se disponere sine gratia gratis data ». Idem docent Richard. a Med. (hic a. 1. q. 2.) aliique antiqui magistri; quod secundum doctrinam nostri Doctoris in solut. ad 4. exponendum est. S. Thom. in Comment. (hic a. 4.) quaedam obscura profert, quae ipse alibi, et praesertim in S. I. II. q. 109. a. 6, declarat, « dicta sua in II. Sent. ad meliorem sensum reducens declarando et addendo » (ita Caietanus in locum cit.). Sed Durand. (hic q. 5.) omnino corrigendus est; qui dicit, quod speciale adiutorium et immediata motio a Deo non requiratur, et quod bonum morale iam habeat ad gratiam immediatum ordinem. Similiter iudicandum de pluribus Nominalibus. Etiam Scoti verba (IV. Sent. d. 14. q. 2. n. 14.) explicatione egent et a multis carpuntur, ut videri potest ibid. in scholio ad defensionem eius scripto. In Summa Hier. a Montefortino (p. III. q. 109. a. 6.) afferuntur dicta Scoti, quae non discordant a doctrina communi.
 
 ---
 

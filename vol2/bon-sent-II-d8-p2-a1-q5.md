@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 231 -->
 
 ### QUAESTIO V.
@@ -38,9 +39,11 @@ Quinto quaeritur, utrum daemones possint malas affectiones incendere. Et quod si
 
 2. Item, Beda super Actuum quinto[^2] dicit, quod «diabolus fraudulenta et callida deceptione animam in affectum malitiae trahit»; sed hoc nihil aliud est quam pravam affectionem incendere: ergo etc.
 
-3. Item, diabolus potest carnem nostram commovere, sicut dicitur Iob nono[^3]. Super illud: *Terra tradita est in manu impii*, exponit Gregorius, id est «caro in manu diaboli». Si ergo carne commota excitatur stimulus concupiscentiae, qui est in nobis tanquam igniculus pravae affectionis, videtur, quod diabolus possit in nobis incendere affectionem concupiscentiae.
+3. Item, diabolus potest carnem nostram commovere, sicut dicitur Iob nono[^3]. Super illud: *Terra tradita est in manu impii*,
 
 <!-- page 232 -->
+
+exponit Gregorius, id est «caro in manu diaboli». Si ergo carne commota excitatur stimulus concupiscentiae, qui est in nobis tanquam igniculus pravae affectionis, videtur, quod diabolus possit in nobis incendere affectionem concupiscentiae.
 
 4. Item, ignem incendere non est aliud quam igni pabulum ministrare; sed malae imaginationes et exteriores opportunitates et occasiones sunt fomenta concupiscentiae: ergo videtur, quod diabolus hunc ignem concupiscentiae possit in nobis accendere.
 
@@ -77,6 +80,7 @@ Est igitur quaestio, quae differentia sit inter incendere et immittere; et pro q
 ---
 
 ## English
+
 <!-- page 231 -->
 
 ### Question V.
@@ -90,9 +94,11 @@ Fifth, it is asked whether the demons can kindle evil affections. And that they 
 
 2. Likewise, Bede on Acts chapter five[^2] says that «the devil, by fraudulent and crafty deception, draws the soul into the affection of malice»; but this is nothing other than to kindle a depraved affection: therefore, etc.
 
-3. Likewise, the devil can move our flesh, as is said in Job chapter nine[^3]. On that text: *The earth is given into the hand of the wicked one*, Gregory expounds, that is, «the flesh into the hand of the devil». If, then, when the flesh is moved the goad of concupiscence is stirred up, which is in us as a little spark of depraved affection, it seems that the devil can kindle in us the affection of concupiscence.
+3. Likewise, the devil can move our flesh, as is said in Job chapter nine[^3]. On that text: *The earth is given into the hand of the wicked one*,
 
 <!-- page 232 -->
+
+Gregory expounds, that is, «the flesh into the hand of the devil». If, then, when the flesh is moved the goad of concupiscence is stirred up, which is in us as a little spark of depraved affection, it seems that the devil can kindle in us the affection of concupiscence.
 
 4. Likewise, to kindle a fire is nothing other than to supply fuel to a fire; but evil imaginations and external opportunities and occasions are the kindling of concupiscence: therefore it seems that the devil can ignite in us this fire of concupiscence.
 

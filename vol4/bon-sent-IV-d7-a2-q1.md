@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 168 -->
 
 ### Articulus II. *De confirmatione quoad efficaciam.*
@@ -36,6 +37,8 @@ Et quod conferat gratiam gratum facientem ostenditur:
 1. Primo per auctoritatem Rabani[^1]: «Per impositionem manus summi sacerdotis Spiritus sanctus traditur baptizato»; sed non dicitur dari Spiritus sanctus, nisi quando datur gratia gratum faciens: ergo in Sacramento confirmationis gratia gratum faciens datur.
 
 2. Item, ratione videtur: quia hoc Sacramentum confirmat in bono; sed sicut solius gratiae gratum facientis est revocare a malo, ita et confirmare in bono: ergo etc.
+
+<!-- page 169 -->
 
 3. Item, gratia collata in hoc Sacramento est completiva et confirmativa et augmentativa gratiae baptismalis, sicut dicit Magister[^2], quia «maius augmentum virtutum praestat»; sed gratia gratis data nec complet nec confirmat nec auget gratum facientem: ergo non confertur in Sacramento confirmationis talis gratia, sed potius gratum faciens.
 
@@ -52,8 +55,6 @@ Et quod conferat gratiam gratum facientem ostenditur:
 > Confirmatio gratiam gratum facientem confert, scilicet secundam.
 
 **Respondeo:** Dicendum, quod, sicut innuit Rabanus, et Magister dicit, et communiter concordant doctores, confirmatio dat gratiam gratum facientem. Sed notandum, quod gratia gratum faciens dupliciter dicitur: aut gratum faciens de non grato, et talis est gratia baptismalis et poenitentialis; aut magis gratum faciens de iam grato, et talis est gratia confirmationis, quae gratiam acceptam ampliat et confirmat.
-
-<!-- page 169 -->
 
 *Ad 1.* Et per hoc patet responsio ad primum obiectum in contrarium: quia, quamvis baptizatus habeat gratiam gratum facientem, non tamen habet ad illum effectum nec in illo statu, in quo habet post confirmationem; et ideo recipitur hoc Sacramentum ad perfectionem illius gratiae et confirmationem, et hoc per gratiam in hoc Sacramento collatam, quae nondum habetur. Non sic est de gratia baptismali, quia baptismus flaminis dat primam gratiam iustificantem, sicut baptismus fluminis. Nihilominus tamen non est negandum, quod in baptismo fluminis tribuatur gratia gratum faciens etiam prius grato, non ad iustificandum, sed ad augendum[^4]; et hoc principaliter est in confirmatione.
 

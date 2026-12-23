@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 964 -->
 
 ### Articulus II. Quaestio III. *Utrum in omni opere Domini sit misericordia et veritas, secundum quod proprie accipiuntur, an aliquando separentur.*
@@ -33,9 +34,11 @@ format_version: 1
 
 Tertio, dato quod in *omni* opere Domini sit misericordia et veritas, secundum quod dicuntur *largissime*, quaeritur, utrum secundum quod *proprie* accipiuntur, an aliquando separentur. Et quod non, videtur.
 
-1. Super illud Psalmi[^p964-7]: *Misericordiam et iudicium*; Glossa: « In primo adventu misericordia, in secundo iustitia »; sed primus adventus est ad iustificandum: ergo non concurrit ibi nisi *misericordia*.
+1. Super illud Psalmi[^p964-7]: *Misericordiam et iudicium*;
 
 <!-- page 965 -->
+
+Glossa: « In primo adventu misericordia, in secundo iustitia »; sed primus adventus est ad iustificandum: ergo non concurrit ibi nisi *misericordia*.
 
 2. Item, nos petimus, quod Deus non retribuat nobis peccatoribus secundum merita — ita orat Ecclesia[^p965-1] — sed iustitia retribuit secundum merita: ergo in iustificatione impii non est *iustitia*, alioquin, si ibi iustitiam petimus, ergo non iustificari.
 

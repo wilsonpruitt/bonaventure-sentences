@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 588 -->
 
 ### DISTINCTIO XXV.
@@ -49,9 +50,11 @@ Sed aliter accipitur liberum arbitrium in Creatore quam in creaturis. Dei etenim
 
 #### *Quod Angeli et Sancti habent liberum arbitrium.*
 
-Angeli vero et Sancti, qui iam cum Domino feliciter vivunt, atque ita gratia beatitudinis confirmati sunt, ut ad malum flecti nec velint nec possint, libero arbitrio non carent; unde Augustinus in libro vigesimo secundo de Civitate Dei[^6] ait: « Sicut prima immortalitas fuit, quam peccando Adam perdidit, *posse non mori*; ita primum liberum arbitrium *posse non peccare*, novissimum *non posse peccare* ». Idem in Enchiridio: « Sic oportebat prius hominem fieri, ut bene velle posset et male; postea vero sic erit, ut male velle non possit, nec ideo carebit libero arbitrio ».
+Angeli vero et Sancti, qui iam cum Domino feliciter vivunt, atque ita gratia beatitudinis confirmati sunt, ut ad malum flecti nec velint nec possint, libero arbitrio non carent; unde Augustinus in libro vigesimo secundo de Civitate Dei[^6] ait: « Sicut prima immortalitas fuit, quam peccando Adam
 
 <!-- page 589 -->
+
+perdidit, *posse non mori*; ita primum liberum arbitrium *posse non peccare*, novissimum *non posse peccare* ». Idem in Enchiridio: « Sic oportebat prius hominem fieri, ut bene velle posset et male; postea vero sic erit, ut male velle non possit, nec ideo carebit libero arbitrio ».
 
 #### Cap. IV.
 
@@ -87,9 +90,11 @@ But free choice is taken otherwise in the Creator than in creatures. For God's f
 
 #### *That the Angels and the Saints have free choice.*
 
-But the Angels and the Saints, who now live happily with the Lord, and are so confirmed by the grace of beatitude that they neither will nor are able to be bent to evil, do not lack free choice; whence Augustine in the twenty-second book *On the City of God*[^6] says: « Just as the first immortality was *to be able not to die*, which Adam lost by sinning; so the first free choice was *to be able not to sin*, the last *to be unable to sin* ». The same in the *Enchiridion*: « Thus it was fitting that man should first be made, so that he could will both well and ill; but afterward it will be so, that he cannot will ill, nor on that account will he lack free choice ».
+But the Angels and the Saints, who now live happily with the Lord, and are so confirmed by the grace of beatitude that they neither will nor are able to be bent to evil, do not lack free choice; whence Augustine in the twenty-second book *On the City of God*[^6] says: « Just as the first immortality was *to be able not to die*, which Adam lost by sinning;
 
 <!-- page 589 -->
+
+so the first free choice was *to be able not to sin*, the last *to be unable to sin* ». The same in the *Enchiridion*: « Thus it was fitting that man should first be made, so that he could will both well and ill; but afterward it will be so, that he cannot will ill, nor on that account will he lack free choice ».
 
 #### Chapter IV.
 

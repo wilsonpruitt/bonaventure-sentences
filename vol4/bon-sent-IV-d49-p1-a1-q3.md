@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 1004 -->
 
 ### Quaestio III. *In quo subiecto sit beatitudo.*
@@ -82,9 +83,11 @@ Concedendae ergo sunt rationes probantes, quod beatitudo non sit in corpore tanq
 
 5. Ad illud quod obiicitur, quod miseria est ex parte corporis; dicendum, quod miseria *subiective* et *proprie* est in natura rationali; sed *materialiter* potest esse ratione corporis, sicut dicit Augustinus octavo de Civitate Dei[^p1005-9].
 
+6. Ad aliud patet responsio, quod corpus necesse est resurgere, ut fiat beatum per quandam comparticipationem et redundantiam. Et est simile in gratia: quia, si gratia existens in
+
 <!-- page 1006 -->
 
-6. Ad aliud patet responsio, quod corpus necesse est resurgere, ut fiat beatum per quandam comparticipationem et redundantiam. Et est simile in gratia: quia, si gratia existens in anima secundum potentiam rationalem redundat in sensibilem, quando abundans est, et ipsam tranquillat, et quando delectatio magna est, similiter, sicut dicitur in Psalmo[^p1006-1]: *Sitivit in te anima mea*; cum in gloria sit perfecta abundantia et delectatio, non est mirum, si redundat in corpus; et hoc nemo dubitat nisi inexpertus[^p1006-2].
+anima secundum potentiam rationalem redundat in sensibilem, quando abundans est, et ipsam tranquillat, et quando delectatio magna est, similiter, sicut dicitur in Psalmo[^p1006-1]: *Sitivit in te anima mea*; cum in gloria sit perfecta abundantia et delectatio, non est mirum, si redundat in corpus; et hoc nemo dubitat nisi inexpertus[^p1006-2].
 
 ---
 

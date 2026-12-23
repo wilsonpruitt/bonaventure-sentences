@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 878 -->
 
 ### Quaestio III. *Utrum iuramentum incautum sit obligatorium.*
@@ -32,9 +33,11 @@ Tertio quaeritur, utrum iuramentum incautum sit obligatorium. Iuramentum autem *
 
 1. *Primo* per exemplum Iosue, de quo dicit Ambrosius in libro *de Officiis*[^2]: « Iosue pacem, quam dederat, revocandam non censuit, quia firmata erat sacramenti religione, ne dum alienam perfidiam redargueret, suam fidem solveret »: tenebatur ergo Iosue iuramentum, quod fecerat, observare; sed illud iuramentum fuit incautum et vergebat in exitum malum, quia contra Dei praeceptum, quo praeceperat Dominus, ne cum gentibus illis foedus iniret[^3]: ergo videtur, quod tale iuramentum sit obligatorium.
 
-2. *Item*, Augustinus[^4] dicit, quod meretrix iurans, se servaturam fidem suo leccatori, peior est, si non servat fidem, quam si observaret; sed iuramentum illud habet malum exitum, et tamen obligat, alioquin non esset peior in non observando quam in observando: ergo iuramentum, quod simpliciter vergit in exitum malum, est obligatorium.
+2. *Item*, Augustinus[^4] dicit, quod meretrix iurans, se servaturam fidem suo leccatori, peior est, si non servat fidem, quam si observaret; sed iuramentum illud habet malum exitum, et tamen obligat, alioquin
 
 <!-- page 879 -->
+
+non esset peior in non observando quam in observando: ergo iuramentum, quod simpliciter vergit in exitum malum, est obligatorium.
 
 3. *Item*, hoc ipsum videtur de iuramento, quod vergit in exitum minus bonum, utpote qui iurat, se non intraturum religionem[^5], quia aliquis per matrimonii vinculum potest se obligare, ut non intret religionem, ita quod matrimonium illud vere est obligatorium: ergo pari ratione videtur, quod et per ipsum iuramentum.
 

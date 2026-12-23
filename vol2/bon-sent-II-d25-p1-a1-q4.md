@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 600 -->
 
 ### Quaestio IV. *Utrum liberum arbitrium sit nomen habitus, vel potentiae.*
@@ -40,9 +41,11 @@ I. Primo per Anselmum in libro de Libero Arbitrio[^1], ubi ait sic: « Liberum a
 
 **Sed contra:** 1. Augustinus in Enchiridio[^4]: « Libero arbitrio male utens, homo et se perdidit et ipsum »; sed nulla potentia peccando perditur: ergo liberum arbitrium non est potentia.
 
-2. Item, liberum arbitrium sic definitur ab Augustino, cuius definitio posita est distinctione praecedenti[^5]: « Liberum arbitrium est facultas voluntatis et rationis »; sed facultas est illud, quo potentia efficitur facilis: ergo cum omne illud quod reddit potentiam facilem ad opus, reddat eam habilem, et tale sit habitus; videtur etc.
+2. Item, liberum arbitrium sic definitur ab Augustino, cuius definitio posita est distinctione praecedenti[^5]: « Liberum arbitrium est facultas voluntatis et rationis »; sed facultas est illud, quo potentia efficitur facilis: ergo cum omne illud
 
 <!-- page 601 -->
+
+quod reddit potentiam facilem ad opus, reddat eam habilem, et tale sit habitus; videtur etc.
 
 3. Item, Bernardus de Libero Arbitrio[^6]: « Liberum arbitrium est habitus animi liber sui »; sed si haec definitio recte est assignata, videtur, quod liberum arbitrium essentialiter sit habitus; sed non nisi rationis et voluntatis: ergo etc.
 

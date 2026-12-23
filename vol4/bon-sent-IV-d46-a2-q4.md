@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 965 -->
 
 ### Quaestio IV. *Utrum Deus possit aliquem pure remunerare ex iustitia, vel pure ex misericordia.*
@@ -35,9 +36,11 @@ Quarto quaeritur, utrum possit Deus aliquem pure *remunerare* ex iustitia, vel p
 
 1. Quia Hugo de sancto Victore[^p965-13] dicit, quod si Deus totam poenam relaxaret, non propter hoc esset iniustus: ergo si misericordia velit relaxare poenam, et iustitia non repugnat; patet etc.
 
-2. Item, *ratione* videtur: quia Deus est summe iustus et summe misericors; sed « albius est quod est nigro impermixtius[^p966-1] »: ergo cum misericordia temperet iustitiam, et iustitia misericordiam, istud est summae misericordiae, quod nihil habet de iustitia, et e converso: ergo si Deus summus est in utroque, potest facere opus de iustitia, in quo non sit misericordia.
+2. Item, *ratione* videtur: quia Deus est summe iustus et summe misericors; sed « albius est quod est nigro impermixtius[^p966-1] »:
 
 <!-- page 966 -->
+
+ergo cum misericordia temperet iustitiam, et iustitia misericordiam, istud est summae misericordiae, quod nihil habet de iustitia, et e converso: ergo si Deus summus est in utroque, potest facere opus de iustitia, in quo non sit misericordia.
 
 3. Item, tantae culpae debetur tanta poena; quaeritur igitur, utrum Deus *possit* tantam infligere. Si *non*, ergo non est omnipotens; si *potest*, et hoc erat[^p966-2] purae iustitiae: ergo potest facere opus purae iustitiae; similiter concluditur, quod opus purae misericordiae.
 

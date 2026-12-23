@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 510 -->
 
 ### Quaestio II. *Utrum inferior possit absolvere superiorem, ipso volente.*
@@ -55,9 +56,11 @@ Secundo quaeritur, utrum inferior possit absolvere superiorem, ipso volente. Et 
 
 **Respondeo:** Dicendum, quod inferior superiorem potest absolvere, si superior velit se ei subiicere. — Et hoc patet sic. Virtus clavium, quantum est de se, ad omnes se extendit, nisi ex ordinatione[^8] superiorum manus arctaretur propter servandum ordinem ecclesiasticum. Sacerdos enim ex sua ordinatione institutus est mediator inter Deum iudicem et hominem peccatorem, et quantum est ex parte *Dei,* non est differentia — quilibet enim suum sacerdotem reputat mediatorem, et cuilibet impressit[^9] mediatoris characterem — sed differentia est ex parte *hominum:* quia, si quilibet esset mediator cuiuslibet, esset in Ecclesia confusio; et ideo alii aliis subiecti sunt, et qui subiiciuntur uni non possunt dare alteri auctoritatem in se; sed si libera esset persona, quae posset se subiicere, tunc absque dubio posset eum[^10] absolvere. Quoniam ergo supremus praelatus, qui merae libertatis est et nulli subiectus, potest se cui vult subiicere, et alii exempti etiam suis subditis: concedo, quod ipsi possunt eos absolvere.
 
+Quod autem supremus praelatus possit se ei subiicere, ius divinum concordat, quia, cum ipse sit *circumdatus infirmitate,* debet subiici Sacramentis; et
+
 <!-- page 511 -->
 
-Quod autem supremus praelatus possit se ei subiicere, ius divinum concordat, quia, cum ipse sit *circumdatus infirmitate,* debet subiici Sacramentis; et sicut medicus infirmatus quaerit medicum et medicinam, non in quantum *medicus,* sed in quantum *aegrotus;* sic Ecclesiae praelatus et mediator quaerit sacerdotem, in quantum Dei inimicus factus est per culpam et in quantum peccator. — Ius etiam canonum concordat, quod unusquisque possit auctoritatem suam communicare pro se et pro utilitate sua sine praeiudicio facto propriae auctoritati et potestati; et ita Summus Pontifex potest se cuilibet sacerdoti subiicere et absolutionem petere; possunt etiam et alii praelati de permissione Papae, sicut dicitur in illa decretali *de Poenitentiis et remissionibus,* quae est Gregorii: « Ne pro dilatione poenitentiae periculum immineat animarum, permittimus episcopis et aliis superioribus nec non minoribus praelatis exemptis, ut praeter praelati sui licentiam providum et discretum sibi possint eligere confessorem ». — Et sic patet, quod subditus potest superiorem absolvere, ipso volente et eligente ac per hoc se eidem in foro poenitentiali subiiciente.
+sicut medicus infirmatus quaerit medicum et medicinam, non in quantum *medicus,* sed in quantum *aegrotus;* sic Ecclesiae praelatus et mediator quaerit sacerdotem, in quantum Dei inimicus factus est per culpam et in quantum peccator. — Ius etiam canonum concordat, quod unusquisque possit auctoritatem suam communicare pro se et pro utilitate sua sine praeiudicio facto propriae auctoritati et potestati; et ita Summus Pontifex potest se cuilibet sacerdoti subiicere et absolutionem petere; possunt etiam et alii praelati de permissione Papae, sicut dicitur in illa decretali *de Poenitentiis et remissionibus,* quae est Gregorii: « Ne pro dilatione poenitentiae periculum immineat animarum, permittimus episcopis et aliis superioribus nec non minoribus praelatis exemptis, ut praeter praelati sui licentiam providum et discretum sibi possint eligere confessorem ». — Et sic patet, quod subditus potest superiorem absolvere, ipso volente et eligente ac per hoc se eidem in foro poenitentiali subiiciente.
 
 **Ad argumenta:**
 
@@ -74,6 +77,7 @@ Quod autem supremus praelatus possit se ei subiicere, ius divinum concordat, qui
 ---
 
 ## English
+
 <!-- page 510 -->
 
 ### Question II. *Whether an inferior can absolve a superior, with the superior himself willing it.*

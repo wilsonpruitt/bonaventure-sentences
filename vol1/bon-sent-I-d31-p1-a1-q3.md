@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum aequalis et similis secundum mutuam relationem in divinis dicantur"
 title_en: "Whether 'equal' and 'like' are said in divine matters according to a mutual relation"
-printed_pages: [538, 539, 540]
-pdf_pages: [128, 129, 130]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 538–540"
+printed_pages: [537]
+pdf_pages: [127]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 537"
 line_start: 11963
 line_end: 12052
 has_scholion: true
@@ -28,7 +28,7 @@ format_version: 1
 
 ## Latin
 
-<!-- page 538 -->
+<!-- page 537 -->
 
 ### Quaestio III.
 #### *Utrum aequalis et similis secundum mutuam relationem in divinis dicantur.*
@@ -57,8 +57,6 @@ Tertio quaeritur, utrum praedicta nomina, scilicet *aequalis* et *similis*, dica
 
 **Respondeo:** Dicendum, quod *similis* et *aequalis* dupliciter accipiuntur: aut prout dicunt convenientiam in quantitate vel qualitate, aut prout supra convenientiam addunt imitationem vel expressionem perfectam. Primo quidem modo sunt relativa aequiparantiae, et dicuntur ad convertentiam, secundum quod probant rationes secundo inductae. Alio modo *similis* et *aequalis* addunt super hoc[^6] rationem originis — unde *aequalis* dicitur quasi *adaequatus*, et *similis* quasi *assimilatus* — hoc modo non convenit nisi ei qui est ab altero, et hoc modo procedunt primae rationes, quod Pater non dicitur *similitudo Filii* per imitationem, nec aequatur Filio per emanationem ab alio, sed aequat sibi Filium.
 
-<!-- page 539 -->
-
 **Ad argumenta:**
 
 *1.* Quod tamen dicit Dionysius, quod non recipimus reciprocationem etc.; loquitur de causa[^7] proprie, prout differt ab effectu per essentiam: hoc autem modo Pater non est causa Filii, immo bene est habitudo Filii ad Patrem, sicut e converso; et sic patent omnia.
@@ -71,7 +69,7 @@ Tertio quaeritur, utrum praedicta nomina, scilicet *aequalis* et *similis*, dica
 
 ## English
 
-<!-- page 538 -->
+<!-- page 537 -->
 
 ### Question III. *Whether 'equal' and 'like' are said in divine matters according to a mutual relation.*
 
@@ -96,8 +94,6 @@ Thirdly it is asked whether the aforesaid names, namely *equal* and *like*, expr
 > *'Like' and 'equal' are said in the divine according to a mutual relation, insofar as they simply express agreement in quantity and quality; but not insofar as they superadd a ground of origin.*
 
 **I respond:** It must be said that *like* and *equal* are taken in two ways: either insofar as they express agreement in quantity or quality, or insofar as, beyond agreement, they add imitation or perfect expression. In the first way they are relatives of equivalence (*aequiparantiae*), and are said with convertibility, according to which the reasonings adduced second prove [their point]. In the other way, *like* and *equal* add upon this[^6] a ground of origin — whence *equal* is said as if *adequated*, and *like* as if *assimilated* — in this way it [only] applies to him who is from another, and in this way the first reasonings proceed, [namely] that the Father is not called the *likeness of the Son* by imitation, nor is he equated to the Son by emanation from another, but rather equates the Son to himself.
-
-<!-- page 539 -->
 
 **To the arguments:**
 

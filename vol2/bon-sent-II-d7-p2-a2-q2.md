@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum verarum formarum inductio sit a spiritu maligno."
 title_en: "Whether the inducing of true forms is from an evil spirit."
-printed_pages: [200, 201, 202, 203, 204]
-pdf_pages: [222, 223, 224, 225, 226]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 200–204"
+printed_pages: [200, 201, 202, 203]
+pdf_pages: [222, 223, 224, 225]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 200–203"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 14531–14766) cross-verified column-by-column against 450 dpi PDF colcrops (incoming Q2 boundary at p.200 bot + outgoing Q3 split at p.204), fresh literal English translation, full 29-entry apparatus from raw OCR (p.200 ¹² + p.201 ¹⁻⁹ + p.202 ¹⁻⁸ + p.203 ¹⁻¹⁰), SCHOLION I–II (no III), one [?] flag on [^28] body anchor placement (2026-05-19)"
@@ -65,11 +65,13 @@ Secundo quaeritur, utrum verarum formarum inductio possit esse a spiritu maligno
 
 > Daemones formas artificiales inducere possunt per virtutem propriam, naturales vero non per propriam virtutem, sed tantum per alienam.
 
-<!-- page 202 -->
-
 **Respondeo:** Ad praedictorum intelligentiam notandum est, quod quando quaeritur, utrum daemon possit inducere formas veras, aut transmutare de forma in formam; *Conclusio 1*: non est quaestio de forma artificiali — quia planum est, quod potest imagines et figuras facere, sicut homo — sed de formis naturalibus, utrum scilicet possit verum serpentem et veram ranam producere, et sic de aliis.
 
-Ad hanc autem quaestionem respondendum est per *distinctionem*, quoniam, quod daemon formam inducat, dupliciter potest intelligi: aut quod virtute propria, aut quod virtute aliena. Si intelligatur, quod inducat virtute propria, sic absque dubio *Conclusio 3*: falsum est, et hoc dicit Augustinus[^12]; si intelligatur, quod virtute aliena, scilicet per virtutem rerum naturalium, quas coniungit ad invicem, sic potest. *Exemplum.* — Sicut est exemplum in agricola, qui segetes, mediante semine iacto et terra germinante et aqua irrigante, fructificare facit; et hoc est virtute aliena, virtute autem propria generat sibi similem. Et ratio huius est, quia forma naturalis non producitur nisi a Conditore naturae, vel a natura condita, operante per modum naturae, et ideo rem naturalem virtute sibi indita producit; sed operando in agricultura operatur ut artifex, et ideo naturam potest expedire et adiuvare, sed rem naturae non potest producere.
+Ad hanc autem quaestionem respondendum est per *distinctionem*, quoniam, quod daemon formam inducat, dupliciter potest intelligi: aut quod virtute propria, aut quod virtute aliena. Si intelligatur, quod inducat virtute propria, sic absque dubio *Conclusio 3*:
+
+<!-- page 202 -->
+
+falsum est, et hoc dicit Augustinus[^12]; si intelligatur, quod virtute aliena, scilicet per virtutem rerum naturalium, quas coniungit ad invicem, sic potest. *Exemplum.* — Sicut est exemplum in agricola, qui segetes, mediante semine iacto et terra germinante et aqua irrigante, fructificare facit; et hoc est virtute aliena, virtute autem propria generat sibi similem. Et ratio huius est, quia forma naturalis non producitur nisi a Conditore naturae, vel a natura condita, operante per modum naturae, et ideo rem naturalem virtute sibi indita producit; sed operando in agricultura operatur ut artifex, et ideo naturam potest expedire et adiuvare, sed rem naturae non potest producere.
 
 *Repetitio cum ratione*: Dicendum igitur, quod maligni spiritus possunt formas artificiales inducere per virtutem propriam; et formas naturales per virtutem alienam, per propriam autem non possunt. — Et ratio huius est, quia operantur per modum artis in hoc et non per modum naturae; unde sicut natura non producit formam artificialem, sic nec ars formam naturalem.
 
@@ -91,11 +93,11 @@ Ad hanc autem quaestionem respondendum est per *distinctionem*, quoniam, quod da
 
 **Ad argumenta pro parte negativa:**
 
-*Ad 1.* Ad illud quod obiicitur, quod malefici nihil vere faciunt[^19], primo per glossae '*Moysi virga*' virgas magorum;
+*Ad 1.* Ad illud quod obiicitur, quod malefici nihil vere faciunt[^19], primo per glossae '*Moysi virga*' virgas magorum; dicendum, quod veritas est, quod glossae videntur sibi obviare ibidem; verumtamen hoc magis sonant, quod veros serpentes fecerunt; et denominant ibi serpentes a materia praeexistente, sicut serpentem
 
 <!-- page 203 -->
 
-dicendum, quod veritas est, quod glossae videntur sibi obviare ibidem; verumtamen hoc magis sonant, quod veros serpentes fecerunt; et denominant ibi serpentes a materia praeexistente, sicut serpentem Moysi vocant virgam, licet verus esset serpens; sic et de aliis intelligendum.
+Moysi vocant virgam, licet verus esset serpens; sic et de aliis intelligendum.
 
 *Ad 2.* Ad illud quod obiicitur, quod antichristus faciet signa mendacia; dicendum, quod illud intelligitur, non quia non faciet aliqua signa veracia secundum transmutationem formarum; sed non erunt veracia, habendo aspectum ad finem sive ad intentionem, quia ad hoc faciet, ut mendacium et falsum persuadeat.
 
@@ -112,8 +114,6 @@ Si autem quaeras, quomodo discernantur huiusmodi miracula; dicendum, quod etsi c
 *Ex parte principalis agentis*; nam in miraculis divinis operatur agens potentiae infinitae et supra naturam; in miraculis daemonum operatur virtus naturae, multipliciter adiuta per alias naturas[^23]. — *Ex parte ministri*: nam Dei miracula fiunt per publicam iustitiam secundum veritatem, vel secundum apparentiam; sed miracula daemonum fiunt per privatos contractus et quaedam arcana. Et hoc est quod dicit Augustinus[^24]: quod « boni faciunt miracula per publicam iustitiam », hoc est per fidem veram, quae vere iustificat, quam veritas omnibus praedicat; « mali christiani per signa publicae iustitiae », quia fidem habent et videntur habere opera; sed « magi per privatos contractus », et hoc est quod dicitur in Exodo[^25] per incantationes et arcana quaedam. Huius signum est, quod ibi sunt tenebrarum opera, quia *qui male agit odit lucem*. — *Ex parte finis* similiter differunt, quia miracula Dei fiunt ad utilitatem et divinam gloriam[^26]; sed magorum ad deceptionem et ad gloriam vanam et excellentiam[^27]: unde sunt quasi inutilia. — *Differunt etiam ex parte facti*, quia daemones faciunt huiusmodi vilia et inutilia; miracula vero divina circa valde necessaria et utilia. Unde daemones maxime faciunt ranas et serpentes, quia haec de facili producuntur operatione naturae, et quia divino iudicio magis permittuntur ad prioris facti memoriam.
 
 **Reiectio Boni.** Unde sic Deus temperat[^28] potentiam et astutiam diabolicam, ut sic patiatur eum perverse imitari, ut in ipsa imitatione possit seducere malos iuxta eorum merita mala; possit etiam deprehendi a bonis, et ut fides simul cum miraculis habeat locum. Si enim solus Deus et eius servi miracula facerent, quis non credidisset in Deum, miraculis compulsus? Nunc autem, cum magi[^29] faciunt et boni faciunt, qui divinitus illustrantur, ut inter haec possint discernere, per vera miracula adiuvantur et per daemonum miracula exercentur et probantur.
-
-<!-- page 204 -->
 
 ### Scholion.
 

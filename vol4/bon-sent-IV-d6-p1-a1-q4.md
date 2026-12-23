@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 142 -->
 
 ### Quaestio IV. *Per quid character imprimatur.*
@@ -41,9 +42,11 @@ Quarto quaeritur, per quid character imprimatur, et quaeritur, utrum imprimatur 
 
 **Contra:** 1. Character est signum indelebile[^5] et solum est impressivum characteris, quod non iteratur circa subiectum; sed tantum tria sunt Sacramenta non iterabilia, ut baptismus, confirmatio et ordo: ergo tantum illa tria imprimunt characterem.
 
-Quaeritur ergo ulterius gratia huius — cum omnis passio[^6], quae inest aliquibus, insit per aliquam naturam communem — quae sit illa *natura communis* reperta in his tribus, et non in aliis. Et constat, quod non est *materia*, quia non est communis; nec *forma*, quia nec illa est communis. — Et *si dicas*, quod conveniunt in *invocatione Trinitatis*, et quia est unus *efficiens*[^7]: similiter et in aliis est invocatio Trinitatis et efficiens, quia ille est unus in omnibus Sacramentis. Necesse igitur est, quod illa natura sumatur ex parte *finis*. Sed hoc non videtur, quia in fine *communi* videntur omnia convenire; in finibus autem *proximis* omnia differunt. — Et *si dicas*, quod hoc est, quia ista tria Sacramenta sunt respicientia statum fidei determinatum: ergo cum fides sit eadem secundum diversos status, videtur, quod in omnibus istis Sacramentis unus imprimatur character. Sed constat, quod multi sunt characteres, alioquin non posset quis ordinari, si non esset confirmatus.
+Quaeritur ergo ulterius gratia huius — cum omnis passio[^6], quae inest aliquibus, insit per aliquam naturam communem — quae sit illa *natura communis* reperta in his tribus, et non in aliis. Et constat, quod non est *materia*, quia non est communis; nec *forma*, quia nec illa est communis. — Et *si dicas*, quod conveniunt in *invocatione Trinitatis*, et quia est unus *efficiens*[^7]: similiter et in aliis est invocatio Trinitatis et efficiens, quia ille est unus in omnibus Sacramentis.
 
 <!-- page 143 -->
+
+Necesse igitur est, quod illa natura sumatur ex parte *finis*. Sed hoc non videtur, quia in fine *communi* videntur omnia convenire; in finibus autem *proximis* omnia differunt. — Et *si dicas*, quod hoc est, quia ista tria Sacramenta sunt respicientia statum fidei determinatum: ergo cum fides sit eadem secundum diversos status, videtur, quod in omnibus istis Sacramentis unus imprimatur character. Sed constat, quod multi sunt characteres, alioquin non posset quis ordinari, si non esset confirmatus.
 
 Quaeritur ergo, quae sit *ratio multitudinis*; et videtur, quod *superfluant*, cum sufficienter per unum possint distingui. Quod autem sint *multi*; videtur, quia character interior similitudinem habet cum signo exteriori; sed signa sunt dissimilia et diversa: ergo et characteres.
 
@@ -82,6 +85,7 @@ Ordo enim et summa praedictorum est, quia character est signum interius distinct
 ---
 
 ## English
+
 <!-- page 142 -->
 
 ### Question IV. *By what means the character is imprinted.*
@@ -98,9 +102,11 @@ Fourthly it is asked, by what means the character is imprinted, and it is asked 
 
 **On the contrary:** 1. The character is an indelible sign[^5], and that alone is impressive of a character which is not repeated upon the subject; but only three Sacraments are non-repeatable, namely baptism, confirmation, and order: therefore only those three imprint a character.
 
-It is therefore asked further on account of this — since every passion[^6] which is in certain things is in them through some common nature — what is that *common nature* found in these three, and not in the others. And it is established that it is not *matter*, because it is not common; nor *form*, because neither is that common. — And *if you say* that they agree in the *invocation of the Trinity*, and because there is one *efficient cause*[^7]: likewise in the others too there is invocation of the Trinity and an efficient cause, since he is one in all the Sacraments. It is necessary therefore that that nature be taken from the side of the *end*. But this does not seem so, because in the *common* end all seem to agree; but in the *proximate* ends all differ. — And *if you say* that this is because these three Sacraments are those regarding a determinate state of faith: therefore since faith is the same according to the diverse states, it seems that in all these Sacraments one character is imprinted. But it is established that there are many characters, otherwise no one could be ordained if he were not confirmed.
+It is therefore asked further on account of this — since every passion[^6] which is in certain things is in them through some common nature — what is that *common nature* found in these three, and not in the others. And it is established that it is not *matter*, because it is not common; nor *form*, because neither is that common. — And *if you say* that they agree in the *invocation of the Trinity*, and because there is one *efficient cause*[^7]: likewise in the others too there is invocation of the Trinity and an efficient cause, since he is one in all the Sacraments.
 
 <!-- page 143 -->
+
+It is necessary therefore that that nature be taken from the side of the *end*. But this does not seem so, because in the *common* end all seem to agree; but in the *proximate* ends all differ. — And *if you say* that this is because these three Sacraments are those regarding a determinate state of faith: therefore since faith is the same according to the diverse states, it seems that in all these Sacraments one character is imprinted. But it is established that there are many characters, otherwise no one could be ordained if he were not confirmed.
 
 It is therefore asked what is the *ground of the multitude*; and it seems that they are *superfluous*, since they could be sufficiently distinguished by one. But that they are *many*; seems shown, because the interior character has a likeness with the exterior sign; but the signs are dissimilar and diverse: therefore so too are the characters.
 

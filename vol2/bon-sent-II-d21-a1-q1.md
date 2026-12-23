@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 492 -->
 
 ### Articulus I. *De tentatione primorum parentum.*
@@ -40,9 +41,11 @@ Circa primum sic proceditur et quaeritur, quid moverit principaliter diabolum ad
 
 3. *Item*, diabolus tentando hominem factus est homicida, secundum quod dicitur Ioannis octavo[^3]: *Ille homicida erat ab initio*; sed homicidium procedit ex odio, odium autem procedit ex invidia: ergo *a primo*, tentatio hominis, in qua diabolus fuit homicida, processit ex invidia.
 
-4. *Item*, qui desiderat casum alterius sine suo fructu, non movetur ex amore commoditatis propriae, sed ex odio felicitatis alienae; sed diabolus casum hominis desiderabat absque suo fructu, sicut constat: ergo movebatur odio felicitatis humanae ad tentandum hominem. Sed tale odium non est aliud quam invidia[^4]: ergo etc.
+4. *Item*, qui desiderat casum alterius sine suo fructu, non movetur ex amore commoditatis propriae,
 
 <!-- page 493 -->
+
+sed ex odio felicitatis alienae; sed diabolus casum hominis desiderabat absque suo fructu, sicut constat: ergo movebatur odio felicitatis humanae ad tentandum hominem. Sed tale odium non est aliud quam invidia[^4]: ergo etc.
 
 *Ad oppositum.*
 **Sed contra:** 1. Omnis invidia est respectu paris, vel superioris, secundum quod dicit Gregorius[^5] super illud Iob: *Parvulum occidit invidia*, superioris, inquam, saltem secundum reputationem: sed diabolus non reputabat hominem superiorem sibi: ergo videtur, quod ei non invidebat: ergo si ipsum tentabat, hoc non erat ex invidia.

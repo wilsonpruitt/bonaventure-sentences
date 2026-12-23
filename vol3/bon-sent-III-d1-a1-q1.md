@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 8 -->
 
 ### Articulus I. *De incarnatione quantum ad unionis possibilitatem.*
@@ -58,11 +59,11 @@ Circa primum sic proceditur et quaeritur, utrum divina natura potuerit uniri cum
 
 **Respondeo:** Dicendum, quod absque dubio possibile fuit, naturam humanam uniri divinae in persona Filii.
 
-Ratio autem huius est ista: quia omnia illa attribuenda sunt divinae potentiae, quae sibi non derogant; et talia sunt, quae posse est potentiae[^13]. Divinam autem naturam uniri humanae in unitatem personae non est aliud, quam divinam personam, quae ab aeterno fuit hypostasis respectu divinae naturae, esse hypostasim respectu humanae naturae in tempore; hoc autem non dicit aliquam imperfectionem, sed potius dignitatem et nobilitatem. — Sicut enim, cum Deus sit bonus ab aeterno, in nullo fit derogatio bonitati suae, dum est causa bonitatis creatae[^14] in tempore, quamvis bonitas creata longe sit inferior bonitate increata; sic, cum persona Filii Dei sit hypostasis intellectualis et spiritualis et increata ab aeterno, in nullo derogat ei, si sit hypostasis rationalis naturae creatae in tempore. — Et quemadmodum Deus de non creante fit creans in actu absque aliqua sui mutatione vel innovatione, sed solum facta immutatione ex parte naturae creatae[^15]; sic persona Filii Dei, quae non erat hypostasis humanae naturae in actu, habet esse eius hypostasis absque aliqua sui mutatione vel innovatione, sola facta mutatione ex parte naturae assumtae. —
+Ratio autem huius est ista: quia omnia illa attribuenda sunt divinae potentiae, quae sibi non derogant; et talia sunt, quae posse est potentiae[^13]. Divinam autem naturam uniri humanae in unitatem personae non est aliud, quam divinam personam, quae ab aeterno fuit hypostasis respectu divinae naturae, esse hypostasim respectu humanae naturae in
 
 <!-- page 10 -->
 
-Et quemadmodum Deus, cum est in creatura per essentiam, praesentiam et potentiam, in nullo dependet ab ipsa, sed potius dependet creatura ab ipso, tanquam a causa conservante et sustentante[^16]; sic et Deus, cum est in creatura rationali per unionem, non dependet ex ipsa, sed potius e converso rationalis natura dependet ex hypostasi divina et habet substantificari[^17] in illa, sicut natura substantificatur in persona.
+tempore; hoc autem non dicit aliquam imperfectionem, sed potius dignitatem et nobilitatem. — Sicut enim, cum Deus sit bonus ab aeterno, in nullo fit derogatio bonitati suae, dum est causa bonitatis creatae[^14] in tempore, quamvis bonitas creata longe sit inferior bonitate increata; sic, cum persona Filii Dei sit hypostasis intellectualis et spiritualis et increata ab aeterno, in nullo derogat ei, si sit hypostasis rationalis naturae creatae in tempore. — Et quemadmodum Deus de non creante fit creans in actu absque aliqua sui mutatione vel innovatione, sed solum facta immutatione ex parte naturae creatae[^15]; sic persona Filii Dei, quae non erat hypostasis humanae naturae in actu, habet esse eius hypostasis absque aliqua sui mutatione vel innovatione, sola facta mutatione ex parte naturae assumtae. — Et quemadmodum Deus, cum est in creatura per essentiam, praesentiam et potentiam, in nullo dependet ab ipsa, sed potius dependet creatura ab ipso, tanquam a causa conservante et sustentante[^16]; sic et Deus, cum est in creatura rationali per unionem, non dependet ex ipsa, sed potius e converso rationalis natura dependet ex hypostasi divina et habet substantificari[^17] in illa, sicut natura substantificatur in persona.
 
 Et sic patet, quod unio divinae naturae cum humana in nullo derogat nobilitati divinae[^18]; et ideo, cum omnia attribuenda sint Deo, quae non derogant omnipotentiae eius, indubitanter ponendum est, eius incarnationis mysterium esse Deo possibile. Propter quod dixit Angelus ad Mariam, in eius primordio aperiens incarnationis mysterium: *Non erit impossibile apud Deum omne verbum.* — Unde et concedendae sunt rationes, quae hoc ostendunt.
 

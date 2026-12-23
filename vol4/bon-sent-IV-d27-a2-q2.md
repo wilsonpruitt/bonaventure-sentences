@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 679 -->
 
 ### Quaestio II. *Utrum ad contrahendum matrimonium sufficiat consensus vocalis absque mentali.*
@@ -35,9 +36,9 @@ Secundo quaeritur, utrum ad contrahendum matrimonium sufficiat consensus vocalis
 
 1. *Primo* per illud quod dicit Magister in littera[^1]: « Si verbis explicant quod tamen corde non volunt, obligatio illa verborum, quibus consentiunt, dicentes: *accipio te in virum*, matrimonium facit ».
 
-2. Item, hoc ostenditur *ratione* in simili, scilicet in iuramento: quia, « quacumque arte verborum quis iuret, in ea significatione Deus accipit, in qua accipit ille cui iuratur », sicut dicit Isidorus[^2]: ergo in matrimonio similiter videtur, quod Deus accipiat in illa intentione, in qua accipit coniux: ergo si coniux credit, per verba illa ipsum vere consentire, talis consensus facit matrimonium, et sic etc.
-
 <!-- page 680 -->
+
+2. Item, hoc ostenditur *ratione* in simili, scilicet in iuramento: quia, « quacumque arte verborum quis iuret, in ea significatione Deus accipit, in qua accipit ille cui iuratur », sicut dicit Isidorus[^2]: ergo in matrimonio similiter videtur, quod Deus accipiat in illa intentione, in qua accipit coniux: ergo si coniux credit, per verba illa ipsum vere consentire, talis consensus facit matrimonium, et sic etc.
 
 3. Item, Ecclesia iudicat, matrimonium esse, quandocumque aliquis contrahit cum aliqua per verba de praesenti in publico; et si dicat, se non intendisse, nihilominus sententiat, ipsum debere reddere quod exigit ius matrimonii: ergo si Ecclesia recte iudicat et non credit illi, cum credendum sit homini ferenti testimonium contra se; sine consensu cordis solo consensu exteriori est matrimonium.
 
@@ -78,6 +79,7 @@ Secundo quaeritur, utrum ad contrahendum matrimonium sufficiat consensus vocalis
 ---
 
 ## English
+
 <!-- page 679 -->
 
 ### Question II. *Whether for contracting marriage vocal consent suffices without mental consent.*
@@ -86,9 +88,9 @@ Secondly it is asked whether for contracting marriage vocal consent suffices wit
 
 1. *First*, from what the Master says in the text[^1]: « If they express in words what nonetheless they do not will in their heart, that obligation of the words by which they consent, saying: *I take thee as husband*, makes the marriage ».
 
-2. Likewise, this is shown *by reasoning* in a similar case, namely in an oath: because, « by whatever craft of words one swears, God takes it in that meaning in which he takes it to whom the oath is sworn », as Isidore says[^2]: therefore in marriage likewise it seems that God accepts it in that intention in which the spouse accepts it: therefore if the spouse believes that by those words he is truly consenting, such consent makes the marriage, and so on.
-
 <!-- page 680 -->
+
+2. Likewise, this is shown *by reasoning* in a similar case, namely in an oath: because, « by whatever craft of words one swears, God takes it in that meaning in which he takes it to whom the oath is sworn », as Isidore says[^2]: therefore in marriage likewise it seems that God accepts it in that intention in which the spouse accepts it: therefore if the spouse believes that by those words he is truly consenting, such consent makes the marriage, and so on.
 
 3. Likewise, the Church judges that there is a marriage whenever someone contracts with a woman through words of the present tense in public; and if he says that he did not intend it, nonetheless it decrees that he ought to render what the law of marriage exacts: therefore if the Church judges rightly and does not believe him, since a man bearing testimony against himself ought to be believed; then without the consent of the heart, by the exterior consent alone there is a marriage.
 

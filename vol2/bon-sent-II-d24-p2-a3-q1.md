@@ -9,9 +9,9 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum in sensualitate possit esse veniale peccatum"
 title_en: "Whether there can be venial sin in sensuality"
-printed_pages: [583, 584]
-pdf_pages: [605, 606]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 583–584"
+printed_pages: [582, 583, 584]
+pdf_pages: [604, 605, 606]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 582–584"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from 450 dpi PDF column bands (pp. 583–584, ARTICULUS III opener + TRACTATIO + QUAESTIO I: 4 arguments + Contra (3) + CONCLUSIO + Respondeo (sensualitas considered in se vs as ordinable to reason; two modes of speaking; sin as culpa vs vitium) + SCHOLION I–II), fresh literal English translation, 14-entry apparatus renumbered [^1]–[^14] (p.583 footers ¹–⁹ → [^1]–[^9]; p.584 footers ¹–⁵ → [^10]–[^14]), has_scholion=true (SCHOLION I S. Thom./Richard. on culpa vs vitium vs peccatum vs demeritum; II commentator-roll de hac et seq. quaestione) (2026-05-29)"
@@ -25,7 +25,8 @@ format_version: 1
 ---
 
 ## Latin
-<!-- page 583 -->
+
+<!-- page 582 -->
 
 ### ARTICULUS III.
 ### *Quomodo peccatum habeat fieri et esse in sensualitate.*
@@ -35,6 +36,8 @@ Consequenter circa tertium, quo quaeritur, quomodo peccatum habeat fieri et esse
 Primo enim quaeritur, utrum in sensualitate possit esse peccatum veniale.
 
 Secundo quaeritur, utrum in sensualitate possit esse mortale.
+
+<!-- page 583 -->
 
 ### QUAESTIO I.
 ### *Utrum in sensualitate possit esse veniale peccatum.*
@@ -65,7 +68,9 @@ Circa primum sic proceditur et ostenditur, quod in sensualitate possit esse veni
 
 Verumtamen adhuc restat quaestio, qualiter in sensualitate possit esse peccatum et culpa, cum nullo modo ponatur in ea esse virtus vel gratia; et propterea perscrutari volentibus hanc quaestionem interius[^10], duplex apparebit modus dicendi.
 
-<!-- page 584 -->Fuerunt namque aliqui, qui dixerunt, quod etiam in sensualitate ordinata ad rationem non omnino ponendum est esse peccatum, sed aliquo modo secundum quid. Peccatum enim duo dicit, videlicet actum et deordinationem circa actum. Et licet peccatum dicatur esse in sensualitate ratione actus substrati et ratione motus, tamen ipsa deordinatio est in ratione, quae minus cauta et sollicita fuit praevidere, ne talis motus inordinatus in sensualitate insurgeret, vel etiam minus diligens est reprimere. Ideo illa deordinatio peccatorum venialium ponitur in ipsa ratione, quae sensualitatem neglexit regere. Imputatur autem ei in veniale, non in mortale, propter hoc, quod non tenebatur ipsam compescere ex lege coniugii, sicut tenetur ratio superior respectu inferioris[^11]. — Sed iste modus dicendi minus sufficiens esse videtur: primo, quia secundum hoc omnia peccata venialia potius essent ex omissione quam ex inordinata inclinatione. Secundo, quia quaedam sunt venialia, quae ratio vitare non potest, sicut dicit Augustinus, et ostenditur infra[^12]. Tertio vero, quia ibi est deordinatio, ubi est et actus, qui deordinatur; et ita, si motus et actus peccati in sensualitate ponitur, in ea debet poni et inordinatio.
+<!-- page 584 -->
+
+Fuerunt namque aliqui, qui dixerunt, quod etiam in sensualitate ordinata ad rationem non omnino ponendum est esse peccatum, sed aliquo modo secundum quid. Peccatum enim duo dicit, videlicet actum et deordinationem circa actum. Et licet peccatum dicatur esse in sensualitate ratione actus substrati et ratione motus, tamen ipsa deordinatio est in ratione, quae minus cauta et sollicita fuit praevidere, ne talis motus inordinatus in sensualitate insurgeret, vel etiam minus diligens est reprimere. Ideo illa deordinatio peccatorum venialium ponitur in ipsa ratione, quae sensualitatem neglexit regere. Imputatur autem ei in veniale, non in mortale, propter hoc, quod non tenebatur ipsam compescere ex lege coniugii, sicut tenetur ratio superior respectu inferioris[^11]. — Sed iste modus dicendi minus sufficiens esse videtur: primo, quia secundum hoc omnia peccata venialia potius essent ex omissione quam ex inordinata inclinatione. Secundo, quia quaedam sunt venialia, quae ratio vitare non potest, sicut dicit Augustinus, et ostenditur infra[^12]. Tertio vero, quia ibi est deordinatio, ubi est et actus, qui deordinatur; et ita, si motus et actus peccati in sensualitate ponitur, in ea debet poni et inordinatio.
 
 Propterea est alius modus dicendi, quod est loqui de peccato, in quantum habet rationem culpae, et in quantum habet rationem vitii. In quantum habet rationem culpae, sic opponitur gratiae et facit illum, in quo est[^13], esse dignum vituperio; et hoc modo omne peccatum est in libero arbitrio. Alio modo est considerare peccatum, in quantum tenet rationem vitii; et sic dicit inordinationem alicuius potentiae respectu actus sibi debiti secundum suam naturalem institutionem; et quia talis deordinatio habet esse in sensualitate, ita quod illa deordinatio est via ad opus vituperio dignum, sic ponitur, in sensualitate esse peccatum. — Per hanc autem distinctionem manifesta est quaestionis intentio et omnium obiectionum praecedentium dissolutio. Hoc autem melius denudabitur infra[^14], quando agetur de subiecto virtutis et gratiae, et de oppositione virtutis et culpae.
 
@@ -86,6 +91,8 @@ Next, concerning the third point — by which it is asked how sin comes to be an
 For first it is asked whether there can be venial sin in sensuality.
 
 Secondly it is asked whether there can be mortal sin in sensuality.
+
+<!-- page 583 -->
 
 ### Question I.
 ### *Whether there can be venial sin in sensuality.*
@@ -116,7 +123,9 @@ Concerning the first, one proceeds thus, and it is shown that there can be venia
 
 Nevertheless there still remains the question how there can be sin and fault in sensuality, since in no way is virtue or grace placed in it; and therefore, to those willing to examine this question more inwardly[^10], a twofold mode of speaking will appear.
 
-<!-- page 584 -->For there were some who said that even in sensuality ordered to reason sin is not altogether to be placed, but in some way according to something. For sin states two things, namely the act and the disorder concerning the act. And although sin is said to be in sensuality by reason of the underlying act and by reason of the motion, nevertheless the disorder itself is in reason, which was less cautious and careful to foresee, lest such a disordered motion should arise in sensuality, or which is also less diligent in repressing it. Therefore that disorder of venial sins is placed in reason itself, which neglected to govern sensuality. But it is imputed to it as venial, not as mortal, on this account: that it was not bound to restrain it by the law of marriage, as the superior reason is bound with respect to the inferior[^11]. — But this mode of speaking seems to be less sufficient: first, because according to it all venial sins would be rather from omission than from disordered inclination. Secondly, because there are certain venial sins which reason cannot avoid, as Augustine says, and as is shown below[^12]. And thirdly, because disorder is there where there is also an act that is disordered; and so, if the motion and act of sin be placed in sensuality, the disorder too ought to be placed in it.
+<!-- page 584 -->
+
+For there were some who said that even in sensuality ordered to reason sin is not altogether to be placed, but in some way according to something. For sin states two things, namely the act and the disorder concerning the act. And although sin is said to be in sensuality by reason of the underlying act and by reason of the motion, nevertheless the disorder itself is in reason, which was less cautious and careful to foresee, lest such a disordered motion should arise in sensuality, or which is also less diligent in repressing it. Therefore that disorder of venial sins is placed in reason itself, which neglected to govern sensuality. But it is imputed to it as venial, not as mortal, on this account: that it was not bound to restrain it by the law of marriage, as the superior reason is bound with respect to the inferior[^11]. — But this mode of speaking seems to be less sufficient: first, because according to it all venial sins would be rather from omission than from disordered inclination. Secondly, because there are certain venial sins which reason cannot avoid, as Augustine says, and as is shown below[^12]. And thirdly, because disorder is there where there is also an act that is disordered; and so, if the motion and act of sin be placed in sensuality, the disorder too ought to be placed in it.
 
 Therefore there is another mode of speaking, namely to speak of sin insofar as it has the character of fault, and insofar as it has the character of vice. Insofar as it has the character of fault, it is thus opposed to grace and makes the one in whom it is[^13] worthy of blame; and in this mode every sin is in free choice. In another way sin is to be considered insofar as it holds the character of vice; and thus it states the disorder of some power with respect to the act due to it according to its natural institution; and because such a disorder has its being in sensuality, so that that disorder is the way to a work worthy of blame, so it is placed that sin is in sensuality. — And by this distinction the intention of the question and the resolution of all the preceding objections is made manifest. But this will be better laid bare below[^14], when treatment is made of the subject of virtue and grace, and of the opposition of virtue and fault.
 

@@ -46,9 +46,11 @@ Circa primum sic proceditur et ostenditur, quod illa lux, quae dicitur primo die
 
 5. Item, si lux illa, quae primo die creata est, erat lux corporalis, ergo diem et noctem corporaliter faciebat: ergo videtur ex hoc, quod productio solis fuerit superflua[^3].
 
-6. Item, si lux illa fuit corporalis[^4], cum esset bona, debuit a divina bonitate in suo esse conservari. Sic enim exponit Augustinus[^5]: *Vidit Deus, quod esset bonum*, « *id est, quod placuit, ut fieret, placuit etiam, ut in suo genere permaneret* ». Ergo videtur, quodsi lux illa facta esset in principio, quod adhuc maneret: ergo si magnae claritatis esset illa, impossibile esset, quod sensum nostrum lateret. Si igitur lumen eius non percipimus sensu, et usum eius non capimus intellectu, ipsa non est: ergo nunquam fuit.
+6. Item, si lux illa fuit corporalis[^4], cum esset bona, debuit a divina bonitate in suo esse conservari. Sic enim exponit Augustinus[^5]: *Vidit Deus, quod esset bonum*, « *id est, quod placuit, ut fieret, placuit etiam, ut in suo genere permaneret*
 
 <!-- page 312 -->
+
+». Ergo videtur, quodsi lux illa facta esset in principio, quod adhuc maneret: ergo si magnae claritatis esset illa, impossibile esset, quod sensum nostrum lateret. Si igitur lumen eius non percipimus sensu, et usum eius non capimus intellectu, ipsa non est: ergo nunquam fuit.
 
 *Sed contra hoc obiicitur et ostenditur, quod lux illa corporalis fuerit:*
 

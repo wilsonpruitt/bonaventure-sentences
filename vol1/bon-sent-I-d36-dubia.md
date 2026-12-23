@@ -43,9 +43,11 @@ Ad illud quod obiicitur, quod creatura in Creatore est creatrix essentia; dicend
 
 #### DUB. II.
 
-Item quaeritur de hoc quod dicit, quod *illa esse in Deo intelliguntur, quae ex ipso et per ipsum etc.* Videtur enim male dicere, quia cum talia non sint nisi praesentia, ergo in Deo non sunt nisi ea quae praesenter existunt; quod est manifeste falsum et contra Augustinum[^4], qui dicit, quod res sunt in Deo ab aeterno. Si dicas, quod accipit *esse in Deo* ut in conservante, quia sic accipit Apostolus in praefata auctoritate[^5]: *Ex ipso et per ipsum et in ipso*; tunc nihil facit ad propositum, quia Magister accipit *esse in*, secundum quod dicuntur res esse in Deo aeternaliter. — Si tu dicas, quod res actualiter sunt ex Deo vel per Deum ex tempore, sed habitualiter[^6] ab aeterno; tunc ego quaero, quare actualiter sunt in Deo ab aeterno et non ex Deo vel per Deum?
+Item quaeritur de hoc quod dicit, quod *illa esse in Deo intelliguntur, quae ex ipso et per ipsum etc.* Videtur enim male dicere,
 
 <!-- page 631 -->
+
+quia cum talia non sint nisi praesentia, ergo in Deo non sunt nisi ea quae praesenter existunt; quod est manifeste falsum et contra Augustinum[^4], qui dicit, quod res sunt in Deo ab aeterno. Si dicas, quod accipit *esse in Deo* ut in conservante, quia sic accipit Apostolus in praefata auctoritate[^5]: *Ex ipso et per ipsum et in ipso*; tunc nihil facit ad propositum, quia Magister accipit *esse in*, secundum quod dicuntur res esse in Deo aeternaliter. — Si tu dicas, quod res actualiter sunt ex Deo vel per Deum ex tempore, sed habitualiter[^6] ab aeterno; tunc ego quaero, quare actualiter sunt in Deo ab aeterno et non ex Deo vel per Deum?
 
 **Respondeo:** Dicendum, quod *esse ex*[^7] Deo vel per Deum potest accipi vel secundum aptitudinem, vel secundum actum, vel secundum habitum. Si secundum actum; sic praedicta auctoritas non est intelligenda praecise, quod illa sola sint in Deo, quae sunt ex Deo vel per Deum, quia multa Deus cognoscit, quae sunt in Deo, quae tamen non sunt ex ipso nec per ipsum, nec erunt. Potest iterum accipi secundum habitum; et sic adhuc non est intelligenda praecise, quia multa Deus cognoscit et potest facere, quae non faciet; et tamen sunt in ipso, nec unquam erunt ex ipso nec per ipsum. Potest iterum intelligi secundum aptitudinem; et tunc praecise habet veritatem, quia nihil est in Deo, nisi sit aptum esse ex Deo et per ipsum; et sic valet ad propositum, et sic intelligit Magister; et per hoc excluduntur mala, quia Deus non potest facere mala, nec mala possunt esse ex ipso nec per ipsum.
 
@@ -91,9 +93,11 @@ To that which is objected, that *a creature in the Creator is a creating essence
 
 #### DOUBT II.
 
-Likewise it is asked concerning what he says, that *those things are understood to be in God which are from him and through him etc.* For he seems to speak ill, because since such things are only [as] present, therefore in God there are only those things which presently exist; which is manifestly false and against Augustine[^4], who says that things are in God from eternity. If you say that he takes *to be in God* as in [a cause] conserving, because thus the Apostle takes [it] in the aforementioned authority[^5]: *From him and through him and in him*; then [this] makes nothing to the proposition, because the Master takes *to be in*, according to which things are said to be in God eternally. — If you say that things are actually from God or through God in time, but habitually[^6] from eternity; then I ask, why are they actually in God from eternity and not from God or through God?
+Likewise it is asked concerning what he says, that *those things are understood to be in God which are from him and through him etc.*
 
 <!-- page 631 -->
+
+For he seems to speak ill, because since such things are only [as] present, therefore in God there are only those things which presently exist; which is manifestly false and against Augustine[^4], who says that things are in God from eternity. If you say that he takes *to be in God* as in [a cause] conserving, because thus the Apostle takes [it] in the aforementioned authority[^5]: *From him and through him and in him*; then [this] makes nothing to the proposition, because the Master takes *to be in*, according to which things are said to be in God eternally. — If you say that things are actually from God or through God in time, but habitually[^6] from eternity; then I ask, why are they actually in God from eternity and not from God or through God?
 
 **I respond:** It must be said that *to be from*[^7] God or through God can be taken either according to aptitude, or according to act, or according to habit. If according to act; then the aforesaid authority is not to be understood precisely [as meaning] that those alone are in God which are from God or through God, because God knows many things which are in God, which yet are not from him nor through him, nor will be. It can again be taken according to habit; and so still it is not to be understood precisely, because God knows and can do many things which he will not do; and yet they are in him, nor will they ever be from him nor through him. It can again be understood according to aptitude; and then it has truth precisely, because nothing is in God unless it be apt to be from God and through him; and so it is valid for the proposition, and so the Master understands [it]; and through this evils are excluded, because God cannot do evils, nor can evils be from him nor through him.
 
@@ -109,9 +113,11 @@ But it is to be noted that approbation can connote goodness in act; and so it is
 
 Therefore as for what he objects, that the will does not make [things] to be in God; it must be said that this is not because [it is] the will in act, but because God can do nothing which he does not approve as good; whence approbation rather says here a judgment of reason than an affection of the will[^13].
 
-As for what he asks, whether [approbation] adds [something]; it must be said that it does add — on the side of our intellect and on the side of the connotatum, on the side of God himself it does not. But reprobation does not add in this way; and therefore the Master does not place the knowledge of reprobation as a member [of the division].
+As for what he asks, whether [approbation] adds [something]; it must be said that it does add — on the side of our intellect and on the side of the connotatum, on the side of God himself it does not. But reprobation does not add in this way;
 
 <!-- page 632 -->
+
+and therefore the Master does not place the knowledge of reprobation as a member [of the division].
 
 #### DOUBT IV.
 

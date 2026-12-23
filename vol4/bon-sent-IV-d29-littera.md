@@ -25,9 +25,9 @@ format_version: 1
 
 ## Latin
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. The distinction's entire littera — cap. unicum, its single chapter — and its footer fall on a single printed page (698); the four notes are Quaracchi's own numbering, unaltered.
-
 <!-- page 698 -->
+
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. The distinction's entire littera — cap. unicum, its single chapter — and its footer fall on a single printed page (698); the four notes are Quaracchi's own numbering, unaltered.
 
 ### DISTINCTIO XXIX.
 

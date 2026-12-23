@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 847 -->
 
 ### ARTICULUS II.
@@ -92,11 +93,14 @@ Et ex hoc patet, qualiter peccatum claudit in se poenam, et qualiter peccatum po
 5. Ad illud quod obiicitur, quod homo benignus totum condonat; dicendum, quod non est simile, pro eo quod, cum Deus sit ipsa iustitia, si propriam offensam dimitteret impunitam, iniuriam faceret ipsi iustitiae; non sic autem est de homine[^17]. *Praeterea*, cum ipse sit ultimus iudex, ei reservantur omnia punienda; unde quod ipse dimittit impunitum, alius punire non potest. Non sic autem est de homine, qui habet alium superiorem iudicem, et quod ipse non punit quasi ad Deum remittit.
 
 ### Scholion
-<!-- page 850 -->
 
 **I.** Utraque huius articuli quaestio abundat salutari doctrina. Quoad 1. quaest. recole quod supra d. 35. a. 1. q. 1. 2. dictum est, praesertim (q. 2. ad 4.) de poena *acta, inflicta* et *contracta*. — Quaestio 1. tangitur ab Alex. Hal., S. p. II. q. 94. m. 7. 8, et a S. Thom., II. Sent. d. 33. a. 1; S. I. II. q. 87. a. 1. De eadem: B. Albert., hic a. 2; S. p. II. tr. 22. q. 121. m. 1. 2. — Petr. a Tar., hic q. 2. a. 1. — Richard. a Med., hic a. 2. q. 1. — Aegid. R., hic q. 2. a. 2. dub. lat. — Dionys. Carth., de hac et seq. q. hic q. 3.
 
-**II.** Quoad seq. (2. quaest.) consentiunt antiqui doctores in hoc, quod poena, licet ordinari possit non tantum ad praecedens malum, sed etiam ad posterius bonum (hic ad 4.), in praesenti tamen providentia semper aliquo modo respiciat aliquod peccatum. Hinc dicit S. Thom. (de Malo, q. 1. a. 4. in corp.): « Habet autem hoc *traditio fidei*, quod nullum nocumentum creaturae rationalis potuisset incurrere, neque quantum ad animam neque quantum ad corpus neque quantum ad aliqua exteriora, nisi peccato praecedente, vel in persona, vel saltem in natura ». — Scot., apud Hier. de Montefortino, t. III. q. 87. a. 7. — S. Thom., hic a. 4; S. I. II. q. 87. a. 7. — Richard. a Med., hic a. 2. q. 2. — Aegid. R., hic q. 2. a. 1.
+**II.** Quoad seq. (2. quaest.) consentiunt antiqui doctores in hoc, quod poena, licet ordinari possit non tantum ad praecedens malum, sed etiam ad posterius bonum (hic ad 4.), in praesenti tamen providentia
+
+<!-- page 850 -->
+
+semper aliquo modo respiciat aliquod peccatum. Hinc dicit S. Thom. (de Malo, q. 1. a. 4. in corp.): « Habet autem hoc *traditio fidei*, quod nullum nocumentum creaturae rationalis potuisset incurrere, neque quantum ad animam neque quantum ad corpus neque quantum ad aliqua exteriora, nisi peccato praecedente, vel in persona, vel saltem in natura ». — Scot., apud Hier. de Montefortino, t. III. q. 87. a. 7. — S. Thom., hic a. 4; S. I. II. q. 87. a. 7. — Richard. a Med., hic a. 2. q. 2. — Aegid. R., hic q. 2. a. 1.
 
 ---
 
@@ -167,11 +171,14 @@ And from this it is clear how sin encloses in itself punishment, and how sin can
 5. To that which is objected, that the kind human forgives all; it must be said that it is not similar, for the reason that, since God is justice itself, if he were to dismiss his own offense unpunished, he would do an injury to justice itself; but it is not so concerning the human[^17]. *Furthermore*, since he is the last judge, to him are reserved all things to be punished; whence what he dismisses unpunished, another cannot punish. But it is not so concerning the human, who has another higher judge, and what he himself does not punish he as it were remits to God.
 
 ### Scholion
-<!-- page 850 -->
 
 **I.** Each question of this article abounds in salutary doctrine. As to the 1st question, recall what was said above d. 35. a. 1. q. 1. 2., especially (q. 2. ad 4.) concerning punishment that is *enacted, inflicted,* and *contracted*. — Question 1 is touched upon by Alexander of Hales, *Summa* p. II. q. 94. m. 7. 8, and by St. Thomas, II. Sent. d. 33. a. 1; S. I. II. q. 87. a. 1. On the same: B. Albert, here a. 2; *Summa* p. II. tr. 22. q. 121. m. 1. 2. — Petrus a Tarantasia, here q. 2. a. 1. — Richard of Middleton, here a. 2. q. 1. — Aegidius Romanus, here q. 2. a. 2. dub. lat. — Dionysius the Carthusian, on this and the following question, here q. 3.
 
-**II.** As to the following (the 2nd question), the ancient doctors agree in this, that punishment, although it can be ordered not only to a preceding evil, but also to a subsequent good (here ad 4.), nevertheless in the present [order] providence always in some way regards some sin. Hence St. Thomas says (*On Evil*, q. 1. a. 4. in the body): « But the tradition of faith holds this, that no harm could befall the rational creature, neither as to soul nor as to body nor as to any external things, except with sin preceding, either in the person, or at least in the nature ». — Scotus, in Hieronymus de Montefortino, t. III. q. 87. a. 7. — St. Thomas, here a. 4; S. I. II. q. 87. a. 7. — Richard of Middleton, here a. 2. q. 2. — Aegidius Romanus, here q. 2. a. 1.
+**II.** As to the following (the 2nd question), the ancient doctors agree in this, that punishment, although it can be ordered not only to a preceding evil, but also to a subsequent good (here ad 4.),
+
+<!-- page 850 -->
+
+nevertheless in the present [order] providence always in some way regards some sin. Hence St. Thomas says (*On Evil*, q. 1. a. 4. in the body): « But the tradition of faith holds this, that no harm could befall the rational creature, neither as to soul nor as to body nor as to any external things, except with sin preceding, either in the person, or at least in the nature ». — Scotus, in Hieronymus de Montefortino, t. III. q. 87. a. 7. — St. Thomas, here a. 4; S. I. II. q. 87. a. 7. — Richard of Middleton, here a. 2. q. 2. — Aegidius Romanus, here q. 2. a. 1.
 
 ---
 

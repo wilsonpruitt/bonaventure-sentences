@@ -45,11 +45,15 @@ Tertio quaeritur, utrum Deus cognoscat omnia praesenter. Et quod sic, videtur.
 
 **Contra:**
 
-1. Praescientia non est nisi futuri, ut futurum est: ergo si Deus cognoscit omnia praesenter, ergo nihil omnino praescit; sed praescit, ergo etc. Si tu dicas, quod improprie dicitur praescire; contra: in praescientia non sunt nisi duo, scilicet scientia et antecessio respectu cogniti; sed constat, quod in Deo proprie est scientia, constans est etiam, quod in ipso proprie est antecessio, quia proprie antecedit Deus omnia alia: ergo si cognoscit alia a se proprie, ergo Deus praescit alia[^5]: ergo responsio illa nulla est.
+1. Praescientia non est nisi futuri, ut futurum est: ergo si Deus cognoscit omnia praesenter, ergo nihil omnino praescit; sed praescit, ergo etc. Si tu dicas, quod improprie dicitur praescire; contra: in praescientia non sunt nisi duo, scilicet scientia et antecessio respectu cogniti; sed constat, quod in Deo proprie est scientia, constans est etiam, quod in ipso proprie est antecessio, quia proprie antecedit Deus omnia alia: ergo si cognoscit
+
+<!-- page 696 -->
+
+alia a se proprie, ergo Deus praescit alia[^5]: ergo responsio illa nulla est.
 
 2. Item, omne praesens secundum statum suae praesentialitatis est necessarium: ergo si Deus omnia cognoscit praesenter et semper praesenter, ergo omnia cognoscit necessario. Sicut ergo quod praesens est non potest non esse, ita, si Deus aliquid praescit, necesse est praescivisse, et si praescivit, erit: ergo necesse est esse[^6].
 
-3. Item, hoc ostenditur per impossibile, quia <!-- page 696 -->si omnia cognosceret praesenter, ergo plura simul; ergo simul se convertit ad multa; sed simplex, ad quod se convertit, totaliter se convertit: ergo cum unum intelligit, non potest in alterum.
+3. Item, hoc ostenditur per impossibile, quia si omnia cognosceret praesenter, ergo plura simul; ergo simul se convertit ad multa; sed simplex, ad quod se convertit, totaliter se convertit: ergo cum unum intelligit, non potest in alterum.
 
 4. Item, si cognoscit omnia praesenter: ergo simul scit duo contradictorie opposita; sed quidquid scitur est verum[^7]: ergo duo contradictorie opposita sunt simul vera.
 
@@ -121,11 +125,15 @@ It is asked thirdly, whether God knows all things presentially. And that He does
 
 **On the contrary:**
 
-1. Foreknowledge is only of the future as future: therefore if God knows all things presentially, He foreknows nothing at all; but He does foreknow, therefore etc. If you say that "to foreknow" is said improperly; against this: in foreknowledge there are only two things, namely knowledge and antecedence with respect to the thing known; but it is established that in God there is properly knowledge, and likewise established that in Him there is properly antecedence, since God properly precedes all other things: therefore if He properly knows things other than Himself, then God foreknows other things[^5]: therefore that response is null.
+1. Foreknowledge is only of the future as future: therefore if God knows all things presentially, He foreknows nothing at all; but He does foreknow, therefore etc. If you say that "to foreknow" is said improperly; against this: in foreknowledge there are only two things, namely knowledge and antecedence with respect to the thing known; but it is established that in God there is properly knowledge, and likewise established that in Him there is properly antecedence, since God properly precedes all other things:
+
+<!-- page 696 -->
+
+therefore if He properly knows things other than Himself, then God foreknows other things[^5]: therefore that response is null.
 
 2. Likewise, every present thing, according to the state of its presentiality, is necessary: therefore if God knows all things presentially and always presentially, He knows all things necessarily. As, then, what is present cannot not be, so, if God foreknows something, it is necessary that He has foreknown it, and if He has foreknown it, it will be: therefore it is necessary that it be[^6].
 
-3. Likewise, this is shown by impossibility, for <!-- page 696 -->if He knew all things presentially, then several at once; therefore He turns Himself simultaneously to many; but a simple [agent], to whatever it turns itself, turns itself wholly: therefore when He understands one thing, He cannot [turn] to another.
+3. Likewise, this is shown by impossibility, for if He knew all things presentially, then several at once; therefore He turns Himself simultaneously to many; but a simple [agent], to whatever it turns itself, turns itself wholly: therefore when He understands one thing, He cannot [turn] to another.
 
 4. Likewise, if He knows all things presentially, then He knows simultaneously two contradictory opposites; but whatever is known is true[^7]: therefore two contradictory opposites are simultaneously true.
 
@@ -153,7 +161,11 @@ From these three reasons, joined together, God is said to know all things presen
 
 As to the first question, St. Thomas (*S.* I. q. 14. a. 13, q. 57. a. 3; *S. c. Gent.* I. c. 66. 67; *de Verit.* q. 2. a. 13; I. *Sent.* d. 38. q. unica, c. S.) teaches: «All things which are in time are present to God from eternity, not only in that sense in which He has the *rationes* of things present with Himself, as some say, but because His gaze is borne from eternity over all things, as they are in their presentiality» (*Sum.* I. q. 14. a. 13.). This second reason has displeased many, among whom Peter John Olivi O.F.M. went so far as to censure that opinion as *heretical*. But on the contrary, the censors of Peter John himself reproved this censure as *erroneous* (D'Argentré, *Collectio iudiciorum* tom. I. p. 229, ed. Paris. 1728). Scotus too (here, q. unica, n. 9.) admits only that first reason of presentiality, and teaches that the infinite duration of eternity, which surpasses all time, has a relation of coexistence to future things only in potency, by no means in actuality; since indeed what does not exist can in no way coexist, nor can it be the foundation of a relation of coexistence. Alex. of Hales also favors Scotus (*S.* I. q. 23. m. 4. a. 3.), and not only Durandus and the Nominalists follow him, but also very many later theologians from nearly all schools.
 
-Nonetheless, we reckon St. Thomas's opinion, rightly understood, most true and most worthy of God, and altogether conformed <!-- page 697 -->to the doctrine of St. Augustine, St. Gregory, St. Anselm, and St. Bonaventure. The whole difficulty turns on the right understanding of this profound position. Hence we set down these few notes.
+Nonetheless, we reckon St. Thomas's opinion, rightly understood, most true and most worthy of God, and altogether conformed to the doctrine of St. Augustine, St. Gregory, St. Anselm, and St. Bonaventure.
+
+<!-- page 697 -->
+
+The whole difficulty turns on the right understanding of this profound position. Hence we set down these few notes.
 
 1. The *now* (or present instant) of time is one thing, the *now* of aeviternity another, the *now* of eternity another, as Alex. of Hales well explains (*S.* p. 1. q. 13. m. 9. a. 1. § 3.). It suffices here to say that the *now* of time is an indivisible instant, fleeing swiftly, which couples earlier time with later; the *now* of eternity is eternity itself, which by reason of its infinite simplicity is wholly simultaneous and indivisible, and on this account similar to the indivisible instant of time, but by reason of its unlimited immensity it most eminently embraces in itself and surpasses all the durations of time and of aeviternity.
 

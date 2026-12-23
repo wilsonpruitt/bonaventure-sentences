@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 261 -->
 
 ### ARTICULUS I. *De congruitate naturae assumtae quoad genus.*
@@ -61,9 +62,11 @@ Prima est propter conservandam *rectitudinem iustitiae,* ut videlicet eiusdem ge
 
 Secunda est propter manifestandam *dulcedinem misericordiae,* ut videlicet ipse Dominus, qui ab homine contemptus fuerat tanquam ab adversario et inimico, ipse idem generi humano uniretur in Christo in unitatem personae; in quo manifestatur mira Dei condescensio in hoc, quod ipse genus humanum sibi inimicum coniungere voluit in indissolubile vinculum, iuxta illud quod dicitur ad Romanos quinto[^p262-10]: *Commendat autem caritatem suam Deus* etc.
 
+Tertia ratio est ad declarandam *ordinationem sapientiae,* quae quidem ordinatio nullo potest infringi vitio. Decreverat enim Deus et ordinaverat, ut genus humanum totum multiplicaretur et disseminaretur ex uno, propter repraesentationem illius
+
 <!-- page 263 -->
 
-Tertia ratio est ad declarandam *ordinationem sapientiae,* quae quidem ordinatio nullo potest infringi vitio. Decreverat enim Deus et ordinaverat, ut genus humanum totum multiplicaretur et disseminaretur ex uno, propter repraesentationem illius universalis principii, quod Deus est; nec hoc per peccatum infringi debuit: et ideo Christus, *mediator Dei et hominum*[^p263-1], homo verus, non aliunde, sed de massa totius generis humani debuit formari.
+universalis principii, quod Deus est; nec hoc per peccatum infringi debuit: et ideo Christus, *mediator Dei et hominum*[^p263-1], homo verus, non aliunde, sed de massa totius generis humani debuit formari.
 
 Quarta vero ratio est ad conservandam *altitudinem humanae naturae,* quam Deus in tanta dignitate condiderat, ut nulli alii generi creaturae, sed soli Deo esset obnoxia. Si ergo non modicum est obnoxia Redemptori, decens est, ut Redemptor aut solum esset Deus, aut si haberet in se genus naturae creatae, hoc esset de genere illius massae, quae ortum habet a lumbis Adae.
 
@@ -77,13 +80,15 @@ Propter has igitur quatuor rationes congruentiae, quae apparent manifeste et a v
 
 4. Ad illud quod obiicitur, quod debitum parentum imputatur proli; dicendum, quod hoc verum est, cum proles succedit parentibus in hereditate; et quoniam Christus a parentibus concupiscentiam non hereditavit, per quam homo obligatur[^p263-8] poenae; hinc est, quod nullius poenae fuit debitor, sed liberalis et voluntarius persolutor.
 
-<!-- page 264 -->
-
 ### SCHOLION.
 
 **I.** Duae huius articuli quaestiones continuant disputationem de congruitate incarnationis ex parte rei assumtae, quae inchoata est supra d. 2. a. I. q. 1–4. Cum opera Dei omnia sint maxime congrua, respectu habito ad eorum finem, de ipsis conclusionibus non potest esse dubium, nec de principalibus rationibus congruentiae.
 
-De I. quaestione: Alex. Hal., S. p. III. q. 2. m. 8. — Scot. tangit rem in utroque Scripto d. 20. q. unica. — S. Thom., III. Sent. d. 2. q. 1. a. 2. quaestiunc. 2; S. III. q. 4. a. 6. — B. Albert., hic a. 2. — Petr. a Tar., II. Sent. d. 2. q. I. a. 2. — Richard. a Med., hic a. I. q. I. — Durand. hic q. 3. — Dionys. Carth., de hac et seq. q. hic q. 3. — Biel, de hac et seqq. qq. hic q. unica.
+De I. quaestione: Alex. Hal., S. p. III. q. 2. m. 8. — Scot. tangit rem in utroque Scripto d. 20. q. unica. — S. Thom., III. Sent. d. 2. q. 1. a. 2. quaestiunc. 2; S. III. q. 4. a. 6. — B. Albert., hic a. 2.
+
+<!-- page 264 -->
+
+— Petr. a Tar., II. Sent. d. 2. q. I. a. 2. — Richard. a Med., hic a. I. q. I. — Durand. hic q. 3. — Dionys. Carth., de hac et seq. q. hic q. 3. — Biel, de hac et seqq. qq. hic q. unica.
 
 De seq. (2.) quaestione: Alex. Hal., loc. cit. m. 9. — S. Thom., Comment. loc. cit. quaestiunc. 3. — B. Albert., hic a. 4. — Petr. a Tar. rem tangit loc. cit. ad 3. — Richard. a Med., hic a. I. q. 2.
 

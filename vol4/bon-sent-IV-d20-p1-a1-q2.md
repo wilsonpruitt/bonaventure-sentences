@@ -24,6 +24,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 519 -->
 
 ### Quaestio II. *Utrum poena purgatorii sit maxima poenarum temporalium.*
@@ -45,13 +46,15 @@ Secundo quaeritur, utrum poena purgatoria sit maxima poenarum temporalium. Et qu
 **Contra:**
 1. Deus retribuit unicuique secundum meritum suum, unde proportionaliter respondet poena reatui; sed cum quis moritur, reatus non intenditur: ergo nec poena debet intendi: ergo nec debet esse maior in futuro quam in praesenti.
 
-2. Item, quanto aliquid magis est passibile, adiunctum punienti magis patitur et gravius punitur[^3]; sed coniunctum magis est passibile quam anima secundum se: ergo adiunctum affligenti magis patitur. Ergo si punitur coniunctum in praesenti, et in futuro anima separata: patet etc.
+2. Item, quanto aliquid magis est passibile, adiunctum punienti magis patitur et gravius punitur[^3]; sed coniunctum magis est passibile quam anima secundum se: ergo adiunctum affligenti
+
+<!-- page 520 -->
+
+magis patitur. Ergo si punitur coniunctum in praesenti, et in futuro anima separata: patet etc.
 
 3. Item, maior est passio, in qua agens est transmutans et abiiciens, quam ubi alterum horum deficit; sed in purgatorio anima punitur, ita quod non transmutatur, nec aliquid abiicitur, in praesenti autem a corpore fit abiectio[^4]: ergo videtur quod ista poena sit gravior.
 
 4. Item, beatior erit anima, quando glorificabitur, corpore resumto, et similiter miserior, quando punietur, corpore resumto: ergo unio animae ad corpus potius facit ad poenae augmentum quam ad diminutionem: ergo ab oppositis, separatio facit potius ad diminutionem quam ad augmentum: ergo videtur, quod minus graviter puniatur in purgatorio anima separata quam nunc, cum sit coniuncta.
-
-<!-- page 520 -->
 
 > **Conclusio.** Poena purgatorii in suo genere gravior est omni temporali poena, quam modo sustinet anima carni coniuncta.
 
@@ -61,11 +64,11 @@ Ad hoc autem, quod tenemus, intelligendum aliqui voluerunt assignare rationem na
 
 Alii voluerunt assignare rationem partim naturalem, partim supernaturalem. Dixerunt enim, quod animae exutae habent potentias suas expeditas et naturale desiderium habent pertingendi[^8] ad bonum, propter quod sunt creatae; et ulterius, gratia est in eis, quae magis istud desiderium inclinat: et ideo, cum illud bonum sitiant et ab illo retrahantur et quasi incarcerentur, modica poena sensibilis cum hac tristitia est eis maxima. Et pro tanto dicunt, poenam purgatoriam esse maximam. Sicut enim delectationes spirituales sunt intensae multum et praecellunt corporales; ita et tristitia de absentia superexcellit omnem dolorem corporalem[^9]. — Sed certe nec ista ratio bene manuducit, si quis aspiciat. Primum quidem, quia desiderium summi Boni est desiderium, quod habet necessario iunctam secum fruitionem et aliquam realem possessionem; et ideo parit gaudium, unde qui plus desiderat summum Bonum magis ibi delectatur. In hoc enim dissimile est desiderium temporalium et corporalium a desiderio spiritualium, ut ostendit Augustinus in libro Octoginta trium Quaestionum[^10]. Et illud veritatem habet maxime, cum Deus inhabitat per caritatem in anima. Sed secundum istam rationem poena limbi maxima esset et fuisset maxima in sanctis Patribus, ubi creditur fuisse requies sancta. — Ista etiam ratio nihil ad propositum facit, si quis inspiciat, pro eo quod Sancti non de carentia loquuntur, sed de poena afflictiva, sicut de igne sive de flamma purgatoria.
 
-Ideo dicendum, quod ratio huius sumitur ex divina iustitia; et ista est ratio recta, quia quod ignis agat in animam, ut infra[^11] videbitur, non est naturae, sed iustitiae; et ideo, quod magis agat, divinae iustitiae est attribuendum. Quoniam ergo Deus iustus poenam non acceptat, secundum quod punitiva tantum, sed secundum quod plus est in ea ratio ordinis recti; secundum hoc intelligendum, quod est poena assumta et poena inflicta. In poena assumta non tantum placet Deo ordinatio poenae ad culpam, sed ordo et rectitudo quae est in voluntate assumente; in poena inflicta placet[^12] ordinatio poenae ad culpam. Quoniam igitur poena poenitentium in praesenti plus est assumta, poena morientium est inflicta in purgatorio, pro eo quod iam non est tempus agendi, sed recipiendi; ideo modica poena in praesenti plus satisfacit, et magis est de ea contenta divina iustitia quam de magna in futuro;
+Ideo dicendum, quod ratio huius sumitur ex divina iustitia; et ista est ratio recta, quia quod ignis agat in animam, ut infra[^11] videbitur, non est naturae, sed iustitiae; et ideo, quod magis agat, divinae iustitiae est attribuendum. Quoniam ergo Deus iustus poenam non acceptat, secundum quod punitiva tantum, sed secundum quod plus est in ea ratio ordinis recti; secundum hoc intelligendum, quod est poena assumta et poena inflicta. In poena assumta non tantum placet Deo ordinatio poenae ad culpam, sed ordo et rectitudo quae est in voluntate assumente; in poena inflicta placet[^12] ordinatio poenae ad culpam. Quoniam igitur poena poenitentium in praesenti plus est assumta, poena morientium est inflicta in
 
 <!-- page 521 -->
 
-et ideo quasi improportionaliter maiorem exigit, ut ei satisfaciat[^13]. — Exemplum autem potest haberi in istis materialibus debitis. Creditor enim plus acceptat marcam auri quam decem marcas argenti; et poena praesens illi comparata multo pretiosior est in conspectu Dei, quam sit aurum argento in conspectu hominum. — Concedendae igitur sunt rationes probantes, poenam illam graviorem esse.
+purgatorio, pro eo quod iam non est tempus agendi, sed recipiendi; ideo modica poena in praesenti plus satisfacit, et magis est de ea contenta divina iustitia quam de magna in futuro; et ideo quasi improportionaliter maiorem exigit, ut ei satisfaciat[^13]. — Exemplum autem potest haberi in istis materialibus debitis. Creditor enim plus acceptat marcam auri quam decem marcas argenti; et poena praesens illi comparata multo pretiosior est in conspectu Dei, quam sit aurum argento in conspectu hominum. — Concedendae igitur sunt rationes probantes, poenam illam graviorem esse.
 
 1. Ad illud ergo quod obiicitur, quod reatus non augetur; dicendum, quod verum est. Sed reatus poenae melius solvitur de modica poena assumta quam de multa inflicta.
 

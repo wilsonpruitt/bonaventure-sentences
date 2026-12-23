@@ -26,6 +26,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 264 -->
 
 ### QUAESTIO II. *Utrum fuisset congruum assumere Adam.*
@@ -54,9 +55,11 @@ Secundo quaeritur, utrum congruum fuisset, ipsum Adam assumi. Et quod sic, videt
 
 **Respondeo:** Dicendum, quod absque dubio non sic decuit Dei Filium assumere ipsum Adam, sicut aliquam aliam substantiam eiusdem generis, sicut patet ex ipso opere divino.
 
-Et ratio huius est, quia non conveniebat omnium[^p264-9] Creatori, nec conveniebat primo homini, nec expediebat humano generi. Creatori omnium non competebat, ut persona Dei hominem assumeret peccatorem, cum ipse in forma assumta deberet peccatores ceteros iudicare[^p264-10], et tamen nullatenus de peccato argui posse, sive secundum naturam assumentem, sive secundum naturam assumtam, secundum quarum utramque competebat ei potestas iudiciaria. — Primo homini non conveniebat, ut ille qui tantum se deiecerat per culpam, tantum exaltaretur, ut Deus esset. Sufficiebat namque sibi et excedebat, ut saltem ei Deus reconciliaretur, nedum quod ille Deus efficeretur. — Generi etiam humano non expediebat, quia, cum ille homo esset poenae debitor, utpote ille qui reus erat omnium animarum nostrarum[^p265-1], non esset eius passio adeo Deo grata, sicut si omnino esset innocens, et vix etiam sufficeret ad satisfaciendum pro se, nedum quod aliis satisfactionem suam posset communicare. — Concedendae sunt igitur rationes probantes, quod non decuit Filium Dei assumere primum hominem.
+Et ratio huius est, quia non conveniebat omnium[^p264-9] Creatori, nec conveniebat primo homini, nec expediebat humano generi. Creatori omnium non competebat, ut persona Dei hominem assumeret peccatorem, cum ipse in forma assumta deberet peccatores ceteros iudicare[^p264-10], et tamen nullatenus de
 
 <!-- page 265 -->
+
+peccato argui posse, sive secundum naturam assumentem, sive secundum naturam assumtam, secundum quarum utramque competebat ei potestas iudiciaria. — Primo homini non conveniebat, ut ille qui tantum se deiecerat per culpam, tantum exaltaretur, ut Deus esset. Sufficiebat namque sibi et excedebat, ut saltem ei Deus reconciliaretur, nedum quod ille Deus efficeretur. — Generi etiam humano non expediebat, quia, cum ille homo esset poenae debitor, utpote ille qui reus erat omnium animarum nostrarum[^p265-1], non esset eius passio adeo Deo grata, sicut si omnino esset innocens, et vix etiam sufficeret ad satisfaciendum pro se, nedum quod aliis satisfactionem suam posset communicare. — Concedendae sunt igitur rationes probantes, quod non decuit Filium Dei assumere primum hominem.
 
 1. Ad illud ergo quod primo obiicitur in contrarium, quod de genere humano debuit satisfacere; dicendum, quod non est simile, quia potuit aliquis esse de genere hominum, qui communicaret cum hominibus in natura et non communicaret in culpa. Non sic autem est de Adam, quia, ex quo peccavit, necessarium fuit, ipsum peccasse; et si Filius Dei ipsum assumsisset, eum qui poenae debitor erat, assumeret[^p265-2]; ideo non est simile.
 

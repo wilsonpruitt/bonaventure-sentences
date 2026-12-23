@@ -68,11 +68,15 @@ Illud etiam investigari oportet, si abortivi fetus et monstra resurgent, et qual
 
 ## English
 
+<!-- page 904 -->
+
 ### Part I.
 
 #### *Ch. I. On the age and stature of those who rise.*
 
 Now some are wont to inquire and ask whether all will rise in the same age and stature of body. — Certain persons have supposed that all will rise according to the measure of the age and stature of Christ, on this ground, because the Apostle[^p904-n1] says: *Until we all attain unto a perfect man, unto the measure of the age of the fulness of Christ.* — But by these words it is not the same stature that is assigned to those who rise, but the same age. «For all will rise in the same age in which Christ died and rose again, of whatever age they may have died»; but he set down *a man* not to distinguish sex, but to signify the perfection of powers which they will then have; yet not all will obtain the same stature of body. Whence Augustine[^p904-n2]: «Not, he says, in the measure of body or of stature, but of age; because each one will receive his own measure of body, which he either had in youth, even if he died an old man, or would have had, if he was carried off before. But the age will be that to which Christ attained, namely the youthful, about thirty years». For the age of Christ was thirty-two years and three months, in which he died and rose again. «But it is not lawful to say that in the resurrection there accrues to the body a magnitude which it neither had here nor was going to have by living long, nor are greater bodies to be reduced to the measure of the Lord's body. For much of those bodies would perish, since not even a hair is to perish, as the Lord says: *A hair of your head shall not perish*».
+
+<!-- page 905 -->
 
 #### *Ch. II. That whatever was of the substance and nature of the body will rise again, even if not in the same part of the body.*
 
@@ -94,7 +98,11 @@ But if it is asked concerning the bodies of the wicked, how they burn in the fir
 
 #### *Ch. VI. Whether the demons will be burned by bodily fire.*
 
-It is also wont to be asked whether the demons burn in bodily fire. — To which Augustine, answering[^p905-6], says: «Why should we not say that, although in wondrous yet true ways, even incorporeal spirits can be afflicted by the pain of bodily fire, if the spirits of men, even they themselves incorporeal, were both able now to be enclosed in bodily members and will then be able to be bound inseparably by the chains of their bodies»? «That Gehenna, which is called the pool of fire and brimstone, will be a bodily fire and will torment <!-- page 906 -->the bodies of the damned, of men, or of demons—but the solid bodies of men, the airy bodies of demons. For there will be one fire for both, as the Truth says». And if it is asked concerning this fire, of what sort or where it is; Augustine answers thus: «Of what kind the eternal fire is, and in what part of the world or of things it is to be, I think no man knows, unless perhaps to whom the divine Spirit reveals it».
+It is also wont to be asked whether the demons burn in bodily fire. — To which Augustine, answering[^p905-6], says: «Why should we not say that, although in wondrous yet true ways, even incorporeal spirits can be afflicted by the pain of bodily fire, if the spirits of men, even they themselves incorporeal, were both able now to be enclosed in bodily members and will then be able to be bound inseparably by the chains of their bodies»? «That Gehenna, which is called the pool of fire and brimstone, will be a bodily fire and will torment
+
+<!-- page 906 -->
+
+the bodies of the damned, of men, or of demons—but the solid bodies of men, the airy bodies of demons. For there will be one fire for both, as the Truth says». And if it is asked concerning this fire, of what sort or where it is; Augustine answers thus: «Of what kind the eternal fire is, and in what part of the world or of things it is to be, I think no man knows, unless perhaps to whom the divine Spirit reveals it».
 
 #### *Ch. VII. Whether souls without bodies feel material fire.*
 

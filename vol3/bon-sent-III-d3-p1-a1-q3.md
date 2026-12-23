@@ -25,6 +25,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 70 -->
 
 ### Quaestio III. *Utrum beata Virgo sanctificata fuerit ante nativitatem.*
@@ -45,7 +46,11 @@ Tertio quaeritur, utrum beata Virgo sanctificata fuerit ante nativitatem. Et quo
 
 3. Item, nulla proprietas perimitur, quamdiu habet continuitatem cum sua causa; sed anima contrahit originale a parentibus[^7]: ergo quamdiu proles iuncta est matri, non videtur, quod ab originali peccato possit mundari: ergo nec sanctificari.
 
-4. Item, *esse ordinatum* praesupponit *esse distinctum*[^8]; sed gratia sanctificationis praesupponit esse distinctum: ergo nulli potest conferri nisi habenti esse discretum: ergo quamdiu proles coniuncta est matri, non videtur posse sanctificari.
+4. Item, *esse ordinatum* praesupponit *esse distinctum*[^8]; sed gratia sanctificationis praesupponit
+
+<!-- page 71 -->
+
+esse distinctum: ergo nulli potest conferri nisi habenti esse discretum: ergo quamdiu proles coniuncta est matri, non videtur posse sanctificari.
 
 5. Item, sanctificari in utero est effectus cognitus soli Deo, ergo de nullo Sancto asserendum est esse sanctificatum in utero, nisi de eo, de quo expresse legitur in Scriptura tradita a Spiritu sancto; sed hoc non legitur de Virgine: ergo etc.
 
@@ -56,8 +61,6 @@ Tertio quaeritur, utrum beata Virgo sanctificata fuerit ante nativitatem. Et quo
 > Beata Virgo fuit in utero et ante nativitatem sanctificata.
 
 **Respondeo:** Dicendum, quod pro indubitanti habet hoc Ecclesia, videlicet quod beata Virgo fuerit in utero sanctificata. Et illud patet ex hoc, quod eius nativitatem tota Ecclesia celebrat, quod non faceret, nisi sanctificata esset.
-
-<!-- page 71 -->
 
 Si autem quaeratur, qua die vel hora sanctificata fuerit, hoc ignoratur; probabiliter tamen creditur, quod cito post infusionem animae fuerit facta infusio gratiae. — Quidquid tamen sit de hora, pro certo[^9] habendum est, quod ante nativitatem sanctificata fuerit. Licet enim hoc expresse non habeatur in Scriptura, haberi tamen potest ex his quae in Scriptura leguntur. In Scriptura namque non legitur, quia, cum Evangelia inchoentur[^10] a Ioanne, qui fuit consummatio Prophetarum et initium Legis novae; et beata Virgo nata et concepta fuit ante Ioannem; ideo nihil habetur de eius nativitate, vel sanctificatione in Evangeliis. — Habetur tamen[^11] in novo, sive in veteri Testamento, unde sanctificatio eius potest elici. In novo habetur de sanctificatione Ioannis, in veteri de sanctificatione Ieremiae; quorum uterque legitur in utero fuisse sanctificatus. Et ex hoc quasi *a minori* colligitur, hoc beatae Virgini fuisse concessum; quia, sicut dicit Bernardus, « quod aliis legitur fuisse collatum, non est credendum Virgini fuisse negatum », maxime cum sanctitas Virginis excedat Ieremiae et Ioannis puritatem et virginitatem[^12]. In aliis fuit virginitas, in hac cum virginitate fecunditas. Et si illi sanctificati fuerunt in utero, quia ad Sanctum Sanctorum secundum expressionem prophetiae accesserunt magis, quanto magis illa in utero sanctificari debuit, quae Deum in utero portavit? Ioannes namque inter ceteros de Domino prophetavit, quia in matris utero ad adventum Domini exsultavit, et postmodum suo digito ostendit[^13]. Ieremias etiam prius Ioanne expressius prophetavit, cum dixit: *Novum faciet Dominus super terram, mulier circumdabit virum*, trigesimo primo. In hoc namque quod dicit: *Novum faciet Dominus super terram*, datur intelligi, quod non ex virili semine; et quod ille quem circumdabit, non erat purus homo, quia neutrum esset novum. Et in hoc totum comprehendit, quod dicit Isaias[^14]: *Ecce Virgo concipiet* etc. In hoc autem quod subiungit: *Et circumdabit virum*, dat intelligere, Christum ab instanti conceptionis fuisse perfectum gratia et sapientia. — Prophetavit nihilominus facto; quasi enim[^15] omnia gesta sua signa fuerunt dominicae passionis. — Et propterea de his duobus legitur specialiter, quod fuerunt sanctificati; et per hos duos datur manifeste intelligi sanctificatio beatae Virginis.
 
@@ -76,6 +79,7 @@ Si quis autem velit dicere, quod aliis Sanctis convenit sanctificatio ex utero, 
 ---
 
 ## English
+
 <!-- page 70 -->
 
 ### Question III. *Whether the Blessed Virgin was sanctified before her birth.*
@@ -96,7 +100,11 @@ Thirdly it is asked whether the Blessed Virgin was sanctified before her birth. 
 
 3. Likewise, no property is destroyed so long as it has continuity with its cause; but the soul contracts original [sin] from its parents[^7]: therefore, so long as the offspring is joined to the mother, it does not seem that it can be cleansed from original sin: therefore neither can it be sanctified.
 
-4. Likewise, *ordered being* presupposes *distinct being*[^8]; but the grace of sanctification presupposes distinct being: therefore it can be conferred on none except one having discrete being: therefore, so long as the offspring is joined to the mother, it does not seem able to be sanctified.
+4. Likewise, *ordered being* presupposes *distinct being*[^8]; but the grace of sanctification presupposes distinct being:
+
+<!-- page 71 -->
+
+therefore it can be conferred on none except one having discrete being: therefore, so long as the offspring is joined to the mother, it does not seem able to be sanctified.
 
 5. Likewise, to be sanctified in the womb is an effect known to God alone, therefore it is to be asserted of no Saint that he was sanctified in the womb, except of one of whom it is expressly read in Scripture handed down by the Holy Spirit; but this is not read of the Virgin: therefore etc.
 
@@ -107,8 +115,6 @@ Thirdly it is asked whether the Blessed Virgin was sanctified before her birth. 
 > The Blessed Virgin was sanctified in the womb and before her birth.
 
 **I respond:** It must be said that the Church holds this as beyond doubt, namely that the Blessed Virgin was sanctified in the womb. And this is clear from this, that the whole Church celebrates her birth, which it would not do unless she had been sanctified.
-
-<!-- page 71 -->
 
 But if it is asked on what day or at what hour she was sanctified, this is unknown; yet it is probably believed that soon after the infusion of the soul the infusion of grace took place. — Yet whatever may be the case regarding the hour, it must be held for certain[^9] that she was sanctified before her birth. For although this is not expressly had in Scripture, it can nonetheless be had from those things which are read in Scripture. For in Scripture it is not read, because, since the Gospels begin[^10] from John, who was the consummation of the Prophets and the beginning of the new Law; and the Blessed Virgin was born and conceived before John; therefore nothing is had concerning her birth or sanctification in the Gospels. — It is had, nonetheless[^11], in the new, or in the old Testament, whence her sanctification can be drawn out. In the new there is found the sanctification of John, in the old the sanctification of Jeremiah; both of whom are read to have been sanctified in the womb. And from this it is gathered as it were *from the lesser* that this was granted to the Blessed Virgin; because, as Bernard says, « what is read to have been conferred on others is not to be believed to have been denied to the Virgin », especially since the holiness of the Virgin exceeds the purity and virginity of Jeremiah and John[^12]. In the others there was virginity, in her, fecundity together with virginity. And if they were sanctified in the womb, because they drew nearer to the Holy of Holies according to the expression of prophecy, how much more ought she to be sanctified in the womb who carried God in her womb? For John among the rest prophesied of the Lord, because in his mother's womb he leaped at the coming of the Lord, and afterward pointed Him out with his finger[^13]. Jeremiah too prophesied more expressly before John, when he said: *The Lord will create a new thing upon the earth, a woman shall compass a man*, in chapter thirty-one. For in this, that he says: *The Lord will create a new thing upon the earth*, it is given to be understood that it was not from male seed; and that He whom she shall compass was not pure man, since neither would be a new thing. And in this he comprehends all that Isaiah says[^14]: *Behold, a Virgin shall conceive* etc. But in this, that he adds: *And she shall compass a man*, he gives to understand that Christ from the instant of His conception was perfect in grace and wisdom. — He prophesied nonetheless by deed; for as it were[^15] all his deeds were signs of the Lord's Passion. — And therefore concerning these two it is read in particular that they were sanctified; and through these two the sanctification of the Blessed Virgin is given manifestly to be understood.
 

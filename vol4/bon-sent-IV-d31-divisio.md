@@ -23,6 +23,7 @@ format_version: 1
 ---
 
 ## Latin
+
 <!-- page 716 -->
 
 ### COMMENTARIUS IN DISTINCTIONEM XXXI.
@@ -36,9 +37,11 @@ Supra egit Magister de causa formali et efficiente coniugii. Hic agit de causa f
 
 Prima pars habet duas. In prima determinat, quae et quot sint bona coniugii. In secunda vero determinat, qualiter per ea excusatur coitus, ibi: *Cum igitur haec tria bona in aliquo* etc.
 
-Prima pars habet tres partes. In prima determinat, quae et quot sint bona coniugii. In secunda, qualiter se habeant ad matrimonium, utrum sint separabilia, an inseparabilia, ibi: *Et est sciendum, ab aliquibus contrahi coniugium.* In tertia removet duo dubia incidentia, ibi: *Solet quaeri, cum masculus et femina* etc.
+Prima pars habet tres partes. In prima determinat, quae et quot sint bona coniugii. In secunda, qualiter se habeant ad matrimonium, utrum sint
 
 <!-- page 717 -->
+
+separabilia, an inseparabilia, ibi: *Et est sciendum, ab aliquibus contrahi coniugium.* In tertia removet duo dubia incidentia, ibi: *Solet quaeri, cum masculus et femina* etc.
 
 *Cum igitur haec tria bona in aliquo coniugio* etc. Haec est secunda pars, in qua agitur, quomodo bona coniugii excusant illum actum, et habet haec pars tres particulas. In prima determinat, per quem modum excusant. In secunda vero determinat quandam auctoritatem Apostoli, quae videtur esse contraria, ibi: *Sed si concubitus, qui fit causa prolis* etc. In tertia determinat quandam auctoritatem Gregorii, ibi: *Sed forte aliquis dicet* etc. Et sic duo principaliter determinat Magister in hac distinctione.
 
@@ -64,6 +67,7 @@ Tertio quaeritur de necessitate horum bonorum.
 ---
 
 ## English
+
 <!-- page 716 -->
 
 ### COMMENTARY ON DISTINCTION XXXI.
@@ -77,9 +81,11 @@ Above, the Master treated of the formal and efficient cause of marriage. Here he
 
 The first part has two [members]. In the first he determines what and how many are the goods of marriage. In the second he determines how through them coitus is excused, there: *When therefore these three goods are in some [marriage],* etc.
 
-The first part has three parts. In the first he determines what and how many are the goods of marriage. In the second, how they are related to matrimony, whether they are separable or inseparable, there: *And it must be known that by some persons marriage is contracted.* In the third he removes two incidental doubts, there: *It is wont to be asked, when male and female,* etc.
+The first part has three parts. In the first he determines what and how many are the goods of marriage. In the second, how they are related to matrimony,
 
 <!-- page 717 -->
+
+whether they are separable or inseparable, there: *And it must be known that by some persons marriage is contracted.* In the third he removes two incidental doubts, there: *It is wont to be asked, when male and female,* etc.
 
 *When therefore these three goods are in some marriage,* etc. This is the second part, in which it is treated how the goods of marriage excuse that act; and this part has three little parts. In the first he determines by what mode they excuse. In the second he determines a certain authority of the Apostle which seems to be contrary, there: *But if the coitus which takes place for the sake of offspring,* etc. In the third he determines a certain authority of Gregory, there: *But perhaps someone will say,* etc. And thus the Master principally determines two things in this distinction.
 
