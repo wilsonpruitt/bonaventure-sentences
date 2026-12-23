@@ -8437,6 +8437,10 @@ KNOWN_TOTALS_VOL9 = {
     528: 12,  # nn. 1-3 marcus s2, nn. 4-12 s3
     529: 8,  # marcus s3
     530: 16,  # nn. 1-10 marcus s3, nn. 11-16 philippus-iacobus
+    531: 12,  # philippus-iacobus (n. 6 runs over the gutter)
+    532: 13,  # philippus-iacobus
+    533: 13,  # philippus-iacobus
+    534: 10,  # translatio-francisci
 }
 
 KNOWN_TOTALS_BY_VOL = {

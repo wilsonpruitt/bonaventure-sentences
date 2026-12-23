@@ -1503,6 +1503,14 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-marcus-s1", "apparatus:p521-7", "p521-7", "Ps 45:4", "Ps 45:5",
+     "p. 521 n. 7 prints `Psalm. 45, 4`; the body quotes `sanctificavit tabernaculum suum Altissimus`, Ps 45:5"),
+    ("bon-ssanct-philippus-iacobus", "apparatus:p533-2", "p533-2", "Ps 54:21", "Ps 54:22",
+     "p. 533 n. 2 prints `Ps. 54, 21`; the body quotes `Molliti sunt sermones eius super oleum`, Ps 54:22"),
+    ("bon-ssanct-philippus-iacobus", "apparatus:p533-6", "p533-6", "Ps 4:7", "Ps 4:8",
+     "p. 533 n. 6 prints `Ps. 4, 7`; the body quotes `A fructu frumenti, vini et olei sui multiplicati sunt`, Ps 4:8"),
+    ("bon-ssanct-philippus-iacobus", "apparatus:p533-10", "p533-10", "Ps 88:20", "Ps 88:21",
+     "p. 533 n. 10 prints `Psalm. 88, 20`; the body quotes `Inveni David servum meum`, Ps 88:21"),
     ("bon-ssanct-antonius", "apparatus:p536-4", "p536-4", "Ps 9:9", "Ps 9:10",
      "p. 536 n. 4 prints `Psalm. 9, 9`; the body quotes `Et factus est refugium pauperi`, Ps 9:10"),
     ("bon-ssanct-antonius", "apparatus:p536-8", "p536-8", "Ps 21:26", "Ps 21:27",
@@ -1681,6 +1689,8 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-philippus-iacobus", "apparatus:p532-3", "ibid.", "unbind"),  # Aristotle, Meteorology IV
+    ("bon-ssanct-philippus-iacobus", "apparatus:p531-2", "ibid.", "unbind"),  # Boethius, Consolation
     ("bon-ssanct-petrus-paulus-s3", "latin_body", "ibid", "unbind-all"),  # Matth 4:18-22 (in p553-7) and `et ibidem: Cupio dissolvi`, Phil 1:23 (in p554-5), not Matth 8
     ("bon-ssanct-vincentius", "apparatus:p512-8", "ibid.", "unbind"),  # Gregory, Moralia VI, not John 12,24
     ("bon-ssanct-mathias-s2", "latin_body", "ibid", "retarget", "Prov 24:30"),  # `dicitur ibidem: Per agrum hominis pigri` follows Proverbs 12 (p519-2), not Gen 1
@@ -1886,6 +1896,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-translatio-francisci", "apparatus:p534-1", "pag. 469",
+     "`Lecoy (La chaire Française etc. pag. 469)` is a page of Lecoy de la Marche's book, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-marcus-s1", "apparatus:p519-4", "pag. 298",
      "`P. Fidelis a Fanna, Ratio novae collectionis etc. pag. 298` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-marcus-s1", "apparatus:p519-4", "pag. 269",
