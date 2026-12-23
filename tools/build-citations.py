@@ -1496,6 +1496,8 @@ def _skip_as_antecedent(p):
 # record; a stale or ambiguous entry is itself reported. Add a row only for a slip
 # a chunk's Notes have recorded and a gate has ruled on.
 PRINTED_SLIPS = [
+    ("bon-stemp-post-pentecosten-13-s1", "apparatus:p405-5", "p405-5", "Ps 43:3", "Ps 42:3",
+     "p. 405 n. 5 prints `Ps. 43, 3`; the body quotes `adducat ... ad montem sanctum tuum`, Ps 42:3"),
     # chunk, section, anchor, target as filed, the passage meant, where recorded
     ("bon-sap-c1", "apparatus:p115-6", "p115-6", "Iob 6:2", "Iob 6:25",
      "ruling 37 — p. 115 n. 6 prints `Iob 6, 2`"),
@@ -1574,6 +1576,8 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-stemp-post-pentecosten-12-s1", "apparatus:p399-2", "ibid.", "unbind"),  # `Bonav., ibid. dub. II. et III.` is II Sent. d. 17, not Exod 3,8
+    ("bon-stemp-post-pentecosten-14-s1", "latin_body", "ibid", "unbind"),  # `ibidem: Quid cunctamur` is Augustine, Confessions VI, not Proverbs 2
     ("bon-stemp-post-pentecosten-9-s2", "latin_body", "ibid", "unbind"),  # `et ibidem: Intret in conspectu tuo` is Psalm 87, not 1 Peter 4,7; p391-7 carries it
     ("bon-stemp-pentecoste-s10", "apparatus:p346-2", "ibid.", "unbind"),  # the opusculum de Triplici Via, not Isa 4,4
     ("bon-stemp-resurrectio-s3", "latin_body", "ibid", "unbind"),  # `sequitur ibidem decimo quinto` is 2 Kings 15, not 14; p278-12 carries both
