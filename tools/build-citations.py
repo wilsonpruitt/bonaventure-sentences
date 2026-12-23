@@ -1503,6 +1503,26 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-angeli-s3", "apparatus:p620-2", "p620-2", "Ps 35:3", "Ps 35:4",
+     "p. 620 n. 2 prints `Ps. 35, 3`; the body quotes `Noluit intelligere, ut bene ageret`"),
+    ("bon-ssanct-angeli-s3", "apparatus:p620-2", "p620-2", "Ps 57:4", "Ps 57:5",
+     "p. 620 n. 2 prints `Ps. 57, 4`; the verse of the deaf asp is Ps 57:5"),
+    ("bon-ssanct-angeli-s4", "apparatus:p621-8", "p621-8", "Ps 33:7", "Ps 33:8",
+     "p. 621 n. 8 prints `Ps. 33, 7`; the body quotes `Immittet Angelus Domini`"),
+    ("bon-ssanct-angeli-s5-a", "apparatus:p624-4", "p624-4", "Ps 44:1", "Ps 44:2",
+     "p. 624 n. 4 prints `Psalm. 44, 1`; the body quotes `Eructavit cor meum verbum bonum`"),
+    ("bon-ssanct-angeli-s5-b", "apparatus:p630-4", "p630-4", "Ps 33:7", "Ps 33:8",
+     "p. 630 n. 4 prints `Psalm. 33, 7. seq.`; the body quotes `Immittet Angelus Domini`"),
+    ("bon-ssanct-angeli-s2", "apparatus:p618-9", "p618-9", "Ps 137:2", "Ps 137:1",
+     "p. 618 n. 9 prints `Psalm. 137, 2`; the thema `In conspectu Angelorum psallam tibi` is Ps 137:1"),
+    ("bon-ssanct-angeli-s5-b", "apparatus:p630-1", "p630-1", "Ps 137:2", "Ps 137:1",
+     "p. 630 n. 1 prints `Psalm. 137, 2`; the body quotes `In conspectu Angelorum psallam tibi`, Ps 137:1, and the first word of v. 2"),
+    ("bon-ssanct-angeli-s5-b", "latin_body", "p628-1", "Isai 53:53", "Isai 53:2",
+     "p. 628 n. 1 prints `Vers. 53, 2. seqq.` for `Cap. 53, 2`; the body names Isaias 53"),
+    ("bon-ssanct-angeli-s5-b", "latin_body", "", "Ioan 21", "Apoc 21:10",
+     "a wrong binding, NOT a slip of the print: `In Apocalypsi dicit Ioannes, vigesimo primo` is the Apocalypse (p629-4)"),
+    ("bon-ssanct-angeli-s5-b", "apparatus:p627-4", "p627-4", "Luc 1:4", "Luc 1:48",
+     "p. 627 n. 4 prints `Luc. 1, 4.`; the body quotes `Quia respexit humilitatem ancillae suae`, Luke 1:48"),
     ("bon-ssanct-omnes-sancti-s1", "apparatus:p598-7", "p598-7", "Ps 45:4", "Ps 45:5",
      "p. 598 n. 7 prints `Psalm. 45, 4. seq.`; the body quotes `Sanctificavit tabernaculum suum Altissimus`, Ps 45:5"),
     ("bon-ssanct-omnes-sancti-s1", "apparatus:p600-4", "p600-4", "Ps 20:4", "Ps 20:5",
@@ -1972,6 +1992,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-angeli-s5-a", "apparatus:p622-2", "pag. 395",
+     "`la Scienza e la fede, volum. 76. pag. 395. seqq.` is a page of a Neapolitan periodical, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-angeli-s1-b", "apparatus:p615-6", "pag. 20",
      "`Bonav., II. Sent. pag. 20, notam 4` is a page of Tome II (the Commentary on II Sent.), not of Tome IX. NOT a printed slip."),
     ("bon-ssanct-omnes-sancti-s2", "apparatus:p600-10", "pag. 164",

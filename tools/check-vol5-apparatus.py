@@ -8505,6 +8505,19 @@ KNOWN_TOTALS_VOL9 = {
     616: 10,  # angeli-s1-b (n. 5 runs over the gutter)
     617: 7,  # angeli-s1-b
     618: 10,  # nn. 1-7 angeli-s1-b, nn. 8-10 angeli-s2
+    619: 10,  # nn. 1-8 angeli-s2, nn. 9-10 angeli-s3
+    620: 12,  # nn. 1-5 angeli-s3, nn. 6-12 angeli-s4
+    621: 10,  # angeli-s4
+    622: 5,  # n. 1 angeli-s4, nn. 2-5 angeli-s5-a (n. 2 runs over the gutter)
+    623: 5,  # angeli-s5-a
+    624: 6,  # angeli-s5-a
+    625: 5,  # angeli-s5-a
+    626: 8,  # nn. 1-5 angeli-s5-a, nn. 6-8 its -b
+    627: 4,  # angeli-s5-b
+    628: 11,  # angeli-s5-b
+    629: 7,  # angeli-s5-b
+    630: 7,  # angeli-s5-b
+    631: 3,  # angeli-s5-b (the end of the Sermones de sanctis)
 }
 
 KNOWN_TOTALS_BY_VOL = {
