@@ -1,3 +1,5 @@
+**STATUS 2026-12-23: everything listed here has been put back or settled against the page images. Kept as the record of what was found.**
+
 # Vols I-IV: printed text that is not in our files (found 2026-12-23)
 
 How it was found: `tools/fix-page-marks.py` could not place Vol I p. 228; the reverse check (`tools/find-missing-text.py`, after

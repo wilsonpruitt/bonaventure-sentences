@@ -1851,6 +1851,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-sent-IV-d10-p1-a1-q1", "apparatus:p217-10", "loc. cit.", "unbind-all"),  # Innocent III
     ("bon-sent-II-d13-a3-q1", "apparatus:p326-5", "loc. cit.", "unbind-all"),  # Augustine
     ("bon-sent-II-d28-a2-q3", "apparatus:p690-1", "ibid.", "unbind-all"),  # Bernard, On Grace and Free Choice
     ("bon-sent-IV-d11-p1-a1-q5", "apparatus:p249-12", "ibid.", "unbind-all"),  # the same work of Aristotle

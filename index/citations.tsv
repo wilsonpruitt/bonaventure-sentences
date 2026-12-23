@@ -1,5 +1,6 @@
 chunk_id	volume	section	anchor_label	class	subclass	raw_text	normalized_target	confidence	resolution	ibid_resolved	antecedent	anchor
-bon-sent-I-d1-a1-q1	1	apparatus:13	13	crossref	relative-bare	ibid.			unresolvable			
+bon-sent-I-d1-a1-q1	1	scholion		authority	authority:Scot.	I. Sent. d. 1. q. 3.			excluded			
+bon-sent-I-d1-a1-q1	1	apparatus:13	13	authority	anaphor->authority:Scot.	ibid.			excluded	yes	I. Sent. d. 1. q. 3.	
 bon-sent-I-d1-a1-q2	1	scholion		crossref	relative-bare	loc. cit.			unresolvable			
 bon-sent-I-d1-a1-q2	1	apparatus:5	5	crossref	relative-bare	ibid			unresolvable			
 bon-sent-I-d1-a1-q2	1	apparatus:14	14	crossref	relative	infra d. 17. p. 1. q. 2.	bon-sent-I-d17-p1-a1-q2		chunk			
@@ -197,13 +198,11 @@ bon-sent-I-d14-a2-q1	1	apparatus:3	3	crossref	relative	infra d. 18. q. 1.	bon-se
 bon-sent-I-d14-a2-q2	1	latin_body	11	scripture	body-ordinal	Ioannis vigesimo	Ioan 20:22	B	verse			
 bon-sent-I-d14-a2-q2	1	latin_body		scripture	body-ordinal	Actuum octavo	Act 8	C	chapter			
 bon-sent-I-d14-a2-q2	1	scholion		crossref	relative	supra d. 3. p. 1. q. 2.	bon-sent-I-d3-p1-a1-q2		chunk			
-bon-sent-I-d14-a2-q2	1	scholion		crossref	logical	II. Sent. d. 16. q. 1.	bon-sent-II-d16-a1-q1+bon-sent-II-d16-a2-q1		ambiguous			
-bon-sent-I-d14-a2-q2	1	scholion		crossref	logical	II. Sent. d. 26. a. 1. q. 4.	bon-sent-II-d26-a1-q4		chunk			
+bon-sent-I-d14-a2-q2	1	scholion		crossref	logical	II. Sent. d. 16. a. 2. q. 3.	bon-sent-II-d16-a2-q3		chunk			
 bon-sent-I-d14-a2-q2	1	apparatus:4	4	crossref	relative	supra d. 7. q. 2.	bon-sent-I-d7-a1-q2		chunk			
 bon-sent-I-d14-a2-q2	1	apparatus:5	5	crossref	relative	supra d. 9.	I:d9		distinctio			
 bon-sent-I-d14-a2-q2	1	apparatus:12	12	scripture	body-book-note	Cap. 8, 17	Act 8:17	B	verse			
 bon-sent-I-d14-a2-q2	1	apparatus:18	18	scripture	apparatus-explicit	Psalm. 38, 6	Ps 38:6	A	verse			
-bon-sent-I-d14-a2-q2	1	apparatus:28	28	crossref	relative	supra d. 3. p. 1.	I:d3		distinctio			
 bon-sent-I-d14-dubia	1	latin_body	6	scripture	body-ordinal	ad Corinthios primo	1Cor 1	C	chapter			
 bon-sent-I-d14-dubia	1	latin_body	12	scripture	body-ordinal	Matthaei decimo	Matth 10:1	B	verse			
 bon-sent-I-d14-dubia	1	latin_body	13	scripture	body-ordinal	Ioannis vigesimo	Ioan 20:22	B	verse			
@@ -402,9 +401,9 @@ bon-sent-I-d17-p2-a1-q2	1	scholion		authority	authority:Bonav.	II. Sent. d. 27. 
 bon-sent-I-d17-p2-a1-q2	1	apparatus:12	12	crossref	relative	supra d. 1. a. 2. q. 1.	bon-sent-I-d1-a2-q1		chunk			
 bon-sent-I-d17-p2-a1-q3	1	apparatus:27	27	crossref	logical	IV. Sent. d. 17. q. 1.	bon-sent-IV-d17-p1-a1-q1+bon-sent-IV-d17-p1-a2-q1+bon-sent-IV-d17-p2-a1-q1+bon-sent-IV-d17-p2-a2-q1+bon-sent-IV-d17-p3-a1-q1+bon-sent-IV-d17-p3-a2-q1		ambiguous			
 bon-sent-I-d17-p2-a1-q4	1	latin_body	15	scripture	body-ordinal	Matthaei vigesimo quinto	Matth 25:15	B	verse			
-bon-sent-I-d17-p2-a1-q4	1	scholion		crossref	logical	III. Sent. d. 13. q. 1.	bon-sent-III-d13-a1-q1+bon-sent-III-d13-a2-q1		ambiguous			
+bon-sent-I-d17-p2-a1-q4	1	scholion		crossref	relative-bare	loc. cit.			unresolvable			
 bon-sent-I-d17-p2-a1-q4	1	scholion		authority	authority:Scot.	III. Sent. d. 13. q. 1.			excluded			
-bon-sent-I-d17-p2-a1-q4	1	scholion		authority	authority:Albert.	I. Sent. d. 17. a. 3.			excluded			
+bon-sent-I-d17-p2-a1-q4	1	scholion		authority	authority:Albert.	I. Sent. d. 44. a. 5.			excluded			
 bon-sent-I-d17-p2-a1-q4	1	apparatus:4	4	scripture	apparatus-explicit	Deut. 32, 4	Deut 32:4	A	verse			
 bon-sent-I-d17-p2-a1-q4	1	apparatus:16	16	crossref	relative	infra d. 44. dub. 3	bon-sent-I-d44-dubia		chunk			dub-3
 bon-sent-I-d17-p2-a1-q4	1	apparatus:16	16	crossref	logical	III. Sent. d. 13. a. 1. q. 3.	bon-sent-III-d13-a1-q3		chunk			
@@ -434,7 +433,7 @@ bon-sent-I-d18-a1-q5	1	scholion		crossref	relative	infra d. 26. q. 4.	bon-sent-I
 bon-sent-I-d18-a1-q6	1	apparatus:3	3	crossref	anaphor->relative	loc. cit.	bon-sent-I-d26-a1-q4		chunk	cross-chunk	bon-sent-I-d18-a1-q5: infra d. 26. q. 4.	
 bon-sent-I-d18-a1-q6	1	apparatus:5	5	scripture	apparatus-explicit	Isai. 9, 6	Isai 9:6	A	verse			
 bon-sent-I-d18-a1-q6	1	apparatus:12	12	scripture	apparatus-explicit	Ephes. 1, 14	Eph 1:14	A	verse			
-bon-sent-I-d18-dubia	1	apparatus:1	1	crossref	relative	supra d. 2. dub. 3.	bon-sent-I-d2-dubia		chunk			dub-3
+bon-sent-I-d18-a1-q6	1	apparatus:p333-5	p333-5	crossref	relative	supra d. 2. dub. 3.	bon-sent-I-d2-dubia		chunk			dub-3
 bon-sent-I-d18-dubia	1	apparatus:20	20	crossref	relative	supra d. 14. a. 2. q. 1.	bon-sent-I-d14-a2-q1		chunk			
 bon-sent-I-d18-littera	1	apparatus:8	8	scripture	apparatus-explicit	Rom. 8, 9	Rom 8:9	A	verse			
 bon-sent-I-d18-littera	1	apparatus:10	10	scripture	anaphor->apparatus-explicit	ibid.	Rom 8:9	A	verse	yes	Rom. 8, 9	
@@ -449,8 +448,8 @@ bon-sent-I-d19-littera	1	latin_body		scripture	body-ordinal	ad Corinthios quinto
 bon-sent-I-d19-littera	1	apparatus:5	5	scripture	apparatus-explicit	Psalm. 101, 25	Ps 101:25	A	verse			
 bon-sent-I-d19-littera	1	apparatus:5	5	scripture	apparatus-explicit	I. Cor. 15, 28	1Cor 15:28	A	verse			
 bon-sent-I-d19-littera	1	apparatus:9	9	scripture	apparatus-explicit	Ioan. 14, 11	Ioan 14:11	A	verse			
-bon-sent-I-d19-littera	1	apparatus:14	14	scripture	apparatus-explicit	Ioan. 6, 11	Ioan 6:11	A	verse			
-bon-sent-I-d19-littera	1	apparatus:18	18	scripture	apparatus-explicit	II. Cor. 3, 17	2Cor 3:17	A	verse			
+bon-sent-I-d19-littera	1	apparatus:14	14	scripture	apparatus-explicit	Ioan. 14, 11	Ioan 14:11	A	verse			
+bon-sent-I-d19-littera	1	apparatus:18	18	scripture	apparatus-explicit	II. Cor. 5, 19	2Cor 5:19	A	verse			
 bon-sent-I-d19-littera	1	apparatus:20	20	scripture	apparatus-explicit	I. Cor. 13, 12	1Cor 13:12	A	verse			
 bon-sent-I-d19-littera	1	apparatus:22	22	scripture	anaphor->apparatus-explicit	ibid.	1Cor 13:12	A	verse	yes	I. Cor. 13, 12	
 bon-sent-I-d19-littera	1	apparatus:25	25	scripture	apparatus-explicit	Matth. 19, 12	Matth 19:12	A	verse			
@@ -458,15 +457,15 @@ bon-sent-I-d19-littera	1	apparatus:26	26	scripture	apparatus-explicit	Isai. 7, 9
 bon-sent-I-d19-littera	1	apparatus:52	52	scripture	anaphor->apparatus-explicit	ibid.	Isai 7:9	A	verse	yes	Isai. 7, 9	
 bon-sent-I-d19-littera	1	apparatus:54	54	scripture	anaphor->apparatus-explicit	ibid.	Isai 7:9	A	verse	yes	Isai. 7, 9	
 bon-sent-I-d19-littera	1	apparatus:55	55	scripture	apparatus-explicit	Psalm. 16, 3	Ps 16:3	A	verse			
-bon-sent-I-d19-p1-a1-q1	1	scholion		crossref	relative	supra d. 8. p. II. dub. 1.	bon-sent-I-d8-p2-dubia		chunk			
+bon-sent-I-d19-p1-a1-q1	1	scholion		crossref	relative	supra d. 8. p. II. dub. 4.	bon-sent-I-d8-p2-dubia		chunk			
 bon-sent-I-d19-p1-a1-q1	1	scholion		crossref	relative	infra d. 24. dub. 1.	bon-sent-I-d24-dubia		chunk			
 bon-sent-I-d19-p1-a1-q1	1	scholion		crossref	anaphor->relative	loc. cit.	bon-sent-I-d24-dubia		chunk	yes	infra d. 24. dub. 1.	
 bon-sent-I-d19-p1-a1-q1	1	scholion		crossref	relative	infra d. 31. a. 1. q. 1	bon-sent-I-d31-p1-a1-q1+bon-sent-I-d31-p2-a1-q1		ambiguous			
 bon-sent-I-d19-p1-a1-q1	1	scholion		authority	authority:Thom.	d. 24			excluded			
 bon-sent-I-d19-p1-a1-q1	1	apparatus:2	2	authority	anaphor->authority:Thom.	loc. cit.			excluded	yes	d. 24	
 bon-sent-I-d19-p1-a1-q1	1	apparatus:7	7	crossref	relative	infra d. 31. p. I. q. 1.	bon-sent-I-d31-p1-a1-q1		chunk			
-bon-sent-I-d19-p1-a1-q1	1	apparatus:12	12	crossref	relative	supra d. 8. p. II. dub. 1.	bon-sent-I-d8-p2-dubia		chunk			
-bon-sent-I-d19-p1-a1-q1	1	apparatus:17	17	crossref	relative	supra d. 1. q. 2.	bon-sent-I-d1-a1-q2+bon-sent-I-d1-a3-q2		ambiguous			
+bon-sent-I-d19-p1-a1-q1	1	apparatus:12	12	crossref	relative	supra d. 8. p. II. dub. 4.	bon-sent-I-d8-p2-dubia		chunk			
+bon-sent-I-d19-p1-a1-q1	1	apparatus:17	17	crossref	relative	supra d. 4. q. 2.	bon-sent-I-d4-a1-q2		chunk			
 bon-sent-I-d19-p1-a1-q3	1	latin_body		scripture	body-ordinal	ad Hebraeos primo	Hebr 1	C	chapter			
 bon-sent-I-d19-p1-a1-q3	1	scholion		crossref	relative	infra d. 31. p. 1. q. 3.	bon-sent-I-d31-p1-a1-q3		chunk			
 bon-sent-I-d19-p1-a1-q3	1	apparatus:16	16	crossref	page	supra pag. 120	bon-sent-I-d5-dubia		chunk			
@@ -622,8 +621,8 @@ bon-sent-I-d20-littera	1	apparatus:3	3	scripture	apparatus-explicit	Ioan. 16, 15
 bon-sent-I-d20-littera	1	apparatus:3	3	scripture	anaphor->apparatus-explicit	ibid.	Ioan 16:15	A	verse	yes	Ioan. 16, 15	
 bon-sent-I-d20-littera	1	apparatus:10	10	scripture	anaphor->apparatus-explicit	ibid.	Ioan 16:15	A	verse	yes	Ioan. 16, 15	
 bon-sent-I-d21-a1-q1	1	apparatus:6	6	crossref	relative	supra d. 19. p. I. q. 4.	bon-sent-I-d19-p1-a1-q4		chunk			
-bon-sent-I-d21-a1-q1	1	apparatus:9	9	crossref	relative	supra d. 1.	I:d1		distinctio			
-bon-sent-I-d21-a1-q1	1	apparatus:17	17	crossref	relative	supra d. 1.	I:d1		distinctio			
+bon-sent-I-d21-a1-q1	1	apparatus:9	9	crossref	relative	supra d. 4. q. 4.	bon-sent-I-d4-a1-q4		chunk			
+bon-sent-I-d21-a1-q1	1	apparatus:p380-7	p380-7	crossref	relative	supra d. 4. q. 1.	bon-sent-I-d4-a1-q1		chunk			
 bon-sent-I-d21-a2-q1	1	apparatus:4	4	crossref	relative	supra d. 19. p. II. q. 2.	bon-sent-I-d19-p2-a1-q2		chunk			
 bon-sent-I-d21-a2-q2	1	latin_body	3	scripture	body-ordinal	Matthaei undecimo	Matth 11:27	B	verse			
 bon-sent-I-d21-a2-q2	1	scholion		crossref	relative-bare	loc. cit.			unresolvable			
@@ -659,7 +658,7 @@ bon-sent-I-d22-a1-q2	1	apparatus:22	22	scripture	apparatus-explicit	Levit. 17, 8
 bon-sent-I-d22-a1-q3	1	latin_body	6	scripture	body-ordinal	ad Ephesios tertio	Eph 3:15	B	verse			
 bon-sent-I-d22-a1-q3	1	latin_body	11	scripture	body-ordinal	Lucae decimo octavo	Luc 18:19	B	verse			
 bon-sent-I-d22-a1-q3	1	scholion		crossref	relative-bare	loc. cit.			unresolvable			
-bon-sent-I-d22-a1-q3	1	scholion		crossref	relative	infra d. 31. q. 4.			dangling			
+bon-sent-I-d22-a1-q3	1	scholion		crossref	relative	infra d. 34. q. 4.	bon-sent-I-d34-a1-q4		chunk			
 bon-sent-I-d22-a1-q3	1	scholion		crossref	work	Itinerar.	work:itinerarium		work			
 bon-sent-I-d22-a1-q3	1	scholion		authority	authority:S. Thom.	I. Sent. d. 8. q. 1.			excluded			
 bon-sent-I-d22-a1-q3	1	scholion		authority	authority:Albert.	I. Sent. d. 3. a. 13.			excluded			
@@ -744,7 +743,8 @@ bon-sent-I-d25-a1-q1	1	scholion		crossref	anaphor->relative-inherited	loc. cit.	
 bon-sent-I-d25-a1-q1	1	scholion		authority	authority:S. Thom.	I. Sent. d. 23. q. 1.			excluded			
 bon-sent-I-d25-a1-q1	1	scholion		authority	authority:Albert.	I. Sent. d. 23. a. 2			excluded			
 bon-sent-I-d25-a1-q1	1	scholion		authority	authority:Petr. a Tar.	I. Sent. d. 23. q. 1.			excluded			
-bon-sent-I-d25-a1-q1	1	scholion		authority	authority:Aegid.	I. Sent. d. 23. q. 1.			excluded			
+bon-sent-I-d25-a1-q1	1	scholion		authority	authority:Aegid.	I. Sent. d. 23. q. 3.			excluded			
+bon-sent-I-d25-a1-q1	1	scholion		authority	authority:Durand.	I. Sent. d. 23. q. 1.			excluded			
 bon-sent-I-d25-a1-q1	1	scholion		authority	authority:Dionys. Carth.	I. Sent. d. 23. q. 2.			excluded			
 bon-sent-I-d25-a1-q1	1	apparatus:1	1	authority	anaphor->authority:Dionys. Carth.	ibid.			excluded	yes	I. Sent. d. 23. q. 2.	
 bon-sent-I-d25-a1-q2	1	scholion		crossref	relative-bare	loc. cit.			unresolvable			
@@ -930,7 +930,7 @@ bon-sent-I-d27-p2-a1-q3	1	latin_body	4	scripture	body-ordinal	Ecclesiastici prim
 bon-sent-I-d27-p2-a1-q3	1	scholion		crossref	relative	infra d. 27	I:d27		distinctio			
 bon-sent-I-d27-p2-a1-q3	1	scholion		crossref	chain-continuation	d. 32	I:d32		distinctio			
 bon-sent-I-d27-p2-a1-q3	1	scholion		crossref	relative	infra d. 31	I:d31		distinctio			
-bon-sent-I-d27-p2-a1-q3	1	apparatus:3	3	crossref	page	supra pag. 487, nota 5	bon-sent-I-d27-p2-a1-q2+bon-sent-I-d27-p2-a1-q3		page-multi			
+bon-sent-I-d27-p2-a1-q3	1	apparatus:3	3	crossref	page	supra pag. 457, nota 5	bon-sent-I-d26-a1-q3		chunk			
 bon-sent-I-d27-p2-a1-q4	1	latin_body	4	scripture	body-ordinal	Ioannis decimo quarto	Ioan 14:11	B	verse			
 bon-sent-I-d27-p2-a1-q4	1	scholion		crossref	relative	supra d. 22. q. 3	bon-sent-I-d22-a1-q3		chunk			
 bon-sent-I-d27-p2-a1-q4	1	scholion		crossref	relative	supra d. 3. p. I. q. 2	bon-sent-I-d3-p1-a1-q2		chunk			
@@ -1139,7 +1139,7 @@ bon-sent-I-d31-p1-a1-q3	1	scholion		authority	authority:Albert.	d. 19.			exclude
 bon-sent-I-d31-p1-a1-q3	1	scholion		authority	authority:Petr. a Tar.	d. 19. q. 1.			excluded			
 bon-sent-I-d31-p1-a1-q3	1	scholion		authority	authority:Richard. a Med.	d. 19. a. 1. q. 2.			excluded			
 bon-sent-I-d31-p1-a1-q3	1	apparatus:1	1	crossref	page	pag. 346, nota 4	bon-sent-I-d19-p1-a1-q2+bon-sent-I-d19-p1-a1-q3		page-multi			
-bon-sent-I-d31-p1-a1-q3	1	apparatus:3	3	crossref	page	pag. 346, nota 3	bon-sent-I-d19-p1-a1-q2+bon-sent-I-d19-p1-a1-q3		page-multi			
+bon-sent-I-d31-p1-a1-q3	1	apparatus:3	3	crossref	page	pag. 346, nota 5	bon-sent-I-d19-p1-a1-q2+bon-sent-I-d19-p1-a1-q3		page-multi			
 bon-sent-I-d31-p2-a1-q1	1	scholion		crossref	relative	supra d. 3. p. I. q. 2.	bon-sent-I-d3-p1-a1-q2		chunk			
 bon-sent-I-d31-p2-a1-q1	1	scholion		crossref	chain-continuation	d. 16.	I:d16		distinctio			
 bon-sent-I-d31-p2-a1-q1	1	scholion		crossref	chain-continuation	d. 16. dub. 3.	bon-sent-I-d16-dubia		chunk			
@@ -1159,7 +1159,7 @@ bon-sent-I-d31-p2-a1-q2	1	apparatus:2	2	scripture	anaphor->apparatus-explicit	ib
 bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	relative	infra d. 34. q. 3	bon-sent-I-d34-a1-q3		chunk			
 bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	work	Breviloq.	work:breviloquium		work			
 bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	chain-continuation	d. 9. q. 8			dangling			
-bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	chain-continuation	d. 49. p. II. a. 2.			dangling			
+bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	chain-continuation	d. 49. p. II. a. 2. q. 1.			dangling			
 bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	work	Itiner.	work:itinerarium		work			
 bon-sent-I-d31-p2-a1-q3	1	scholion		crossref	work	Hexaem.	work:hexaemeron		work			
 bon-sent-I-d31-p2-a1-q3	1	scholion		authority	authority:Scot.	d. 34. q. 3.			excluded			
@@ -1187,8 +1187,8 @@ bon-sent-I-d31-p2-a2-q3	1	apparatus:2	2	crossref	relative	supra d. 10. a. 2. q. 
 bon-sent-I-d31-p2-a2-q3	1	apparatus:3	3	crossref	page	supra pag. 342, nota 6	bon-sent-I-d19-p1-a1-q1+bon-sent-I-d19-p1-divisio		page-multi			
 bon-sent-I-d31-p2-a2-q3	1	apparatus:11	11	scripture	apparatus-explicit	I. Tim. 2, 5	1Tim 2:5	A	verse			
 bon-sent-I-d31-p2-dubia	1	apparatus:5	5	crossref	work	Breviloq.	work:breviloquium		work			
-bon-sent-I-d31-p2-dubia	1	apparatus:6	6	crossref	relative	supra d. 11 a. 2. q. 1			dangling			
-bon-sent-I-d31-p2-dubia	1	apparatus:6	6	crossref	chain-continuation	d. 18. p. II. q. 1			dangling			
+bon-sent-I-d31-p2-dubia	1	apparatus:6	6	crossref	relative	supra d. 14. a. 2. q. 1	bon-sent-I-d14-a2-q1		chunk			
+bon-sent-I-d31-p2-dubia	1	apparatus:6	6	crossref	chain-continuation	d. 15. p. II. q. 1.	bon-sent-I-d15-p2-a1-q1		chunk			
 bon-sent-I-d32-a1-q1	1	latin_body		crossref	relative-bare	ibid			unresolvable			
 bon-sent-I-d32-a1-q1	1	scholion		crossref	relative	supra d. 10. a. 1. q. 2	bon-sent-I-d10-a1-q2		chunk			
 bon-sent-I-d32-a1-q1	1	scholion		crossref	relative	supra d. 27. p. II. q. 1	bon-sent-I-d27-p2-a1-q1		chunk			
@@ -1347,7 +1347,7 @@ bon-sent-I-d36-a1-q1	1	scholion		crossref	chain-continuation	d. 1. p. I.	I:d1		d
 bon-sent-I-d36-a1-q1	1	scholion		crossref	chain-continuation	d. 43. q. 3.	bon-sent-I-d43-a1-q3		chunk			
 bon-sent-I-d36-a1-q1	1	scholion		authority	authority:Richard. a Med.	d. 35. q. 5.			excluded			
 bon-sent-I-d36-a1-q1	1	apparatus:1	1	crossref	relative	supra d. 35. q. 1.	bon-sent-I-d35-a1-q1		chunk			
-bon-sent-I-d36-a1-q1	1	apparatus:3	3	crossref	relative	infra d. 37. p. I. a. 2.	bon-sent-I-d37-p1-a2-q1+bon-sent-I-d37-p1-a2-q2		articulus			
+bon-sent-I-d36-a1-q1	1	apparatus:3	3	crossref	relative	infra d. 37. p. I. a. 2. q. 1.	bon-sent-I-d37-p1-a2-q1		chunk			
 bon-sent-I-d36-a1-q1	1	apparatus:3	3	crossref	page	supra pag. 407, nota 1	bon-sent-I-d23-a1-q2		chunk			
 bon-sent-I-d36-a1-q2	1	apparatus:4	4	crossref	relative	supra d. 22. dub. 2	bon-sent-I-d22-dubia		chunk			dub-2
 bon-sent-I-d36-a1-q2	1	apparatus:6	6	crossref	relative	supra d. 27. p. II. q. 2.	bon-sent-I-d27-p2-a1-q2		chunk			
@@ -1817,7 +1817,7 @@ bon-sent-I-d43-a1-q1	1	scholion		crossref	chain-continuation	d. 8. p. II. q. 1	b
 bon-sent-I-d43-a1-q1	1	scholion		crossref	logical	II. Sent. d. 1. p. 1. a. 2	bon-sent-II-d1-p1-a2-q1+bon-sent-II-d1-p1-a2-q2		articulus			
 bon-sent-I-d43-a1-q1	1	scholion		crossref	logical	IV. Sent. d. 1. q. 1.	bon-sent-IV-d1-p1-a1-q1+bon-sent-IV-d1-p2-a1-q1+bon-sent-IV-d1-p2-a2-q1		ambiguous			
 bon-sent-I-d43-a1-q1	1	scholion		crossref	anaphor->logical	loc. cit.	bon-sent-IV-d1-p1-a1-q1+bon-sent-IV-d1-p2-a1-q1+bon-sent-IV-d1-p2-a2-q1		ambiguous	yes	IV. Sent. d. 1. q. 1.	
-bon-sent-I-d43-a1-q1	1	scholion		authority	authority:Scot.	Sent. d. 2. q. 2.			excluded			
+bon-sent-I-d43-a1-q1	1	scholion		authority	authority:Scot.	I. Sent. d. 2. q. 1.			excluded			
 bon-sent-I-d43-a1-q1	1	scholion		authority	authority:Scot.	d. 2. q. 3			excluded			
 bon-sent-I-d43-a1-q1	1	apparatus:4	4	crossref	page	supra pag. 84, nota 7	bon-sent-I-d3-p2-a1-q2+bon-sent-I-d3-p2-a1-q3		page-multi			
 bon-sent-I-d43-a1-q1	1	apparatus:9	9	crossref	page	supra pag. 612, nota 7	bon-sent-I-d35-a1-q5		chunk			
@@ -2091,6 +2091,8 @@ bon-sent-I-d47-a1-q3	1	apparatus:13	13	scripture	apparatus-explicit	Rom. 5, 6	Ro
 bon-sent-I-d47-a1-q3	1	apparatus:14	14	crossref	page	supra pag. 733, nota 9	bon-sent-I-d41-a1-q2		chunk			
 bon-sent-I-d47-a1-q4	1	apparatus:1	1	crossref	anaphor->page	ibid.	bon-sent-I-d41-a1-q2		chunk	cross-chunk	bon-sent-I-d47-a1-q3: supra pag. 733, nota 9	
 bon-sent-I-d47-a1-q4	1	apparatus:8	8	crossref	page	supra pag. 843, nota 3	bon-sent-I-d47-a1-q2+bon-sent-I-d47-a1-q3		page-multi			
+bon-sent-I-d47-a1-q4	1	apparatus:12	12	scripture	apparatus-explicit	Gen. 22, 6	Gen 22:6	A	verse			
+bon-sent-I-d47-a1-q4	1	apparatus:12	12	scripture	anaphor->apparatus-explicit	ibid.	Gen 22:6	A	verse	yes	Gen. 22, 6	
 bon-sent-I-d47-dubia	1	latin_body	2	scripture	body-ordinal	Matthaei duodecimo	Matth 12:30	B	verse			
 bon-sent-I-d47-dubia	1	apparatus:8	8	scripture	apparatus-explicit	Gen. 22, 2	Gen 22:2	A	verse			
 bon-sent-I-d47-dubia	1	apparatus:9	9	scripture	apparatus-explicit	Marc. 1, 40	Marc 1:40	A	verse			
@@ -2407,7 +2409,7 @@ bon-sent-II-d1-littera	2	apparatus:1	1	crossref	work	Hexaem.	work:hexaemeron		wo
 bon-sent-II-d1-littera	2	apparatus:5	5	crossref	work	Hexaem.	work:hexaemeron		work			
 bon-sent-II-d1-littera	2	apparatus:9	9	crossref	anaphor->work	loc. cit.	work:hexaemeron		work	yes	Hexaem.	
 bon-sent-II-d1-p1-a1-q1	2	apparatus:1	1	crossref	page	pag. 442, nota 3	bon-sent-II-d18-a1-q3		chunk			
-bon-sent-II-d1-p1-a1-q1	2	apparatus:1	1	crossref	page	pag. 420, nota 5	bon-sent-II-d17-a2-q1		chunk			
+bon-sent-II-d1-p1-a1-q1	2	apparatus:1	1	crossref	page	pag. 420, nota 5	bon-sent-II-d17-a2-q1+bon-sent-II-d17-a2-q2		page-multi			
 bon-sent-II-d1-p1-a1-q1	2	apparatus:1	1	crossref	page	pag. 421, nota 2	bon-sent-II-d17-a2-q2		chunk			
 bon-sent-II-d1-p1-a1-q1	2	apparatus:1	1	crossref	page	pag. 78, nota 2	bon-sent-II-d2-p2-a2-q1+bon-sent-II-d2-p2-a2-q2		page-multi			
 bon-sent-II-d1-p1-a1-q1	2	apparatus:1	1	crossref	page	pag. 157, nota 11	bon-sent-II-d5-a3-q2		chunk			
@@ -2493,7 +2495,7 @@ bon-sent-II-d1-p1-a3-q2	2	apparatus:2	2	crossref	page	tom. I. pag. 85, nota 7	bo
 bon-sent-II-d1-p1-divisio	2	apparatus:1	1	crossref	page	pag. 6, nota 3	bon-sent-II-proem		chunk			fn-p6-3
 bon-sent-II-d1-p1-divisio	2	apparatus:1	1	crossref	work	de mysterio Trinitatis	work:mysterio-trinitatis		work			
 bon-sent-II-d1-p1-divisio	2	apparatus:5	5	crossref	page	pag. 442, nota 3	bon-sent-II-d18-a1-q3		chunk			
-bon-sent-II-d1-p1-divisio	2	apparatus:5	5	crossref	page	pag. 420, nota 5	bon-sent-II-d17-a2-q1		chunk			
+bon-sent-II-d1-p1-divisio	2	apparatus:5	5	crossref	page	pag. 420, nota 5	bon-sent-II-d17-a2-q1+bon-sent-II-d17-a2-q2		page-multi			
 bon-sent-II-d1-p1-divisio	2	apparatus:5	5	crossref	page	pag. 421, nota 2	bon-sent-II-d17-a2-q2		chunk			
 bon-sent-II-d1-p1-divisio	2	apparatus:5	5	crossref	page	pag. 78, nota 2	bon-sent-II-d2-p2-a2-q1+bon-sent-II-d2-p2-a2-q2		page-multi			
 bon-sent-II-d1-p1-divisio	2	apparatus:5	5	crossref	page	pag. 157, nota 11	bon-sent-II-d5-a3-q2		chunk			
@@ -2544,8 +2546,6 @@ bon-sent-II-d1-p2-a3-q1	2	apparatus:6	6	crossref	page	tom. I. pag. 131, nota 6	b
 bon-sent-II-d1-p2-a3-q2	2	apparatus:6	6	crossref	anaphor->page	ibid.	bon-sent-I-d6-dubia		chunk	cross-chunk	bon-sent-II-d1-p2-a3-q1: tom. I. pag. 131, nota 6	
 bon-sent-II-d1-p2-a3-q2	2	apparatus:9	9	crossref	relative	infra d. 23. a. 2. q. 1.	bon-sent-II-d23-a2-q1		chunk			
 bon-sent-II-d1-p2-divisio	2	latin_body		crossref	page	supra pag. 12	bon-sent-II-d1-littera		chunk			
-bon-sent-II-d1-p2-divisio	2	apparatus:1	1	crossref	relative	infra d. 36. a. 3. q. 1.	bon-sent-II-d36-a3-q1		chunk			
-bon-sent-II-d1-p2-divisio	2	apparatus:1	1	crossref	chain-continuation	d.10	II:d10		distinctio			
 bon-sent-II-d10-a1-q1	2	latin_body	1	scripture	body-ordinal	Lucae primo	Luc 1:26	B	verse			
 bon-sent-II-d10-a1-q1	2	scholion		crossref	logical	I. Sent. d. 15. p. I. q. 1	bon-sent-I-d15-p1-a1-q1		chunk			
 bon-sent-II-d10-a1-q1	2	scholion		crossref	relative	ibid. d. 16. q. 1.	bon-sent-I-d16-a1-q1		chunk			
@@ -3039,7 +3039,7 @@ bon-sent-II-d14-p2-a2-q2	2	latin_body	4	scripture	body-ordinal	Genesis primo	Gen
 bon-sent-II-d14-p2-a2-q2	2	apparatus:2	2	crossref	page	tom. I. pag. 51, nota 11	bon-sent-I-d2-a1-q1		chunk			
 bon-sent-II-d14-p2-a2-q2	2	apparatus:2	2	crossref	page	pag. 84, nota 7	bon-sent-I-d3-p2-a1-q2+bon-sent-I-d3-p2-a1-q3		page-multi			
 bon-sent-II-d14-p2-a2-q2	2	apparatus:3	3	crossref	page	supra pag. 197, nota 5	bon-sent-II-d7-p2-a2-q1		chunk			
-bon-sent-II-d14-p2-a2-q2	2	apparatus:7	7	crossref	page	supra pag. 204, nota 1	bon-sent-II-d7-p2-a2-q3		chunk			
+bon-sent-II-d14-p2-a2-q2	2	apparatus:7	7	crossref	page	supra pag. 204, nota 1	bon-sent-II-d7-p2-a2-q2+bon-sent-II-d7-p2-a2-q3		page-multi			
 bon-sent-II-d14-p2-a2-q2	2	apparatus:7	7	crossref	page	pag. 277, nota 7	bon-sent-II-d11-a1-q1		chunk			
 bon-sent-II-d14-p2-a2-q2	2	apparatus:8	8	crossref	page	supra pag. 339, nota 11	bon-sent-II-d14-p1-a1-q2		chunk			
 bon-sent-II-d14-p2-a2-q2	2	apparatus:11	11	crossref	logical	I. Sent. d. 40. dub. 7.	bon-sent-I-d40-dubia		chunk			dub-7
@@ -5241,7 +5241,7 @@ bon-sent-II-d31-a2-q1	2	apparatus:23	23	crossref	relative	supra d. 25. p. II. q.
 bon-sent-II-d31-a2-q1	2	apparatus:24	24	crossref	relative	supra d. 2. p. II. a. 1. q. 2.	bon-sent-II-d2-p2-a1-q2		chunk			
 bon-sent-II-d31-a2-q1	2	apparatus:24	24	crossref	chain-continuation	d. 14. p. II. a. 2. q. 2.	bon-sent-II-d14-p2-a2-q2		chunk			
 bon-sent-II-d31-a2-q2	2	latin_body	7	scripture	body-ordinal	ad Romanos nono	Rom 9:14	B	verse			
-bon-sent-II-d31-a2-q2	2	apparatus:4	4	crossref	page	supra pag. 688, nota 4	bon-sent-II-d28-a2-q3		chunk			
+bon-sent-II-d31-a2-q2	2	apparatus:4	4	crossref	page	supra pag. 688, nota 4	bon-sent-II-d28-a2-q2+bon-sent-II-d28-a2-q3		page-multi			
 bon-sent-II-d31-a2-q2	2	apparatus:4	4	crossref	page	tom. I. pag. 714, nota 3	bon-sent-I-d40-a3-q1		chunk			
 bon-sent-II-d31-a2-q2	2	apparatus:5	5	crossref	relative	supra d. 24. p. I. a. 2. q. 3.	bon-sent-II-d24-p1-a2-q3		chunk			
 bon-sent-II-d31-a2-q2	2	apparatus:6	6	scripture	apparatus-explicit	Ps. 50	Ps 50	C	chapter			
@@ -5578,7 +5578,7 @@ bon-sent-II-d35-a1-q1	2	apparatus:8	8	crossref	relative	supra d. 19. a. 1. q. 1.
 bon-sent-II-d35-a1-q1	2	apparatus:9	9	crossref	relative	supra d. 19. a. 1. q. 1.	bon-sent-II-d19-a1-q1		chunk			
 bon-sent-II-d35-a1-q1	2	apparatus:9	9	crossref	chain-continuation	d. 31. a. 1. q. 1.	bon-sent-II-d31-a1-q1		chunk			
 bon-sent-II-d35-a1-q1	2	apparatus:10	10	crossref	page	supra pag. 813, nota 4	bon-sent-II-d34-a2-q2		chunk			
-bon-sent-II-d35-a1-q1	2	apparatus:11	11	crossref	page	supra pag. 688, nota 2	bon-sent-II-d28-a2-q3		chunk			
+bon-sent-II-d35-a1-q1	2	apparatus:11	11	crossref	page	supra pag. 688, nota 2	bon-sent-II-d28-a2-q2+bon-sent-II-d28-a2-q3		page-multi			
 bon-sent-II-d35-a1-q1	2	apparatus:13	13	crossref	relative	supra d. 34. a. 2. q. 2.	bon-sent-II-d34-a2-q2		chunk			
 bon-sent-II-d35-a1-q1	2	apparatus:14	14	crossref	page	supra pag. 633, nota 6	bon-sent-II-d26-a1-q2		chunk			
 bon-sent-II-d35-a1-q1	2	apparatus:17	17	scripture	apparatus-explicit	Iob 14, 2	Iob 14:2	A	verse			
@@ -6455,7 +6455,8 @@ bon-sent-II-d41-a2-q2	2	apparatus:15	15	crossref	page	supra pag. 150, nota 1	bon
 bon-sent-II-d41-a2-q2	2	apparatus:15	15	crossref	page	supra pag. 121, nota 4	bon-sent-II-d3-p2-a2-q1		chunk			
 bon-sent-II-d41-a2-q2	2	apparatus:16	16	crossref	page	supra pag. 808, nota 3	bon-sent-II-d34-a1-q2+bon-sent-II-d34-a1-q3		page-multi			
 bon-sent-II-d41-a2-q2	2	apparatus:16	16	crossref	anaphor->page	ibid.	bon-sent-II-d34-a1-q2+bon-sent-II-d34-a1-q3		page-multi	yes	supra pag. 808, nota 3	
-bon-sent-II-d41-a2-q2	2	apparatus:17	17	crossref	relative	supra d. 7. p. II. a. 1. q. 2.	bon-sent-II-d7-p2-a1-q2		chunk			
+bon-sent-II-d41-a2-q2	2	apparatus:p953-3	p953-3	crossref	relative	supra d. 5. a. 1. q. 1.	bon-sent-II-d5-a1-q1		chunk			
+bon-sent-II-d41-a2-q2	2	apparatus:p953-3	p953-3	crossref	chain-continuation	d. 22. a. 1. q. 1.	bon-sent-II-d22-a1-q1		chunk			
 bon-sent-II-d41-a2-q3	2	scholion		crossref	logical	IV. Sent. d. 44. q. 3.			dangling			
 bon-sent-II-d41-a2-q3	2	apparatus:3	3	crossref	page	supra pag. 719, nota 1	bon-sent-II-d30-a1-q2		chunk			
 bon-sent-II-d41-a2-q3	2	apparatus:4	4	crossref	page	supra pag. 682, nota 3	bon-sent-II-d28-a2-q1		chunk			
@@ -7221,7 +7222,6 @@ bon-sent-II-d9-a1-q6	2	latin_body		scripture	body-ordinal	ad Corinthios decimo q
 bon-sent-II-d9-a1-q6	2	apparatus:4	4	scripture	apparatus-explicit	I. Cor. 13, 10	1Cor 13:10	A	verse			
 bon-sent-II-d9-a1-q7	2	latin_body	3	scripture	body-ordinal	Lucae decimo quinto	Luc 15:8	B	verse			
 bon-sent-II-d9-a1-q7	2	latin_body	12	scripture	body-ordinal	Regum vigesimo	4Reg 20:9	B	verse			
-bon-sent-II-d9-a1-q7	2	apparatus:2	2	crossref	relative	infra d. 10. a. 2. q. 2.	bon-sent-II-d10-a2-q2		chunk			
 bon-sent-II-d9-a1-q7	2	apparatus:6	6	crossref	logical	Sent. d. 2. q. 4	bon-sent-II-d2-p2-a2-q4		chunk			
 bon-sent-II-d9-a1-q7	2	apparatus:8	8	crossref	logical	Sent. d. 24. a. 3. q. 1.	bon-sent-II-d24-p2-a3-q1		chunk			
 bon-sent-II-d9-a1-q7	2	apparatus:11	11	scripture	apparatus-explicit	Matth. 22, 30	Matth 22:30	A	verse			
@@ -10754,8 +10754,8 @@ bon-sent-III-d32-a1-q3	3	apparatus:10	10	scripture	apparatus-explicit	Rom. 9, 18
 bon-sent-III-d32-a1-q3	3	apparatus:12	12	scripture	anaphor->apparatus-explicit	loc. cit.	Rom 9:18	A	verse	yes	Rom. 9, 18	
 bon-sent-III-d32-a1-q3	3	apparatus:13	13	crossref	page	supra pag. 574, nota 5	bon-sent-III-d26-a2-q3		chunk			
 bon-sent-III-d32-a1-q3	3	apparatus:15	15	crossref	relative-bare	ibid. v. 8			unresolvable			
-bon-sent-III-d32-a1-q4	3	latin_body	5	scripture	body-ordinal	Ad Hebraeos secundo	Hebr 2	C	chapter			
-bon-sent-III-d32-a1-q4	3	latin_body	6	scripture	body-ordinal	Ioannis decimo quinto	Ioan 15	C	chapter			
+bon-sent-III-d32-a1-q4	3	latin_body	8	scripture	body-ordinal	Ad Hebraeos secundo	Hebr 2:16	B	verse			
+bon-sent-III-d32-a1-q4	3	latin_body	p703-9	scripture	body-ordinal	Ioannis decimo quinto	Ioan 15:13	B	verse			
 bon-sent-III-d32-a1-q4	3	latin_body	10	scripture	body-ordinal	ad Ephesios secundo	Eph 2:4	B	verse			
 bon-sent-III-d32-a1-q4	3	scholion		authority	authority:Scot.	III. Sent. d. 9.			excluded			
 bon-sent-III-d32-a1-q4	3	scholion		authority	anaphor->authority:Scot.	loc. cit.			excluded	yes	III. Sent. d. 9.	
@@ -10763,10 +10763,12 @@ bon-sent-III-d32-a1-q4	3	scholion		scripture	apparatus-explicit	Proverb. 16, 2	P
 bon-sent-III-d32-a1-q4	3	scholion		crossref	logical	III. Sent. d. 31. q. 2.	bon-sent-III-d31-a1-q2+bon-sent-III-d31-a2-q2+bon-sent-III-d31-a3-q2		ambiguous			
 bon-sent-III-d32-a1-q4	3	scholion		crossref	anaphor->logical	loc. cit.	bon-sent-III-d31-a1-q2+bon-sent-III-d31-a2-q2+bon-sent-III-d31-a3-q2		ambiguous	yes	III. Sent. d. 31. q. 2.	
 bon-sent-III-d32-a1-q4	3	scholion		authority	authority:Dionys. Carth.	III. Sent. d. 31. q. 3.			excluded			
-bon-sent-III-d32-a1-q4	3	apparatus:4	4	crossref	page	supra pag. 39	bon-sent-III-d2-a1-q1+bon-sent-III-d2-a1-q2		page-multi			
-bon-sent-III-d32-a1-q4	3	apparatus:5	5	crossref	anaphor->page	ibid.	bon-sent-III-d2-a1-q1+bon-sent-III-d2-a1-q2		page-multi	yes	supra pag. 39	
+bon-sent-III-d32-a1-q4	3	apparatus:4	4	crossref	page	supra pag. 39, nota 2	bon-sent-III-d2-a1-q1+bon-sent-III-d2-a1-q2		page-multi			
+bon-sent-III-d32-a1-q4	3	apparatus:5	5	crossref	anaphor->page	ibid.	bon-sent-III-d2-a1-q1+bon-sent-III-d2-a1-q2		page-multi	yes	supra pag. 39, nota 2	
 bon-sent-III-d32-a1-q4	3	apparatus:6	6	scripture	apparatus-explicit	Prov. 8, 17	Prov 8:17	A	verse			
-bon-sent-III-d32-a1-q4	3	apparatus:8	8	crossref	relative	supra d. 2	III:d2		distinctio			
+bon-sent-III-d32-a1-q4	3	apparatus:8	8	crossref	relative	supra d. 2. a. 1. q. 2.	bon-sent-III-d2-a1-q2		chunk			
+bon-sent-III-d32-a1-q4	3	apparatus:p703-10	p703-10	scripture	apparatus-explicit	Rom. 5, 8	Rom 5:8	A	verse			
+bon-sent-III-d32-a1-q4	3	apparatus:p703-10	p703-10	crossref	relative	supra d. 30. q. 6.	bon-sent-III-d30-a1-q6		chunk			
 bon-sent-III-d32-a1-q4	3	apparatus:13	13	scripture	apparatus-explicit	Sap. 9, 13	Sap 9:13	A	verse			
 bon-sent-III-d32-a1-q4	3	apparatus:13	13	scripture	apparatus-explicit	I. Cor. 15, 44	1Cor 15:44	A	verse			
 bon-sent-III-d32-a1-q4	3	apparatus:14	14	crossref	relative	supra d. 19	III:d19		distinctio			
@@ -10836,22 +10838,14 @@ bon-sent-III-d33-a1-q2	3	apparatus:14	14	crossref	page	tom. II. pag. 600, nota 1
 bon-sent-III-d33-a1-q2	3	apparatus:15	15	crossref	logical	II. Sent. d. 24. p. I. a. 2. q. 1.	bon-sent-II-d24-p1-a2-q1		chunk			
 bon-sent-III-d33-a1-q2	3	apparatus:16	16	crossref	page	supra pag. 171, nota 1	bon-sent-III-d7-a1-q1		chunk			
 bon-sent-III-d33-a1-q2	3	apparatus:16	16	crossref	page	pag. 226, nota 4	bon-sent-III-d10-a1-q1		chunk			fn-p226-4
-bon-sent-III-d33-a1-q2	3	apparatus:16	16	crossref	page	pag. 528, nota 3	bon-sent-III-d24-a3-q2		chunk			fn-p528-3
+bon-sent-III-d33-a1-q2	3	apparatus:16	16	crossref	page	pag. 528, nota 5	bon-sent-III-d24-a3-q2		chunk			fn-p528-5
 bon-sent-III-d33-a1-q2	3	apparatus:17	17	crossref	relative	supra d. 27. a. 1. q. 1.	bon-sent-III-d27-a1-q1		chunk			
 bon-sent-III-d33-a1-q2	3	apparatus:18	18	crossref	anaphor->relative	ibid.	bon-sent-III-d27-a1-q1		chunk	yes	supra d. 27. a. 1. q. 1.	
-bon-sent-III-d33-a1-q2	3	apparatus:18	18	crossref	logical	II. Sent. d. 24. p. I. a. 2. q. 1.	bon-sent-II-d24-p1-a2-q1		chunk			
+bon-sent-III-d33-a1-q2	3	apparatus:p715-8	p715-8	crossref	logical	II. Sent. d. 24. p. I. a. 2. q. 1.	bon-sent-II-d24-p1-a2-q1		chunk			
 bon-sent-III-d33-a1-q3	3	scholion		crossref	relative-bare	loc. cit.			unresolvable			
 bon-sent-III-d33-a1-q3	3	scholion		crossref	logical	II. Sent. d. 41. a. 2. q. 2	bon-sent-II-d41-a2-q2		chunk			
 bon-sent-III-d33-a1-q3	3	scholion		crossref	relative	supra d. 26. a. 2. q. 5	bon-sent-III-d26-a2-q5		chunk			
 bon-sent-III-d33-a1-q3	3	scholion		crossref	page	supra pag. 716, nota 11	bon-sent-III-d33-a1-q3		chunk			
-bon-sent-III-d33-a1-q3	3	apparatus:1	1	crossref	page	tom. II. pag. 600, nota 1	bon-sent-II-d25-p1-a1-q3+bon-sent-II-d25-p1-a1-q4		page-multi			
-bon-sent-III-d33-a1-q3	3	apparatus:2	2	crossref	logical	II. Sent. d. 24. p. 1. a. 3. q. 1.			dangling			
-bon-sent-III-d33-a1-q3	3	apparatus:3	3	crossref	page	supra pag. 171, nota 1	bon-sent-III-d7-a1-q1		chunk			
-bon-sent-III-d33-a1-q3	3	apparatus:3	3	crossref	page	pag. 226, nota 1	bon-sent-III-d10-a1-q1		chunk			fn-p226-1
-bon-sent-III-d33-a1-q3	3	apparatus:3	3	crossref	page	pag. 528, nota 5	bon-sent-III-d24-a3-q2		chunk			fn-p528-5
-bon-sent-III-d33-a1-q3	3	apparatus:4	4	crossref	relative	supra d. 27. a. 1. q. 1.	bon-sent-III-d27-a1-q1		chunk			
-bon-sent-III-d33-a1-q3	3	apparatus:5	5	crossref	anaphor->relative	ibid.	bon-sent-III-d27-a1-q1		chunk	yes	supra d. 27. a. 1. q. 1.	
-bon-sent-III-d33-a1-q3	3	apparatus:6b	6b	crossref	logical	II. Sent. d. 24. p. 1. a. 3.			dangling			
 bon-sent-III-d33-a1-q3	3	apparatus:11	11	crossref	page	supra pag. 448, nota 9	bon-sent-III-d22-littera		chunk			fn-p448-9
 bon-sent-III-d33-a1-q3	3	apparatus:11	11	crossref	page	supra pag. 616, nota 8	bon-sent-III-d27-dubia		chunk			fn-p616-8
 bon-sent-III-d33-a1-q3	3	apparatus:11	11	crossref	page	pag. 528, nota 5	bon-sent-III-d24-a3-q2		chunk			fn-p528-5
@@ -11037,7 +11031,7 @@ bon-sent-III-d34-p1-a2-q1	3	apparatus:2	2	crossref	page	supra pag. 737, nota 3	b
 bon-sent-III-d34-p1-a2-q1	3	apparatus:9	9	crossref	page	tom. II. pag. 721, nota 6	bon-sent-II-d30-a1-q2+bon-sent-II-d30-a2-q1		page-multi			
 bon-sent-III-d34-p1-a2-q1	3	apparatus:15	15	crossref	relative	supra d. 24. a. 1. q. 2.	bon-sent-III-d24-a1-q2		chunk			
 bon-sent-III-d34-p1-a2-q1	3	apparatus:15	15	crossref	chain-continuation	d. 23. a. 1. q. 1.	bon-sent-III-d23-a1-q1		chunk			
-bon-sent-III-d34-p1-a2-q1	3	apparatus:17	17	crossref	page	supra pag. 700, nota 1	bon-sent-III-d32-a1-q2		chunk			
+bon-sent-III-d34-p1-a2-q1	3	apparatus:17	17	crossref	page	supra pag. 740, nota 5	bon-sent-III-d34-p1-a1-q2		chunk			
 bon-sent-III-d34-p1-a2-q1	3	apparatus:17	17	scripture	apparatus-explicit	Iob 1, 19	Iob 1:19	A	verse			
 bon-sent-III-d34-p1-a2-q1	3	apparatus:23	23	crossref	page	tom. II. pag. 127, nota 2	bon-sent-II-d3-p2-a3-q1+bon-sent-II-d3-p2-a3-q2		page-multi			
 bon-sent-III-d34-p1-a2-q1	3	apparatus:27	27	crossref	work	Hexaem.	work:hexaemeron		work			
@@ -12678,17 +12672,17 @@ bon-sent-IV-d1-p2-dubia	4	apparatus:6	6	scripture	apparatus-explicit	Gen. 17, 10
 bon-sent-IV-d1-p2-dubia	4	apparatus:8b	8b	scripture	apparatus-explicit	I. Cor. 10, 4	1Cor 10:4	A	verse			
 bon-sent-IV-d1-p2-dubia	4	apparatus:8b	8b	scripture	apparatus-explicit	Act. 7, 51	Act 7:51	A	verse			
 bon-sent-IV-d1-p2-dubia	4	apparatus:10b	10b	crossref	page	supra pag. 38, nota 12	bon-sent-IV-d1-p2-a2-q1		chunk			
-bon-sent-IV-d10-p1-a1-q1	4	latin_body	3	scripture	body-ordinal	ad Corinthios decimo	1Cor 10	C	chapter			
-bon-sent-IV-d10-p1-a1-q1	4	latin_body	4	scripture	body-ordinal	Matthaei ultimo	Matth 28	C	chapter			
-bon-sent-IV-d10-p1-a1-q1	4	latin_body	11	scripture	body-ordinal	Exodi tertio	Exod 3	C	chapter			
-bon-sent-IV-d10-p1-a1-q1	4	latin_body	12	scripture	body-ordinal	Ioannis sexto	Ioan 6	C	chapter			
+bon-sent-IV-d10-p1-a1-q1	4	latin_body	5	scripture	body-ordinal	ad Corinthios decimo	1Cor 10:16	B	verse			
+bon-sent-IV-d10-p1-a1-q1	4	latin_body	6	scripture	body-ordinal	Matthaei ultimo	Matth 28:20	B	verse			
+bon-sent-IV-d10-p1-a1-q1	4	latin_body	13	scripture	body-ordinal	Exodi tertio	Exod 3:5	B	verse			
+bon-sent-IV-d10-p1-a1-q1	4	latin_body	1b	scripture	body-ordinal	Ioannis sexto	Ioan 6:64	B	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:3	3	scripture	apparatus-explicit	Matth. 26, 26	Matth 26:26	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:3	3	scripture	apparatus-explicit	Marc. 14, 22	Marc 14:22	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:3	3	scripture	apparatus-explicit	Luc. 22, 19	Luc 22:19	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:3	3	crossref	relative	supra d. 8. p. I. a. 2. q. 3.	bon-sent-IV-d8-p1-a2-q3		chunk			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:4	4	scripture	apparatus-explicit	Cor. 10, 4	1Cor 10:4	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:4	4	crossref	relative	supra d. 8. p. I.	IV:d8		distinctio			
-bon-sent-IV-d10-p1-a1-q1	4	apparatus:5	5	crossref	relative-bare	ibid. 11, 27			unresolvable			
+bon-sent-IV-d10-p1-a1-q1	4	apparatus:5	5	scripture	anaphor->body-ordinal	ibid. 11, 27	1Cor 11:27	B	verse	yes	body: ad Corinthios decimo	
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:7	7	scripture	apparatus-explicit	Ioan. 6, 56	Ioan 6:56	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:8	8	scripture	apparatus-explicit	Rom. 5, 6	Rom 5:6	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:8	8	scripture	apparatus-explicit	Petr. 3, 18	1Petr 3:18	A	verse			
@@ -12697,6 +12691,8 @@ bon-sent-IV-d10-p1-a1-q1	4	apparatus:10	10	crossref	page	tom. III. pag. 111, not
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:2b	2b	scripture	apparatus-explicit	Ioan. 4, 48	Ioan 4:48	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:4b	4b	crossref	logical	III. Sent. d. 36. q. 6.	bon-sent-III-d36-a1-q6		chunk			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:5b	5b	crossref	relative	infra d. 12. p. 1.	IV:d12		distinctio			
+bon-sent-IV-d10-p1-a1-q1	4	apparatus:p217-10	p217-10	crossref	relative-bare	loc. cit.			unresolvable			
+bon-sent-IV-d10-p1-a1-q1	4	apparatus:p217-11	p217-11	crossref	relative	infra d. 11. p. I. q. 1.	bon-sent-IV-d11-p1-a1-q1		chunk			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:3c	3c	scripture	apparatus-explicit	Cor. 10, 3	1Cor 10:3	A	verse			
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:4c	4c	scripture	anaphor->apparatus-explicit	loc. cit.	1Cor 10:3	A	verse	yes	Cor. 10, 3	
 bon-sent-IV-d10-p1-a1-q1	4	apparatus:6c	6c	scripture	apparatus-explicit	II. Cor. 10, 5	2Cor 10:5	A	verse			
@@ -12705,8 +12701,8 @@ bon-sent-IV-d10-p1-a1-q1	4	apparatus:10c	10c	scripture	apparatus-explicit	Luc. 1
 bon-sent-IV-d10-p1-a1-q2	4	scholion		crossref	relative-bare	loc. cit.			unresolvable			
 bon-sent-IV-d10-p1-a1-q2	4	scholion		crossref	relative-bare	ibid.			unresolvable			
 bon-sent-IV-d10-p1-a1-q2	4	scholion		crossref	relative	infra d. 11. p. 1. q. 4	bon-sent-IV-d11-p1-a1-q4		chunk			
-bon-sent-IV-d10-p1-a1-q2	4	scholion		crossref	anaphor->relative	ibid.	bon-sent-IV-d11-p1-a1-q4		chunk	yes	infra d. 11. p. 1. q. 4	
 bon-sent-IV-d10-p1-a1-q2	4	scholion		crossref	anaphor->relative	loc. cit.	bon-sent-IV-d11-p1-a1-q4		chunk	yes	infra d. 11. p. 1. q. 4	
+bon-sent-IV-d10-p1-a1-q2	4	scholion		crossref	anaphor->relative	ibid.	bon-sent-IV-d11-p1-a1-q4		chunk	yes	infra d. 11. p. 1. q. 4	
 bon-sent-IV-d10-p1-a1-q2	4	apparatus:2	2	crossref	page	tom. II. pag. 324, nota 9	bon-sent-II-d13-a3-q1		chunk			
 bon-sent-IV-d10-p1-a1-q2	4	apparatus:3	3	crossref	relative	infra d. 12. p. 1. a. 1. q. 2.	bon-sent-IV-d12-p1-a1-q2		chunk			
 bon-sent-IV-d10-p1-a1-q2	4	apparatus:4	4	scripture	apparatus-explicit	Ioan. 6	Ioan 6	C	chapter			
@@ -12821,10 +12817,13 @@ bon-sent-IV-d10-p2-a2-q1	4	apparatus:16	16	crossref	logical	II. Sent. d. 24. p. 
 bon-sent-IV-d10-p2-a2-q1	4	apparatus:16	16	crossref	logical	III. Sent. d. 23. a. 1. q. 1.	bon-sent-III-d23-a1-q1		chunk			
 bon-sent-IV-d10-p2-a2-q2	4	apparatus:3	3	crossref	logical	III. Sent. d. 31. a. 2. q. 1.	bon-sent-III-d31-a2-q1		chunk			
 bon-sent-IV-d10-p2-a2-q2	4	apparatus:3	3	crossref	page	supra pag. 69, nota 4	bon-sent-IV-d3-p1-a1-q3		chunk			
+bon-sent-IV-d10-p2-a2-q2	4	apparatus:8	8	crossref	relative	infra d. 49. p. II.	IV:d49		distinctio			
+bon-sent-IV-d10-p2-a2-q2	4	apparatus:8	8	crossref	chain-continuation	d. 50. p. II. a. 1. q. 1.	bon-sent-IV-d50-p2-a1-q1		chunk			
 bon-sent-IV-d10-p2-a2-q2	4	apparatus:14	14	crossref	relative	infra d. 11. p. II. a. 2. q. 2.	bon-sent-IV-d11-p2-a2-q2		chunk			
 bon-sent-IV-d10-p2-a2-q2	4	apparatus:14	14	crossref	chain-continuation	d. 49. p. II. a. 2. q. 2.	bon-sent-IV-d49-p2-s1-a2-q2+bon-sent-IV-d49-p2-s2-a2-q2		ambiguous			
 bon-sent-IV-d10-p2-dubia	4	apparatus:4	4	crossref	page	tom. III. pag. 104, nota 9	bon-sent-III-d4-a1-q3+bon-sent-III-d4-a2-q1		page-multi			
 bon-sent-IV-d10-p2-dubia	4	apparatus:4	4	crossref	page	pag. 373, nota 5	bon-sent-III-d17-a2-q2		chunk			fn-p373-5
+bon-sent-IV-d10-p2-dubia	4	apparatus:p238-4	p238-4	crossref	relative	supra d. 8. p. II. a. 1. q. 1.	bon-sent-IV-d8-p2-a1-q1		chunk			
 bon-sent-IV-d11-p1-a1-q1	4	scholion		crossref	relative	supra d. 10. p. I. q. 3.	bon-sent-IV-d10-p1-a1-q3		chunk			
 bon-sent-IV-d11-p1-a1-q1	4	scholion		crossref	chain-continuation	d. 10. p. II. a. 1. q. 1.	bon-sent-IV-d10-p2-a1-q1		chunk			
 bon-sent-IV-d11-p1-a1-q1	4	scholion		crossref	logical	I. Sent. d. 44. a. 2.	bon-sent-I-d44-a2-q1		chunk			
@@ -12898,9 +12897,6 @@ bon-sent-IV-d11-p1-dubia	4	apparatus:10	10	scripture	apparatus-explicit	I. Ioan.
 bon-sent-IV-d11-p1-dubia	4	apparatus:10	10	scripture	apparatus-explicit	Hebr. 9, 24	Hebr 9:24	A	verse			
 bon-sent-IV-d11-p1-dubia	4	apparatus:10	10	scripture	anaphor->apparatus-explicit	ibid. 7, 25	Hebr 7:25	A	verse	yes	Hebr. 9, 24	
 bon-sent-IV-d11-p1-littera	4	latin_body		crossref	relative-bare	ibid			unresolvable			
-bon-sent-IV-d11-p1-littera	4	apparatus:p238-2	p238-2	crossref	page	tom. III. pag. 104, nota 9	bon-sent-III-d4-a1-q3+bon-sent-III-d4-a2-q1		page-multi			
-bon-sent-IV-d11-p1-littera	4	apparatus:p238-2	p238-2	crossref	page	pag. 373	bon-sent-III-d17-a2-q2		chunk			
-bon-sent-IV-d11-p1-littera	4	apparatus:p238-3	p238-3	crossref	relative	supra d. 8. p. II. a. 1. q. 1.	bon-sent-IV-d8-p2-a1-q1		chunk			
 bon-sent-IV-d11-p1-littera	4	apparatus:4	4	scripture	apparatus-explicit	Ioan. 6, 31	Ioan 6:31	A	verse			
 bon-sent-IV-d11-p1-littera	4	apparatus:6	6	scripture	anaphor->apparatus-explicit	ibid.	Ioan 6:31	A	verse	yes	Ioan. 6, 31	
 bon-sent-IV-d11-p1-littera	4	apparatus:9	9	scripture	anaphor->apparatus-explicit	ibid.	Ioan 6:31	A	verse	yes	Ioan. 6, 31	
@@ -13959,7 +13955,6 @@ bon-sent-IV-d16-p1-a2-q2	4	apparatus:3	3	crossref	relative	supra d. 14. p. I. a.
 bon-sent-IV-d16-p1-a3-q1	4	scholion		authority	authority:Scot.	IV. Sent. d. 14. q. 2.			excluded			
 bon-sent-IV-d16-p1-a3-q1	4	scholion		authority	anaphor->authority:Scot.	loc. cit.			excluded	yes	IV. Sent. d. 14. q. 2.	
 bon-sent-IV-d16-p1-a3-q1	4	apparatus:4	4	crossref	page	supra pag. 248, nota 4	bon-sent-IV-d11-p1-a1-q4+bon-sent-IV-d11-p1-a1-q5		page-multi			
-bon-sent-IV-d16-p1-a3-q1	4	apparatus:5	5	crossref	relative	supra d. 15. p. II. a. 2. q. 2.	bon-sent-IV-d15-p2-a2-q2		chunk			
 bon-sent-IV-d16-p1-a3-q1	4	apparatus:6	6	crossref	relative	infra d. 17. p. I. a. 1. q. 1.	bon-sent-IV-d17-p1-a1-q1		chunk			
 bon-sent-IV-d16-p1-a3-q1	4	apparatus:9	9	scripture	apparatus-explicit	Cor. 15, 52	1Cor 15:52	A	verse			
 bon-sent-IV-d16-p1-a3-q1	4	apparatus:10	10	scripture	anaphor->apparatus-explicit	loc. cit.	1Cor 15:52	A	verse	yes	Cor. 15, 52	
@@ -14456,8 +14451,8 @@ bon-sent-IV-d17-p3-a1-q1	4	apparatus:7	7	scripture	apparatus-explicit	Ioan. 20, 
 bon-sent-IV-d17-p3-a1-q1	4	apparatus:11	11	crossref	page	supra pag. 44, nota 10	bon-sent-IV-d1-p2-a2-q3+bon-sent-IV-d1-p2-dubia		page-multi			
 bon-sent-IV-d17-p3-a1-q2	4	latin_body	1	scripture	body-ordinal	Proverbiorum vigesimo septimo	Prov 27:23	B	verse			
 bon-sent-IV-d17-p3-a1-q2	4	latin_body	2	scripture	body-ordinal	ad Hebraeos ultimo	Hebr 13:17	B	verse			
-bon-sent-IV-d17-p3-a1-q2	4	apparatus:1	1	crossref	page	supra pag. 413, nota 3	bon-sent-IV-d16-p2-dubia+bon-sent-IV-d17-p1-littera		page-multi			
-bon-sent-IV-d17-p3-a1-q2	4	apparatus:5	5	crossref	page	supra pag. 131, nota 5	bon-sent-IV-d5-a3-q2+bon-sent-IV-d5-dubia		page-multi			
+bon-sent-IV-d17-p3-a1-q2	4	apparatus:1	1	crossref	page	supra pag. 443, nota 3	bon-sent-IV-d17-p2-a2-q1		chunk			
+bon-sent-IV-d17-p3-a1-q2	4	apparatus:5	5	crossref	page	supra pag. 151, nota 5	bon-sent-IV-d6-p2-a1-q1+bon-sent-IV-d6-p2-a1-q2		page-multi			
 bon-sent-IV-d17-p3-a1-q2	4	apparatus:6	6	crossref	relative	supra d. 12. p. II. a. 2. q. 1.	bon-sent-IV-d12-p2-a2-q1		chunk			
 bon-sent-IV-d17-p3-a1-q2	4	apparatus:10	10	crossref	page	supra pag. 233, nota 6	bon-sent-IV-d10-p2-a1-q4		chunk			
 bon-sent-IV-d17-p3-a1-q2	4	apparatus:11	11	scripture	apparatus-explicit	Nahum 1, 9	Nahum 1:9	A	verse			
@@ -15025,6 +15020,12 @@ bon-sent-IV-d20-p2-a1-q4	4	apparatus:8	8	scripture	apparatus-explicit	Psalm. 150
 bon-sent-IV-d20-p2-a1-q5	4	latin_body	2	scripture	body-ordinal	Matthaei decimo sexto	Matth 16:19	B	verse			
 bon-sent-IV-d20-p2-a1-q5	4	apparatus:5	5	scripture	apparatus-explicit	II. Cor. 1, 3	2Cor 1:3	A	verse			
 bon-sent-IV-d20-p2-a1-q5	4	apparatus:11	11	crossref	page	supra pag. 533, nota 2	bon-sent-IV-d20-p2-a1-q2		chunk			
+bon-sent-IV-d20-p2-a1-q5	4	apparatus:p539-1	p539-1	crossref	anaphor->page	ibid.	bon-sent-IV-d20-p2-a1-q2		chunk	yes	supra pag. 533, nota 2	
+bon-sent-IV-d20-p2-a1-q5	4	apparatus:p539-2	p539-2	crossref	page	supra pag. 333, nota 3	bon-sent-IV-d14-p2-a1-q2		chunk			
+bon-sent-IV-d20-p2-a1-q5	4	apparatus:p539-4	p539-4	scripture	apparatus-explicit	Prov. 21, 20	Prov 21:20	A	verse			
+bon-sent-IV-d20-p2-a1-q5	4	apparatus:p539-4	p539-4	scripture	apparatus-explicit	Luc. 15, 13	Luc 15:13	A	verse			
+bon-sent-IV-d20-p2-a1-q5	4	apparatus:p539-5	p539-5	scripture	apparatus-explicit	Eph. 4, 12	Eph 4:12	A	verse			
+bon-sent-IV-d20-p2-a1-q5	4	apparatus:p539-5	p539-5	scripture	apparatus-explicit	Col. 1, 24	Col 1:24	A	verse			
 bon-sent-IV-d20-p2-a1-q6	4	latin_body	1	scripture	body-ordinal	Iob decimo tertio	Iob 13:7	B	verse			
 bon-sent-IV-d20-p2-a1-q6	4	latin_body	2	scripture	body-ordinal	ad Corinthios secundo	2Cor 2:10	B	verse			
 bon-sent-IV-d20-p2-a1-q6	4	apparatus:1	1	scripture	apparatus-explicit	Iob 13	Iob 13	C	chapter			
@@ -15032,11 +15033,6 @@ bon-sent-IV-d20-p2-a1-q6	4	apparatus:2	2	scripture	apparatus-explicit	Cor. 2	2Co
 bon-sent-IV-d20-p2-a1-q6	4	apparatus:2	2	crossref	page	supra pag. 532, nota 2	bon-sent-IV-d20-p2-a1-q1+bon-sent-IV-d20-p2-a1-q2		page-multi			
 bon-sent-IV-d20-p2-a1-q6	4	apparatus:6	6	crossref	page	supra pag. 103, nota 11	bon-sent-IV-d4-p1-a2-q2+bon-sent-IV-d4-p1-a2-q3		page-multi			
 bon-sent-IV-d20-p2-a1-q6	4	apparatus:7	7	crossref	page	supra pag. 56, nota 8	bon-sent-IV-d2-a2-q2		chunk			
-bon-sent-IV-d20-p2-a1-q6	4	apparatus:8	8	scripture	apparatus-explicit	Eph. 4, 12	Eph 4:12	A	verse			
-bon-sent-IV-d20-p2-a1-q6	4	apparatus:8	8	scripture	apparatus-explicit	Col. 1, 24	Col 1:24	A	verse			
-bon-sent-IV-d20-p2-a1-q6	4	apparatus:9	9	scripture	apparatus-explicit	Prov. 21, 20	Prov 21:20	A	verse			
-bon-sent-IV-d20-p2-a1-q6	4	apparatus:9	9	scripture	apparatus-explicit	Luc. 13, 13	Luc 13:13	A	verse			
-bon-sent-IV-d20-p2-a1-q6	4	apparatus:12	12	scripture	anaphor->apparatus-explicit	ibid.	Luc 13:13	A	verse	yes	Luc. 13, 13	
 bon-sent-IV-d20-p2-dubia	4	latin_body	p541-7	scripture	body-ordinal	Michaeae secundo	Mich 2:13	B	verse			
 bon-sent-IV-d20-p2-dubia	4	latin_body	p542-4	scripture	body-ordinal	Numerorum duodecimo	Num 12:14	B	verse			
 bon-sent-IV-d20-p2-dubia	4	latin_body		scripture	body-ordinal	Ezechielis quarto	Ezech 4	C	chapter			
@@ -15285,7 +15281,7 @@ bon-sent-IV-d22-a3-q1	4	apparatus:3	3	crossref	page	supra pag. 405, nota 8	bon-s
 bon-sent-IV-d22-a3-q1	4	apparatus:4	4	scripture	apparatus-explicit	I Cor. 3, 11	1Cor 3:11	A	verse			
 bon-sent-IV-d22-a3-q1	4	apparatus:6	6	scripture	apparatus-explicit	Hebr. 6, 1	Hebr 6:1	A	verse			
 bon-sent-IV-d22-a3-q1	4	apparatus:7	7	scripture	apparatus-explicit	Hebr. 11, 1	Hebr 11:1	A	verse			
-bon-sent-IV-d22-a3-q1	4	apparatus:7	7	scripture	apparatus-explicit	Eph. 3	Eph 3	C	chapter			
+bon-sent-IV-d22-a3-q1	4	apparatus:7	7	scripture	apparatus-explicit	Eph. 3, 17	Eph 3:17	A	verse			
 bon-sent-IV-d22-a3-q1	4	apparatus:10	10	scripture	apparatus-explicit	Matth. 7, 24	Matth 7:24	A	verse			
 bon-sent-IV-d22-a3-q1	4	apparatus:10	10	scripture	apparatus-explicit	Luc. 6, 48	Luc 6:48	A	verse			
 bon-sent-IV-d22-a3-q1	4	apparatus:11	11	crossref	relative	supra d. 14. p. I. a. 2. q. 3.	bon-sent-IV-d14-p1-a2-q3		chunk			
@@ -15878,8 +15874,8 @@ bon-sent-IV-d26-littera	4	apparatus:7	7	scripture	anaphor->apparatus-explicit	ib
 bon-sent-IV-d26-littera	4	apparatus:8	8	scripture	apparatus-explicit	Eph. 5, 25	Eph 5:25	A	verse			
 bon-sent-IV-d27-a1-q1	4	scholion		crossref	relative	supra d. 16.	IV:d16		distinctio			
 bon-sent-IV-d27-a1-q1	4	scholion		crossref	anaphor->relative	loc. cit.	IV:d16		distinctio	yes	supra d. 16.	
-bon-sent-IV-d27-a1-q1	4	scholion		crossref	relative	supra d. 26. a. 4.			dangling			
-bon-sent-IV-d27-a1-q1	4	scholion		crossref	anaphor->relative	loc. cit.			dangling	yes	supra d. 26. a. 4.	
+bon-sent-IV-d27-a1-q1	4	scholion		crossref	relative	supra d. 26. a. 4. q. 1.			dangling			
+bon-sent-IV-d27-a1-q1	4	scholion		crossref	anaphor->relative	loc. cit.			dangling	yes	supra d. 26. a. 4. q. 1.	
 bon-sent-IV-d27-a1-q1	4	scholion		crossref	relative	infra d. 28. q. 5.	bon-sent-IV-d28-a1-q5		chunk			
 bon-sent-IV-d27-a1-q1	4	scholion		crossref	relative	infra d. 28	IV:d28		distinctio			
 bon-sent-IV-d27-a1-q1	4	apparatus:p675-5	p675-5	crossref	page	supra pag. 197, nota 6	bon-sent-IV-d8-p2-a2-q1+bon-sent-IV-d8-p2-a2-q2		page-multi			
@@ -16208,7 +16204,7 @@ bon-sent-IV-d3-p2-dubia	4	latin_body	p89-9	scripture	body-ordinal	ad Colossenses
 bon-sent-IV-d3-p2-dubia	4	latin_body	p89-12	scripture	body-ordinal	Esther quarto	Esth 4:2	B	verse			
 bon-sent-IV-d3-p2-dubia	4	apparatus:p89-1	p89-1	scripture	apparatus-explicit	Matth. 28, 19	Matth 28:19	A	verse			
 bon-sent-IV-d3-p2-dubia	4	apparatus:p89-7	p89-7	crossref	relative	infra d. 4. p. I. a. 1.	bon-sent-IV-d4-p1-a1-q1+bon-sent-IV-d4-p1-a1-q2+bon-sent-IV-d4-p1-a1-q3		articulus			
-bon-sent-IV-d3-p2-dubia	4	apparatus:p89-11	p89-11	crossref	logical	III. Sent. d. 18.	III:d18		distinctio			
+bon-sent-IV-d3-p2-dubia	4	apparatus:p89-11	p89-11	crossref	logical	III. Sent. d. 18. a. 2. q. 3.	bon-sent-III-d18-a2-q3		chunk			
 bon-sent-IV-d3-p2-dubia	4	apparatus:p90-2	p90-2	crossref	relative	supra d. 1. p. II. dub. 2	bon-sent-IV-d1-p2-dubia		chunk			dub-2
 bon-sent-IV-d30-a1-q1	4	scholion		crossref	relative	supra d. 28. q. 6.	bon-sent-IV-d28-a1-q6		chunk			
 bon-sent-IV-d30-a1-q1	4	scholion		crossref	relative	supra d. 28. q. 6	bon-sent-IV-d28-a1-q6		chunk			
@@ -18412,7 +18408,7 @@ bon-sent-IV-d5-a2-q1	4	apparatus:10	10	crossref	logical	II. Sent. d. 29. a. 1. q
 bon-sent-IV-d5-a2-q1	4	apparatus:10	10	crossref	chain-continuation	d. 38. a. 1. q. 1.	bon-sent-II-d38-a1-q1		chunk			
 bon-sent-IV-d5-a2-q1	4	apparatus:10	10	crossref	chain-continuation	d. 40. a. 1. q. 1.	bon-sent-II-d40-a1-q1		chunk			
 bon-sent-IV-d5-a2-q1	4	apparatus:14	14	scripture	apparatus-explicit	Rom. 3, 8	Rom 3:8	A	verse			
-bon-sent-IV-d5-a2-q1	4	apparatus:15	15	crossref	page	tom. III. pag. 833, nota 11	bon-sent-III-d37-dubia		chunk			
+bon-sent-IV-d5-a2-q1	4	apparatus:15	15	crossref	page	tom. III. pag. 835, nota 11	bon-sent-III-d37-dubia		chunk			
 bon-sent-IV-d5-a2-q2	4	apparatus:2	2	scripture	apparatus-explicit	II. Tim. 3, 5	2Tim 3:5	A	verse			
 bon-sent-IV-d5-a2-q2	4	apparatus:3	3	scripture	apparatus-explicit	Eph. 4, 5	Eph 4:5	A	verse			
 bon-sent-IV-d5-a2-q2	4	apparatus:7	7	crossref	relative	infra d. 13. dub. 4.	bon-sent-IV-d13-dubia		chunk			dub-4
@@ -18827,7 +18823,7 @@ bon-sent-IV-d7-a1-q3	4	apparatus:6	6	crossref	page	supra pag. 58, nota 7	bon-sen
 bon-sent-IV-d7-a1-q3	4	apparatus:9	9	crossref	relative	infra d. 25. a. 1. q. 1.	bon-sent-IV-d25-a1-q1		chunk			
 bon-sent-IV-d7-a1-q3	4	apparatus:9	9	scripture	apparatus-explicit	Ezech. 13, 5	Ezech 13:5	A	verse			
 bon-sent-IV-d7-a1-q3	4	apparatus:14	14	crossref	relative	supra d. 6. p. II. a. 3. q. 2.	bon-sent-IV-d6-p2-a3-q2		chunk			
-bon-sent-IV-d7-a1-q3	4	apparatus:15	15	crossref	relative	infra d. 25. p. II. a. 2. q. 3.			dangling			
+bon-sent-IV-d7-a1-q3	4	apparatus:15	15	crossref	relative	infra d. 24. p. II. a. 2. q. 3.	bon-sent-IV-d24-p2-a2-q3		chunk			
 bon-sent-IV-d7-a1-q3	4	apparatus:15	15	crossref	chain-continuation	d. 25. a. 1. q. 1.	bon-sent-IV-d25-a1-q1		chunk			
 bon-sent-IV-d7-a2-q1	4	scholion		crossref	relative	supra d. 6. p. I. q. 1	bon-sent-IV-d6-p1-a1-q1		chunk			
 bon-sent-IV-d7-a2-q1	4	scholion		crossref	relative	supra d. 1. p. I. q. 6.	bon-sent-IV-d1-p1-a1-q6		chunk			
@@ -19055,8 +19051,11 @@ bon-sent-IV-d9-a1-q3	4	apparatus:15	15	crossref	anaphor->logical	loc. cit.	bon-s
 bon-sent-IV-d9-a1-q4	4	latin_body	1	scripture	body-ordinal	Levitici octavo	Lev 8	C	chapter			
 bon-sent-IV-d9-a1-q4	4	latin_body		scripture	anaphor->body-ordinal	ibid	Lev 8	C	chapter	yes	Levitici octavo	
 bon-sent-IV-d9-a1-q4	4	apparatus:1	1	scripture	apparatus-explicit	Levit. 8	Lev 8	C	chapter			
+bon-sent-IV-d9-a1-q4	4	apparatus:p206-1	p206-1	crossref	relative	supra d. 3. p. II. a. 3. q. 1.	bon-sent-IV-d3-p2-a3-q1		chunk			
+bon-sent-IV-d9-a1-q4	4	apparatus:p206-1	p206-1	crossref	chain-continuation	d. 6. p. II. a. 1. q. 2.	bon-sent-IV-d6-p2-a1-q2		chunk			
+bon-sent-IV-d9-a1-q4	4	apparatus:p206-1	p206-1	crossref	page	tom. III. pag. 201, nota 8	bon-sent-III-d9-a1-q1		chunk			
 bon-sent-IV-d9-a1-q4	4	apparatus:4	4	crossref	relative	supra d. 8. p. I. dub. 3.	bon-sent-IV-d8-p1-dubia		chunk			dub-3
-bon-sent-IV-d9-a1-q4	4	apparatus:10	10	crossref	page	supra pag. 69, nota 1	bon-sent-IV-d3-p1-a1-q3		chunk			
+bon-sent-IV-d9-a1-q4	4	apparatus:10	10	crossref	page	supra pag. 69, nota 4	bon-sent-IV-d3-p1-a1-q3		chunk			
 bon-sent-IV-d9-a2-q1	4	latin_body	6	scripture	body-ordinal	Sapientiae primo	Sap 1:5	B	verse			
 bon-sent-IV-d9-a2-q1	4	latin_body	7	scripture	body-ordinal	Sapientiae primo	Sap 1:4	B	verse			
 bon-sent-IV-d9-a2-q1	4	latin_body	8	scripture	body-ordinal	Exodi decimo sexto	Exod 16:20	B	verse			
@@ -19105,7 +19104,9 @@ bon-sent-IV-d9-littera	4	apparatus:2	2	scripture	apparatus-explicit	Ioan. 6, 57	
 bon-sent-IV-d9-littera	4	apparatus:3	3	scripture	anaphor->apparatus-explicit	ibid.	Ioan 6:57	A	verse	yes	Ioan. 6, 57	
 bon-sent-IV-d9-littera	4	apparatus:6	6	scripture	anaphor->apparatus-explicit	ibid.	Ioan 6:57	A	verse	yes	Ioan. 6, 57	
 bon-sent-IV-d9-littera	4	apparatus:6	6	scripture	apparatus-explicit	I. Cor. 11, 29	1Cor 11:29	A	verse			
-bon-sent-IV-d9-littera	4	apparatus:7	7	scripture	apparatus-explicit	I. Cor. 11, 29	1Cor 11:29	A	verse			
+bon-sent-IV-d9-littera	4	apparatus:7	7	scripture	anaphor->apparatus-explicit	ibid.	1Cor 11:29	A	verse	yes	I. Cor. 11, 29	
+bon-sent-IV-d9-littera	4	apparatus:8	8	scripture	apparatus-explicit	I. Cor. 11, 24	1Cor 11:24	A	verse			
+bon-sent-IV-d9-littera	4	apparatus:10	10	scripture	anaphor->apparatus-explicit	ibid.	1Cor 11:24	A	verse	yes	I. Cor. 11, 24	
 bon-sent-IV-proem	4	latin_body	p1-1	scripture	body-ordinal	Ecclesiastici trigesimo octavo	Eccli 38:7	B	verse			
 bon-sent-IV-proem	4	latin_body	p1-5	scripture	body-ordinal	Exodi trigesimo	Exod 30:35	B	verse			
 bon-sent-IV-proem	4	latin_body	p1-7	scripture	body-ordinal	ad Hebraeos decimo	Hebr 10:1	B	verse			
@@ -22252,7 +22253,10 @@ bon-itin-c2	5	apparatus:p303-2	p303-2	scripture	apparatus-explicit	Rom. 1, 20	Ro
 bon-itin-c2	5	apparatus:p303-2	p303-2	scripture	apparatus-explicit	I. Cor. 15, 57	1Cor 15:57	A	verse			
 bon-itin-c2	5	apparatus:p303-2	p303-2	scripture	apparatus-explicit	I. Petr. 2, 9	1Petr 2:9	A	verse			
 bon-itin-c3	5	apparatus:p303-3	p303-3	scripture	apparatus-explicit	Exod. 26	Exod 26	C	chapter			
-bon-itin-c3	5	apparatus:p303-3	p303-3	crossref	work	Breviloq. p. II. c. 12.	bon-brev-p2-c12		chunk			
+bon-itin-c3	5	apparatus:p303-3	p303-3	scripture	apparatus-explicit	Ps. 4, 7	Ps 4:7	A	verse			
+bon-itin-c3	5	apparatus:p303-4	p303-4	crossref	logical	I. Sent. d. 3. p. II.	I:d3		distinctio			
+bon-itin-c3	5	apparatus:p303-4	p303-4	crossref	work	Breviloq. p. II. c. 12.	bon-brev-p2-c12		chunk			
+bon-itin-c3	5	apparatus:p303-4	p303-4	scripture	apparatus-explicit	I. Cor. 13, 12	1Cor 13:12	A	verse			
 bon-itin-c3	5	apparatus:p303-6	p303-6	crossref	page	tom. I. pag. 155, nota 10	bon-sent-I-d8-p1-a1-q2		chunk			
 bon-itin-c3	5	apparatus:p303-6	p303-6	crossref	page	supra pag. 79, nota 6	bon-qmt-q4-a1		chunk			fn-p79-6
 bon-itin-c3	5	apparatus:p303-7	p303-7	crossref	logical	II. Sent. d. 39. a. 1. q. 2.	bon-sent-II-d39-a1-q2		chunk			
@@ -23314,6 +23318,11 @@ bon-qpe-q2-a2	5	latin_body	p154-3	scripture	body-ordinal	ad Thessalonicenses qua
 bon-qpe-q2-a2	5	latin_body	p154-4	scripture	body-ordinal	ad Ephesios quarto	Eph 4:28	B	verse			
 bon-qpe-q2-a2	5	latin_body	p155-2	scripture	body-ordinal	Lucae septimo	Luc 7:36	B	verse			
 bon-qpe-q2-a2	5	latin_body		scripture	body-ordinal	Actuum quarto	Act 4	C	chapter			
+bon-qpe-q2-a2	5	latin_body		scripture	apparatus-explicit	II. Cor. 8, 9	2Cor 8:9	A	verse			
+bon-qpe-q2-a2	5	latin_body		scripture	apparatus-explicit	Ps. 145, 7	Ps 145:7	A	verse			
+bon-qpe-q2-a2	5	latin_body		crossref	page	supra pag. 152	bon-qpe-q2-a2		chunk			
+bon-qpe-q2-a2	5	latin_body		crossref	anaphor->page	loc. cit.	bon-qpe-q2-a2		chunk	yes	supra pag. 152	
+bon-qpe-q2-a2	5	latin_body		crossref	page	supra pag. 153	bon-qpe-q2-a2		chunk			
 bon-qpe-q2-a2	5	apparatus:p134-2	p134-2	scripture	apparatus-explicit	Psalm. 33, 10	Ps 33:10	A	verse			
 bon-qpe-q2-a2	5	apparatus:p134-3	p134-3	scripture	apparatus-explicit	Psalm. 36, 25	Ps 36:25	A	verse			
 bon-qpe-q2-a2	5	apparatus:p134-4	p134-4	scripture	apparatus-explicit	Psalm. 108, 10	Ps 108:10	A	verse			
@@ -51886,7 +51895,7 @@ bon-apol-c7-a	8	apparatus:p273-9	p273-9	scripture	body-book-note	Cap. 8, 20	Matt
 bon-apol-c7-a	8	apparatus:p274-1	p274-1	scripture	apparatus-explicit	Matth. 8, 20	Matth 8:20	A	verse			
 bon-apol-c7-a	8	apparatus:p274-1	p274-1	scripture	apparatus-explicit	Matth. 26, 17	Matth 26:17	A	verse			
 bon-apol-c7-a	8	apparatus:p274-3	p274-3	scripture	apparatus-explicit	Luc. 2, 42	Luc 2:42	A	verse			
-bon-apol-c7-a	8	apparatus:p274-3	p274-3	crossref	page	tom. V. pag. 156	bon-qpe-q2-a3		chunk			
+bon-apol-c7-a	8	apparatus:p274-3	p274-3	crossref	page	tom. V. pag. 156	bon-qpe-q2-a2+bon-qpe-q2-a3		page-multi			
 bon-apol-c7-a	8	apparatus:p274-4	p274-4	scripture	apparatus-explicit	Luc. 2, 7	Luc 2:7	A	verse			
 bon-apol-c7-a	8	apparatus:p274-4	p274-4	scripture	apparatus-explicit	Matth. 8, 20	Matth 8:20	A	verse			
 bon-apol-c7-a	8	apparatus:p274-6	p274-6	scripture	apparatus-explicit	Ioan. 12, 26	Ioan 12:26	A	verse			
