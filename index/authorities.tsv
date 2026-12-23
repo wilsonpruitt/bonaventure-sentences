@@ -155,7 +155,7 @@ bon-sent-I-d12-a1-q4	1	9	augustine	de-trinitate		cited	11	Cap. 8, n. 15.	11.8.15
 bon-sent-I-d12-a1-q4	1	10	aristotle	analytica-posteriora		cited				body-join+title	Philosophus … Libr. I, c. 2.
 bon-sent-I-d12-a1-q4	1	11	aristotle	physica		cited	3	text. 2	3.2	title	Aristot. III Phys. text. 2
 bon-sent-I-d12-a1-q4	1	11	aristotle	metaphysica		cited	5	text. 16 (IV, c. 11).	5.16.4.11	title	Aristot. … V Metaph. text. 16 (IV, c. 11).
-bon-sent-I-d12-a1-q4	1	15	augustine	de-trinitate		cited				title	Augustini De Trin.
+bon-sent-I-d12-a1-q4	1	15	augustine	de-trinitate		cited	10	Cap. 13. n. 22.	10.13.22	body-join+title	Augustinus … Cap. 13. n. 22. Codices, capitulum in librum mutantes, falso legunt in decimo tertio et decimo quinto. — Paulo
 bon-sent-I-d12-dubia	1	1	aristotle	de-interpretatione		cited	1	c. 6 (c. 8).	1.6.8	title	Aristot. I Periherm. c. 6 (c. 8).
 bon-sent-I-d12-dubia	1	6	albert-the-great	in-sententias		same-passage		a. 2.	2	here	B. Albert., hic a. 2. ad ult. ait: Dicendum, quod licet natum et non natum habeant modum oppositionis contradictoriorum, tamen propositiones
 bon-sent-I-d12-dubia	1	6	peter-of-tarentaise	in-sententias		same-passage		q. 1. a. 1.	1.1	here	Petr. a Tar., hic q. 1. a. 1. ad 1.
@@ -188,6 +188,10 @@ bon-sent-I-d13-dubia	1	22	hilary	de-trinitate		cited	1	n. 19.	1.19	body-join+not
 bon-sent-I-d13-dubia	1	26	alexander-of-hales	summa		cited		p. I. q. 42. m. 8. a. 3	1.42.8.3	title	Alex. Hal. S. p. I. q. 42. m. 8. a. 3
 bon-sent-I-d13-dubia	1	26	albert-the-great	in-sententias		same-passage		a. 5	5	here	B. Albert., hic a. 5;
 bon-sent-I-d13-dubia	1	26	richard-of-middleton	in-sententias		same-passage				here	Richard., hic circa lit.
+bon-sent-I-d13-littera	1	p228-2	augustine	de-trinitate		cited	10	Cap. 27. n. 48	10.27.48	body-join+title	Augustinus … Cap. 27. n. 48; et Tract. 99. in Ioan. n. 9. — Etiam verba praecedentia secundum sensum ex eodem loco excerpta
+bon-sent-I-d13-littera	1	p228-3	augustine	de-trinitate		cited		c. 26. n. 47	26.47	anaphor	August. ibid. c. 26. n. 47, in quo loco sola Vat. post ambo perperam addit et. Deinde cod. B cum Augustino habet ab omnium sanorum sensibus.
+bon-sent-I-d13-littera	1	p228-5	augustine	de-trinitate		cited	5	Cap. 14. n. 15	5.14.15	body-join+title	Augustinus … Cap. 14. n. 15, unde et sumta sunt quae post interposita verba Magistri sequuntur.
+bon-sent-I-d13-littera	1	p228-7	augustine	contra-maximinum		cited	2	c. 14. n. 1	2.14.1	body-join+title	Augustinus … Libr. II. c. 14. n. 1; in quo loco edd. 1, 8 indebite omittunt sit ante et alius. Mox ante Spiritus sanctus so
 bon-sent-I-d13-littera	1	2	augustine	de-trinitate		cited	10	Cap. 26. n. 47.	10.26.47	body-join+title	Augustinus … Cap. 26. n. 47. — In hoc textu post sermonem cod. D qualemcumque loco qualem. Ipse Augustinus post principalit
 bon-sent-I-d13-littera	1	3	alcuin	de-fide-trinitatis		cited		libr. II. c. 9.	2.9	title	Alcuinus de Fide Ss. Trinitatis libr. II. c. 9.
 bon-sent-I-d13-littera	1	6	jerome			cited		Cap. 3.	3	body-join	Hieronymus … Cap. 3. — Vide notam paulo supra. — Immediate ante Vat. et edd. 4, 6, 8 verbis eius pro verbis suis; quod lice
@@ -276,6 +280,7 @@ bon-sent-I-d16-a1-q2	1	6	aristotle	de-anima		cited	3	text. 39. (c. 8.)	3.39.8	ti
 bon-sent-I-d16-a1-q2	1	6	aristotle	de-sensu		cited				title	Aristot. … de Sensu
 bon-sent-I-d16-a1-q2	1	7	gregory-the-great	liber-sacramentorum		cited				body-join+note-title	Gregorius … Libr. Sacrament., ubi horum verborum ultima pars ita exhibetur: per hunc invisibilium amore rapiamur.
 bon-sent-I-d16-a1-q2	1	21	augustine	de-doctrina-christiana		cited	2	c. 1. n. 1	2.1.1	title	August. II. de Doctr. christ. c. 1. n. 1
+bon-sent-I-d16-a1-q2	1	p282-5	augustine	de-doctrina-christiana		cited	2	c. 1. n. 1.	2.1.1	title	August. II. de Doctr. christ. c. 1. n. 1.
 bon-sent-I-d16-a1-q3	1	6	augustine	de-doctrina-christiana		cited	2	c. 1. 2. n. 2. 3.	2.1.2.2.3	title	August. II. de Doctr. christ. c. 1. 2. n. 2. 3.
 bon-sent-I-d16-a1-q3	1	11	augustine	de-magistro		cited				title	August. … de Magistro
 bon-sent-I-d16-dubia	1	6	albert-the-great	in-sententias		same-passage		a. 11.	11	here	B. Albert., hic a. 11.
@@ -403,7 +408,10 @@ bon-sent-I-d18-a1-q3	1	10	aristotle	topica		cited	4	c. 1.	4.1	title	Aristot. IV.
 bon-sent-I-d18-a1-q3	1	12	thomas-aquinas			cited		a. 2.	2	no-title	S. Thomas a. 2. allerens ait: Inde est, quod donum competit magis divinis, quae sine tempore sunt, quam datum.
 bon-sent-I-d18-a1-q4	1	1	augustine	de-trinitate		cited	10	Cap. 17. n. 29	10.17.29	body-join+title	Augustinus … Cap. 17. n. 29: Et tamen non frustra in hac Trinitate non dicitur verbum Dei nisi Filius, nec donum Dei nisi S
 bon-sent-I-d18-a1-q4	1	8	augustine	de-trinitate		cited	5	c. 14. n. 15.	5.14.15	title	August. V. de Trin. c. 14. n. 15.
+bon-sent-I-d18-a1-q5	1	6	augustine	de-trinitate		cited	5	Cap. 11. n. 12	5.11.12	body-join+title	Augustinus … Cap. 11. n. 12, et IV. c. 20. n. 29. Vide hic lit. Magistri, c. 2, ex quo haec verba sumta sunt.
+bon-sent-I-d18-a1-q5	1	7	augustine	de-trinitate		cited	5	Cap. 14. et 15. n. 15. et 16	5.14.15.15.16	body-join+title	Augustinus … Cap. 14. et 15. n. 15. et 16; cfr. hic lit. Magistri, c. 2. in fine et c. 3. in princ. — Multi codd. cum ed. 1
 bon-sent-I-d18-a1-q5	1	11	porphyry	isagoge		cited		c. de Proprio		title	Porphyr. de Praedicab. c. de Proprio
+bon-sent-I-d18-a1-q5	1	12	augustine	de-trinitate		cited	5	Cap. 11. n. 12.	5.11.12	body-join+title	Augustinus … Cap. 11. n. 12.
 bon-sent-I-d18-a1-q5	1	19	augustine	de-trinitate		cited	4	c. 20. n. 29	4.20.29	body-join+note-title	Augustinus … Libr. IV. de Trin. c. 20. n. 29, et V. c. 11. n. 12. Vide hic lit. Magistri, c. 2.
 bon-sent-I-d18-a1-q6	1	9	aristotle	categoriae		cited		in fine		title	Aristot. de Praedicam. in fine
 bon-sent-I-d18-a1-q6	1	9	aristotle	metaphysica		cited	5	text. 29. (IV. c. 23.).	5.29.4.23	title	Aristot. … V. Metaph. text. 29. (IV. c. 23.).
@@ -434,12 +442,11 @@ bon-sent-I-d18-littera	1	24	augustine	de-trinitate		cited				title	August. de Tr
 bon-sent-I-d18-littera	1	33	augustine	de-trinitate		cited				title	August. de Trin.
 bon-sent-I-d19-littera	1	2	augustine	de-fide-ad-petrum	true	cited		Cap. 1. n. 1	1.1	body-join+title	Augustinus … Cap. 1. n. 1; cfr. August., libr. VI. de Trinitate c. 3. n. 7. — Paulo supra ante Augustinus solummodo Vat. et
 bon-sent-I-d19-littera	1	2	augustine	de-trinitate		cited	6	c. 3. n. 7.	6.3.7	title	August. libr. VI. de Trinitate c. 3. n. 7.
-bon-sent-I-d19-littera	1	3	augustine	de-trinitate		cited				title	August. de Trin.
-bon-sent-I-d19-littera	1	4	augustine	confessiones		cited		libr. VII	7	body-join+note-title	Augustinus … Confessionum libr. VII vel potius August., de Trin., locus quoad sensum.
-bon-sent-I-d19-littera	1	4	augustine	de-trinitate		cited				title	August. de Trin.
-bon-sent-I-d19-littera	1	7	john-damascene	de-fide-orthodoxa		cited				body-join+note-title	Damascenus … De Fide orthodoxa, locus quoad sensum ex libr. VI de Trinitate — citatio Damasceni.
-bon-sent-I-d19-littera	1	8	augustine	de-fide-ad-petrum	true	cited		Cap. 1. n. 1	1.1	body-join+title	Augustinus … Cap. 1. n. 1 (eiusdem libelli de Fide ad Petrum).
-bon-sent-I-d19-littera	1	9	hilary	de-trinitate		cited		III, n. 1.	3.1	title	Hilar. de Trin. III, n. 1.
+bon-sent-I-d19-littera	1	3	augustine	de-trinitate		cited	7	Cap. 1. n. 1.	7.1.1	body-join+title	Augustinus … Cap. 1. n. 1.
+bon-sent-I-d19-littera	1	4	augustine	confessiones		cited	7	Cap. 4. n. 6.	7.4.6	body-join+title	Augustinus … Cap. 4. n. 6. — Mox solummodo Vat. et ed. 4 male omittunt ipse post Deus.
+bon-sent-I-d19-littera	1	5	augustine	enarrationes-in-psalmos		cited		serm. 2. n. 10.	2.10	title	Augustini Enarrat. serm. 2. n. 10.
+bon-sent-I-d19-littera	1	7	augustine	de-trinitate		cited	6	c. 10. n. 12	6.10.12	title	August. libr. VI. de Trinitate c. 10. n. 12
+bon-sent-I-d19-littera	1	8	augustine	de-fide-ad-petrum	true	cited		Cap. 1. n. 4.	1.4	body-join+title	Augustinus … Cap. 1. n. 4.
 bon-sent-I-d19-littera	1	21	augustine	de-trinitate		cited	6	c. 8. n. 9, et c. 10. n. 12.	6.8.9.10.12	title	August. libr. VI. de Trinit. c. 8. n. 9, et c. 10. n. 12.
 bon-sent-I-d19-littera	1	22	augustine	contra-maximinum		cited	2	Cap. 10. n. 1	2.10.1	body-join+title	Augustinus … Cap. 10. n. 1, et duo sequentes loci ibid. n. 2.
 bon-sent-I-d19-littera	1	31	augustine	de-trinitate		cited	7	Cap. 6. n. 11.	7.6.11	body-join+title	Augustinus … Cap. 6. n. 11. — Vat. contra edd. 1, 8 et codd. omittit ita ante dicens. Verba vero Augustini sic leguntur in 
@@ -727,6 +734,7 @@ bon-sent-I-d23-a2-q1	1	11	jerome	epistolae		cited		15. n. 4	15.4	body-join+note-
 bon-sent-I-d23-a2-q1	1	15	boethius	contra-eutychen		cited				body-join+note-title	Boethius … Libr. de Una persona et duabus naturis Christi, c. 3, ubi et Tullius allegatur. — Mox lectio mutila Vat., qua 
 bon-sent-I-d23-a2-q2	1	6	augustine	de-trinitate		cited	7	Cap. 4 n. 8	7.4.8	body-join+title	Augustinus … Cap. 4 n. 8: Aut quoniam propter ineffabilem coniunctionem haec tria (scil. Pater, Filius et Spiritus sanctus)
 bon-sent-I-d23-a2-q2	1	7	augustine	de-trinitate		cited		Cap. 4. n. 7. 8.	4.7.8	body-join+same-work	Augustinus … Cap. 4. n. 7. 8. Vide hic lit. Magistri, c. 3.
+bon-sent-I-d23-a2-q2	1	p414-3	augustine	de-trinitate		cited	7	c. 4-6	7.4.6	title	August. VII. de Trin. c. 4-6
 bon-sent-I-d23-a2-q3	1	10	alexander-of-hales	summa		cited		p. I. q. 30. m. 2.	1.30.2	title	Alex. Hal. S. p. I. q. 30. m. 2.
 bon-sent-I-d23-dubia	1	1	jerome	epistolae		cited		15.	15	body-join+note-title	Hieronymus … Epist. 15. ad Damasum, n. 4, ubi in originali Taceantur ponitur pro Taceamus et nomen omittitur.
 bon-sent-I-d23-dubia	1	5	boethius	contra-eutychen		cited		Cap. 3.	3	body-join+title	Boethium … Cap. 3. — Plura de hoc vide supra a. 1. q. 3, et a. 2. q. 1.
@@ -942,6 +950,7 @@ bon-sent-I-d28-divisio	1	1	aristotle	de-sophisticis-elenchis		cited		c. 14. (c. 
 bon-sent-I-d28-divisio	1	1	aristotle	de-caelo		cited	2	text. 40. (c. 6.)	2.40.6	title	Aristot. … II. de Caelo et mundo text. 40. (c. 6.)
 bon-sent-I-d28-dubia	1	4	aristotle	physica		cited	1	text. 21. (c. 2.).	1.21.2	body-join+note-title	Philosophus … Libr. I. Phys. text. 21. (c. 2.). — Proxime superius pro Et sic plures codd. et edd. et sicut, Vat. sicut, et 
 bon-sent-I-d28-dubia	1	11	aristotle	metaphysica		cited	4	text. 13. (III. c. 4.).	4.13.3.4	title	Aristot. IV. Metaph. text. 13. (III. c. 4.).
+bon-sent-I-d28-littera	1	p492-2	augustine	de-trinitate		cited	5	Cap. 6. n. 7.	5.6.7	body-join+title	Augustinus … Cap. 6. n. 7. In eodem capitulo occurrunt quae sequuntur, sed multis omissis et transpositis.
 bon-sent-I-d28-littera	1	8	augustine	de-trinitate		cited	5	Cap. 5, n. 6.	5.5.6	body-join+title	Augustinus … Cap. 5, n. 6.
 bon-sent-I-d28-littera	1	9	augustine	de-trinitate		cited	7	Cap. 2, n. 3.	7.2.3	body-join+title	Augustinus … Cap. 2, n. 3.
 bon-sent-I-d28-littera	1	14	augustine	de-fide-ad-petrum	true	cited		Cap. 1, n. 5.	1.5	body-join+title	Augustinus … Cap. 1, n. 5. Hunc librum non esse S. Augustini, sed Fulgentii Ruspensis, supra in Prolegomenis pag. LXXXIV di
@@ -1090,7 +1099,6 @@ bon-sent-I-d3-p2-a2-q2	1	6	augustine	de-trinitate		cited		Cap. 12. n. 18	12.18	b
 bon-sent-I-d3-p2-a2-q2	1	11	augustine	de-trinitate		cited	9	c. 4. n. 5	9.4.5	body-join+note-title	Augustini … Libr. IX. de Trin. c. 4. n. 5; vide supra fundam. 1. huius q. — Paulo post Vat. praeter fidem mss. accidentia 
 bon-sent-I-d3-p2-a2-q2	1	12	augustine	de-trinitate		cited	9	c. 12. n. 18	9.12.18	body-join+note-title	Augustinus … Libr. IX. de Trin. c. 12. n. 18; vide in lit. Magistri, c. 3. circa finem.
 bon-sent-I-d3-p2-a2-q2	1	14	augustine	de-trinitate		cited	9	Cap. 4. n. 4	9.4.4	body-join+title	Augustinus … Cap. 4. n. 4: Recte igitur diximus, haec tria, cum perfecta sunt, esse consequenter aequalia.
-bon-sent-I-d3-p2-a2-q3	1	1	augustine	de-trinitate		cited		lib. IX, c. 4, n. 4.	9.4.4	title	Augustinus De Trinitate lib. IX, c. 4, n. 4.
 bon-sent-I-d3-p2-dubia	1	14	priscian	institutiones-grammaticae		cited	18	c. 2.	18.2	title	Priscian. XVIII. Grammat. c. 2.
 bon-sent-I-d3-p2-dubia	1	14	duns-scotus	de-grammatica-speculativa	true	cited		c. 46-53.	46.53	title	Scot. de Grammatica speculativa c. 46-53.
 bon-sent-I-d30-a1-q1	1	1	augustine	de-trinitate		cited	5	c. 16. n. 17.	5.16.17	title	August. V. de Trin. c. 16. n. 17.
@@ -1242,8 +1250,8 @@ bon-sent-I-d33-a1-q1	1	13	aristotle	de-caelo		cited	1	text. 33. (c. 5.)	1.33.5	t
 bon-sent-I-d33-a1-q1	1	24	boethius	de-trinitate		cited		c. 5.	5	body-join+note-title	Boethius … Libr. de Trin. c. 5. — In loco citato Vat. quae mutavit in quia, renitentibus tum codd., tum ed. 1, tum etiam 
 bon-sent-I-d33-a1-q2	1	2	bernard	de-consideratione		cited	5	c. 7. n. 15	5.7.15	body-join+note-title	Bernardus … Libr. V. de Consid. c. 7. n. 15: Si quartam divinitatem adiicere placet; interim ego hanc, quae Deus non est, 
 bon-sent-I-d33-a1-q2	1	4	boethius	de-consolatione		cited	3	prosa 10.	3.10	title	Boeth. III. de Consol. prosa 10.
-bon-sent-I-d33-a1-q2	1	6	anselm	monologion		cited		c. 13.	13	title	Anselm. Monolog. c. 13.
-bon-sent-I-d33-a1-q2	1	7	peter-of-poitiers	sententiae		cited				title	Petrus Pictaviensis … Sententiarum
+bon-sent-I-d33-a1-q2	1	7	anselm	monologion		cited		c. 13.	13	title	Anselm. Monolog. c. 13.
+bon-sent-I-d33-a1-q2	1	8	peter-of-poitiers	sententiae		cited				title	Petrus Pictaviensis … Sententiarum
 bon-sent-I-d33-a1-q3	1	1	alexander-of-hales	summa		cited		I. q. 36. m. 5. in fine	1.36.5	title	Alex. Hal. S. I. q. 36. m. 5. in fine
 bon-sent-I-d33-a1-q3	1	2	aristotle	analytica-priora		cited	1	c. 6.	1.6	title	Aristot. I. Prior. c. 6.
 bon-sent-I-d33-a1-q4	1	5	augustine	de-trinitate		cited	7	c. 1. n. 2.	7.1.2	title	August. VII. de Trin. c. 1. n. 2.
@@ -1433,6 +1441,7 @@ bon-sent-I-d37-p1-a3-q1	1	5	boethius	de-consolatione		cited	5	prosa 4.	5.4	title
 bon-sent-I-d37-p1-a3-q1	1	10	boethius	de-consolatione		cited	3	metr. 9	3.9	title	Boeth. III. de Consol. metr. 9
 bon-sent-I-d37-p1-a3-q2	1	3	augustine	epistolae		cited		187. c. 12.	187.12	body-join+note-title	Augustino … Epist. 187. c. 12. Vide hic lit. Magistri, c. 1. et 3. — Verba textus citati In creaturis singulis per naturam
 bon-sent-I-d37-p1-a3-q2	1	9	augustine	de-quantitate-animae		cited		c. 12. n. 19, et c. 16. n. 27	12.19.16.27	title	August. de Quant. animae c. 12. n. 19, et c. 16. n. 27
+bon-sent-I-d37-p1-a3-q2	1	p649-1	aristotle	de-anima		cited	1	text. 90. (c. 5.)	1.90.5	title	Aristot. I. de Anima text. 90. (c. 5.)
 bon-sent-I-d37-p1-dubia	1	5	albert-the-great	in-sententias		same-passage		a. 11	11	here	B. Alberto, hic a. 11, et ab
 bon-sent-I-d37-p1-dubia	1	5	giles-of-rome	in-sententias		same-passage				here	Aegid. R., hic circa lit.
 bon-sent-I-d37-p1-dubia	1	8	augustine	sermones		cited				title	Augustini Sermonibus
@@ -1495,6 +1504,7 @@ bon-sent-I-d37-p2-dubia	1	9	albert-the-great	in-sententias		same-passage		a. 27.
 bon-sent-I-d37-p2-dubia	1	10	augustine	epistolae		cited		487.	487	body-join+note-title	Augustinus … Epist. 487. ad Dardan. n. 10, et libr. XXII. de Civ. Dei, c. 29. n. 3. Cfr. etiam Damasc., II. de Fide orthod.
 bon-sent-I-d37-p2-dubia	1	10	john-damascene	de-fide-orthodoxa		cited	2	c. 3	2.3	title	Damasc. II. de Fide orthod. c. 3
 bon-sent-I-d37-p2-dubia	1	10	augustine	de-civitate-dei		cited	22	c. 29. n. 3.	22.29.3	body-join+continued	… libr. XXII. de Civ. Dei c. 29. n. 3.
+bon-sent-I-d37-p2-dubia	1	p666-3	albert-the-great	in-sententias		same-passage		a. 27	27	here	B. Alberto, hic a. 27, a
 bon-sent-I-d38-a1-q1	1	1	augustine	de-trinitate		cited	10	Cap. 13. n. 22.	10.13.22	body-join+title	Augustinus … Cap. 13. n. 22. Vide hic lit. Magistri, c. 1.
 bon-sent-I-d38-a1-q1	1	5	anselm	de-concordia		cited		Quaest. 1. c. 2	1.2	body-join+title	Anselmus … Quaest. 1. c. 2: Quare cum dico, quia si praescit Deus aliquid, necesse est, illud esse futurum; quod idem est
 bon-sent-I-d38-a1-q1	1	6	alexander-of-hales	summa		cited		p. I. q. 24. m. 2.	1.24.2	title	Alex. Hal. S. p. I. q. 24. m. 2.
@@ -1530,11 +1540,12 @@ bon-sent-I-d38-a2-q1	1	9	boethius	de-consolatione		cited	5	prosa 3. et 6.	5.3.6	
 bon-sent-I-d38-a2-q1	1	9	anselm	cur-deus-homo		cited	2	c. 17	2.17	title	Anselm. II. Cur Deus homo c. 17
 bon-sent-I-d38-a2-q1	1	9	anselm	de-concordia		cited				title	Anselm. … de Concord. praesc.
 bon-sent-I-d38-a2-q1	1	10	thomas-aquinas	summa-theologiae		cited				title	S. Thoma … S.
-bon-sent-I-d38-a2-q2	1	4	aristotle	analytica-priora		cited	1	c. 8. seqq.	1.8	title	Aristot. I. Prior. c. 8. seqq.
-bon-sent-I-d38-a2-q2	1	4	aristotle	analytica-priora		cited	2	c. 2	2.2	title	Aristot. II. Prior. c. 2
-bon-sent-I-d38-a2-q2	1	4	aristotle	analytica-posteriora		cited	1	c. 6	1.6	title	Aristot. … I. Poster. c. 6
-bon-sent-I-d38-a2-q2	1	5	aristotle	de-interpretatione		cited	2	c. 3. (c. 12. seq.)	2.3.12	title	Aristot. II. Periherm. c. 3. (c. 12. seq.)
-bon-sent-I-d38-a2-q2	1	5	aristotle	analytica-priora		cited	1	c. 12.	1.12	title	Aristot. … I. Prior. c. 12.
+bon-sent-I-d38-a2-q2	1	5	aristotle	analytica-priora		cited	1	c. 8. seqq.	1.8	title	Aristot. I. Prior. c. 8. seqq.
+bon-sent-I-d38-a2-q2	1	5	aristotle	analytica-priora		cited	2	c. 2	2.2	title	Aristot. II. Prior. c. 2
+bon-sent-I-d38-a2-q2	1	5	aristotle	analytica-posteriora		cited	1	c. 6	1.6	title	Aristot. … I. Poster. c. 6
+bon-sent-I-d38-a2-q2	1	6	aristotle	de-interpretatione		cited	2	c. 3. (c. 12. seq.)	2.3.12	title	Aristot. II. Periherm. c. 3. (c. 12. seq.)
+bon-sent-I-d38-a2-q2	1	6	aristotle	analytica-priora		cited	1	c. 12.	1.12	title	Aristot. … I. Prior. c. 12.
+bon-sent-I-d38-a2-q2	1	p678-6	aristotle	de-interpretatione		cited	1	c. 7. (c. 9.).	1.7.9	title	Aristot. I. Periherm. c. 7. (c. 9.).
 bon-sent-I-d38-dubia	1	9	alexander-of-hales	summa		cited		p. I. q. 24. m. 1.	1.24.1	title	Alex. Hal. S. p. I. q. 24. m. 1.
 bon-sent-I-d38-dubia	1	9	albert-the-great	summa-theologiae		cited		p. I. tr. 15. q. 61. m. 1.	1.15.61.1	title	B. Albert. S. p. I. tr. 15. q. 61. m. 1.
 bon-sent-I-d38-littera	1	3	augustine	de-trinitate		cited	10	Cap. 13. n. 22.	10.13.22	body-join+title	Augustinus … Cap. 13. n. 22. — Paulo ante Vat. cum paucis edd. noverit loco novit.
@@ -1562,7 +1573,7 @@ bon-sent-I-d39-a1-q3	1	5	aristotle	de-interpretatione		cited	1	c. 6. (c. 7.)	1.6
 bon-sent-I-d39-a1-q3	1	5	aristotle	metaphysica		cited	4	text. 9. seqq. (III. c. 3.).	4.9.3.3	title	Aristot. … IV. Metaph. text. 9. seqq. (III. c. 3.).
 bon-sent-I-d39-a1-q3	1	10	aristotle	de-sophisticis-elenchis		cited	1	c. 4. (c. 2.)	1.4.2	title	Aristot. I. Elench. c. 4. (c. 2.)
 bon-sent-I-d39-a2-q1	1	1	aristotle	metaphysica		cited	12	text. 39. et 51. (XI. c. 7. et 9.).	12.39.51.11.7	title	Aristot. XII. Metaph. text. 39. et 51. (XI. c. 7. et 9.).
-bon-sent-I-d39-a2-q2	1	1	dionysius	de-divinis-nominibus		cited		Cap. 7. § 2	7.2	body-join+title	Dionysii … Cap. 7. § 2: «Semel igitur divina sapientia cognoscens omnia, immaterialiter materialia, et non partite partit
+bon-sent-I-d39-a2-q2	1	1	dionysius	de-divinis-nominibus		cited		Cap. 7. § 2	7.2	body-join+title	Dionysii … Cap. 7. § 2: Semel igitur divina sapientia cognoscens cognoscit omnia, immaterialiter materialia, et non parti
 bon-sent-I-d39-a2-q2	1	2	augustine	de-trinitate		cited	10	Cap. 13. n. 22.	10.13.22	body-join+title	Augustinus … Cap. 13. n. 22. Vide hic lit. Magistri, c. 1.
 bon-sent-I-d39-a2-q2	1	3	augustine	de-civitate-dei		cited	11	c. 10. n. 2.	11.10.2	title	August. XI. de Civ. Dei c. 10. n. 2.
 bon-sent-I-d39-a2-q2	1	4	augustine	de-trinitate		cited	15	c. 13. n. 22	15.13.22	body-join+note-title	Augustini … Libr. XV. de Trin. c. 13. n. 22, ubi principia huius argumenti habentur. Vide hic lit. Magistri, c. 1.
@@ -1591,7 +1602,7 @@ bon-sent-I-d39-dubia	1	14	alexander-of-hales	summa		cited		I. q. 25	1.25	title	A
 bon-sent-I-d39-dubia	1	14	albert-the-great	in-sententias		same-passage		a. 7	7	here	B. Albert., hic a. 7;
 bon-sent-I-d39-dubia	1	14	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar., hic circa lit.
 bon-sent-I-d39-dubia	1	16	richard-of-middleton	in-sententias		same-passage				here	Richard. a Med., hic circa lit.
-bon-sent-I-d39-littera	1	2	augustine	de-trinitate		cited	10	Cap. 13. n. 22.	10.13.22	body-join+title	Augustinus … Cap. 13. n. 22. Sequens locus est c. 14. — In ultimo textu solummodo Vat. et edd. 1, 5, 6, 8, 9 post inamissib
+bon-sent-I-d39-littera	1	2	augustine	de-trinitate		cited	10	Cap. 13. n. 22.	10.13.22	body-join+title	Augustinus … Cap. 13. n. 22. Sequens locus est c. 14. n. 23; sed a Magistro aliquae propositiones transponuntur et aliquae 
 bon-sent-I-d4-a1-q1	1	2	aristotle	metaphysica		cited	7	text. 28. (VI. 8.)	7.28.6.8	title	Aristot. VII. Metaph. text. 28. (VI. 8.)
 bon-sent-I-d4-a1-q1	1	2	aristotle	de-anima		cited	2	text. 34. (c. 4.).	2.34.4	title	Aristot. … II. de Anima text. 34. (c. 4.).
 bon-sent-I-d4-a1-q1	1	7	aristotle	de-interpretatione		cited	1	c. 6.	1.6	title	Aristot. I. Periherm. c. 6.
@@ -1674,6 +1685,9 @@ bon-sent-I-d40-a4-q2	1	5	anselm	de-casu-diaboli		cited		c. 1.	1	title	Anselm. de
 bon-sent-I-d40-a4-q2	1	6	averroes			same-passage				here	Averroes in hunc locum, ubi etiam idem exemplum de pulmone invenies, quod S. Bonav. hic affert.
 bon-sent-I-d40-a4-q2	1	7	aristotle	physica		cited	2	text. 30. (c. 3.)	2.30.3	body-join+note-title	Philosophi … Libr. II. Phys. text. 30. (c. 3.): Amplius autem eadem causa contrariorum est; quod enim praesens causa huius 
 bon-sent-I-d40-a4-q2	1	9	alexander-of-hales	summa		cited		p. I. q. 29. m. 5. a. 3.	1.29.5.3	title	Alex. Hal. S. p. I. q. 29. m. 5. a. 3.
+bon-sent-I-d40-a4-q2	1	13	anselm	de-casu-diaboli		cited				body-join+note-title	Anselmus … Libr. de Casu diaboli, in quo quidem quod hic de homine dicitur, de diabolo docetur et probatur per totum libr
+bon-sent-I-d40-a4-q2	1	13	anselm	de-concordia		cited				body-join+continued	… de Concord. praesc.
+bon-sent-I-d40-a4-q2	1	14	dionysius	de-divinis-nominibus		cited		c. 4. § 19.	4.19	title	Dionys. de Div. Nom. c. 4. § 19.
 bon-sent-I-d40-a4-q2	1	23	aristotle	topica		cited	7	c. 3. (c. 1.).	7.3.1	title	Aristot. VII. Topic. c. 3. (c. 1.).
 bon-sent-I-d40-dubia	1	1	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar. et
 bon-sent-I-d40-dubia	1	1	richard-of-middleton	in-sententias		same-passage				here	Richard., hic circa lit.
@@ -1783,18 +1797,20 @@ bon-sent-I-d42-a1-q2	1	8	augustine	de-libero-arbitrio		cited				body-join+contin
 bon-sent-I-d42-a1-q2	1	10	aristotle	metaphysica		cited	9	text. 2. seqq. (VIII. c. 1.).	9.2.8.1	title	Philosophus … IX. Metaph. text. 2. seqq. (VIII. c. 1.).
 bon-sent-I-d42-a1-q2	1	11	aristotle	de-anima		cited	3	text. 28. (c. 7.)	3.28.7	title	Aristot. III. de Anima text. 28. (c. 7.)
 bon-sent-I-d42-a1-q2	1	11	aristotle	metaphysica		cited	9	text. 19. (VIII. c. 9.)	9.19.8.9	title	Aristot. IX. Metaph. text. 19. (VIII. c. 9.)
-bon-sent-I-d42-a1-q3	1	3	aristotle	metaphysica		cited	4	text. 4. seqq. (III. c. 3.).	4.4.3.3	title	Aristot. IV. Metaph. text. 4. seqq. (III. c. 3.).
+bon-sent-I-d42-a1-q3	1	3	aristotle	metaphysica		cited	4	text. 9. seqq. (III. c. 3.).	4.9.3.3	title	Aristot. IV. Metaph. text. 9. seqq. (III. c. 3.).
+bon-sent-I-d42-a1-q3	1	6	hilary	de-trinitate		cited	5	n. 5.	5.5	body-join+note-title	Hilarius … Libr. V. de Trin. n. 5.
 bon-sent-I-d42-a1-q3	1	7	basil	hexaemeron		cited				title	Basil. Hexaemeron
 bon-sent-I-d42-a1-q3	1	7	basil	homiliae		cited		6. n. 3	6.3	title	Basil. … Homil. 6. n. 3
+bon-sent-I-d42-a1-q3	1	7	basil	homiliae		cited		1. in fine	1	title	Basil. … Homil. 1. in fine
 bon-sent-I-d42-a1-q3	1	7	basil	homiliae		cited		2. et 10	2.10	title	Basil. … Homil. 2. et 10
 bon-sent-I-d42-a1-q3	1	9	albert-the-great	summa-theologiae		cited		p. I. tr. 19. q. 76	1.19.76	title	B. Albert. S. p. I. tr. 19. q. 76
 bon-sent-I-d42-a1-q3	1	12	augustine	de-genesi-ad-litteram		cited	6	c. 18. n. 29.	6.18.29	title	Augustini … VI. de Gen. ad lit. c. 18. n. 29.
-bon-sent-I-d42-a1-q3	1	13	augustine	epistolae		cited		22.	22	body-join+note-title	Augustinus … Epist. 22. ad Eustoch. n. 3: Cum omnia possit Deus suscitare virginem non potest post ruinam. — Pro Item sola 
-bon-sent-I-d42-a1-q3	1	14	augustine			cited		Cap. 4. seq.	4	body-join	Augustinus … Cap. 4. seq.: Unde tam non possunt futura non fieri, quam non fuisse facta praeterita; quoniam non est in Dei 
-bon-sent-I-d42-a1-q3	1	15	augustine	de-libero-arbitrio		cited	2	c. 8. n. 21	2.8.21	unique-title	Libr. II. de Lib. Arb. c. 8. n. 21: «Et quidquid sensu corporis tango, veluti est hoc caelum et haec terra et 
+bon-sent-I-d42-a1-q3	1	13	jerome	epistolae		cited		22.	22	body-join+note-title	Hieronymus … Epist. 22. ad Eustoch. n. 5: Cum omnia possit Deus suscitare virginem non potest post ruinam. — Pro Item sola 
+bon-sent-I-d42-a1-q3	1	14	augustine	contra-faustum		cited	20	Cap. 4. seq.	20.4	body-join+title	Augustinus … Cap. 4. seq.: Unde tam non possunt futura non fieri, quam non fuisse facta praeterita; quoniam non est in Dei 
+bon-sent-I-d42-a1-q3	1	15	augustine	de-libero-arbitrio		cited	2	c. 8. n. 21	2.8.21	body-join+note-title	Augustinus … Libr. II. de Lib. Arb. c. 8. n. 21: «Et quidquid sensu corporis tango, veluti est hoc caelum et haec terra et 
 bon-sent-I-d42-a1-q3	1	15	augustine	soliloquia		cited	1	c. 13. n. 28. seqq.	1.13.28	title	August. … libr. I. Soliloq. c. 13. n. 28. seqq.
 bon-sent-I-d42-a1-q3	1	26	boethius	de-trinitate		cited				title	Boeth. de Trin.
-bon-sent-I-d42-a1-q3	1	31	anselm	cur-deus-homo		cited	2	c. 18	2.18	unique-title	Libr. II. Cur Deus homo, c. 18: Et sicut cum Deus facit aliquid, postquam factum est, iam non potest non esse 
+bon-sent-I-d42-a1-q3	1	31	anselm	cur-deus-homo		cited	2	c. 18	2.18	body-join+note-title	Anselmus … Libr. II. Cur Deus homo, c. 18: Et sicut cum Deus facit aliquid, postquam factum est, iam non potest non esse 
 bon-sent-I-d42-a1-q3	1	31	augustine	soliloquia		cited	2	c. 2. et 15	2.2.15	title	August. II. Soliloq. c. 2. et 15
 bon-sent-I-d42-a1-q3	1	31	anselm	de-veritate		cited		c. 10.	10	body-join+continued	… Dialog. de Veritate c. 10.
 bon-sent-I-d42-a1-q3	1	37	aristotle	ethica-nicomachea		cited	6	c. 2.	6.2	title	Aristot. … VI. Ethic. c. 2.
@@ -1868,6 +1884,7 @@ bon-sent-I-d43-a1-q3	1	10	aristotle	physica		cited	3	text. 56. (c. 6.).	3.56.6	t
 bon-sent-I-d43-a1-q3	1	14	aristotle	metaphysica		cited	12	text. 82. (XI. c. 10.).	12.82.11.10	title	Aristot. XII. Metaph. text. 82. (XI. c. 10.).
 bon-sent-I-d43-a1-q3	1	24	aristotle	physica		cited	3	text. 59. seq. et 69. (c. 6. seq.).	3.59.69.6	title	Aristot. III. Phys. text. 59. seq. et 69. (c. 6. seq.).
 bon-sent-I-d43-a1-q4	1	9	aristotle	metaphysica		cited	9	text. 5. (VIII. c. 3.)	9.5.8.3	title	Aristot. IX. Metaph. text. 5. (VIII. c. 3.)
+bon-sent-I-d43-a1-q4	1	10	anselm	proslogion		cited		c. 10	10	title	Anselm. Proslog. c. 10
 bon-sent-I-d43-dubia	1	2	alexander-of-hales	summa		cited				title	Alex. Hal. S.
 bon-sent-I-d43-dubia	1	3	albert-the-great	in-sententias		same-passage				here	B. Albert. hic dicit in princ. dist.: «In hac enim locutione ponitur hoc verbum potest, quod habet vim ampliandi et ponitur circa Deum ut po
 bon-sent-I-d43-dubia	1	3	thomas-aquinas	in-sententias		same-passage				here	S. Thom., hic circa lit., hoc dubium solvit. Eadem distinctio recurrit infra d. 44. a. I. q. 4. in fine corp. quaest.
@@ -1886,7 +1903,9 @@ bon-sent-I-d43-dubia	1	21	alexander-of-hales	summa		cited		p. I. q. 21. m. 2. §
 bon-sent-I-d43-dubia	1	21	albert-the-great	in-sententias		same-passage		a. 3	3	here	B. Albert., hic a. 3;
 bon-sent-I-d43-dubia	1	21	thomas-aquinas	in-sententias		same-passage		q. 2. a. 2.	2.2	here	S. Thom., hic q. 2. a. 2. ad 5;
 bon-sent-I-d43-dubia	1	21	richard-of-middleton	in-sententias		same-passage		q. 7.	7	here	Richard., hic q. 7. et circa lit.
-bon-sent-I-d43-littera	1	3	augustine	contra-gaudentium		cited	1	c. 30, n. 53.	1.30.53	body-join+note-title	Augustinus … Libr. I. contra Gaudentium, c. 30, n. 53. — Locus s. Scripturae ad quem respicitur, est Gen. 19, 22.
+bon-sent-I-d43-littera	1	3	augustine	contra-gaudentium		cited	1	c. 30. n. 35.	1.30.35	body-join+note-title	Augustinus … Libr. I. contra Gaudentium, c. 30. n. 35. — Locus s. Scripturae est Gen. 19, 22. Vulgata: Quia non potero face
+bon-sent-I-d43-littera	1	p762-8	augustine	sermones		cited				body-join+note-title	Augustinus … Serm. ad Catech. c. 1. n. 2. In praecedentibus alluditur ad Psalm. 63, 7, ubi Vulgata et edd. 2, 9 habent scru
+bon-sent-I-d43-littera	1	p762-8	augustine	de-symbolo-ad-catechumenos		cited		c. 1. n. 2.	1.2	body-join+continued	… ad Catech. c. 1. n. 2.
 bon-sent-I-d43-littera	1	6	augustine	enchiridion		cited		Cap. 93, n. 24	93.24	body-join+title	Augustinus … Cap. 93, n. 24; et de Spiritu et littera, c. 1 et 35, ex quibus locis quae sequuntur secundum sensum sumta sun
 bon-sent-I-d43-littera	1	6	augustine	de-spiritu-et-littera		cited		c. 1 et 35	1.35	body-join+continued	… de Spiritu et littera c. 1 et 35
 bon-sent-I-d43-littera	1	7	augustine	enchiridion		cited				unique-title	Enchirid. loc. cit., sed multis a Magistro omissis et transpositis. In textu respicitur illud Matth. 11, 21: Q
@@ -1900,16 +1919,22 @@ bon-sent-I-d44-a1-q2	1	4	dionysius	de-divinis-nominibus		cited		c. 4. § 19.	4.1
 bon-sent-I-d44-a1-q2	1	6	augustine	de-genesi-ad-litteram		cited	4	c. 16. n. 27	4.16.27	body-join+title	Augustinus … Libr. IV. c. 16. n. 27, ubi ed. oper. August. si autem posset nec faceret pro si posset, sed nollet, et plures
 bon-sent-I-d44-a1-q2	1	9	augustine	de-vera-religione		cited		c. 14. n. 27	14.27	body-join+note-title	Augustinus … Libr. de Vera Relig. c. 14. n. 27: Tales enim servos meliores esse Deus iudicavit, si ei servirent liberaliter
 bon-sent-I-d44-a1-q2	1	9	augustine	de-agone-christiano		cited		c. 10. n. 11.	10.11	body-join+continued	… de Agone christ. c. 10. n. 11.
+bon-sent-I-d44-a1-q2	1	p785-2	john-damascene	de-fide-orthodoxa		cited	2	c. 22	2.22	title	Damasc. II. de Fide orthod. c. 22
+bon-sent-I-d44-a1-q2	1	p785-2	aristotle	metaphysica		cited	1	c. 1.	1.1	title	Aristot. I. Metaph. c. 1.
+bon-sent-I-d44-a1-q2	1	p785-2	aristotle	ethica-nicomachea		cited	6	c. 4	6.4	title	Aristot. … VI. Ethic. c. 4
 bon-sent-I-d44-a1-q3	1	1	augustine	de-genesi-ad-litteram		cited	3	c. 24. n. 37	3.24.37	title	August. III. de Gen. ad lit. c. 24. n. 37
 bon-sent-I-d44-a1-q3	1	1	augustine	enchiridion		cited		c. 10. n. 3	10.3	title	August. … Enchir. c. 10. n. 3
 bon-sent-I-d44-a1-q3	1	2	augustine	de-trinitate		cited	13	c. 10. n. 13.	13.10.13	body-join+note-title	Augustinus … Libr. XIII. de Trin. c. 10. n. 13. Vide hic lit. Magistri, c. 1. — In textu cit. post nullus Vat. interiicit t
-bon-sent-I-d44-a1-q3	1	3	augustine	de-genesi-ad-litteram		cited	4	c. 2. n. 8	4.2.8	title	August. IV. de Gen. ad lit. c. 2. n. 8
+bon-sent-I-d44-a1-q3	1	3	augustine	de-genesi-ad-litteram		cited	4	c. 2. n. 5	4.2.5	title	August. IV. de Gen. ad lit. c. 2. n. 5
 bon-sent-I-d44-a1-q3	1	3	boethius	de-arithmetica		cited	1	c. 20	1.20	title	Boeth. I. de Arithmet. c. 20
 bon-sent-I-d44-a1-q3	1	5	aristotle	topica		cited	3	c. 1. (c. 5.)	3.1.5	title	Aristot. III. Topic. c. 1. (c. 5.)
 bon-sent-I-d44-a1-q3	1	6	aristotle	topica		cited	3	c. 1	3.1	title	Aristot. III. Topic. c. 1
 bon-sent-I-d44-a1-q3	1	10	augustine	de-civitate-dei		cited	11	c. 18	11.18	title	August. XI. de Civ. Dei c. 18
-bon-sent-I-d44-a1-q3	1	10	augustine	de-vera-religione		cited		c. 22. n. 52. seq. et c. 41. n. 77.	22.52.41.77	title	August. … de Vera Relig. c. 22. n. 52. seq. et c. 41. n. 77.
-bon-sent-I-d44-a1-q3	1	14	augustine	in-ioannis-evangelium		cited		Cap. 1. tract. 1. n. 13.	1.1.13	body-join+title	Augustinus … Cap. 1. tract. 1. n. 13. — Vat. ordinis bonitas.
+bon-sent-I-d44-a1-q3	1	10	augustine	de-vera-religione		cited		c. 22. n. 42. seq. et c. 41. n. 77.	22.42.41.77	title	August. … de Vera Relig. c. 22. n. 42. seq. et c. 41. n. 77.
+bon-sent-I-d44-a1-q3	1	14	augustine	in-ioannis-evangelium		cited		Cap. 1, 3. tract. 1. n. 13	1.3.1.13	body-join+title	Augustinus … Cap. 1, 3. tract. 1. n. 13: Per quem factus est Angelus, per ipsum factus est et vermiculus; sed Angelus dignu
+bon-sent-I-d44-a1-q3	1	14	augustine	de-genesi-ad-litteram		cited	3	c. 24. n. 37	3.24.37	body-join+continued	… III. de Gen. ad lit. c. 24. n. 37
+bon-sent-I-d44-a1-q3	1	14	augustine	de-vera-religione		cited		c. 22. n. 42. seq.	22.42	body-join+continued	… de Vera Relig. c. 22. n. 42. seq.
+bon-sent-I-d44-a1-q3	1	14	augustine	de-natura-boni		cited		c. 8	8	body-join+continued	… de Natura boni c. 8
 bon-sent-I-d44-a1-q4	1	1	augustine	de-civitate-dei		cited	11	c. 5. et 6.	11.5.6	title	August. XI. de Civ. Dei c. 5. et 6.
 bon-sent-I-d44-a1-q4	1	9	augustine	de-civitate-dei		cited	11	c. 5. seq.	11.5	title	August. XI. de Civ. Dei c. 5. seq.
 bon-sent-I-d44-a1-q4	1	10	aristotle	physica		cited	4	text. 43. (c. 5.)	4.43.5	title	Aristot. IV. Phys. text. 43. (c. 5.)
@@ -2019,14 +2044,14 @@ bon-sent-I-d46-a1-q3	1	5	aristotle	topica		cited	3	c. 4. (c. 6.)	3.4.6	title	Ari
 bon-sent-I-d46-a1-q3	1	6	aristotle	topica		cited	2	c. 1.	2.1	title	Aristot. II. Topic. c. 1.
 bon-sent-I-d46-a1-q3	1	7	aristotle	topica		cited	4	c. 1	4.1	title	Aristot. IV. Topic. c. 1
 bon-sent-I-d46-a1-q3	1	15	glossa	interlinearis		cited				title	Glossa interlin.
+bon-sent-I-d46-a1-q4	1	5	aristotle	de-interpretatione		cited	1	c. 1. seqq.	1.1	title	Aristot. I. Periherm. c. 1. seqq.
 bon-sent-I-d46-a1-q4	1	5	anselm	de-veritate		cited		c. 2	2	title	Anselm. Dialog. de Veritate c. 2
 bon-sent-I-d46-a1-q4	1	6	aristotle	de-interpretatione		cited	2	c. 1	2.1	title	Aristot. II. Periherm. c. 1
 bon-sent-I-d46-a1-q4	1	6	aristotle	analytica-priora		cited	1		1	title	Aristot. … I. Prior.
 bon-sent-I-d46-a1-q4	1	6	boethius			same-passage		(ed. prima).		here	Boeth. in hunc loc. (ed. prima).
-bon-sent-I-d46-a1-q4	1	7	aristotle	categoriae		cited		c. de Substantia		unique-title	Libr. de Praedicam. c. de Substantia; cfr. supra pag. 707, nota 5.
+bon-sent-I-d46-a1-q4	1	7	aristotle	categoriae		cited		c. de Substantia		body-join+note-title	Philosophus … Libr. de Praedicam. c. de Substantia; cfr. supra pag. 707, nota 5.
 bon-sent-I-d46-a1-q4	1	9	aristotle	de-interpretatione		cited	1	c. 1	1.1	body-join+note-title	Philosophus … Libr. I. Periherm. c. 1: Circa compositionem enim et divisionem est verum et falsum. Cfr. etiam III. de Anima,
 bon-sent-I-d46-a1-q4	1	9	aristotle	de-anima		cited	3	text. 21. seqq. (c. 6.).	3.21.6	body-join+continued	… III. de Anima text. 21. seqq. (c. 6.).
-bon-sent-I-d46-a1-q4	1	10	aristotle			cited		Cap. 7.	7	body-join	Philosophus … Cap. 7. — Quid sit dictio sive propositio modalis, iam supra pag. 674, nota 2 exposuimus, et pag. 678, nota 1,
 bon-sent-I-d46-a1-q4	1	10	aristotle	de-interpretatione		cited	2	c. 3. (c. 12.)	2.3.12	title	Aristot. II. Periherm. c. 3. (c. 12.)
 bon-sent-I-d46-a1-q4	1	12	anselm	de-veritate		cited		c. 2.	2	title	Anselm. Dialog. de Veritate c. 2.
 bon-sent-I-d46-a1-q4	1	16	anselm	de-veritate		cited		c. 2	2	title	Anselm. Dialog. de Veritate c. 2
@@ -2214,6 +2239,10 @@ bon-sent-I-d5-littera	1	27	augustine	de-fide-ad-petrum	true	cited		Cap. 2. n. 10
 bon-sent-I-d5-littera	1	28	augustine	de-trinitate		cited	10	Cap. 19. n. 37.	10.19.37	body-join+title	Augustinus … Cap. 19. n. 37. — Locus Apostoli est Col. 1, 13, in quo textu Vulgata habet filii dilectionis.
 bon-sent-I-d5-littera	1	30	augustine	contra-maximinum		cited	2	Cap. 14. n. 2.	2.14.2	body-join+title	Augustinus … Cap. 14. n. 2.
 bon-sent-I-d5-littera	1	38	augustine	contra-maximinum		cited	2		2	body-join+same-work	Augustinus … Libr. II. c. Maxim. c. 14. n. 2; quae sequuntur ibidem inveniuntur. — Paulo post Vat. addit pro addidit.
+bon-sent-I-d5-littera	1	p110-2	augustine	de-fide-et-symbolo		cited		c. 4. n. 6.	4.6	title	August. de Fide et symb. c. 4. n. 6.
+bon-sent-I-d5-littera	1	p110-3	augustine	contra-maximinum		cited	1	Cap. 18.	1.18	body-join+title	Augustinus … Cap. 18. — Quod sequitur est ex libr. II. c. 14; vide supra c. 1 post medium. In eodem cap. 14. occurrunt alii
+bon-sent-I-d5-littera	1	p110-4	augustine	contra-maximinum		cited	2	c. 15. n. 3.	2.15.3	body-join+title	Augustinus … Libr. II. c. 15. n. 3. — Codd. B C in principio textus: Spiritus sanctus, Spiritum sanctum; deinde cod. C pros
+bon-sent-I-d5-littera	1	p110-7	augustine	de-trinitate		cited	7	Cap. 6. n. 11.	7.6.11	body-join+title	Augustini … Cap. 6. n. 11. — Vat. cum plurimis edd. adiicit his ante verbis August. — Paulo infra codd. et ed. 1 ostendit,
 bon-sent-I-d6-a1-q1	1	3	aristotle	physica		cited	3	text. 32 (c. 1)	3.32.1	title	Aristot. III. Phys. text. 32 (c. 1)
 bon-sent-I-d6-a1-q1	1	3	aristotle	de-interpretatione		cited	2	c. 3 (c. 13)	2.3.13	title	Aristot. II. Periherm. c. 3 (c. 13)
 bon-sent-I-d6-a1-q1	1	7	richard-of-st-victor	de-trinitate		cited	5	c. 17-19	5.17.19	body-join+note-title	Richardus … Libr. V. de Trin. c. 17-19, in quorum primo capite ait: Gratuitum autem amorem se habere ostendit, qui procede
@@ -2310,7 +2339,10 @@ bon-sent-I-d8-p1-a1-q2	1	7	aristotle	de-interpretatione		cited	1	c. de Enuntiati
 bon-sent-I-d8-p1-a1-q2	1	8	augustine	soliloquia		cited	2	c. 2. n. 2. et c. 15. n. 28.	2.2.2.15.28	body-join+title	Augustinus … Libr. II. c. 2. n. 2. et c. 15. n. 28. — Vat. cum cod. cc post ponit addit primam, sed contra ceteros codd. et
 bon-sent-I-d8-p1-a1-q2	1	9	john-damascene	de-fide-orthodoxa		cited	1	c. 3.	1.3	body-join+note-title	Damascenus … Libr. I. de Fide orthod. c. 3.: Quoniam vero Satanae improbitas tantum adversus hominum naturam valuit, ut et 
 bon-sent-I-d8-p1-a1-q2	1	18	aristotle	analytica-posteriora		cited	2	c. 1.	2.1	title	Aristot. II. Poster. c. 1.
+bon-sent-I-d8-p1-a1-q2	1	19	hugh-of-st-victor	de-sacramentis		cited	1	p. III. c. 1. in fine	1.3.1	body-join+note-title	Hugo … Libr. I. de Sacram. p. III. c. 1. in fine. Vat. sola in hoc textu post poterat addit ab homine.
+bon-sent-I-d8-p1-a1-q2	1	25	anselm			cited		Cap. 1.	1	body-join	Anselmus … Cap. 1.
 bon-sent-I-d8-p1-a1-q2	1	26	aristotle	analytica-posteriora		cited	1	c. 3. (iuxta transl. Boethii)	1.3	title	Aristot. I. Poster. c. 3. (iuxta transl. Boethii)
+bon-sent-I-d8-p1-a1-q2	1	35	aristotle	analytica-posteriora		cited	1	c. 8. (c. 10.)	1.8.10	body-join+title	Philosophus … Libr. I. c. 8. (c. 10.) iuxta translat. Boethii: Semper enim est instare ad exterius orationem, sed ad interiu
 bon-sent-I-d8-p1-a2-q1	1	1	aristotle	physica		cited	5	text. 1. seqq.	5.1	title	Aristot. V. Phys. text. 1. seqq.
 bon-sent-I-d8-p1-a2-q1	1	1	aristotle	metaphysica		cited	11	c. 10. (X. c. 11.).	11.10.10.11	title	Aristot. … XI. Metaph. c. 10. (X. c. 11.).
 bon-sent-I-d8-p1-a2-q1	1	2	aristotle	metaphysica		cited	12	text. 8. (XI. c. 2.)	12.8.11.2	title	Aristot. XII. Metaph. text. 8. (XI. c. 2.)
@@ -2944,7 +2976,9 @@ bon-sent-II-d13-a3-q1	2	11	aristotle	de-anima		cited	2	text. 69. (c. 7.).	2.69.7
 bon-sent-II-d13-a3-q1	2	12	augustine	de-genesi-ad-litteram		cited	8	c. 12. n. 26.	8.12.26	body-join+note-title	Augustinus … Libr. VIII. de Gen. ad lit. c. 12. n. 26. Vide tom. I. pag. 786, nota 9.
 bon-sent-II-d13-a3-q1	2	14	seneca	naturales-quaestiones		cited	1	c. 2. seqq.	1.2	body-join+note-title	Seneca … Libr. I. Natural. Quaest. c. 2. seqq.
 bon-sent-II-d13-a3-q1	2	18	augustine	de-genesi-ad-litteram		cited	8	c. 12. n. 26.	8.12.26	body-join+note-title	Augustinus … Libr. VIII. de Gen. ad lit. c. 12. n. 26.
+bon-sent-II-d13-a3-q1	2	20	john-damascene	de-fide-orthodoxa		cited	1	c. 8.	1.8	body-join+note-title	Damascenus … Libr. I. de Fide orthod. c. 8.
 bon-sent-II-d13-a3-q1	2	24	aristotle	ethica-nicomachea		cited	1	c. 6	1.6	title	Aristot. I. Ethic. c. 6
+bon-sent-II-d13-a3-q1	2	p326-5	aristotle	de-anima		cited	2	Text. 74. (c. 7.)	2.74.7	body-join+title	Philosophus … Text. 74. (c. 7.), ubi impugnat Democritum opinantem, «si fieret vacuum quod medium est, perspici utique exqui
 bon-sent-II-d13-a3-q2	2	1	averroes	de-substantia-orbis		cited		c. 1. (sive Prologus)	1	title	Averroes de Substantia orbis c. 1. (sive Prologus)
 bon-sent-II-d13-a3-q2	2	1	averroes	in-de-anima		cited	2	text. 4	2.4	title	Averroes … II. de Anima text. 4
 bon-sent-II-d13-a3-q2	2	2	porphyry	isagoge		cited		c. de Accidente		title	Porphyr. de Praedicab. c. de Accidente
@@ -2960,9 +2994,11 @@ bon-sent-II-d13-a3-q2	2	8	aristotle	physica		cited	4	text. 32. (c. 4.)	4.32.4	ti
 bon-sent-II-d13-a3-q2	2	10	aristotle	metaphysica		cited	7	text. 30. seqq. (VI. c. 9.)	7.30.6.9	title	Aristot. VII. Metaph. text. 30. seqq. (VI. c. 9.)
 bon-sent-II-d13-a3-q2	2	12	avicenna	de-anima		cited		p. III. c. 3.	3.3	title	Avicenna … Naturalium p. III. c. 3.
 bon-sent-II-d13-a3-q2	2	12	aristotle	de-anima		cited	2	text. 73. (c. 7.)	2.73.7	title	Aristot. II. de Anima text. 73. (c. 7.)
-bon-sent-II-d13-a3-q2	2	16	avicenna	sufficientia		cited		Cap. 15. n. 21. et c. 19. n. 25.	15.21.19.25	body-join+title	Avicenna … Cap. 15. n. 21. et c. 19. n. 25. Cfr. supra a. 2. q. 2. arg. 2. ad opp., ubi XII. de Gen. ad lit. c. 16. n. 32
-bon-sent-II-d13-a3-q2	2	17	alan-of-lille	distinctiones		cited				unique-title	Distinctius: in libro de Anima, qui Sextus Naturalium dicitur, p. III. c. 1. — De tertia qualitatis specie, XI
+bon-sent-II-d13-a3-q2	2	16	augustine	de-genesi-ad-litteram		cited	7	Cap. 15. n. 21. et c. 19. n. 25.	7.15.21.19.25	body-join+title	Augustinus … Cap. 15. n. 21. et c. 19. n. 25. Cfr. supra a. 2. q. 2. arg. 2. ad opp., ubi XII. de Gen. ad lit. c. 16. n. 32
+bon-sent-II-d13-a3-q2	2	17	alan-of-lille	distinctiones		cited				unique-title	Avicenna … Distinctius: in libro de Anima, qui Sextus Naturalium dicitur, p. III. c. 1. — De tertia qualitatis specie, XI
+bon-sent-II-d13-a3-q2	2	20	averroes	in-de-anima		cited		Text. 70. (c. 7.)	70.7	body-join+title	Commentator … Text. 70. (c. 7.): Lux non est corpus, sed est praesentia intentionis in diaphano, cuius privatio dicitur obsc
 bon-sent-II-d13-a3-q2	2	21	aristotle	de-anima		cited	2	text. 76. (c. 7.)	2.76.7	title	Aristot. II. de Anima text. 76. (c. 7.)
+bon-sent-II-d13-a3-q2	2	p329-4	dionysius	de-divinis-nominibus		cited		c. 2. § 4	2.4	body-join+note-title	Dionysius … De Div. Nom. c. 2. § 4: Sed si etiam unam quis ardentium [lampadum] subduxerit domo, coibit et proprium totum 
 bon-sent-II-d13-dubia	2	4	isidore	etymologiae		cited	5	c. 30. n. 4.	5.30.4	title	Isidor. … V. Etymol. c. 30. n. 4.
 bon-sent-II-d13-dubia	2	4	albert-the-great	in-sententias		same-passage		a. 3	3	here	B. Albert., hic a. 3; S. p. II. tract. 11. q. 51. m. 3. a. 2;
 bon-sent-II-d13-dubia	2	4	giles-of-rome	in-sententias		same-passage				here	Aegid. R., hic dub. lit. 6.
@@ -3893,6 +3929,7 @@ bon-sent-II-d2-p2-a2-q2	2	3	aristotle	analytica-posteriora		cited	1	c. 24. (c. 3
 bon-sent-II-d2-p2-a2-q2	2	4	augustine	de-trinitate		cited	15	c. 16. n. 26	15.16.26	title	August. XV. de Trin. c. 16. n. 26
 bon-sent-II-d2-p2-a2-q2	2	4	aristotle	topica		cited	2	c. 4. (c. 10.)	2.4.10	title	Aristot. II. Topic. c. 4. (c. 10.)
 bon-sent-II-d2-p2-a2-q2	2	6	ambrose	de-spiritu-sancto		cited	1	c. 7. n. 81.	1.7.81	body-join+title	Ambrosius … Libr. I. c. 7. n. 81. — In minori cod. cc et ed. 1 secundum totum pro secundum actum.
+bon-sent-II-d2-p2-a2-q2	2	7	john-damascene	de-fide-orthodoxa		cited		c. 13	13	body-join+note-title	Damascenus … De Fide orthod. c. 13: Angelus autem, etsi non ad modum corporis ita in loco continetur, ut formam et figuram 
 bon-sent-II-d2-p2-a2-q3	2	1	john-damascene	de-fide-orthodoxa		cited	1	c. 13.	1.13	body-join+note-title	Damascenus … Libr. I. de Fide orthod. c. 13. Vide supra pag. 79, nota 5. — Paulo superius plurimi codd. perperam in loco pa
 bon-sent-II-d2-p2-a2-q3	2	2	aristotle	de-anima		cited		text. 70. (c. 4.)	70.4	title	Aristot. … de Anima text. 70. (c. 4.)
 bon-sent-II-d2-p2-a2-q3	2	4	liber-de-causis	liber-de-causis		cited		prop. 10. et 20. seq.	10.20	default-work	Libr. de Causis, prop. 10. et 20. seq. Cfr. etiam
@@ -4367,7 +4404,7 @@ bon-sent-II-d25-p1-a1-q3	2	16	aristotle	metaphysica		cited	7	text. 49. (VI. c. 1
 bon-sent-II-d25-p1-a1-q3	2	16	avicenna	de-anima		cited		p. V. c. 7	5.7	title	Avicenna … Natural. p. V. c. 7
 bon-sent-II-d25-p1-a1-q3	2	23	aristotle	ethica-nicomachea		cited	6	c. 2	6.2	title	Aristot. VI. Ethic. c. 2
 bon-sent-II-d25-p1-a1-q3	2	24	thomas-aquinas	summa-theologiae		cited		p. I. q. 77. a. 1.	1.77.1	title	S. Thom. S. p. I. q. 77. a. 1.
-bon-sent-II-d25-p1-a1-q4	2	1	anselm	de-libertate-arbitrii		cited		Cap. 3	3	body-join+title	Anselmum … Cap. 3: Illa libertas arbitrii est potestas servandi rectitudinem.
+bon-sent-II-d25-p1-a1-q4	2	1	anselm	de-libertate-arbitrii		cited		Cap. 3	3	body-join+title	Anselmum … Cap. 3: Illa libertas arbitrii est potestas servandi rectitudinem. — B. Albert., in V. Metaph. tr. 2. c. 12: D
 bon-sent-II-d25-p1-a1-q4	2	2	bernard	de-gratia-et-libero-arbitrio		cited		Cap. 1. n. 2	1.2	body-join+title	Bernardus … Cap. 1. n. 2, ubi textus original. et pro iam. — Paulo inferius pro ratione substantiae Vat. ratione potentiae
 bon-sent-II-d25-p1-a1-q4	2	3	augustine	sermones		cited		30.	30	title	August. … Sermo 30.
 bon-sent-II-d25-p1-a1-q4	2	3	augustine	hypomnesticon	true	cited		libr. III. c. 11	3.11	inter-opera	Hypognosticon (inter opera August.), libr. III. c. 11: 
@@ -4723,6 +4760,7 @@ bon-sent-II-d28-a2-q3	2	5	glossa	interlinearis		cited				title	Glossa … interl
 bon-sent-II-d28-a2-q3	2	5	augustine	in-ioannis-evangelium		cited		tr. 81. n. 3.	81.3	title	August. … in Ioan. Evang. tr. 81. n. 3.
 bon-sent-II-d28-a2-q3	2	7	augustine	contra-duas-epistolas-pelagianorum		cited	1		1	body-join+note-title	Augustinus … Libr. I. Contra duas epistolas Pelagianorum ad Bonifac. c. 3. n. 7.
 bon-sent-II-d28-a2-q3	2	8	isidore	sententiae		cited	2	c. 3. n. 4	2.3.4	body-join+note-title	Isidorus … Libr. II. Sent. c. 3. n. 4: Sciant liberi arbitrii defensores, nihil posse in bonum sua praevalere virtute, ni
+bon-sent-II-d28-a2-q3	2	p690-1	augustine	de-magistro		cited				title	Augustini … de Magistro
 bon-sent-II-d28-dubia	2	5	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar., hic circa lit.;
 bon-sent-II-d28-dubia	2	5	giles-of-rome	in-sententias		same-passage				here	Aegid. R., hic dub. lit. 2.
 bon-sent-II-d28-dubia	2	6	jerome	epistolae		cited		21.	21	body-join+note-title	Hieronymus … Epist. 21. ad Damasum de Duobus Filiis, n. 34: Porro, quae maior iustitia Dei, quam ignoscere poenitentibus, f
@@ -4771,7 +4809,7 @@ bon-sent-II-d29-a2-q2	2	3	john-damascene	de-fide-orthodoxa		cited	2	c. 12.	2.12	
 bon-sent-II-d29-a2-q2	2	6	augustine	de-correptione-et-gratia		cited		c. 11. n. 32.	11.32	title	Augustini … de Corrept. et gratia c. 11. n. 32.
 bon-sent-II-d29-a2-q2	2	10	augustine	sermones		cited		283. (alias 42. de Diversis) c. 2. n. 2	283.42.2.2	title	August. Serm. 283. (alias 42. de Diversis) c. 2. n. 2
 bon-sent-II-d29-a2-q2	2	15	augustine	sermones		cited		169. c. 11. n. 13.	169.11.13	body-join+note-title	Augustini … Serm. 169. c. 11. n. 13. Vide supra pag. 671, nota 4. — Paulo inferius pro quam in donis Vat. cum edd. 2, 3, 4
-bon-sent-II-d29-a3-q1	2	1	john-damascene	de-fide-orthodoxa		cited	2	c. 12.	2.12	body-join+note-title	Damascenum … Libr. II. de Fide orthod. c. 12. Vide supra a. 1. q. 2. arg. 3. ad opposit. — Paulo superius pro habuit codd. 
+bon-sent-II-d29-a3-q1	2	1	john-damascene	de-fide-orthodoxa		cited	2	c. 12.	2.12	body-join+note-title	Damascenum … Libr. II. de Fide orthod. c. 12. Vide supra a. 2. q. 2. arg. 3. ad opposit. — Paulo superius pro habuit codd. 
 bon-sent-II-d29-a3-q1	2	4	aristotle	ethica-nicomachea		cited	6	c. 13.	6.13	title	Aristot. VI. Ethic. c. 13.
 bon-sent-II-d29-a3-q1	2	5	aristotle	ethica-nicomachea		cited	3	c. 6. seq.	3.6	title	Aristot. III. Ethic. c. 6. seq.
 bon-sent-II-d29-a3-q1	2	5	augustine	de-trinitate		cited	14	c. 9. n. 12.	14.9.12	title	August. XIV. de Trin. c. 9. n. 12.
@@ -5063,6 +5101,8 @@ bon-sent-II-d30-a3-q2	2	9	aristotle	de-generatione		cited	1	text. 39. seqq. (c. 
 bon-sent-II-d30-a3-q2	2	15	aristotle	de-generatione		cited	1	text. 41. seq. (c. 5.)	1.41.5	body-join+note-title	Philosophus … Libr. I. de Generat. et corrupt. text. 41. seq. (c. 5.); II. de Generat. animal. c. 4. (6.) circa finem. In Co
 bon-sent-II-d30-a3-q2	2	15	aristotle	de-generatione-animalium		cited	2	c. 4. (6.) circa finem	2.4.6	body-join+continued	… II. de Generat. animal. c. 4. (6.) circa finem
 bon-sent-II-d30-a3-q2	2	16	avicenna	canon		cited	1	Fen 1.	1.1	title	Avicenna I. Canon. Fen 1.
+bon-sent-II-d30-a3-q2	2	p736-3	avicenna	canon		cited	4	Fen 1. tr. 3. c. 1	4.1.3.1	title	Avicenna IV. Canon. Fen 1. tr. 3. c. 1
+bon-sent-II-d30-a3-q2	2	p736-3	isidore	etymologiae		cited	20	c. 10. n. 2	20.10.2	title	Isidor. XX. Etymolog. c. 10. n. 2
 bon-sent-II-d30-a3-q2	2	17	augustine	de-civitate-dei		cited	22	c. 14	22.14	body-join+note-title	Augustinus … Libr. XXII. de Civ. Dei, c. 14: « Quid ergo de infantibus dicturi sumus, nisi... quod eis tardius accessurum e
 bon-sent-II-d30-dubia	2	1	alexander-of-hales	summa		cited		p. II. q. 106. m. 7. a. 8	2.106.7.8	title	Alex. Hal. S. p. II. q. 106. m. 7. a. 8
 bon-sent-II-d30-dubia	2	1	albert-the-great	in-sententias		same-passage		a. 4	4	here	B. Albert., hic a. 4; S. p. II. tr. 17. q. 108. m. 1;
@@ -5803,6 +5843,9 @@ bon-sent-II-d39-a1-q2	2	25	augustine	de-libero-arbitrio		cited				title	Augustin
 bon-sent-II-d39-a1-q2	2	26	john-damascene	de-fide-orthodoxa		cited	1	c. 1. et 3.	1.1.3	title	Damascenus I. de Fide orthod. c. 1. et 3.
 bon-sent-II-d39-a1-q2	2	26	augustine	in-ioannis-evangelium		cited		tr. 106. n. 4	106.4	title	Augustinus … in Ioan. Evang. tr. 106. n. 4
 bon-sent-II-d39-a1-q2	2	26	augustine	de-trinitate		cited	8	c. 3. n. 4	8.3.4	title	August. … VIII. de Trin. c. 3. n. 4
+bon-sent-II-d39-a1-q2	2	p904-2	aristotle	de-anima		cited	1	text. 42.	1.42	title	Aristot. … I. de Anima text. 42.
+bon-sent-II-d39-a1-q2	2	p904-3	aristotle	de-anima		cited	3	text. 14. (c. 4.)	3.14.4	body-join+note-title	Philosophus … Libr. III. de Anima, text. 14. (c. 4.): Oportet autem sic, ut in tabula, in qua nihil est scriptum (γεγραμμένο
+bon-sent-II-d39-a1-q2	2	p904-4	augustine	de-civitate-dei		cited	11	c. 27. n. 2.	11.27.2	body-join+title	Augustinus … Libr. XI. c. 27. n. 2. sententialiter, de quo vide I. Sent. d. 17. p. I. q. 4. schol. n. II. — In hoc textu Au
 bon-sent-II-d39-a1-q3	2	1	peter-lombard			same-passage				here	Lombardum in hunc loc., apud Lyranum ut interlinearis; de qua cfr. quae annotantur ad Glossam similem, quae infra occurrit in corp. quaest.
 bon-sent-II-d39-a1-q3	2	2	augustine	quaestiones-in-heptateuchum		cited	3	q. 20. n. 2.	3.20.2	title	Augustinus … III. Quaest. in Pentateuch. q. 20. n. 2.
 bon-sent-II-d39-a1-q3	2	2	isidore	etymologiae		cited	5	c. 3. n. 2.	5.3.2	title	Isidor. V. Etymolog. c. 3. n. 2.
@@ -5968,6 +6011,7 @@ bon-sent-II-d41-a1-q3	2	3	albert-the-great	in-sententias		cited	2	d. 40. a. 4.	2
 bon-sent-II-d41-a1-q3	2	4	gregory-the-great	moralia		cited	7	c. 17. n. 38	7.17.38	title	Gregor. VII. Moral. c. 17. n. 38
 bon-sent-II-d41-a1-q3	2	4	gregory-the-great	regula-pastoralis		cited		p. III. c. 14	3.14	title	Gregor. … Regul. pastor. p. III. c. 14
 bon-sent-II-d41-a1-q3	2	4	gregory-the-great	homiliae-in-evangelia		cited	1	6. n. 6.	1.6.6	title	Gregor. … I. in Evang. homil. 6. n. 6.
+bon-sent-II-d41-a1-q3	2	5	bernard	epistolae		cited		254. n. 4	254.4	body-join+note-title	Bernardus … Epist. 254. n. 4: Quodsi studere perfectioni esse perfectum est, profecto nolle proficere deficere est... Vis 
 bon-sent-II-d41-a1-q3	2	10	aristotle	topica		cited	2	c. 2. (c. 4.)	2.2.4	title	Aristot. II. Topic. c. 2. (c. 4.)
 bon-sent-II-d41-a1-q3	2	10	aristotle	topica		cited	4	c. 1.	4.1	title	Aristot. … IV. Topic. c. 1.
 bon-sent-II-d41-a1-q3	2	19	jerome	in-matthaeum		same-passage				here+verse	Hieron. et
@@ -6509,6 +6553,7 @@ bon-sent-II-d8-p2-a1-q2	2	5	augustine	de-civitate-dei		cited	12	c. 1. n. 3	12.1.
 bon-sent-II-d8-p2-a1-q2	2	5	augustine	de-trinitate		cited	14	c. 14. n. 20	14.14.20	title	August. … XIV. de Trin. c. 14. n. 20
 bon-sent-II-d8-p2-a1-q2	2	5	augustine	de-spiritu-et-anima	true	cited		c. 27.	27	title	August. … de Spiritu et anima c. 27.
 bon-sent-II-d8-p2-a1-q2	2	5	augustine	de-ecclesiasticis-dogmatibus	true	cited				title	August. … de Ecclesiast. Dogmatibus
+bon-sent-II-d8-p2-a1-q2	2	7	augustine	de-trinitate		cited	12	c. 1. seqq.	12.1	title	August. XII. de Trin. c. 1. seqq.
 bon-sent-II-d8-p2-a1-q3	2	2	glossa			cited	3		3	body-join	Glossa … Libr. III. Recognitionum (Ἀναγνώσεις sive Περίοδοι τοῦ Πέτρου) n. 57. Niceta ait: Aut non est mirabile... face
 bon-sent-II-d8-p2-a1-q3	2	4	aristotle	de-anima		cited	2	text. 63. et 161. (c. 6. et III. c. 3.).	2.63.161.6.3	body-join+note-title	Philosophus … Libr. II. de Anima, text. 63. et 161. (c. 6. et III. c. 3.).
 bon-sent-II-d8-p2-a1-q3	2	7	liber-de-causis	liber-de-causis		cited		prop. 10. 12. 20. 24.	10.12.20.24	default-work	Liber de Causis, prop. 10. 12. 20. 24.
@@ -7011,6 +7056,9 @@ bon-sent-III-d14-a2-q3	3	p313-6	aristotle	metaphysica		cited	1	c. 2	1.2	title	Ar
 bon-sent-III-d14-a2-q3	3	p313-7	augustine	de-civitate-dei		cited	12	Cap. 18.	12.18	body-join+title	Augustinus … Cap. 18. Vide supra pag. 299, nota 8. — Vat. allegat 83 Qq. q. 14.
 bon-sent-III-d14-a2-q3	3	p314-4	liber-de-causis	liber-de-causis		cited		prop. 10. et 17	10.17	default-work	Liber de Causis, prop. 10. et 17, nec non
 bon-sent-III-d14-a2-q3	3	p314-4	aristotle	de-anima		cited	3	text. 3. seqq. (c. 4.).	3.3.4	title	Aristot. III. de Anima text. 3. seqq. (c. 4.).
+bon-sent-III-d14-a2-q3	3	p314-7	augustine	de-civitate-dei		cited	12	c. 18.	12.18	title	Augustini … XII. de Civ. Dei c. 18.
+bon-sent-III-d14-a2-q3	3	p314-9	jerome	epistolae		cited		36. (alias 125.)	36.125	title	Hieronym. Epist. 36. (alias 125.)
+bon-sent-III-d14-a2-q3	3	p314-9	john-damascene	de-fide-orthodoxa		cited	3	c. 21	3.21	title	Damasc. III. de Fide orthod. c. 21
 bon-sent-III-d14-a2-q3	3	p316-3	aristotle	de-anima		cited	2	text. 2. (c. I.)	2.2.1	title	Aristot. II. de Anima text. 2. (c. I.)
 bon-sent-III-d14-a3-q1	3	p318-1	john-damascene	de-fide-orthodoxa		cited	3	c. 21.	3.21	body-join+note-title	Damascenus … Libr. III. de Fide orthod. c. 21. — In conclus. arg. pro non potest... non cognoscet edd. non posset... non co
 bon-sent-III-d14-a3-q1	3	p319-5	augustine	de-genesi-ad-litteram		cited	2	c. 8. n. 16. seqq.	2.8.16	title	August. … II. de Gen. ad lit. c. 8. n. 16. seqq.
@@ -7053,6 +7101,7 @@ bon-sent-III-d15-a1-q2	3	p333-1	john-damascene	de-fide-orthodoxa		cited	3	c. 6. 
 bon-sent-III-d15-a1-q2	3	p333-4	john-damascene	de-fide-orthodoxa		cited	3	c. 20	3.20	title	Damasc. III. de Fide orthod. c. 20
 bon-sent-III-d15-a2-q1	3	p336-1	john-damascene	de-fide-orthodoxa		cited	3	c. 21.	3.21	body-join+note-title	Damasceni … Libr. III. de Fide orthod. c. 21. — Mox pro Verbo incarnato multi codd. Verbo increato, et dein pro in Christo
 bon-sent-III-d15-a2-q1	3	p336-3	leo-the-great	sermones		cited		34. (alias 33.) c. 3	34.33.3	body-join+note-title	Leo … Serm. 34. (alias 33.) c. 3: Viderunt et adoraverunt [Magi] puerum, quantitate parvulum, alienae opis indigum, 
+bon-sent-III-d15-a2-q1	3	p336-6	anselm	cur-deus-homo		cited	2	c. 13.	2.13	title	Anselm. II. Cur Deus homo c. 13.
 bon-sent-III-d15-a2-q2	3	p338-3	augustine	de-civitate-dei		cited	14	c. 7. n. 2	14.7.2	title	August. XIV. de Civ. Dei c. 7. n. 2
 bon-sent-III-d15-a2-q2	3	p338-3	john-damascene	de-fide-orthodoxa		cited	2	c. 12.	2.12	title	Damasc. II. de Fide orthod. c. 12.
 bon-sent-III-d15-a2-q2	3	p338-7	seneca	epistolae-ad-lucilium		cited		86.	86	body-join+note-title	Seneca … Epist. 86. Idem II. de Clementia, c. 5. ait: Aegritudo autem in sapientem virum non cadit. Serena enim eius me
@@ -8441,10 +8490,13 @@ bon-sent-III-d3-p1-a2-q1	3	2	augustine	de-natura-et-gratia		cited		Cap. 36. n. 4
 bon-sent-III-d3-p1-a2-q1	3	3	bernard	epistolae		cited		174. n. 5	174.5	body-join+note-title	Bernardus … Epist. 174. n. 5: Ego puto, quod et copiosior sanctificationis benedictio in eam descenderit, quae ipsius non 
 bon-sent-III-d3-p1-a2-q1	3	4	bernard	sermones		cited		2.	2	title	Bernard. Serm. 2.
 bon-sent-III-d3-p1-a2-q1	3	6	glossa	ordinaria		cited				title	Glossa … ordinaria
-bon-sent-III-d3-p1-a2-q1	3	7	augustine	de-perfectione-iustitiae		cited		Cap. 11. n. 25.	11.25	body-join+title	Augustinus … Cap. 11. n. 25. — Edd. perperam: de Perfectione iustitiae: Hominem esse sine etc.
+bon-sent-III-d3-p1-a2-q1	3	7	augustine	de-perfectione-iustitiae		cited		Cap. 11. n. 24.	11.24	body-join+title	Augustinus … Cap. 11. n. 24. — Edd. perperam: de Perfectione iustitiae: Hominem esse sine etc.
 bon-sent-III-d3-p1-a2-q1	3	11	augustine	enarrationes-in-psalmos		cited		103. serm. 4. n. 6	103.4.6	title	August. Enarrat. in Ps. 103. serm. 4. n. 6
 bon-sent-III-d3-p1-a2-q1	3	11	augustine	enarrationes-in-psalmos		cited		35. n. 18	35.18	title	August. … Enarrat. in Ps. 35. n. 18
 bon-sent-III-d3-p1-a2-q1	3	11	augustine	enarrationes-in-psalmos		cited		48. serm. 1. n. 6	48.1.6	title	August. … in Ps. 48. serm. 1. n. 6
+bon-sent-III-d3-p1-a2-q1	3	11	augustine	de-genesi-contra-manichaeos		cited	2	c. 18. n. 28.	2.18.28	title	August. … II. de Gen. contra Manich. c. 18. n. 28.
+bon-sent-III-d3-p1-a2-q1	3	11	augustine	enarrationes-in-psalmos		cited		142. n. 3.	142.3	title	August. … Enarrat. in Ps. 142. n. 3.
+bon-sent-III-d3-p1-a2-q1	3	11	augustine	sermones		cited				title	August. … Serm.
 bon-sent-III-d3-p1-a2-q1	3	13	alexander-of-hales	summa		cited		p. III. q. 9. m. 3. a. 2. § 1.	3.9.3.2.1	title	Alex. Hal. S. p. III. q. 9. m. 3. a. 2. § 1.
 bon-sent-III-d3-p1-a2-q1	3	17	augustine	de-natura-et-gratia		cited		c. 36. n. 42.	36.42	body-join+note-title	Augustinus … De Natura et gratia, c. 36. n. 42. Verba habentur hic in lit. Magistri, c. 2. — Locus Scripturae est I. Ioan. 
 bon-sent-III-d3-p1-a2-q2	3	9	augustine	de-peccatorum-meritis		cited				title	August. … de Peccat. merit.
@@ -8634,6 +8686,7 @@ bon-sent-III-d31-a3-q1	3	4	hugh-of-st-victor	de-arrha-animae		cited				body-join
 bon-sent-III-d31-a3-q1	3	6	aristotle	physica		cited	2	text. 37. (c. 3.)	2.37.3	title	Aristot. II. Phys. text. 37. (c. 3.)
 bon-sent-III-d31-a3-q1	3	13	hugh-of-st-victor	de-arrha-animae		cited				body-join+note-title	Hugo … De Arrha animae. — Mox pro consummatur cod. U perficitur.
 bon-sent-III-d31-a3-q2	3	2	augustine	sermones		cited		358. (alias 36. ex Sirmond.) n. 4	358.36.4	title	August. Serm. 358. (alias 36. ex Sirmond.) n. 4
+bon-sent-III-d31-a3-q2	3	p690-3	augustine	sermones		cited		23. (alias 122. de Diversis) c. 7. n. 7	23.122.7.7	title	August. Serm. 23. (alias 122. de Diversis) c. 7. n. 7
 bon-sent-III-d31-a3-q2	3	4	gregory-the-great	homiliae-in-ezechielem		cited	2	homil. 9. n. 10	2.9.10	title	Gregor. II. Homil. in Ezech. homil. 9. n. 10
 bon-sent-III-d31-a3-q2	3	5	liber-de-causis	liber-de-causis		cited		propos. 17	17	default-work	Liber de Causis, propos. 17: Omnis virtus unita plus est infinita quam virtus multiplicata.
 bon-sent-III-d31-a3-q2	3	7	augustine	de-doctrina-christiana		cited	1	c. 23. n. 22.	1.23.22	body-join+title	Augustinus … Libr. I. c. 23. n. 22. Vide supra III. Magistri, d. XXVIII. c. 1.
@@ -9386,6 +9439,10 @@ bon-sent-III-d39-dubia	3	25	alexander-of-hales	summa		cited		p. III. q. 31. m. 3
 bon-sent-III-d39-dubia	3	25	albert-the-great	in-sententias		same-passage		a. 6.	6	here	B. Albert., hic a. 6. ad 3;
 bon-sent-III-d39-dubia	3	25	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar. et
 bon-sent-III-d39-dubia	3	25	richard-of-middleton	in-sententias		same-passage				here	Richard. a Med., hic circa lit.
+bon-sent-III-d39-dubia	3	p883-1	alexander-of-hales	summa		cited		p. III. q. 31. m. 2. a. 6. § 2	3.31.2.6.2	title	Alex. Hal. S. p. III. q. 31. m. 2. a. 6. § 2
+bon-sent-III-d39-dubia	3	p883-1	peter-of-tarentaise	in-sententias		same-passage		q. 2. a. 7.	2.7	here	Petr. a Tar., hic q. 2. a. 7.
+bon-sent-III-d39-dubia	3	p883-3	thomas-aquinas	in-sententias		same-passage				here	S. Thom. et
+bon-sent-III-d39-dubia	3	p883-3	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar., hic circa lit.
 bon-sent-III-d39-littera	3	1	jerome	in-ieremiam		cited	1	c. 4, 2.	1.4.2	body-join+note-title	Hieronymi … Libr. 1. Comment. in Ierem. c. 4, 2. Definitio periurii sumta est ex Hugone de S. Vict., Sum. Sent. tr. 4. c. 
 bon-sent-III-d39-littera	3	3	augustine	sermones		cited		180. (alias 28. de Verbis Apost.) c. 2. n. 2.	180.28.2.2	body-join+note-title	Augustinus … Sermo 180. (alias 28. de Verbis Apost.) c. 2. n. 2. In hoc textu pro iste peierat, quod habent plurimae edd. c
 bon-sent-III-d39-littera	3	4	augustine	de-sermone-domini		cited	1	c. 17. n. 51.	1.17.51	body-join+note-title	Augustinus … Libr. 1. de Serm. Domini in monte, c. 17. n. 51.
@@ -9779,6 +9836,9 @@ bon-sent-III-d9-a1-q1	3	4	augustine	de-civitate-dei		cited	10	c. 1. n. 2. seq.	1
 bon-sent-III-d9-a1-q1	3	4	augustine	contra-sermonem-arianorum		cited		c. 20. n. 9. et 29. n. 27.	20.9.29.27	title	August. … contra Serm. Arianor. c. 20. n. 9. et 29. n. 27.
 bon-sent-III-d9-a1-q1	3	4	augustine	epistolae		cited		170. (alias 66.).	170.66	title	August. … Epist. 170. (alias 66.).
 bon-sent-III-d9-a1-q1	3	5	augustine	de-civitate-dei		cited	10	Cap. 20.	10.20	body-join+title	Augustinus … Cap. 20. — Seq. testimonium invenitur ibid. c. 4. — Cod. A hoc argument. sic terminat: est ei exhibendus, qui 
+bon-sent-III-d9-a1-q1	3	p200-4	glossa			same-passage				here	Glossa hic adducta habetur apud Petr.
+bon-sent-III-d9-a1-q1	3	p200-4	peter-lombard	in-psalmos		same-passage				here+verse	Lombardum in hunc loc., de qua
+bon-sent-III-d9-a1-q1	3	p200-4	bernard	epistolae		cited				title	Bernardi … Epist.
 bon-sent-III-d9-a1-q1	3	6	augustine	de-trinitate		cited		c. 6. n. 13	6.13	title	August. … de Trin. c. 6. n. 13
 bon-sent-III-d9-a1-q1	3	7	augustine	in-ioannis-evangelium		cited		tr. 23. n. 13	23.13	title	August. in Ioan. Evang. tr. 23. n. 13
 bon-sent-III-d9-a1-q1	3	10	john-damascene	de-fide-orthodoxa		cited	4	c. 3.	4.3	title	Damasc. IV. de Fide orthod. c. 3.
@@ -10057,6 +10117,8 @@ bon-sent-IV-d10-p1-a1-q2	4	6	aristotle	de-anima		cited	3	text. 7. (c. 1.)	3.7.1	
 bon-sent-IV-d10-p1-a1-q2	4	7	aristotle	physica		cited	5	text. 18. seq. (c. 2.)	5.18.2	title	Aristot. V. Phys. text. 18. seq. (c. 2.)
 bon-sent-IV-d10-p1-a1-q2	4	7	aristotle	de-generatione		cited	1	text. 23. seqq. (c. 4.)	1.23.4	title	Aristot. … I. de Generat. et corrupt. text. 23. seqq. (c. 4.)
 bon-sent-IV-d10-p1-a1-q3	4	3	aristotle	analytica-posteriora		cited		c. 24. (c. 31.)	24.31	title	Aristot. … Poster. c. 24. (c. 31.)
+bon-sent-IV-d10-p1-a1-q3	4	p221-8	aristotle	physica		cited	4	text. 32. (c. 4.), V. text. 1. seq. (c. 1.)	4.32.4.5.1	title	Aristot. IV. Phys. text. 32. (c. 4.), V. text. 1. seq. (c. 1.)
+bon-sent-IV-d10-p1-a1-q3	4	p221-8	aristotle	de-anima		cited	1	text. 37. seqq. (c. 3.).	1.37.3	title	Aristot. … I. de Anima text. 37. seqq. (c. 3.).
 bon-sent-IV-d10-p1-a1-q4	4	1	aristotle	categoriae		cited		c. de Quanto.		title	Aristot. de Praedicam. c. de Quanto.
 bon-sent-IV-d10-p1-a1-q4	4	2	gilbert-of-poitiers	liber-sex-principiorum	true	cited		c. 6	6	title	Gilbert. Porret. … de Sex principiis c. 6
 bon-sent-IV-d10-p1-a1-q4	4	3	gilbert-of-poitiers	liber-sex-principiorum	true	cited		c. 5.	5	anaphor	Gilbert. Porret., loc. cit. c. 5. de Ubi.
@@ -10065,6 +10127,8 @@ bon-sent-IV-d10-p1-a1-q4	4	9	gilbert-of-poitiers	liber-sex-principiorum	true	cit
 bon-sent-IV-d10-p1-a1-q4	4	9	aristotle	categoriae		cited		c. de Quanto.		title	Aristot. de Praedicam. c. de Quanto.
 bon-sent-IV-d10-p1-a1-q5	4	2	alexander-of-hales	summa		cited		p. IV. q. 10. m. 7. a. 3. § 5	4.10.7.3.5	title	Alex. Hal. S. p. IV. q. 10. m. 7. a. 3. § 5
 bon-sent-IV-d10-p1-a1-q5	4	2	thomas-aquinas	in-sententias		same-passage		a. 3.	3	here	S. Thom., hic a. 3. quaestiunc. 3, attribuitur Augustino, qui ipse, ut notat
+bon-sent-IV-d10-p1-a1-q5	4	p225-2	aristotle	de-anima		cited	1	text. 68. et 93. (c. 4. seq.)	1.68.93.4	title	Aristot. I. de Anima text. 68. et 93. (c. 4. seq.)
+bon-sent-IV-d10-p1-a1-q5	4	p225-2	aristotle	metaphysica		cited	7	text. 56. (VI. c. 16.).	7.56.6.16	title	Aristot. … VII. Metaph. text. 56. (VI. c. 16.).
 bon-sent-IV-d10-p1-a1-q5	4	14	aristotle	physica		cited	1	text. 36. seqq. (c. 4.)	1.36.4	title	Aristot. I. Phys. text. 36. seqq. (c. 4.)
 bon-sent-IV-d10-p1-a1-q5	4	14	aristotle	de-anima		cited	2	text. 41. (c. 4.).	2.41.4	title	Aristot. … II. de Anima text. 41. (c. 4.).
 bon-sent-IV-d10-p1-dubia	4	1	aristotle	categoriae		cited				title	Aristot. de Praedicam.
@@ -10138,8 +10202,9 @@ bon-sent-IV-d10-p2-dubia	4	5	augustine	de-mirabilibus-sacrae-scripturae	true	cit
 bon-sent-IV-d11-p1-a1-q1	4	2	john-damascene	de-fide-orthodoxa		cited	4	c. 13	4.13	body-join+note-title	Damasceni … Libr. IV. de Fide orthod. c. 13, ubi ostendit, corpus Christi constitui in eucharistia non adductione, «sed qu
 bon-sent-IV-d11-p1-a1-q1	4	3	aristotle	physica		cited	8	text. 57. (c. 7.)	8.57.7	title	Aristot. VIII. Phys. text. 57. (c. 7.)
 bon-sent-IV-d11-p1-a1-q1	4	1b	john-damascene	de-fide-orthodoxa		cited	4	c. 13.	4.13	body-join+note-title	Damascenus … Libr. IV. de Fide orthod. c. 13. Pro et bibere vinum textus originalis aquam et vinum bibere.
-bon-sent-IV-d11-p1-a1-q1	4	2b	alexander-of-hales	summa		cited		p. IV. q. 10. m. 3. n. 3. § 1	4.10.3.3.1	title	Alex. Hal. S. p. IV. q. 10. m. 3. n. 3. § 1
+bon-sent-IV-d11-p1-a1-q1	4	2b	alexander-of-hales	summa		cited		p. IV. q. 10. m. 5. a. 3. § 1	4.10.5.3.1	title	Alex. Hal. S. p. IV. q. 10. m. 5. a. 3. § 1
 bon-sent-IV-d11-p1-a1-q1	4	3b	augustine	epistolae		cited		102. (alias 49.) q. 1. n. 6	102.49.1.6	title	August. Epist. 102. (alias 49.) q. 1. n. 6
+bon-sent-IV-d11-p1-a1-q1	4	p242-9	hugh-of-st-victor	de-sacramentis		cited	2	p. VIII. c. 9	2.8.9	title	Hugo a S. Vict. II. de Sacram. p. VIII. c. 9
 bon-sent-IV-d11-p1-a1-q2	4	1	aristotle	categoriae		cited		c. de Motu		title	Aristoteles … de Praedicam. c. de Motu
 bon-sent-IV-d11-p1-a1-q2	4	1	aristotle	physica		cited	1	text. 82. (c. 9.), V. text. 7. seqq. (c. 1. seqq.)	1.82.9.5.7	title	Aristoteles … I. Phys. text. 82. (c. 9.), V. text. 7. seqq. (c. 1. seqq.)
 bon-sent-IV-d11-p1-a1-q2	4	1	aristotle	de-generatione		cited	1	text. 11. seqq. (c. 3. seqq.)	1.11.3	title	Aristoteles … I. de Generat. et corrupt. text. 11. seqq. (c. 3. seqq.)
@@ -10158,6 +10223,9 @@ bon-sent-IV-d11-p1-a1-q4	4	2b	aristotle	de-anima		cited	2		2	title	Aristot. II. 
 bon-sent-IV-d11-p1-a1-q5	4	1	aristotle	physica		cited	4	text. 71. (c. 8.)	4.71.8	title	Aristot. IV. Phys. text. 71. (c. 8.)
 bon-sent-IV-d11-p1-a1-q5	4	3	aristotle	de-generatione		cited	2	text. 23. seqq. (c. 4.).	2.23.4	title	Aristot. II. de Generat. et corrupt. text. 23. seqq. (c. 4.).
 bon-sent-IV-d11-p1-a1-q5	4	6	aristotle	physica		cited	6	text. 2	6.2	title	Aristot. VI. Phys. text. 2
+bon-sent-IV-d11-p1-a1-q5	4	p249-9	aristotle	physica		cited	4	text. 103-107. (c. 11.) et text. 121-126. (c. 13.).	4.103.107.11.121	title	Aristot. IV. Phys. text. 103-107. (c. 11.) et text. 121-126. (c. 13.).
+bon-sent-IV-d11-p1-a1-q5	4	p249-12	aristotle	physica		cited	6	text. 1	6.1	title	Aristot. VI. Phys. text. 1
+bon-sent-IV-d11-p1-a1-q5	4	p249-12	aristotle	categoriae		cited		c. de Quanto		title	Aristot. … de Praedicam. c. de Quanto
 bon-sent-IV-d11-p1-a1-q6	4	1	ambrose	de-sacramentis		cited	4	c. 4. n. 16.	4.4.16	body-join+note-title	Ambrosius … Libr. IV. de Sacram. c. 4. n. 16. Cfr. hic lit. Magistri, c. 2.
 bon-sent-IV-d11-p1-a1-q6	4	3	john-damascene	de-fide-orthodoxa		cited	4	c. 13.	4.13	body-join+note-title	Damascenus … Libr. IV. de Fide orthod. c. 13. — Pro mutandi Vat. cum aliquot codd. fiendi.
 bon-sent-IV-d11-p1-a1-q6	4	4	aristotle	physica		cited	5	text. 7. (c. 1.).	5.7.1	title	Aristot. V. Phys. text. 7. (c. 1.).
@@ -10175,6 +10243,7 @@ bon-sent-IV-d11-p1-dubia	4	8	alexander-of-hales	summa		cited		p. IV. q. 10. m. 5
 bon-sent-IV-d11-p1-dubia	4	8	albert-the-great	in-sententias		same-passage		a. 9	9	here	B. Albert., hic a. 9;
 bon-sent-IV-d11-p1-dubia	4	8	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar. et
 bon-sent-IV-d11-p1-dubia	4	8	richard-of-middleton	in-sententias		same-passage				here	Richard. a Med., hic circa lit.
+bon-sent-IV-d11-p1-dubia	4	10	peter-of-poitiers	sententiae		cited	5	c. 12	5.12	title	Petr. Pictav. V. Sent. c. 12
 bon-sent-IV-d11-p1-littera	4	p238-1	albert-the-great	in-sententias		same-passage		a. 6	6	here	B. Albert., hic a. 6;
 bon-sent-IV-d11-p1-littera	4	p238-1	thomas-aquinas	in-sententias		same-passage				here	S. Thom., hic circa lit.
 bon-sent-IV-d11-p1-littera	4	p238-2	albert-the-great	in-sententias		same-passage		a. 7	7	here	B. Albert., hic a. 7;
@@ -10243,15 +10312,19 @@ bon-sent-IV-d12-p1-a1-q3	4	2d	aristotle	physica		cited	4	text. 23-31. (c. 3.).	4
 bon-sent-IV-d12-p1-a1-q3	4	6d	alexander-of-hales	summa		cited		p. IV. q. 10. m. 7. a. 1. § 2	4.10.7.1.2	title	Alex. Hal. S. p. IV. q. 10. m. 7. a. 1. § 2
 bon-sent-IV-d12-p1-a2-q1	4	1	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-sent-IV-d12-p1-a2-q1	4	1	peter-lombard			same-passage				here	Petr. Lombard., in hunc loc., eandem Glossam paulo fusius proponit, eo quidem modo, quod magis conveniat cum verbis S. Bonaventurae.
-bon-sent-IV-d12-p1-a2-q1	4	2	aristotle	de-generatione		cited	2	text. 50. (c. 8.).	2.50.8	title	Aristot. II. de Generat. et corrupt. text. 50. (c. 8.).
-bon-sent-IV-d12-p1-a2-q1	4	4	aristotle	de-anima		cited	2	text. 50. (c. 4.).	2.50.4	title	Aristot. II. de Anima text. 50. (c. 4.).
-bon-sent-IV-d12-p1-a2-q1	4	5	hugh-of-st-victor	de-sacramentis		cited	2	p. VIII. c. 12.	2.8.12	title	Hug. a S. Vict. II. de Sacram. p. VIII. c. 12.
+bon-sent-IV-d12-p1-a2-q1	4	2	aristotle	de-anima		cited	2	text. 50. (c. 4.).	2.50.4	title	Aristot. II. de Anima text. 50. (c. 4.).
+bon-sent-IV-d12-p1-a2-q1	4	3	hugh-of-st-victor	de-sacramentis		cited	2	p. VIII. c. 12.	2.8.12	title	Hug. a S. Vict. II. de Sacram. p. VIII. c. 12.
+bon-sent-IV-d12-p1-a2-q1	4	4	aristotle	de-generatione		cited	2	text. 50. (c. 8.).	2.50.8	body-join+note-title	Philosophus … Libr. II. de Generat. et corrupt. text. 50. (c. 8.).
+bon-sent-IV-d12-p1-a2-q1	4	7	ambrose	de-sacramentis		cited	5	c. 4. n. 24.	5.4.24	body-join+note-title	Ambrosii … Libr. V. de Sacram. c. 4. n. 24. haec sententia, licet aliis verbis, invenitur et a Magistro, hic in lit. c. 4
+bon-sent-IV-d12-p1-a2-q1	4	7	ambrose	de-mysteriis		cited		c. 9. n. 58	9.58	body-join+continued	… de Mysteriis c. 9. n. 58
 bon-sent-IV-d12-p1-a2-q1	4	9	glossa	ordinaria		cited				title	Glossa ordinaria
 bon-sent-IV-d12-p1-a2-q1	4	12	alexander-of-hales	summa		cited		p. IV. q. 10. m. 7. a. 2. § 2.	4.10.7.2.2	title	Alex. Hal. S. p. IV. q. 10. m. 7. a. 2. § 2.
 bon-sent-IV-d12-p1-a2-q2	4	1	alexander-of-hales	summa		cited		p. IV. m. 7. a. 2. § 3	4.7.2.3	title	Alex. Hal. S. p. IV. m. 7. a. 2. § 3
 bon-sent-IV-d12-p1-a2-q2	4	1	hugh-of-st-victor	de-sacramentis		cited	2	p. VIII. c. 12.	2.8.12	title	Hug. a S. Vict. II. de Sacram. p. VIII. c. 12.
 bon-sent-IV-d12-p1-a2-q2	4	9	aristotle	de-generatione		cited		text. 85. seq. (c. 10.).	85.10	title	Aristot. … de Generat. et corrupt. text. 85. seq. (c. 10.).
 bon-sent-IV-d12-p1-a2-q2	4	9	aristotle	de-sophisticis-elenchis		cited	2	c. 3. (c. 22.).	2.3.22	title	Aristot. II. Elench. c. 3. (c. 22.).
+bon-sent-IV-d12-p1-a2-q2	4	p279-8	aristotle	physica		cited	2	text. 16. seqq. (c. 2.)	2.16.2	title	Aristot. II. Phys. text. 16. seqq. (c. 2.)
+bon-sent-IV-d12-p1-a2-q2	4	p279-8	aristotle	metaphysica		cited	6	text. 1. seqq. (V. c. 1.)	6.1.5.1	title	Aristot. … VI. Metaph. text. 1. seqq. (V. c. 1.)
 bon-sent-IV-d12-p1-a2-q2	4	10	aristotle	de-generatione		cited	1	text. 85. seqq. (c. 10.)	1.85.10	title	Aristot. I. de Generat. et corrupt. text. 85. seqq. (c. 10.)
 bon-sent-IV-d12-p1-a2-q3	4	4	aristotle	de-anima		cited	2	text. 63. seqq. (c. 6.).	2.63.6	title	Aristot. II. de Anima text. 63. seqq. (c. 6.).
 bon-sent-IV-d12-p1-a2-q3	4	4	aristotle	analytica-posteriora		cited	1	c. 4.	1.4	title	Aristot. I. Poster. c. 4.
@@ -10295,6 +10368,7 @@ bon-sent-IV-d12-p1-dubia	4	9	richard-of-middleton	in-sententias		same-passage			
 bon-sent-IV-d12-p1-dubia	4	10	albert-the-great	in-sententias		same-passage		tr. 1. c. 5.	1.5	here	B. Albert. in hunc loc. tr. 1. c. 5.
 bon-sent-IV-d12-p1-dubia	4	14	alexander-of-hales	summa		cited		p. IV. q. 10. m. 7. a. 3. § 5.	4.10.7.3.5	title	Alex. Hal. S. p. IV. q. 10. m. 7. a. 3. § 5.
 bon-sent-IV-d12-p1-dubia	4	14	albert-the-great	in-sententias		same-passage		d. 13. a. 13.	13.13	here	B. Albert., hic d. 13. a. 13.
+bon-sent-IV-d12-p1-dubia	4	20	thomas-aquinas	in-sententias		same-passage				here	S. Thom., hic circa lit.
 bon-sent-IV-d12-p1-littera	4	6	augustine	epistolae		cited				body-join+note-title	Augustinus … Epist. I. Cor. 10, 16. — Locus seq. non invenitur in August., sed in Beda, I. Cor. 10, 16, et in Glossa Lyrani
 bon-sent-IV-d12-p1-littera	4	8	gregory-the-great	liber-sacramentorum		cited				title	Gregor. … Sacrament.
 bon-sent-IV-d12-p1-littera	4	9	hugh-of-st-victor			cited		c. 9.	9	anaphor-unresolved	Hugonem, loc. cit. c. 9.
@@ -10610,11 +10684,14 @@ bon-sent-IV-d15-p2-a2-q2	4	5	ambrose	de-poenitentia		cited		c. 14. n. 73	14.73	t
 bon-sent-IV-d15-p2-a2-q2	4	8	jerome	epistolae		cited		107. (alias 7.) n. 10, 125. (alias 4.) n. 7. et 130. (alias 8.) n. 11.	107.7.10.125.4	title	Hieronymus … Epist. 107. (alias 7.) n. 10, 125. (alias 4.) n. 7. et 130. (alias 8.) n. 11.
 bon-sent-IV-d15-p2-a2-q2	4	9	aristotle	ethica-nicomachea		cited	2	c. 6.	2.6	title	Aristot. II. Ethic. c. 6.
 bon-sent-IV-d15-p2-a2-q2	4	11	augustine	de-civitate-dei		cited	14	c. 15. n. 2	14.15.2	body-join+note-title	Augustinus … Libr. XIV. de Civ. Dei, c. 15. n. 2: Dolores porro, qui dicuntur carnis, animae sunt in carne et ex carne. Qui
+bon-sent-IV-d15-p2-a2-q2	4	p373-7	augustine	de-doctrina-christiana		cited	1	c. 24. n. 24. seq.	1.24.24	title	August. … I. de Doctr. christiana c. 24. n. 24. seq.
+bon-sent-IV-d15-p2-a2-q2	4	p373-7	augustine	enarrationes-in-psalmos		cited		146. n. 16.	146.16	title	August. … Enarrat. in Ps. 146. n. 16.
 bon-sent-IV-d15-p2-a2-q2	4	12	bernard	epistolae		cited				body-join+note-title	Bernardus … Epist. ad Fratres de Monte Dei (inter opera Bernardi), lib. I. c. 11. n. 32: Modus in omnibus habendus est; af
 bon-sent-IV-d15-p2-a2-q2	4	12	bernard	sermones		cited		3.	3	title	Bernardi … Serm. 3.
 bon-sent-IV-d15-p2-a2-q2	4	12	bernard	sermones		cited		40.	40	title	Bernardi … Serm. 40.
 bon-sent-IV-d15-p2-a2-q2	4	12	gregory-the-great	moralia		cited	20	c. 41. n. 78	20.41.78	title	Gregor. XX. Moral. c. 41. n. 78
-bon-sent-IV-d15-p2-a2-q2	4	12	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 7. n. 10. et 11	1.7.10.11	title	Gregor. … I. Homil. in Ezech. homil. 7. n. 10. et 11
+bon-sent-IV-d15-p2-a2-q2	4	12	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 7. n. 10.	1.7.10	title	Gregor. … I. Homil. in Ezech. homil. 7. n. 10.
+bon-sent-IV-d15-p2-a2-q2	4	p373-10	aristotle	ethica-nicomachea		cited	2	c. 6	2.6	title	Aristot. II. Ethic. c. 6
 bon-sent-IV-d15-p2-a2-q3	4	1	gregory-the-great	moralia		cited	10	c. III. n. 27.	10.3.27	title	Gregor. X. Moral. c. III. n. 27.
 bon-sent-IV-d15-p2-a2-q3	4	4	bernard	sermones		cited		44.	44	title	Bernard. Serm. 44.
 bon-sent-IV-d15-p2-a2-q3	4	4	bernard	sermones-in-cantica		cited		n. 5. seqq.	5	title	Bernard. … in Cantic. n. 5. seqq.
@@ -10671,6 +10748,7 @@ bon-sent-IV-d16-p1-a1-q1	4	11	augustine	de-civitate-dei		cited	14	c. 15. n. 2.	1
 bon-sent-IV-d16-p1-a1-q1	4	13	alexander-of-hales	summa		cited		p. IV. q. 17. m. 1. a. 1. § 1	4.17.1.1.1	title	Alex. Hal. S. p. IV. q. 17. m. 1. a. 1. § 1
 bon-sent-IV-d16-p1-a1-q1	4	15	thomas-aquinas	in-sententias		cited	4	d. 17. q. 2. a. 1.	4.17.2.1	title	S. Thom. IV. Sent. d. 17. q. 2. a. 1.
 bon-sent-IV-d16-p1-a1-q1	4	20	bernard	sermones		cited		10. n. 5	10.5	body-join+note-title	Bernardus … Serm. 10. n. 5: Est ergo unguentum, quod sibi conficit anima multis irretita criminibus, si, cum incipit cogit
+bon-sent-IV-d16-p1-a1-q1	4	p385-2	aristotle	meteorologica		cited	4	text. 44. (c. 9.)	4.44.9	title	Aristot. IV. Meteor. text. 44. (c. 9.)
 bon-sent-IV-d16-p1-a2-q1	4	2	augustine	de-civitate-dei		cited		Cap. 26. n. 4.	26.4	body-join+note-title	Augustinus … Cap. 26. n. 4. — Inferius pro per codd. F G aa propter. [Libr. XXI. de Civ. Dei, c. 26. n. 4.]
 bon-sent-IV-d16-p1-a2-q1	4	3	augustine	de-civitate-dei		cited	14	c. 7. n. 2.	14.7.2	body-join+note-title	Augustinus … Libr. XIV. de Civ. Dei, c. 7. n. 2. Cfr. supra pag. 326, nota 0. — Post affectio codd. F G addunt est amor. Fi
 bon-sent-IV-d16-p1-a2-q1	4	6	aristotle	topica		cited	3	c. 1. (c. 5.).	3.1.5	title	Aristot. III. Topic. c. 1. (c. 5.).
@@ -10751,11 +10829,14 @@ bon-sent-IV-d16-p1-dubia	4	53	albert-the-great	in-sententias		same-passage		a. 4
 bon-sent-IV-d16-p1-dubia	4	53	thomas-aquinas	in-sententias		same-passage		q. 4. a. 2.	4.2	here	S. Thom., hic q. 4. a. 2. quaestiunc. 3;
 bon-sent-IV-d16-p1-dubia	4	53	peter-of-tarentaise	in-sententias		same-passage		a. 3.	3	here	Petr. a Tar., hic a. 3. quaestiunc. 3. et circa lit.;
 bon-sent-IV-d16-p1-dubia	4	53	richard-of-middleton	in-sententias		same-passage		a. 3. q. 2.	3.2	here	Richard. a Med., hic a. 3. q. 2.
+bon-sent-IV-d16-p1-littera	4	p380-2	augustine	de-sermone-domini		cited	1	c. 12. n. 37	1.12.37	body-join+note-title	Augustinus … Libr. I. de Serm. Domini in monte, c. 12. n. 37, et C. Sicut tribus (21.), ibid. dist. 2, in quo textu plures 
+bon-sent-IV-d16-p1-littera	4	p380-4	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 20. n. 8.	1.20.8	title	Gregor. I. Homil. in Evang. homil. 20. n. 8.
 bon-sent-IV-d16-p1-littera	4	5	augustine	sermones		cited		351. (alias 30. inter 30 Homil.) c. 2. n. 2	351.30.30.2.2	body-join+note-title	Augustinus … Sermo 351. (alias 30. inter 30 Homil.) c. 2. n. 2; C. Tres sunt (81.), ibid. d. 1. Seq. locus ibid. c. 4. n. 7
 bon-sent-IV-d16-p1-littera	4	5	augustine	epistolae		cited		263. (alias 108.)	263.108	title	August. Epist. 263. (alias 108.)
 bon-sent-IV-d16-p1-littera	4	6	augustine	enchiridion		cited		Cap. 71. n. 19	71.19	body-join+title	Augustinus … Cap. 71. n. 19; C. De quotidianis (20.), de Poenitentia.
 bon-sent-IV-d16-p1-littera	4	9	augustine	sermones		cited				body-join+note-title	Augustinus … Serm. cit. pag. 381, nota 5. c. 5. n. 12.
 bon-sent-IV-d16-p2-a1-q1	4	5	augustine	de-correptione-et-gratia		cited		c. 6. n. 9	6.9	title	August. de Correptione et gratia c. 6. n. 9
+bon-sent-IV-d16-p2-a1-q1	4	p404-6	augustine	de-correptione-et-gratia		cited		c. 6. n. 9	6.9	title	August. de Correptione et gratia c. 6. n. 9
 bon-sent-IV-d16-p2-a1-q2	4	2	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-sent-IV-d16-p2-a1-q2	4	2	bede	in-marcum		cited		1, 4. seq.	1.4	title	Beda in Marc. 1, 4. seq.
 bon-sent-IV-d16-p2-a1-q2	4	7	augustine	de-nuptiis-et-concupiscentia		cited				title	August. … de Nuptiis et concupisc.
@@ -10821,6 +10902,7 @@ bon-sent-IV-d17-p1-a2-q1	4	23	dionysius-the-carthusian	in-sententias		same-passa
 bon-sent-IV-d17-p1-a2-q2	4	2	augustine	de-spiritu-et-littera		cited		c. 14. n. 26	14.26	title	August. de Spiritu et lit. c. 14. n. 26
 bon-sent-IV-d17-p1-a2-q3	4	11	ambrose	in-lucam		cited	2		2	body-join+note-title	Ambrosius … Libr. II. in Evang. Luc. I, 39. n. 19.
 bon-sent-IV-d17-p1-a2-q3	4	2	jerome	in-prophetas-minores		cited		1, 7	1.7	title	Hieron. in Ionam 1, 7
+bon-sent-IV-d17-p1-a2-q4	4	p432-4	hugh-of-st-victor	de-sacramentis		cited	1	p. IX. c. 5	1.9.5	title	Hug. a S. Vict I. de Sacram. p. IX. c. 5
 bon-sent-IV-d17-p1-dubia	4	2	albert-the-great	in-sententias		same-passage		a. 2	2	here	B. Albert., hic a. 2;
 bon-sent-IV-d17-p1-dubia	4	2	thomas-aquinas	in-sententias		same-passage				here	S. Thom. et
 bon-sent-IV-d17-p1-dubia	4	2	richard-of-middleton	in-sententias		same-passage				here	Richard. a Med., hic circa lit.
@@ -10886,6 +10968,7 @@ bon-sent-IV-d17-p2-a1-q1	4	20	glossa	interlinearis		cited				title	Glossa interl
 bon-sent-IV-d17-p2-a1-q3	4	10	hugh-of-st-victor			cited				anaphor-unresolved	Hugo, loc. cit.: Audi, quare voluit Christus, ut a temetipso surgeret, ut non quasi extorta vel coacta videretur confessio tua.
 bon-sent-IV-d17-p2-a1-q3	4	11	hugh-of-st-victor			cited				anaphor-unresolved	Hug. a S. Vict., loc. cit.
 bon-sent-IV-d17-p2-a1-q3	4	12	hugh-of-st-victor			cited				anaphor-unresolved	Hug. a S. Vict., loc. cit.
+bon-sent-IV-d17-p2-a2-q1	4	p443-10	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 30. n. 6	2.30.6	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 30. n. 6: Nec ipsi quippe esse poterant sine peccato, qui adhaerebant caeles
 bon-sent-IV-d17-p2-a2-q2	4	1	hugh-of-st-victor	de-sacramentis		cited	1	p. IX. c. 3.	1.9.3	body-join+note-title	Hugo … Libr. I. de Sacram. p. IX. c. 3.
 bon-sent-IV-d17-p2-a2-q2	4	5	aristotle	physica		cited	6	text. 18. seqq. et text. 53. (c. 2. et 6.).	6.18.53.2.6	title	Aristot. VI. Phys. text. 18. seqq. et text. 53. (c. 2. et 6.).
 bon-sent-IV-d17-p2-dubia	4	p448-3	thomas-aquinas	in-sententias		same-passage				here	S. Thom., hic circa lit.
@@ -11080,8 +11163,9 @@ bon-sent-IV-d2-dubia	4	18	augustine	in-ioannis-evangelium		cited		tr. 4. n. 14.	
 bon-sent-IV-d2-dubia	4	18	alexander-of-hales	summa		cited		p. IV. q. 6. m. 3. a. 1. et m. 9	4.6.3.1.9	title	Alex. Hal. S. p. IV. q. 6. m. 3. a. 1. et m. 9
 bon-sent-IV-d2-dubia	4	18	thomas-aquinas	in-sententias		same-passage		q. 2. a. 1.	2.1	here	S. Thom., hic q. 2. a. 1. quaestiunc. 2.
 bon-sent-IV-d2-littera	4	9	jerome	epistolae		cited		69. (alias 83.)	69.83	body-join+note-title	Hieronymus … Epist. 69. (alias 83.) ad Oceanum n. 6. — Edd. in fine huius loci addunt baptismo Christi, ut praedictum est, 
+bon-sent-IV-d20-p1-a1-q1	4	12b	augustine	enchiridion		cited		c. 109. n. 29.	109.29	title	August. Enchirid. c. 109. n. 29.
 bon-sent-IV-d20-p1-a1-q2	4	1	augustine	sermones		cited		104.	104	body-join+note-title	Augustinus … Serm. 104. in appendice (alias 41. de Sanctis), n. 5: «Ille purgatorius ignis durior erit, quam quidquid potes
-bon-sent-IV-d20-p1-a1-q2	4	4	augustine	enchiridion		cited		c. 109. n. 29.	109.29	title	August. Enchirid. c. 109. n. 29.
+bon-sent-IV-d20-p1-a1-q2	4	p520-3	bernard	sermones		cited				title	Bernard. Serm.
 bon-sent-IV-d20-p1-a1-q2	4	6	aristotle	topica		cited	3	c. 2.	3.2	body-join+note-title	Philosophi … Libr. III. Topic. c. 2.
 bon-sent-IV-d20-p1-a1-q2	4	7	gregory-the-great	dialogi		cited	4	c. 36. seq.	4.36	body-join+note-title	Gregorius … Libr. IV. Dialog. c. 36. seq. — Inferius ante aliqui Vat. addit sciendum quod, ed. 1 et plures codd. quod.
 bon-sent-IV-d20-p1-a1-q2	4	10	augustine	de-diversis-quaestionibus-83		cited		Quaest. 35. n. 1. seq.	35.1	body-join+title	Augustinus … Quaest. 35. n. 1. seq. Cfr. Gregor., II. Homil. in Evang. homil. 36. n. 1. — Inferius pro Sed secundum plures 
@@ -11099,6 +11183,10 @@ bon-sent-IV-d20-p1-a1-q5	4	13	richard-of-middleton	in-sententias		same-passage		
 bon-sent-IV-d20-p1-a1-q6	4	2	augustine	de-civitate-dei		cited		(lib. I. c. 8. n. 2.)	1.8.2	title	August. … de Civ. Dei (lib. I. c. 8. n. 2.)
 bon-sent-IV-d20-p1-a1-q6	4	4	hugh-of-st-victor	de-sacramentis		cited	2	p. XVI. c. 4	2.16.4	body-join+note-title	Hugo … Lib. II. de Sacram. p. XVI. c. 4: Et fortassis probabile etc.
 bon-sent-IV-d20-p1-a1-q6	4	5	hugh-of-st-victor			cited		Cap. 40.	40	body-join	Hugo … Cap. 40. — Codd. et edd. pro Germanus falso Cyprianus.
+bon-sent-IV-d20-p1-a1-q6	4	p527-3	averroes	in-metaphysicam		cited	3	text. 8	3.8	title	Averrois … III. Metaph. text. 8
+bon-sent-IV-d20-p1-a1-q6	4	p527-4	gregory-the-great	dialogi		cited	4	c. 42.	4.42	body-join+note-title	Gregorius … Lib. IV. Dialog. c. 42.
+bon-sent-IV-d20-p1-dubia	4	2	albert-the-great	in-sententias		same-passage		a. 2	2	here	B. Albert., hic a. 2;
+bon-sent-IV-d20-p1-dubia	4	2	thomas-aquinas	in-sententias		same-passage				here	S. Thom., hic circa lit.
 bon-sent-IV-d20-p1-dubia	4	3	glossa	interlinearis		cited				title	Glossa … interlinearis
 bon-sent-IV-d20-p1-dubia	4	3	jerome			same-passage				here	Hieron. in hunc loc.).
 bon-sent-IV-d20-p1-dubia	4	4	albert-the-great	in-sententias		same-passage		a. 3	3	here	B. Albert., hic a. 3;
@@ -11220,6 +11308,8 @@ bon-sent-IV-d21-p2-a1-q2	4	2	augustine	de-civitate-dei		cited	1	c. 20	1.20	title
 bon-sent-IV-d21-p2-a1-q2	4	6	bernard	sermones		cited		37.	37	title	Bernard. Serm. 37.
 bon-sent-IV-d21-p2-a1-q2	4	6	bernard	sermones-in-cantica		cited		n. 7.	7	title	Bernard. … in Cantic. n. 7.
 bon-sent-IV-d21-p2-a1-q2	4	13	anselm	de-veritate		cited		c. 2. seqq.	2	title	Anselm. Dialog. de veritate c. 2. seqq.
+bon-sent-IV-d21-p2-a1-q3	4	3	augustine	enarrationes-in-psalmos		cited		2.	2	title	August. Enarrat. 2.
+bon-sent-IV-d21-p2-a1-q3	4	6	jerome	in-isaiam		cited		14, 9.	14.9	title	Hieron. in Isai. 14, 9.
 bon-sent-IV-d21-p2-a2-q1	4	5	augustine	de-vera-et-falsa-poenitentia	true	cited		Cap. 2.	2	body-join+title	Augustinus … Cap. 2. (correctores Gratiani notant, capitulum hoc esse incerti auctoris; vide hic lit. Magistri, c. 9.). Pro
 bon-sent-IV-d21-p2-a2-q3	4	4	aristotle	de-interpretatione		cited	2	c. 4. (c. 14.)	2.4.14	title	Aristot. II. Periherm. c. 4. (c. 14.)
 bon-sent-IV-d21-p2-a2-q3	4	17	peter-of-spain	summulae-logicales		cited		tr. de Fallaciis		title	Petr. Hispan. Summul. tr. de Fallaciis
@@ -11384,6 +11474,8 @@ bon-sent-IV-d24-p2-a1-q1	4	2	augustine	contra-epistolam-parmeniani		cited	2	c. 1
 bon-sent-IV-d24-p2-a1-q2	4	6	aristotle	metaphysica		cited	7	text. 49. (VI. c. 13.).	7.49.6.13	title	Aristot. VII. Metaph. text. 49. (VI. c. 13.).
 bon-sent-IV-d24-p2-a1-q3	4	2	aristotle	de-anima		cited	2	text. 31. (c. 3.)	2.31.3	title	Aristot. II. de Anima text. 31. (c. 3.)
 bon-sent-IV-d24-p2-a1-q3	4	3	aristotle	metaphysica		cited	7	text. 49. (VI. c. 13.).	7.49.6.13	title	Aristot. VII. Metaph. text. 49. (VI. c. 13.).
+bon-sent-IV-d24-p2-a1-q3	4	6	aristotle	metaphysica		cited	11	c. 1. (X. c. 1.)	11.1.10.1	title	Aristot. XI. Metaph. c. 1. (X. c. 1.)
+bon-sent-IV-d24-p2-a1-q3	4	6	porphyry	isagoge		cited		c. de Communit.		title	Porphyr. de Praedicab. c. de Communit.
 bon-sent-IV-d24-p2-a1-q3	4	9	aristotle	categoriae		cited				title	Aristot. de Praedicam.
 bon-sent-IV-d24-p2-a1-q3	4	9	aristotle	analytica-priora		cited				title	Aristot. … Priori
 bon-sent-IV-d24-p2-a1-q3	4	9	aristotle	rhetorica		cited	3	c. 15. seqq. (c. 13. seqq.).	3.15.13	title	Aristot. … III. Rhetor. c. 15. seqq. (c. 13. seqq.).
@@ -13138,6 +13230,8 @@ bon-sent-IV-d8-p1-a2-q2	4	3	augustine	sermones		cited		131.	131	title	August. Se
 bon-sent-IV-d8-p1-a2-q2	4	4	bede	in-lucam		cited	6	22, 15. seqq.	6.22.15	title	Bedam VI. in Luc. 22, 15. seqq.
 bon-sent-IV-d8-p1-a2-q2	4	13	alexander-of-hales	summa		cited		4. p. IV. q. 10. m. 2. a. I.	4.4.10.2.1	default-work	Alex. Hal., 4. p. IV. q. 10. m. 2. a. I.
 bon-sent-IV-d8-p1-a2-q3	4	2	ambrose	de-mysteriis		cited		c. 9. n. 50.	9.50	title	Ambros. de Mysteriis c. 9. n. 50.
+bon-sent-IV-d8-p1-a2-q3	4	p187-1	thomas-aquinas	in-sententias		same-passage		q. 2. a. 1.	2.1	here	S. Thom., hic q. 2. a. 1. quaestiunc. 1, censet: « Innocentius autem loquitur opinionem narrando, vel tangendo ordinem, quo virtus consecrat
+bon-sent-IV-d8-p1-a2-q3	4	p187-1	alexander-of-hales	summa		cited		p. IV. q. 10. m. 4. a. 2. § 2.	4.10.4.2.2	title	Alex. Hal. S. p. IV. q. 10. m. 4. a. 2. § 2.
 bon-sent-IV-d8-p1-a2-q3	4	5	john-damascene	de-fide-orthodoxa		cited	4	c. 13	4.13	title	Damasc. IV. de Fide orthod. c. 13
 bon-sent-IV-d8-p1-a2-q3	4	6	john-chrysostom	in-matthaeum		cited		14, 19. homil. 49. (alias 50.) n. 2	14.19.49.50.2	title	Chrysost. in Matth. 14, 19. homil. 49. (alias 50.) n. 2
 bon-sent-IV-d8-p1-dubia	4	1	augustine	confessiones		cited		libr. VII. c. 10. n. 16	7.10.16	title	Augustin. Confess. libr. VII. c. 10. n. 16
@@ -13173,6 +13267,14 @@ bon-sent-IV-d8-p2-a2-q1	4	4	john-damascene	de-fide-orthodoxa		cited	3	c. 2.	3.2	
 bon-sent-IV-d8-p2-a2-q2	4	5	aristotle	topica		cited	3	c. 2	3.2	title	Aristot. III. Topic. c. 2
 bon-sent-IV-d8-p2-a2-q2	4	8	aristotle	physica		cited	2	text. 26. (c. 2.)	2.26.2	title	Aristot. II. Phys. text. 26. (c. 2.)
 bon-sent-IV-d8-p2-a2-q2	4	9	boethius	de-unitate-et-uno	true	cited				title	Boeth. de Unitate et uno
+bon-sent-IV-d8-p2-dubia	4	1	alexander-of-hales	summa		cited		p. IV. q. 10. m. 4. a. 2. § 1	4.10.4.2.1	title	Alex. Hal. S. p. IV. q. 10. m. 4. a. 2. § 1
+bon-sent-IV-d8-p2-dubia	4	1	peter-of-tarentaise	in-sententias		same-passage				here	Petr. a Tar. et
+bon-sent-IV-d8-p2-dubia	4	1	richard-of-middleton	in-sententias		same-passage				here	Richard. a Med., hic circa lit.
+bon-sent-IV-d8-p2-dubia	4	5	alexander-of-hales	summa		cited		p. IV. q. 10. m. 2. a. 1. § 3.	4.10.2.1.3	title	Alex. Hal. S. p. IV. q. 10. m. 2. a. 1. § 3.
+bon-sent-IV-d8-p2-dubia	4	5	albert-the-great	in-sententias		same-passage		a. 9. seq.	9	here	B. Albert., hic a. 9. seq.;
+bon-sent-IV-d8-p2-dubia	4	5	thomas-aquinas	in-sententias		same-passage		q. 1. a. 4	1.4	here	S. Thom., hic q. 1. a. 4;
+bon-sent-IV-d8-p2-dubia	4	5	peter-of-tarentaise	in-sententias		same-passage		q. 2. a. 2	2.2	here	Petr. a Tar., hic q. 2. a. 2;
+bon-sent-IV-d8-p2-dubia	4	5	richard-of-middleton	in-sententias		same-passage		a. 2. q. 1.	2.1	here	Richard. a Med., hic a. 2. q. 1.
 bon-sent-IV-d9-a1-q1	4	4	glossa	ordinaria		cited				title	Glossa ordinaria
 bon-sent-IV-d9-a1-q1	4	4	augustine	in-ioannis-evangelium		cited		tr. 26. n. 13. 15. 17. seq. et tr. 27. n. 6.	26.13.15.17.27	title	August. in Ioan. Evang. tr. 26. n. 13. 15. 17. seq. et tr. 27. n. 6.
 bon-sent-IV-d9-a1-q1	4	4	augustine	sermones		cited		71.	71	title	August. … Serm. 71.
@@ -13555,7 +13657,7 @@ bon-hex-c1	5	p335-2	augustine	de-natura-boni		cited		c. 7-9	7.9	body-join+contin
 bon-hex-c10	5	p379-1	aristotle	metaphysica		cited	9	text. 13. seqq. (VIII. c. 8.).	9.13.8.8	title	Aristot. IX. Metaph. text. 13. seqq. (VIII. c. 8.).
 bon-hex-c10	5	p379-3	aristotle	de-sophisticis-elenchis		cited	1	c. 4. (c. 5.)	1.4.5	title	Aristot. I. Elench. c. 4. (c. 5.)
 bon-hex-c10	5	p379-3	augustine	de-diversis-quaestionibus-83		cited		q. 23.	23	title	August. 83 Qq. q. 23.
-bon-hex-c11	5	p380-3	augustine	de-trinitate		cited	15	c. 8. n. 14	15.8.14	body-join+note-title	Augustinus … Libr. XV. de Trin. c. 8. n. 14: « Nos autem revelata facie gloriam Domini speculantes [II. Cor. 3, 18.]. Specu
+bon-hex-c11	5	p380-3	augustine	de-trinitate		cited	15	c. 8. n. 14	15.8.14	body-join+note-title	Augustinus … Libr. XV. de Trin. c. 8. n. 14: « Nos autem revelata... tanquam a Domini spiritu [II. Cor. 3, 18.]. Speculante
 bon-hex-c11	5	p380-7	augustine	de-trinitate		cited	15	c. 5. seq. n. 7-10	15.5.7.10	title	Augustinus XV. de Trin. c. 5. seq. n. 7-10
 bon-hex-c11	5	p380-8	augustine	de-trinitate		cited		c. 7. n. 11.	7.11	anaphor	August., loc. cit., c. 7. n. 11.
 bon-hex-c11	5	p380-9	anselm	monologion		cited		Cap. 29. seqq.	29	body-join+title	Anselmus … Cap. 29. seqq.

@@ -1851,6 +1851,19 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-sent-II-d13-a3-q1", "apparatus:p326-5", "loc. cit.", "unbind-all"),  # Augustine
+    ("bon-sent-II-d28-a2-q3", "apparatus:p690-1", "ibid.", "unbind-all"),  # Bernard, On Grace and Free Choice
+    ("bon-sent-IV-d11-p1-a1-q5", "apparatus:p249-12", "ibid.", "unbind-all"),  # the same work of Aristotle
+    ("bon-sent-IV-d15-p2-a2-q2", "apparatus:1", "ibid.", "unbind-all"),  # Anselm, not 2 Cor 4
+    ("bon-sent-IV-d15-p2-a2-q2", "apparatus:12", "ibid.", "unbind-all"),  # Gregory, Moralia
+    ("bon-sent-IV-d17-p1-a2-q4", "apparatus:p432-4", "ibid.", "unbind-all"),  # the work of Augustine or Bernard just quoted
+    ("bon-sent-I-d5-littera", "apparatus:38", "ibid", "unbind-all"),  # Augustine, Contra Maximinum
+    ("bon-sent-I-d5-littera", "apparatus:p110-2", "ibid.", "unbind-all"),  # Augustine, De fide et symbolo
+    ("bon-sent-I-d43-littera", "apparatus:7", "loc. cit.", "unbind-all"),  # Enchiridion
+    ("bon-sent-IV-d16-p1-littera", "apparatus:5", "ibid.", "unbind-all"),  # Gratian and Augustine
+    ("bon-sent-III-d9-a1-q1", "apparatus:2", "loc. cit.", "unbind-all"),  # Augustine on Ps. 98
+    ("bon-sent-III-d9-a1-q1", "apparatus:5", "ibid.", "unbind-all"),  # the work named in the note before
+    ("bon-sent-I-d44-a1-q2", "apparatus:p785-2", "ibid.", "unbind-all"),  # Aristotle, Ethics
     ("bon-sdiv-varii-s1", "apparatus:p723-1", "ibid.", "unbind-all"),  # `ibid. cod. ...` in the list of manuscripts is the same library, not Mich 6
     ("bon-sbmv-annuntiatio-s2", "latin_body", "ibid", "unbind-all"),  # `possent ibidem mutuo confoveri` is the adverb; `ratio ibidem redditur` is Eccli 9:5, already recorded from p661-8
     ("bon-sbmv-annuntiatio-s2", "apparatus:p666-7", "ibid.", "unbind"),  # Gregory on Ezechiel, not Isai 33
@@ -2042,6 +2055,22 @@ def apply_d1_sites(per_chunk, qa):
     return n
 
 
+def unbind_scholion_verses(rows):
+    """A scholion's `loc. cit.` / `ibid.` means the commentator just named, never the last Scripture verse of the
+    body above it. Such a binding stands only if the scholion cites that verse itself. (2026-12-23: 131 records.)"""
+    own = {(r["chunk_id"], r["normalized_target"]) for r in rows
+           if r["section"] == "scholion" and r["class"] == "scripture" and not r["subclass"].startswith("anaphor")}
+    n = 0
+    for r in rows:
+        if (r["section"] == "scholion" and r["class"] == "scripture" and r["subclass"].startswith("anaphor->")
+                and (r["chunk_id"], r["normalized_target"]) not in own):
+            r["class"], r["subclass"] = "crossref", "relative-bare"
+            r["normalized_target"], r["confidence"], r["resolution"] = "", "", "unresolvable"
+            r["ibid_resolved"], r["antecedent"] = "", ""
+            n += 1
+    return n
+
+
 def apply_printed_slips(rows):
     """Annotate (never correct) the C2 printed slips. Returns QA-note tuples."""
     notes = []
@@ -2073,6 +2102,14 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-sent-IV-d10-p1-a1-q3", "scholion", "tom. II. pag. 812",
+     "A page of the *Summa* of Galitius, not of our Tome II. NOT a printed slip; no corpus target."),
+    ("bon-sent-II-d32-dubia", "apparatus:34", "pag. 194",
+     "`D'Argentré (Collectio iudiciorum t. I. pag. 194)`, an outside book. NOT a printed slip; no corpus target."),
+    ("bon-sent-II-d32-dubia", "apparatus:34", "loc. cit.",
+     "`Aegid. R. (loc. cit.)` resumes Giles of Rome, not a page of this edition. NOT a printed slip; no corpus target."),
+    ("bon-sent-III-d9-a1-q1", "apparatus:p200-4", "pag. 83",
+     "`Frassen., Scot. academic. tom. 8. pag. 83`, an outside book. NOT a printed slip; no corpus target."),
     ("bon-sdiv-varii-s3", "apparatus:p731-2", "pag. 312, nota 1",
      "`P. Fidelis a Fanna Ratio etc. pag. 312, nota 1` is a page of Fidelis a Fanna's Ratio novae collectionis, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-sent-IV-d6-p1-a1-q2", "apparatus:18", "tom. IX. pag. 689",
@@ -3019,6 +3056,7 @@ def main():
     chunks = [c for c in corpus if in_scope(c)]
     rows, qa, unresolved_anaphora = extract(chunks, cfg, by_locus, by_dist, by_page, by_id)
     rows = dedupe(rows)
+    print("scholion loc. cit. freed from a body verse:", unbind_scholion_verses(rows))
     slip_notes = apply_printed_slips(rows) + apply_crossref_slips(rows, qa)
     assign_anchors(rows, by_id)
 
