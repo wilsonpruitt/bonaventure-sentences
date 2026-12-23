@@ -8484,6 +8484,18 @@ KNOWN_TOTALS_VOL9 = {
     595: 9,  # franciscus-s5
     596: 9,  # franciscus-s5
     597: 9,  # franciscus-s5 (n. 9 runs over the gutter and on to p. 598)
+    598: 8,  # omnes-sancti-s1 (the head of the notes is the end of p. 597 n. 9)
+    599: 10,  # omnes-sancti-s1
+    600: 12,  # nn. 1-9 omnes-sancti-s1, nn. 10-12 its s2 (n. 10 runs over the gutter)
+    601: 9,  # omnes-sancti-s2
+    602: 7,  # omnes-sancti-s2
+    603: 10,  # omnes-sancti-s2 (n. 1 runs over the gutter)
+    604: 10,  # omnes-sancti-s2
+    605: 10,  # nn. 1-4 omnes-sancti-s2, nn. 5-10 dies-animarum-s1
+    606: 11,  # dies-animarum-s1
+    607: 11,  # nn. 1-7 dies-animarum-s1, nn. 8-11 its s2
+    608: 11,  # dies-animarum-s2 (n. 1 runs over the gutter)
+    609: 5,  # n. 1 dies-animarum-s2 (runs over the gutter), nn. 2-5 angeli-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {

@@ -1503,6 +1503,28 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-franciscus-s3", "apparatus:p583-3", "p583-3", "Ps 113:2", "Ps 113:11",
+     "p. 583 n. 3 prints `Ps. 113, 2`; the body quotes `Omnia quaecumque voluit fecit`, Ps 113:11"),
+    ("bon-ssanct-franciscus-s3", "apparatus:p584-6", "p584-6", "Ps 75:5", "Ps 75:6",
+     "p. 584 n. 6 prints `Psalm. 75, 5`; the body quotes `Dormierunt somnum suum`, Ps 75:6"),
+    ("bon-ssanct-franciscus-s3", "apparatus:p585-1", "p585-1", "Ps 6:6", "Ps 6:7",
+     "p. 585 n. 1 prints `Ps. 6, 6`; the body quotes `Lavabo per singulas noctes lectum meum`, Ps 6:7"),
+    ("bon-ssanct-franciscus-s3", "apparatus:p585-2", "p585-2", "Ps 50:18", "Ps 50:19",
+     "p. 585 n. 2 prints `Psalm. 50, 18`; the body quotes `Cor contritum et humiliatum`, Ps 50:19"),
+    ("bon-ssanct-franciscus-s4", "apparatus:p587-3", "p587-3", "Ps 10:4", "Ps 10:5",
+     "p. 587 n. 3 prints `Ps. 10, 4. seq.`; the body quotes `Dominus, in caelo sedes eius`, Ps 10:5"),
+    ("bon-ssanct-franciscus-s4", "apparatus:p590-6", "p590-6", "Ps 112:5", "Ps 112:6",
+     "p. 590 n. 6 prints `Psalm. 112, 5`; the body quotes `humilia respicit`, Ps 112:6"),
+    ("bon-ssanct-franciscus-s5", "apparatus:p591-1", "p591-1", "Ps 105:34", "Ps 105:35",
+     "p. 591 n. 1 prints `Ps. 105, 34. seq.`; the body quotes `Commixti sunt inter gentes`, Ps 105:35"),
+    ("bon-ssanct-franciscus-s5", "apparatus:p591-2", "p591-2", "Ps 17:26", "Ps 17:27",
+     "p. 591 n. 2 prints `Ps. 17, 26`; the body quotes `Et cum perverso perverteris`, Ps 17:27"),
+    ("bon-ssanct-franciscus-s5", "apparatus:p591-6", "p591-6", "Ps 44:10", "Ps 44:11",
+     "p. 591 n. 6 prints `Psalm. 44, 10`; the body quotes `domum patris sui oblivisci`, Ps 44:11"),
+    ("bon-ssanct-franciscus-s5", "apparatus:p596-7", "p596-7", "Ps 130:2", "Ps 130:1",
+     "p. 596 n. 7 prints `Ps. 130, 2. seq.`; the body quotes `exaltat cor suum et ambulat in magnis`, Ps 130:1"),
+    ("bon-ssanct-franciscus-s5", "apparatus:p597-4", "p597-4", "Ps 37:8", "Ps 37:9",
+     "p. 597 n. 4 prints `Ps. 37, 8`; the body quotes `Afflictus sum et humiliatus sum nimis`, Ps 37:9"),
     ("bon-ssanct-bartholomaeus", "apparatus:p570-6", "p570-6", "Ps 127:4", "Ps 127:3",
      "p. 570 n. 6 prints `Psalm. 127, 4`; the body quotes `Filii tui sicut novellae olivarum`, Ps 127:3"),
     ("bon-ssanct-bartholomaeus", "apparatus:p571-5", "p571-5", "Ps 18:14", "Ps 18:15",
@@ -1717,6 +1739,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-franciscus-s5", "apparatus:p593-7", "ibid.", "unbind"),  # Acta Sanctorum, life of Ignatius, not Eph 2
     ("bon-ssanct-laurentius", "apparatus:p566-2", "ibid", "unbind"),  # Surius, not James
     ("bon-ssanct-laurentius", "apparatus:p569-3", "loc. cit.", "unbind"),  # Surius
     ("bon-ssanct-laurentius", "apparatus:p569-3", "ibid", "unbind"),  # Surius
@@ -1929,6 +1952,16 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-franciscus-s3", "apparatus:p582-11", "pag. 11",
+     "`cod. n. 1265. pag. 11` is a page of a Vatican manuscript, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-franciscus-s3", "apparatus:p585-10", "pag. 267",
+     "`Milleloq. August. auctore Ioan. Collierii, parte II. pag. 267` is a page of the *Milleloquium* of Augustine, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-franciscus-s4", "apparatus:p585-11", "pag. 13",
+     "`cod. Vaticano pag. 13` is a page of a Vatican manuscript, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-franciscus-s5", "apparatus:p597-9", "pag. 291",
+     "`P. Fidelis a Fanna, Ratio novae collectionis (pag. 291)` is a page of that book (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-franciscus-s5", "apparatus:p597-9", "pag. 469",
+     "`Lecoy (loc. cit. pag. 469)` is a page of Lecoy de la Marche's *La chaire française*, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-maria-magdalena-s1", "apparatus:p554-7", "tom. V. pag. 44",
      "`Hauréau, tom. V. pag. 44` is a page of Hauréau's *Notices et Extraits*, not of Tome V of this edition. NOT a printed slip; no corpus target."),
     ("bon-ssanct-maria-magdalena-s1", "apparatus:p554-7", "pag. 292",
