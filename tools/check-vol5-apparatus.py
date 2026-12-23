@@ -8354,6 +8354,54 @@ KNOWN_TOTALS_VOL9 = {
     447: 8,  # post-pentecosten-22-s6
     448: 11,  # post-pentecosten-22-s6
     449: 8,  # nn. 1-5 post-pentecosten-22-s6, nn. 6-8 its Collatio
+    463: 6,  # ssanct-andreas-s1; the first leaf of the Sermones de sanctis
+    464: 9,  # ssanct-andreas-s1
+    465: 8,  # ssanct-andreas-s1
+    466: 10,  # ssanct-andreas-s1
+    467: 9,  # nn. 1-4 ssanct-andreas-s1, nn. 5-9 its Collatio
+    468: 11,  # ssanct-andreas-s1, Collatio
+    469: 8,  # ssanct-andreas-s1, Collatio
+    470: 8,  # ssanct-andreas-s2 (the Collatio of s1 ends here without a note)
+    471: 11,  # ssanct-andreas-s2 (n. 5 runs over the gutter)
+    472: 10,  # nn. 1-8 ssanct-andreas-s2, nn. 9-10 ssanct-nicolaus
+    473: 7,  # ssanct-nicolaus
+    474: 6,  # ssanct-nicolaus
+    475: 9,  # ssanct-nicolaus
+    476: 13,  # ssanct-nicolaus
+    477: 7,  # ssanct-nicolaus
+    495: 11,  # ioannes-evangelista s1, s2
+    496: 14,  # ioannes-evangelista s2-s4
+    497: 14,  # ioannes-evangelista s4-s7
+    498: 16,  # ioannes-evangelista s7-s10
+    499: 17,  # ioannes-evangelista s10-s14
+    500: 12,  # ioannes-evangelista s14
+    501: 10,  # nn. 1-7 ioannes-evangelista s14 (n. 7 runs over the gutter), nn. 8-10 agnes s1
+    478: 12,  # nicolaus nn. 1-8, stephanus-s1 nn. 9-12
+    479: 10,  # stephanus-s1
+    480: 10,  # stephanus-s1
+    481: 9,  # stephanus-s1
+    482: 13,  # stephanus-s1
+    483: 11,  # stephanus-s1
+    484: 12,  # stephanus-s1
+    485: 10,  # stephanus s1, s2; n. 5 runs over the gutter
+    486: 7,  # stephanus-s2
+    487: 10,  # stephanus-s2
+    488: 9,  # stephanus-s2
+    489: 12,  # stephanus s2-s4
+    490: 14,  # stephanus s4-s7
+    491: 13,  # stephanus s7-s10
+    492: 12,  # stephanus s10-s12
+    493: 15,  # stephanus s12-s14
+    494: 13,  # stephanus-s14
+    502: 15,  # agnes s1
+    503: 10,  # agnes s1
+    504: 9,  # agnes s1
+    505: 12,  # nn. 1-9 agnes s1 (n. 8 runs over the gutter), nn. 10-12 agnes s2
+    506: 5,  # agnes s2
+    507: 4,  # agnes s2
+    508: 7,  # agnes s2
+    509: 8,  # agnes s2
+    510: 9,  # nn. 1-6 agnes s2, nn. 7-9 vincentius
 }
 
 KNOWN_TOTALS_BY_VOL = {

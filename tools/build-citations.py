@@ -1503,6 +1503,24 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-stephanus-s1", "latin_body", "p480-3", "Rom 2:1", "Rom 5:1",
+     "p. 480 prints `ad Romanos secundo`; the verse quoted is `Iustificati ex fide, pacem habeamus`, Rom 5:1-2"),
+    ("bon-ssanct-stephanus-s1", "latin_body", "p481-2", "Eccli 47:1", "Eccli 46:1",
+     "p. 481 prints `Ecclesiastici quadragesimo septimo`; the verse quoted is `Fortis in bello Iesus Nave`, Eccli 46:1-2 (so p. 484)"),
+    ("bon-ssanct-stephanus-s4", "apparatus:p489-12", "p489-12", "Ps 8:5", "Ps 8:6",
+     "p. 489 n. 12 prints `Psalm. 8, 5`; the body quotes `Gloria et honore coronasti eum`, Ps 8:6 (so p. 487 n. 10)"),
+    ("bon-ssanct-stephanus-s11", "apparatus:p492-6", "p492-6", "Ps 50:13", "Ps 50:14",
+     "p. 492 n. 6 prints `Ps. 50, 13`; the body quotes `Spiritu principali confirma me`, Ps 50:14"),
+    ("bon-ssanct-nicolaus", "latin_body", "p475-1", "Tob 12:18", "Tob 12:8",
+     "p. 475 n. 1 prints `Vers. 18`; the body quotes `Bona est oratio cum ieiunio et eleemosyna`, Tob 12:8"),
+    ("bon-ssanct-agnes-s1", "apparatus:p501-10", "p501-10", "Ps 72:27", "Ps 72:28",
+     "p. 501 n. 10 prints `Ps. 72, 27`; the body quotes `Mihi adhaerere Deo bonum est`, Ps 72:28"),
+    ("bon-ssanct-agnes-s1", "apparatus:p504-8", "p504-8", "Ps 33:8", "Ps 33:9",
+     "p. 504 n. 8 prints `Psalm. 33, 8`; the body quotes `Gustate et videte, quoniam suavis est Dominus`, Ps 33:9"),
+    ("bon-ssanct-ioannes-evangelista-s13", "apparatus:p499-14", "p499-14", "Ps 51:8", "Ps 51:10",
+     "p. 499 n. 14 prints `Ps. 51, 8`; the body quotes `Ego autem, sicut oliva fructifera in domo Dei`, Ps 51:10"),
+    ("bon-ssanct-andreas-s1", "apparatus:p465-2", "p465-2", "Ps 41:2", "Ps 41:3",
+     "p. 465 n. 2 prints `Ps. 41, 2`; the body quotes `Sitivit anima mea ad Deum fortem vivum`, Ps 41:3"),
     ("bon-stemp-post-pentecosten-18-s1", "apparatus:p424-3", "p424-3", "Rom 14:2", "Rom 15:4",
      "p. 424 n. 3 prints `Rom. 14, 2`; the body quotes `scripta sunt, ad nostram doctrinam scripta sunt`, Rom 15:4"),
     ("bon-stemp-post-pentecosten-18-s3", "apparatus:p426-6", "p426-6", "Ps 86:2", "Ps 86:3",
@@ -1649,6 +1667,19 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-stephanus-s14", "latin_body", "ibid", "unbind"),  # Augustine, City of God XXII, not Acts 6
+    ("bon-ssanct-stephanus-s14", "apparatus:p494-9", "ibid.", "unbind"),  # City of God XXII, not p. 487
+    ("bon-ssanct-stephanus-s14", "apparatus:p494-11", "ibid.", "unbind"),  # Lucian's letter, not p. 483
+    ("bon-ssanct-andreas-s2", "apparatus:p471-8", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-andreas-s1", "apparatus:p463-2", "ibid.", "unbind"),  # `Prothema habetur ibid. c. 15, 4` is Proverbs 15, not the page of p463-1; the body carries it
+    ("bon-ssanct-nicolaus", "apparatus:p473-3", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-nicolaus", "apparatus:p476-3", "loc. cit.", "unbind"),  # Mone, Hymni latini
+    ("bon-ssanct-nicolaus", "apparatus:p476-4", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-nicolaus", "apparatus:p476-5", "loc. cit.", "unbind"),  # Mone
+    ("bon-ssanct-nicolaus", "apparatus:p478-2", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-andreas-s1", "apparatus:p464-2", "loc. cit.", "unbind"),  # Surius, Vitae Sanctorum
+    ("bon-ssanct-andreas-s1", "apparatus:p465-3", "loc. cit.", "unbind"),  # Surius
+    ("bon-ssanct-andreas-s1", "apparatus:p467-3", "loc. cit.", "unbind"),  # Surius
     ("bon-stemp-post-pentecosten-12-s1", "apparatus:p399-2", "ibid.", "unbind"),  # `Bonav., ibid. dub. II. et III.` is II Sent. d. 17, not Exod 3,8
     ("bon-stemp-post-pentecosten-14-s1", "latin_body", "ibid", "unbind"),  # `ibidem: Quid cunctamur` is Augustine, Confessions VI, not Proverbs 2
     ("bon-stemp-post-pentecosten-9-s2", "latin_body", "ibid", "unbind"),  # `et ibidem: Intret in conspectu tuo` is Psalm 87, not 1 Peter 4,7; p391-7 carries it
@@ -1657,6 +1688,8 @@ D1_SITES = [
     ("bon-stemp-coena-domini-s1", "apparatus:p249-4", "ibid", "unbind"),
     ("bon-ioan-c10-v22-42", "apparatus:p393-13", "ibid.", "unbind"),
     ("bon-ioan-c11-v1-6", "apparatus:p395-5", "ibid.", "unbind"),
+    ("bon-ssanct-ioannes-evangelista-s14", "apparatus:p501-2", "loc. cit.", "unbind"),
+    ("bon-ssanct-ioannes-evangelista-s14", "apparatus:p501-3", "loc. cit.", "unbind"),
     ("bon-ioan-c12-v20-23", "apparatus:p417-6", "loc. cit.", "unbind"),
     ("bon-ioan-c12-v36-50", "apparatus:p424-4", "loc. cit.", "unbind"),
     ("bon-ioan-c13-v21-30", "apparatus:p431-9", "loc. cit.", "unbind"),
@@ -1818,6 +1851,34 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-stephanus-s1", "apparatus:p478-9", "pag. 150",
+     "`Hauréau tom. 5. pag. 150` is a page of Hauréau, *Notices et Extraits*, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-stephanus-s1", "apparatus:p478-9", "pag. 143",
+     "`P. Fideli a Fanna, Ratio novae Collect. pag. 143-159` are pages of that book (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-stephanus-s2", "apparatus:p488-1", "tom. II. pag. 571",
+     "`Milleloquium (ed. Ioan. Collerii) tom. II. pag. 571` is a page of the *Milleloquium* of Augustine, not of Tome II of this edition. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-stephanus-s1", "apparatus:p483-7", "pag. 528",
+     "`Acta Sanctorum, tom. II. Augusti pag. 528` is a page of the *Acta Sanctorum*, not of this edition. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-stephanus-s1", "apparatus:p483-7", "pag. 530",
+     "`Acta Sanctorum, tom. II. Augusti pag. 530` is a page of the *Acta Sanctorum*, not of this edition. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-stephanus-s14", "apparatus:p494-13", "pag. 528",
+     "`Acta Sanctorum, tom. II. Augusti pag. 528` is a page of the *Acta Sanctorum*, not of this edition. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-stephanus-s14", "apparatus:p494-13", "pag. 530",
+     "`Acta Sanctorum, tom. II. Augusti pag. 530` is a page of the *Acta Sanctorum*, not of this edition. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-nicolaus", "apparatus:p472-9", "pag. 74",
+     "`biblioth. Vaticanae n. 1265. pag. 74` is a page of the manuscript, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-nicolaus", "apparatus:p472-9", "pag. 296",
+     "`Ratio novae collectionis etc. pag. 296` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-nicolaus", "apparatus:p474-6", "pag. 450",
+     "`Mone, Hymni Lat. III. pag. 450. n. 1088` is a page of Mone's *Hymni latini*, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-nicolaus", "apparatus:p478-5", "pag. 344",
+     "`Bonav., I. Sent. pag. 344, notam 11` is a page of Tome I (the Commentary on I Sent.), not of Tome IX. NOT a printed slip; the page-only reference is not resolved."),
+    ("bon-ssanct-ioannes-evangelista-s1", "apparatus:p495-1", "pag. 132",
+     "`P. Fidelis a Fanna, Ratio novae collectionis etc. pag. 132` is a page of that book (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-ioannes-evangelista-s14", "apparatus:p500-3", "pag. 706, nota 8",
+     "`Bonav., III. Sent. pag. 706, nota 8` is a page of Tome III of this edition, not of Tome IX. NOT a printed slip; the page-only reference is not resolved."),
+    ("bon-ssanct-andreas-s1", "apparatus:p463-1", "pag. 305, nota 2",
+     "`Cfr. Ratio etc., pag. 305, nota 2` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-post-pentecosten-22-s6", "apparatus:p447-6", "pag. 684",
      "`inter opera spuria Senecae, ed. Basil. 1529, pag. 684` is a page of the Basel Seneca of 1529, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-post-pentecosten-3-s1", "apparatus:p369-1", "d. 11. a. 3. q. 2.",
