@@ -58,9 +58,11 @@ Quarto quaeritur, utrum donum *proprie* conveniat Spiritui sancto. Et quod sic v
 
 Propter hoc notandum, quod datum de sui ratione idem est quod communicatum. Potest igitur hoc quod est *datum* dici communicatum ex liberalitate[^12], et sic commune est toti Trinitati; vel ex liberalitate et auctoritate, et sic convenit Spiritui sancto et Filio, qui habent subauctoritatem respectu Patris; vel potest dici *datum* ex liberalitate et auctoritate non tantum communicatum, sed etiam productum, et hoc modo proprium est Spiritus sancti, cuius proprium est procedere secundum rationem liberalitatis, et ita secundum rationem doni vel donabilis. Et hoc modo *donum* et[^13] *datum* aequivalent; differunt tamen, quia *datum* dicit communicationem in actu, sed *donum* in habitu. Et ita[^14] concedendum est, quod *donum* proprie dicitur in divinis de Spiritu sancto.
 
+**Ad 1.** Ad illud quod obiicitur, quod *datum* addit
+
 <!-- page 329 -->
 
-**Ad 1.** Ad illud quod obiicitur, quod *datum* addit supra *donum*: dicendum, quod secundum communem acceptionem *dati* et *doni*, *donum* aliquid dicit ultra quam *datum*, et *datum* ultra quam *donum*. *Donum*[^15] ultra quam *datum* importat emanationem per modum liberalitatis; *datum* vero ultra quam *donum* importat actum communicationis, quia *donum* dicit habitum. Et ideo, quia illud quod addit *donum* supra *datum*, est personale, ideo *donum* proprie[^16] est personae Spiritus sancti.
+supra *donum*; dicendum, quod secundum communem acceptionem *dati* et *doni*, *donum* aliquid dicit ultra quam *datum*, et *datum* ultra quam *donum*. *Donum*[^15] ultra quam *datum* importat emanationem per modum liberalitatis; *datum* vero ultra quam *donum* importat actum communicationis, quia *donum* dicit habitum. Et ideo, quia illud quod addit *donum* supra *datum*, est personale, ideo *donum* proprie[^16] est personae Spiritus sancti.
 
 **Ad 2.** Ad illud quod quaeritur, ratione cuius respectus dicatur *donum* proprie: iam patet responsio[^17], quia ratione respectus ad *dantem*, non inquam ratione respectus simpliciter, sed ratione talis respectus, quia emanat per modum donabilis, quod est proprium Spiritus sancti.
 
@@ -70,9 +72,9 @@ Propter hoc notandum, quod datum de sui ratione idem est quod communicatum. Pote
 
 ### SCHOLION.
 
-**I.** Quaestionis est, utrum hoc nomen *donum* in genere conveniat Spiritui sancto, sed *sub qua collatione* ipsi conveniat, utrum scilicet sit nomen *personale* sive proprietas personae, an *essentiale*. — Ut solutio melius intelligatur, sciendum est, in dono divino duos respectus notari, alterum cum relatione reali ad *dantem*, alterum cum relatione rationis ad eum *cui datur*. Respectus ad *dantem*, id est Patrem et Filium, importat, ut Spiritus sanctus emanet per modum *donabilis*; et ratione huius respectus nomen *doni* est *proprium* sive *personale*. Nam recte observat Richard. a Med. (loc. infra cit.): «Donum, prout accipitur in divinis, est res procedens, cui ex suo modo procedendi convenit prima ratio doni. Prima namque ratio doni *amor* est... Proprium autem Spiritui sancto est, quod procedat ut amor». Altera ratio importat respectum rationis *ad creaturas*. — Nec tamen, ut bene observat S. Thomas (S. I. q. 38. a. 1. ad 4.) per hoc, quod in dono importatur respectus ad creaturam, oportet, quod sit essentiale, sed quod aliquid essentiale in suo intellectu includatur, sicut essentia includitur in intellectu personae».
+**I.** Quaestio non est, utrum hoc nomen in genere conveniat Spiritui sancto, sed *sub qua ratione* ipsi conveniat, utrum scil. sit nomen *personale* sive proprietas personae, an *essentiale*. — Ut solutio melius intelligatur, sciendum est, in dono divino duas complecti rationes, alteram cum relatione reali ad dantem, alteram cum relatione rationis ad eum cui datur. Respectus ad *dantem*, id est Patrem et Filium, importat, ut Spiritus sanctus emanet per modum donabilis; et ratione huius respectus nomen doni est *proprium* sive personale. Nam recte observat Richard. a Med. (loc. infra cit.): «Donum, prout accipitur in divinis, est res procedens, cui ex suo *modo procedendi* convenit *prima ratio* doni. Prima autem ratio doni *amor* est... Proprium autem Spiritui sancto est, quod procedat ut amor». Altera ratio importat respectum rationis *ad creaturas*. — «Nec tamen, ut bene observat S. Thomas (S. I. q. 38. a. 1. ad 4.), per hoc, quod in dono importatur respectus ad creaturam, oportet, quod sit essentiale, sed quod aliquid essentiale in suo intellectu includatur, sicut essentia includitur in intellectu personae».
 
-**II.** Antiqui magistri hic cum Scriptura concordant, excepto Durando, qui singularem viam tenens docet, hoc nomen Spiritui sancto tantum appropriari, quod bene reprobat Dionys. Carth. (hic q. 2.). — Alex. Hal., S. p. I. q. 64. m. 1. — Scot. de hac et seqq. in utroque scripto hic q. unic. — S. Thom., hic q. 1. a. 1, 2; S. loc. cit. — B. Albert., hic a. 3; S. p. tr. 8. q. 36. m. 2. partic. 1. — Petr. a Tar., hic q. 2. a. 1. quaestiunc. 1. — Richard. a Med., hic q. 1. — Aegid. R., hic 1. princ. q. 1. — De hac et seq. q. Durand., hic q. 1.
+**II.** Antiqui magistri hic cum Seraphico concordant, excepto Durando, qui singularem viam tenens docet, hoc nomen Spiritui sancto tantum appropriari, quod bene reprobat Dionys. Carth. (hic q. 2.). — Alex. Hal., S. p. I. q. 64. m. 1. — Scot., de hac et seqq. in utroque scripto hic q. unic. — S. Thom., hic q. 1. a. 1. 2; S. loc. cit. — B. Albert., hic a. 3; S. p. I. tr. 8. q. 36. m. 2. partic. 1. — Petr. a Tar., hic q. 2. a. 1. quaestiunc. 1. — Richard. a Med., hic q. 1. — Aegid. R., hic 1. princ. q. 1. — De hac et seq. q. Durand., hic q. 1.
 
 ---
 
@@ -116,9 +118,9 @@ On account of this it must be noted that *given*, by its account, is the same as
 
 ### Scholion
 
-**I.** The question is not whether this name *gift* in general belongs to the Holy Spirit, but *under what relation* it belongs to him, namely whether it is a *personal* name or property of a person, or *essential*. — That the solution may be better understood, it must be known that in the divine Gift two relations are noted: one with a real relation to the *giver*, the other with a relation of reason to him *to whom it is given*. The relation to the *giver*, that is to the Father and the Son, implies that the Holy Spirit emanates by mode of *donatable*; and by reason of this relation the name *gift* is *proper* or *personal*. For Richard of Mediavilla rightly observes (in the place cited below): «*Gift*, as it is taken in divine [matters], is a thing proceeding, to which by reason of its mode of proceeding belongs the first account of *gift*. For the first account of *gift* is *love*... But it is proper to the Holy Spirit, that he proceeds as *love*». The other relation implies a relation of reason *to creatures*. — Yet, as St. Thomas well observes (*Summa* I, q. 38, a. 1, ad 4), it is not the case that, by the fact that in *gift* a relation to the creature is implied, it must be essential, but [only] that something essential is included in its meaning, just as essence is included in the meaning of person.
+**I.** The question is not whether this name in general belongs to the Holy Spirit, but *under what account* it belongs to him, namely whether it is a *personal* name or property of a person, or *essential*. — That the solution may be better understood, it must be known that in the divine Gift two accounts are comprised: one with a real relation to the giver, the other with a relation of reason to him to whom it is given. The relation to the *giver*, that is to the Father and the Son, implies that the Holy Spirit emanates by mode of *donatable*; and by reason of this relation the name *gift* is *proper* or *personal*. For Richard of Mediavilla rightly observes (in the place cited below): «*Gift*, as it is taken in divine [matters], is a thing proceeding, to which by reason of its mode of proceeding belongs the first account of *gift*. For the first account of *gift* is *love*... But it is proper to the Holy Spirit, that he proceeds as *love*». The other account implies a relation of reason *to creatures*. — Yet, as St. Thomas well observes (*Summa* I, q. 38, a. 1, ad 4), it is not the case that, by the fact that in *gift* a relation to the creature is implied, it must be essential, but [only] that something essential is included in its meaning, just as essence is included in the meaning of person.
 
-**II.** The ancient masters here agree with Scripture, with the exception of Durandus, who, holding a singular path, teaches that this name is only appropriated to the Holy Spirit, which Dionysius Carthusianus rightly rejects (here q. 2). — Alexander of Hales, *Summa* p. I, q. 64, m. 1. — Scotus, on this and the following [questions] in both writings here, q. unic. — St. Thomas, here q. 1, a. 1, 2; *Summa* in the place cited. — Bl. Albert, here a. 3; *Summa* p. tr. 8, q. 36, m. 2, partic. 1. — Peter of Tarentaise, here q. 2, a. 1, little question 1. — Richard of Mediavilla, here q. 1. — Giles of Rome, here, prologue q. 1. — On this and the following question, Durandus, here q. 1.
+**II.** The ancient masters here agree with the Seraphic [Doctor], with the exception of Durandus, who, holding a singular path, teaches that this name is only appropriated to the Holy Spirit, which Dionysius Carthusianus rightly rejects (here q. 2). — Alexander of Hales, *Summa* p. I, q. 64, m. 1. — Scotus, on this and the following [questions] in both writings here, q. unic. — St. Thomas, here q. 1, a. 1, 2; *Summa* in the place cited. — Bl. Albert, here a. 3; *Summa* p. I, tr. 8, q. 36, m. 2, partic. 1. — Peter of Tarentaise, here q. 2, a. 1, little question 1. — Richard of Mediavilla, here q. 1. — Giles of Rome, here, prologue q. 1. — On this and the following question, Durandus, here q. 1.
 
 ---
 
@@ -186,22 +188,26 @@ On account of this it must be noted that *given*, by its account, is the same as
 
     **En.** Codex I adds *enim*. Soon after, codex W [reads] *dicit* in place of *importat*.
 
-[^16]: **La.** Ed. V *proprium*.
+[^16]: **La.** Ed. 1 *proprium*.
 
-    **En.** Edition V [reads] *proprium*.
+    **En.** Edition 1 [reads] *proprium*.
 
 [^17]: **La.** In plurimis mss. et ed. 1 deest *responsio*.
 
     **En.** In most manuscripts and edition 1, *responsio* is missing.
 
-[^18]: **La.** Aliqui codd. ut T aa etc. et ed. 1 *concomitetur Filii generationem*, qui et paulo infra ponunt *concomitatur* loco *communicatur*. Vat. *commuvicetur Filio in generatione*[?]; alii codd. cum edd. 2, 3, 4, 5, 6 *communicetur Filii generationi*. In fine responsionis fide antiquiorum mss. et ed. 1 substituimus *emanat* pro *emanavit*. Dein aliqui codd. ut I S aa cum ed. 1 *solus* loco *solum*.
+[^18]: **La.** Aliqui codd. ut T aa etc. et ed. 1 *concomitetur Filii generationem*, qui et paulo infra ponunt *concomitatur* loco *communicatur*. Vat. *communicetur Filio in generatione*; alii codd. cum edd. 2, 3, 4, 5, 6 *communicetur Filii generationi*. In fine responsionis fide antiquiorum mss. et ed. 1 substituimus *emanat* pro *emanavit*. Dein aliqui codd. ut I S aa cum ed. 1 *solus* loco *solum*.
 
-    **En.** Some codices such as T, aa etc. and edition 1 [read] *concomitetur Filii generationem*, which [codices] also a little below put *concomitatur* in place of *communicatur*. The Vatican edition [reads] *commuvicetur Filio in generatione*[?]; other codices with editions 2, 3, 4, 5, 6 [read] *communicetur Filii generationi*. At the end of the response, on the authority of older manuscripts and edition 1 we have substituted *emanat* for *emanavit*. Then some codices such as I, S, aa with edition 1 [read] *solus* in place of *solum*.
+    **En.** Some codices such as T, aa etc. and edition 1 [read] *concomitetur Filii generationem*, which [codices] also a little below put *concomitatur* in place of *communicatur*. The Vatican edition [reads] *communicetur Filio in generatione*; other codices with editions 2, 3, 4, 5, 6 [read] *communicetur Filii generationi*. At the end of the response, on the authority of older manuscripts and edition 1 we have substituted *emanat* for *emanavit*. Then some codices such as I, S, aa with edition 1 [read] *solus* in place of *solum*.
 
 [^19]: **La.** Aliqui codd. ut S Z hic *creaturas*, quod etiam multo plures codd. cum ed. 1 paulo infra loco *creaturam* exhibent.
 
     **En.** Some codices such as S, Z [read] here *creaturas*, which also many more codices with edition 1 a little below exhibit in place of *creaturam*.
 
-[^20]: **La.** Codd. sunt inter se divisi: alii ut F G K M V Z omittunt *illa*, alii cum Vat. et ed. 1 ponunt *haec* pro *hic illa*, alii ut T et quidem melius praestant lectionem in textum receptam.
+[^20]: **La.** Codd. sunt inter se divisi: alii ut F G K M Y Z omittunt *illa*, alii cum Vat. et ed. 1 ponunt *haec* pro *hic illa*, alii ut H O T et quidem melius praestant lectionem in textum receptam.
 
-    **En.** The codices are divided among themselves: some such as F, G, K, M, V, Z omit *illa*; others with the Vatican edition and edition 1 put *haec* in place of *hic illa*; others such as T, and indeed better, present the reading received in the text.
+    **En.** The codices are divided among themselves: some such as F, G, K, M, Y, Z omit *illa*; others with the Vatican edition and edition 1 put *haec* in place of *hic illa*; others such as H, O, T, and indeed better, present the reading received in the text.
+
+## Notes
+
+**Added 2026-12-23.** Corrected against the archive page image, p. 329: the scholion, which had been partly reworded (among other things *cum Scriptura* for *cum Seraphico*), and notes 2, 4 and 6 of the page (our 16, 18, 20).

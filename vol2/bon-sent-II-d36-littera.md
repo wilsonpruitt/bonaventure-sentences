@@ -147,7 +147,7 @@ Diligently enough have we set forth the opinion of those who say that all acts a
 [^3]: **La.** Libr. I. c. 9. n. 5, et III. de Lib. Arb. c. 18. n. 51.
     **En.** Book I, c. 9, n. 5, and On Free Choice III, c. 18, n. 51.
 
-[^4]: **La.** Ed. 1 *minuatur* et *minutio;* paulo superius edd. 1, 8 *eo cruciantur* pro *ea cruciantur,* quae etiam infra pro *Illius tamen* habent *Illius autem.*
+[^4]: **La.** Ed. 1 *minuitur* et *minutio;* paulo superius edd. 1, 8 *eo cruciantur* pro *ea cruciantur,* quae etiam infra pro *Illius tamen* habent *Illius autem.*
     **En.** Edition 1 reads *is lessened* and *lessening;* a little above, editions 1, 8 read *by it they are tormented* for *by them they are tormented,* which also below, for *Yet its,* read *But its.*
 
 [^5]: **La.** Aliam sententiam Magister hic c. 4. satis approbat; quae communis est posterioribus (cfr. Comment. hic a. 1. q. 1.).
@@ -159,7 +159,7 @@ Diligently enough have we set forth the opinion of those who say that all acts a
 [^7]: **La.** Vat. cum paucis edd. et codd. omittit *dicuntur.*
     **En.** The Vatican edition with a few editions and codices omits *are said.*
 
-[^8]: **La.** Glossa ad Rom. 1, 26. — Paulo superius Vat. cum edd. 2, 3, 4, 7 *eos passiones* pro *ea passiones.*
+[^8]: **La.** Glossa ad Rom. 1, 26. — Paulo superius Vat. cum edd. 2, 3, 4, 7 *eas passiones* pro *ea passiones.*
     **En.** Gloss on Romans 1, 26. — A little above, the Vatican edition with editions 2, 3, 4, 7 reads *them, passions* for *them passions.*
 
 [^9]: **La.** Edd. 1, 8 addunt *peccatum.*
@@ -219,3 +219,5 @@ Diligently enough have we set forth the opinion of those who say that all acts a
 **Hand-offs.** RECEIVED: nothing — DISTINCTIO XXXVI opens fresh at the top of the p.840 L-col with its own footer block; `d35-dubia` closed cleanly at the bottom of p.839 R-col and forwarded nothing. FORWARDED: nothing to `d36-divisio` — the littera closes cleanly at the bottom of p.842 R-col before `COMMENTARIUS IN DISTINCTIONEM XXXVI.` (raw 58643). The p.842 L-col COMMENTARIUS body (DIVISIO TEXTUS + TRACTATIO QUAESTIONUM, *Primo/Secundo/Tertio quaeritur de comparatione culpae ad poenam…*) and any footers anchoring in COMMENTARIUS body all belong to `d36-divisio`. NOTE: the p.842 footer band (f1 de Libero Arbitrio, f2 *bonas*/d.XXXV, f3 *operis*) anchors entirely in the littera Cap. VI + Epilogus, so all three p.842 footers are claimed here; the COMMENTARIUS on p.842 carries no footer yet.
 
 **[?] flags.** None. OCR garbles silently corrected against the 450 dpi PDF (e.g. peccalum→peccatum, imminuilur→imminuitur, corrumpilur→corrumpitur, praedestinatione retained, iustissimi retained, omnipotentia retained, perturbatio retained, blasphemiam retained, Ezechielem retained, Amorrhaeorum retained). The OCR running-head digits (840/841/842) are clean; offset pdf=printed+22 confirmed against running-head text (`840 SENTENTIARUM LIB. II.`, `DISTINCTIO XXXVI. 841`, `842 SENTENTIARUM LIB. II.`). The gathering signature `S. Bonav. — Tom. II.` + `106` at the foot of p.841 is printer's apparatus, not text.
+
+**Added 2026-12-23.** Two letters in notes 4 and 8, against the archive page image, p. 840 (*minuitur*, *eas*). The page, which the OCR could not read, is otherwise complete and agrees.

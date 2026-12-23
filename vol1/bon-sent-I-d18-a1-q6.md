@@ -38,15 +38,15 @@ Sexto et ultimo quaeritur, utrum ratione donabilitatis dicatur *Spiritus noster*
 
 1. Quia *noster* dicit possessionem; sed nos non habemus[^1] aliquid divinum nisi per largitionem et donationem: ergo cum Spiritus sanctus dicat quid divinum, quod dicitur *noster*, hoc est ratione donabilitatis.
 
-2. Item, hoc etiam videtur, quia[^2] dicitur Spiritus noster, non autem dicitur Filius vel Pater noster: ergo propter aliquam proprietatem, quae est in Spiritu sancto et non in Patre et Filio; sed haec non est nisi donabilitas: ergo etc.
+2. Item, hoc etiam videtur, quia[^2] dicitur Spiritus noster, non autem dicitur Filius vel Pater noster:[^3] ergo propter aliquam proprietatem, quae est in Spiritu sancto et non in Patre et Filio; sed haec non est nisi donabilitas: ergo etc.
 
 3. Item, antequam Spiritus sanctus habitet in nobis, non dicitur *noster*; sed inhabitat per donationem: ergo dicitur *noster* ratione donabilitatis.
 
 **Contra:**
 
-1. Si ratione donabilitatis: ergo cum donabilitas sit proprietas personalis, non essentialis, videtur[^3] solum dici de persona Spiritus sancti: hoc autem falsum, quia dicitur *Deus noster*.
+1. Si ratione donabilitatis: ergo cum donabilitas sit proprietas personalis, non essentialis, videtur[^4] solum dici de persona Spiritus sancti: hoc autem falsum, quia dicitur *Deus noster*.
 
-2. Item, si ratione donabilitatis: ergo constat, quod non per comparationem ad dantem, sed ad eum cui datur; sed *Filius datus est nobis*[^4] [^5] etiam magis quam Spiritus sanctus: ergo etc.
+2. Item, si ratione donabilitatis: ergo constat, quod non per comparationem ad dantem, sed ad eum cui datur; sed *Filius datus est nobis*[^5] etiam magis quam Spiritus sanctus: ergo etc.
 
 3. Item, si ratione donabilitatis: ergo debet convenienter[^6] dici *donum nostrum*.
 
@@ -60,7 +60,7 @@ Quaeritur ergo generaliter, de quibus possit dici *noster*.
 
 **Respondeo:** Dicendum, quod *meum* et *nostrum* dupliciter possunt[^8] attribui alicui: vel mediante compositione, vel immediate. Si mediante compositione, sic de se ponunt propriam habitudinem circa terminum, scilicet habitudinem *possessionis*[^9], ut cum dicitur: hoc est meum: et hoc modo, quia omnis qui habet spiritum Dei, habet Deum et omnia quae sunt Dei, hoc modo *meum* vel *nostrum* et *tuum*[^10] potest dici de omni, quod in Deo est communiter, sed magis proprie de Filio, qui[^11] datus est nobis per incarnationem, maxime autem de Spiritu sancto, *qui est pignus aeternae hereditatis*[^12]. Unde concedendum, quod ratione donabilitatis potest inter alias personas ratio possidendi appropriari Spiritui sancto.
 
-Potest etiam hoc quod est *nostrum* attribui alicui *immediate*, et sic non dicit habitudinem[^13], sed rationem habitudinis importatae per terminum, cui unitur. Sic enim nulli unitur, nisi quod importat respectum *explicite*, ut pater noster vel meus, vel *implicite*, ut liber meus[^14], ut est possessio mea.
+Potest etiam hoc quod est *nostrum* attribui alicui *immediate*, et sic non dicit habitudinem[^13], sed rationem habitudinis importatae per terminum, cui unitur. Sic enim nulli unitur, nisi quod importat respectum *explicite*, ut pater noster vel meus, vel *implicite*, ut liber meus[^14], id est possessio mea.
 
 Secundum hoc notandum, quod non dicitur
 
@@ -96,15 +96,15 @@ Sixthly and lastly it is asked, whether by reason of donability He is called *ou
 
 1. Because *ours* expresses possession; but we do not have[^1] anything divine except through largesse and donation: therefore since the Holy Spirit expresses something divine, which is called *ours*, this is by reason of donability.
 
-2. Likewise, this also seems [the case], because[^2] He is called *our Spirit*, but the Son or the Father is not called *ours*: therefore on account of some property which is in the Holy Spirit and not in the Father and the Son; but this is nothing other than donability: therefore etc.
+2. Likewise, this also seems [the case], because[^2] He is called *our Spirit*, but the Son or the Father is not called *ours*:[^3] therefore on account of some property which is in the Holy Spirit and not in the Father and the Son; but this is nothing other than donability: therefore etc.
 
 3. Likewise, before the Holy Spirit dwells in us, He is not called *ours*; but He inhabits through donation: therefore He is called *ours* by reason of donability.
 
 **On the contrary:**
 
-1. If by reason of donability: therefore since donability is a personal, not essential property, it seems[^3] to be said only of the person of the Holy Spirit: but this is false, because we say *our God*.
+1. If by reason of donability: therefore since donability is a personal, not essential property, it seems[^4] to be said only of the person of the Holy Spirit: but this is false, because we say *our God*.
 
-2. Likewise, if by reason of donability: therefore it is established that not by comparison to the giver, but to him to whom He is given; but *the Son was given to us*[^4] [^5] even more than the Holy Spirit: therefore etc.
+2. Likewise, if by reason of donability: therefore it is established that not by comparison to the giver, but to him to whom He is given; but *the Son was given to us*[^5] even more than the Holy Spirit: therefore etc.
 
 3. Likewise, if by reason of donability: therefore He ought fittingly[^6] to be called *our gift*.
 
@@ -146,17 +146,17 @@ The rule, therefore, is that *ours* is said of those [names] which express a rel
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi note in Latin followed by an English rendering.
 
-[^1]: **La.** Ita antiquiores codd. cum ed. 1, dum Vat. cum codd. [?] *habuimus*. Paulo infra Vat. *dicatur* loco *dicitur*.
+[^1]: **La.** Ita antiquiores codd. cum ed. 1, dum Vat. cum cod. cc *habuimus*. Paulo infra Vat. *dicatur* loco *dicitur*.
 
-    **En.** Thus the older codices with edition 1, while the Vatican with [some] codices [reads] *habuimus*. A little below the Vatican [reads] *dicatur* in place of *dicitur*.
+    **En.** Thus the older codices with edition 1, while the Vatican with codex cc [reads] *habuimus*. A little below the Vatican [reads] *dicatur* in place of *dicitur*.
 
 [^2]: **La.** In plurimis mss. et Vat. hic additur *etiam*, quod tamen deest in cod. X et ed. 1 nec non superfluum esse videtur. Mox post *Spiritus* aliqui codd. ut SVX addunt *sanctus*, sed incongrue, ut ex corp. quaest. patet.
 
     **En.** In most manuscripts and the Vatican here is added *etiam*, which however is missing in codex X and edition 1 and seems to be superfluous. Soon after, after *Spiritus*, some codices such as S, V, X add *sanctus*, but inappropriately, as is plain from the body of the question.
 
-[^3]: **La.** Videtur supplendum *personaliter*; cf. Alex. loc. cit. ad [?].
+[^3]: **La.** Videtur supplendum *personaliter*; cf. Alex. loc. cit. ad 4.
 
-    **En.** It seems that *personaliter* should be supplied; cf. Alexander, at the cited place ad [?].
+    **En.** It seems that *personaliter* should be supplied; cf. Alexander, at the cited place, ad 4.
 
 [^4]: **La.** Supple: *noster*, vel lege cum cod. Y *noster solum dicitur*. Paulo infra post *falsum* unus alterque codex ut bb addit *est*.
 
@@ -166,9 +166,9 @@ The rule, therefore, is that *ours* is said of those [names] which express a rel
 
     **En.** Isaiah 9:6.
 
-[^6]: **La.** Plures codd. ut AHITVWXcc ff cum ed. 1 *debet congruenter*.
+[^6]: **La.** Plures codd. ut A H I T V W X ee ff cum ed. 1 *deberet congruenter*.
 
-    **En.** Several codices such as A, H, I, T, V, W, X, cc, ff with edition 1 [read] *debet congruenter*.
+    **En.** Several codices such as A, H, I, T, V, W, X, ee, ff with edition 1 [read] *deberet congruenter*.
 
 [^7]: **La.** Vat. contra plurimos mss. et ed. 1 *debet*.
 
@@ -182,9 +182,9 @@ The rule, therefore, is that *ours* is said of those [names] which express a rel
 
     **En.** In other words: the relation of the thing possessed to the possessor. See Aristotle, *On the Categories*, at the end, where he treats of *Having*, and *Metaphysics* V, text 29 (IV, c. 23).
 
-[^10]: **La.** Ita maior pars mss. cum ed. 1, dum aliqui cum Vat. particulas *vel ac et* transponunt, aliqui autem ut I et ff pro *et* ponunt *vel*; cod. A tandem *vel suum* loco *et tuum*. Mox cod. G post *omni* addit *eo*.
+[^10]: **La.** Ita maior pars mss. cum ed. 1, dum aliqui cum Vat. particulas *vel* ac *et* transponunt, aliqui autem ut I ee ff pro *et* ponunt *vel*; cod. A tandem *vel suum* loco *et tuum*. Mox cod. G post *omni* addit *eo*.
 
-    **En.** Thus the greater part of the manuscripts with edition 1, while some with the Vatican transpose the particles *vel ac et*, but others such as I and ff in place of *et* put *vel*; codex A finally [reads] *vel suum* in place of *et tuum*. Soon after, codex G after *omni* adds *eo*.
+    **En.** Thus the greater part of the manuscripts with edition 1, while some with the Vatican transpose the particles *vel* and *et*, but others such as I, ee, ff in place of *et* put *vel*; codex A finally [reads] *vel suum* in place of *et tuum*. Soon after, codex G after *omni* adds *eo*.
 
 [^11]: **La.** Vat. cum aliquibus mss. *quia*, et cod. I *in eo quod*.
 
@@ -201,3 +201,7 @@ The rule, therefore, is that *ours* is said of those [names] which express a rel
 [^14]: **La.** Unus alterve cod. ut G cum ed. 1 *noster*. Mox in multis mss. et ed. 1 omittitur *mea*.
 
     **En.** One or another codex such as G with edition 1 [reads] *noster*. Soon after, in many manuscripts and edition 1, *mea* is omitted.
+
+## Notes
+
+**Added 2026-12-23.** Corrected against the archive page image, p. 332: the places of notes 3 and 4, the text of notes 1, 3, 6 and 10 (two queries resolved), and *id est possessio mea*.
