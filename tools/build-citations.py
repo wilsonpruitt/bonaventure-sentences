@@ -506,6 +506,7 @@ BOOK_ONLY_ACC = {
     "Zach": "Zachariam", "Malach": "Malachiam", "Matth": "Matthaeum", "Marc": "Marcum",
     "Luc": "Lucam", "Ioan": "Ioannem", "Act": "Actus", "Iac": "Iacobum", "Apoc": "Apocalypsim",
 }
+BOOK_ONLY_SPEAKER = {"Petrus": "Petr*", "Esdras": "Esdr*"}   # `Petrus[^4]: ...` + `Epist. I. c. 4, 13.`
 BOOK_ONLY_AD = {"Rom", "Cor*", "Gal", "Eph", "Phil", "Col", "Thess*", "Tim*", "Tit", "Philem", "Hebr"}
 # The marker stands on the wrong word: note 54 (`Cap. 1, 5. 6.`) is Wisdom 1:5, quoted just before.
 BOOK_ONLY_REFUSED = {("bon-sent-I-d2-littera", "54")}
@@ -524,6 +525,7 @@ def book_only_forms(cfg):
     if "_book_only" not in cfg:
         nom = {f: k for f, k in cfg["_body_map"].items() if k not in ("Ps", "Iudae")}
         nom.update({f: k for k, fs in BOOK_ONLY_FORMS.items() for f in fs.split()})
+        nom.update(BOOK_ONLY_SPEAKER)
         acc = {f: k for k, fs in BOOK_ONLY_ACC.items() for f in fs.split()}
         alt = "|".join(map(re.escape, sorted({**nom, **acc, "Sapientia": 1}, key=len, reverse=True)))
         cfg["_book_only"] = (nom, acc, re.compile(
@@ -561,6 +563,8 @@ def scan_book_only_note(label, note, body, cfg):
         return None
     nm = BOOK_ONLY_NUM_RE.search(pre) or BOOK_ONLY_LIBER_NUM_RE.search(pre)
     num = BODY_BOOK_NUMERAL[nm.group(1).lower()] if nm else None
+    if form in BOOK_ONLY_SPEAKER and not m.group("kind"):
+        return None  # a speaker's bare name (Petrus may be the Lombard): only with `Epist. I.` / `Libr. II.`
     if m.group("kind"):
         if num and num != ROMAN[m.group("n")]:
             return None

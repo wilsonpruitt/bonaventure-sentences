@@ -21947,7 +21947,195 @@ bon-vit-c7-13	8	p177-4	augustine	sermones		cited		218. (alias 76. de Diversis) c
 bon-vit-c7-13	8	p178-5	augustine	de-gratia-et-libero-arbitrio		cited		c. 6. n. 14. seqq. I	6.14.1	title	August. de Gratia et lib. arb. c. 6. n. 14. seqq. I
 bon-vit-c7-13	8	p178-8	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 25. n. 1	2.25.1	title	Gregor. II. Homil. in Evang. homil. 25. n. 1
 bon-vit-c7-13	8	p178-8	augustine	in-ioannis-evangelium		cited		tr. 67. n. 2.	67.2	title	August. in Ioan. Evang. tr. 67. n. 2.
+bon-ssanct-agnes-s1	9	p501-10	augustine	de-spiritu-et-anima	true	cited		c. 16.	16	inter-opera	de Spiritu et anima (inter opera August.), c. 16. — Sequitur 
+bon-ssanct-agnes-s1	9	p502-13	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 11. n. 3.	1.11.3	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 11. n. 3.
+bon-ssanct-agnes-s1	9	p503-1	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 34. n. 11.	2.34.11	title	Gregor. II. Homil. in Evang. homil. 34. n. 11.
+bon-ssanct-agnes-s1	9	p503-7	dionysius	de-divinis-nominibus		cited		c. 12	12	body-join+note-title	Dionysius … De Divin. Nominibus, c. 12: «Sanctitas est ab omni scelere libera et omnino perfecta et omni ex parte immacula
+bon-ssanct-agnes-s1	9	p505-8	cyprian	de-oratione-dominica		cited				body-join+note-title	Cyprianus … Libr. de Oratione dominica; ita sensisse S. Cyprianum, expresse testatur S. August., de Correptione et gratia,
+bon-ssanct-agnes-s1	9	p505-8	augustine	de-correptione-et-gratia		cited		c. 6. n. 10.	6.10	title	August. de Correptione et gratia c. 6. n. 10.
+bon-ssanct-agnes-s1	9	p505-8	augustine	de-dono-perseverantiae		cited		c. 2. n. 4. et c. 21. n. 55.	2.4.21.55	title	August. … de Dono perseverantiae c. 2. n. 4. et c. 21. n. 55.
+bon-ssanct-andreas-s1	9	p463-5	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 30. n. 3.	2.30.3	title	Gregor. II. Homil. in Evang. homil. 30. n. 3.
+bon-ssanct-andreas-s1	9	p466-6	glossa	ordinaria		cited				title	Glossa … ordinaria
+bon-ssanct-andreas-s1	9	p467-4	jerome	epistolae		cited		120. (alias 150.)	120.150	body-join+note-title	Hieronymus … Epist. 120. (alias 150.) ad Hedibiam, c. 1, ubi allegatur Matth. 19, 21.
+bon-ssanct-andreas-s1	9	p467-7	augustine	de-doctrina-christiana		cited	4	c. 18. n. 35. 37. et c. 19. n. 38.	4.18.35.37.19	body-join+title	Augustinum … Libr. IV. c. 18. n. 35. 37. et c. 19. n. 38.
+bon-ssanct-andreas-s1	9	p469-5	jerome	contra-iovinianum		cited	2	n. 9.	2.9	body-join+title	Hieronymus … Libr. II. n. 9.
+bon-ssanct-andreas-s2	9	p471-4	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 3.	1.5.3	title	Gregor. I. Homil. in Evang. homil. 5. n. 3.
+bon-ssanct-andreas-s2	9	p472-3	anselm	de-veritate		cited		Cap. 1, 6. seq.	1.6	body-join+title	Anselmus … Cap. 1, 6. seq. et dein respicitur v. 18.
+bon-ssanct-angeli-s1-a	9	p610-3	dionysius	de-caelesti-hierarchia		cited		c. 6. § 2.	6.2	title	Dionys. de Caelest. Hierarch. c. 6. § 2.
+bon-ssanct-angeli-s1-a	9	p611-1	augustine	de-musica		cited	6	c. 13. n. 38.	6.13.38	title	August. VI. de Musica c. 13. n. 38.
+bon-ssanct-angeli-s1-a	9	p612-7	aristotle	de-caelo		cited	2	c. 9.	2.9	title	Aristot. II. de Caelo c. 9.
+bon-ssanct-angeli-s1-b	9	p615-6	aristotle	de-caelo		cited	2	c. 4.	2.4	title	Aristot. II. de Caelo c. 4.
+bon-ssanct-angeli-s1-b	9	p615-6	aristotle	metaphysica		cited	4	c. 6.	4.6	title	Aristot. … IV. Metaph. c. 6.
+bon-ssanct-angeli-s1-b	9	p615-8	dionysius	de-ecclesiastica-hierarchia		cited		c. 4. § 7. seq.	4.7	title	Dionys. de Eccles. Hierarch. c. 4. § 7. seq.
+bon-ssanct-angeli-s1-b	9	p616-7	bernard	de-praecepto-et-dispensatione		cited		c. 20. n. 60.	20.60	body-join+note-title	Bernardus … De Praecepto et dispens. c. 20. n. 60.
+bon-ssanct-angeli-s4	9	p620-8	augustine	de-natura-et-gratia		cited				title	August. de Natura et gratia
+bon-ssanct-angeli-s4	9	p621-2	dionysius	de-divinis-nominibus		cited		c. 4. § 22	4.22	body-join+note-title	Dionysius … De Div. Nom. c. 4. § 22; sequuntur Luc. 20, 35. seq. et Matth. 22, 30.
+bon-ssanct-angeli-s4	9	p621-3	jerome	epistolae		cited		9.	9	body-join+note-title	Hieronymus … Epist. 9. ad Paulam et Eustoch. de Assumtione Mariae (inter opera Hieron.), c. 5. — Sequitur Surius, die 21 Ia
+bon-ssanct-angeli-s4	9	p622-1	john-damascene	de-fide-orthodoxa		cited	2	c. 3	2.3	body-join+note-title	Damascenus … Libr. II. de Fide orthod. c. 3; sequuntur Iob 38, 4. 7. et Ps. 148, 2.
+bon-ssanct-angeli-s5-a	9	p623-4	augustine	de-civitate-dei		cited	19	c. 13.	19.13	body-join+title	Augustinus … Libr. XIX. c. 13.
+bon-ssanct-angeli-s5-b	9	p629-3	dionysius	epistolae		cited		8. § 6.	8.6	body-join+note-title	Dionysius … Epist. 8. § 6.
+bon-ssanct-angeli-s5-b	9	p629-6	thomas-aquinas	summa-theologiae		cited				title	S. Thom. S.
+bon-ssanct-bartholomaeus	9	p570-3	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-ssanct-bartholomaeus	9	p571-2	gregory-the-great	moralia		cited	21	c. 2. n. 4.	21.2.4	title	Gregor. XXI. Moral. c. 2. n. 4.
+bon-ssanct-bartholomaeus	9	p573-3	augustine	confessiones		cited	1	c. 1. n. 1.	1.1.1	title	August. I. Confess. c. 1. n. 1.
+bon-ssanct-dies-animarum-s1	9	p606-4	anselm	meditationes		cited		7. c. 1.	7.1	title	Anselm. Meditat. 7. c. 1.
+bon-ssanct-dies-animarum-s1	9	p606-5	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 13. n. 6.	1.13.6	title	Gregor. I. Homil. in Evang. homil. 13. n. 6.
+bon-ssanct-dies-animarum-s1	9	p606-7	augustine	sermones		cited		149. (alias 17. de Verbis Apost.) c. 1. n. 1	149.17.1.1	body-join+note-title	Augustinus … Serm. 149. (alias 17. de Verbis Apost.) c. 1. n. 1; sequuntur Glossa interlinearis in Hebr. 11, 13. et I. Cor.
+bon-ssanct-dies-animarum-s1	9	p606-7	glossa	interlinearis		cited				title	Glossa interlinearis
+bon-ssanct-dies-animarum-s1	9	p606-8	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-ssanct-dies-animarum-s1	9	p607-3	augustine	enarrationes-in-psalmos		cited		37. n. 3.	37.3	title	August. Enarrat. in Ps. 37. n. 3.
+bon-ssanct-dies-animarum-s1	9	p607-4	augustine	epistolae		cited				body-join+note-title	Augustinus … Epist. I. Cor. 12, 26; sequitur Iob 19, 21.
+bon-ssanct-dies-animarum-s2	9	p608-10	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nomin. Hebraic.
+bon-ssanct-dies-animarum-s2	9	p609-1	seneca	epistolae-ad-lucilium		cited		24.	24	title	Seneca Epist. 24.
+bon-ssanct-dominicus	9	p563-8	aristotle	metaphysica		cited	2	Text. 1.	2.1	body-join+title	Philosophus … Text. 1. brevior, c. 1.
+bon-ssanct-dominicus	9	p563-9	augustine	de-trinitate		cited	1	Cap. 2. n. 4	1.2.4	body-join+title	Augustinus … Cap. 2. n. 4; cfr. Bonav., tom. I. pag. 46, nota 2. — Sequitur Ioan. 12, 36.
+bon-ssanct-dominicus	9	p564-3	augustine	de-trinitate		cited	12	Cap. 15. n. 24.	12.15.24	body-join+title	Augustinus … Cap. 15. n. 24.
+bon-ssanct-dominicus	9	p564-4	augustine	de-libero-arbitrio		cited	2	Cap. 14. n. 38.	2.14.38	body-join+title	Augustinus … Cap. 14. n. 38.
+bon-ssanct-dominicus	9	p564-9	augustine	de-libero-arbitrio		cited	2	c. 16. n. 43.	2.16.43	title	August. II. de Lib. Arb. c. 16. n. 43.
+bon-ssanct-dominicus	9	p564-11	dionysius	de-mystica-theologia		cited		c. 1. § 1	1.1	title	Dionys. de Mystica Theolog. c. 1. § 1
+bon-ssanct-dominicus	9	p565-2	plato	leges		cited		dialog. 6	6	title	Plato de Legibus dialog. 6
+bon-ssanct-dominicus	9	p565-2	aristotle	de-animalibus		cited	1		1	title	Aristot. I. de Animal.
+bon-ssanct-franciscus-s1	9	p573-7	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 4.	1.7.4	title	Gregor. I. Homil. in Evang. homil. 7. n. 4.
+bon-ssanct-franciscus-s1	9	p573-12	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 13. n. 1.	1.13.1	title	Gregor. I. Homil. in Evang. homil. 13. n. 1.
+bon-ssanct-franciscus-s1	9	p574-2	bernard	sermones		cited		13.	13	body-join+note-title	Bernardus … Serm. 13. in Cant. n. 3; sequuntur Matth. 24, 45. seq. et I. Reg. 3, 20.
+bon-ssanct-franciscus-s1	9	p574-4	jerome	epistolae		cited		22.	22	body-join+note-title	Hieronymus … Epist. 22. ad Eustoch. n. 19; sequuntur Matth. 25, 21. et Eph. 5, 5.
+bon-ssanct-franciscus-s1	9	p574-5	jerome	epistolae		cited		52. (alias 2.)	52.2	body-join+note-title	Hieronymus … Epist. 52. (alias 2.) ad Nepotianum n. 11; sequuntur Ioan. 13, 16. et Iob 1, 8.
+bon-ssanct-franciscus-s1	9	p574-10	hugh-of-st-victor	de-arrha-animae		cited				title	Hugo a S. Vict. de Arrha animae
+bon-ssanct-franciscus-s1	9	p575-5	bernard	de-consideratione		cited	1	c. 2. n. 3	1.2.3	title	Bernard. I. de Consid. c. 2. n. 3
+bon-ssanct-franciscus-s2	9	p577-2	augustine	in-ioannis-evangelium		cited		tr. 58. n. 4.	58.4	title	August. in Ioan. Evang. tr. 58. n. 4.
+bon-ssanct-franciscus-s2	9	p577-5	bernard			cited		serm. 16.	16	no-title	Bernard., serm. 16. in Cant. n. 10. et
+bon-ssanct-franciscus-s2	9	p577-5	gregory-the-great	dialogi		cited	1	c. 5.	1.5	title	Gregor. I. Dialog. c. 5.
+bon-ssanct-franciscus-s2	9	p577-7	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 4	1.7.4	title	Gregor. I. Homil. in Evang. homil. 7. n. 4
+bon-ssanct-franciscus-s2	9	p578-10	augustine	epistolae		cited		118. (alias 56.)	118.56	body-join+note-title	Augustino … Epist. 118. (alias 56.) ad Dioscorum c. 3. n. 22.
+bon-ssanct-franciscus-s2	9	p581-9	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 30. n. 7.	2.30.7	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 30. n. 7.
+bon-ssanct-franciscus-s2	9	p581-10	dionysius	de-caelesti-hierarchia		cited		§ 2.	2	title	Dionys. de Caelesti Hierarchia § 2.
+bon-ssanct-franciscus-s2	9	p582-3	augustine	epistolae		cited		186. (alias 106.) c. 3. n. 10.	186.106.3.10	title	August. Epist. 186. (alias 106.) c. 3. n. 10.
+bon-ssanct-franciscus-s2	9	p582-6	gregory-the-great	moralia		cited	15	c. 14. n. 17.	15.14.17	title	Gregor. XV. Moral. c. 14. n. 17.
+bon-ssanct-franciscus-s2	9	p582-6	john-chrysostom	in-matthaeum		cited				title	Chrysost. … in Matth.
+bon-ssanct-franciscus-s2	9	p582-6	john-chrysostom	opus-imperfectum-in-matthaeum	true	cited				title	Chrysost. … Opus imperf.
+bon-ssanct-franciscus-s3	9	p584-7	gregory-the-great	dialogi		cited	3	c. 38.	3.38	title	Gregor. III. Dialog. c. 38.
+bon-ssanct-franciscus-s3	9	p585-10	augustine			cited		serm. 255.	255	no-title	August., serm. 255. Append. (alias 57. de Tempore) et serm. 393. (alias 41. inter 50 homil.).
+bon-ssanct-franciscus-s4	9	p587-2	gregory-the-great	moralia		cited	17	c. 31. n. 48.	17.31.48	title	Gregor. XVII. Moral. c. 31. n. 48.
+bon-ssanct-franciscus-s4	9	p588-1	gregory-the-great	dialogi		cited	1	c. 2.	1.2	title	Gregor. I. Dialog. c. 2.
+bon-ssanct-franciscus-s4	9	p589-2	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 34. n. 10. et 12.	2.34.10.12	title	Gregor. II. Homil. in Evang. homil. 34. n. 10. et 12.
+bon-ssanct-franciscus-s4	9	p589-4	isidore	etymologiae		cited	13	c. 4. n. 1.	13.4.1	title	Isidor. XIII. Etymolog. c. 4. n. 1.
+bon-ssanct-franciscus-s5	9	p593-6	hugh-of-st-victor	de-arrha-animae		cited				body-join+note-title	Hugo … De Arrha animae.
+bon-ssanct-franciscus-s5	9	p594-4	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-ssanct-franciscus-s5	9	p595-2	bernard			cited		serm. 16.	16	no-title	Bernard., serm. 16. in Cant. n. 10.
+bon-ssanct-franciscus-s5	9	p595-6	augustine	de-trinitate		cited	8	c. 8. n. 12.	8.8.12	title	August. VIII. de Trin. c. 8. n. 12.
+bon-ssanct-franciscus-s5	9	p595-7	augustine	enarrationes-in-psalmos		cited		103. n. 10.	103.10	title	August. … in Ps. 103. n. 10.
+bon-ssanct-franciscus-s5	9	p595-8	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-ssanct-franciscus-s5	9	p595-9	augustine	epistolae		cited		118. (alias 56.) c. 3. n. 22.	118.56.3.22	body-join+note-title	Augustinus … Epist. 118. (alias 56.) c. 3. n. 22. Philosophus citatus est Demosthenes.
+bon-ssanct-franciscus-s5	9	p597-9	thomas-aquinas	summa-theologiae		cited				title	S. Thomae … S.
 bon-ssanct-ioannes-baptista-s1	9	p542-3	augustine	de-civitate-dei		cited	19	c. 10	19.10	body-join+note-title	Augustinum … Libr. XIX. de Civ. Dei, c. 10; sequitur Num. 16, 42. seq.
+bon-ssanct-ioannes-baptista-s2	9	p543-9	augustine	opus-imperfectum-contra-iulianum		cited	4		4	title	August. IV. Op. imperf.
+bon-ssanct-ioannes-baptista-s2	9	p543-9	augustine	contra-iulianum		cited		c. 134.	134	title	August. … contra Iulian. c. 134.
+bon-ssanct-ioannes-baptista-s2	9	p544-3	bede	in-lucam		cited		1, 56.	1.56	title	Beda in Luc. 1, 56.
+bon-ssanct-ioannes-baptista-s2	9	p544-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 3. n. 3	1.3.3	title	Gregor. I. Homil. in Evang. homil. 3. n. 3
+bon-ssanct-ioannes-baptista-s2	9	p544-9	augustine	enarrationes-in-psalmos		cited		103. serm. 1. n. 15.	103.1.15	title	August. Enarrat. in Ps. 103. serm. 1. n. 15.
+bon-ssanct-ioannes-baptista-s2	9	p546-4	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 20. n. 8.	1.20.8	title	Gregor. I. Homil. in Evang. homil. 20. n. 8.
+bon-ssanct-ioannes-evangelista-s14	9	p500-3	jerome	contra-iovinianum		cited	1	n. 26	1.26	title	Hieron. I. adversus Iovinian. n. 26
+bon-ssanct-ioannes-evangelista-s14	9	p500-10	jerome			cited		epist. 127. (alias 16.)	127.16	no-title	Hieron., epist. 127. (alias 16.) ad Principiam, n. 5.
+bon-ssanct-ioannes-evangelista-s14	9	p500-11	jerome	contra-iovinianum		cited	1	n. 26.	1.26	title	Hieron. I. advers. Iovinianum n. 26.
+bon-ssanct-ioannes-evangelista-s14	9	p500-12	jerome	de-viris-illustribus		cited		c. 9.	9	title	Hieron. de Viris illustribus c. 9.
+bon-ssanct-ioannes-evangelista-s14	9	p501-4	jerome	de-viris-illustribus		cited		c. 9.	9	title	Hieron. de Viris illustribus c. 9.
+bon-ssanct-ioannes-evangelista-s14	9	p501-6	jerome	de-viris-illustribus		cited		c. 9.	9	title	Hieron. de Viris illustribus c. 9.
+bon-ssanct-ioannes-evangelista-s14	9	p501-6	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-ssanct-laurentius	9	p567-6	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 26. n. 5.	2.26.5	title	Gregor. II. Homil. in Evang. homil. 26. n. 5.
+bon-ssanct-laurentius	9	p567-8	jerome	epistolae		cited		66.	66	title	Hieron. Epist. 66.
+bon-ssanct-laurentius	9	p568-3	bernard	epistolae		cited		42.	42	title	Bernard. Epist. 42.
+bon-ssanct-marcus-s1	9	p521-4	augustine	de-moribus-ecclesiae		cited	1		1	title	August. I. de Moribus Eccles.
+bon-ssanct-marcus-s1	9	p521-4	augustine	epistolae		cited				title	August. … Epist.
+bon-ssanct-marcus-s1	9	p523-6	ambrose	de-virginibus		cited	1	c. 2. n. 8.	1.2.8	title	Ambros. I. de Virginibus c. 2. n. 8.
+bon-ssanct-marcus-s2	9	p525-7	augustine	soliloquia		cited	2	c. 1. n. 1.	2.1.1	title	Augustini … II. Soliloq. c. 1. n. 1.
+bon-ssanct-marcus-s2	9	p526-8	anselm	meditationes		cited		2.	2	body-join+note-title	Anselmus … Meditat. 2. de terrore iudicii. — Sequitur Ps. 118, 7.
+bon-ssanct-marcus-s2	9	p527-4	gregory-the-great	dialogi		cited	4	c. 18.	4.18	body-join+note-title	Gregorio … Libr. IV. Dialog. c. 18.
+bon-ssanct-marcus-s3	9	p530-1	gregory-the-great	moralia		cited	10	c. 29. n. 48.	10.29.48	title	Gregor. X. Moral. c. 29. n. 48.
+bon-ssanct-marcus-s3	9	p530-9	gregory-the-great	dialogi		cited	3	c. 15.	3.15	body-join+note-title	Gregorii … Libr. III. Dialog. c. 15. et Regula pastor. parte III. c. 14.
+bon-ssanct-marcus-s3	9	p530-9	gregory-the-great	regula-pastoralis		cited				body-join+continued	… Regula pastor.
+bon-ssanct-maria-magdalena-s1	9	p555-3	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 33. n. 1.	2.33.1	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 33. n. 1.
+bon-ssanct-maria-magdalena-s1	9	p555-8	gregory-the-great	moralia		cited	6	c. 37. n. 61.	6.37.61	title	Gregor. VI. Moral. c. 37. n. 61.
+bon-ssanct-maria-magdalena-s1	9	p555-8	gregory-the-great	homiliae-in-ezechielem		cited	2	homil. 2. n. 9.	2.2.9	title	Gregor. … II. Homil. in Ezech. homil. 2. n. 9.
+bon-ssanct-maria-magdalena-s1	9	p556-1	aristotle	ethica-nicomachea		cited	10	c. 7. et 8.	10.7.8	body-join+note-title	Philosophus … Libr. X. Ethic. c. 7. et 8.
+bon-ssanct-maria-magdalena-s1	9	p556-3	aristotle	metaphysica		cited	1	c. 1. seqq.	1.1	body-join+note-title	Philosophus … Libr. I. Metaph. c. 1. seqq. et III. text. 3. (II. c. 2.); cfr. Bonav., tom. V. pag. 120, nota 11. — Sequuntur
+bon-ssanct-maria-magdalena-s1	9	p556-4	dionysius	epistolae		cited		9. § 1	9.1	body-join+note-title	Dionysius … Epist. 9. § 1; sequuntur Ps. 77, 65. et Hieron., Epist. 52. (alias 2.) ad Nepotian. n. 9.
+bon-ssanct-maria-magdalena-s1	9	p556-4	jerome	epistolae		cited		52. (alias 2.)	52.2	title	Hieron. Epist. 52. (alias 2.)
+bon-ssanct-maria-magdalena-s1	9	p556-6	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 33. n. 2	2.33.2	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 33. n. 2; ibi n. 1. habetur etiam sequens locus Gregorii.
+bon-ssanct-maria-magdalena-s1	9	p557-2	augustine	confessiones		cited	3	c. 12. n. 21.	3.12.21	title	August. III. Confess. c. 12. n. 21.
+bon-ssanct-maria-magdalena-s1	9	p557-3	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 33. n. 3.	2.33.3	title	Gregor. II. Homil. in Evang. homil. 33. n. 3.
+bon-ssanct-maria-magdalena-s1	9	p557-3	augustine			cited		serm. 99. (alias 23. ex Homiliis 50), c. 6. n. 6.	99.23.50.6.6	no-title	August., serm. 99. (alias 23. ex Homiliis 50), c. 6. n. 6.
+bon-ssanct-maria-magdalena-s1	9	p558-2	dionysius	de-divinis-nominibus		cited		c. 4. § 15.	4.15	title	Dionys. de Div. Nom. c. 4. § 15.
+bon-ssanct-maria-magdalena-s2	9	p559-8	bernard	epistolae		cited		111. n. 3.	111.3	title	Bernard. Epist. 111. n. 3.
+bon-ssanct-maria-magdalena-s2	9	p560-3	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 33. n. 1.	2.33.1	title	Gregor. II. Homil. in Evang. homil. 33. n. 1.
+bon-ssanct-maria-magdalena-s3	9	p560-11	gregory-the-great	moralia		cited	23	c. 12. n. 23.	23.12.23	title	Gregor. XXIII. Moral. c. 12. n. 23.
+bon-ssanct-maria-magdalena-s3	9	p561-3	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 3.	1.7.3	title	Gregor. I. Homil. in Evang. homil. 7. n. 3.
+bon-ssanct-maria-magdalena-s3	9	p562-1	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 33. n. 1.	2.33.1	body-join+note-title	Gregorii … Libr. II. Homil. in Evang. homil. 33. n. 1.
+bon-ssanct-maria-magdalena-s3	9	p562-9	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 25. n. 1.	2.25.1	title	Gregor. II. Homil. in Evang. homil. 25. n. 1.
+bon-ssanct-mathias-s1	9	p516-2	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-ssanct-mathias-s1	9	p516-2	augustine	enarrationes-in-psalmos		cited		15, 5.	15.5	title	August. Enarrat. in Ps. 15, 5.
+bon-ssanct-mathias-s1	9	p517-6	gregory-the-great	regula-pastoralis		cited		p. II. c. 1.	2.1	title	Gregor. Regula pastor. p. II. c. 1.
+bon-ssanct-nicolaus	9	p474-2	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 36. n. 1.	2.36.1	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 36. n. 1. sec. sensum.
+bon-ssanct-nicolaus	9	p476-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 11. n. 1.	1.11.1	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 11. n. 1.
+bon-ssanct-nicolaus	9	p476-9	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 4.	1.7.4	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 7. n. 4.
+bon-ssanct-nicolaus	9	p478-7	bernard	sermones		cited		77.	77	body-join+note-title	Bernardus … Serm. 77. in Cant. n. 2.
+bon-ssanct-omnes-sancti-s1	9	p599-9	gregory-the-great	moralia		cited	31	c. 32. n. 68.	31.32.68	title	Gregor. XXXI. Moral. c. 32. n. 68.
+bon-ssanct-omnes-sancti-s2	9	p601-1	aristotle	ethica-nicomachea		cited	2	c. 3.	2.3	title	Aristot. II. Ethic. c. 3.
+bon-ssanct-omnes-sancti-s2	9	p601-4	cicero	de-inventione		cited	2	c. 55.	2.55	title	Cicero II. Rhetor. c. 55.
+bon-ssanct-omnes-sancti-s2	9	p601-8	augustine	de-musica		cited	6	Cap. 13. n. 38.	6.13.38	body-join+title	Augustinum … Cap. 13. n. 38. — Cfr. Bonav., tom. I. pag. 544, nota 8. — Sequitur August., VI. de Trin. c. 10. n. 11.
+bon-ssanct-omnes-sancti-s2	9	p601-8	augustine	de-trinitate		cited	6	c. 10. n. 11.	6.10.11	title	August. VI. de Trin. c. 10. n. 11.
+bon-ssanct-omnes-sancti-s2	9	p602-4	augustine	confessiones		cited	13	c. 9. n. 9.	13.9.9	body-join+title	Augustinum … Libr. XIII. c. 9. n. 9. — Sequuntur Hebr. 13, 14. et Gen. 13, 15.
+bon-ssanct-omnes-sancti-s2	9	p604-5	cicero	de-inventione		cited	2		2	body-join+note-title	Tullium … Libr. II. de Inventione rhetorica, c. 53. — Sequuntur Eccle. 10, 15. et Ps. 57, 8.
+bon-ssanct-petrus-paulus-s1	9	p548-2	augustine			cited		epist. 140. (alias 120.), c. 31. n. 75.	140.120.31.75	no-title	August., epist. 140. (alias 120.), c. 31. n. 75. et Matth. 6, 17. seq.
+bon-ssanct-petrus-paulus-s1	9	p549-5	gregory-the-great	registrum		cited				body-join+note-title	Gregorius … Epist. I. Tim. 5, 17.
+bon-ssanct-petrus-paulus-s2	9	p549-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 2.	1.5.2	title	Gregor. I. Homil. in Evang. homil. 5. n. 2.
+bon-ssanct-petrus-paulus-s2	9	p549-8	bernard			cited		epist. 100.	100	no-title	Bernard., epist. 100.
+bon-ssanct-petrus-paulus-s2	9	p549-9	seneca			cited		epist. 87.	87	no-title	Seneca, epist. 87.
+bon-ssanct-petrus-paulus-s2	9	p550-4	bernard	sermones		cited				title	Bernard. … Serm.
+bon-ssanct-petrus-paulus-s2	9	p550-4	boethius	de-consolatione		cited	1		1	title	Boeth. I. de Consolat.
+bon-ssanct-petrus-paulus-s2	9	p551-1	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 2.	1.5.2	title	Gregor. I. Homil. in Evang. homil. 5. n. 2.
+bon-ssanct-petrus-paulus-s2	9	p551-1	augustine	enarrationes-in-psalmos		cited		49. n. 13.	49.13	title	Augustini … Enarrat. in Ps. 49. n. 13.
+bon-ssanct-petrus-paulus-s2	9	p551-1	augustine	enarrationes-in-psalmos		cited		93. n. 24.	93.24	title	Augustini … Enarrat. in Ps. 93. n. 24.
+bon-ssanct-petrus-paulus-s2	9	p551-5	augustine	de-civitate-dei		cited	21	c. 8. n. 2.	21.8.2	body-join+note-title	Augustinus … Libr. XXI. de Civ. Dei c. 8. n. 2. — Sequuntur Ios. 10, 13. et Isai. 38, 8.
+bon-ssanct-petrus-paulus-s2	9	p551-7	aristotle	metaphysica		cited	9	text. 3. et 10. (VIII. c. 2. et 5.).	9.3.10.8.2	title	Aristot. IX. Metaph. text. 3. et 10. (VIII. c. 2. et 5.).
+bon-ssanct-petrus-paulus-s2	9	p551-8	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 1	1.5.1	body-join+note-title	Gregorium … Libr. I. Homil. in Evang. homil. 5. n. 1, paucis mutatis.
+bon-ssanct-petrus-paulus-s2	9	p551-9	aristotle	de-memoria		cited		c. 3. (alias 2.).	3.2	title	Aristot. de Memoria et reminisc. c. 3. (alias 2.).
+bon-ssanct-petrus-paulus-s2	9	p551-10	jerome	epistolae		cited		107. (alias 7.)	107.7	body-join+note-title	Hieronymus … Epist. 107. (alias 7.) ad Laetam n. 4; sequitur Horat., I. Epist. epist. 2. v. 69. seq.: Quo semel est imbuta 
+bon-ssanct-petrus-paulus-s2	9	p551-10	horace	epistolae		cited	1	epist. 2. v. 69. seq.	1.2.69	title	Horat. I. Epist. epist. 2. v. 69. seq.
+bon-ssanct-petrus-paulus-s2	9	p552-1	bernard	de-consideratione		cited	1	c. 2. n. 2.	1.2.2	body-join+note-title	Bernardus … Libr. I. de Considerat. c. 2. n. 2.
+bon-ssanct-petrus-paulus-s3	9	p552-9	jerome	in-matthaeum		cited	3	19, 27	3.19.27	body-join+note-title	Hieronymus … Libr. III. Comment. in Matth. 19, 27; sequitur Matth. 19, 27.
+bon-ssanct-petrus-paulus-s3	9	p552-10	augustine	sermones		cited		225.	225	body-join+note-title	Augustinus … Serm. 225. Appendicis (alias 47. de Sanctis) n. 1. Cfr. tamen Serm. 297. (alias 107. de Divers.), c. 8. n. 11;
+bon-ssanct-petrus-paulus-s3	9	p553-4	jerome	in-ieremiam		cited	3	14, 6	3.14.6	title	Hieron. III. Comment. in Ier. 14, 6
+bon-ssanct-philippus-iacobus	9	p531-1	dionysius	de-divinis-nominibus		cited		c. 5.	5	title	Dionysius de Div. Nomin. c. 5.
+bon-ssanct-philippus-iacobus	9	p531-2	boethius	de-consolatione		cited	4		4	body-join+note-title	Boethius … Libr. IV. de Consolat. Philos. prosa 2; vide ibid. III. prosa 12, ubi dicit, malum nihil esse. — Sequitur Augu
+bon-ssanct-philippus-iacobus	9	p531-2	augustine	in-ioannis-evangelium		cited		tr. 1. n. 13.	1.13	title	August. in Ioan. Evang. tr. 1. n. 13.
+bon-ssanct-philippus-iacobus	9	p531-6	jerome	de-viris-illustribus		cited		c. 2	2	title	Hieron. de Viris illustribus c. 2
+bon-ssanct-philippus-iacobus	9	p532-3	aristotle	meteorologica		cited	4	c. 10	4.10	title	Aristot. IV. Meteorolog. c. 10
+bon-ssanct-philippus-iacobus	9	p532-4	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 17. n. 9	1.17.9	title	Gregor. I. Homil. in Evang. homil. 17. n. 9
+bon-ssanct-philippus-iacobus	9	p532-7	glossa	interlinearis		cited				title	Glossa interlineari
+bon-ssanct-philippus-iacobus	9	p533-1	augustine			cited		Cap. 6.	6	body-join	Augustinus … Cap. 6. Pro sequenti loco Augustini cfr. serm. 29. (alias 3. de Diversis), c. 4. n. 5; serm. 72. (alias 12. de
+bon-ssanct-philippus-iacobus	9	p533-1	augustine	sermones		cited				title	Augustini … de Verbis Domini
+bon-ssanct-philippus-iacobus	9	p533-1	augustine	sermones		cited				title	Augustini … de Verbis Domini
+bon-ssanct-philippus-iacobus	9	p533-3	augustine			cited		serm. 350. (alias 39. de Tempore), n. 2.	350.39.2	no-title	August., serm. 350. (alias 39. de Tempore), n. 2.
+bon-ssanct-philippus-iacobus	9	p533-13	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 29. n. 2	2.29.2	title	Gregor. II. Homil. in Evang. homil. 29. n. 2
+bon-ssanct-stephanus-s1	9	p479-10	bernard	sermones		cited		54. n. 9	54.9	body-join+note-title	Bernardus … Serm. 54. n. 9, ubi citantur Rom. 11, 20. et Prov. 28, 14.
+bon-ssanct-stephanus-s1	9	p481-8	fulgentius			cited		serm. 3.	3	no-title	Fulgentius, serm. 3. de S. Stephano, n. 2.
+bon-ssanct-stephanus-s1	9	p483-2	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 7. n. 4.	1.7.4	title	Gregor. I. Homil. in Evang. homil. 7. n. 4.
+bon-ssanct-stephanus-s1	9	p483-6	augustine	de-civitate-dei		cited	22	n. 15-19. et serm. 324. (alias 23. de Diversis).	22.15.19.324.23	title	August. XXII. de Civ. Dei n. 15-19. et serm. 324. (alias 23. de Diversis).
+bon-ssanct-stephanus-s1	9	p483-10	augustine	de-civitate-dei		cited	22	c. 8. n. 21.	22.8.21	body-join+title	Augustinus … Libr. XXII. c. 8. n. 21.
+bon-ssanct-stephanus-s14	9	p494-7	augustine	de-civitate-dei		cited	20	Cap. 8. n. 15-19. et serm. 324. (alias 23. de Diversis).	20.8.15.19.324	body-join+title	Augustinus … Cap. 8. n. 15-19. et serm. 324. (alias 23. de Diversis).
+bon-ssanct-stephanus-s14	9	p494-8	augustine	de-civitate-dei		cited	22	n. 10. et 13.	22.10.13	body-join+note-title	Augustinus … Libr. XXII. de Civ. Dei, n. 10. et 13. — Ibidem n. 16. seq. et n. 10. occurrunt etiam duo sequentia miracula.
+bon-ssanct-stephanus-s14	9	p494-11	augustine	de-civitate-dei		cited	22	n. 20.	22.20	title	August. XXII. de Civ. Dei n. 20.
+bon-ssanct-stephanus-s2	9	p486-7	bernard			cited		epist. 129. n. 2.	129.2	no-title	Bernard., epist. 129. n. 2.
+bon-ssanct-stephanus-s2	9	p487-2	augustine	sermones		cited		332. (alias 4. de Sanctis) c. 3. n. 3. et c. 4. n. 4	332.4.3.3.4	body-join+note-title	Augustinus … Serm. 332. (alias 4. de Sanctis) c. 3. n. 3. et c. 4. n. 4; serm. 331. (alias 6. inter Vignerianos); serm. 315
+bon-ssanct-stephanus-s2	9	p487-6	augustine	sermones		cited		236. (alias 88. de Diversis) n. 3.	236.88.3	body-join+note-title	Augustinus … Serm. 236. (alias 88. de Diversis) n. 3. — Sequens locus Gregorii habetur I. Homil. in Evang. homil. 5. n. 3.
+bon-ssanct-stephanus-s2	9	p487-9	gregory-the-great	moralia		cited	18	c. 54. n. 91.	18.54.91	title	Gregor. XVIII. Moral. c. 54. n. 91.
+bon-ssanct-stephanus-s2	9	p487-10	augustine	de-civitate-dei		cited	22	c. 30. n. 1.	22.30.1	title	August. XXII. de Civ. Dei c. 30. n. 1.
+bon-ssanct-stephanus-s2	9	p488-5	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 2.	1.5.2	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 5. n. 2.
+bon-ssanct-stephanus-s7	9	p490-12	isidore	etymologiae		cited	7	c. 11. n. 3.	7.11.3	title	Isidor. VII. Etymolog. c. 11. n. 3.
+bon-ssanct-translatio-francisci	9	p534-4	gregory-the-great	moralia		cited	9	c. 34. n. 53	9.34.53	title	Gregor. IX. Moral. c. 34. n. 53
+bon-ssanct-vincentius	9	p512-4	isidore	etymologiae		cited	12	c. 2. n. 3	12.2.3	title	Isidor. XII. Etymolog. c. 2. n. 3
+bon-ssanct-vincentius	9	p512-9	gregory-the-great	registrum		cited		I. c. 1, 6. seq.	1.1.6	body-join+note-title	Gregorius … Epist. I. c. 1, 6. seq.
+bon-ssanct-vincentius	9	p513-1	augustine	enarrationes-in-psalmos		cited		62. n. 3.	62.3	title	August. Enarrat. in Ps. 62. n. 3.
 bon-stemp-adventus-1-s1	9	p25-3	thomas-aquinas	in-sententias		cited	4	dist. 48. q. 1. art. 4.	4.48.1.4	title	S. Thom. IV. Sent. dist. 48. q. 1. art. 4.
 bon-stemp-adventus-1-s1	9	p26-5	augustine	de-trinitate		cited	15	c. 25. n. 45.	15.25.45	body-join+title	Augustinus … Libr. XV. c. 25. n. 45.
 bon-stemp-adventus-1-s1	9	p26-10	augustine	de-civitate-dei		cited	22	c. 30. n. 1	22.30.1	body-join+title	Augustinus … Libr. XXII. c. 30. n. 1, in quo citatur I. Cor. 15, 28.
