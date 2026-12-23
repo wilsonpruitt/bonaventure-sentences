@@ -1500,7 +1500,8 @@ def _skip_as_antecedent(p):
 # naming the true passage, so the slip is visible rather than silently indexed.
 # Keyed narrowly: (chunk, section, anchor label, filed target) must match EXACTLY ONE
 # record; a stale or ambiguous entry is itself reported. Add a row only for a slip
-# a chunk's Notes have recorded and a gate has ruled on.
+# a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
+# there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
     ("bon-stemp-post-pentecosten-18-s1", "apparatus:p424-3", "p424-3", "Rom 14:2", "Rom 15:4",
      "p. 424 n. 3 prints `Rom. 14, 2`; the body quotes `scripta sunt, ad nostram doctrinam scripta sunt`, Rom 15:4"),
@@ -1572,6 +1573,68 @@ PRINTED_SLIPS = [
      "p. 364 n. 4 prints `Ioan. 7, 22`; the body reads `Lucae septimo: Caeci vident`"),
     ("bon-stemp-post-pentecosten-8-s1", "apparatus:p387-1", "p387-1", "Prov 8:21", "Prov 18:21",
      "p. 387 n. 1 prints `Prov. 8, 21`; the body quotes `mors et vita in manu linguae`, Prov 18:21"),
+    # Vol IX ruling 29 (standing rule): the text keeps the printed number, the index names the verse quoted.
+    # Each was compared with the Clementine text, 2026-12-22.
+    ("bon-stemp-nativitas-domini-s2", "latin_body", "p110-6", "Gen 2:33", "Gen 2:23",
+     "Vol IX ruling 29 — p. 110 n. 6 prints `Vers. 33`"),
+    ("bon-stemp-nativitas-domini-s8", "latin_body", "p116-3", "Cant 2:14", "Cant 2:12",
+     "Vol IX ruling 29 — p. 116 n. 3 prints `Vers. 14`"),
+    ("bon-stemp-quadragesima-1-s1", "apparatus:p206-7", "p206-7", "1Tim 4:18", "1Tim 4:8",
+     "Vol IX ruling 29 — p. 206 n. 7 prints `I. Tim. 4, 18`"),
+    ("bon-stemp-post-pascha-2-s5", "apparatus:p304-3", "p304-3", "Rom 2:23", "Rom 3:23",
+     "Vol IX ruling 29 — p. 304 n. 3 prints `Rom. 2, 23`"),
+    ("bon-stemp-post-pascha-3-s1", "apparatus:p307-4", "p307-4", "Cant 2:6", "Cant 2:12",
+     "Vol IX ruling 29 — p. 307 n. 4 prints `Cant. 2, 6`"),
+    ("bon-stemp-post-pascha-3-s1", "apparatus:p307-7", "p307-7", "Gal 5:17", "Gal 6:17",
+     "Vol IX ruling 29 — p. 307 n. 7 prints `Gal. 5, 17`"),
+    ("bon-stemp-post-pascha-3-s1", "apparatus:p308-1", "p308-1", "Ps 29:11", "Ps 29:12",
+     "Vol IX ruling 29 — p. 308 n. 1 prints `Ps. 29, 11`"),
+    ("bon-stemp-ascensio-s4", "apparatus:p320-4", "p320-4", "Gal 9:26", "Gal 4:26",
+     "Vol IX ruling 29 — p. 320 n. 4 prints `Gal. 9, 26`"),
+    ("bon-stemp-ascensio-s9", "latin_body", "p327-3", "Matth 22:22", "Matth 22:4",
+     "Vol IX ruling 29 — p. 327 n. 3 prints `Vers. 22`"),
+    ("bon-stemp-post-pascha-2-s4", "apparatus:p302-12", "p302-12", "Ps 76:20", "Ps 76:21",
+     "Vol IX ruling 29 — p. 302 n. 12 prints `Psalm. 76, 20`"),
+    ("bon-stemp-coena-domini-s5", "apparatus:p257-8", "p257-8", "Ioan 18:5", "Ioan 13:5",
+     "Vol IX ruling 29 — p. 257 n. 8 prints `Ioan. 18, 5`"),
+    ("bon-stemp-coena-domini-s5", "apparatus:p257-1", "p257-1", "Eccle 10:18", "Eccle 10:17",
+     "Vol IX ruling 29 — p. 257 n. 1 prints `Cap. 10, 18`"),
+    ("bon-stemp-coena-domini-s5", "apparatus:p257-2", "p257-2", "Esth 2:17", "Esth 2:18",
+     "Vol IX ruling 29 — p. 257 n. 2 prints `Cap. 2, 17`"),
+    ("bon-stemp-coena-domini-s5", "apparatus:p257-7", "p257-7", "Isai 28:13", "Isai 28:12",
+     "Vol IX ruling 29 — p. 257 n. 7 prints `Cap. 28, 13`"),
+    ("bon-stemp-dominica-de-passione-s3", "latin_body", "p240-11", "Ioan 8:15", "Ioan 8:17",
+     "Vol IX ruling 29 — p. 240 n. 11 prints `Vers. 15`"),
+    ("bon-stemp-sexagesima", "apparatus:p200-6", "p200-6", "Eccli 39:14", "Eccli 39:17",
+     "Vol IX ruling 29 — p. 200 n. 6 prints `Eccli. 39, 14`"),
+    ("bon-stemp-epiphania-s21", "apparatus:p170-13", "p170-13", "Ps 35:16", "Ps 35:10",
+     "Vol IX ruling 29 — p. 170 n. 13 prints `Ps. 35, 16`"),
+    ("bon-stemp-epiphania-s3", "apparatus:p161-4", "p161-4", "Matth 13:43", "Matth 13:46",
+     "Vol IX ruling 29 — p. 161 n. 4 prints `Matth. 13, 43`"),
+    ("bon-stemp-vigilia-nativitatis-s12", "apparatus:p101-10", "p101-10", "Rom 9:29", "Rom 9:28",
+     "Vol IX ruling 29 — p. 101 n. 10 prints `Rom. 9, 29`"),
+    ("bon-stemp-vigilia-nativitatis-s1", "apparatus:p88-11", "p88-11", "Luc 1:21", "Matth 1:21",
+     "Vol IX ruling 29 — p. 88 n. 11 prints `Luc. 1, 21`"),
+    ("bon-stemp-adventus-4-s6", "latin_body", "p81-18", "Malach 3:19", "Malach 3:18",
+     "Vol IX ruling 29 — p. 81 n. 18 prints `Vers. 19`"),
+    ("bon-stemp-adventus-3-s1", "apparatus:p58-1", "p58-1", "Gen 3:9", "Gen 2:9",
+     "Vol IX ruling 29 — p. 58 n. 1 prints `Gen. 3, 9`"),
+    ("bon-stemp-adventus-3-s2", "apparatus:p61-7", "p61-7", "Gen 27:13", "Gen 37:13",
+     "Vol IX ruling 29 — p. 61 n. 7 prints `Gen. 27, 13`"),
+    ("bon-stemp-adventus-3-s13", "apparatus:p72-3", "p72-3", "Ps 35:9", "Ps 35:10",
+     "Vol IX ruling 29 — p. 72 n. 3 prints `Psalm. 35, 9`"),
+    ("bon-stemp-post-pentecosten-1-s2", "apparatus:p351-5", "p351-5", "Matth 25:43", "Matth 25:36",
+     "Vol IX ruling 29 — p. 351 n. 5 prints `Matth. 25, 43`"),
+    ("bon-stemp-post-pentecosten-22-s1", "apparatus:p441-5", "p441-5", "Ps 17:35", "Ps 17:36",
+     "Vol IX ruling 29 — p. 441 n. 5 prints `Ps. 17, 35`"),
+    ("bon-stemp-post-pentecosten-24-s1", "apparatus:p454-5", "p454-5", "Ps 138:15", "Ps 138:16",
+     "Vol IX ruling 29 — p. 454 n. 5 prints `Psalm. 138, 15`"),
+    ("bon-stemp-post-pentecosten-24-s5", "apparatus:p456-1", "p456-1", "Ps 35:9", "Ps 35:10",
+     "Vol IX ruling 29 — p. 456 n. 1 prints `Psalm. 35, 9`"),
+    ("bon-stemp-post-pentecosten-24-s6", "apparatus:p459-6", "p459-6", "Ps 20:10", "Ps 20:11",
+     "Vol IX ruling 29 — p. 459 n. 6 prints `Psalm. 20, 10`"),
+    ("bon-stemp-pentecoste-s9", "latin_body", "", "2Reg 33", "2Reg 23:6",
+     "Vol IX ruling 29 — the body prints `secundi Regum trigesimo tertio`"),
 ]
 
 
@@ -1730,7 +1793,14 @@ def apply_printed_slips(rows):
     for cid, sec, lab, filed, meant, why in PRINTED_SLIPS:
         hits = [r for r in rows if r["chunk_id"] == cid and r["section"] == sec
                 and r["anchor_label"] == lab and r["normalized_target"] == filed]
-        if len(hits) == 1:
+        if len(hits) == 1 and str(hits[0]["volume"]) == "9":
+            # Vol IX ruling 29 (Wilson, 2026-12-22): the text keeps the printed number, the index
+            # names the verse quoted. Vols I-VIII stay as printed under ruling 57.
+            hits[0]["normalized_target"], hits[0]["resolution"] = meant, "verse"
+            notes.append((cid, sec, hits[0]["raw_text"],
+                          f"printed slip, printed `{filed}`; indexed at the verse quoted, "
+                          f"`{meant}` ({why})"))
+        elif len(hits) == 1:
             notes.append((cid, sec, hits[0]["raw_text"],
                           f"printed slip, filed as printed at `{filed}`; the passage is "
                           f"`{meant}` ({why})"))
