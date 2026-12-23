@@ -8567,6 +8567,10 @@ KNOWN_TOTALS_VOL9 = {
     665: 10,  # annuntiatio-s2
     666: 12,  # annuntiatio-s2 (n. 7 runs over the gutter)
     667: 7,  # n. 1 annuntiatio-s2, nn. 2-7 annuntiatio-s3
+    668: 7,  # annuntiatio-s3
+    669: 8,  # annuntiatio-s3
+    670: 7,  # annuntiatio-s3
+    671: 10,  # nn. 1-7 annuntiatio-s3 (n. 7 runs over the gutter), nn. 8-10 annuntiatio-s4
 }
 
 KNOWN_TOTALS_BY_VOL = {

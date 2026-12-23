@@ -1507,6 +1507,10 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-annuntiatio-s3", "apparatus:p667-4", "p667-4", "Ps 23:25", "Ps 43:25",
+     "p. 667 n. 4 prints `Ps. 23, 25`; the verse it quotes, `Conglutinatus est in terra venter noster`, is Ps 43:25"),
+    ("bon-sbmv-annuntiatio-s3", "apparatus:p671-3", "p671-3", "Prov 1:15", "Sap 1:15",
+     "p. 671 n. 3 prints `Prov. 1, 15`; the body quotes `iustitia perpetua est et immortalis`"),
     ("bon-sbmv-purificatio-s3", "latin_body", "p649-4", "Iac 4:4", "Iac 1:4",
      "the body prints `Iacobi quarto`; the verse quoted, `Patientia opus perfectum habet`, is James 1:4"),
     ("bon-sbmv-purificatio-s4", "apparatus:p651-1", "p651-1", "3Reg 7:51", "3Reg 7:40",
