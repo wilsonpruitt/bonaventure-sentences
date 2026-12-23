@@ -145,9 +145,9 @@ And for the understanding of the objections it must be noted[^10] that there is 
 
     **En.** At the request of the older manuscripts and edition 1, we have substituted *reciprocata* for *reciproca*.
 
-[^7]: **La.** Mutila lectio Vat. et cod. cc, in qua verba *sed non maior aut minor: ergo aequalis* omittuntur, resarcitur ope vetustiorum mss. et ed. 1.[?]
+[^7]: **La.** Mutila lectio Vat. et cod. cc, in qua verba *sed non maior aut minor: ergo aequalis* omittuntur, resarcitur ope vetustiorum mss. et ed. 1.
 
-    **En.** The mutilated reading of the Vatican edition and codex cc, in which the words *sed non maior aut minor: ergo aequalis* are omitted, is repaired by the help of the older manuscripts and edition 1.[?]
+    **En.** The mutilated reading of the Vatican edition and codex cc, in which the words *sed non maior aut minor: ergo aequalis* are omitted, is repaired by the help of the older manuscripts and edition 1.
 
 [^8]: **La.** Sequimur codd. I Z addendo *cum conversione*, quia de hoc S. Doctor principaliter quaestionem instituit, quod tamen in aliis mss. et Vat. nec non ed. 1 perperam deest. Cod. H (primitus) et K *reciproca* pro *cum conversione*; cod. T (in marg. a posteriore manu) *reciproca sive cum conversione*. Mox post *quia aequalitas* fide mss. et edd. 1, 2, 3 expunximus *et cum aequalitas*, quo addito subnexa perturbentur necesse est.
 
@@ -184,3 +184,7 @@ And for the understanding of the objections it must be noted[^10] that there is 
 [^16]: **La.** Cfr. supra pag. 120. nota 7.
 
     **En.** Cf. above, p. 120, note 7.
+
+## Notes
+
+**Settled 2026-12-23.** n. 7 confirmed, p. 346, from the archive page image.

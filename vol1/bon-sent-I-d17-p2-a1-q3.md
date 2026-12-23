@@ -207,9 +207,9 @@ From among the ancients, [William of] Auxerre and even â€” what is remarkable â€
 
     **En.** On the testimony of the manuscripts and of the first six editions we have added *in esse*. Soon after, codex V [reads] *aliud* in place of *aliquid*.
 
-[^10]: **La.** Unus alterque cod. ut V H' cum ed. 1 addunt *ab illo*.
+[^10]: **La.** Unus alterque cod. ut V ff cum ed. 1 addunt *ab illo*.
 
-    **En.** One or two codices such as V, H' with edition 1 add *ab illo*.
+    **En.** One or two codices such as V, ff with edition 1 add *ab illo*.
 
 [^11]: **La.** In plurimis mss. et ed. 1 deest *adimit*.
 
@@ -223,9 +223,9 @@ From among the ancients, [William of] Auxerre and even â€” what is remarkable â€
 
     **En.** Many codices, here and a little below, [read] *supra*.
 
-[^14]: **La.** Fere omnes codd. cum ed. 1 exhibent hanc abbreviationem: *c. m. a. ar.*; cod. O integre lectionem in textum receptam praebet, dum cod. V (H et cc ab altera manu) ponit *aurum et argentum*; Vat. vero *creaturam*.
+[^14]: **La.** Fere omnes codd. cum ed. 1 exhibent hanc abbreviationem: *c. m. a. ar.*; cod. O integre lectionem in textum receptam praebet, dum cod. Y (H et cc ab altera manu) ponit *aurum et argentum*; Vat. vero *creaturam*.
 
-    **En.** Almost all codices with edition 1 give this abbreviation: *c. m. a. ar.*; codex O presents in full the reading received into the text, while codex V (H and cc by a second hand) puts *aurum et argentum*; the Vatican edition, however, [reads] *creaturam*.
+    **En.** Almost all codices with edition 1 give this abbreviation: *c. m. a. ar.*; codex O presents in full the reading received into the text, while codex Y (H and cc by a second hand) puts *aurum et argentum*; the Vatican edition, however, [reads] *creaturam*.
 
 [^15]: **La.** Vide. q. praeced.
 
@@ -239,9 +239,9 @@ From among the ancients, [William of] Auxerre and even â€” what is remarkable â€
 
     **En.** Codex V [reads] *concupiscentia augeatur*. A little later, most codices with edition 1 [read] *minui* in place of *diminui*, and then codex X [reads] *quia* for *quod*.
 
-[^18]: **La.** In corp. praeced. n. [?]
+[^18]: **La.** In corp. praeced. q.
 
-    **En.** In the body of the preceding [question], n. [?]
+    **En.** In the body of the preceding question.
 
 [^19]: **La.** Intellige iuxta praedicta: non venit a liberi arbitrii habitatione in bono nec a concupiscentiae diminutione. Mendum Vat., quae post *arbitrio* ponit *ideo* et mox *ideo nec* omittit, correximus ex mss. et edd. 1, 4, 5, 6.
 
@@ -290,3 +290,7 @@ From among the ancients, [William of] Auxerre and even â€” what is remarkable â€
 [^30]: **La.** Hic, in corp. quaest. â€” Mox ope antiquiorum mss. et ed. 1 supplevimus *solum*, pro quo cod. Z habet *soli* et quod Vat. cum cod. cc male omittit.
 
     **En.** Here, in the body of the question. â€” Soon after, by the help of the older manuscripts and edition 1 we have supplied *solum*, in place of which codex Z has *soli* and which the Vatican edition with codex cc wrongly omits.
+
+## Notes
+
+**Settled 2026-12-23.** nn. 10, 14 and 18 settled, p. 314, from the archive page image.

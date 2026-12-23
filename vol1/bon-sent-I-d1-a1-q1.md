@@ -83,7 +83,7 @@ Si ergo quaeratur, cuius potentiae est[^17] actus: dicendum, quod, communissime 
 
 ### Scholion
 
-Plurimi scholastici satis consentiunt. Scot., I. *Sent.* d. 1. q. 2. et 5. in fine. — S. Thom., hic q. 1; S. *Theol.* 1. 2. q. 16. a. 1. — B. Albert. M., hic a. 13. 16. et 17. — Petr. a Tar., hic q. 1. a. 1. qui doctrinam S. Bonavent. breviter repetit. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., hic a. 1. principalis q. 3. — Henr. Gand., S. a. 6. q. 1. — Durand., hic q. 3. — Dionys. Carth., hic q. 1. — Brul., hic q. 1.
+In hac quaestione antiqui scholastici satis consentiunt. Scot., I. Sent. d. 1. q. 3. et 5. in fine. — S. Thom., hic q. 1; S. I. II. q. 16. a. 1. — B. Albert. M., hic a. 13. 16. et 17. — Petr. a Tar., hic q. 1. a. 1, qui doctrinam S. Bonavent. breviter repetit. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., hic a. 1. principalis q. 3. — Henr. Gand., S. a. 8. q. 1. — Durand., hic q. 3. — Dionys. Carth., hic q. 1. — Biel, hic q. 1.
 
 ---
 
@@ -146,7 +146,7 @@ If, then, it be asked of which faculty it is[^17] the act: it must be said that,
 
 ### Scholion
 
-Most scholastics agree well enough on this. Scotus, I *Sent.* d. 1, q. 2 and 5, at the end. — St. Thomas, here q. 1; *Summa Theol.* I-II, q. 16, a. 1. — Bl. Albert M., here a. 13, 16, and 17. — Peter of Tarentaise, here q. 1, a. 1, which briefly repeats the doctrine of St. Bonaventure. — Richard of Mediavilla, here a. 1, q. 1. — Aegidius Romanus, here a. 1, principal q. 3. — Henry of Ghent, *Summa* a. 6, q. 1. — Durandus, here q. 3. — Dionysius the Carthusian, here q. 1. — Brulefer, here q. 1.
+On this question the ancient scholastics agree well enough. Scotus, I *Sent.* d. 1, q. 3 and 5, at the end. — St. Thomas, here q. 1; *Summa Theol.* I-II, q. 16, a. 1. — Bl. Albert M., here a. 13, 16, and 17. — Peter of Tarentaise, here q. 1, a. 1, who briefly repeats the doctrine of St. Bonaventure. — Richard of Mediavilla, here a. 1, q. 1. — Aegidius Romanus, here a. 1, principal q. 3. — Henry of Ghent, *Summa* a. 8, q. 1. — Durandus, here q. 3. — Dionysius the Carthusian, here q. 1. — Biel, here q. 1.
 
 ---
 
@@ -202,9 +202,9 @@ Most scholastics agree well enough on this. Scotus, I *Sent.* d. 1, q. 2 and 5, 
 
     **En.** The sentence *Whose use is good, that itself is also good* is read verbatim in Boethius, *On Topical Differences*, book II, near the middle, in which book the author sets out the divisions of topical places — which on one side are presented by Themistius (following Aristotle) and on the other by Cicero — and indicates their differences.
 
-[^13]: **La.** Fabius Marius (Laurentius) Victorinus, Rhetor († inter 370–382), qui praeter opuscula theologica contra Arianos varios confecit libros philosophicos et rhetoricos; sic transtulit Porphyrii librum *de Praedicabilibus* in linguam latinam (cfr. Boeth., Dialogus I. in Porphyrium) scripsitque commentarium in Rhetorica et Topica Ciceronis (cfr. Boeth. Comment. in Topica Ciceronis; et ed. Operum Ciceronis per Orelli, ubi Victorini Comment. in Rhetor. invenitur). Licet definitio *usus*, de qua hic agitur, explicite non inveniatur in praenotatis Victorini operibus, colligi tamen posse videtur ex supra (argum. 1. ad opp.) allatis eius verbis una cum hac *exercitationis* definitione, quam in Comment. super I. Rhetor. Ciceronis, c. 2. proponit: *Exercitatio est suscepti operis continuatio.* Cfr. et ibid. c. 28., ubi de definitione *habitus* agitur, in qua ponitur *usus sive exercitatio*.
+[^13]: **La.** Fabius Marius (Laurentius) Victorinus, Rhetor († inter 370–382), qui praeter opuscula theologica contra Arianos varios confecit libros philosophicos et rhetoricos; sic transtulit Porphyrii librum *de Praedicabilibus* in linguam latinam (cfr. Boeth., Dialogus I. in Porphyrium) scripsitque commentarium in Rhetorica et Topica Ciceronis (cfr. Boeth. Comment. in Topica Ciceronis; et ed. Operum Ciceronis per Orelli, ubi Victorini Comment. in Rhetor. invenitur). Licet definitio *usus*, de qua hic agitur, explicite non inveniatur in praenotatis Victorini operibus, colligi tamen posse videtur ex supra (argum. 1. ad opp.) allatis eius verbis una cum hac *exercitationis* definitione, quam in Comment. super I. Rhetor. Ciceronis, c. 2. proponit: *Exercitatio est suscepti operis continuatio.* Cfr. et ibid. c. 25., ubi de definitione *habitus* agitur, in qua ponitur *usus sive exercitatio*.
 
-    **En.** Fabius Marius (Laurentius) Victorinus, Rhetor († between 370 and 382), who, besides theological tracts against the Arians, composed various philosophical and rhetorical books; thus he translated Porphyry's book *On the Predicables* into Latin (cf. Boethius, *Dialogus I in Porphyrium*) and wrote commentaries on Cicero's *Rhetorica* and *Topica* (cf. Boethius, *Comment. in Topica Ciceronis*; and the edition of Cicero's works by Orelli, where Victorinus's *Commentary on the Rhetoric* is found). Although the definition of *use* here in question is not explicitly found in Victorinus's noted works, it nevertheless seems gatherable from the words of his cited above (argum. 1 on the opposite side) together with this definition of *exercise* which he sets out in his *Commentary on Cicero's Rhetoric* I, c. 2: "Exercise is the continuation of an undertaken work." Cf. also ibid. c. 28, where the definition of *habit* is treated, in which *use or exercise* is set down.
+    **En.** Fabius Marius (Laurentius) Victorinus, Rhetor († between 370 and 382), who, besides theological tracts against the Arians, composed various philosophical and rhetorical books; thus he translated Porphyry's book *On the Predicables* into Latin (cf. Boethius, *Dialogus I in Porphyrium*) and wrote commentaries on Cicero's *Rhetorica* and *Topica* (cf. Boethius, *Comment. in Topica Ciceronis*; and the edition of Cicero's works by Orelli, where Victorinus's *Commentary on the Rhetoric* is found). Although the definition of *use* here in question is not explicitly found in Victorinus's noted works, it nevertheless seems gatherable from the words of his cited above (argum. 1 on the opposite side) together with this definition of *exercise* which he sets out in his *Commentary on Cicero's Rhetoric* I, c. 2: "Exercise is the continuation of an undertaken work." Cf. also ibid. c. 25, where the definition of *habit* is treated, in which *use or exercise* is set down.
 
 [^14]: **La.** Perturbatam lectionem Vat. *et* pro *scilicet* emendavimus ope mss. et sex primarum edd. Vide etiam supra fundam. 3, sicuti et de sequenti definitione ab Augustino data cfr. fundam. 2.
 
@@ -241,3 +241,7 @@ Most scholastics agree well enough on this. Scotus, I *Sent.* d. 1, q. 2 and 5, 
 [^22]: **La.** Ed. 1 hic et paulo infra *illud* loco *quod dicit*.
 
     **En.** Ed. 1, here and a little below, [reads] *illud* in place of *quod dicit*.
+
+## Notes
+
+**Settled 2026-12-23.** Scholion corrected (Scotus q. 3, Henry of Ghent a. 8, Biel, not Brulefer), p. 32; Victorinus reference (n. 13) c. 25, p. 31, from the archive page image.

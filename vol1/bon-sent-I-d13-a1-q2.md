@@ -42,11 +42,11 @@ Secundo quaeritur, utrum processio Spiritus sancti sit generatio. Et quod non, v
 
 3. Item, nihil unum exit a duobus similibus per viam generationis[^3], nisi alter sit ut pater, alter ut mater, alter ut principium activum, alter ut principium passivum; sed Spiritus sanctus procedit a duobus similibus: ergo si per viam generationis, alter est ei ut pater, alter ut mater; quod omnino absurdum est.
 
-4. Item, Filius est sua generatio et Spiritus sanctus est sua processio[^4]: ergo si procedere esset generari, Spiritus sanctus esset Filius[^5]; sed Spiritus sanctus procedit a Filio et dicitur Spiritus Filii, sicut Filius dicitur Patris: ergo si Filius non est Pater, nec Spiritus sanctus est Filius: ergo nec processio est generatio.
+4. Item, Filius est sua generatio et Spiritus sanctus est sua processio: ergo si procedere esset generari, Spiritus sanctus esset Filius[^5]; sed Spiritus sanctus procedit a Filio et dicitur Spiritus Filii, sicut Filius dicitur Patris: ergo si Filius non est Pater, nec Spiritus sanctus est Filius: ergo nec processio est generatio.
 
-**Contra:**[^6]
+**Contra:**
 
-1. In his inferioribus generatio est motus ad oppositum ad substantiam, unde generatio est substantiae productio; sed processio Spiritus sancti est substantiae sive hypostasis productio[^7]: ergo est generatio.
+1. In his inferioribus generatio est motus ad substantiam, unde generatio est substantiae productio[^7]; sed processio Spiritus sancti est substantiae sive hypostasis productio: ergo est generatio.
 
 2. Item, generare sic definitur a Damasceno[^8]: «generare est sibi similem in substantia producere»;
 
@@ -68,7 +68,7 @@ sed spiratione vel processione producitur Spiritus similis in natura: ergo et pr
 
 **Respondeo:** Dicendum, quod sicut Spiritus sanctus non est Filius, ita nec processio Spiritus sancti est generatio.
 
-*Ad 1, 2.* Ad illud ergo quod obiicitur in contrarium, quod generatio est productio substantiae; dicendum, quod est producere substantiam dissimilem, et est producere substantiam similem secundum voluntatem, et est producere substantiam *similem* per modum naturae[^11]. Isti tres modi distinguuntur et diversi et separabiles sunt, quantum est de se. Quod patet, quia in productione Adam[^12] fuit substantiae productio, et tamen non fuit generatio; Deus enim non generavit Adam, sed creavit; in productione Evae de Adam fuit similis substantiae productio, non tamen generatio, quia Adam non genuit Evam; sed in productione Abel fuit substantiae productio secundum viam naturae, et ideo fuit ibi generatio. Secundum rem igitur isti tres modi distinguuntur[^13], tamen in actione creaturae non distinguuntur, quia creatura non potest substantiam producere nisi similem, et hoc per virtutem naturalem. Et ratio huius est imperfectio potentiae et limitatio[^14] in creatura; sed in Deo est summa potentia, et ideo in eius operatione isti tres modi habent distinctionem.
+*Ad 1, 2.* Ad illud ergo quod obiicitur in contrarium, quod generatio est productio substantiae; dicendum, quod est producere substantiam dissimilem, et est producere substantiam *similem* secundum *voluntatem*[^11], et est producere substantiam *similem* per modum *naturae*. Isti tres modi distinguuntur et diversi et separabiles sunt, quantum est de se. Quod patet, quia in productione Adam[^12] fuit substantiae productio, et tamen non fuit generatio; Deus enim non generavit Adam, sed creavit; in productione Evae de Adam fuit similis substantiae productio, non tamen generatio, quia Adam non genuit Evam; sed in productione Abel fuit substantiae productio secundum viam naturae, et ideo fuit ibi generatio. Secundum rem igitur isti tres modi distinguuntur[^13], tamen in actione creaturae non distinguuntur, quia creatura non potest substantiam producere nisi similem, et hoc per virtutem naturalem. Et ratio huius est imperfectio potentiae et limitatio[^14] in creatura; sed in Deo est summa potentia, et ideo in eius operatione isti tres modi habent distinctionem.
 
 Ideo quamvis in istis inferioribus gratia materiae sit completa ratio generationis[^15]: productio substantiae similis, vel productio substantiae, non tamen in divinis, immo oportet addi: *per modum fecunditatis naturae*. Et quia ista conditio deficit[^16] in productione Spiritus sancti, patet, quod non sequitur.
 
@@ -116,11 +116,11 @@ Secondly, it is asked whether the procession of the Holy Spirit is generation. A
 
 3. Likewise, no one thing comes forth from two like things by the way of generation[^3] unless one is as father, the other as mother — one as active principle, the other as passive principle; but the Holy Spirit proceeds from two like things: therefore if [he proceeds] by way of generation, one is to him as father, the other as mother; which is altogether absurd.
 
-4. Likewise, the Son is his own generation and the Holy Spirit is his own procession[^4]: therefore if to proceed were to be generated, the Holy Spirit would be the Son[^5]; but the Holy Spirit proceeds from the Son and is called the Spirit of the Son, just as the Son is called [the Son] of the Father: therefore, if the Son is not the Father, neither is the Holy Spirit the Son: therefore neither is procession generation.
+4. Likewise, the Son is his own generation and the Holy Spirit is his own procession: therefore if to proceed were to be generated, the Holy Spirit would be the Son[^5]; but the Holy Spirit proceeds from the Son and is called the Spirit of the Son, just as the Son is called [the Son] of the Father: therefore, if the Son is not the Father, neither is the Holy Spirit the Son: therefore neither is procession generation.
 
-**On the contrary:**[^6]
+**On the contrary:**
 
-1. In these lower things generation is motion to the opposite with respect to substance, hence generation is the production of substance; but the procession of the Holy Spirit is the production of substance or hypostasis[^7]: therefore it is generation.
+1. In these lower things generation is motion toward substance, hence generation is the production of substance[^7]; but the procession of the Holy Spirit is the production of substance or hypostasis: therefore it is generation.
 
 2. Likewise, *to generate* is thus defined by Damascene[^8]: "to generate is to produce one like oneself in substance";
 
@@ -142,7 +142,7 @@ but by spiration or procession the Spirit, like in nature, is produced: therefor
 
 **I respond:** It must be said that, just as the Holy Spirit is not the Son, so neither is the procession of the Holy Spirit generation.
 
-*To 1 and 2.* To that, then, which is objected to the contrary — that generation is the production of substance — it must be said that there is to produce a *dissimilar* substance, and there is to produce a *similar* substance *by will*, and there is to produce a substance *similar by way of nature*[^11]. These three modes are distinguished, and are distinct and separable, so far as concerns themselves. Which is plain, since in the production of Adam[^12] there was production of substance, and yet there was no generation; for God did not generate Adam but created him; in the production of Eve from Adam there was production of like substance, yet not generation, since Adam did not generate Eve; but in the production of Abel there was production of substance by way of nature, and therefore there was generation. According to the matter [*secundum rem*] therefore these three modes are distinguished[^13], yet in the action of a creature they are not distinguished, since a creature cannot produce substance except [substance which is] like, and this by natural power. And the reason of this is the imperfection of potency and limitation[^14] in the creature; but in God there is supreme power, and therefore in his operation these three modes have a distinction.
+*To 1 and 2.* To that, then, which is objected to the contrary — that generation is the production of substance — it must be said that there is to produce a *dissimilar* substance, and there is to produce a *similar* substance *by will*[^11], and there is to produce a substance *similar by way of nature*. These three modes are distinguished, and are distinct and separable, so far as concerns themselves. Which is plain, since in the production of Adam[^12] there was production of substance, and yet there was no generation; for God did not generate Adam but created him; in the production of Eve from Adam there was production of like substance, yet not generation, since Adam did not generate Eve; but in the production of Abel there was production of substance by way of nature, and therefore there was generation. According to the matter [*secundum rem*] therefore these three modes are distinguished[^13], yet in the action of a creature they are not distinguished, since a creature cannot produce substance except [substance which is] like, and this by natural power. And the reason of this is the imperfection of potency and limitation[^14] in the creature; but in God there is supreme power, and therefore in his operation these three modes have a distinction.
 
 Hence although in these lower things, by reason of matter, the complete account of generation[^15] is the production of like substance, or [simply] the production of substance, it is not so in divine things; rather one must add: *by way of nature's fecundity*. And because that condition is lacking[^16] in the production of the Holy Spirit, it is plain that the [objection] does not follow.
 
@@ -178,43 +178,35 @@ It can also be said in another way, that the complete account of *procession* co
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation, taken from the Quaracchi apparatus on pp. 232–234.
 
-[^1]: **La.** Cap. 26. n. 47, in quo textu fide antiquiorum mss. et ed. 1, consentiente ed. operum Augustini, posuimus *ita*[?].
+[^1]: **La.** Cap. 26. n. 47, in quo textu fide antiquiorum mss. et ed. 1, consentiente ed. operum Augustini, posuimus *ita* loco *sic*.
 
-    **En.** [Augustine, *De Trinitate*] c. 26, n. 47, in which text — on the authority of the older manuscripts and ed. 1, with the agreement of the [Maurist] edition of Augustine's works — we have placed *ita* ("so")[?].
+    **En.** [Augustine, *De Trinitate*] c. 26, n. 47, in which text — on the authority of the older manuscripts and ed. 1, with the agreement of the [Maurist] edition of Augustine's works — we have placed *ita* ("so") in place of *sic*.
 
-[^2]: **La.** Dist. 9. q. I.
+[^2]: **La.** Dist. 10. a. 1. q. 1. et 2.
 
-    **En.** [Cf. above, I *Sent.*] d. 9, q. I.
+    **En.** Dist. 10, a. 1, q. 1 and 2.
 
-[^3]: **La.** Multi codd. ut A C G H I L R S T U Y Z etc. cum [ed.] perperam omittunt *per viam generationis*.
+[^3]: **La.** Multi codd. ut A C G H I L R S T U Y Z etc. cum ed. 1 perperam omittunt *per viam generationis*.
 
-    **En.** Many codices — A, C, G, H, I, L, R, S, T, U, Y, Z, etc. — together with [an edition] wrongly omit *per viam generationis* ("by the way of generation").
+    **En.** Many codices — A, C, G, H, I, L, R, S, T, U, Y, Z, etc. — together with ed. 1 wrongly omit *per viam generationis* ("by the way of generation").
 
-[^4]: **La.** Dist. 10. a. I. q. I. et 2.
-
-    **En.** [Cf. above, I *Sent.*] d. 10, a. I, q. I and 2.
-
-[^5]: **La.** Cod. O superflue addit: *sed Filius non est Spiritus sanctus nec e converso; ergo generatio non est processio nec e [converso].*
+[^5]: **La.** Cod. O superflue addit: *sed Filius non est Spiritus sanctus nec e converso; ergo generatio non est processio nec e converso.*
 
     **En.** Codex O superfluously adds: "but the Son is not the Holy Spirit, nor conversely; therefore generation is not procession, nor conversely."
-
-[^6]: **La.** Supple: *terminatur*; Vat. cum cod. cc ad hanc lectionem tollendam omittit *et*, quod praefigitur particulae *contra* antiquiores codd. et ed. 1.
-
-    **En.** Supply *terminatur* ("it terminates") [in the contra-1: "generation is motion [terminating] at the opposite"]; the Vatican edition with codex cc, in order to remove this reading, omits *et*, which the older codices and ed. 1 prefix to the particle *contra* (so reading "et contra").
 
 [^7]: **La.** Cfr. Aristot., V. *Phys.* text. 7. seqq. (c. 1.) et I. *de Gener. et corrupt.* text. 11. seqq. (c. 3.). — Mox Vat. cum cod. cc contra alios codd. et ed. 1 *secundum hypostasim* loco *sive hypostasis*.
 
     **En.** Cf. Aristotle, *Physics* V, text. 7 ff. (c. 1) and *On Generation and Corruption* I, text. 11 ff. (c. 3). — Shortly after, the Vatican edition with codex cc, against the other codices and ed. 1, reads *secundum hypostasim* ("according to hypostasis") in place of *sive hypostasis* ("or hypostasis").
 
-[^8]: **La.** Libr. I. *de Fide orthod.* c. 8: *Generatio quidem in hoc consistit, ut ex gignentis substantia proles eiusdem cum gignente substantiae producatur.* — Paulo infra ed. 1 post *Spiritus* addit *sanctus*. — Aliqui codd. ut B T Y cum ed. 1 addunt *sc.*[?]
+[^8]: **La.** Libr. I. *de Fide orthod.* c. 8: *Generatio quidem in hoc consistit, ut ex gignentis substantia proles eiusdem cum gignente substantiae producatur.* — Paulo infra ed. 1 post *Spiritus* addit *sanctus*.
 
-    **En.** [John Damascene,] *On the Orthodox Faith*, bk. I, c. 8: "Generation indeed consists in this, that from the substance of the begetter offspring of the same substance with the begetter is produced." — Shortly below, ed. 1 after *Spiritus* adds *sanctus*. — Some codices such as B, T, Y, with ed. 1, add *sc.* (= *scilicet*) [exact body location uncertain — flagged].
+    **En.** [John Damascene,] *On the Orthodox Faith*, bk. I, c. 8: "Generation indeed consists in this, that from the substance of the begetter offspring of the same substance with the begetter is produced." — Shortly below, ed. 1 after *Spiritus* adds *sanctus*.
 
-[^9]: **La.** Aristot., V. *Phys.* text. 1: *Magis autem ab eo in quod quam ex quo movetur, denominatur mutatio.*
+[^9]: **La.** Aristot., V. *Phys.* text. 4: *Magis autem ab eo in quod quam ex quo movetur, denominatur mutatio.*
 
-    **En.** Aristotle, *Physics* V, text. 1: "Change, however, is named rather from that *into which* than from that *out of which* it is moved."
+    **En.** Aristotle, *Physics* V, text. 4: "Change, however, is named rather from that *into which* than from that *out of which* it is moved."
 
-[^10]: **La.** Aliis verbis: productio est genus, cuius species est ge[neratio].
+[^10]: **La.** Aliis verbis: productio est genus, cuius species est generatio.
 
     **En.** In other words: *production* is the genus, of which *generation* is a species.
 
@@ -254,9 +246,9 @@ It can also be said in another way, that the complete account of *procession* co
 
     **En.** Thus most of the codices, with ed. 1; while the Vatican edition reads *sicut hoc nomen proprium* ("as this name *proprium*").
 
-[^20]: **La.** Petr. Hisp. *Summula*, tract. de *Praedicab.* de *Proprio*[?]: *Proprium est quod inest soli et semper et conversim praedicatur de re et non indicat, quid est esse (essentiam) rei, ut risibile. Unde* — *non indicat, quid est esse rei* — *ponitur in definitione* proprii *ad differentiam* definitionis; *definitio enim conversim praedicatur de re et indicat, quid est esse rei. Exemplum: ut substantia animata sensibilis convertitur cum animali et indicat, quid est esse eius; quia omnis definitio datur per substantialia; omne enim superius est de essentia sui inferioris.*
+[^20]: **La.** Petr. Hisp. *Summula*, tract. de *Praedicab.* de *Proprio* ait: *Proprium est quod inest soli et semper et conversim praedicatur de re et non indicat, quid est esse (essentiam) rei, ut risibile. Unde* non indicat quid est esse rei *ponitur in definitione* proprii *ad differentiam* definitionis; *definitio enim conversim praedicatur de re et indicat, quid est esse rei. Exemplum: ut substantia animata sensibilis convertitur cum animali et indicat, quid est esse eius; quia omnis definitio datur per substantialia; omne enim superius est de essentia sui inferioris.*
 
-    **En.** Peter of Spain, *Summulae*, tract. *On the Predicables*, *On Proprium*[?]: "*Proprium* is that which is in only [the subject], and always, and is predicated convertibly of the thing, and does not indicate what the *being* (the essence) of the thing is, as *risible*. Hence — *does not indicate what the being of the thing is* — is set in the definition of *proprium* to mark its difference from a [strict] definition; for a definition is predicated convertibly of the thing and indicates what the being of the thing is. Example: as *animated sensible substance* is convertible with *animal* and indicates what its being is; because every definition is given through substantials; for everything superior [in genus] is of the essence of its inferior."
+    **En.** Peter of Spain, *Summulae*, tract. *On the Predicables*, *On Proprium*, says: "*Proprium* is that which is in only [the subject], and always, and is predicated convertibly of the thing, and does not indicate what the *being* (the essence) of the thing is, as *risible*. Hence — *does not indicate what the being of the thing is* — is set in the definition of *proprium* to mark its difference from a [strict] definition; for a definition is predicated convertibly of the thing and indicates what the being of the thing is. Example: as *animated sensible substance* is convertible with *animal* and indicates what its being is; because every definition is given through substantials; for everything superior [in genus] is of the essence of its inferior."
 
 [^21]: **La.** *Definitio enim sic describitur ab Aristotele; definitio est oratio quid est esse rei significans; proprium autem non indicat quid est esse rei.* — Mox cod. I *nomen proprium* pro *nomen propria*. Deinde Vat. post *sic* addit *etiam dicunt, quod*, tamen abest a mss. et ed. 1; aliqui codd. falso *sicut* loco *sic*.
 
@@ -300,3 +292,5 @@ It can also be said in another way, that the complete account of *procession* co
 - **fn 28 (cod. X addition)**: OCR ends mid-phrase at "*grammaticus est*" with the chunk-line break. The full example was probably the standard Aristotelian "the grammarian is musical" (*per accidens* predication) but the OCR continuation is not present in the chunk's line range.
 
 **Doctrinal:** Bonaventure's threefold distinction is the centerpiece of this question — production of substance can be (a) *dissimilis*, (b) *similis secundum voluntatem*, or (c) *similis per modum naturae*. Only the third is generation properly so called. In creatures the three modes collapse into one (a creature can produce only by natural power and only what is like itself); in God all three are really distinguished — Adam (creation, *dissimilis*); Eve (production of like substance but not by natural emanation); the Son (alone the *generatio* properly so called). The Holy Spirit's procession is then production of like substance by way of *liberalitas*/love, not *fecunditas naturae* — hence not generation. The *quaestio incidens* ("why is *processio* appropriated to the Spirit?") draws the famous *Pater ingenitus* / *Spiritus procedens* parallel: as generation is altogether removed from the Father (whence *ingenitus*), so the full *ratio procedendi* — proceeding *and* being from one who proceeds — is altogether realized only in the Spirit; alternatively, the Spirit alone, as *nexus*, regards both *principium a quo* and *terminus ad quem*, while the Son regards only the latter. Both accounts converge with Thomas (S.T. I.27.4 ad 3) on the verbal point but Bonaventure rejects Thomas's "no special name exists" reasoning (since *spiratio* IS such a name) and substitutes the *ingenitus*/*procedens* parallel.
+
+**Settled 2026-12-23.** nn. 1, 2, 7, 8, 9 and 20 settled and n. 11 moved to its printed place, pp. 232-233; two notes that belong to the preceding question removed; *ad oppositum*, a side-gloss, taken out of the first contrary argument, from the archive page image.

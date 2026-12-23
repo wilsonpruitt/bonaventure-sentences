@@ -249,17 +249,17 @@ The fifth objection St. Thomas solves in the same way (here q. 3, a. 2, ad 3; *S
 
     **En.** We prefer the reading of the older manuscripts and of edition 1 by adding *summa*, which the truth of the passage also requires.
 
-[^18]: **La.** Hic, c. 4. — Plures codd. ut A K G H Z cum ed. 1 *adducit* loco *inducit*.
+[^18]: **La.** Hic, c. 4. — Plures codd. ut A F G H Z cum ed. 1 *adducit* loco *inducit*.
 
-    **En.** Here, c. 4. — Several codices such as A, K, G, H, Z with edition 1 [read] *adducit* in place of *inducit*.
+    **En.** Here, c. 4. — Several codices such as A, F, G, H, Z with edition 1 [read] *adducit* in place of *inducit*.
 
-[^19]: **La.** Vat. contra plurimos mss. et ed. 1 addit *hic* et paulo ante post *Pater* verbum *est*.
+[^19]: **La.** Vat. contra plurimos mss. et ed. 1 addit hic et paulo ante post *Pater* verbum *est*.
 
-    **En.** The Vatican edition, against very many manuscripts and edition 1, adds *hic*, and a little earlier, after *Pater*, the word *est*.
+    **En.** The Vatican edition, against very many manuscripts and edition 1, adds here and a little earlier, after *Pater*, the word *est*.
 
-[^20]: **La.** Infra ad 3; cf. etiam dub. 6.
+[^20]: **La.** Infra ad 5; cf. etiam dub. 6.
 
-    **En.** Below, [in the response] to [argument] 3; cf. also dubium 6.
+    **En.** Below, [in the response] to [argument] 5; cf. also dubium 6.
 
 [^21]: **La.** Ex antiquioribus codd. et ed. 1 supplevimus *quod*.
 
@@ -281,9 +281,9 @@ The fifth objection St. Thomas solves in the same way (here q. 3, a. 2, ad 3; *S
 
     **En.** Codex Y adds *sunt*; codices B, D, H add *sed penes suas origines* ("but by reason of their origins"), from which codex O differs only in this, that in place of *penes* it has *per*.
 
-[^26]: **La.** Vat. perperam et contra mss. nec non sex primas edd. [omittit *quando*].[?]
+[^26]: **La.** Vat. perperam et contra mss. nec non sex primas edd. *quoniam*.
 
-    **En.** The Vatican edition wrongly and against the manuscripts and the first six editions [omits *quando*].[?]
+    **En.** The Vatican edition wrongly and against the manuscripts and the first six editions reads *quoniam* ("since") [in place of *quando*, "when"].
 
 [^27]: **La.** In cod. O additur *essentialis vel substantialis*, et paulo ante cum nomine *quantitatis* coniungitur *virtualis*. Mox post *in Patre* cod. G adiungit *est*, sed melius suppletur *dicit respectum*.
 
@@ -300,3 +300,7 @@ The fifth objection St. Thomas solves in the same way (here q. 3, a. 2, ad 3; *S
 [^30]: **La.** Supple: *propositione*; pro qua suppletione elidenda substituit Vat. contra mss. et ed. 1 *utroque* pro *utraque*. — Subaudi: *in divinis*. — Mox Vat., refragantibus mss. et ed. 1, *tertiae sic quod* loco *et tertiae*, pro quo cod. M exhibet *licet tertiae*. In cod. O quartum divisionis membrum subdividitur, *in quantum quaedam praepositiones important habitudinem convenientiae simpliciter, quaedam cum subauctoritate et ultimae nullo modo reciprocantur*.
 
     **En.** Supply: *propositione* ("with a proposition"); for which supplied word, in order to elide it, the Vatican edition, against the manuscripts and edition 1, substitutes *utroque* for *utraque*. — Understand: *in divinis* ("in divine matters"). — Soon after, the Vatican edition, against the manuscripts and edition 1, [reads] *tertiae sic quod* in place of *et tertiae*, for which codex M presents *licet tertiae*. In codex O the fourth member of the division is subdivided, *insofar as certain prepositions import a regard of agreement simply, certain ones with sub-authority, and the last [are] in no way reciprocated*.
+
+## Notes
+
+**Settled 2026-12-23.** nn. 18, 19, 20 and 26 settled, p. 349, from the archive page image.

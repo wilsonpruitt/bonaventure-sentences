@@ -138,25 +138,25 @@ According to this mode therefore it must be said that procession, insofar as it 
 
     **En.** Codex M [reads] *differt*.
 
-[^3]: **La.** In cod. V additur *est*.
+[^3]: **La.** In cod. Y additur *est*.
 
-    **En.** In codex V *est* is added.
+    **En.** In codex Y *est* is added.
 
 [^4]: **La.** Ed. 1 *ergo duo Spiritus*.
 
     **En.** Ed. 1 [reads] *ergo duo Spiritus*.
 
-[^5]: **La.** Ex mss. et ed. 1 restituimus male omissum *semper*. Paulo ante ed. Veneta cum Lugdunensi post *modus* adiungit [*dicendi* — OCR cuts off][?].
+[^5]: **La.** Ex mss. et ed. 1 restituimus male omissum *semper*. Paulo ante ed. Veneta cum Lugdunensi post *modus* adiungit *emanandi*.
 
-    **En.** From the manuscripts and ed. 1 we have restored *semper*, wrongly omitted. Shortly before, the Venice edition together with the Lyons [edition] adds, after *modus*, [*dicendi* — the OCR truncates the word][?].
+    **En.** From the manuscripts and ed. 1 we have restored *semper*, wrongly omitted. Shortly before, the Venice edition together with the Lyons [edition] adds, after *modus*, *emanandi* (of emanating).
 
 [^6]: **La.** Vide Aristot., IV. Phys. text. 133. (c. ult.) et V. Metaph. text. 11. et 20. (IV. c. 6. et 15.).
 
     **En.** See Aristotle, *Physics* IV, text 133 (last chapter), and *Metaphysics* V, texts 11 and 20 (= IV, c. 6 and 15).
 
-[^7]: **La.** Plurimi cum ed. 1 *creaturam*, quod refertur ad [respectum vel effectum].
+[^7]: **La.** Plurimi codd. cum ed. 1 *creaturam*, quod refertur ad *respectum*.
 
-    **En.** Most [codices] with ed. 1 [read] *creaturam*, which is referred to [*respectum vel effectum*].
+    **En.** Most codices with ed. 1 [read] *creaturam*, which is referred to *respectum* (relation).
 
 [^8]: **La.** Consentientibus antiquioribus mss. et ed. 1, substituimus *duplex* loco *dupliciter*.
 
@@ -209,3 +209,5 @@ According to this mode therefore it must be said that procession, insofar as it 
 ## Notes
 
 [None.]
+
+**Settled 2026-12-23.** nn. 3, 5 and 7 settled, p. 247, from the archive page image.

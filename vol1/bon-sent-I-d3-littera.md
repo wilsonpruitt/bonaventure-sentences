@@ -50,7 +50,7 @@ Nunc restat ostendere, utrum per ea quae facta sunt aliquod Trinitatis vestigium
 ### Cap. III.
 #### *De imagine et similitudine Trinitatis in anima humana.*
 
-«Nunc vero[^16] ad eam iam perveniamus disputationem, ubi in mente humana, quae novit Deum vel potest nosse, Trinitatis imaginem reperiamus». Ut enim ait Augustinus in decimo quarto libro *de Trinitate*[^17]: «Licet humana mens non sit eius naturae, cuius Deus est, imago tamen illius, quo nihil melius est, ibi quaerenda et invenienda est, quo natura nostra nihil habet melius, id est in mente. In ipsa enim[^18] mente, etiam antequam sit particeps Dei, eius imago reperitur; etsi enim, amissa Dei participatione, deformis sit, imago tamen Dei permanet. Eo enim ipso imago Dei est mens, quo capax eius est eiusque particeps esse potest. Iam ergo in ea Trinitatem, quae Deus est, inquiramus. Ecce ergo[^19] mens meminit sui, intelligit se, diligit se; hoc si cernimus, cernimus trinitatem, nondum quidem Deum, sed imaginem Dei. Hic enim quaedam apparet trinitas memoriae, intelligentiae et amoris». Haec ergo tria potissimum tractemus, memoriam, intelligentiam, voluntatem». «Haec igitur tria, ut Augustinus ait
+«Nunc vero ad eam iam perveniamus disputationem, ubi in mente humana, quae novit Deum vel potest nosse, Trinitatis imaginem reperiamus». Ut enim ait Augustinus in decimo quarto libro *de Trinitate*[^17]: «Licet humana mens non sit eius naturae, cuius Deus est, imago tamen illius, quo nihil melius est, ibi quaerenda et invenienda est, quo natura nostra nihil habet melius, id est in mente. In ipsa enim[^18] mente, etiam antequam sit particeps Dei, eius imago reperitur; etsi enim, amissa Dei participatione, deformis sit, imago tamen Dei permanet. Eo enim ipso imago Dei est mens, quo capax eius est eiusque particeps esse potest. Iam ergo in ea Trinitatem, quae Deus est, inquiramus. Ecce ergo[^19] mens meminit sui, intelligit se, diligit se; hoc si cernimus, cernimus trinitatem, nondum quidem Deum, sed imaginem Dei. Hic enim quaedam apparet trinitas memoriae, intelligentiae et amoris». Haec ergo tria potissimum tractemus, memoriam, intelligentiam, voluntatem». «Haec igitur tria, ut Augustinus ait
 
 <!-- page 64 -->
 
@@ -129,7 +129,7 @@ Now it remains to show whether through the things that have been made some vesti
 ### Ch. III.
 #### *On the image and likeness of the Trinity in the human soul.*
 
-"Now indeed[^16] let us come to that discussion, where in the human mind, which knows God or is able to know him, we may find the image of the Trinity." For as Augustine says in the fourteenth book *On the Trinity*[^17]: "Although the human mind is not of that nature of which God is, nevertheless his image — than whom nothing is better — must be sought and found there, where our nature has nothing better, that is, in the mind. For in the mind itself[^18], even before it shares in God, his image is found; for even if, having lost participation in God, it is deformed, yet it remains the image of God. For by this very fact is the mind the image of God: that it is capable of him and can be his participant. Now then let us seek in it the Trinity which is God. Behold therefore[^19]: the mind remembers itself, understands itself, loves itself; if we discern this, we discern a trinity — not yet, indeed, God, but the image of God. For here there appears a certain trinity of memory, intelligence, and love." Therefore let us treat especially of these three: memory, intelligence, will. "These three therefore, as Augustine says
+"Now indeed let us come to that discussion, where in the human mind, which knows God or is able to know him, we may find the image of the Trinity." For as Augustine says in the fourteenth book *On the Trinity*[^17]: "Although the human mind is not of that nature of which God is, nevertheless his image — than whom nothing is better — must be sought and found there, where our nature has nothing better, that is, in the mind. For in the mind itself[^18], even before it shares in God, his image is found; for even if, having lost participation in God, it is deformed, yet it remains the image of God. For by this very fact is the mind the image of God: that it is capable of him and can be his participant. Now then let us seek in it the Trinity which is God. Behold therefore[^19]: the mind remembers itself, understands itself, loves itself; if we discern this, we discern a trinity — not yet, indeed, God, but the image of God. For here there appears a certain trinity of memory, intelligence, and love." Therefore let us treat especially of these three: memory, intelligence, will. "These three therefore, as Augustine says
 
 <!-- page 64 -->
 
@@ -225,7 +225,7 @@ The rational mind therefore, considering these three and that one essence in whi
 
     **En.** Ch. 10, n. 12, but with the order of propositions transposed. — At the beginning of this text, the Vatican and ed. 4 wrongly read *intellecta* for *intellectu*; the edition of Augustine reads *intellectum*.
 
-[^10]: **La.** Omnes codd. et edd. praeter Vat. omittunt *omnia*, quod tamen et ed. Augustini et ipse S. Bonav. infra dub. 3 habent. — Paulo post codd. C E cum textu Augustini *quidquid horum* pro *quodque horum*. Deinde Vat. et edd. 4, 5, 6, 7 cum textu Augustini ante *animarum* addunt *ingenia*, quod deest in codd. omnibus et aliis edd.
+[^10]: **La.** Omnes codd. et edd. praeter Vat. omittunt *omnia*, quod tamen et ed. Augustini et ipse S. Bonav. infra dub. 3 habent. — Paulo post codd. C E cum textu Augustini *quidquid horum* pro *quodque horum*. Deinde Vat. et edd. 4, 5, 6, 7 cum textu Augustini ante *animarum* adiiciunt *ingenia*, quod deest in codd. omnibus et aliis edd.
 
     **En.** All codices and editions except the Vatican omit *omnia*, which however both the edition of Augustine and St. Bonaventure himself below in dub. 3 retain. — A little later, codices C and E, with Augustine's text, have *quidquid horum* for *quodque horum*. Then the Vatican and editions 4, 5, 6, 7, with Augustine's text, before *animarum* add *ingenia*, which is absent in all codices and the other editions.
 
@@ -249,13 +249,9 @@ The rational mind therefore, considering these three and that one essence in whi
 
     **En.** Exodus 8:18.
 
-[^16]: **La.** Cap. 8, n. 11, unde etiam accepta sunt, quae praecedunt, ab illis verbis: *Nunc vero*, sed de more non paucis omissis vel additis.
+[^17]: **La.** Cap. 8, n. 11, unde etiam accepta sunt, quae praecedunt, ab illis verbis: *Nunc vero*, sed de more non paucis omissis vel additis.
 
-    **En.** Ch. 8, n. 11, whence likewise are taken the things which precede, from those words: *Nunc vero*, but in the customary way with not a few things omitted or added.
-
-[^17]: **La.** (Heading: *de Trinitate*; reference partly merged with the preceding entry — see note 16.)
-
-    **En.** (See note 16; the heading-citation for *de Trinitate* lib. xiv is implied; the Quaracchi footer treats both citations together.)
+    **En.** Ch. 8, n. 11, whence likewise are taken the things which precede, from those words: *Nunc vero* ("Now indeed"), but in the customary way with not a few things omitted or added.
 
 [^18]: **La.** Vat. et aliae edd., exceptis 1, 8, minus bene: *In ipsa etiam mente antequam*.
 
@@ -378,3 +374,7 @@ The rational mind therefore, considering these three and that one essence in whi
 [^46]: **La.** Cap. 1, n. 1.
 
     **En.** Ch. 1, n. 1.
+
+## Notes
+
+**Settled 2026-12-23.** n. 17 given its printed text (p. 63, n. 9), which had stood under a separate n. 16 of ours, now removed, from the archive page image.

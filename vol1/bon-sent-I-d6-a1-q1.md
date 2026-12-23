@@ -74,7 +74,7 @@ Et haec ultima[^13] necessitas cadit in Deo, et principaliter in Deo, quia ipse 
 
 Ultima illa species necessitatis, quam S. Doctor in corp. vocat *necessitatem immutabilitatis*, intelligenda est in sensu absoluto, ita ut eius oppositum simpliciter sit impossibile. Hoc ideo notandum fuit, quia aliqui doctores necessitatem immutabilitatis aliter accipiunt, nempe pro ea qua aliquid ita habet esse, ut oppositum etiam possit esse, sed non simul cum suo opposito (cfr. Brulifer ad hunc locum). — De variis divisionibus necessitatis cfr. S. Bonav., II. Sent. d. 7. p. I. a. 2. q. 2. ad 3; et ibid. d. 25. p. II. q. 2. in corp.; III. Sent. d. 12. a. 2. q. 1. ad 5.
 
-**II.** Quoad conclusionem ipsam cfr. Alex. Hal., S. p. I. q. 42. m. 5. a. 1. — Scot., hic q. 1, et Report., hic q. 3. — S. Thom., hic q. 1. a. 1; S. I. q. 41. a. 2. — B. Albert., hic a. 1; S. p. I. tr. 7. q. 30. m. 3. a. 2. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., hic q. 1. — Aegid. R., hic 1. princ. q. 1. et 2. — Henr. Gand., de hac et seq. q. 8. a. 54. q. 3.
+**II.** Quoad conclusionem ipsam cfr. Alex. Hal., S. p. I. q. 42. m. 5. a. 1. — Scot., hic q. 1, et Report., hic q. 3. — S. Thom., hic q. 1. a. 1; S. I. q. 41. a. 2. — B. Albert., hic a. 1; S. p. I. tr. 7. q. 30. m. 3. a. 2. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., hic q. 1. — Aegid. R., hic 1. princ. q. 1. et 2. — Henr. Gand., de hac et seq. q. S. a. 54. q. 3. n. 45. seqq. — Durand., hic q. 1. — Dionys. Carth., de hac et seq. hic q. 1. — Biel, de hac et seq. hic q. 1.
 
 ---
 
@@ -126,7 +126,7 @@ And this last[^13] necessity falls in God, and principally in God, because he al
 
 That last species of necessity, which the holy Doctor in the body [of the article] calls *necessity of immutability*, must be understood in an absolute sense, so that its opposite is simply impossible. This had to be noted because some doctors take *necessity of immutability* otherwise, namely for that by which something has its being in such a way that the opposite can also be, but not at the same time as its opposite (cf. Brulifer at this place). — On the various divisions of necessity see St. Bonaventure, II Sent. d. 7. p. I. a. 2. q. 2. ad 3; and ibid. d. 25. p. II. q. 2. in the body; III Sent. d. 12. a. 2. q. 1. ad 5.
 
-**II.** Concerning the conclusion itself see Alex. of Hales, S. p. I. q. 42. m. 5. a. 1. — Scotus, here q. 1, and *Reportata*, here q. 3. — St. Thomas, here q. 1. a. 1; S. I. q. 41. a. 2. — Bl. Albert, here a. 1; S. p. I. tr. 7. q. 30. m. 3. a. 2. — Peter of Tarentaise, here q. 1. a. 1. — Richard of Mediavilla, here q. 1. — Giles of Rome, here 1. *princ.* q. 1. et 2. — Henry of Ghent, *On this and the following* q. 8. a. 54. q. 3.
+**II.** Concerning the conclusion itself see Alex. of Hales, S. p. I. q. 42. m. 5. a. 1. — Scotus, here q. 1, and *Reportata*, here q. 3. — St. Thomas, here q. 1. a. 1; S. I. q. 41. a. 2. — Bl. Albert, here a. 1; S. p. I. tr. 7. q. 30. m. 3. a. 2. — Peter of Tarentaise, here q. 1. a. 1. — Richard of Mediavilla, here q. 1. — Giles of Rome, here 1. *princ.* q. 1. et 2. — Henry of Ghent, on this and the following q., *S.* a. 54. q. 3. n. 45 ff. — Durandus, here q. 1. — Denis the Carthusian, on this and the following, here q. 1. — Biel, on this and the following, here q. 1.
 
 ---
 
@@ -187,3 +187,7 @@ That last species of necessity, which the holy Doctor in the body [of the articl
 
 [^18]: **La.** Ex plurimis mss. et ed. 1 substituimus *quod* loco *quia*. Circa finem solutionis Vat. praeter fidem antiquiorum mss. et ed. 1 omittit *naturalis* et in fine *alii*. Edd. 2,3,4,5,6 cum cod. cc *naturae* pro *naturalis*, omittunt etiam in fine *alii*.
      **En.** From very many manuscripts and the first edition we have substituted *quod* in place of *quia*. Toward the end of the solution, the Vatican edition, beyond the trust of the older manuscripts and the first edition, omits *naturalis* and at the end *alii*. Editions 2, 3, 4, 5, 6 with codex cc [read] *naturae* in place of *naturalis*, and also omit at the end *alii*.
+
+## Notes
+
+**Settled 2026-12-23.** End of the scholion put back, p. 127, from the archive page image.

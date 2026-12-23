@@ -217,7 +217,7 @@ And to that other: *God can do more* etc.; it must be said that the intellect is
 
      **En.** From a great many older manuscripts, such as ACFGHKLOPST etc., we have added *tu*. A little earlier codd. SX, after *bonum*, omit *infinitum*; a reading not to be despised.
 
-[^16]: **La.** Sic plures codd. ut KRXYZ ff cum ed. 1; alii sunt dubiae lectionis; codd. I aa *figuratio*; sed Vat. cum aliquibus codd. *significatio*.
+[^16]: **La.** Sic plures codd. ut KRXYZ ff cum ed. 1; alii sunt dubiae lectionis; codd. I aa *figuratio*; sed Vat. cum aliquibus codd. *signatio*.
 
      **En.** Thus several codices, such as KRXYZ ff, with ed. 1; others are of doubtful reading; codd. I aa [have] *figuratio*; but the Vatican edition, with some codices, [reads] *significatio*.
 

@@ -75,7 +75,7 @@ ex tempore, sed donum aeternaliter: ergo magis proprie dicitur donum.
 
 **I.** Solutio ad ult. servire potest ad magis illustrandam solutionem ad 3. Nos quidem res creatas ex donato seu actu donationis nominamus donum, sed hoc non valet de infinito et aeterno dono, quod est Spiritus sanctus, qui minime unquam est in potentia, ut sit donum, et dum donatur, non reducitur ad actum doni, sed tantum donati. Donatum autem, cum donatio fiat in tempore, est ratio tantum extrinseca doni aeterni.
 
-**II.** In conclusione omnes conveniunt. Alex. Hal., S. p. I. q. 64. m. 2. ad 3. — S. Thom., hic q. 1. a. 2; S. I. q. 38. a. 2. — B. Albert., hic a. 2. — Petr. a Tar., hic q. 2. a. 2. quaestiunc. 2. — Richard. a Med., hic q. I. ad. 2. — Henr. Gand., de hac et duabus seqq. S. a. 61. q. 3. n. 19. 20, et q. 8. n. 9[?]. seqq.
+**II.** In conclusione omnes conveniunt. Alex. Hal., S. p. I. q. 64. m. 2. ad 3. — S. Thom., hic q. 1. a. 2; S. I. q. 38. a. 2. — B. Albert., hic a. 2. — Petr. a Tar., hic q. 2. a. 2. quaestiunc. 2. — Richard. a Med., hic q. I. ad. 2. — Henr. Gand., de hac et duabus seqq. S. a. 61. q. 3. n. 19. 20, et q. 8. n. 5. seqq.
 
 ---
 
@@ -122,7 +122,7 @@ Thirdly it is asked, whether it is more fittingly said of the Holy Spirit *gift*
 
 **I.** The solution to the last [objection] can serve to illustrate further the solution to the third. We indeed name created things *gift* from the *given* or from the act of donation, but this does not hold of the infinite and eternal Gift, who is the Holy Spirit, who is by no means ever in potency to be a Gift, and while he is given, he is not reduced to the act of *gift*, but only of *given*. *Given*, however, since donation comes about in time, is only an extrinsic account of the eternal Gift.
 
-**II.** In the conclusion all agree. Alexander of Hales, *Summa* p. I, q. 64, m. 2, ad 3. — St. Thomas, here q. 1, a. 2; *Summa* I, q. 38, a. 2. — Bl. Albert, here a. 2. — Peter of Tarentaise, here q. 2, a. 2, little question 2. — Richard of Mediavilla, here q. 1, ad 2. — Henry of Ghent, on this and the two following, *Summa* a. 61, q. 3, nn. 19, 20, and q. 8, n. 9[?] ff.
+**II.** In the conclusion all agree. Alexander of Hales, *Summa* p. I, q. 64, m. 2, ad 3. — St. Thomas, here q. 1, a. 2; *Summa* I, q. 38, a. 2. — Bl. Albert, here a. 2. — Peter of Tarentaise, here q. 2, a. 2, little question 2. — Richard of Mediavilla, here q. 1, ad 2. — Henry of Ghent, on this and the two following, *Summa* a. 61, q. 3, nn. 19, 20, and q. 8, n. 5 ff.
 
 ---
 
@@ -158,19 +158,19 @@ Thirdly it is asked, whether it is more fittingly said of the Holy Spirit *gift*
 
     **En.** Book XV, *On the Trinity*, c. 19, n. 36; see here the text of the Master, c. 2.
 
-[^8]: **La.** In cod. I additur hic aliud argumentum: *Item* (donum) *dicit comparationem personae ad personam, datum vero personae ad creaturam; sed magis proprie comparatur persona ad personam quam persona ad creaturam: ergo convenientius dicitur donum de Spiritu sancto quam donum (datum).*
+[^8]: **La.** In cod. I additur hic aliud argumentum: *Idem* (donum) *dicit comparationem personae ad personam, datum vero personae ad creaturam; sed magis proprie comparatur persona ad personam quam persona ad creaturam: ergo convenientius dicitur donum de Spiritu sancto quam donum (datum).*
 
-    **En.** In codex I there is added here another argument: *Likewise, gift expresses a relation of person to person, but given of person to creature; but more properly is a person related to a person than a person to a creature: therefore it is more fittingly said gift of the Holy Spirit than gift (given).*
+    **En.** In codex I there is added here another argument: *The same thing (gift) expresses a relation of person to person, but given of person to creature; but more properly is a person related to a person than a person to a creature: therefore it is more fittingly said gift of the Holy Spirit than gift (given).*
 
 [^9]: **La.** Vers. 17, apud Lyranum: *Datum refertur ad naturam, donum ad gratiam.*
 
     **En.** Verse 17, in Lyra: *Given refers to nature, gift to grace.*
 
-[^10]: **La.** Aristot., IV. *Top.* c. 1. Vide supra q. 2. arg. 4. ad opp. — Mox cod. S *cum dat* loco *cum det*.
+[^10]: **La.** Aristot., IV. *Top.* c. 4. Vide supra q. 2. arg. 4. ad opp. — Mox cod. S *cum dat* loco *cum det*.
 
-    **En.** Aristotle, *Topics* IV, c. 1. See above, q. 2, arg. 4 to the contrary. — Soon after, codex S [reads] *cum dat* in place of *cum det*.
+    **En.** Aristotle, *Topics* IV, c. 4. See above, q. 2, arg. 4 to the contrary. — Soon after, codex S [reads] *cum dat* in place of *cum det*.
 
-[^11]: **La.** Ex multis mss. ut AFGISTX etc. et ed. 1 adiecimus *vel*. Haec ratio explicatur verbis B. Alberti, hic a. 2: *Datum, quod est participium et consignificat tempus, similiter datio et donatio nomina sunt verbalia et ita actus temporales consignificantia, licet non consignificent tempus.*
+[^11]: **La.** Ex multis mss. ut AFGISTX etc. et ed. 1 adiecimus *vel*. Haec ratio explicatur verbis B. Alberti, hic a. 2: *Datum, quod est participium et consignificat tempus, similiter datio et donatio nomina sunt verbalia et ita actus temporales consignificantia, licet non consignificant tempus.*
 
     **En.** From many manuscripts such as AFGISTX etc. and edition 1 we have added *vel*. This reason is explained in the words of Bl. Albert, here a. 2: *Given, which is a participle and co-signifies time, likewise donation and donating are verbal nouns and thus co-signify temporal acts, although they do not co-signify time.*
 
@@ -213,3 +213,7 @@ Thirdly it is asked, whether it is more fittingly said of the Holy Spirit *gift*
 [^21]: **La.** Vat. praeter fidem fere omnium mss. et ed. 1 omittit *veritatis*.
 
     **En.** The Vatican edition, against the testimony of nearly all the manuscripts and edition 1, omits *veritatis*.
+
+## Notes
+
+**Settled 2026-12-23.** Henry of Ghent reference in the scholion settled, p. 327, from the archive page image.

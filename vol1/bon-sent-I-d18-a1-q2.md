@@ -80,7 +80,7 @@ Posset tamen dici, quod[^13] dicit causam consequentiae, non consequentis.
 
 ### Scholion
 
-**I.** Quoad sensum quaestionis notandum, quod differunt haec tria: *esse ante tempus, esse cum tempore, esse in tempore*. Primum significat, [aliquod ens habere initium, et dicitur de creaturis temporalibus][?]; secundum [significat], aliquod ens coexistere tempori, quod etiam de Deo dici potest; tertium autem, aliquid mensurari tempore, quod proprie dicitur de corruptibilibus.
+**I.** Quoad sensum quaestionis notandum, quod differunt hae locutiones: esse *ex* tempore, esse *cum* tempore, esse *in* tempore. Primum significat, ipsum *esse* habere initium, et dicitur de omnibus creatis; secundum vero, aliquod ens coexistere tempori, quod etiam de Deo dici potest; tertium autem, aliquid mensurari tempore, quod proprie dicitur de corruptibilibus.
 
 **II.** Triplex conclusio eruitur ex hoc fundamento, quod donum dicit respectum ad eum cui datur, et quod hic respectus potest esse triplex. Secundus et tertius respectus, qui est tantum secundum rationem, non est relatio in actu, quae semper ponit etiam extrema sua in actu, sed relatio in habitu vel in aptitudine, ut bene explicatur in solut. ad 2. et 3. In re principali omnes magistri consentiunt. Alex. Hal., S. p. 1. q. 64. m. 2. — B. Albert., hic a. 6; S. p. 1. tr. 8. q. 36. m. 2. partic. 2. — Petr. a Tar., hic q. 2. a. 2. quaestiunc. 1. — Richard. a Med., hic q. 4. — Henr. Gand., S. a. 59. q. 5. n. 32. seqq. — Dionys. Carth., de hac et seqq. tribus hic q. 2. circa finem. — Biel, de hac et tribus seqq. hic q. unica.
 
@@ -138,7 +138,7 @@ It could however be said, that[^13] it says the cause of the consequence, not of
 
 ### Scholion
 
-**I.** As to the sense of the question it must be noted, that these three differ: *to be before time, to be with time, to be in time*. The first signifies, [that some being has a beginning, and is said of temporal creatures][?]; the second [signifies], that some being co-exists with time, which can also be said of God; but the third, that something is measured by time, which is properly said of corruptible [things].
+**I.** As to the sense of the question it must be noted, that these expressions differ: to be *from* time, to be *with* time, to be *in* time. The first signifies, that *being* itself has a beginning, and is said of all created things; but the second, that some being co-exists with time, which can also be said of God; but the third, that something is measured by time, which is properly said of corruptible [things].
 
 **II.** A threefold conclusion is drawn from this foundation, that *gift* says a relation to him to whom it is given, and that this relation can be threefold. The second and third relation, which is only according to reason, is not a relation in act, which always also posits its extremes in act, but a relation in habit or in aptitude, as is well explained in the solutions to [objections] 2 and 3. In the principal matter all the masters consent. Alex. of Hales, *S.* p. 1, q. 64, m. 2. — B. Albert, here a. 6; *S.* p. 1, tr. 8, q. 36, m. 2, partic. 2. — Peter of Tarentaise, here q. 2, a. 2, quaestiunc. 1. — Richard of Mediavilla, here q. 4. — Henry of Ghent, *S.* a. 59, q. 5, n. 32 ff. — Dionysius the Carthusian, on this and the three following [questions], here q. 2, near the end. — Biel, on this and the three following, here q. unica.
 
@@ -207,3 +207,7 @@ It could however be said, that[^13] it says the cause of the consequence, not of
 [^15]: **La.** Vat. contra mss. et sex primas edd. *dono*. Mox post *sic* cod. M addit *donum*.
 
     **En.** The Vatican edition, against the manuscripts and the first six editions, [reads] *dono*. Shortly after, after *sic*, codex M adds *donum*.
+
+## Notes
+
+**Settled 2026-12-23.** Scholion I (*ex tempore, cum tempore, in tempore*) given as printed, p. 326, from the archive page image.

@@ -32,7 +32,7 @@ format_version: 1
 
 ### DUB. I.
 
-In parte ista sunt dubitationes circa litteram, et primo dubitatur de hoc quod dicit, quod relatio non apparet in hoc nomine *spiritus*. Videtur enim dicere falsum, quia spiritus dicitur, quia spiratur: ergo refertur ad spirantem; ergo apparet in eo relatio. Item, videtur quod magis appareat quam in[^1] hoc nomine *donum*, quia *«relativa dicuntur, quae hoc ipsum, quod sunt, aliorum sunt»*[^2]; sed spiritus eo quod spiritus, habet esse a spirante; donum vero non oportet quod habeat esse a donante; ergo non videtur in hoc tantum apparere relatio.
+In parte ista sunt dubitationes circa litteram, et primo dubitatur de hoc quod dicit, quod relatio non apparet in hoc nomine *spiritus*. Videtur enim dicere falsum, quia spiritus dicitur, quia spiratur: ergo refertur ad spirantem; ergo apparet in eo relatio. Item, videtur quod magis appareat quam in hoc nomine *donum*, quia *«relativa dicuntur, quae hoc ipsum, quod sunt, aliorum sunt»*[^2]; sed spiritus eo quod spiritus, habet esse a spirante; donum vero non oportet quod habeat esse a donante; ergo non videtur in hoc tantum apparere relatio.
 
 **Respondeo:** Dicendum, quod tam donum quam spiritus dicitur relative; sed tamen relatio magis apparet in hoc nomine *donum* quam in hoc
 
@@ -92,7 +92,7 @@ Item quaeritur de hoc quod dicit: *Tollam de spiritu tuo*, quia hoc non potest d
 
 ### Doubt I.
 
-In this part there are doubts concerning the *littera*, and first there is doubt about what he says, that the relation does not appear in this name *spirit*. For it appears to say falsely, because *spirit* is so called, because it is breathed-forth: therefore it is referred to the one breathing-forth; therefore relation appears in it. Likewise, it appears that [relation] appears more [in *spirit*] than in[^1] this name *gift*, because *«relatives are said to be those things which, this very thing which they are, are said to be of others»*[^2]; but *spirit* by the very fact that it is *spirit* has its being from the one breathing-forth; *gift*, however, need not have its being from the giver; therefore it appears that relation does not appear in this [name *gift*] more.
+In this part there are doubts concerning the *littera*, and first there is doubt about what he says, that the relation does not appear in this name *spirit*. For it appears to say falsely, because *spirit* is so called, because it is breathed-forth: therefore it is referred to the one breathing-forth; therefore relation appears in it. Likewise, it appears that [relation] appears more [in *spirit*] than in this name *gift*, because *«relatives are said to be those things which, this very thing which they are, are said to be of others»*[^2]; but *spirit* by the very fact that it is *spirit* has its being from the one breathing-forth; *gift*, however, need not have its being from the giver; therefore it appears that relation does not appear in this [name *gift*] more.
 
 **I respond:** It must be said that both *gift* and *spirit* are said relatively; but yet relation appears more in this name *gift* than in this
 
@@ -146,13 +146,9 @@ Likewise it is asked about what he says: *I will take from your spirit*, because
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Latin entries reproduce the Quaracchi apparatus verbatim; English translations follow each Latin entry.
 
-[^1]: **La.** Libr. 1. de Fide orthod. c. 9. Vide supra d. 2. dub. 3.
+[^2]: **La.** Aristot., de Praedicam. c. de Relativis: *Ad aliquid vero talia dicuntur, quaecumque hoc ipsum quod sunt aliorum esse dicuntur*. — Aliqui codd. ut V Y *aliorum dicuntur* loco *aliorum sunt*. Paulo ante in Vat. male deest *quam*, exstat autem in mss. et primis edd. Dein cod. dd post *apparet* adiungit verba certe supplenda *relatio in hoc nomine spiritus*.
 
-    **En.** Book 1 *On the Orthodox Faith* c. 9. See above d. 2, dub. 3. [Reference to John Damascene.]
-
-[^2]: **La.** Aristot., de Praedicam. c. de Relativis: *Ad aliquid vero talia dicuntur, quaecumque hoc ipsum quod sunt aliorum esse dicuntur*. — Aliqui codd. ut V Y *aliorum dicuntur* loco *aliorum sunt*. Paulo ante in Vat. male deest *quem*[?], exstat autem in mss. et primis edd. Dein cod. dd post *apparet* adiungit verba certe supplenda *relatio in hoc nomine spiritus*.
-
-    **En.** Aristotle, *Categories*, chapter on Relatives: *But those things are said to be in-relation-to-something, whatsoever, this very thing which they are, are said to be of others*. — Some codices such as V, Y [read] *aliorum dicuntur* in place of *aliorum sunt*. A little before, in the Vatican [edition] *quem*[?] is wrongly absent, but it is found in the manuscripts and the first editions. Then codex dd after *apparet* adjoins the words, certainly to be supplied, *relatio in hoc nomine spiritus*.
+    **En.** Aristotle, *Categories*, chapter on Relatives: *But those things are said to be in-relation-to-something, whatsoever, this very thing which they are, are said to be of others*. — Some codices such as V, Y [read] *aliorum dicuntur* in place of *aliorum sunt*. A little before, in the Vatican [edition] *quam* ("than") is wrongly absent, but it is found in the manuscripts and the first editions. Then codex dd after *apparet* adjoins the words, certainly to be supplied, *relatio in hoc nomine spiritus*.
 
 [^3]: **La.** Multi codd. ut A F H K S T V X Y etc. cum ed. 1 addunt *sanctus*.
 
@@ -241,3 +237,7 @@ Likewise it is asked about what he says: *I will take from your spirit*, because
 [^24]: **La.** Ed. 1 omittit *est*.
 
     **En.** Edition 1 omits *est*.
+
+## Notes
+
+**Settled 2026-12-23.** n. 2 settled; n. 1, which belongs to the preceding question (p. 333, n. 5), moved there, from the archive page image.

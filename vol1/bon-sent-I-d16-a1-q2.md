@@ -67,7 +67,7 @@ Similiter intelligendum, quod duplex est genus credentium. Quidam enim volunt si
 
 **Ad argumenta in oppositum:**
 
-*Ad 1.* Ex hoc[^16] patet primum, quare scilicet non fuit missio visibilis tempore Legis scriptae; quia non erat missio in plenitudine, quoadusque venit plenitudo temporis[^17]. Patet etiam, quare modo non datur sive mittitur visibiliter; quia iam manuducti sumus ad fidem, unde sicut cessaverunt miracula, ita exteriora signa.
+*Ad 1.* Ex hoc patet primum, quare scilicet non fuit missio visibilis tempore Legis scriptae; quia non erat missio in plenitudine, quoadusque venit plenitudo temporis[^17]. Patet etiam, quare modo non datur sive mittitur visibiliter; quia iam manuducti sumus ad fidem, unde sicut cessaverunt miracula, ita exteriora signa.
 
 Quod dicitur, quod nemo scit, utrum odio, an amore dignus sit: verum est[^18], nisi Deus dignetur ostendere; et tunc ostendebat, et hoc perutile erat ad fidem roborandam et devotionem excitandam.
 
@@ -131,7 +131,7 @@ Likewise it must be understood, that the kind of believers is twofold. For some 
 
 **To the arguments on the contrary:**
 
-*To 1.* From this[^16] the first [point] is clear, namely why there was no visible mission in the time of the written Law; because there was no mission in plenitude, until *the fullness of time*[^17] came. It is also clear why now it is not given or sent visibly; because we have already been led by the hand to faith, whence just as miracles have ceased, so [have] exterior signs.
+*To 1.* From this the first [point] is clear, namely why there was no visible mission in the time of the written Law; because there was no mission in plenitude, until *the fullness of time*[^17] came. It is also clear why now it is not given or sent visibly; because we have already been led by the hand to faith, whence just as miracles have ceased, so [have] exterior signs.
 
 To what is said, that no one knows whether he is worthy of hatred or of love: it is true[^18], unless God deigns to show; and then he was showing, and this was very useful for strengthening faith and exciting devotion.
 
@@ -217,10 +217,6 @@ To what is said, that no one knows whether he is worthy of hatred or of love: it
 
     **En.** The Vatican [edition] with some codices, by omitting the words *Utilis ergo est missio visibilis* and joining what follows to the preceding proposition, distorts the doctor's meaning. The reading received into the text is given by many manuscripts (AFGHIKNTV, WY, ee, ff), of which however several, perhaps deceived by the immediately preceding word *visibilis*, with edition 1 less aptly omit *Utilis*.
 
-[^16]: **La.** Ex multis codd. ut AFGKTVWX Y etc. et ed. 1 supplevimus *autem*, quod hic ut principio responsionis ad aliam partem argumentorum minus bene omittitur. Post *accipit* supple: *Augustinus*. [?]
-
-    **En.** From many codices (AFGKTVWX, Y, etc.) and edition 1 we have supplied *autem*, which is here, as at the beginning of the response to the other part of the arguments, less rightly omitted. After *accipit* supply: *Augustinus*. [?] — anchor of the second clause unclear; *accipit* does not appear in the printed text and may refer to a variant elsewhere; flagged for PDF check.
-
 [^17]: **La.** Galat. 4, 4. — De seq. prop. cfr. Greg., II. Homil. 29. n. 4. in Evang.
 
     **En.** Galatians 4:4. — On the following proposition cf. Gregory, *Homilies on the Gospel* II, Homily 29, n. 4.
@@ -229,9 +225,9 @@ To what is said, that no one knows whether he is worthy of hatred or of love: it
 
     **En.** In codex O is added: *concerning the science of certitude, or rather it is understood concerning the science of the final state*.
 
-[^19]: **La.** Cod. T cum ed. 1 *exercitat*. Mox nonnulli codd. ut WXVZ perperam *delectationem* pro *dilectionem*; cod. cc autem *ad devotionem et dilectionem*. Dein ex antiquioribus mss. et ed. 1 substituimus *enim* loco *autem*, quod Vat. cum cod. cc habet, et quo vis responsionis debilitatur.
+[^19]: **La.** Cod. T cum ed. 1 *exercitat*. Mox nonnulli codd. ut W X Y Z perperam *delectationem* pro *dilectionem*; cod. cc autem *ad devotionem et dilectionem*. Dein ex antiquioribus mss. et ed. 1 substituimus *enim* loco *autem*, quod Vat. cum cod. cc habet, et quo vis responsionis debilitatur.
 
-    **En.** Codex T with edition 1 [reads] *exercitat*. Soon after, some codices (WXVZ) wrongly [read] *delectationem* for *dilectionem*; codex cc however [reads] *ad devotionem et dilectionem*. Then from the older manuscripts and edition 1 we have substituted *enim* in place of *autem*, which the Vatican [edition] with codex cc has, and by which the force of the response is weakened.
+    **En.** Codex T with edition 1 [reads] *exercitat*. Soon after, some codices (W, X, Y, Z) wrongly [read] *delectationem* for *dilectionem*; codex cc however [reads] *ad devotionem et dilectionem*. Then from the older manuscripts and edition 1 we have substituted *enim* in place of *autem*, which the Vatican [edition] with codex cc has, and by which the force of the response is weakened.
 
 [^20]: **La.** Alludit ad verba Augustini: *Vae his, qui nutus tuos pro te amant* etc., supra d. 3. p. I. q. 2. ad 1. allegata; vide etiam ibidem q. 3. ad ult., ubi eadem distinctio in *res* et *signa* occurrit. — Mox post *amentur* Vat., antiquioribus mss. et ed. 1 obnitentibus, *vel si* loco *et*.
 
@@ -262,3 +258,5 @@ To what is said, that no one knows whether he is worthy of hatred or of love: it
 [Notes pending]
 
 **Added 2026-12-23.** nn. 5 and 6 of p. 282; n. 3, which had been run into n. 4 ([^22]), given its own place, from the archive page image.
+
+**Settled 2026-12-23.** A note (n. 16) that is not printed on pp. 281-282 removed; the codices of n. 19 corrected, from the archive page image.

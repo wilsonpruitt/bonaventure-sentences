@@ -329,9 +329,9 @@ Likewise it is asked about what he says: *While nativity does not degenerate fro
 
     **En.** Book VII *On the Trinity* n. 39. — Edition 1 with one or another codex [reads] *Et hoc* in place of *Hoc*. Soon, from several manuscripts such as A, H, K, T, Y, Z etc., and edition 1, we have substituted *quam* in place of *quoniam*.
 
-[^32]: **La.** Plurimi mss. cum ed. 1 exhibent particulam *et*, quae[?] in Vat. deest.
+[^32]: **La.** Plurimi mss. cum ed. 1 exhibent particulam *et*, quae deest in Vat.
 
-    **En.** Very many manuscripts with edition 1 exhibit the particle *et*, which[?] is missing in the Vatican [edition].
+    **En.** Very many manuscripts with edition 1 exhibit the particle *et*, which is missing in the Vatican [edition].
 
 [^33]: **La.** Sequimur antiquiores codd. cum ed. 1 addendo *intus*, quorum tamen aliqui ut FGISVW aa omittunt *in*.
 
@@ -352,3 +352,7 @@ Likewise it is asked about what he says: *While nativity does not degenerate fro
 [^37]: **La.** Cfr. B. Albert., hic a. 11.
 
     **En.** Cf. B. Albert, here a. 11.
+
+## Notes
+
+**Settled 2026-12-23.** n. 32 confirmed, p. 353, from the archive page image.

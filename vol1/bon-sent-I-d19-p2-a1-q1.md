@@ -90,7 +90,7 @@ Unde quod totum removeatur a partibus et non[^23] differat, hoc non est ratione 
 
 Pro solut. ad 4. notandum, quod numerus in divinis non habet plenam rationem numeri, quia etsi personae sunt distinctae per suas personales proprietates, tamen conveniunt in una numero essentia; sed numerus secundum plenam sui rationem importat numeratorum distinctionem in essentia. Unde tres unitates personales sunt quidem plures quam una, non tamen sunt plures vel plus in essentia; ita fere Richard. a Med., loc. infra cit. et ad mentem Seraphici Doctoris, cfr. infra d. 24. praecipue a. 3. q. 1.
 
-**III.** Scot., de hac q. et duabus seqq. Report. hic q. 3.[?] — S. Thom., hic q. 4. a. 1. — B. Albert., hic a. 12; S. p. I. tr. II. q. 47. m. 1. q. incid. — Petr. a Tar., hic q. 3. et 1. — Richard. a Med., hic a. 3. q. 1. — Aegid. R., hic 1. princ. q. 2. — Henr. Gand., S. a. 43. q. 1. a. 4. — Durand., de hac 1. et 4. q. hic q. 4. — Dionys. Carth., de hac et seqq. qq. hic q. 3.
+**III.** Scot., de hac q. et duabus seqq. Report. hic q. 5. — S. Thom., hic q. 4. a. 1. — B. Albert., hic a. 12; S. p. I. tr. II. q. 47. m. 1. q. incid. — Petr. a Tar., hic q. 3. et 1. — Richard. a Med., hic a. 3. q. 1. — Aegid. R., hic 1. princ. q. 2. — Henr. Gand., S. a. 43. q. 1. a. 4. — Durand., de hac 1. et 4. q. hic q. 4. — Dionys. Carth., de hac et seqq. qq. hic q. 3.
 
 ---
 
@@ -149,7 +149,7 @@ Hence [the fact] that the whole is removed from the parts and does not[^23] diff
 
 For the solution to [objection] 4 it must be noted that number in divine things does not have the full account of number, since although the persons are distinguished by their personal properties, nevertheless they agree in one essence numerically; but number, according to its full account, implies a distinction of the things numbered in essence. Hence three personal unities are indeed more than one, yet they are not more or greater in essence; thus, more or less, Richard of Mediavilla, loc. cit. below, and according to the mind of the Seraphic Doctor, cf. below d. 24, especially a. 3, q. 1.
 
-**III.** Scotus, on this question and the two following, *Reportata* here q. 3.[?] — St. Thomas, here q. 4, a. 1. — Bl. Albert, here a. 12; *Summa* p. I, tr. II, q. 47, m. 1, q. *incidens*. — Petrus a Tarantasia, here q. 3 and 1. — Richard of Mediavilla, here a. 3, q. 1. — Aegidius Romanus, here 1st *principium*, q. 2. — Henry of Ghent, *Summa* a. 43, q. 1, a. 4. — Durandus, on this 1 and 4 q. here q. 4. — Dionysius the Carthusian, on this and the following questions here q. 3.
+**III.** Scotus, on this question and the two following, *Reportata* here q. 5. — St. Thomas, here q. 4, a. 1. — Bl. Albert, here a. 12; *Summa* p. I, tr. II, q. 47, m. 1, q. *incidens*. — Petrus a Tarantasia, here q. 3 and 1. — Richard of Mediavilla, here a. 3, q. 1. — Aegidius Romanus, here 1st *principium*, q. 2. — Henry of Ghent, *Summa* a. 43, q. 1, a. 4. — Durandus, on this 1 and 4 q. here q. 4. — Dionysius the Carthusian, on this and the following questions here q. 3.
 
 ---
 
@@ -248,3 +248,7 @@ For the solution to [objection] 4 it must be noted that number in divine things 
 [^23]: **La.** Vat. perperam, quia argumentationi minus respondet, et absque auctoritate mss. et sex primarum edd. omittit *non*. Argumentationis summa in hoc est: ratio, quare totum i. e. Trinitas removetur a Patre, nec tamen ab ipso differt sicut totum a [parte, non est ratione constitutionis principaliter, sed ratione distinctionis].
 
     **En.** The Vatican wrongly, since it corresponds less to the argumentation, and without the authority of the manuscripts and the six first editions, omits *non*. The sum of the argumentation is this: the reason why the whole, i. e. the Trinity, is removed from the Father, yet does not differ from him as a whole [does] from [a part, is not principally by reason of constitution, but by reason of distinction].
+
+## Notes
+
+**Settled 2026-12-23.** Scotus reference in the scholion settled, p. 357, from the archive page image.

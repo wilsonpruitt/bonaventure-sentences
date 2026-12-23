@@ -182,9 +182,9 @@ in another way, insofar as it is a disposition of nobility; and according to thi
 
     **En.** Aristotle, *Categories*, ch. on *Quality*. Cf. also above p. 342, note 6.
 
-[^15]: **La.** Nempe forma aliqua accidentalis, secundum quam, ut ait Aristot., *de Praedicam.* c. de *Quali*, quales quidam esse dicuntur. — Et paulo infra dicit idem: *Qualia ergo dicuntur quae denominative a dictis qualitatibus dicuntur* (v. g. a *candore candidus* et a *grammatica grammaticus*). — Cod. T voci *denominans* praefigit particulam *ut*. Paulo post ex multis mss. ut FGHSTWYZ aa bb cum ed. 1 nomini *dispositio* praemisimus *est* loco *dicitur*, ac dein fide plurimorum codd. et ed. 1 substituimus *melior*[?] pro *nobilior*.
+[^15]: **La.** Nempe forma aliqua accidentalis, secundum quam, ut ait Aristot., *de Praedicam.* c. de *Quali*, quales quidam esse dicuntur. — Et paulo infra dicit idem: *Qualia ergo dicuntur quae denominative a dictis qualitatibus dicuntur* (v. g. a *candore candidus* et a *grammatica grammaticus*). — Cod. T voci *denominans* praefigit particulam *ut*. Paulo post ex multis mss. ut FGHSTWYZ aa bb cum ed. 1 nomini *dispositio* praemisimus *est* loco *dicitur*, ac dein fide plurimorum codd. et ed. 1 substituimus *melior* pro *nobilior*.
 
-    **En.** Namely, some accidental form, according to which, as Aristotle says, *Categories*, ch. on *Quale*, certain things are said to be of-a-certain-quality. — And a little below he says the same: *Things therefore are called of-a-quality which are said denominatively from the said qualities* (e.g., from *whiteness, white* and from *grammar, grammarian*). — Codex T prefixes to the word *denominans* the particle *ut*. A little later, from many manuscripts such as F, G, H, S, T, W, Y, Z, aa, bb, with edition 1, we have prefixed to the noun *dispositio* the word *est* in place of *dicitur*, and then on the faith of very many codices and edition 1 we have substituted *melior*[?] in place of *nobilior*.
+    **En.** Namely, some accidental form, according to which, as Aristotle says, *Categories*, ch. on *Quale*, certain things are said to be of-a-certain-quality. — And a little below he says the same: *Things therefore are called of-a-quality which are said denominatively from the said qualities* (e.g., from *whiteness, white* and from *grammar, grammarian*). — Codex T prefixes to the word *denominans* the particle *ut*. A little later, from many manuscripts such as F, G, H, S, T, W, Y, Z, aa, bb, with edition 1, we have prefixed to the noun *dispositio* the word *est* in place of *dicitur*, and then on the faith of very many codices and edition 1 we have substituted *melior* in place of *nobilior*.
 
 [^16]: **La.** Augustin., VI. *de Trin.* c. 8. n. 9. — In immediate sequenti propositione praestamus lectionem veram et contextui conformiorem, quam integre exhibent codd. XZ; Vat. cum ed. 1 et aliquibus mss. *ideo quaestio de qualitate spectat ad aequalitatem*, alii codd., inter quos est etiam cod. T, perperam *ideo quaestio de aequalitate spectat ad aequalitatem*, qui etiam cum edd. 1, 5 in principio responsionis incongrue ponunt *de aequalitate est loqui* pro *de qualitate* etc.
 
@@ -193,3 +193,7 @@ in another way, insofar as it is a disposition of nobility; and according to thi
 [^17]: **La.** Vide d. 19. p. I. q. 1. et 2. — Cfr. et B. Albert., hic a. 6. in fine et S. Thom., hic in expos. lit.
 
     **En.** See d. 19, p. I, qq. 1 and 2. — Cf. also B. Albert, here a. 6, at the end, and St. Thomas, here in the *expositio litterae*.
+
+## Notes
+
+**Settled 2026-12-23.** n. 15 confirmed, p. 376, from the archive page image.

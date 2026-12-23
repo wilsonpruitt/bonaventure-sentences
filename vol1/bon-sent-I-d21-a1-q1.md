@@ -38,9 +38,9 @@ Quod autem vere addatur huic termino *Deus* a parte subiecti, ostenditur hoc mod
 
 1. Per suam expositionem, quae est: *solus Deus est Pater*, id est[^3] *non alius quam Deus est Pater*: ergo *solus Deus est Pater*. Et quod sit ista eius expositio, hoc habetur et a communi usu et a Philosopho[^4], qui dicit, quod «*solus* idem est quod *non cum alio*».
 
-2. Item, hoc videtur a convertibili, quoniam istae duae convertuntur: *nihil praeter Petrum currit*, ergo *solus Petrus currit*: ergo et istae duae: *nihil praeter Deum est Pater*, et *solus Deus est Pater*. Sed prima est vera, quia haec est falsa: *nihil est Pater*, et non habet instantiam nisi in Deo[^5]: ergo etc.
+2. Item, hoc[^5] videtur a convertibili, quoniam istae duae convertuntur: *nihil praeter Petrum currit*, ergo *solus Petrus currit*: ergo et istae duae: *nihil praeter Deum est Pater*, et *solus Deus est Pater*. Sed prima est vera, quia haec est falsa: *nihil est Pater*, et non habet instantiam nisi in Deo[^7]: ergo etc.
 
-3. Item, a quocumque removetur[^6] quod est in plus, removetur quod est in minus[^7]; sed esse Deum est in plus quam esse Patrem: ergo a quocumque removetur Deus, et Pater. Sed quaecumque sic se habent, quod a quocumque removetur unum, et alterum, unum praecise praedicatur de altero, nec habet instantiam: ergo Pater praecise praedicatur de Deo; sed si praecise, ergo cum exclusione: ergo etc.
+3. Item, a quocumque removetur quod est in plus, removetur quod est in minus[^6]; sed esse Deum est in plus quam esse Patrem: ergo a quocumque removetur Deus, et Pater. Sed quaecumque sic se habent, quod a quocumque removetur unum, et alterum, unum praecise praedicatur de altero, nec habet instantiam: ergo Pater praecise praedicatur de Deo; sed si praecise, ergo cum exclusione: ergo etc.
 
 **Contra:**
 
@@ -56,13 +56,13 @@ Quod autem vere addatur huic termino *Deus* a parte subiecti, ostenditur hoc mod
 
 > **Conclusio.** *Terminus solus in divinis non dicitur categorematice, ut idem sensus sit ac solitarius; bene autem dicitur syncategorematice respectu praedicati cum substantialis, tum personalis.*
 
-**Respondeo:** Dicendum, quod haec dictio *solus* potest esse categorema, vel syncategorema[^10]. Secundum quod est categorema, sic est nomen adiectivum, absolute[^11] ponens rem suam circa suum substantivum, et res sua est solitudo. Unde tantum valet sic *solus* quantum[^12] *solitarius*. Et quia solitudo nullo modo recipitur in divinis quantum ad substantiam, quia est in multis personis, hoc nomen *solus* non recipitur in divinis cum terminis[^13] substantialibus, sicut ostendit prima ratio.
+**Respondeo:** Dicendum, quod haec dictio *solus* potest esse categorema, vel syncategorema[^10]. Secundum quod est categorema, sic est nomen adiectivum, absolute ponens rem suam circa suum substantivum, et res sua est solitudo. Unde tantum valet sic *solus* quantum[^12] *solitarius*. Et quia solitudo nullo modo recipitur in divinis quantum ad substantiam, quia est in multis personis, hoc nomen *solus* non recipitur in divinis cum terminis[^13] substantialibus, sicut ostendit prima ratio.
 
-Si autem accipiatur[^14] in quantum est syncategorema, sic privat associationem et importat aliquam negationem. Et sic, cum aliquod praedicatum et substantiale et personale praecise dicatur[^15] de nomine substantiali, sic vere dicitur in divinis et respectu praedicati[^16] substantialis, ut cum dicitur: *solus Deus creat*, et respectu personalis, ut cum dicitur: *solus Deus est Pater*.
+Si autem accipiatur[^14] in quantum est syncategorema, sic privat associationem et importat aliquam negationem. Et sic, cum aliquod praedicatum et substantiale et personale praecise dicatur[^15] de nomine substantiali, sic vere dicitur in divinis et respectu praedicati substantialis, ut cum dicitur: *solus Deus creat*, et respectu[^16] personalis, ut cum dicitur: *solus Deus est Pater*.
 
 1. Ad illud ergo quod obiicitur de *albo*, quod ponit rem suam circa substantivum; dicendum, quod non est simile, secundum quod hoc nomen *solus* tenetur syncategorematice; quia *albus* est dispositio subiecti absoluta, unde absolute ponit rem suam circa terminum, sed *solus* ratione negationis non absolute; et ideo non ponit solitudinem, sed praecisionem.
 
-2. Ad illud quod obiicitur secundo, quod terminus substantialis debet reddere locutionem veram pro aliqua persona; dicendum, quod terminus, cui additur exclusio, respectum habet ad praedicatum, et respectum habet ad exclusionem; et licet respectu praedicati possit habere suppositionem personalem, ut cum dicitur: *solus homo currit*; tamen regula est apud sophistas[^17], quod per comparationem ad dictionem exclusivam talis terminus habet suppositionem simplicem, unde nullo modo licet descendere. Et hoc est quod dicitur in libro *de Regulis fidei*[^18], quod dictio exclusiva facit exclusionem quantum ad genus rei, non quantum ad rem generis, quia ratione formae communis, quae est genus rei, non ratione suppositi, quod est res generis.
+2. Ad illud quod obiicitur secundo, quod terminus substantialis debet *reddere locutionem veram*[^p380-7] pro aliqua persona; dicendum, quod terminus, cui additur exclusio, respectum habet ad praedicatum, et respectum habet ad exclusionem; et licet respectu praedicati possit habere suppositionem personalem, ut cum dicitur: *solus homo currit*; tamen regula est apud sophistas[^17], quod per comparationem ad dictionem exclusivam talis terminus habet suppositionem simplicem, unde nullo modo licet descendere. Et hoc est quod dicitur in libro *de Regulis fidei*[^18], quod dictio exclusiva facit exclusionem quantum ad genus rei, non quantum ad rem generis, quia ratione formae communis, quae est genus rei, non ratione suppositi, quod est res generis.
 
 3. Ad illud quod obiicitur ultimo, quod conversa est falsa; dicendum, quod illa non est sua conversa; quia ista: *solus Deus est Pater*, habet intellectum affirmativae, scilicet *Deus est Pater*, et haec convertitur simpliciter; et habet rationem[^19] negativae huius: *nullus alius a Deo est Pater*, et haec similiter convertitur simpliciter; sed haec non est sua conversa: *nullus alius a Patre est Deus*, sed haec: *nihil quod est Pater, est aliud a Deo*. Idem enim, quod subiiciebatur in prima, debet praedicari in secunda; et sic patet illud.
 
@@ -98,9 +98,9 @@ That [an exclusive word] is truly added to this term *God* on the side of the su
 
 1. By its own exposition, which is: *God alone is the Father*, that is[^3], *no other than God is the Father*: therefore *God alone is the Father*. And that this is its exposition is had both from common usage and from the Philosopher[^4], who says that «*alone* is the same as *not with another*».
 
-2. Likewise, this is seen from the convertible: since these two are converted: *nothing besides Peter runs*, therefore *Peter alone runs*: therefore also these two: *nothing besides God is the Father*, and *God alone is the Father*. But the first is true, since this is false: *nothing is the Father*, and it has no instance except in God[^5]: therefore etc.
+2. Likewise, this[^5] is seen from the convertible: since these two are converted: *nothing besides Peter runs*, therefore *Peter alone runs*: therefore also these two: *nothing besides God is the Father*, and *God alone is the Father*. But the first is true, since this is false: *nothing is the Father*, and it has no instance except in God[^7]: therefore etc.
 
-3. Likewise, from whatever there is removed[^6] that which is in the more, there is removed that which is in the less[^7]; but to be God is in the more than to be the Father: therefore from whatever God is removed, the Father also is removed. But whatever things so stand, that from whatever the one is removed, the other also is removed, the one is precisely predicated of the other, nor has any [counter-]instance: therefore Father is precisely predicated of God; but if precisely, therefore with exclusion: therefore etc.
+3. Likewise, from whatever there is removed that which is in the more, there is removed that which is in the less[^6]; but to be God is in the more than to be the Father: therefore from whatever God is removed, the Father also is removed. But whatever things so stand, that from whatever the one is removed, the other also is removed, the one is precisely predicated of the other, nor has any [counter-]instance: therefore Father is precisely predicated of God; but if precisely, therefore with exclusion: therefore etc.
 
 **On the contrary:**
 
@@ -114,13 +114,13 @@ That [an exclusive word] is truly added to this term *God* on the side of the su
 
 > **Conclusion.** *The term* solus *in divine matters is not said categorematically, so as to have the same sense as* solitarius; *but it is well said syncategorematically with respect to a predicate, both substantial and personal.*
 
-**I respond:** It must be said that this word *solus* can be a *categorema* or a *syncategorema*[^10]. Insofar as it is a *categorema*, it is then an adjectival noun, absolutely[^11] positing its own thing concerning its substantive, and its thing is solitude. Hence *solus* taken thus has the same value as[^12] *solitarius*. And since solitude is in no way received in divine matters as to substance, since it [the substance] is in many persons, this name *solus* is not received in divine matters with substantial terms[^13], as the first reason shows.
+**I respond:** It must be said that this word *solus* can be a *categorema* or a *syncategorema*[^10]. Insofar as it is a *categorema*, it is then an adjectival noun, absolutely positing its own thing concerning its substantive, and its thing is solitude. Hence *solus* taken thus has the same value as[^12] *solitarius*. And since solitude is in no way received in divine matters as to substance, since it [the substance] is in many persons, this name *solus* is not received in divine matters with substantial terms[^13], as the first reason shows.
 
-If, however, it is taken[^14] insofar as it is a *syncategorema*, in this way it deprives [of] association and imports some negation. And thus, since some predicate, both substantial and personal, is precisely said[^15] of a substantial name, in this way it is truly said in divine matters both with respect to a substantial predicate[^16], as when it is said: *God alone creates*, and with respect to a personal one, as when it is said: *God alone is the Father*.
+If, however, it is taken[^14] insofar as it is a *syncategorema*, in this way it deprives [of] association and imports some negation. And thus, since some predicate, both substantial and personal, is precisely said[^15] of a substantial name, in this way it is truly said in divine matters both with respect to a substantial predicate, as when it is said: *God alone creates*, and with respect to[^16] a personal one, as when it is said: *God alone is the Father*.
 
 1. To that, then, which is objected concerning *the white*, that it posits its own thing concerning the substantive; it must be said that it is not similar, insofar as this name *solus* is taken syncategorematically; since *whiteness* is an absolute disposition of the subject, whence it absolutely posits its own thing concerning the term, but *solus* by reason of negation [does so] not absolutely; and therefore it does not posit solitude, but precision.
 
-2. To that which is objected secondly, that a substantial term ought to render the locution true for some person; it must be said that the term to which an exclusion is added has a relation to the predicate, and has a relation to the exclusion; and although in respect of the predicate it can have personal supposition, as when it is said: *only a man runs*; nevertheless the rule among the sophists[^17] is that, by comparison to the exclusive word, such a term has *simple* supposition, whence in no way is it permitted to descend [to instances]. And this is what is said in the book *On the Rules of Faith*[^18], that an exclusive word makes exclusion as to the *genus of the thing*, not as to the *thing of the genus*, since [it operates] by reason of the common form, which is the genus of the thing, not by reason of the supposit, which is the thing of the genus.
+2. To that which is objected secondly, that a substantial term ought to *render the locution true*[^p380-7] for some person; it must be said that the term to which an exclusion is added has a relation to the predicate, and has a relation to the exclusion; and although in respect of the predicate it can have personal supposition, as when it is said: *only a man runs*; nevertheless the rule among the sophists[^17] is that, by comparison to the exclusive word, such a term has *simple* supposition, whence in no way is it permitted to descend [to instances]. And this is what is said in the book *On the Rules of Faith*[^18], that an exclusive word makes exclusion as to the *genus of the thing*, not as to the *thing of the genus*, since [it operates] by reason of the common form, which is the genus of the thing, not by reason of the supposit, which is the thing of the genus.
 
 3. To that which is objected last, that the converse is false; it must be said that that is not its converse; since this: *God alone is the Father*, has the sense of an affirmative, namely *God is the Father*, and this is converted simply; and it has the character[^19] of this negative: *no other than God is the Father*, and this likewise is converted simply; but this is not its converse: *no other than the Father is God*, but rather this: *nothing which is the Father is other than God*. For the same [term], which was placed as subject in the first, ought to be predicated in the second; and so that is plain.
 
@@ -162,62 +162,66 @@ If, however, it is taken[^14] insofar as it is a *syncategorema*, in this way it
 
     **En.** Book II of the *Sophistical Refutations*, c. 3 (c. 22). — A little above, on the authority of many codices such as *AGHIKRXY aa ee Π* and ed. 1, we have added *et* ("and") after *habetur*.
 
-[^5]: **La.** In codd. *VX* additur *enim*[?]; mox in codd. *SY* pro *a* ponitur *ex*.
+[^5]: **La.** In codd. V X additur *idem*, et mox in codd. S Y pro *a* ponitur *ex*.
 
-    **En.** In codices *VX* [the word *enim* (?)] is added; further on, in codices *SY*, in place of *a*, *ex* is put.
+    **En.** In codices V, X *idem* ("the same") is added, and soon after in codices S, Y, *ex* is put in place of *a*.
 
 [^6]: **La.** Cfr. supra d. 19. p. I. q. 4. arg. 1. ad opp. — In hac propositione auctoritate antiquiorum mss. et ed. 1 expunximus post *removetur* in Vat. additum *hoc*.
 
     **En.** Cf. above d. 19, p. I, q. 4, arg. 1 to the opposite. — In this proposition, on the authority of the older manuscripts and ed. 1, we have expunged *hoc* ("this"), added in the Vatican [edition] after *removetur*.
 
-[^7]: **La.** Aristot., II. *Prior.* c. 26. (c. 28.) propositio propositioni contraria. — Sensus igitur verborum *et non habet instantiam nisi in Deo* est: propositio huic falsae propositioni: *nihil est Pater*, contraria et vera est: *nonnisi seu solus Deus est Pater*; quod sic patet, si haec: *nihil est Pater* est falsa, ergo haec erit vera: *aliquid est Pater*; ergo vel creatura vel Deus; non creatura seu nihil extra Deum, ut constat; ergo solus Deus. — Paulo ante Vat. praeter fidem multorum mss. ut *AFGHSTXY* etc. et ed. 1 *ergo solus Deus Pater* loco *et: solus Deus est Pater*.
+[^7]: **La.** Aristot., II. *Prior.* c. 26. (c. 28.) ait: *Instantia autem est propositio propositioni contraria.* — Sensus igitur verborum *et non habet instantiam nisi in Deo* est: propositio huic falsae propositioni: *nihil est Pater*, contraria et vera est: *nonnisi seu solus Deus est Pater*; quod sic patet, si haec: *nihil est Pater* est falsa, ergo haec erit vera: *aliquid est Pater*; ergo vel creatura vel Deus; non creatura seu nihil extra Deum, ut constat; ergo solus Deus. — Paulo ante Vat. praeter fidem multorum mss. ut *AFGHSTXY* etc. et ed. 1 *ergo solus Deus Pater* loco *et: solus Deus est Pater*.
 
-    **En.** Aristotle, *Prior Analytics* II, c. 26 (c. 28): "a proposition contrary to a proposition." — The sense, therefore, of the words *and it has no instance except in God* is this: the proposition contrary to this false proposition: *nothing is the Father*, and [which is] true, is: *none but* — that is, *only* — *God is the Father*; which is plain thus: if this: *nothing is the Father* is false, therefore this will be true: *something is the Father*; therefore either a creature or God; not a creature, that is, nothing outside God, as is plain; therefore God alone. — A little before, the Vatican [edition], against the authority of many manuscripts such as *AFGHSTXY* etc. and ed. 1, [reads] *ergo solus Deus Pater* in place of *et: solus Deus est Pater*.
+    **En.** Aristotle, *Prior Analytics* II, c. 26 (c. 28), says: "Now an instance is a proposition contrary to a proposition." — The sense, therefore, of the words *and it has no instance except in God* is this: the proposition contrary to this false proposition: *nothing is the Father*, and [which is] true, is: *none but* — that is, *only* — *God is the Father*; which is plain thus: if this: *nothing is the Father* is false, therefore this will be true: *something is the Father*; therefore either a creature or God; not a creature, that is, nothing outside God, as is plain; therefore God alone. — A little before, the Vatican [edition], against the authority of many manuscripts such as *AFGHSTXY* etc. and ed. 1, [reads] *ergo solus Deus Pater* in place of *et: solus Deus est Pater*.
 
 [^8]: **La.** Libr. IV. *de Trin.* n. 18: *Nobis quoque nec solitarius tantum nec diversus est confitendus*.
 
     **En.** Book IV *On the Trinity*, n. 18: *To us also [God] is to be confessed neither as merely solitary nor as diverse*.
 
-[^9]: **La.** Cfr. supra d. 1. q. I. — Paulo infra Vat. cum cod. *cc*, sed contra ceteros codd. et ed. 1, *solum uni* pro *uni soli*.
+[^9]: **La.** Cfr. supra d. 4. q. 4. — Paulo infra Vat. cum cod. *cc*, sed contra ceteros codd. et ed. 1, *solum uni* pro *uni soli*.
 
-    **En.** Cf. above d. 1, q. I. — A little below, the Vatican [edition] with cod. *cc*, but against the other codices and ed. 1, [reads] *solum uni* in place of *uni soli*.
+    **En.** Cf. above d. 4, q. 4. — A little below, the Vatican [edition] with cod. *cc*, but against the other codices and ed. 1, [reads] *solum uni* in place of *uni soli*.
 
-[^10]: **La.** Plures codd. ut *BDQS* cum ed. 1 hic et in sequentibus *categorematica* vel *syncategorematica*, prout scil. *solus* se ipso sine additione alterius termini vel tantum iunctus alteri aliquid determinate significat.
+[^10]: **La.** Plures codd. ut *BDQS* cum ed. 1 hic et in sequentibus *categorematica* vel *syncategorematica*, prout scil. *solus* se ipso sine additione alterius termini vel tantum iunctus alteri aliquid determinate significat. Paulo infra Vat. contra fere omnes codd. et ed. 1 *absolutum* pro *absolute*.
 
-    **En.** Several codices such as *BDQS* with ed. 1 [read] here and in what follows *categorematica* or *syncategorematica*, that is, insofar as *solus* by itself without the addition of another term, or only joined to another, signifies something determinately.
+    **En.** Several codices such as *BDQS* with ed. 1 [read] here and in what follows *categorematica* or *syncategorematica*, that is, insofar as *solus* by itself without the addition of another term, or only joined to another, signifies something determinately. A little below, the Vatican edition, against nearly all codices and ed. 1, reads *absolutum* in place of *absolute*.
 
-[^11]: **La.** Paulo infra Vat. contra fere omnes codd. et ed. 1 *absolutum* pro *absolute*.
+[^12]: **La.** Vat. cum cod. cc perperam *hic*. Mox post primum *quantum* in cod. I repetitur *valet*.
 
-    **En.** A little below, the Vatican [edition], against nearly all codices and ed. 1, [reads] *absolutum* in place of *absolute*.
+    **En.** The Vatican edition with codex cc wrongly reads *hic* ("here"). Soon after, following the first *quantum*, codex I repeats *valet* ("is worth").
 
-[^12]: **La.** Vat. cum cod. *cc* interponit *hic*. Mox post primum *quantum* in cod. 1 repetitur *valet*.
+[^13]: **La.** Ex antiquioribus mss. et ed. 1 supplevimus *cum terminis*, quae verba minus bene absunt a Vat. et cod. *cc*. Paulo ante cod. *bb* post *quia est* repetit *substantia*, et cod. Y post *personis* addit *ideo*.
 
-    **En.** The Vatican [edition] with cod. *cc* interposes *hic* ("here"). Soon after, after the first *quantum*, in cod. 1 *valet* ("is worth") is repeated.
+    **En.** From the older manuscripts and ed. 1 we have supplied *cum terminis* ("with terms"), which words, less well, are absent from the Vatican [edition] and cod. *cc*. A little before, cod. *bb*, after *quia est*, repeats *substantia*, and cod. Y, after *personis*, adds *ideo* ("therefore").
 
-[^13]: **La.** Ex antiquioribus mss. et ed. 1 supplevimus *cum terminis*, quae verba minus bene absunt a Vat. et cod. *cc*. Paulo ante cod. *bb* post *quia est* repetit *substantia*, et cod. *V* post *personis* addit *vero*.
+[^14]: **La.** Cod. X *accipitur*.
 
-    **En.** From the older manuscripts and ed. 1 we have supplied *cum terminis* ("with terms"), which words, less well, are absent from the Vatican [edition] and cod. *cc*. A little before, cod. *bb*, after *quia est*, repeats *substantia*, and cod. *V*, after *personis*, adds *vero* ("indeed").
-
-[^14]: **La.** Cod. *X* *arripitur*.
-
-    **En.** Cod. *X* [reads] *arripitur* ("is seized").
+    **En.** Cod. X [reads] *accipitur* ("is taken").
 
 [^15]: **La.** Cod. *T* *praedicatur*.
 
     **En.** Cod. *T* [reads] *praedicatur* ("is predicated").
 
-[^16]: **La.** In cod. *V* repetitur *praedicati*. Mox post *Pater* cod. *X* adiicit: *ut est ille qui est solus Deus est Pater*.
+[^16]: **La.** In cod. *V* repetitur *praedicati*. Mox post *Pater* cod. *X* adiungit: *id est ille qui est solus Deus est Pater*.
 
-    **En.** In cod. *V* the word *praedicati* ("of the predicate") is repeated. Soon after, after *Pater*, cod. *X* adds: *ut est ille qui est solus Deus est Pater* ("as it is that one who is: God alone is the Father").
+    **En.** In cod. *V* the word *praedicati* ("of the predicate") is repeated. Soon after, after *Pater*, cod. *X* adds: *id est ille qui est solus Deus est Pater* ("that is, he who is God alone is the Father").
 
-[^17]: **La.** De hoc[?] loquuntur etiam supra d. 1. q. I. in Scholio, ubi et plura invenies de suppositione praedicati et simplici ac de [...][?] — Intellige in sensu bono, scil. homines, qui eruditi et doctores sunt in logica; in eodem sensu occurrit apud S. Thomam, S. p. I. q. 31. a. 3. ad 3. — Regula, quam adducit S. Doctor, invenitur in Summula Petri Hispani, Tract. de Suppositionibus, in subdivisione suppositionis simplicis, ubi hoc adducit exemplum: «Omne animal praeter hominem est irrationale; ibi iste terminus *hominem*, simplicem habet suppositionem, quia non licet fieri descensum sub ipso; unde non sequitur: *omne animal praeter hominem est irrationale, ergo omne animal praeter hunc hominem est irrationale*» etc. — Paulo infra ed. 1 *confusam immobilem* loco *simplicem*; vide Petrum Hispanum *confusam confusam*[?], cui opponitur *confusa mobilis* seu *distributiva*.
+[^p380-7]: **La.** De hac locutione vide supra d. 4. q. 1. in Scholio, ubi et plura invenies de suppositione *personali* et *simplici* ac de *descensu*, de quibus paulo infra loquitur S. Doctor.
 
-    **En.** On this[?] [the editors] also speak above at d. 1, q. I in the Scholion, where you will find more concerning the supposition of the predicate and *simple* [supposition] and concerning [...][?]. — Understand [*sophistae*] in a good sense, namely men who are learned and doctors in logic; it occurs in the same sense in St. Thomas, *Summa* p. I, q. 31, a. 3, ad 3. — The rule which the Holy Doctor adduces is found in the *Summulae* of Peter of Spain, Tract *On Suppositions*, in the subdivision of *simple supposition*, where he adduces this example: «Every animal besides man is irrational; there that term *hominem* has simple supposition, since no descent can be made under it; whence it does not follow: *every animal besides man is irrational, therefore every animal besides this man is irrational*» etc. — A little below, ed. 1 [reads] *confusam immobilem* in place of *simplicem*; see Peter of Spain, *confusam confusam*[?], to which is opposed *confusa mobilis*, that is, *distributiva*.
+    **En.** On this expression see above d. 4, q. 1, in the Scholion, where you will also find more concerning *personal* and *simple* supposition and concerning *descent*, of which the Holy Doctor speaks a little below.
+
+[^17]: **La.** Intellige in sensu bono, scil. homines, qui eruditi et doctores sunt in logica; in eodem sensu occurrit apud S. Thomam, S. p. I. q. 31. a. 3. ad 3. — Regula, quam adducit S. Doctor, invenitur in Summula Petri Hispani, Tract. de Suppositionibus, in subdivisione suppositionis simplicis, ubi hoc adducit exemplum: «Omne animal praeter hominem est irrationale; ibi iste terminus *hominem*, simplicem habet suppositionem, quia non licet fieri descensum sub ipso; unde non sequitur: *omne animal praeter hominem est irrationale, ergo omne animal praeter hunc hominem est irrationale*» etc. — Paulo infra ed. 1 *confusam immobilem* pro *simplicem*; vide Petrum Hispanum loco cit., et nota *suppositionem confusam immobilem* dici etiam *confusam tantum*, cui opponitur *confusa mobilis seu distributiva*.
+
+    **En.** Understand [*sophistae*] in a good sense, namely men who are learned and doctors in logic; it occurs in the same sense in St. Thomas, *Summa* p. I, q. 31, a. 3, ad 3. — The rule which the Holy Doctor adduces is found in the *Summulae* of Peter of Spain, Tract *On Suppositions*, in the subdivision of *simple supposition*, where he adduces this example: «Every animal besides man is irrational; there that term *hominem* has simple supposition, since no descent can be made under it; whence it does not follow: *every animal besides man is irrational, therefore every animal besides this man is irrational*» etc. — A little below, ed. 1 [reads] *confusam immobilem* in place of *simplicem*; see Peter of Spain in the place cited, and note that *confused immobile supposition* is also called *merely confused*, to which is opposed *confused mobile* or *distributive* supposition.
 
 [^18]: **La.** Alanus ab Insulis, in libro: *Theologicae regulae*, reg. 29.
 
     **En.** Alan of Lille, in the book *Theological Rules*, rule 29.
 
-[^19]: **La.** Vat. praeter fidem mss. et ed. 1 habet *etiam intellectum* pro *et habet rationem*.
+[^19]: **La.** Vat. praeter fidem mss. et ed. 1 *habet etiam intellectum* pro *et habet rationem*.
 
     **En.** The Vatican [edition], against the authority of the manuscripts and ed. 1, has *etiam intellectum* ("also the understanding") in place of *et habet rationem* ("and has the character").
+
+## Notes
+
+**Settled 2026-12-23.** nn. 5-7 put at their printed places, nn. 9-17 corrected, n. 7 of p. 380 given apart from n. 8 (n. 17 here), pp. 379-380, from the archive page image.

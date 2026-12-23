@@ -74,21 +74,21 @@ Quoniam igitur in divinis uterque respectus reperitur; nam persona procedens res
 
 *Ad 1.* Ad illud ergo quod obiicitur in contrarium, quod processio dicit elongationem; dicendum, quod hoc verum est in creaturis, in quibus per approximationem ad terminum *ad quem* fit elongatio a termino *a quo* propter sui finitatem et circumscriptionem et distantiam; et[^13] sic non est in Deo.
 
-*Ad 2.* Ad illud quod obiicitur, quod dicit motum in creaturis; dicendum, quod non transfertur ratione motus, quem dicit, sed ratione duplicis respectus, qui, quamvis non possit esse in creaturis sine motu propter imperfectionem, nihilominus tamen est in Creatore.
+*Ad 2.* Ad illud quod obiicitur, quod[^14] dicit motum in creaturis; dicendum, quod non transfertur ratione motus, quem dicit, sed ratione duplicis respectus, qui, quamvis non possit esse in creaturis sine motu propter imperfectionem, nihilominus tamen est in Creatore.
 
 <!-- page 232 -->
 
 *Ad 3.* Ad illud quod obiicitur de creatione, dicendum, quod creatio de principali impositione dicit *exitum de nihilo*; et ideo nullo modo significatum eius potest in Deo salvari, nec proprie nec transsumtive; non sic autem est de generatione et processione.
 
-*Ad 4.* Ad illud quod obiicitur, quod nec causalis nec localis; dicendum, quod immo *ad modum causalis* convenientiam habet processio in divinis cum locali. Nam causalis processio uno modo terminatur in procedente, et ita[^14] quod nihil ultra respicit, ut cum dicitur: *filius procedit a patre*; alio modo, prout effectus respicit aliquem ut terminum; et sic procedit amor ab amante in amatum, et aliquo modo convenit cum processione locali, quia respicit terminum *ad quem*; aliquo modo differt, quia non respicit, tanquam in illo recipiatur, sed tanquam obiectum. Et quoniam respectus et emanatio vere reperiuntur in divinis, hinc est, quod illa emanatio dicitur ad similitudinem emanationis causalis. Sed similitudo localis processionis ibi non cadit nisi longinque; et ideo Graeci decepti sunt.
+*Ad 4.* Ad illud quod obiicitur, quod nec causalis nec localis; dicendum, quod immo *ad modum causalis*. Et causalis uno modo convenientiam habet cum locali. Nam causalis processio *uno* modo terminatur in procedente, et ita[^p232-1], quod nihil ultra respicit, ut cum dicitur: *filius procedit a patre*; alio modo, prout effectus respicit aliquem ut terminum; et sic procedit amor ab amante in amatum, et[^p232-2] aliquo modo convenit cum processione locali, quia respicit terminum *ad quem*; aliquo modo differt, quia non respicit, tanquam in illo recipiatur, sed tanquam obiectum. Et quoniam respectus et emanatio vere reperiuntur in divinis, hinc est, quod illa emanatio dicitur ad similitudinem emanationis causalis. Sed similitudo localis processionis ibi non cadit nisi longinque; et ideo Graeci decepti sunt.
 
-Et ad illud, quod processio localis est perfectior; dicendum, quod processio localis semper habet imperfectionem coniunctam de ratione nominis; non sic originalis. Et verum est, quod perfectior est inter motus; sed processio in divinis non dicit motum, sed *originem sine motu et mutatione*, sicut supra dictum est de generatione.
+Et ad illud, quod processio localis est perfectior; dicendum, quod processio localis semper habet imperfectionem coniunctam de[^p232-3] ratione nominis; non sic originalis. Et verum est, quod perfectior est inter motus; sed processio in divinis non dicit motum, sed *originem sine motu et mutatione*, sicut supra dictum est de generatione[^p232-4].
 
 ### SCHOLION.
 
-**I.** Ratio processionis in creaturis continet essentialiter duplicem respectum, scilicet *ad terminum a quo* et *ad terminum ad quem*. Hi respectus per se nullam important imperfectionem, unde etiam in divinis poni possunt. Secundario vero et per accidens (« hoc ei accidit, » ut dicit S. Doctor) processio in creaturis importat imperfectiones, nempe tum mutationem seu motum *principii a quo*, tum elongationem *termini ad quem*. Hae imperfectiones excludi debent a processione in divinis. Circa hanc distinctionem et aliam in solut. ad i. positam cfr. Alex. Hal., S. p. 1. q. 43. m. i. in corp.
+**I.** Ratio processionis in creaturis continet essentialiter duplicem respectum, scilicet *ad terminum a quo* et *ad terminum ad quem*. Hi respectus per se nullam important imperfectionem, unde etiam in divinis poni possunt. Secundario vero et per accidens (« hoc ei accidit, » ut dicit S. Doctor) processio in creaturis importat imperfectiones, nempe tum mutationem seu motum *principii a quo*, tum elongationem *termini ad quem*. Hae imperfectiones excludi debent a processione in divinis. Circa hanc distinctionem et aliam in solut. ad 4. positam cfr. Alex. Hal., S. p. I. q. 43. m. 4. in corp.
 
-**II.** Conclusio pertinet ad fidem. Cfr. Alex. Hal., loc. cit. — Scot., pro hac et duabus seqq. in *Oxon.* et *Report.* hic q. 1. — S. Thom., hic q. 1. a. 1; *S.* I. q. 27. a. 1. — B. Albert., I. *Sent.* d. 11. a. 1; S. p. I. tr. 7. q. 31. m. i. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., hic q. 1. — Aegid. R., hic 4. princ. q. i. — Henr. Gand., de hac et seq. *S.* a. 61. q. 2. n. 6. seq. — Durand., hic q. 1. — Dionys. Carth., hic q. 2. — Biel, I. *Sent.* d. 11. q. 1.
+**II.** Conclusio pertinet ad fidem. Cfr. Alex. Hal., loc. cit. — Scot., pro hac et duabus seqq. in *Oxon.* et *Report.* hic q. 1. — S. Thom., hic q. 1. a. 1; *S.* I. q. 27. a. 1. — B. Albert., I. *Sent.* d. 11. a. 1; S. p. I. tr. 7. q. 31. m. 4. — Petr. a Tar., hic q. 1. a. 1. — Richard. a Med., hic q. 1. — Aegid. R., hic 1. princ. q. 1. — Henr. Gand., de hac et seq. *S.* a. 61. q. 2. n. 6. seq. — Durand., hic q. 1. — Dionys. Carth., hic q. 2. — Biel, I. *Sent.* d. 14. q. 1.
 
 ---
 
@@ -140,21 +140,21 @@ Since therefore in divine things both relations are found — for the proceeding
 
 *To 1.* To that which is objected to the contrary — that procession signifies withdrawal — it must be said that this is true in creatures, in which by approach to the term *to which* there comes about a withdrawal from the term *from which*, on account of their finitude, circumscription, and distance; and[^13] it is not so in God.
 
-*To 2.* To what is objected — that it signifies motion in creatures — it must be said that it is not transferred by reason of the motion which it signifies, but by reason of the twofold relation, which, although it cannot be in creatures without motion on account of imperfection, nonetheless is in the Creator.
+*To 2.* To what is objected — that[^14] it signifies motion in creatures — it must be said that it is not transferred by reason of the motion which it signifies, but by reason of the twofold relation, which, although it cannot be in creatures without motion on account of imperfection, nonetheless is in the Creator.
 
 <!-- page 232 -->
 
 *To 3.* To what is objected concerning creation, it must be said that creation in its principal imposition signifies *issuance from nothing*; and therefore its signification can in no way be saved in God, neither properly nor by transferred meaning; but it is not so concerning generation and procession.
 
-*To 4.* To what is objected — that neither causal nor local [procession applies] — it must be said that on the contrary, *in the manner of causal* procession, divine procession has a likeness with local. For causal procession in one mode terminates in the proceeder, in such a way[^14] that it looks no further, as when it is said: *the son proceeds from the father*; in another mode, insofar as the effect regards something as a term; and in this way love proceeds from the lover into the beloved, and in some manner agrees with local procession, since it regards a term *to which*; in another manner it differs, since it does not regard [the term] as if it were received in it, but as an object. And since relation and emanation are truly found in divine things, hence it is that the emanation [in God] is said in likeness to causal emanation. But the likeness of local procession does not fall there except remotely; and therefore the Greeks were deceived.
+*To 4.* To what is objected — that neither causal nor local [procession applies] — it must be said that on the contrary, [it is] *in the manner of causal* procession. And causal procession in one mode has an agreement with local. For causal procession in *one* mode terminates in the proceeder, and so[^p232-1] that it looks no further, as when it is said: *the son proceeds from the father*; in another mode, insofar as the effect regards something as a term; and in this way love proceeds from the lover into the beloved, and[^p232-2] in some manner agrees with local procession, since it regards a term *to which*; in another manner it differs, since it does not regard [the term] as if it were received in it, but as an object. And since relation and emanation are truly found in divine things, hence it is that the emanation [in God] is said in likeness to causal emanation. But the likeness of local procession does not fall there except remotely; and therefore the Greeks were deceived.
 
-And to the point that local procession is the more perfect, it must be said that local procession always has imperfection joined to it from the meaning of its name; not so the originative kind. And it is true that it is the more perfect among motions; but procession in divine things does not signify motion, but *origin without motion or change*, as was said above concerning generation.
+And to the point that local procession is the more perfect, it must be said that local procession always has imperfection joined to it from[^p232-3] the meaning of its name; not so the originative kind. And it is true that it is the more perfect among motions; but procession in divine things does not signify motion, but *origin without motion or change*, as was said above concerning generation[^p232-4].
 
 ### Scholion.
 
-**I.** The account of procession in creatures contains essentially a twofold relation, namely *to the term from which* and *to the term to which*. These relations of themselves entail no imperfection, hence they can also be posited in divine things. Secondarily, however, and by accident ("this is incidental to it," as the Holy Doctor says), procession in creatures imports imperfections, namely both change or motion *of the principle from which*, and withdrawal *of the term to which*. These imperfections must be excluded from procession in divine things. On this distinction and the other given in the response *to 1*, cf. Alexander of Hales, *Summa* p. 1, q. 43, m. i, in corp.
+**I.** The account of procession in creatures contains essentially a twofold relation, namely *to the term from which* and *to the term to which*. These relations of themselves entail no imperfection, hence they can also be posited in divine things. Secondarily, however, and by accident ("this is incidental to it," as the Holy Doctor says), procession in creatures imports imperfections, namely both change or motion *of the principle from which*, and withdrawal *of the term to which*. These imperfections must be excluded from procession in divine things. On this distinction and the other given in the response *to 4*, cf. Alexander of Hales, *Summa* p. I, q. 43, m. 4, in the body.
 
-**II.** The conclusion pertains to faith. Cf. Alexander of Hales, loc. cit. — Scotus, on this and the two following questions in *Oxon.* and *Report.* here, q. 1. — St. Thomas, here q. 1, a. 1; *Summa* I, q. 27, a. 1. — Bl. Albert, I *Sent.* d. 11, a. 1; *Summa* p. I, tr. 7, q. 31, m. i. — Peter of Tarentaise, here q. 1, a. 1. — Richard of Mediavilla, here q. 1. — Aegidius of Rome, here, 4. princ. q. i. — Henry of Ghent, on this and the following, *Summa* a. 61, q. 2, n. 6 ff. — Durandus, here q. 1. — Dionysius the Carthusian, here q. 2. — Biel, I *Sent.* d. 11, q. 1.
+**II.** The conclusion pertains to faith. Cf. Alexander of Hales, loc. cit. — Scotus, on this and the two following questions in *Oxon.* and *Report.* here, q. 1. — St. Thomas, here q. 1, a. 1; *Summa* I, q. 27, a. 1. — Bl. Albert, I *Sent.* d. 11, a. 1; *Summa* p. I, tr. 7, q. 31, m. 4. — Peter of Tarentaise, here q. 1, a. 1. — Richard of Mediavilla, here q. 1. — Aegidius of Rome, here, 1. princ. q. 1. — Henry of Ghent, on this and the following, *Summa* a. 61, q. 2, n. 6 ff. — Durandus, here q. 1. — Dionysius the Carthusian, here q. 2. — Biel, I *Sent.* d. 14, q. 1.
 
 ---
 
@@ -178,9 +178,9 @@ And to the point that local procession is the more perfect, it must be said that
 
     **En.** Codex K adds *est* a second time.
 
-[^5]: **La.** Aliqui codd. ut N cum ed. 1 *sed nec*.
+[^5]: **La.** Aliqui codd. ut I S T cum ed. 1 *sed nec*.
 
-    **En.** Some codices, such as N, with ed. 1, read *sed nec* ("but neither") in place of *nec*.
+    **En.** Some codices, such as I, S, T, with ed. 1, read *sed nec* ("but neither") in place of *nec*.
 
 [^6]: **La.** Ita antiquiores codd. cum ed. 1, quamvis plures falso *in aliis* pro *in alium*; Vat. autem cum cod. cc omittit verba *ergo est usque in alium*.
 
@@ -214,12 +214,30 @@ And to the point that local procession is the more perfect, it must be said that
 
     **En.** Ed. 1 reads *sed* ("but") in place of *et* ("and").
 
-[^14]: **La.** Vat. adiungit *processio*. Mox auctoritate vetustiorum mss. et ed. 1 supplevimus *quem dicit*, et circa finem solutionis *tameii* [recte: *tamen*].
+[^14]: **La.** Vat. adiungit *processio*. Mox auctoritate vetustiorum mss. et ed. 1 supplevimus *quem dicit*, et circa finem solutionis *tamen*.
 
     **En.** The Vatican edition adds *processio* ("procession"). Shortly after, on the authority of the older manuscripts and ed. 1, we have supplied *quem dicit* ("which it signifies"), and near the end of the solution *tamen* ("nonetheless").
+
+[^p232-1]: **La.** Supple: terminatur; Vat. cum cod. cc ad hanc suppletionem tollendam omittit *et*, quod praefigitur particulae *ita*, sed contra antiquiores codd. et ed. 1.
+
+    **En.** Supply: "terminates"; the Vatican edition with codex cc, to remove the need of supplying this, omits the *et* which is prefixed to the particle *ita*, but against the older codices and ed. 1.
+
+[^p232-2]: **La.** Aliqui codd. ut B T Y cum ed. 1 addunt *sic*.
+
+    **En.** Some codices such as B, T, Y, with ed. 1, add *sic* ("thus").
+
+[^p232-3]: **La.** Restituimus ex mss. et ed. 1 *de*.
+
+    **En.** We have restored *de* ("from") from the manuscripts and ed. 1.
+
+[^p232-4]: **La.** Dist. 9. q. 1.
+
+    **En.** Dist. 9, q. 1.
 
 ## Notes
 
 **Ambiguity flagged.** At the end of pro-argument 2 ("ergo a primo… in divinis vere et proprie est *[processio]*"), the OCR breaks across a column/page transition and drops the closing word. From the structure of the argument (predicate must complete *est…*) and the parallel with pro-argument 1's conclusion ("vere ergo et proprie est processio in divinis"), the lost word is almost certainly *processio*. Restored editorially in brackets and flagged in `manual-review/tier2-ambiguities.md`.
 
 **Doctrinal:** The respondeo turns on the distinction between (a) the *duplex respectus* (to *terminus a quo* and *ad quem*) which is essential to the *ratio processionis* and contains no imperfection, and (b) the secondary/accidental notes of *mutatio* and *elongatio* which arise only because the creaturely subject of procession is finite. Bonaventure can therefore predicate *processio* of God *vere, proprie et perfecte* — a stronger claim than the merely-analogous use Aquinas later endorses. This sets up Q.II–IV: whether *processio Spiritus sancti* is *generatio*, whether it really differs from generation, and whether the Holy Spirit may be called *ingenitus*.
+
+**Settled 2026-12-23.** Four notes of p. 232 put back, n. 14 moved to its printed place (p. 231), reply 4 and the scholion references corrected, from the archive page image.

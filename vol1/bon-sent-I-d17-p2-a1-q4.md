@@ -84,9 +84,9 @@ Stat etiam a parte augmentabilis, cum pervenit[^18] ad quantitatem perfectam. Se
 
 ### Scholion
 
-**I.** Hanc quaestionem alibi tractat S. Thomas, scil. III. Sent. d. 13. q. 1. a. 2. n. 1, altius in *Sum.* II. II. q. 24. a. 7., ubi inter alios Caietanus ad locum docet, eius verba in iis posse intelligi de gratia seu caritate aliud in superlativo gradu. Quod autem definitum est a Clemente V. in Concilio Viennensi (Clementinarum, cap. *Ad nostrum*, lib. V. tit. 3. n. 11. 12.) sententiam communem docere de Christo, animam eius habuisse summum gradum gratiae secundum quantitatem intensivam etc., satis ostendit, non dissentire eum a S. Bonav., qui (hic dub. 1.) de Christo idem profitetur cum communi meliorum Scholasticorum sententia, cui Durand. ubique pauci contradicunt.
+**I.** Hanc quaestionem S. Thom. aliter in Comment. hic q. 2. a. 4, aliter in *Sum.* II. II. q. 24. a. 7. solvere videtur. Nihilominus Caietanus ad loc. cit. recte asserit, quod «littera (S. Thomae) aliud in superficie prae se fert, et aliud in veritate docet», eiusque verba in hunc sensum explicat, quod tantum loquatur de caritate viae, de qua non potest esse dubium. Haeresis enim Beguardorum asserentium, talem in hac vita gradum perfectionis posse acquiri, ut aliquis in gratia seu caritate non possit amplius proficere, damnata est a Clemente V. in Concilio Viennensi (Clement. tit. *de haereticis*, cap. *Ad nostram*). Alibi vero S. Thom. (S. III. q. 7. a. 9. 11. 12.) sententiam communem docere videtur. Quod enim ibi (a. 9.) affirmat de Christo, animam eius habuisse summum gradum gratiae secundum quantitatem intensivam etc., satis ostendit, non dissentire eum a S. Bonav., qui (hic dub. 1.) de Christo idem profitetur cum communi meliorum Scholasticorum sententia, cui Durand. aliique pauci contradicunt.
 
-**II.** Alex. Hal., S. p. I. q. 21. m. 3. a. 8. 6. — Scot., in utroque scripto III. Sent. d. 13. q. 1. 2. 3. — B. Albert., I. Sent. d. 17. a. 3. — Petr. a Tar., hic q. 2. a. 4. (qui expresse sententiam S. Bonaventurae dicit esse «planiorem atque communiorem»). — Richard. a Med., hic a. 2. q. 1. — Aegid. R., hic 1. princ. q. 4. — Henr. Gand., Quodl. 5. q. 22. — Durand., hic q. 8. — Dionys. Carth., hic q. 8. — Biel, hic q. 8.
+**II.** Alex. Hal., S. p. I. q. 21. m. 3. a. 5. 6. — Scot., in utroque scripto III. Sent. d. 13. q. 1. 2. 3. — B. Albert., I. Sent. d. 44. a. 5. — Petr. a Tar., hic q. 2. a. 4. (qui expresse sententiam S. Bonaventurae dicit esse «planiorem atque communiorem»). — Richard. a Med., hic a. 2. q. 4. — Aegid. R., hic 1. princ. q. 4. — Henr. Gand., Quodl. 5. q. 22. — Durand., hic q. 9. — Dionys. Carth., hic q. 8. — Biel, hic q. 8.
 
 ---
 
@@ -141,9 +141,9 @@ It stops also from the side of the augmentable, when it has arrived[^18] at the 
 
 ### Scholion
 
-**I.** This question St. Thomas treats elsewhere, namely *III Sent.* d. 13, q. 1, a. 2, n. 1, more deeply in the *Summa* II–II, q. 24, a. 7, where among others Cajetan at the place teaches that his words can be understood concerning grace or charity in another, superlative, degree. Now what was defined by Clement V in the Council of Vienne (*Clementines*, ch. *Ad nostrum*, bk. V, tit. 3, nn. 11–12) — that the common opinion teaches concerning Christ, that his soul had the highest degree of grace according to intensive quantity, etc. — sufficiently shows that he does not dissent from St. Bonaventure, who (here, dub. 1) professes the same concerning Christ, with the common opinion of the better Scholastics, against which Durandus and a few others everywhere contradict.
+**I.** This question St. Thomas seems to resolve in one way in the *Commentary*, here q. 2, a. 4, and in another in the *Summa* II–II, q. 24, a. 7. Nevertheless Cajetan at the place cited rightly asserts that "the letter (of St. Thomas) presents one thing on the surface, and teaches another in truth," and explains his words in this sense, that he is speaking only of the charity of the way, concerning which there can be no doubt. For the heresy of the Beghards, who asserted that in this life such a degree of perfection can be acquired that one can make no further progress in grace or charity, was condemned by Clement V in the Council of Vienne (*Clementines*, tit. *On Heretics*, ch. *Ad nostram*). Elsewhere, however, St. Thomas (*Summa* III, q. 7, aa. 9, 11, 12) seems to teach the common opinion. For what he there (a. 9) affirms concerning Christ, that his soul had the highest degree of grace according to intensive quantity, etc., sufficiently shows that he does not dissent from St. Bonaventure, who (here, dub. 1) professes the same concerning Christ, with the common opinion of the better Scholastics, which Durandus and a few others contradict.
 
-**II.** Alexander of Hales, *Summa* p. I, q. 21, m. 3, a. 8, 6. — Scotus, in both writings on *III Sent.* d. 13, qq. 1, 2, 3. — Bl. Albert, *I Sent.* d. 17, a. 3. — Peter of Tarentaise, here q. 2, a. 4 (who expressly says the opinion of St. Bonaventure to be "plainer and more common"). — Richard of Mediavilla, here a. 2, q. 1. — Giles of Rome, here 1st princ., q. 4. — Henry of Ghent, *Quodl.* 5, q. 22. — Durandus, here q. 8. — Dionysius the Carthusian, here q. 8. — Biel, here q. 8.
+**II.** Alexander of Hales, *Summa* p. I, q. 21, m. 3, aa. 5, 6. — Scotus, in both writings on *III Sent.* d. 13, qq. 1, 2, 3. — Bl. Albert, *I Sent.* d. 44, a. 5. — Peter of Tarentaise, here q. 2, a. 4 (who expressly says the opinion of St. Bonaventure to be "plainer and more common"). — Richard of Mediavilla, here a. 2, q. 4. — Giles of Rome, here 1st princ., q. 4. — Henry of Ghent, *Quodl.* 5, q. 22. — Durandus, here q. 9. — Dionysius the Carthusian, here q. 8. — Biel, here q. 8.
 
 ---
 
@@ -254,3 +254,7 @@ It stops also from the side of the augmentable, when it has arrived[^18] at the 
 [^26]: **La.** Cod. T *nec ad illud mensuratur nec*; aliqui codd. ut A S V X cum ed. 1 perperam post *mensuram* adiiciunt *nec*.
 
     **En.** Codex T [reads] *nec ad illud mensuratur nec*; some codices such as A, S, V, X with edition 1 wrongly add *nec* after *mensuram*.
+
+## Notes
+
+**Settled 2026-12-23.** The scholion given as printed (n. I had been a paraphrase), p. 318, from the archive page image.

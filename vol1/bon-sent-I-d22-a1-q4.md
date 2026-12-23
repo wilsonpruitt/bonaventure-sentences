@@ -196,13 +196,13 @@ But those which import relation *from a consequent understanding* likewise are a
 
     **En.** Book I, c. 5, n. 8; according to the sense. The words of Augustine are: *For a name which would befit such excellence cannot easily be found, except that it is better said thus: This Trinity, one God from whom are all things, through whom are all things, in whom are all things; thus the Father and the Son and the Holy Spirit*, etc.
 
-[^9]: **La.** Plures codd. ut AIKMS etc., contradicente contextu, *sed* loco *nec*; Vat. cum paucis mss. *sed nec*; ceteri mss. cum ed. 1 exhibent lectionem in textum receptam. Mox post *incarnatus* codd. OX *addunte*[?], ac dein plures mss. ut AFHTV etc. cum edd. 1, 2, 3, 6 *complectitur* pro *complectatur*.
+[^9]: **La.** Plures codd. ut AIKMS etc., contradicente contextu, *sed* loco *nec*; Vat. cum paucis mss. *sed nec*; ceteri mss. cum ed. 1 exhibent lectionem in textum receptam. Mox post *incarnatus* codd. O X addunt *et*, ac dein plures mss. ut AFHTV etc. cum edd. 1, 2, 3, 6 *complectitur* pro *complectatur*.
 
-    **En.** Several codices such as A, I, K, M, S etc., the context contradicting, [read] *sed* in place of *nec*; the Vatican [edition] with a few manuscripts [reads] *sed nec*; the rest of the manuscripts together with ed. 1 exhibit the reading received into the text. Soon after, after *incarnatus*, codices O, X [read] *addunte*[?]; and then several manuscripts such as A, F, H, T, V etc. with editions 1, 2, 3, 6 [read] *complectitur* in place of *complectatur*.
+    **En.** Several codices such as A, I, K, M, S etc., the context contradicting, [read] *sed* in place of *nec*; the Vatican [edition] with a few manuscripts [reads] *sed nec*; the rest of the manuscripts together with ed. 1 exhibit the reading received into the text. Soon after, after *incarnatus*, codices O, X add *et*; and then several manuscripts such as A, F, H, T, V etc. with editions 1, 2, 3, 6 [read] *complectitur* in place of *complectatur*.
 
-[^10]: **La.** Cod. R *essendi* loco *essentialem*. Mox pauci codd. ut FO[?] *de Deo* pro *in Deo*. — Cfr. Aristot., V. *Metaph.* text. 13 (IV. c. 7.).
+[^10]: **La.** Cod. R *essendi* loco *essentialem*. Mox pauci codd. ut F O X *de Deo* pro *in Deo*. — Cfr. Aristot., V. *Metaph.* text. 13 (IV. c. 7.).
 
-    **En.** Codex R [reads] *essendi* in place of *essentialem*. Soon after, a few codices such as F, O [?] [read] *de Deo* in place of *in Deo*. — Cf. Aristotle, V *Metaphysics*, text 13 (IV, c. 7).
+    **En.** Codex R [reads] *essendi* in place of *essentialem*. Soon after, a few codices such as F, O, X [read] *de Deo* in place of *in Deo*. — Cf. Aristotle, V *Metaphysics*, text 13 (IV, c. 7).
 
 [^11]: **La.** Sic plures et quidem bonae notae codd. ut AGHKRTVW *ee ff* cum ed. 1, dum Vat. habet *modum*.
 
@@ -243,3 +243,7 @@ But those which import relation *from a consequent understanding* likewise are a
 [^20]: **La.** Fere omnes codd. cum edd. 1, 2, 3 omittunt *non*, sed male, ut ex contextu patet. Mox ex vetustioribus mss. et ed. 1 supplevimus *nomina*, quod Vat. cum cod. *cc* omittit et pro quo cod. S ponit *omnia*.
 
     **En.** Nearly all the codices together with editions 1, 2, 3 omit *non*, but wrongly, as is clear from the context. Soon after, from the older manuscripts and ed. 1 we have supplied *nomina*, which the Vatican [edition] with codex *cc* omits and in place of which codex S sets *omnia*.
+
+## Notes
+
+**Settled 2026-12-23.** nn. 9 and 10 settled, p. 398, from the archive page image.

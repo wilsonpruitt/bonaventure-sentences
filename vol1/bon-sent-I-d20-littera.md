@@ -44,7 +44,7 @@ Nunc ostendere restat, quomodo aliqua harum personarum aliam non excellat potent
 
 «Tu autem hoc de potentia sapis, quod potens sit Filius, sed potentior Pater, ut secundum doctrinam vestram potens potentem potuerit gignere, et non omnipotens omnipotentem. Habet ergo Pater omnipotentiam, quam non habet Filius; at si hoc est, falsum est quod ait Filius: *Omnia quae habet Pater, mea sunt*[^4]».
 
-«Sed, inquis, Pater a nemine potentiam accepit, Filius autem a Patre. Fatemur et nos, Filium accepisse potentiam ab illo[?], de quo natus est potens; Patri vero potentiam nullus dedit, quia nullus eum genuit. Gignendo enim dedit potentiam Pater Filio, sicut omnia quae habet in substantia sua, gignendo dedit ei quem genuit de substantia sua[^5]».
+«Sed, inquis, Pater a nemine potentiam accepit, Filius autem a Patre. Fatemur et nos, Filium accepisse potentiam ab illo, de quo natus est potens; Patri vero potentiam nullus dedit, quia nullus eum genuit. Gignendo enim dedit potentiam Pater Filio, sicut omnia quae habet in substantia sua, gignendo dedit ei quem genuit de substantia sua[^5]».
 
 «Sed quaeritur, utrum tantam quantam ipsi est potentiam Pater Filio dederit, an minorem. Si tantam, non solum potentem, sed etiam omnipotentem genuisse Omnipotens intelligitur; si vero minorem, quomodo omnia quae habet Pater, Filii sunt? Si Patris omnipotentia Filii non est, non omnia procul dubio, quae habet Pater, Filii sunt[^6]». At omnia Filii sunt; omnipotentia ergo Patris etiam Filii est: non est ergo Pater potentior Filio.
 
@@ -74,7 +74,7 @@ It now remains to show how none of these persons excels another in power, so tha
 
 "But you understand this concerning power, that the Son is powerful, but the Father is more powerful, so that according to your doctrine a powerful one has been able to beget a powerful one, and not an omnipotent one an omnipotent. The Father therefore has an omnipotence which the Son does not have; but if this is so, false is what the Son says: *All things which the Father has are mine*[^4]."
 
-"But, you say, the Father has received power from no one, but the Son from the Father. We too confess that the Son has received power from Him[?] from whom He is born powerful; but to the Father no one gave power, since no one begot Him. For by begetting the Father gave power to the Son, just as all things which He has in His substance, by begetting He gave to Him whom He begot from His own substance[^5]."
+"But, you say, the Father has received power from no one, but the Son from the Father. We too confess that the Son has received power from Him from whom He is born powerful; but to the Father no one gave power, since no one begot Him. For by begetting the Father gave power to the Son, just as all things which He has in His substance, by begetting He gave to Him whom He begot from His own substance[^5]."
 
 "But it is asked whether the Father gave the Son as much power as is His own, or less. If as much, the Omnipotent is understood to have begotten not only a powerful one, but also an omnipotent one; but if less, how are all things which the Father has the Son's? If the Father's omnipotence is not the Son's, then without doubt not all things which the Father has are the Son's[^6]." But all things are the Son's; therefore the Father's omnipotence is also the Son's: therefore the Father is not more powerful than the Son.
 
@@ -128,3 +128,7 @@ This he also demonstrates to be so by a human likeness, saying[^10]: "A human fa
 
 [^13]: **La.** Scilicet in hac et praecedente dist.
     **En.** Namely, in this and the preceding distinction.
+
+## Notes
+
+**Settled 2026-12-23.** *ab illo* confirmed, p. 367, from the archive page image.

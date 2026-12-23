@@ -125,25 +125,25 @@ The doctrine of this question is the common opinion: Alex., *Summa* p. I. q. 13.
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry is given first in Latin (**La.**) and then in English (**En.**).
 
-[^1]: **La.** August., *de Trin.* l. XV, c. 19, n. 37: *Sicut non solus est in illa Trinitate vel spiritus vel sanctus... et tamen iste non frustra proprie dicitur Spiritus sanctus.* Et ibid. c. 17, n. 31: *Ita Spiritus sanctus proprie nuncupatur vocabulo caritatis, cum sit universaliter caritas et Pater et Filius.* — Paulo ante fide mss. et ed. 1 substituimus *ostenditur* loco *ostendit*.
+[^1]: **La.** Cap. 19. n. 37: *Sicut non solus est in illa Trinitate vel spiritus vel sanctus... et tamen iste non frustra proprie dicitur Spiritus sanctus.* Et ibid. c. 17, n. 31: *Ita Spiritus sanctus proprie nuncupatur vocabulo caritatis, cum sit universaliter caritas et Pater et Filius.* — Paulo ante fide mss. et ed. 1 substituimus *ostenditur* loco *ostendit*.
 
     **En.** Augustine, *On the Trinity* bk. XV, c. 19, n. 37: "As it is not only in that Trinity that one is spirit or holy... and yet this one is not in vain properly called the Holy Spirit." And ibid. c. 17, n. 31: "Thus the Holy Spirit is properly designated by the word of charity, since universally both the Father and the Son are charity." — A little before, on the trust of the manuscripts and ed. 1 we have substituted *ostenditur* (is shown) in place of *ostendit* (he shows).
 
-[^2]: **La.** August., *Tractat. [in I Ioan.]* VII, n. 6. Vide et XV *de Trin.* c. 17-20. — Paulo ante Val. contra mss. et ed. 1 omittit *primam*, et ed. 1 loco *idem* habet *ipsum*. Mox aliqui codd. ut GKTWY cum ed. 3 *producit* loco *perducit*.
+[^2]: **La.** Tractat. VII. n. 6. Vide et XV *de Trin.* c. 17-20. — Paulo ante Vat. contra mss. et ed. 1 omittit *primam*, et ed. 1 loco *idem* habet *ipsum*. Mox aliqui codd. ut GKTWY cum ed. 3 *producit* loco *perducit*.
 
     **En.** Augustine, *Tractate [on the First Epistle of John]* VII, n. 6. See also XV *On the Trinity*, c. 17-20. — A little before, the Vatican edition, against the manuscripts and ed. 1, omits *primam* (first), and ed. 1 in place of *idem* (the same) has *ipsum* (it). Soon after, some codices such as GKTWY together with ed. 3 read *producit* (produces) in place of *perducit* (brings to).
 
-[^3]: **La.** Ope plurium mss. ut KTZH et ed. 1 posuimus *quia* pro *quod*.
+[^3]: **La.** Ope plurium mss. ut F T Z ff et ed. 1 posuimus *quia* pro *quod*.
 
-    **En.** By the aid of several manuscripts such as KTZH and ed. 1 we have put *quia* (since) for *quod* (that).
+    **En.** By the aid of several manuscripts such as F, T, Z, ff and ed. 1 we have put *quia* (since) for *quod* (that).
 
 [^4]: **La.** Hic a. 1. q. 2.
 
     **En.** Here, article 1, question 2.
 
-[^5]: **La.** August., *de Trin.* l. XV, cap. 17, n. 28: *Et caritas et Pater dicitur et Filius et Spiritus sanctus et simul omnes una caritas.* In quo textu ed. 1 post *omnes* addit *tres*.
+[^5]: **La.** Cap. 17. n. 28: *Ita et caritas et Pater dicatur et Filius et Spiritus sanctus et simul omnes una caritas.* In quo textu ed. 1 post *omnes* addit *tres*.
 
-    **En.** Augustine, *On the Trinity* bk. XV, c. 17, n. 28: "Both the Father is called charity and the Son and the Holy Spirit, and all together are one charity." In which text ed. 1 after *omnes* (all) adds *tres* (three).
+    **En.** Augustine, *On the Trinity* bk. XV, c. 17, n. 28: "So too let both the Father be called charity and the Son and the Holy Spirit, and all together are one charity." In which text ed. 1 after *omnes* (all) adds *tres* (three).
 
 [^6]: **La.** Aliqui codd. ut V X Z bb falso *aut* loco *sive*.
 
@@ -153,13 +153,13 @@ The doctrine of this question is the common opinion: Alex., *Summa* p. I. q. 13.
 
     **En.** We have supplied here *et* (and); soon we substitute the genitive *Spiritus sancti* (of the Holy Spirit) for the dative, by aid of the manuscripts and ed. 1.
 
-[^8]: **La.** Posuit *omne* iuxta antiquiores mss. et ed. 1, contra Vat. *omne illud*, *illud* additum a Vat.
+[^8]: **La.** Postulantibus antiquioribus mss. et ed. 1, expunximus hic additum a Vat. *illud*.
 
-    **En.** We have put *omne* (every) according to the older manuscripts and ed. 1, against the Vatican edition's *omne illud* (every thing), *illud* (that) being added by the Vatican edition.
+    **En.** As the older manuscripts and ed. 1 demand, we have struck out *illud* (that), added here by the Vatican edition.
 
-[^9]: **La.** In Vat. et cod. cc desunt verba *Quaero* etc., quae in aliis mss. et ed. 1 habentur.
+[^9]: **La.** In Vat. et cod. cc desunt verba *Quaero* usque *amatum*, quae in aliis mss. et ed. 1 habentur.
 
-    **En.** In the Vatican edition and codex cc the words *Quaero* (I ask) etc. are lacking, which are contained in the other manuscripts and ed. 1.
+    **En.** In the Vatican edition and codex cc the words from *Quaero* (I ask) to *amatum* (the beloved) are lacking, which are contained in the other manuscripts and ed. 1.
 
 [^10]: **La.** Cod. 0 addit XV. c. 47. *de Trin.*
 
@@ -200,3 +200,7 @@ The doctrine of this question is the common opinion: Alex., *Summa* p. I. q. 13.
 [^19]: **La.** Supple cum cod. 1 *amore*. Vat. *quod* pro *qui*, sed minus clare et contra plurimos codd. cum ed. 1; aliqui codd. ut HXY cum edd. 2, 3, 4, 5, 6 *quia*.
 
     **En.** Supply with codex 1 *amore* (by love). The Vatican edition [reads] *quod* (which/that) for *qui* (who), but less clearly and against very many codices together with ed. 1; some codices such as HXY together with editions 2, 3, 4, 5, 6 [read] *quia* (because).
+
+## Notes
+
+**Settled 2026-12-23.** nn. 3, 5, 8 and 9 given their printed wording, p. 200, from the archive page image.

@@ -66,13 +66,13 @@ Secundum hoc notandum, quod non dicitur
 
 <!-- page 333 -->
 
-*meus* vel *noster* de aliquo nisi secundum illud nomen, secundum quod dicitur *hoc esse huius*; hoc autem esse *huius* potest dici secundum triplicem habitudinem: aut *informationis*, ut albedo Petri; et hanc habitudinem important nomina, quae significant in abstractione; et quia nihil divinum comparatur ad nos secundum habitudinem informationis, ideo non potest dici de nominibus abstractivis *noster*: ideo non dicitur *deitas nostra* nec *aeternitas nostra*.
+*meus* vel *noster* de aliquo nisi secundum illud nomen, secundum quod dicitur *hoc esse huius*; hoc autem esse *huius* potest dici secundum triplicem habitudinem: aut *informationis*, ut albedo Petri; et hanc habitudinem important nomina, quae significant in abstractione; et quia nihil divinum comparatur ad nos secundum habitudinem informationis, ideo non potest dici de nominibus abstractivis[^p333-1] *noster*: ideo non dicitur *deitas nostra* nec *aeternitas nostra*.
 
-Potest etiam *secundo* dici *hoc esse huius* secundum habitudinem *causalitatis*; et hanc habitudinem important nomina, quae dicunt actum, ut *creator*; et quia hanc habitudinem omnino habent divina ad nos, pene de omnibus talibus nominibus dicitur *nostrum*.
+Potest etiam *secundo* dici *hoc esse huius* secundum habitudinem *causalitatis*; et hanc habitudinem important nomina, quae dicunt actum, ut *creator*; et quia hanc habitudinem omnino habent divina ad nos, pene[^p333-2] de omnibus talibus nominibus dicitur *nostrum*.
 
-Potest etiam *tertio* modo dici *hoc esse huius* secundum habitudinem *correlationis*; et hanc habitudinem important nomina relativa. Sed haec sunt dupliciter: quia quaedam dicunt respectum personae ad personam, quaedam autem respectum ad creaturam. De his quae dicunt respectum ad personam, non dicitur *meus* vel *noster*. De his autem quae ad nos, ut *dominus*, *magister*, recte dicitur *noster*.
+Potest etiam *tertio* modo dici[^p333-3] *hoc esse huius* secundum habitudinem *correlationis*; et hanc habitudinem important nomina relativa. Sed haec sunt dupliciter: quia quaedam dicunt respectum personae ad personam, quaedam autem respectum ad creaturam. De his quae dicunt respectum ad personam, non dicitur *meus* vel *noster*. De his autem quae ad nos, ut *dominus*, *magister*, recte dicitur *noster*.
 
-Dicendum ergo, quod donabilitas quantum ad istum modum dicendi *nostrum* nihil facit, sicut probant rationes secundo inductae; sed hoc facit respectus, quia *spiritus* dicit respectum ad illum cui inspiratur, et hoc sumus nos; ideo dicitur *Spiritus noster*. Similiter *Deus*, quia imponitur ab actu, quem habet circa nos, ut dicit Damascenus[?]; ideo dicitur *Deus noster*.
+Dicendum ergo, quod donabilitas quantum ad istum[^p333-4] modum dicendi *nostrum* nihil facit, sicut probant rationes secundo inductae; sed hoc facit respectus, quia *spiritus* dicit respectum ad illum cui inspiratur, et hoc sumus nos; ideo dicitur *Spiritus noster*. Similiter *Deus*, quia imponitur ab actu, quem habet circa nos, ut dicit Damascenus[^p333-5]; ideo dicitur *Deus noster*.
 
 Est ergo regula, quod de his dicitur *noster*, quae dicunt respectum ad nos secundum habitudinem *causalitatis* vel *correlationis*: et sic patent omnia obiecta.
 
@@ -124,13 +124,13 @@ According to this it must be noted that one is not said
 
 <!-- page 333 -->
 
-[to be] *mine* or *ours* with respect to anything except according to that name according to which it is said *this is of him*; but this *being of him* can be said according to a threefold relation: either of *information*, as the whiteness of Peter; and this relation is conveyed by names which signify in abstraction; and because nothing divine is compared to us according to a relation of *information*, therefore *ours* cannot be said of abstract names: therefore it is not said *our deity* nor *our eternity*.
+[to be] *mine* or *ours* with respect to anything except according to that name according to which it is said *this is of him*; but this *being of him* can be said according to a threefold relation: either of *information*, as the whiteness of Peter; and this relation is conveyed by names which signify in abstraction; and because nothing divine is compared to us according to a relation of *information*, therefore *ours* cannot be said of abstract names[^p333-1]: therefore it is not said *our deity* nor *our eternity*.
 
-It can also *secondly* be said *this is of him* according to a relation of *causality*; and this relation is conveyed by names which express an act, as *creator*; and because divine [things] altogether have this relation to us, of nearly all such names *ours* is said.
+It can also *secondly* be said *this is of him* according to a relation of *causality*; and this relation is conveyed by names which express an act, as *creator*; and because divine [things] altogether have this relation to us, of nearly[^p333-2] all such names *ours* is said.
 
-It can also be said in a *third* way *this is of him* according to a relation of *correlation*; and this relation is conveyed by relative names. But these are of two kinds: because some express a relation of person to person, others a relation to a creature. Of those which express a relation to a person, *mine* or *ours* is not said. But of those which [express a relation] to us, as *lord*, *master*, *ours* is rightly said.
+It can also be said[^p333-3] in a *third* way *this is of him* according to a relation of *correlation*; and this relation is conveyed by relative names. But these are of two kinds: because some express a relation of person to person, others a relation to a creature. Of those which express a relation to a person, *mine* or *ours* is not said. But of those which [express a relation] to us, as *lord*, *master*, *ours* is rightly said.
 
-It must be said therefore that donability has nothing to do with this manner of saying *ours*, as the second-adduced reasons prove; but this is done by relation, because *spirit* expresses a relation to him to whom it is breathed in, and this is we ourselves; therefore He is called *our Spirit*. Similarly *God*, because [the name] is imposed from an act which He has toward us, as Damascene says[?]; therefore He is called *our God*.
+It must be said therefore that donability has nothing to do with this[^p333-4] manner of saying *ours*, as the second-adduced reasons prove; but this is done by relation, because *spirit* expresses a relation to him to whom it is breathed in, and this is we ourselves; therefore He is called *our Spirit*. Similarly *God*, because [the name] is imposed from an act which He has toward us, as Damascene says[^p333-5]; therefore He is called *our God*.
 
 The rule, therefore, is that *ours* is said of those [names] which express a relation to us according to the relation of *causality* or of *correlation*: and thus all the objections are clear.
 
@@ -202,6 +202,28 @@ The rule, therefore, is that *ours* is said of those [names] which express a rel
 
     **En.** One or another codex such as G with edition 1 [reads] *noster*. Soon after, in many manuscripts and edition 1, *mea* is omitted.
 
+[^p333-1]: **La.** Ed. 1 *abstractis*; Vat. contra mss. *abstractionis*. Mox post *aeternitas* plurimi codd. cum ed. 1 omittunt *nostra*; exstat tamen in codd. F H.
+
+    **En.** Ed. 1 reads *abstractis*; the Vatican edition, against the manuscripts, *abstractionis*. Soon after, following *aeternitas*, most codices with ed. 1 omit *nostra*; it is found, however, in codices F, H.
+
+[^p333-2]: **La.** Vat. praeter fidem mss. et edd. 1, 2, 3 *ideo bene* loco *pene*. Dein cod. R *causalibus* pro *talibus*.
+
+    **En.** The Vatican edition, without the warrant of the manuscripts and edd. 1, 2, 3, reads *ideo bene* ("therefore rightly") in place of *pene* ("nearly"). Then codex R reads *causalibus* ("causal") for *talibus* ("such").
+
+[^p333-3]: **La.** Ex aliquibus mss. ut G M Y supplevimus *dici*. Paulo infra ed. 1 *respectiva* loco *relativa*. Mox cod. X *duplicia* pro *dupliciter*.
+
+    **En.** From some manuscripts such as G, M, Y we have supplied *dici* ("be said"). A little below, ed. 1 reads *respectiva* in place of *relativa*. Soon after, codex X reads *duplicia* for *dupliciter*.
+
+[^p333-4]: **La.** Scil. secundum principalem, quando nempe *nostrum* attribuitur nomini spiritus *immediate*. — Vat. contra mss. et ed. 1 *secundum* loco *istum*; plures codd. cum edd. 2, 3 *illum*. Mox cod. I *adductae* pro *inductae*.
+
+    **En.** Namely, according to the principal one, that is, when *ours* is attributed to the name "spirit" *immediately*. — The Vatican edition, against the manuscripts and ed. 1, reads *secundum* ("the second") in place of *istum*; several codices with edd. 2, 3 *illum* ("that"). Soon after, codex I reads *adductae* for *inductae*.
+
+[^p333-5]: **La.** Libr. I. *de Fide orthod.* c. 9. Vide supra d. 2. dub. 3.
+
+    **En.** *On the Orthodox Faith*, bk. I, c. 9. See above d. 2, dub. 3.
+
 ## Notes
 
 **Added 2026-12-23.** Corrected against the archive page image, p. 332: the places of notes 3 and 4, the text of notes 1, 3, 6 and 10 (two queries resolved), and *id est possessio mea*.
+
+**Settled 2026-12-23.** The five notes of p. 333 that belong to this question put back; *ut dicit Damascenus* confirmed, from the archive page image.

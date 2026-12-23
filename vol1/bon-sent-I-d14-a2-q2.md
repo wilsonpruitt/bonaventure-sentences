@@ -55,7 +55,7 @@ quam indiget conservari in alio, et perfectio in natura, ob quam potest in actum
 
 5. Ostenditur etiam,[^7] quod sit *congruum*, quod gratia procedat ab uno homine in alium. Et sic ostenditur: ratio superbiendi fuit ratio amittendi gratiam, ergo ab oppositis, humiliatio est ratio recuperandi;[^8] sed si gratia datur ab homine, plus humiliatur homo, quam si tantum a Deo; quia si datur ab homine, humiliatur homo sub Deo et sub homine, non autem, si a solo Deo datur, humiliatur sub utroque: ergo videtur, quod iste modus magis congruat.[^9]
 
-6. Item, si in actu iustitiae, qui est punitio, subiicitur anima peccatrix creaturae corporali, ut ordinetur in universo: ergo in actu misericordiae debet subiici alicui creaturae, ut reordinetur: ergo sicut ab aliqua creatura recipit poenam, ita videtur congruum, quod recipiat et gratiam.
+6. Item, si in[^p251-7] actu iustitiae, qui est punitio, subiicitur anima peccatrix creaturae corporali, ut ordinetur in universo: ergo in actu misericordiae debet subiici alicui creaturae, ut reordinetur: ergo sicut ab aliqua creatura recipit poenam, ita videtur congruum, quod recipiat et gratiam.
 
 7. Item, perfectum agens non tantum dat suscipienti formam, sed etiam dat potentiam consimilem;[^10] et hoc est in manifestationem suae potentiae: ergo si Deus est agens nobilissimum et qui maxime debet laudari in sua actione, congruum est, ut non tantum det formam gratiae, sed etiam potentiam dandi.
 
@@ -131,15 +131,15 @@ Vel dic, quod illa non est tota causa, maxime in his quae non dicunt substantiam
 
 7. Ad illud quod obiicitur, quod agens perfectum dat potentiam agendi simile; dicendum, quod verum est, si patiens congruenter[^27] posset suscipere; sed, sicut ostensum est, ex parte hominis non est possibile, ut talis potentia ab eo recipiatur, propter talis formae nobilitatem, quae non potest esse nisi a nobilissimo agente.
 
-8. Ad illud quod obiicitur, quod dare potentiam ad esse non derogat Deo; dicendum, quod ordo [est in nobilitate creaturarum,][?] quia aliquae creaturae sunt ita nobiles, quod non decet eas nisi a nobilissimo agente produci, ut sunt illae quae sunt ad imaginem.[^28] Quoniam igitur gratia est de nobilissimis, patet, quod non potest produci ab homine, sicut nec esse animae.
+8. Ad illud quod obiicitur, quod dare potentiam ad[^p253-2] esse non derogat Deo; dicendum, quod *ordo* est in essentiis; quia aliquae creaturae sunt ita nobiles, quod non decet eas nisi a nobilissimo agente produci, ut sunt illae quae sunt ad imaginem.[^28] Quoniam igitur gratia est de nobilissimis, patet, quod non potest produci ab homine, sicut nec esse animae.
 
 9. 10. Quae ultimo obiiciuntur soluta sunt supra per distinctionem dationis secundum differentiam[^29] trimembrem.
 
 ### Scholion
 
-**I.** Haec quaestio non parum luminis affert ad solvendas difficultates, quae contra doctrinam catholicam de sacerdotio visibili ab adversariis Ecclesiae proferuntur. — Vocabulum *deiformis* (in solut. ad 1.) duplici sensu sumitur, scil. *improprie* de ea similitudine, quae naturaliter inest imagini Dei, et *proprie* de supernaturali similitudine, quae est per gratiam quae nos immediate Deo coniungit. Cfr. supra d. 3. p. 1. q. 2.[?] ad ult.; et II. Sent. d. 16. q. 1. a. 1.[?]
+**I.** Haec quaestio non parum luminis affert ad solvendas difficultates, quae contra doctrinam catholicam de sacerdotio visibili ab adversariis Ecclesiae proferuntur. — Vocabulum *deiformis* (in solut. ad 1.) duplici sensu sumitur, scil. *improprie* de ea similitudine, quae naturaliter inest imagini Dei, et *proprie* de supernaturali similitudine, quae est per gratiam quae nos immediate Deo coniungit. Cfr. supra d. 3. p. 1. q. 2. ad ult.; et II. Sent. d. 16. a. 2. q. 3.
 
-**II.** Alex. Hal., S. p. q. 72. m. 4. — S. Thom., hic q. 3. — B. Albert., hic a. 16.[?] — Petr. a Tar., hic q. 1. a. 7. — Richard. a Med., hic a. 2. q. 3. — Aegid. R., hic 3. princ. q. unic. ad ult.; et II. Sent. d. 26. a. 1. q. 4.[?] — Durand., hic q. 1. — Dionys. Carth., hic q. 2. quaestiunc. 1.
+**II.** Alex. Hal., S. p. I. q. 72. m. 4. — S. Thom., hic q. 3. — B. Albert., hic a. 16. — Petr. a Tar., hic q. 1. a. 7. — Richard. a Med., hic a. 2. q. 3. — Aegid. R., hic 3. princ. q. unic. — Durand., hic q. 4. — Dionys. Carth., hic q. 2. quaestiunc. 1.
 
 ---
 
@@ -166,7 +166,7 @@ For the Holy Spirit to be given is nothing other than for grace-making-pleasing 
 
 5. It is shown also[^7] that it is *fitting* that grace should proceed from one man to another. And it is shown thus: the ground of pride was the ground of losing grace; therefore from opposites, humbling is the ground of recovering it;[^8] but if grace is given by a man, the man is more humbled than if [it were given] only by God; for if it is given by a man, the man is humbled under God and under man, whereas if it is given by God alone, he is not humbled under both: therefore it appears that this mode is more fitting.[^9]
 
-6. Likewise, if in the act of justice, which is punishment, the sinful soul is subjected to a corporeal creature, in order that it may be ordered in the universe: therefore in the act of mercy it ought to be subjected to some creature, in order that it may be re-ordered: therefore just as it receives punishment from some creature, so it seems fitting that it should also receive grace.
+6. Likewise, if in[^p251-7] the act of justice, which is punishment, the sinful soul is subjected to a corporeal creature, in order that it may be ordered in the universe: therefore in the act of mercy it ought to be subjected to some creature, in order that it may be re-ordered: therefore just as it receives punishment from some creature, so it seems fitting that it should also receive grace.
 
 7. Likewise, a perfect agent not only gives the recipient the form, but also gives a like power;[^10] and this is for the manifestation of its power: therefore if God is the most noble agent and one who most ought to be praised in His action, it is fitting that He give not only the form of grace, but also the power of giving [it].
 
@@ -238,15 +238,15 @@ Or say: that this is not the whole cause, especially in those things which do no
 
 7. To that which is objected, that a perfect agent gives the power of producing something like [itself]; it must be said that it is true, if the patient could fittingly[^27] receive [it]; but, as has been shown, on man's part it is not possible that such a power be received by him, on account of the nobility of such a form, which cannot be except from a most noble agent.
 
-8. To that which is objected, that to give the power [unto] being does not derogate God; it must be said that the order [is in the nobility of creatures,][?] because some creatures are so noble that it does not befit them to be produced except by a most noble agent — as are those which are *to the image* [of God].[^28] Since therefore grace is among the most noble things, it is plain that it cannot be produced by a man, just as neither can the being of the soul.
+8. To that which is objected, that to give the power unto[^p253-2] being does not derogate God; it must be said that there is *order* in essences; because some creatures are so noble that it does not befit them to be produced except by a most noble agent — as are those which are *to the image* [of God].[^28] Since therefore grace is among the most noble things, it is plain that it cannot be produced by a man, just as neither can the being of the soul.
 
-9. 10. Those which were objected last are resolved above by the threefold[^29] distinction of giving.
+9. 10. Those which were objected last are resolved above by distinguishing the giving according to a threefold difference[^29].
 
 ### Scholion
 
-**I.** This question brings no little light to resolving the difficulties which are urged against the Catholic doctrine of the visible priesthood by adversaries of the Church. — The word *deiform* (in the solution to objection 1) is taken in two senses, namely *improperly* of that likeness which is naturally present in the image of God, and *properly* of the supernatural likeness, which is by the grace that immediately joins us to God. Cf. above d. 3. p. 1. q. 2.[?] ad ult.; and II. *Sent.* d. 16. q. 1. a. 1.[?]
+**I.** This question brings no little light to resolving the difficulties which are urged against the Catholic doctrine of the visible priesthood by adversaries of the Church. — The word *deiform* (in the solution to objection 1) is taken in two senses, namely *improperly* of that likeness which is naturally present in the image of God, and *properly* of the supernatural likeness, which is by the grace that immediately joins us to God. Cf. above d. 3. p. 1. q. 2. ad ult.; and II. *Sent.* d. 16. a. 2. q. 3.
 
-**II.** Alex. of Hales, *S.* p. q. 72. m. 4. — St. Thomas, here q. 3. — Bl. Albert, here a. 16.[?] — Peter of Tarantasia, here q. 1. a. 7. — Richard of Mediavilla, here a. 2. q. 3. — Giles of Rome, here 3. princ. q. unic. ad ult.; and II. *Sent.* d. 26. a. 1. q. 4.[?] — Durandus, here q. 1. — Denis the Carthusian, here q. 2. quaestiunc. 1.
+**II.** Alex. of Hales, *S.* p. I. q. 72. m. 4. — St. Thomas, here q. 3. — Bl. Albert, here a. 16. — Peter of Tarantasia, here q. 1. a. 7. — Richard of Mediavilla, here a. 2. q. 3. — Giles of Rome, here 3. princ. q. unic. — Durandus, here q. 4. — Denis the Carthusian, here q. 2. quaestiunc. 1.
 
 ---
 
@@ -289,6 +289,10 @@ Or say: that this is not the whole cause, especially in those things which do no
 [^9]: **La.** Fide plurimorum mss. et ed. 1 substituimus *iste* loco *ille*, et *congruat* pro *conveniat*.
 
     **En.** On the trust of very many manuscripts and the first edition, we substitute *iste* in place of *ille*, and *congruat* for *conveniat*.
+
+[^p251-7]: **La.** Vat. contra mss. et edd. 1, 2, 3 *cum*, sed minus bene. In fine argumenti ope mss. et ed. 1 posuimus *ita* et *quod* loco *sic* et *ut*.
+
+    **En.** The Vatican edition, against the manuscripts and edd. 1, 2, 3, reads *cum* ("since"), but less well. At the end of the argument, with the help of the manuscripts and ed. 1, we have put *ita* and *quod* in place of *sic* and *ut*.
 
 [^10]: **La.** Averroes, *Comment.* in VIII. *Phys.* text. 32: *Generans enim est illud quod dat corpori simplici generato formam suam et omnia accidentia contingentia formae*. — In fine argumenti cod. B addit *gratiam*.
 
@@ -358,20 +362,26 @@ Or say: that this is not the whole cause, especially in those things which do no
 
     **En.** On the trust of the manuscripts and the first edition we have expunged *sic*, which the Vatican edition prefixes to the particle *non*.
 
-[^27]: **La.** Anchor on *congruenter* — Vat. variant not flagged in OCR; entry continues on next page (see [?] in tier2-ambiguities).
+[^27]: **La.** Vat. cum cod. cc *convenienter*, alii codd. vero cum ed. 1 *congruenter*.
 
-    **En.** Anchor on *fittingly* — Vatican variant not separately flagged in the surviving OCR; placeholder pending PDF spot-check.
+    **En.** The Vatican edition with codex cc reads *convenienter* ("suitably"), but the other codices with ed. 1 *congruenter* ("fittingly").
 
-[^28]: **La.** Cf. supra d. 3. p. 1. (Bonav. on creatures *ad imaginem*.)
+[^p253-2]: **La.** Vat. praeter fidem mss. et ed. 1 addit *bene*. Mox plurimi codd. cum ed. 1 omittunt *Deo*.
 
-    **En.** Cf. above d. 3, p. 1 (Bonaventure on creatures *to the image*).
+    **En.** The Vatican edition, without the warrant of the manuscripts and ed. 1, adds *bene* ("well"). Soon after, most codices with ed. 1 omit *Deo*.
 
-[^29]: **La.** Sc. *praeparans*, *impetrans*, *producens*; vide supra in corp.
+[^28]: **La.** Supple cum cod. V: *Dei*.
 
-    **En.** Namely *the one preparing*, *the one impetrating*, *the one producing*; see above in the body.
+    **En.** Supply with codex V: *Dei* ("of God").
+
+[^29]: **La.** Lectionem Vat. et cod. cc *naturam* loco *differentiam* emendavimus ope ceterorum mss. et ed. 1.
+
+    **En.** The reading of the Vatican edition and codex cc, *naturam* ("nature") in place of *differentiam* ("difference"), we have corrected with the help of the other manuscripts and ed. 1.
 
 ## Notes
 
 Bonaventure's threefold distinction (*praeparans / impetrans / producens*) provides the structural key to the whole question. The first two modes preserve a real human role in the giving of grace — sacramental administration, preaching, prayer, and good works are all genuine "givings" — while reserving the productive principle to God alone. This safeguards both the visible priesthood (against the spiritualizing critics named in Scholion I) and divine sovereignty (against the productive reading the *pro* arguments push toward).
 
 The crucial metaphysical move is in *Ad 1*: not every substantial form lies within a created agent's productive range. Forms that are *deiform* — the rational soul, and *a fortiori* grace — escape it. Cf. d. 8 on God's non-genus and d. 7 on the twofold ground (corruptibility + perfection) of creaturely generative power, both invoked here.
+
+**Settled 2026-12-23.** Reply 8 (*ordo est in essentiis*), nn. 27–29 and the scholion references given as printed, n. 7 of p. 251 and n. 2 of p. 253 put back, from the archive page image.
