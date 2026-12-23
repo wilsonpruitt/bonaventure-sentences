@@ -79,23 +79,41 @@ I respond: It can be said that the distinction is both as to the number of knowa
 
 ## Apparatus
 
-[^1]: Hic c. 4. circa medium, ubi ex Augustino haec afferuntur verba: Sed corpus aereum, quod tali voluntati aptavit Deus. — Paulo inferius cod. cc cum edd. 1, 2 *habuit* pro *habuerit*.
+[^1]: **La.** Hic c. 4. circa medium, ubi ex Augustino haec afferuntur verba: Sed corpus aereum, quod tali voluntati aptavit Deus. — Paulo inferius cod. cc cum edd. 1, 2 *habuit* pro *habuerit*.
 
-[^2]: Epist. I. Tim. 2, 4: Qui omnes homines vult salvos fieri.
+    **En.** Here ch. 4, about the middle, where these words are brought from Augustine: "But the aerial body, which God fitted to such a will." — A little below, codex cc with edd. 1, 2 reads *habuit* ("had") for *habuerit* ("may have had").
 
-[^3]: Ioan. 8, 44. — Alia translatio, subinde allegata, est Vulgatae, dum Septuaginta legunt *initium figmenti Dei*.
+[^2]: **La.** Epist. I. Tim. 2, 4: Qui omnes homines vult salvos fieri.
 
-[^4]: Haec prop. formata est ex iis, quae August., XI. de Civ. Dei, c. 18. dicit. — Vat. *Nunc autem quamvis... tamen eum fecit* etc.
+    **En.** 1 Timothy 2:4: "Who will have all men to be saved."
 
-[^5]: Matth. 1, 22. et 21, 4.
+[^3]: **La.** Ioan. 8, 44. — Alia translatio, subinde allegata, est Vulgatae, dum Septuaginta legunt *initium figmenti Dei*.
 
-[^6]: Primo modo explicat August. hoc verbum Iob, XI. de Civ. Dei, c. 15; secundum modum indicat ibid. c. 17. seq. et XI. de Gen. ad lit. c. 22. n. 29, quem locum Magist. hic c. 4. allegat. — Cfr. de hoc dubio Alex. Hal., S. p. II. q. 98. m. 1. a. 3. ad 1; B. Albert., S. p. II. tr. 4. q. 18. m. 2. a. 1. ad 5.
+    **En.** John 8:44. — The other translation, cited next, is that of the Vulgate, while the Septuagint read *initium figmenti Dei* ("the beginning of God's handiwork").
 
-[^7]: Alex. Hal., S. p. I. q. 1. m. 1: Notandum praeterea, quod est scientia perficiens cognitionem secundum veritatem; est etiam scientia movens affectionem ad bonitatem. Prima est ut cognitio secundum visum, et ideo debet dici scientia absolute; secunda ut cognitio secundum gustum, et ideo debet dici sapientia a sapore affectionis. Cfr. tom. I. pag. 13, nota 5.
+[^4]: **La.** Haec prop. formata est ex iis, quae August., XI. de Civ. Dei, c. 18. dicit. — Vat. *Nunc autem quamvis... tamen eum fecit* etc.
 
-[^8]: Cfr. Iac. 3, 15.
+    **En.** This proposition is formed from what Augustine says in *The City of God* XI, ch. 18. — The Vatican edition reads *Nunc autem quamvis... tamen eum fecit* ("But now although... yet he made him"), etc.
 
-[^9]: Dist. 4. a. 2. q. 2. — Paulo inferius Vat. *et taliter* pro *qualiter*. — De hoc et seq. dubio cfr. Petr. a Tar., hic dub. litt.
+[^5]: **La.** Matth. 1, 22. et 21, 4.
+
+    **En.** Matthew 1:22 and 21:4.
+
+[^6]: **La.** Primo modo explicat August. hoc verbum Iob, XI. de Civ. Dei, c. 15; secundum modum indicat ibid. c. 17. seq. et XI. de Gen. ad lit. c. 22. n. 29, quem locum Magist. hic c. 4. allegat. — Cfr. de hoc dubio Alex. Hal., S. p. II. q. 98. m. 1. a. 3. ad 1; B. Albert., S. p. II. tr. 4. q. 18. m. 2. a. 1. ad 5.
+
+    **En.** In the first way Augustine explains this word of Job in *The City of God* XI, ch. 15; the second way he indicates in the same work, ch. 17 f., and in *On Genesis according to the Letter* XI, ch. 22, n. 29, a passage which the Master brings forward here in ch. 4. — On this doubt cf. Alexander of Hales, *Summa* p. II, q. 98, m. 1, a. 3, ad 1; Bl. Albert, *Summa* p. II, tr. 4, q. 18, m. 2, a. 1, ad 5.
+
+[^7]: **La.** Alex. Hal., S. p. I. q. 1. m. 1: Notandum praeterea, quod est scientia perficiens cognitionem secundum veritatem; est etiam scientia movens affectionem ad bonitatem. Prima est ut cognitio secundum visum, et ideo debet dici scientia absolute; secunda ut cognitio secundum gustum, et ideo debet dici sapientia a sapore affectionis. Cfr. tom. I. pag. 13, nota 5.
+
+    **En.** Alexander of Hales, *Summa* p. I, q. 1, m. 1: "It must be noted besides that there is a knowledge that perfects cognition according to truth; there is also a knowledge that moves the affection to goodness. The first is as cognition by sight, and therefore must be called knowledge absolutely; the second as cognition by taste, and therefore must be called wisdom, from the savour of the affection." Cf. vol. I, p. 13, note 5.
+
+[^8]: **La.** Cfr. Iac. 3, 15.
+
+    **En.** Cf. James 3:15.
+
+[^9]: **La.** Dist. 4. a. 2. q. 2. — Paulo inferius Vat. *et taliter* pro *qualiter*. — De hoc et seq. dubio cfr. Petr. a Tar., hic dub. litt.
+
+    **En.** Dist. 4, a. 2, q. 2. — A little below, the Vatican edition reads *et taliter* ("and in such a way") for *qualiter* ("in what way"). — On this and the following doubt cf. Peter of Tarentaise, here, *dubia* on the text.
 
 ## Notes
 

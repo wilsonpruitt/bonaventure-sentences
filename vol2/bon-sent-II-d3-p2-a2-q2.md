@@ -155,39 +155,73 @@ II. Agreeing as to the conclusion: Alex. of Hales, S. p. II. q. 23. m. 3, and q.
 
 ## Apparatus
 
-[^1]: Cap. 7. § 2. et c. 4. § 2. 22; c. 5. § 8. — Paulo superius multi codd. cum ed. 1 perperam *in se ipso* pro *in se ipsa*. Idem in seqq. pluries recurrit.
+[^1]: **La.** Cap. 7. § 2. et c. 4. § 2. 22; c. 5. § 8. — Paulo superius multi codd. cum ed. 1 perperam *in se ipso* pro *in se ipsa*. Idem in seqq. pluries recurrit.
 
-[^2]: Secundum Dionysium. Cfr. supra pag. 83, nota 1.
+    **En.** Ch. 7, § 2, and ch. 4, §§ 2 and 22; ch. 5, § 8. — A little above, many codices with ed. 1 wrongly read *in se ipso* for *in se ipsa*. The same recurs several times in what follows.
 
-[^3]: Libr. X. c. 3. n. 5. seq., c. 8. n. 11. seqq. et c. 10. n. 16; XIII. c. 1. n. 3; XII. de Gen. ad lit. c. 31. n. 59. Cfr. tom. I. pag. 68, nota 8. et pag. 302, Scholion, ubi etiam ex Augustino citati inveniuntur textus, qui maiorem seq. argumenti concernunt. — Paulo superius multi codd. cum ed. 1 falso *potentialiter* pro *praesentialiter* et *absentiam* pro *essentiam*.
+[^2]: **La.** Secundum Dionysium. Cfr. supra pag. 83, nota 1.
 
-[^4]: Hic c. 5. — Dein codd. T aa *per suam essentiam* pro *in sua essentia*.
+    **En.** According to Dionysius. Cf. above p. 83, note 1.
 
-[^5]: Plurimi codd. cum ed. 1 omittunt *culpae*, cod. W substituit *culpa* pro *macula culpae*.
+[^3]: **La.** Libr. X. c. 3. n. 5. seq., c. 8. n. 11. seqq. et c. 10. n. 16; XIII. c. 1. n. 3; XII. de Gen. ad lit. c. 31. n. 59. Cfr. tom. I. pag. 68, nota 8. et pag. 302, Scholion, ubi etiam ex Augustino citati inveniuntur textus, qui maiorem seq. argumenti concernunt. — Paulo superius multi codd. cum ed. 1 falso *potentialiter* pro *praesentialiter* et *absentiam* pro *essentiam*.
 
-[^6]: Cfr. supra pag. 45, nota 5, qui textus, licet respiciant mentem humanam, tamen etiam de mente angelica valent. Idem colligi potest ex XXII. de Civ. Dei, c. 1. n. 2, ubi asseritur, quod Deus nihil melius instituit quam spiritus angelicos.
+    **En.** Book X, ch. 3, n. 5 ff., ch. 8, n. 11 ff., and ch. 10, n. 16; XIII, ch. 1, n. 3; XII *On Genesis according to the Letter*, ch. 31, n. 59. Cf. vol. I, p. 68, note 8, and p. 302, Scholion, where there are also found texts cited from Augustine which concern the major of the following argument. — A little above, many codices with ed. 1 falsely read *potentialiter* ("potentially") for *praesentialiter* ("by presence"), and *absentiam* ("absence") for *essentiam* ("essence").
 
-[^7]: Vers. 3.
+[^4]: **La.** Hic c. 5. — Dein codd. T aa *per suam essentiam* pro *in sua essentia*.
 
-[^8]: Dionys., de Div. Nom. c. 4. § 23: Sed [daemones] non omnino expertes boni, secundum quod et sunt et vivunt et intelligunt, et omnino est quidam in eis concupiscentiae motus... Et datas eis angelicas donationes nunquam ipsas commotas fuisse dicimus, sed sunt et integri et clarissimi. — Sola Vat. omittit *malis*.
+    **En.** Here, ch. 5. — Then codices T aa read *per suam essentiam* ("through his essence") for *in sua essentia* ("in his essence").
 
-[^9]: Fide codd. A H M N Q X Z aa bb cc et ed. 1 supplevimus *in se ipsa*.
+[^5]: **La.** Plurimi codd. cum ed. 1 omittunt *culpae*, cod. W substituit *culpa* pro *macula culpae*.
 
-[^10]: Cfr. Liber de Spiritu et anima (inter opera August.), c. 12. — Paulo superius nonnulli codd. cum ed. 1 et Vat. *ad cognitionem* pro *ad contuitum*.
+    **En.** Very many codices with ed. 1 omit *culpae* ("of fault"); codex W substitutes *culpa* ("fault") for *macula culpae* ("the stain of fault").
 
-[^11]: Cod. F *in se ipsa*. Aliquanto inferius cod. cc et ed. 1 *propter sui excellentiam* pro *propter sui eminentiam*.
+[^6]: **La.** Cfr. supra pag. 45, nota 5, qui textus, licet respiciant mentem humanam, tamen etiam de mente angelica valent. Idem colligi potest ex XXII. de Civ. Dei, c. 1. n. 2, ubi asseritur, quod Deus nihil melius instituit quam spiritus angelicos.
 
-[^12]: Cap. 1. § 3, ubi docet, quod Dei neque dictio neque intelligentia sit, quia cunctis creatis superessentialiter eminet et penitus est incognoscibilis.
+    **En.** Cf. above p. 45, note 5; these texts, although they regard the human mind, nevertheless hold also of the angelic mind. The same can be gathered from *The City of God* XXII, ch. 1, n. 2, where it is asserted that God established nothing better than the angelic spirits.
 
-[^13]: Epist. I. Cor. 13, 12.
+[^7]: **La.** Vers. 3.
 
-[^14]: August., in Ioan. tract. 1. n. 19: Quomodo homo positus in sole caecus, praesens est illi sol, sed ipse soli absens est; sic omnis stultus, omnis iniquus, omnis impius caecus est corde etc. — Cod. aa *ut lux caeco*.
+    **En.** Verse 3.
 
-[^15]: Dist. 3. p. 1. q. 1. ad 5, ubi verba Augustini, loc. cit. c. 11. n. 16. allegantur, et q. 2. ad 4, ubi triplex gradus ascensus in Deum recensetur. — Paulo superius codd. L O *potentiae cognoscendi* pro *potentiae cognoscenti*.
+[^8]: **La.** Dionys., de Div. Nom. c. 4. § 23: Sed [daemones] non omnino expertes boni, secundum quod et sunt et vivunt et intelligunt, et omnino est quidam in eis concupiscentiae motus... Et datas eis angelicas donationes nunquam ipsas commotas fuisse dicimus, sed sunt et integri et clarissimi. — Sola Vat. omittit *malis*.
 
-[^16]: Alluditur ad illud I. Cor. 13, 12: Videmus nunc per speculum in aenigmate, tunc autem facie ad faciem. Cfr. infra d. 23. a. 2. q. 3, et I. Sent. d. 3. p. I. q. 3. — Aliquanto superius codd. K cc et ed. 1 *propter subtilitatem cognoscibilis* pro *propter sublimitatem cognoscibilis*.
+    **En.** Dionysius, *On the Divine Names*, ch. 4, § 23: "But [the demons] are not altogether without share in the good, inasmuch as they both are and live and understand, and there is altogether a certain movement of desire in them... And we say that the angelic gifts given to them have never been changed, but are both whole and most bright." — The Vatican edition alone omits *malis* ("evil").
 
-[^17]: Dist. 10. a. 2. q. 1. seq. Cfr. etiam I. Sent. d. 3. p. I. q. 3. ad 1. — Post *non cadit medium* in multis codd. additur *id est*, in Vat. *scilicet*.
+[^9]: **La.** Fide codd. A H M N Q X Z aa bb cc et ed. 1 supplevimus *in se ipsa*.
+
+    **En.** On the authority of codices A H M N Q X Z aa bb cc and ed. 1 we have supplied *in se ipsa* ("in itself").
+
+[^10]: **La.** Cfr. Liber de Spiritu et anima (inter opera August.), c. 12. — Paulo superius nonnulli codd. cum ed. 1 et Vat. *ad cognitionem* pro *ad contuitum*.
+
+    **En.** Cf. the book *On the Spirit and the Soul* (among the works of Augustine), ch. 12. — A little above, some codices with ed. 1 and the Vatican edition read *ad cognitionem* ("to the cognition") for *ad contuitum* ("to the gaze").
+
+[^11]: **La.** Cod. F *in se ipsa*. Aliquanto inferius cod. cc et ed. 1 *propter sui excellentiam* pro *propter sui eminentiam*.
+
+    **En.** Codex F reads *in se ipsa*. Somewhat below, codex cc and ed. 1 read *propter sui excellentiam* ("because of its excellence") for *propter sui eminentiam* ("because of its eminence").
+
+[^12]: **La.** Cap. 1. § 3, ubi docet, quod Dei neque dictio neque intelligentia sit, quia cunctis creatis superessentialiter eminet et penitus est incognoscibilis.
+
+    **En.** Ch. 1, § 3, where he teaches that of God there is neither speech nor understanding, because he superessentially surpasses all created things and is wholly beyond being known.
+
+[^13]: **La.** Epist. I. Cor. 13, 12.
+
+    **En.** 1 Corinthians 13:12.
+
+[^14]: **La.** August., in Ioan. tract. 1. n. 19: Quomodo homo positus in sole caecus, praesens est illi sol, sed ipse soli absens est; sic omnis stultus, omnis iniquus, omnis impius caecus est corde etc. — Cod. aa *ut lux caeco*.
+
+    **En.** Augustine, *On John*, tract. 1, n. 19: "As a blind man set in the sun: the sun is present to him, but he is absent from the sun; so every fool, every unjust man, every impious man is blind in heart," etc. — Codex aa reads *ut lux caeco* ("as light to a blind man").
+
+[^15]: **La.** Dist. 3. p. 1. q. 1. ad 5, ubi verba Augustini, loc. cit. c. 11. n. 16. allegantur, et q. 2. ad 4, ubi triplex gradus ascensus in Deum recensetur. — Paulo superius codd. L O *potentiae cognoscendi* pro *potentiae cognoscenti*.
+
+    **En.** Dist. 3, p. 1, q. 1, ad 5, where the words of Augustine, in the place cited, ch. 11, n. 16, are brought forward; and q. 2, ad 4, where the threefold step of the ascent to God is set out. — A little above, codices L O read *potentiae cognoscendi* ("to the power of knowing") for *potentiae cognoscenti* ("to the knowing power").
+
+[^16]: **La.** Alluditur ad illud I. Cor. 13, 12: Videmus nunc per speculum in aenigmate, tunc autem facie ad faciem. Cfr. infra d. 23. a. 2. q. 3, et I. Sent. d. 3. p. I. q. 3. — Aliquanto superius codd. K cc et ed. 1 *propter subtilitatem cognoscibilis* pro *propter sublimitatem cognoscibilis*.
+
+    **En.** The allusion is to 1 Corinthians 13:12: "We see now through a glass in a dark manner, but then face to face." Cf. below d. 23, a. 2, q. 3, and I *Sent.* d. 3, p. I, q. 3. — Somewhat above, codices K cc and ed. 1 read *propter subtilitatem cognoscibilis* ("because of the subtlety of the knowable") for *propter sublimitatem cognoscibilis* ("because of the sublimity of the knowable").
+
+[^17]: **La.** Dist. 10. a. 2. q. 1. seq. Cfr. etiam I. Sent. d. 3. p. I. q. 3. ad 1. — Post *non cadit medium* in multis codd. additur *id est*, in Vat. *scilicet*.
+
+    **En.** Dist. 10, a. 2, q. 1 f. Cf. also I *Sent.* d. 3, p. I, q. 3, ad 1. — After *non cadit medium* ("no middle falls") many codices add *id est* ("that is"), the Vatican edition *scilicet* ("namely").
 
 ## Notes
 

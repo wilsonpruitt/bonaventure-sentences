@@ -133,31 +133,57 @@ II. Other doctors do not dispute about this, or touch the matter by asking wheth
 
 ## Apparatus
 
-[^1]: Multi codd. cum edd. 1, 2 *diligeret*.
+[^1]: **La.** Multi codd. cum edd. 1, 2 *diligeret*.
 
-[^2]: De Caelesti Hierarch. c. 3. § 2; c. 7. § 3; c. 9. § 2. et c. 10, ubi docet, quod hi tres actus: purgare, illuminare et perficere conveniunt Angelis tum secundum ordinem hierarchiae, tum secundum dispositionem ordinum in hierarchia, tum secundum dispositionem personarum in ordine, ita quidem, ut prima hierarchia sit tantum a Deo illuminata, illuminans mediam et ultimam; media autem sit illuminata a prima et illuminans tertiam; tertia tandem sit illuminata, non illuminans aliquam hierarchiam angelicam, sed tantum ecclesiasticam. Simili modo est de ordinibus in hierarchia et de personis in ordinibus. Ratio praecipua inde sumitur, quod inferiora per superiora reducantur ad Deum. — In minori post *superioris ordinis* cod. L subiungit *magis diligendus, quia Angelus superioris ordinis*.
+    **En.** Many codices with edd. 1, 2 read *diligeret* ("would love").
 
-[^3]: Cfr. quaest. praeced.
+[^2]: **La.** De Caelesti Hierarch. c. 3. § 2; c. 7. § 3; c. 9. § 2. et c. 10, ubi docet, quod hi tres actus: purgare, illuminare et perficere conveniunt Angelis tum secundum ordinem hierarchiae, tum secundum dispositionem ordinum in hierarchia, tum secundum dispositionem personarum in ordine, ita quidem, ut prima hierarchia sit tantum a Deo illuminata, illuminans mediam et ultimam; media autem sit illuminata a prima et illuminans tertiam; tertia tandem sit illuminata, non illuminans aliquam hierarchiam angelicam, sed tantum ecclesiasticam. Simili modo est de ordinibus in hierarchia et de personis in ordinibus. Ratio praecipua inde sumitur, quod inferiora per superiora reducantur ad Deum. — In minori post *superioris ordinis* cod. L subiungit *magis diligendus, quia Angelus superioris ordinis*.
 
-[^4]: Vers. 19. — In fine arg. cod. Q (a 2. manu) addit *eum*.
+    **En.** *On the Celestial Hierarchy*, ch. 3, § 2; ch. 7, § 3; ch. 9, § 2; and ch. 10, where he teaches that these three acts, to purge, to illumine and to perfect, belong to the Angels both according to the order of the hierarchy, and according to the disposition of the orders in the hierarchy, and according to the disposition of the persons in the order; in such a way that the first hierarchy is illumined by God alone, and illumines the middle and the last; the middle is illumined by the first and illumines the third; and the third, lastly, is illumined, and illumines no angelic hierarchy, but only the ecclesiastical. It is likewise with the orders in a hierarchy and the persons in the orders. The chief reason is taken from this, that lower things are led back to God through higher. — In the minor, after *superioris ordinis* ("of a higher order"), codex L adds *magis diligendus, quia Angelus superioris ordinis* ("is more to be loved, because the Angel of a higher order").
 
-[^5]: Cfr. Aristot., VIII. Ethic. c. 5. et 12.
+[^3]: **La.** Cfr. quaest. praeced.
 
-[^6]: Vide Dionys., de Eccles. Hierarch. c. 1. § 2. seqq.
+    **En.** Cf. the preceding question.
 
-[^7]: Gregor., in Evang. hom. 30. n. 1.
+[^4]: **La.** Vers. 19. — In fine arg. cod. Q (a 2. manu) addit *eum*.
 
-[^8]: In cod. T additur *quam subesse*.
+    **En.** Verse 19. — At the end of the argument codex Q (by a second hand) adds *eum* ("him").
 
-[^9]: Vat. cum non paucis codd. omittit *ratione*.
+[^5]: **La.** Cfr. Aristot., VIII. Ethic. c. 5. et 12.
 
-[^10]: In sola Vat. omittitur *ad*. Codd. A M aa bene *trahitur ad* pro *trahit ad*.
+    **En.** Cf. Aristotle, *Ethics* VIII, chs. 5 and 12.
 
-[^11]: Vat. *conformatur*.
+[^6]: **La.** Vide Dionys., de Eccles. Hierarch. c. 1. § 2. seqq.
 
-[^12]: Hucusque in edd. incongrue *intelligendum est*, cui lectioni plurimi codd. favent. Nostra lectio exhibetur a cod. Y. Mox Vat. *cum se viderit* pro *cum se videret*.
+    **En.** See Dionysius, *On the Ecclesiastical Hierarchy*, ch. 1, § 2 ff.
 
-[^13]: Supple cum cod. aa *quam Angelum paris et superioris*. Aliquanto superius Vat. *Magister* pro *mater* et *hoc facit* pro *huius ratio est*.
+[^7]: **La.** Gregor., in Evang. hom. 30. n. 1.
+
+    **En.** Gregory, *Homilies on the Gospels*, hom. 30, n. 1.
+
+[^8]: **La.** In cod. T additur *quam subesse*.
+
+    **En.** In codex T is added *quam subesse* ("than to be under").
+
+[^9]: **La.** Vat. cum non paucis codd. omittit *ratione*.
+
+    **En.** The Vatican edition with not a few codices omits *ratione* ("by reason").
+
+[^10]: **La.** In sola Vat. omittitur *ad*. Codd. A M aa bene *trahitur ad* pro *trahit ad*.
+
+    **En.** In the Vatican edition alone *ad* ("to") is omitted. Codices A M aa well read *trahitur ad* ("is drawn to") for *trahit ad* ("draws to").
+
+[^11]: **La.** Vat. *conformatur*.
+
+    **En.** The Vatican edition reads *conformatur* ("is conformed").
+
+[^12]: **La.** Hucusque in edd. incongrue *intelligendum est*, cui lectioni plurimi codd. favent. Nostra lectio exhibetur a cod. Y. Mox Vat. *cum se viderit* pro *cum se videret*.
+
+    **En.** Until now the editions unsuitably had *intelligendum est* ("it is to be understood"), a reading which very many codices favour. Our reading is given by codex Y. Next the Vatican edition reads *cum se viderit* for *cum se videret* ("when he saw himself").
+
+[^13]: **La.** Supple cum cod. aa *quam Angelum paris et superioris*. Aliquanto superius Vat. *Magister* pro *mater* et *hoc facit* pro *huius ratio est*.
+
+    **En.** Supply, with codex aa, *quam Angelum paris et superioris* ("than an Angel of an equal and a higher [order]"). Somewhat above, the Vatican edition reads *Magister* ("the Master") for *mater* ("the mother"), and *hoc facit* ("this makes") for *huius ratio est* ("the reason of this is").
 
 ## Notes
 

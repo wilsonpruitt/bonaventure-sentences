@@ -175,43 +175,81 @@ III. Alex. Hal., S. p. II. q. 30. m. 1. a. 2. § 2.— Scot., loc. cit. and Repo
 
 ## Apparatus
 
-[^1]: Notat P. Nicolai in ed. librorum Sent. S. Thomae, hic q. 4, hanc sententiam Bernardi colligi ex ipsius libro de Diligendo Deo, c. 8, eamque verbis expressis in operibus S. Bernardi non occurrere. — Sed in Sermonibus eius in Cant. Cant., Serm. 24. n. 6. seqq. et 80. n. 3. seqq., ubi agit de rectitudine, quam Deus animae primi hominis in creatione contulit, et quam homo perdidit, animam vocat curvam, quae quaerit et sapit illa, quae sunt super terram, et non illa, quae sunt sursum. Cfr. etiam Epist. 11, ubi n. 5. de propria voluntate ait: «Grave utique et importabile iugum super omnes filios Adam, heu, inclinans et incurvans cervices nostras»; et n. 8. primum gradum amoris in eo ponit, quod homo diligit se ipsum propter se. Caro quippe est et nihil sapere valet praeter se.
+[^1]: **La.** Notat P. Nicolai in ed. librorum Sent. S. Thomae, hic q. 4, hanc sententiam Bernardi colligi ex ipsius libro de Diligendo Deo, c. 8, eamque verbis expressis in operibus S. Bernardi non occurrere. — Sed in Sermonibus eius in Cant. Cant., Serm. 24. n. 6. seqq. et 80. n. 3. seqq., ubi agit de rectitudine, quam Deus animae primi hominis in creatione contulit, et quam homo perdidit, animam vocat curvam, quae quaerit et sapit illa, quae sunt super terram, et non illa, quae sunt sursum. Cfr. etiam Epist. 11, ubi n. 5. de propria voluntate ait: «Grave utique et importabile iugum super omnes filios Adam, heu, inclinans et incurvans cervices nostras»; et n. 8. primum gradum amoris in eo ponit, quod homo diligit se ipsum propter se. Caro quippe est et nihil sapere valet praeter se.
 
-[^2]: Hugo de S. Vict., de Arrha animae. Cfr. Dionys., de Div. Nom. c. 4. § 12. et 15.
+    **En.** P. Nicolai, in his edition of St. Thomas's books on the *Sentences*, here q. 4, notes that this thought of Bernard is gathered from his book *On Loving God*, ch. 8, and that it does not occur in express words in the works of St. Bernard. — But in his *Sermons on the Canticle*, Serm. 24, n. 6 ff., and 80, n. 3 ff., where he treats of the uprightness which God bestowed on the soul of the first man in creation, and which man lost, he calls the soul crooked that seeks and savours the things that are upon the earth, and not the things that are above. Cf. also Letter 11, where in n. 5 he says of self-will: "A heavy yoke indeed, and past bearing, upon all the sons of Adam, bending, alas, and bowing down our necks"; and in n. 8 he places the first degree of love in this, that man loves himself for his own sake. For he is flesh, and can savour nothing beyond himself.
 
-[^3]: Multi codd. cum edd. 1, 2 in hac prop. bis ponunt *modus* pro *motus*, sed, si standum est auctoritate codd., non recte, ut colligitur ex solutione huius obiectionis, in qua omnes codd. legunt *motus*.
+[^2]: **La.** Hugo de S. Vict., de Arrha animae. Cfr. Dionys., de Div. Nom. c. 4. § 12. et 15.
 
-[^4]: Cap. 3. n. 31.
+    **En.** Hugh of St. Victor, *On the Earnest-Money of the Soul*. Cf. Dionysius, *On the Divine Names*, ch. 4, §§ 12 and 15.
 
-[^5]: Alluditur ad Thren. 3, 25: Bonus est Dominus sperantibus in eum, animae quaerenti illum. — Cod. L posteriorem partem argumenti sic exhibet: Si quia bonum: ergo magis bonum magis dilexit, et maximum maxime, et ita Deum summe dilexit. Si quia bonum sibi; sed Deus est magis bonus ipsi Angelo quam ipse sibi: ergo etc. Minor patet; quia Angelus per hoc quod in se habet, ablato eo, quod a Deo habet, statim in nihilum cederet. — Aristot., VII. Ethic. c. 12: Bonum dupliciter: alterum enim absolute, alterum alicui bonum.
+[^3]: **La.** Multi codd. cum edd. 1, 2 in hac prop. bis ponunt *modus* pro *motus*, sed, si standum est auctoritate codd., non recte, ut colligitur ex solutione huius obiectionis, in qua omnes codd. legunt *motus*.
 
-[^6]: Vat. addit incongrue *est*. Paulo superius cod. cc et ed. 1 *hoc indigeret* pro *hoc nosset*, et dein *supra se* pro *super omnia*.
+    **En.** Many codices with edd. 1, 2 twice put *modus* ("mode") for *motus* ("movement") in this proposition; but, if the authority of the codices is to stand, not rightly, as is gathered from the solution of this objection, in which all the codices read *motus*.
 
-[^7]: Cod. L: affectus Angeli et intellectus aequales erant ante peccatum; quia natura eius adhuc sana ante peccatum non repugnabat intellectui. Idem cod. circa initium argumenti post *in corde Angeli* prosequitur expressius quam in corde hominis, conscientia quoque dictabat etc.
+[^4]: **La.** Cap. 3. n. 31.
 
-[^8]: Multi codd. *et* (i. e. etiam) *necesse erat*.
+    **En.** Ch. 3, n. 31.
 
-[^9]: August., 83 Qq. q. 30: Omnis itaque humana perversio est, quod etiam vitium vocatur, fruendis uti velle atque utendis frui. Et rursus omnis ordinatio, quae virtus etiam nominatur, fruendis frui et utendis uti. Cfr. etiam I. Sent. d. 1. lit. Magistri.
+[^5]: **La.** Alluditur ad Thren. 3, 25: Bonus est Dominus sperantibus in eum, animae quaerenti illum. — Cod. L posteriorem partem argumenti sic exhibet: Si quia bonum: ergo magis bonum magis dilexit, et maximum maxime, et ita Deum summe dilexit. Si quia bonum sibi; sed Deus est magis bonus ipsi Angelo quam ipse sibi: ergo etc. Minor patet; quia Angelus per hoc quod in se habet, ablato eo, quod a Deo habet, statim in nihilum cederet. — Aristot., VII. Ethic. c. 12: Bonum dupliciter: alterum enim absolute, alterum alicui bonum.
 
-[^10]: Cod. M verbis *esse rectum* praemittit *mente*.
+    **En.** The allusion is to Lamentations 3:25: "The Lord is good to them that hope in him, to the soul that seeketh him." — Codex L gives the latter part of the argument thus: "If because [God is] good: then he loved the greater good more, and the greatest most, and so he loved God supremely. If because good for himself; but God is a greater good for the Angel himself than he is for himself: therefore etc. The minor is plain; because the Angel, by what he has in himself, if that were taken away which he has from God, would at once fall into nothing." — Aristotle, *Ethics* VII, ch. 12: "Good is twofold: for one is good absolutely, the other good for someone."
 
-[^11]: Eccle. 7, 30.
+[^6]: **La.** Vat. addit incongrue *est*. Paulo superius cod. cc et ed. 1 *hoc indigeret* pro *hoc nosset*, et dein *supra se* pro *super omnia*.
 
-[^12]: Vat. hic perperam non habet secundum disiunctionis membrum, sed ponit *vel amicum sive socium*, referens haec verba ad praecedentia; quae lectio orta esse videtur ex falsa abbreviatione vocis *amicitiae*, quae in nonnullis codd. habetur, quorum etiam non pauci omittunt *aliquis*. Mox post *diligere*, fide codd. F Q et contextu exigente, supplevimus *amore concupiscentiae*. Dein post *Propter aliud* codd. F N P V repetunt *diligere*.
+    **En.** The Vatican edition unsuitably adds *est*. A little above, codex cc and ed. 1 read *hoc indigeret* ("would need this") for *hoc nosset* ("would know this"), and then *supra se* ("above himself") for *super omnia* ("above all things").
 
-[^13]: Libr. III. Topic. c. 1. Cfr. etiam VIII. Ethic. c. 2. seqq., ubi, propositis definitione et speciebus amicitiae, concludit, quod amicitiae, in quibus amatur amicus propter utilitatem vel delectationem et non propter se, non sunt amicitiae per se, sed per accidens.
+[^7]: **La.** Cod. L: affectus Angeli et intellectus aequales erant ante peccatum; quia natura eius adhuc sana ante peccatum non repugnabat intellectui. Idem cod. circa initium argumenti post *in corde Angeli* prosequitur expressius quam in corde hominis, conscientia quoque dictabat etc.
 
-[^14]: Libr. III. Topic. c. 1.
+    **En.** Codex L: "the affection of the Angel and his understanding were equal before sin; because his nature, still sound before sin, did not resist his understanding." The same codex, near the beginning of the argument, after *in corde Angeli* ("in the heart of the Angel"), goes on: "more expressly than in the heart of man, conscience too dictated," etc.
 
-[^15]: Intellige cum cod. cc et ed. 1 *super omnia diligere*. Non pauci codd. omittunt *diligere*, quorum plures paulo superius ponunt *in nullo commodo* pro *nullo commodo*.
+[^8]: **La.** Multi codd. *et* (i. e. etiam) *necesse erat*.
 
-[^16]: Epist. II. Cor. 10, 5: Et in captivitatem redigentes omnem intellectum in obsequium Christi.
+    **En.** Many codices read *et* (that is, "also") *necesse erat* ("it was necessary").
 
-[^17]: De acceptatione cfr. infra d. 29. a. 1. q. 1. et 2; de merito d. 27. a. 2.
+[^9]: **La.** August., 83 Qq. q. 30: Omnis itaque humana perversio est, quod etiam vitium vocatur, fruendis uti velle atque utendis frui. Et rursus omnis ordinatio, quae virtus etiam nominatur, fruendis frui et utendis uti. Cfr. etiam I. Sent. d. 1. lit. Magistri.
 
-[^18]: Cod. F *bonum*, qui et paulo inferius ponit *ab ipso* pro *ex ipso*.
+    **En.** Augustine, *Eighty-Three Questions*, q. 30: "Therefore all human perversity, which is also called vice, is to wish to use what is to be enjoyed and to enjoy what is to be used. And again, all right order, which is also named virtue, is to enjoy what is to be enjoyed and to use what is to be used." Cf. also I *Sent.* d. 1, the text of the Master.
 
-[^19]: Cfr. tom. 1. pag. 87, nota 4.
+[^10]: **La.** Cod. M verbis *esse rectum* praemittit *mente*.
+
+    **En.** Codex M puts *mente* ("in the mind") before the words *esse rectum* ("to be right").
+
+[^11]: **La.** Eccle. 7, 30.
+
+    **En.** Ecclesiastes 7:30.
+
+[^12]: **La.** Vat. hic perperam non habet secundum disiunctionis membrum, sed ponit *vel amicum sive socium*, referens haec verba ad praecedentia; quae lectio orta esse videtur ex falsa abbreviatione vocis *amicitiae*, quae in nonnullis codd. habetur, quorum etiam non pauci omittunt *aliquis*. Mox post *diligere*, fide codd. F Q et contextu exigente, supplevimus *amore concupiscentiae*. Dein post *Propter aliud* codd. F N P V repetunt *diligere*.
+
+    **En.** The Vatican edition here wrongly lacks the second member of the disjunction, but puts *vel amicum sive socium* ("or a friend or companion"), referring these words to what goes before; this reading seems to have arisen from a false abbreviation of the word *amicitiae* ("of friendship"), which is found in some codices, of which not a few also omit *aliquis* ("someone"). Next, after *diligere* ("to love"), on the authority of codices F Q and as the context requires, we have supplied *amore concupiscentiae* ("with the love of concupiscence"). Then after *Propter aliud* ("On account of another") codices F N P V repeat *diligere*.
+
+[^13]: **La.** Libr. III. Topic. c. 1. Cfr. etiam VIII. Ethic. c. 2. seqq., ubi, propositis definitione et speciebus amicitiae, concludit, quod amicitiae, in quibus amatur amicus propter utilitatem vel delectationem et non propter se, non sunt amicitiae per se, sed per accidens.
+
+    **En.** *Topics*, Book III, ch. 1. Cf. also *Ethics* VIII, ch. 2 ff., where, having set out the definition and species of friendship, he concludes that friendships in which a friend is loved for benefit or delight, and not for himself, are not friendships *per se*, but *per accidens*.
+
+[^14]: **La.** Libr. III. Topic. c. 1.
+
+    **En.** *Topics*, Book III, ch. 1.
+
+[^15]: **La.** Intellige cum cod. cc et ed. 1 *super omnia diligere*. Non pauci codd. omittunt *diligere*, quorum plures paulo superius ponunt *in nullo commodo* pro *nullo commodo*.
+
+    **En.** Understand, with codex cc and ed. 1, *super omnia diligere* ("to love above all things"). Not a few codices omit *diligere*, of which a good many put, a little above, *in nullo commodo* ("in no advantage") for *nullo commodo* ("by no advantage").
+
+[^16]: **La.** Epist. II. Cor. 10, 5: Et in captivitatem redigentes omnem intellectum in obsequium Christi.
+
+    **En.** 2 Corinthians 10:5: "And bringing into captivity every understanding unto the obedience of Christ."
+
+[^17]: **La.** De acceptatione cfr. infra d. 29. a. 1. q. 1. et 2; de merito d. 27. a. 2.
+
+    **En.** On acceptance cf. below d. 29, a. 1, qq. 1 and 2; on merit, d. 27, a. 2.
+
+[^18]: **La.** Cod. F *bonum*, qui et paulo inferius ponit *ab ipso* pro *ex ipso*.
+
+    **En.** Codex F reads *bonum* ("good"); a little below it also puts *ab ipso* for *ex ipso* ("from him").
+
+[^19]: **La.** Cfr. tom. 1. pag. 87, nota 4.
+
+    **En.** Cf. vol. I, p. 87, note 4.
 
 ## Notes
 
