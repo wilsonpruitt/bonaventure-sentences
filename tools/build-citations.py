@@ -1667,7 +1667,8 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
-    ("bon-ssanct-stephanus-s14", "latin_body", "ibid", "unbind"),  # Augustine, City of God XXII, not Acts 6
+    ("bon-ssanct-agnes-s2", "apparatus:p506-4", "loc. cit.", "unbind"),  # Surius for the feast of S. Agnes
+    ("bon-ssanct-stephanus-s14", "latin_body", "ibid", "unbind-all"),  # Augustine, City of God XXII, not Acts 6
     ("bon-ssanct-stephanus-s14", "apparatus:p494-9", "ibid.", "unbind"),  # City of God XXII, not p. 487
     ("bon-ssanct-stephanus-s14", "apparatus:p494-11", "ibid.", "unbind"),  # Lucian's letter, not p. 483
     ("bon-ssanct-andreas-s2", "apparatus:p471-8", "loc. cit.", "unbind"),  # Surius
@@ -1796,6 +1797,13 @@ def apply_d1_sites(per_chunk, qa):
         cid, sec, raw, action = entry[:4]
         hits = [r for r in per_chunk.get(cid, [])
                 if r["section"] == sec and r["raw_text"] == raw and r["ibid_resolved"]]
+        if action == "unbind-all" and hits:   # one wrong binding repeated through a paragraph
+            for r in hits:
+                r["class"], r["subclass"] = "crossref", "relative-bare"
+                r["normalized_target"], r["confidence"], r["resolution"] = "", "", "unresolvable"
+                r["ibid_resolved"], r["antecedent"] = "", ""
+            n += 1
+            continue
         if len(hits) != 1:
             qa.append((cid, sec, raw, f"⚠ D1_SITES entry matched {len(hits)} records (expected 1) "
                                       "— the table is stale; fix the entry, not the chunk"))
@@ -1851,6 +1859,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-agnes-s2", "apparatus:p505-10", "tom. V. pag. 144",
+     "`Hauréau, Notices et Extraits etc., tom. V. pag. 144-154` is a page of Hauréau, not of Tome V of this edition. NOT a printed slip; no corpus target."),
     ("bon-ssanct-stephanus-s1", "apparatus:p478-9", "pag. 150",
      "`Hauréau tom. 5. pag. 150` is a page of Hauréau, *Notices et Extraits*, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-stephanus-s1", "apparatus:p478-9", "pag. 143",

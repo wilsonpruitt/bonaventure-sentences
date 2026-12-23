@@ -66,10 +66,10 @@ def columns(page):
     im = Image.open(f"{ROOT}/raw/vision/vol9/p-{page:03d}.png")
     a = np.asarray(im) < 130
     H, W = a.shape
-    for level, top, foot in ((165, .1, .3), (165, .42, .7), (200, .1, .3), (200, .42, .7), (165, .3, .5)):   # 200: a faint footer rule (pp. 76-77); the second band is for a page that opens under a full-width heading; the third for a broken gutter (p. 435)
+    for level, top, foot, left in ((165, .1, .3, 150), (165, .42, .7, 150), (200, .1, .3, 150), (200, .42, .7, 150), (165, .3, .5, 150), (200, .1, .3, -10)):   # last: only the half right of the gutter, for a rule broken at it (p. 482); 200: a faint footer rule (pp. 76-77); the second band is for a page that opens under a full-width heading; the third for a broken gutter (p. 435)
         band = a[int(H * top):int(H * foot), int(W * .33):int(W * .67)]
         x = int(W * .33) + int(np.convolve(band.sum(0), np.ones(5), "same").argmax())
-        part = np.asarray(im)[int(H * .4):int(H * .87), x - 150:x + 150] < level
+        part = np.asarray(im)[int(H * .4):int(H * .87), x - left:x + (150 if left > 0 else 200)] < level
         rows = np.array([part[i:i + 5].any(0).mean() for i in range(len(part) - 5)])   # short footer rule, slightly skewed
         if rows.max() > .8:
             break
