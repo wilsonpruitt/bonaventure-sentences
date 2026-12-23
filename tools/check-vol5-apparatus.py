@@ -8315,6 +8315,28 @@ KNOWN_TOTALS_VOL9 = {
     420: 9,  # post-pentecosten-17-s1
     421: 10,  # nn. 1-4 post-pentecosten-17-s1, nn. 5-10 its s2
     422: 12,  # nn. 1-3 post-pentecosten-17-s2, nn. 4-12 its s3
+    435: 14,  # nn. 1-12 post-pentecosten-20, nn. 13-14 post-pentecosten-21-s1
+    436: 5,  # post-pentecosten-21-s1
+    437: 5,  # post-pentecosten-21-s1
+    438: 7,  # nn. 1-3 post-pentecosten-21-s1, nn. 4-7 its s2
+    439: 10,  # post-pentecosten-21-s2
+    440: 14,  # nn. 1-8 post-pentecosten-21-s2, nn. 9-14 its s3
+    441: 8,  # nn. 1-3 post-pentecosten-21-s3, nn. 4-8 post-pentecosten-22-s1
+    423: 10,  # post-pentecosten-18-s1
+    424: 7,  # post-pentecosten-18-s1
+    425: 10,  # nn. 1-4 post-pentecosten-18-s1, nn. 5-10 its s2
+    426: 12,  # nn. 1-2 post-pentecosten-18-s2, nn. 3-12 its s3
+    427: 11,  # nn. 1-3 post-pentecosten-18-s3, nn. 4-11 post-pentecosten-19-s1
+    428: 11,  # post-pentecosten-19-s1
+    429: 13,  # nn. 1-4 post-pentecosten-19-s1, nn. 5-10 its s2, nn. 11-13 its s3
+    430: 14,  # nn. 1-2 post-pentecosten-19-s3, nn. 3-6 its s4, nn. 7-12 its s5, nn. 13-14 post-pentecosten-20-s1
+    431: 5,  # post-pentecosten-20-s1
+    432: 8,  # post-pentecosten-20-s1
+    433: 11,  # nn. 1-3 post-pentecosten-20-s1, nn. 4-11 its s2 (n. 4 runs over the gutter)
+    434: 14,  # nn. 1-6 post-pentecosten-20-s2, nn. 7-12 its s3, nn. 13-14 its s4
+    442: 9,  # post-pentecosten-22-s1
+    443: 7,  # post-pentecosten-22-s1
+    444: 10,  # nn. 1-2 post-pentecosten-22-s1, nn. 3-6 its s2, nn. 7-10 its s3
 }
 
 KNOWN_TOTALS_BY_VOL = {

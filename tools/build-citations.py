@@ -1496,6 +1496,10 @@ def _skip_as_antecedent(p):
 # record; a stale or ambiguous entry is itself reported. Add a row only for a slip
 # a chunk's Notes have recorded and a gate has ruled on.
 PRINTED_SLIPS = [
+    ("bon-stemp-post-pentecosten-18-s1", "apparatus:p424-3", "p424-3", "Rom 14:2", "Rom 15:4",
+     "p. 424 n. 3 prints `Rom. 14, 2`; the body quotes `scripta sunt, ad nostram doctrinam scripta sunt`, Rom 15:4"),
+    ("bon-stemp-post-pentecosten-18-s3", "apparatus:p426-6", "p426-6", "Ps 86:2", "Ps 86:3",
+     "p. 426 n. 6 prints `Psalm. 86, 2`; the body quotes `Gloriosa dicta sunt de te, civitas Dei`, Ps 86:3"),
     ("bon-stemp-post-pentecosten-13-s1", "apparatus:p405-5", "p405-5", "Ps 43:3", "Ps 42:3",
      "p. 405 n. 5 prints `Ps. 43, 3`; the body quotes `adducat ... ad montem sanctum tuum`, Ps 42:3"),
     # chunk, section, anchor, target as filed, the passage meant, where recorded
