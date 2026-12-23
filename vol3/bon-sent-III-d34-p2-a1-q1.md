@@ -95,13 +95,13 @@ dona autem Dei exigunt et extendunt animam: ergo non est donum.
 
 3. *Ad illud* quod obiicitur, quod omne donum Spiritus sancti datur ad habilitandum animam ad aliquod arduum et excellens; dicendum, quod sicut inordinate amare est magnae lasciviae, sed ordinate amare est magnae virtutis et excellentiae; sic inordinate timere est segnitiei et ignaviae, ordinate vero timere magnae est excellentiae[^7]. Qui enim Deum veraciter timet nihil terrenum et caducum timet, immo ex ipso timore Dei ipsis timoribus supereffertur. Ideo, licet actus timoris videatur pertinere ad quandam defectibilitatem, secundum veritatem tamen pertinet ad excellentiam et nobilitatem; et quia in timore servili incipit homo Deum ipsum timere, hinc est, quod donum Spiritus sancti est, licet imperfectum.
 
-4. *Ad illud* quod obiicitur, quod sicut contingit Deum timere propter poenas, ita et amare propter beneficia; dicendum, quod sicut[^p755-7] beneficia quaedam sunt praesentia,
+4. *Ad illud* quod obiicitur, quod sicut contingit Deum timere propter poenas, ita et amare propter beneficia; dicendum, quod sicut[^8] beneficia quaedam sunt praesentia,
 
 <!-- page 756 -->
 
 quaedam futura, quaedam, quae videntur, quaedam, quae exspectantur; sic etiam et poenae. Et si quis timeat Deum solummodo propter poenas praesentes, quas iam expertus est, hoc non habet necessario ex dono; sed cum timet propter supplicia futura, quae credit infligenda esse omnibus qui contemnunt divinam iustitiam: sic et in amore[^9] intelligendum est, quod amor aeternorum bonorum etiam donum Dei est; amor vero praesentium potest esse ex ipso naturali affectu. Et ideo ex hoc non potest concludi, quod timor servilis non sit donum, quia timore servili non timentur tantum temporalia supplicia, sed etiam aeterna, sicut tactum est supra.
 
-5. *Ad illud* quod obiicitur de latrone, qui timet furari propter suspendium; dicendum, quod non est simile, sicut iam tactum est, quia naturali cognitione et aestimatione latro cognoscit illud supplicium[^8][^10] et reformidat; non sic autem est de supplicio infernali, immo oportet, quod iuvetur per fidem; et amplius, quod cor quodam modo mollificetur, ut exhorreat illa supplicia ad fidei instinctum. Propterea ratio illa non valet, quia non est simile hinc et inde[^11].
+5. *Ad illud* quod obiicitur de latrone, qui timet furari propter suspendium; dicendum, quod non est simile, sicut iam tactum est, quia naturali cognitione et aestimatione latro cognoscit illud supplicium[^10] et reformidat; non sic autem est de supplicio infernali, immo oportet, quod iuvetur per fidem; et amplius, quod cor quodam modo mollificetur, ut exhorreat illa supplicia ad fidei instinctum. Propterea ratio illa non valet, quia non est simile hinc et inde[^11].
 
 *[Solutiones argumentorum cod. S, quae supra (pag. 754, nota 8) in eodem relato adiunguntur:]*
 
@@ -192,9 +192,9 @@ Concerning the first point one proceeds thus, and inquiry is made about servile 
 
 3. *To that* which is objected, that every gift of the Holy Spirit is given to dispose the soul to something arduous and excellent; it must be said that just as to love inordinately is a mark of great wantonness, but to love ordinately is a mark of great virtue and excellence; so to fear inordinately is a mark of sloth and cowardice, but to fear ordinately is a mark of great excellence[^7]. For he who truly fears God fears nothing earthly and perishable, but rather from the very fear of God is borne up above those fears. Therefore, although the act of fear may seem to pertain to a certain defectibility, in truth nevertheless it pertains to excellence and nobility; and because in servile fear man begins to fear God himself, hence it is that it is a gift of the Holy Spirit, though an imperfect one.
 
-4. *To that* which is objected, that just as it happens that one fears God on account of punishments, so also one loves [God] on account of benefits; it must be said that just as[^p755-7] certain benefits are present, certain future, certain that are seen, certain that are awaited; so also are punishments. And if anyone should fear God only on account of present punishments which he has already experienced, this he does not have necessarily from a gift; but when he fears on account of future torments, which he believes are to be inflicted on all who despise the divine justice: so too in love[^9] it must be understood that the love of eternal goods is also a gift of God; but the love of present things can be from the natural affection itself. And therefore from this it cannot be concluded that servile fear is not a gift, because by servile fear not only temporal torments are feared, but also eternal ones, as has been touched on above.
+4. *To that* which is objected, that just as it happens that one fears God on account of punishments, so also one loves [God] on account of benefits; it must be said that just as[^8] certain benefits are present, certain future, certain that are seen, certain that are awaited; so also are punishments. And if anyone should fear God only on account of present punishments which he has already experienced, this he does not have necessarily from a gift; but when he fears on account of future torments, which he believes are to be inflicted on all who despise the divine justice: so too in love[^9] it must be understood that the love of eternal goods is also a gift of God; but the love of present things can be from the natural affection itself. And therefore from this it cannot be concluded that servile fear is not a gift, because by servile fear not only temporal torments are feared, but also eternal ones, as has been touched on above.
 
-5. *To that* which is objected concerning the thief, who fears to steal on account of hanging; it must be said that it is not similar, as has already been touched on, because by natural cognition and estimation the thief knows that punishment[^8][^10] and dreads it; but it is not so concerning infernal punishment, but rather it is necessary that one be aided by faith; and further, that the heart be in some way softened, so that it may shrink from those torments at the instinct of faith. Therefore that argument is not valid, because there is no likeness on the one side and the other.[^11]
+5. *To that* which is objected concerning the thief, who fears to steal on account of hanging; it must be said that it is not similar, as has already been touched on, because by natural cognition and estimation the thief knows that punishment[^10] and dreads it; but it is not so concerning infernal punishment, but rather it is necessary that one be aided by faith; and further, that the heart be in some way softened, so that it may shrink from those torments at the instinct of faith. Therefore that argument is not valid, because there is no likeness on the one side and the other.[^11]
 
 *[The solutions of the arguments of codex S, which are added above (p. 754, note 8) in the same place where it is reported:]*
 
@@ -249,10 +249,6 @@ Concerning the first point one proceeds thus, and inquiry is made about servile 
 [^7]: **La.** Vide Aristot., III. Ethic. c. 7. — In fine solut. pro *licet* nonnulli codd. et Vat. *sed.*
     **En.** See Aristotle, *Ethics* III, c. 7. — At the end of the solution, for *licet* some codices and the Vatican edition [read] *sed.*
 
-[^p755-7]: **La.** In multis codd. deest *sicut*, in codd. U V etiam *beneficia*. Inferius pro *contemnunt* codd. U Z *despiciunt*.
-
-    **En.** In many codices *sicut* is lacking, in codices U V also *beneficia*. Below, for *contemnunt* codices U Z read *despiciunt*.
-
 [^8]: **La.** In multis codd. deest *sicut,* in codd. U V etiam *beneficia.* Inferius pro *contemnunt* codd. U Z *despiciunt.*
     **En.** In many codices *sicut* is lacking; in codices U and V also *beneficia.* Below, for *contemnunt* codices U and Z [read] *despiciunt.*
 
@@ -291,4 +287,4 @@ Marker pairing **11/11 clean** (every `[^N]:` def has a matching anchor in both 
 
 All three confirmed unambiguously by printed-page content match (TRAP 1/TRAP 2 observed: page-local footer restarts at 1 on p.756, not global numbering; content of each def, not position, drove placement). No Latin/English wording changed — markers only.
 
-**Settled 2026-12-23.** Note 7 agrees with the print (p. 755, n. 6); its marker and that of note 6 moved to their printed places, and the printed note 7 put back, from the archive page image.
+**Settled 2026-12-23.** Note 7 agrees with the print (p. 755, n. 6); its marker and that of note 6 and that of note 8 (p. 755, n. 7) moved to their printed places, from the archive page image.
