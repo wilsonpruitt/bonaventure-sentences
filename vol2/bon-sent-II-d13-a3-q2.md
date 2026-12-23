@@ -276,7 +276,7 @@ For the authors not cited, see a. 2, q. 1, scholion.
 
 [^p329-4]: **La.** De Div. Nom. c. 2. § 4: *Sed si etiam unam quis ardentium* [lampadum] *subduxerit domo, coibit et proprium totum lumen, nullum quiddam aliorum luminum in semetipsa complectens aut suimet alteris relinquens. Erat enim earum, quod quidem dixi, omnium ad omnia perfectissima unitas, incommixta universaliter, et nulla parte confusa; et haec, existente in corpore aëre, et ex materiali igne pendente lumine.* Cfr. infra d. 26. q. 3. in corp.
 
-     **En.** *On the Divine Names*, c. 2, § 4: *But if anyone should take one of the burning* [lamps] *out of the house, its whole proper* lumen *also will go out together with it, embracing in itself nothing of the other* lumina *nor leaving anything of itself to the others. For there was, as I said, a most perfect unity of them all with all, universally unmixed, and in no part confused; and this, although the air is in a body and the* lumen *hangs upon material fire.* Cf. below, d. 26, q. 3, in the body.
+     **En.** *On the Divine Names*, c. 2, § 4: *But if anyone should take one of the burning* [lamps] *out of the house, its whole proper* lumen *also will go out together with it, embracing in itself nothing of the other* lumina *nor leaving anything of itself to the others. For there was, as I said, a most perfect unity of them all with all, universally unmixed, and in no part confused; and this, while [the unity] is in a body, the air, and the* lumen *hangs from material fire.* Cf. below, d. 26, q. 3, in the body.
 
 ## Notes
 
