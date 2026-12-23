@@ -1503,6 +1503,20 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-ssanct-antonius", "apparatus:p536-4", "p536-4", "Ps 9:9", "Ps 9:10",
+     "p. 536 n. 4 prints `Psalm. 9, 9`; the body quotes `Et factus est refugium pauperi`, Ps 9:10"),
+    ("bon-ssanct-antonius", "apparatus:p536-8", "p536-8", "Ps 21:26", "Ps 21:27",
+     "p. 536 n. 8 prints `Psalm. 21, 26`; the body quotes `Edent pauperes et saturabuntur`, Ps 21:27"),
+    ("bon-ssanct-antonius", "apparatus:p538-4", "p538-4", "Ps 41:4", "Ps 41:5",
+     "p. 538 n. 4 prints `Ps. 41, 4`; the body quotes `In voce exsultationis et confessionis`, Ps 41:5"),
+    ("bon-ssanct-antonius", "apparatus:p538-5", "p538-5", "Ps 20:2", "Ps 20:3",
+     "p. 538 n. 5 prints `Ps. 20, 2. seq.`; the body quotes `Desiderium animae eius tribuisti ei`, Ps 20:3-4"),
+    ("bon-ssanct-petrus-paulus-s1", "apparatus:p547-10", "p547-10", "Ps 103:16", "Ps 103:15",
+     "p. 547 n. 10 prints `Psalm. 103, 16`; the body quotes `Ut exhilaret faciem in oleo`, Ps 103:15"),
+    ("bon-ssanct-petrus-paulus-s1", "apparatus:p548-7", "p548-7", "4Reg 3:24", "4Reg 2:24",
+     "p. 548 n. 7 prints `IV. Reg. 3, 24`; the body quotes `Eliseus maledixit pueris, et duo ursi`, 4Reg 2:24"),
+    ("bon-ssanct-petrus-paulus-s1", "apparatus:p548-9", "p548-9", "Ps 88:20", "Ps 88:21",
+     "p. 548 n. 9 prints `Ps. 88, 20`; the body quotes `Inveni David, servum meum`, Ps 88:21"),
     ("bon-ssanct-stephanus-s1", "latin_body", "p480-3", "Rom 2:1", "Rom 5:1",
      "p. 480 prints `ad Romanos secundo`; the verse quoted is `Iustificati ex fide, pacem habeamus`, Rom 5:1-2"),
     ("bon-ssanct-stephanus-s1", "latin_body", "p481-2", "Eccli 47:1", "Eccli 46:1",
@@ -1667,6 +1681,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-petrus-paulus-s3", "latin_body", "ibid", "unbind-all"),  # Matth 4:18-22 (in p553-7) and `et ibidem: Cupio dissolvi`, Phil 1:23 (in p554-5), not Matth 8
     ("bon-ssanct-vincentius", "apparatus:p512-8", "ibid.", "unbind"),  # Gregory, Moralia VI, not John 12,24
     ("bon-ssanct-mathias-s2", "latin_body", "ibid", "retarget", "Prov 24:30"),  # `dicitur ibidem: Per agrum hominis pigri` follows Proverbs 12 (p519-2), not Gen 1
     ("bon-ssanct-marcus-s1", "apparatus:p520-3", "ibid", "unbind"),  # Baronius, Annales

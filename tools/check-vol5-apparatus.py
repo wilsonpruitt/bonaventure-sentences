@@ -8134,11 +8134,26 @@ KNOWN_TOTALS_VOL9 = {
     370: 13,  # nn. 1-3 post-pentecosten-3-s2, nn. 4-7 its s3, nn. 8-13 its s4
     371: 13,  # post-pentecosten-3-s4
     372: 15,  # nn. 1-13 post-pentecosten-3-s4 (nn. 3-13 its Schema), nn. 14-15 post-pentecosten-4-s1
-    538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
+    535: 10,  # nn. 1-4 translatio-francisci, nn. 5-10 antonius (n. 5 runs over the gutter)
+    536: 12,  # antonius
+    537: 8,  # antonius (n. 5 runs over the gutter)
+    538: 9,  # nn. 1-6 antonius, nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,
     541: 7,
-    542: 6,  # 543 is left out until Sermo II is built: its register was not read to the end
+    542: 6,
+    543: 9,  # nn. 1-4 ioannes-baptista-s1, nn. 5-9 its s2 (n. 5 runs over the gutter)
+    544: 11,  # ioannes-baptista-s2
+    545: 8,  # ioannes-baptista-s2
+    546: 11,  # nn. 1-9 ioannes-baptista-s2, nn. 10-11 petrus-paulus-s1
+    547: 10,  # petrus-paulus-s1
+    548: 11,  # petrus-paulus-s1
+    549: 11,  # nn. 1-5 petrus-paulus-s1, nn. 6-11 its s2 (n. 6 runs over the gutter)
+    550: 8,  # petrus-paulus-s2 (n. 4 runs over the gutter)
+    551: 10,  # petrus-paulus-s2
+    552: 11,  # nn. 1-6 petrus-paulus-s2, nn. 7-11 its s3 (n. 7 runs over the gutter)
+    553: 7,  # petrus-paulus-s3 (n. 4 runs over the gutter)
+    554: 8,  # nn. 1-6 petrus-paulus-s3, nn. 7-8 maria-magdalena-s1
     134: 11,  # circumcisio-s1
     135: 8,  # circumcisio-s1
     136: 10,  # circumcisio-s1
