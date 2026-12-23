@@ -1507,6 +1507,14 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p679-6", "p679-6", "Ps 18:6", "Ps 18:7",
+     "p. 679 n. 6 prints `Psalm. 18, 6`; the body quotes `qui se abscondat a calore eius` (p. 673 n. 3 has the right number)"),
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p680-7", "p680-7", "Eccli 19:12", "Eccli 18:12",
+     "p. 680 n. 7 prints `Eccli. 19, 12`; the body quotes `misericordia ... super omnem carnem`"),
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p681-3", "p681-3", "Ps 44:2", "Ps 44:3",
+     "p. 681 n. 3 prints `Ps. 44, 2`; the body quotes `diffusa est gratia in labiis tuis`"),
+    ("bon-sbmv-assumtio-s3", "apparatus:p694-10", "p694-10", "Esth 11:10", "Esth 10:6",
+     "p. 694 n. 10 prints `Esther 11, 10`; the words quoted, `rex accepit uxorem et voluit esse reginam`, are 10:6"),
     ("bon-sbmv-assumtio-s1", "apparatus:p690-8", "p690-8", "Ps 64:9", "Ps 64:10",
      "p. 690 n. 8 prints `Ps. 64, 9`; the verse the body quotes, `Visitasti terram et inebriasti eam`, is 64:10"),
     ("bon-sbmv-annuntiatio-s3", "apparatus:p667-4", "p667-4", "Ps 23:25", "Ps 43:25",

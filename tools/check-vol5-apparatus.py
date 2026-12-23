@@ -8577,6 +8577,10 @@ KNOWN_TOTALS_VOL9 = {
     675: 8,  # annuntiatio-s4
     676: 6,  # annuntiatio-s4
     677: 9,  # nn. 1-7 annuntiatio-s4, nn. 8-9 annuntiatio-s5
+    678: 7,  # annuntiatio-s5 (n. 1 runs over the gutter)
+    679: 7,  # annuntiatio-s5 (n. 4 runs over the gutter)
+    680: 8,  # annuntiatio-s5
+    681: 9,  # annuntiatio-s5
     682: 7,  # nn. 1-3 annuntiatio-s5, nn. 4-7 annuntiatio-s6
     683: 7,  # annuntiatio-s6
     684: 5,  # annuntiatio-s6
@@ -8586,6 +8590,26 @@ KNOWN_TOTALS_VOL9 = {
     688: 10,  # assumtio-s1
     689: 10,  # assumtio-s1
     690: 9,  # assumtio-s1
+    691: 8,  # nn. 1-3 assumtio-s1, nn. 4-8 assumtio-s2 (n. 4 runs over the gutter)
+    692: 6,  # assumtio-s2
+    693: 11,  # nn. 1-4 assumtio-s2, nn. 5-11 assumtio-s3
+    694: 10,  # assumtio-s3
+    695: 8,  # nn. 1-5 assumtio-s3, nn. 6-8 assumtio-s4 (n. 6 runs over the gutter)
+    699: 11,  # assumtio-s5
+    700: 10,  # nn. 1-7 assumtio-s5, nn. 8-10 assumtio-s6
+    701: 19,  # assumtio-s6
+    702: 10,  # assumtio-s6
+    703: 11,  # assumtio-s6
+    704: 10,  # assumtio-s6
+    705: 11,  # assumtio-s6
+    706: 9,  # nn. 1-7 assumtio-s6, nn. 8-9 nativitas-mariae-s1
+    707: 9,  # nativitas-mariae-s1
+    708: 12,  # nn. 1-8 nativitas-mariae-s1, nn. 9-12 nativitas-mariae-s2
+    709: 10,  # nativitas-mariae-s2
+    710: 10,  # nativitas-mariae-s2
+    711: 11,  # nativitas-mariae-s2
+    712: 9,  # n. 1 nativitas-mariae-s2, nn. 2-9 nativitas-mariae-s3
+    713: 12,  # nn. 1-10 nativitas-mariae-s3, nn. 11-12 nativitas-mariae-s4
 }
 
 KNOWN_TOTALS_BY_VOL = {
