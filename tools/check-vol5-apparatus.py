@@ -8092,6 +8092,17 @@ KNOWN_TOTALS_VOL9 = {
     328: 12,  # nn. 1-7 infra-octavam-ascensionis-s1, nn. 8-12 s2
     329: 11,  # infra-octavam-ascensionis-s2
     330: 9,  # nn. 1-5 infra-octavam-ascensionis-s2, nn. 6-9 pentecoste-s1
+    347: 10,  # post-pentecosten-1-s1
+    348: 10,  # post-pentecosten-1-s1 (n. 2 runs over the gutter)
+    349: 12,  # nn. 1-4 post-pentecosten-1-s1, nn. 5-12 its s2 (n. 5 runs over the gutter)
+    350: 12,  # post-pentecosten-1-s2
+    351: 14,  # nn. 1-12 post-pentecosten-1-s2, nn. 13-14 trinitas
+    352: 11,  # trinitas
+    353: 10,  # trinitas
+    354: 10,  # trinitas
+    355: 11,  # trinitas
+    356: 11,  # trinitas
+    357: 10,  # nn. 1-6 trinitas, nn. 7-10 post-pentecosten-2-s1
     538: 9,  # nn. 1-6 S. Antonius (not built), nn. 7-9 ioannes-baptista-s1
     539: 4,
     540: 4,

@@ -1669,6 +1669,8 @@ D1_SITES = [
     # Vol IX, Circumcisio Domini: `ibid. c. N, v` names a new chapter of the body's book (II Cor., Isaias).
     ("bon-stemp-circumcisio-s1", "apparatus:p139-5", "ibid.", "retarget", "2Cor 12:9"),
     ("bon-stemp-circumcisio-s3", "apparatus:p140-4", "ibid.", "retarget", "Isai 26:8"),
+    # p. 348 n. 2 `C. Constat ex dictis [2], ibid.` is Gregory in the canon, not the Eph. 4, 32 of n. 1
+    ("bon-stemp-post-pentecosten-1-s1", "apparatus:p348-2", "ibid.", "unbind"),
 ]
 
 
@@ -1726,6 +1728,12 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-post-pentecosten-1-s2", "apparatus:p349-5", "tom. IV. pag. 42",
+     "`ab Hauréau, Notices et extraits etc., tom. IV. pag. 42` is a page of Hauréau's *Notices et extraits*, not of Tome IV of this edition. NOT a printed slip; no corpus target."),
+    ("bon-stemp-post-pentecosten-1-s2", "apparatus:p349-5", "tom. III. pag. 280",
+     "`ab Hauréau, Notices et extraits etc., ... tom. III. pag. 280 seq.` is a page of Hauréau's *Notices et extraits*, not of Tome III of this edition. NOT a printed slip; no corpus target."),
+    ("bon-stemp-post-pentecosten-1-s2", "apparatus:p349-5", "pag. 296",
+     "`P. Fidelis a Fanna, Ratio etc., pag. 296` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-pascha-feria-2", "apparatus:p284-1", "pag. 206",
      "`Aristotelis Fragmenta, Problemata, edit. Didot, vol. 4. pag. 206` is a page of the Didot Aristotle, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-parasceve-s1", "apparatus:p259-6", "pag. 192",
