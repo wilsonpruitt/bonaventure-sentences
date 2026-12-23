@@ -266,5 +266,5 @@ Only in part, and mostly it cannot: these are a scribe's outlines, chains of hea
 ## Batch 5 (2026-12-23): the text of Tome IX is complete in draft
 
 - 33 files, about 79,500 Latin words, 1,116 notes: the sermons on the Virgin (pp. 633-721), *De diversis* (pp. 723-731), *Ars concionandi* (pp. 8-21). Volume: 434 files. Pages with no file: 3-7 (the editors' introduction, by ruling) and 22, 462, 632, 722 (blank, measured).
-- RULED (Wilson, 2026-12-23): both word lists accepted; a translator's note (`tr-quem`) at Augustine's *quam constat nullum habuisse peccatum* (p. 654, and again p. 702; Augustine has *quem*, of Christ). Open: work-close.
+- RULED (Wilson, 2026-12-23): both word lists accepted; a translator's note (`tr-quem`) at Augustine's *quam constat nullum habuisse peccatum* (p. 654, and again p. 702; Augustine has *quem*, of Christ). **Volume CLOSED (Wilson, 2026-12-23) without a second reading of the whole English**, which /progress says; a reading would cost about 3.5-5M tokens.
 - Old page numbers in Vols I-IV: DONE 2026-12-23 (`tools/fix-page-marks.py`, `e4cc881f`). Printed text missing from Vols I-IV: `manual-review/vols1-4-missing-text.md`.

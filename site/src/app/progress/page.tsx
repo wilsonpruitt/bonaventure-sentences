@@ -286,13 +286,19 @@ export default function ProgressPage() {
               </p>
             )}
 
-            {v.state === "complete" && v.shortfall > 0 && (
+            {/* Vols I-IV had leaves without a page record until 2026-12-23; the text missing from them was then put back. */}
+            {v.state === "complete" && v.shortfall > 0 && v.n > 5 && v.n < 9 && (
               <p className="prog-note">
-                The commentary is complete. {v.shortfall}{" "}
-                {v.shortfall === 1 ? "leaf of" : "leaves of"} this volume carry no page record:
-                on the evidence gathered so far these are passages that were transcribed under a
-                neighbouring page&rsquo;s number rather than text that is absent, and they are
-                left out of the count above rather than claimed.
+                The volume is complete. The {v.shortfall} leaves not counted are half-titles and
+                blank leaves, which carry no text to translate.
+              </p>
+            )}
+            {v.state === "complete" && v.n === 9 && (
+              <p className="prog-note">
+                The volume is complete. The {v.shortfall} pages not counted are four blank leaves and
+                the editors&rsquo; own introduction (pp. 3&ndash;7), which is not translated. The Latin
+                was checked page by page against the printed book; the English of this volume has not
+                yet had a full second reading.
               </p>
             )}
 

@@ -244,7 +244,17 @@ const VOL8_WORKS = [
   { slug: "speculum-disciplinae", title: "Speculum disciplinae", first: 583, last: 622, complete: true, classis: CLASSIS_II }, // Vol VIII Appendix I (rulings 708-720, standard A; 732); complete: true at the work-close gate (2026-12-14; docket 789-)
 ];
 
-const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS };
+// Vol IX, in the printed order. Closed 2026-12-23 (Wilson) without a second reading of the whole English, which
+// /progress says. Pages with no file: 3-7 (the editors' introduction, by ruling) and the blanks 22, 462, 632, 722.
+const VOL9_WORKS = [
+  { slug: "ars-concionandi", title: "The Art of Preaching", first: 8, last: 21, complete: true, attribution: "dubium" },
+  { slug: "sermones-de-tempore", title: "Sermons for the Seasons", first: 23, last: 461, complete: true },
+  { slug: "sermones-de-sanctis", title: "Sermons on the Saints", first: 463, last: 631, complete: true },
+  { slug: "sermones-de-beata-virgine", title: "Sermons on the Blessed Virgin Mary", first: 633, last: 721, complete: true },
+  { slug: "sermones-de-diversis", title: "Sermons on Various Occasions", first: 723, last: 731, complete: true },
+];
+
+const WORKS_BY_VOL = { 6: VOL6_WORKS, 7: VOL7_WORKS, 8: VOL8_WORKS, 9: VOL9_WORKS };
 
 const MEASURED_EXTENTS = {
   6: {
