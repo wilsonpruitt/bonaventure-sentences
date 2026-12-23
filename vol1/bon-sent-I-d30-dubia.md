@@ -30,11 +30,11 @@ format_version: 1
 
 #### DUB. I.
 
-In parte ista sunt dubitationes circa litteram et primo de his nominibus creator, dominus huiusmodi, quae dicit Magister: dici de Deo ex tempore. Videtur enim falsum, quia «dominium, ut dicit Boethius[^1], est potestas coercendi subditos» sed haec est in Deo ab aeterno: ergo etc. — Item, «Dominus, ut dicit Ambrosius, est nomen naturae»: ergo si natura est aeterna, ergo et dominium. — Item, de hoc nomine creator obiicitur, quia non dicitur lector, quia actu legit, sed quia habilis est ad legendum; sed Deus ab aeterno habilis est ad creandum: ergo etc.
+In parte ista sunt dubitationes circa litteram et primo de his nominibus creator, dominus huiusmodi, quae dicit Magister: dici de Deo ex tempore. Videtur enim falsum, quia «dominium, ut dicit Boethius[^1], est potestas coercendi subditos» sed haec est in Deo ab aeterno: ergo etc. — Item, «Dominus, ut dicit Ambrosius, est nomen naturae»: ergo si natura est aeterna, ergo et dominium. — Item, de hoc nomine creator obiicitur, quia[^2] non dicitur lector, quia actu legit, sed quia habilis est ad legendum; sed Deus ab aeterno habilis est ad creandum: ergo etc.
 
 Iuxta hoc quaeritur de horum nominum significatione et connotatione, et unde habent rationem connotandi, cum divina essentia sit principale significatum.
 
-**Respondeo:** Dicendum, quod quamvis divina essentia non habeat vere[^2] respectum ad creaturam, tamen contingit eam intelligere et significare per modum respectus; nec tamen intellectus est vanus, propter hoc quod totam rationem respectus realis ponit in creatura[^3]. Quoniam igitur huiusmodi nomina dicunt respectum, a quo imponuntur — quamvis imponantur essentiae secundum — ideo dicuntur[^4] exigentiam illius respectus. Ideo intelligendum, quod quaedam dicunt respectum solum, ut dominus; quaedam[^5] effectum, ut creator et iustus, et utraque sunt sub duplici differentia, quia aut important respectum ad rem praesentem, aut ad rem futuram sive ad rem in actu vel in habitu. Primo modo, quia ponunt creaturam in actu, dicunt solum respectum[^6], cum creatura incipit; secundo modo ab aeterno.
+**Respondeo:** Dicendum, quod quamvis divina essentia non habeat vere[^3] respectum ad creaturam, tamen contingit eam intelligere et significare per modum respectus; nec tamen intellectus est vanus, propter hoc quod totam rationem respectus realis ponit in creatura[^4]. Quoniam igitur huiusmodi nomina dicunt respectum, a quo imponuntur — quamvis imponantur essentiae secundum — ideo dicuntur exigentiam illius respectus. Ideo intelligendum, quod quaedam dicunt respectum solum, ut dominus; quaedam[^5] effectum, ut creator et iustus, et utraque sunt sub duplici differentia, quia aut important respectum ad rem praesentem, aut ad rem futuram sive ad rem in actu vel in habitu. Primo modo, quia ponunt creaturam in actu, dicunt solum respectum[^6], cum creatura incipit; secundo modo ab aeterno.
 
 Secundum hoc ergo, si dominus et creator important respectum in actu, ab aeterno non possunt dici; si autem in habitu, possunt. Tamen usus communis accipit huiusmodi nomina, ut connotant in actu; et ideo dicit Augustinus[^7], ea dici cum tempore. — Quod ergo intelligendum dicit Boethius, quod[^8] «coercendi subditos est potestas sed habitos, et non habendos». — Quod Ambrosius quod dicit, patet non cogit, quia quamvis imponatur naturae, tamen imponitur a proprietate[^9] naturae, ut dicit respectum ad creaturas, et ideo connotat quid creatum. — Et sic patent omnia, quia ratio connotandi est modus significandi[^10].
 
@@ -42,7 +42,7 @@ Secundum hoc ergo, si dominus et creator important respectum in actu, ab aeterno
 
 #### DUB. II.
 
-Item quaeritur de hoc quod dicit[^11], quod tempus non coepit ex tempore. Videtur enim falsum, quia omne quod incipit, est temporale, et omne temporale mensuratur tempore, et omne tale coepit in tempore: ergo etc. Si tu das instantiam in imperitis, obiicitur, quod nihil magis est variabile quam tempus; sed omne tale est temporale: ergo etc. — Item, tempus non coepit in tempore, ergo si coepit extra tempus, ergo fuit tempus extra omne tempus.
+Item quaeritur de hoc quod dicit, quod tempus non coepit ex tempore. Videtur enim falsum, quia omne quod incipit, est temporale, et omne temporale mensuratur tempore, et omne tale coepit in tempore[^11]: ergo etc. Si tu des instantiam in perpetuis, obiicitur, quod nihil magis est variabile quam tempus; sed omne tale est temporale: ergo etc. — Item, tempus non coepit in tempore, ergo si coepit extra tempus, ergo fuit tempus extra omne tempus.
 
 **Respondeo:** Dicendum, quod quantum ad praesens pertinet — quia de initio temporis debet dici in secundo[^12] — differt incipere ex tempore et in tempore et cum tempore, quia *ex* dicit ordinem, et ita praesupponit tempus tanquam anterius; et ideo nihil coepit ex tempore nisi quod sequitur tempus. *In tempore* dicit temporis existentiam[^13]; sed tempus non fuit in sui initio, cum sit successivum. Ideo quae sunt aequalis durationis cum tempore non coeperunt nec ex tempore, nec in tempore, sed cum tempore, id est, cum tempus coepit.
 
@@ -90,11 +90,11 @@ Item quaeritur de hoc quod dicit: Nec tamen dicimus, Spiritum sanctum referri ad
 
 #### Doubt I.
 
-In this section there are doubts about the text, and first concerning those names — creator, *dominus* (lord), and names of this kind — which the Master says are said of God *from time*. For this seems false, because "lordship (*dominium*), as Boethius says[^1], is the power of coercing subjects," but this is in God from eternity: therefore, etc. — Likewise, "Lord (*Dominus*), as Ambrose says, is a name of nature": therefore, if nature is eternal, so also is lordship. — Likewise, concerning the name *creator*, the objection is raised that one is not called a reader because he actually reads, but because he is able to read; but God is from eternity able to create: therefore, etc.
+In this section there are doubts about the text, and first concerning those names — creator, *dominus* (lord), and names of this kind — which the Master says are said of God *from time*. For this seems false, because "lordship (*dominium*), as Boethius says[^1], is the power of coercing subjects," but this is in God from eternity: therefore, etc. — Likewise, "Lord (*Dominus*), as Ambrose says, is a name of nature": therefore, if nature is eternal, so also is lordship. — Likewise, concerning the name *creator*, the objection is raised that[^2] one is not called a reader because he actually reads, but because he is able to read; but God is from eternity able to create: therefore, etc.
 
 In connection with this, inquiry is made concerning the signification and connotation of these names, and whence they have the ground of connoting, given that the divine essence is their principal significate.
 
-**I respond:** It must be said that, although the divine essence does not truly[^2] have a respect toward the creature, yet it is possible to understand and signify it by the mode of respect; nor is the intellect therefore vain, on account of its placing the whole ground of real respect in the creature[^3]. Since, therefore, names of this kind say a respect — by which they are imposed, even though they are imposed upon the essence — they are therefore said[^4] according to the exigency of that respect. Therefore it must be understood that certain names say respect alone, as "lord" (*dominus*); certain others[^5] say an effect, as "creator" and "just," and both kinds are under a twofold difference, because they either import a respect to a present thing, or to a future thing, whether to a thing in act or in habit. In the first mode, because they posit the creature in act, they say respect alone[^6] when the creature begins; in the second mode, from eternity.
+**I respond:** It must be said that, although the divine essence does not truly[^3] have a respect toward the creature, yet it is possible to understand and signify it by the mode of respect; nor is the intellect therefore vain, on account of its placing the whole ground of real respect in the creature[^4]. Since, therefore, names of this kind say a respect — by which they are imposed, even though they are imposed upon the essence — they are therefore said according to the exigency of that respect. Therefore it must be understood that certain names say respect alone, as "lord" (*dominus*); certain others[^5] say an effect, as "creator" and "just," and both kinds are under a twofold difference, because they either import a respect to a present thing, or to a future thing, whether to a thing in act or in habit. In the first mode, because they posit the creature in act, they say respect alone[^6] when the creature begins; in the second mode, from eternity.
 
 According to this, therefore, if "lord" and "creator" import respect in act, they cannot be said from eternity; but if in habit, they can. Yet common usage takes names of this kind as connoting in act; and therefore Augustine says[^7] they are said *with time*. — Now, what Boethius is understood to say is that[^8] "it is the power of coercing subjects, but of those already subject, and not of those not yet so." — What Ambrose says, it is evident, does not compel, because, even though it is imposed upon nature, yet it is imposed from a property[^9] of nature, as it says a respect toward creatures, and therefore connotes something created. — And thus all things are clear, because the ground of connoting is the mode of signifying[^10].
 
@@ -102,7 +102,7 @@ According to this, therefore, if "lord" and "creator" import respect in act, the
 
 #### Doubt II.
 
-Likewise, inquiry is made concerning what the Master says[^11], that time did not begin *from time*. For this seems false, because everything that begins is temporal, and every temporal thing is measured by time, and everything such began in time: therefore, etc. If you give an instance in things at their very beginning, the objection is raised that nothing is more variable than time; but everything such is temporal: therefore, etc. — Likewise, time did not begin in time, therefore if it began outside time, therefore there was time outside all time.
+Likewise, inquiry is made concerning what the Master says, that time did not begin *from time*. For this seems false, because everything that begins is temporal, and every temporal thing is measured by time, and everything such began in time[^11]: therefore, etc. If you give an instance in perpetual things, the objection is raised that nothing is more variable than time; but everything such is temporal: therefore, etc. — Likewise, time did not begin in time, therefore if it began outside time, therefore there was time outside all time.
 
 **I respond:** It must be said that, insofar as it pertains to the present — because concerning the beginning of time it must be discussed in the second [book][^12] — there is a difference between beginning *from time*, *in time*, and *with time*, because *from* (*ex*) says order and so presupposes time as prior; and therefore nothing began *from time* except what follows upon time. *In time* says the existence of time[^13]; but time was not in its own beginning, since it is successive. Therefore, things that are of equal duration with time began neither *from time* nor *in time*, but *with time*, that is, when time began.
 
@@ -149,8 +149,9 @@ Likewise, inquiry is made concerning what the Master says: "And yet we do not sa
 [^1]: **La.** Textum integrum Boethii habes supra pag. 522, nota 2. et textum integrum Ambrosii mox citati invenies supra pag. 47, nota 3.
     **En.** The full text of Boethius you have above, p. 522, n. 2. And the full text of Ambrose cited below you will find above, p. 47, n. 3.
 
-[^2]: **La.** Cod. S *qvod* [= *quod*].
-    **En.** Codex S reads *qvod* [= *quod*].
+[^2]: **La.** Cod. S *quod*.
+
+    **En.** Codex S reads *quod*.
 
 [^3]: **La.** Ed. 1 *verum*.
     **En.** Edition 1 reads *verum* [for *vere*].
@@ -161,8 +162,8 @@ Likewise, inquiry is made concerning what the Master says: "And yet we do not sa
 [^5]: **La.** Sola Vat. addit *etiam*.
     **En.** The Vatican edition alone adds *etiam*.
 
-[^6]: **La.** Aliqui codd. ut H cc ff, omissa voce *respectum*, pro *dicunt* substituunt *dicuntur*; lectio minus congrua. Paulo inferius codd. F G I T V Y cum ed. 1 *important* pro *important*.
-    **En.** Some codices, as H, cc, ff, omitting the word *respectum*, substitute *dicuntur* for *dicunt*; a less fitting reading. A little below, codices F G I T V Y with edition 1 read *important* [variant spelling].
+[^6]: **La.** Aliqui codd. ut H O cc ff, omissa voce *respectum*, pro *dicunt* substituunt *dicuntur*; lectio minus congrua. Paulo inferius codd. F G I T V Y cum ed. 1 *importent* pro *important*.
+    **En.** Some codices, as H, O, cc, ff, omitting the word *respectum*, substitute *dicuntur* for *dicunt*; a less fitting reading. A little below, codices F G I T V Y with edition 1 read *importent* ("may import") for *important* ("import").
 
 [^7]: **La.** Libr. V. de Trin. c. 16. n. 17. Vide hic lit. Magistri, c. 1.
     **En.** Book V, *On the Trinity*, c. 16, n. 17. See here the littera of the Master, c. 1.
@@ -170,11 +171,11 @@ Likewise, inquiry is made concerning what the Master says: "And yet we do not sa
 [^8]: **La.** Supple: *dominium*. — Vat. praeter fidem codd. et edd. post *quod* subiicit *non*, eandem particulam mox post *sed* supprimens. Nonnulli codd. cum edd. 4, 5 bis *non* exhibent et post *quod* et post *sed*; quod evidenter falsum est.
     **En.** Supply: *dominium*. — The Vatican edition, contrary to the testimony of the codices and editions, after *quod* inserts *non*, suppressing the same particle a little later after *sed*. A number of codices with editions 4 and 5 exhibit *non* twice, both after *quod* and after *sed*; which is evidently false.
 
-[^9]: **La.** Codd. A T Y et alii cum ed. 1 *appropriato*.
-    **En.** Codices A T Y and others with edition 1 read *appropriato*.
+[^9]: **La.** Codd. A T Y et alii cum ed. 1 *appropriate*.
+    **En.** Codices A T Y and others with edition 1 read *appropriate* ("appropriately").
 
-[^10]: **La.** Cfr. hic q. I. — Alex. Hal., *S.* p. I. q. 83. m. 1. B. — Albert., hic a. 6; et *S.* I. tract. 13. q. 82. — S. Thom., hic a. 2. — Petr. a Tar., hic a. 5. — Richard., hic q. 3. — Paulo ante pro *omnia* cod. Y' *obiecta*.
-    **En.** Cf. here, q. I. — Alexander of Hales, *Summa* I, q. 83, m. 1, B. — Albert, here, a. 6; and *Summa* I, tract. 13, q. 82. — Thomas Aquinas, here, a. 2. — Peter of Tarentaise, here, a. 5. — Richard, here, q. 3. — A little before, for *omnia*, codex Y' reads *obiecta*.
+[^10]: **La.** Cfr. hic q. 1. — Alex. Hal., *S.* p. I. q. 53. m. 1. — B. Albert., hic a. 6; et *S.* I. tract. 13. q. 52. — S. Thom., hic a. 2. — Petr. a Tar., hic a. 5. — Richard., hic q. 3. — Paulo ante pro *omnia* cod. Y *obiecta*.
+    **En.** Cf. here, q. 1. — Alexander of Hales, *Summa* I, q. 53, m. 1. — B. Albert, here, a. 6; and *Summa* I, tract. 13, q. 52. — Thomas Aquinas, here, a. 2. — Peter of Tarentaise, here, a. 5. — Richard, here, q. 3. — A little before, for *omnia*, codex Y reads *obiecta*.
 
 [^11]: **La.** Cfr. Aristot., IV. *Phys.* text. 114. seqq. (c. 12.), ubi et quae hic sequuntur, insinuantur.
     **En.** Cf. Aristotle, *Physics* IV, text 114ff. (c. 12.), where the matters that follow here are also indicated.
@@ -182,8 +183,8 @@ Likewise, inquiry is made concerning what the Master says: "And yet we do not sa
 [^12]: **La.** Scilicet II. Sent. d. 1. p. I. a. 1. q. 2. ad 3.
     **En.** Namely, II *Sent.*, d. 1, p. I, a. 1, q. 2, ad 3.
 
-[^13]: **La.** Pro verbis *temporis existentiam* cod. [?] exhibet *temporis continentiam* vel saltem *temporis coexistentiam*, et subinde post *successivum* addit *ideo non coepit in tempore tanquam coexistente. Item tempus non fuit ante sui initium, ideo non coepit in tempore tanquam in continente, ideo etiam quae* etc.
-    **En.** For the words *temporis existentiam*, codex [?] reads *temporis continentiam* or at least *temporis coexistentiam*, and thereafter after *successivum* adds: "therefore it did not begin in time as coexistent. Likewise, time was not before its own beginning, therefore it did not begin in time as in a container, therefore also those things" etc.
+[^13]: **La.** Pro verbis *temporis existentiam* cod. O exhibet *temporis continentiam* vel saltem *temporis coexistentiam*, et subinde post *successivum* addit *ideo non coepit in tempore tanquam coexistente. Item tempus non fuit ante sui initium, ideo non coepit in tempore tanquam in continente, ideo etiam quae* etc.
+    **En.** For the words *temporis existentiam*, codex O reads *temporis continentiam* or at least *temporis coexistentiam*, and thereafter after *successivum* adds: "therefore it did not begin in time as coexistent. Likewise, time was not before its own beginning, therefore it did not begin in time as in a container, therefore also those things" etc.
 
 [^14]: **La.** Pro *exceditur* multi codd. hic et paulo post *extollitur*, codd. L cum ed. 1 *excellitur*. Mox sola Vat. corrupte sic incipit: *a tempore; sed illud nisi exceditur quod*.
     **En.** For *exceditur*, many codices here and a little after read *extollitur*; codices L with edition 1 read *excellitur*. Immediately after, the Vatican edition alone corruptly begins: *a tempore; sed illud nisi exceditur quod*.
@@ -214,3 +215,7 @@ Likewise, inquiry is made concerning what the Master says: "And yet we do not sa
 
 [^23]: **La.** Intellige: Magister. — Cod. dd cum ed. 1 *conceditur*. In fine solut. post *autem* codd. N X Z aa bb addunt *ipse*. — Principia, in quibus haec solutio fundatur, fusius explicata inveniuntur supra d. 10. a. 2. q. 3. in corp., et d. XV. c. I, nec non d. 18. q. 1. in corp.
     **En.** Understand: the Master. — Codex dd with edition 1 reads *conceditur*. At the end of the solution, after *autem*, codices N X Z aa bb add *ipse*. — The principles on which this solution is founded are explained at greater length above, d. 10, a. 2, q. 3, in the body, and d. XV, c. I, as well as d. 18, q. 1, in the body.
+
+## Notes
+
+**Settled 2026-12-23.** Notes 2, 6, 9, 10 and 13, the place of notes 2-4 and 11, and *in perpetuis* in Dub. II, p. 527, from the archive page image.

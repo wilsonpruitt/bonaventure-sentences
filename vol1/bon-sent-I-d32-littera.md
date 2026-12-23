@@ -34,7 +34,7 @@ format_version: 1
 
 *Utrum Pater vel Filius ea dilectione diligant, quae procedit ab utroque, id est Spiritu sancto.*
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi *NOTAE AD LIBR. SENTENTIARUM* editorial-content stream (right-column footer band) on printed pp. 553–556, in Latin followed by an English rendering. Per-page distribution: p. 553 = 2 entries (1–2); p. 554 = 8 entries (3–10); p. 555 = 4 entries (11–14); p. 556 = 1 entry (15). The parallel left-column text-critical band on Lombard's body text (variant readings: `Spiritu sancto`/`substantiam`/`concordibus`/`incongrue`/Hilary-quotation codex variants) is omitted by convention, matching the d8-littera and d37-littera precedent.
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Latin of the Quaracchi *Notae ad Libr. Sententiarum* on printed pp. 552–555, followed by an English rendering.
 
 Hic oritur quaestio ex praedictis deducta. Dictum est enim supra[^1] atque Sanctorum auctoritatibus ostensum, quod Spiritus sanctus est communio Patris et Filii et amor, quo Pater et Filius se invicem diligunt. Ideo quaeritur, utrum Pater vel Filius per Spiritum sanctum vel Spiritu sancto[^2] diligat. Quod utique videtur oportere dici secundum auctoritates supra positas, quibus ostenditur, Spiritum sanctum esse quo genitus a gignente diligatur genitoremque suum diligat. Sed contra: si Pater vel Filius dicatur diligere per Spiritum sanctum, videtur esse per Spiritum sanctum, quia
 
@@ -82,9 +82,9 @@ Praeterea diligenter notandum est, quod ea ratione, qua Pater non dicitur sapien
 
 <!-- page 555 -->
 
-quia si ea diligit Pater vel Filius, non Spiritus sanctus videtur esse a Patre et Filio, sed Pater et Filius a Spiritu sancto, quia idem est ibi diligere quod esse. — At supra dictum est atque auctoritate Augustini sancitum, «quod in Trinitate tria sunt: unus diligens eum qui de illo est, et unus diligens eum de quo est, et ipsa dilectio», «et non est aliquis duorum, quo genitus a gignente diligitur et genitorem suum diligit». Quibus verbis aperte significatur, Patrem Filium, et Filium Patrem diligere ea etiam[^14] dilectione, quae non est aliquis eorum, sed tantum Spiritus sanctus. Cum igitur idem sit ibi *diligere* quod *esse*, quomodo dicitur Pater vel Filius non esse ea dilectione, qua alter alterum diligit, cum ideo Pater negetur sapere sapientia, quam genuit, ne ea esse intelligatur?
+quia si ea diligit Pater vel Filius, non Spiritus sanctus videtur esse a Patre et Filio, sed Pater et Filius a Spiritu sancto, quia idem est ibi diligere quod esse. — At supra[^p555-1] dictum est atque auctoritate Augustini sancitum, «quod in Trinitate tria sunt: unus diligens eum qui de illo est, et unus diligens eum de quo est, et ipsa dilectio», «et non est aliquis duorum, quo genitus a gignente diligitur et genitorem suum diligit». Quibus verbis aperte significatur, Patrem Filium, et Filium Patrem diligere ea etiam[^14] dilectione, quae non est aliquis eorum, sed tantum Spiritus sanctus. Cum igitur idem sit ibi *diligere* quod *esse*, quomodo dicitur Pater vel Filius non esse ea dilectione, qua alter alterum diligit, cum ideo Pater negetur sapere sapientia, quam genuit, ne ea esse intelligatur?
 
-*Difficilis quaestio.* Difficilem esse mihi fateor hanc quaestionem praecipue, cum ex praedictis oriatur, quae similem habere rationem videtur, quod meae intelligentiae attendens infirmitas turbatur, cupiens magis ex dictis Sanctorum *referre* quam *afferre*. «Optimus enim lector est, inquit Hilarius in primo libro *de Trinitate*[^15], qui dictorum intelligentiam exspectet ex dictis potius quam imponat, retulerit magis, quam attulerit, neque cogat id videri dictis contineri, quod ante lectionem praesumserit intelligendum. Cum igitur de rebus Dei sermo est, concedamus Deo sui cognitionem dictisque eius pia veneratione famulemur». — *Quaestionem relinquit.* Investiget ergo diligenter pius lector rationem dictorum, si forte dictorum aliquam valeat reperire causam, qua nota praemissa quaestio aliquatenus explicari valeat. Ego autem quaestionem non absolvens, sed errorem excludens profiteor, non ita dictum esse, Patrem diligere Filium, vel Filium Patrem ea dilectione, quae ab utroque procedit, quae non est aliquis eorum, sed tantum Spiritus sanctus, tanquam ea dilectione Pater sit vel Filius. Sed sic ea Pater diligit Filium, et Filius Patrem, ut etiam Pater per se ea quae ipse est dilectione diligat — sic et Filius — non autem sic, ut Pater per se non diligat et Filius, sed per eam tantum. «Quis haec in illa Trinitate, inquit Augustinus, opinari vel affirmare praesumat»? — Eam tamen quaestionem lectorum diligentiae plenius diiudicandam atque absolvendam relinquimus, ad hoc minus sufficientes.
+*Difficilis quaestio.* Difficilem esse[^p555-3] mihi fateor hanc quaestionem praecipue, cum ex praedictis oriatur, quae similem habere rationem videtur, quod meae intelligentiae attendens infirmitas turbatur, cupiens magis ex dictis Sanctorum *referre* quam *afferre*. «Optimus enim lector est, inquit Hilarius in primo libro *de Trinitate*[^15], qui dictorum intelligentiam exspectet ex dictis potius quam imponat, retulerit magis, quam attulerit, neque cogat id videri dictis contineri, quod ante lectionem praesumserit intelligendum. Cum igitur de rebus Dei sermo est, concedamus Deo sui cognitionem dictisque eius pia veneratione famulemur». — *Quaestionem relinquit.* Investiget ergo diligenter pius lector rationem dictorum, si forte dictorum aliquam valeat reperire causam, qua nota[^p555-5] praemissa quaestio aliquatenus explicari valeat. Ego autem quaestionem non absolvens, sed errorem excludens profiteor, non ita dictum esse, Patrem diligere Filium, vel Filium Patrem ea dilectione, quae ab utroque procedit, quae non est aliquis eorum, sed tantum[^p555-6] Spiritus sanctus, tanquam ea dilectione Pater sit vel Filius. Sed sic ea Pater diligit Filium, et Filius Patrem, ut etiam Pater per se ea quae ipse est dilectione diligat — sic et Filius — non autem sic, ut Pater per se non diligat et Filius, sed per eam tantum. «Quis haec in illa Trinitate, inquit Augustinus[^p555-7], opinari vel affirmare praesumat»? — Eam tamen quaestionem lectorum diligentiae plenius diiudicandam atque absolvendam relinquimus, ad hoc minus sufficientes.
 
 ---
 
@@ -144,9 +144,9 @@ Furthermore, it must be diligently noted that, by the same reasoning by which th
 
 <!-- page 555 -->
 
-because if the Father or the Son loves with her, the Holy Spirit does not seem to be from the Father and the Son, but the Father and the Son [seem to be] from the Holy Spirit, since to love there is the same as to be. — But it has been said above and confirmed by the authority of Augustine "that in the Trinity there are three: one loving Him who is from Him, and one loving Him from whom He is, and the love itself," "and there is none of the two by whom the Begotten is loved by the Begetter and loves His Begetter." By which words it is openly signified that the Father loves the Son, and the Son the Father, also[^14] with that love which is none of them but only the Holy Spirit. Since therefore there *to love* is the same as *to be*, how is the Father or the Son said not to be that love by which one loves the other, when for that very reason the Father is denied to know with the wisdom which He begot — lest He be understood to be by her?
+because if the Father or the Son loves with her, the Holy Spirit does not seem to be from the Father and the Son, but the Father and the Son [seem to be] from the Holy Spirit, since to love there is the same as to be. — But it has been said above[^p555-1] and confirmed by the authority of Augustine "that in the Trinity there are three: one loving Him who is from Him, and one loving Him from whom He is, and the love itself," "and there is none of the two by whom the Begotten is loved by the Begetter and loves His Begetter." By which words it is openly signified that the Father loves the Son, and the Son the Father, also[^14] with that love which is none of them but only the Holy Spirit. Since therefore there *to love* is the same as *to be*, how is the Father or the Son said not to be that love by which one loves the other, when for that very reason the Father is denied to know with the wisdom which He begot — lest He be understood to be by her?
 
-*A difficult question.* I confess this question to be especially difficult to me, since it arises from what has been said, [a question] which seems to have a similar *ratio*; so that the weakness of my understanding, attending to this, is troubled, desiring rather to *report* than to *bring forward* from the sayings of the Saints. "For the best reader, says Hilary in the first book *On the Trinity*[^15], is he who awaits the understanding of words from the words rather than imposes [it], who has reported rather than brought, and does not compel that to seem to be contained in the words which he had presumed before reading was to be understood. When therefore the speech is about things of God, let us grant to God the knowledge of Himself, and let us serve His words with pious veneration." — *He leaves the question.* Let the pious reader therefore diligently investigate the *ratio* of the words, if perchance he can find some cause for the words by which, having been noted, the foregoing question may to some extent be explained. But I, not absolving the question but excluding error, profess that it is not so said that the Father loves the Son, or the Son the Father, with that love which proceeds from both — which is none of them but only the Holy Spirit — as though the Father or the Son were [constituted] by that love. But the Father so loves the Son with her, and the Son the Father, that even the Father loves through Himself, with that love which He Himself is — and so too the Son — yet not in such a way that the Father does not love through Himself, and the Son [does not] either, but only through her. "Who," says Augustine, "would presume to opine or affirm these things in that Trinity?" — Yet we leave that question to the diligence of readers to be more fully judged and resolved, being for this purpose less than sufficient.
+*A difficult question.* I confess this question to be[^p555-3] especially difficult to me, since it arises from what has been said, [a question] which seems to have a similar *ratio*; so that the weakness of my understanding, attending to this, is troubled, desiring rather to *report* than to *bring forward* from the sayings of the Saints. "For the best reader, says Hilary in the first book *On the Trinity*[^15], is he who awaits the understanding of words from the words rather than imposes [it], who has reported rather than brought, and does not compel that to seem to be contained in the words which he had presumed before reading was to be understood. When therefore the speech is about things of God, let us grant to God the knowledge of Himself, and let us serve His words with pious veneration." — *He leaves the question.* Let the pious reader therefore diligently investigate the *ratio* of the words, if perchance he can find some cause for the words by which, having been noted[^p555-5], the foregoing question may to some extent be explained. But I, not absolving the question but excluding error, profess that it is not so said that the Father loves the Son, or the Son the Father, with that love which proceeds from both — which is none of them but only[^p555-6] the Holy Spirit — as though the Father or the Son were [constituted] by that love. But the Father so loves the Son with her, and the Son the Father, that even the Father loves through Himself, with that love which He Himself is — and so too the Son — yet not in such a way that the Father does not love through Himself, and the Son [does not] either, but only through her. "Who," says Augustine[^p555-7], "would presume to opine or affirm these things in that Trinity?" — Yet we leave that question to the diligence of readers to be more fully judged and resolved, being for this purpose less than sufficient.
 
 ---
 
@@ -204,13 +204,33 @@ because if the Father or the Son loves with her, the Holy Spirit does not seem t
 
     **En.** The Vatican and editions 1, 8, 9 [read] *ipsa*.
 
-[^14]: **La.** Ita codd.; Vat. cum pluribus edd. *ea*.
+[^p555-1]: **La.** Hic c. 1. Locus Augustini est VI. *de Trin.* c. 5. n. 7.
 
-    **En.** Thus the codices; the Vatican with several editions [reads] *ea*.
+    **En.** Here, c. 1. The passage of Augustine is *On the Trinity* VI, c. 5, n. 7.
 
-[^15]: **La.** *Num.* 1, 18. (n. = numerus, paragraph number; not biblical Numbers.)
+[^14]: **La.** Vat. cum pluribus edd. *scilicet*.
 
-    **En.** *n.* 1, 18 — that is, *paragraph 1, n. 18*. (*Note*: "Num." in Quaracchi apparatus = *numerus*, paragraph number, not the biblical book of Numbers.)
+    **En.** The Vatican edition with several editions [reads] *scilicet* ("namely").
+
+[^p555-3]: **La.** Vat. *Difficillimam mihi*; codd. B E cum ed. 1 *Difficile est mihi fateor hanc quaestionem solvere*; cod. C *Difficile esse mihi* etc.; cod. D cum edd. 3, 4, 5, 6, 7, 8, 9 *Difficilem mihi hanc fateor quaestionem*.
+
+    **En.** The Vatican edition [reads] *Difficillimam mihi* ("most difficult to me"); codices B E with ed. 1 *Difficile est mihi fateor hanc quaestionem solvere* ("It is difficult for me, I confess, to solve this question"); codex C *Difficile esse mihi* ("that it is difficult for me") etc.; codex D with editions 3, 4, 5, 6, 7, 8, 9 *Difficilem mihi hanc fateor quaestionem* ("I confess this question difficult for me").
+
+[^15]: **La.** Num. 18.
+
+    **En.** N. 18.
+
+[^p555-5]: **La.** Codd. B E *cognita*. Vat. cum pluribus edd. addit *ipsa* ante *praemissa*, et deinde *hanc* ante *quaestionem*.
+
+    **En.** Codices B E [read] *cognita* ("known"). The Vatican edition with several editions adds *ipsa* ("itself") before *praemissa*, and then *hanc* ("this") before *quaestionem*.
+
+[^p555-6]: **La.** Vat. et ed. 2 *tamen*; paulo ante eadem Vat. cum paucis edd. omittit *ita* ante *dictum*.
+
+    **En.** The Vatican edition and ed. 2 [read] *tamen* ("yet"); a little before, the same Vatican edition with a few editions omits *ita* ("so") before *dictum*.
+
+[^p555-7]: **La.** Libr. XV. *de Trin.* c. 7. n. 12.
+
+    **En.** *On the Trinity* XV, c. 7, n. 12.
 
 ## Notes
 
@@ -230,3 +250,5 @@ tokens into spurious clickable footnote superscripts inside the explanatory pros
 class as `IV-d21-p1-littera`/`III-d33-dubia`, but worse here since there are no backticks at all
 to protect it even from a backtick-aware fix). No apparatus, body, or wording changes made in
 this pass.
+
+**Settled 2026-12-23.** The printed notes 1, 3, 5, 6 and 7 of p. 555 put in, and notes 2 and 4 of that page (labels 14 and 15) corrected, from the archive page image.

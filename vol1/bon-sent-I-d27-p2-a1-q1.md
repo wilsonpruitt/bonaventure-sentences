@@ -205,15 +205,15 @@ The second opinion is favored by St. Thomas in his *Commentary* (here q. 2, a. 2
 
     **En.** Cf. Augustine, IX *On the Trinity*, c. 7, n. 12 and following; and Anselm, *Monologion* c. 11. — Then codices aa bb to the word *conceptum* ("concept"), which occurs twice, twice append the word *mentis* ("of the mind").
 
-[^5]: **La.** Cfr. August., IX. *de Trin.* c. 11. n. 16; et Anselm., *Monolog.* c. 10. — Codd. P Q W addunt *quod est esse imaginem*, et cod. [?] adiungit *ergo verbum dicitur quod emanat per modum imaginis*.
+[^5]: **La.** Cfr. August., IX. *de Trin.* c. 11. n. 16; et Anselm., *Monolog.* c. 10. — Codd. P Q W addunt *quod est esse imaginem*, et cod. O adiungit *ergo verbum dicitur quod emanat per modum imaginis*.
 
-    **En.** Cf. Augustine, IX *On the Trinity*, c. 11, n. 16; and Anselm, *Monologion* c. 10. — Codices P Q W add *which is to be image*, and cod. [?] adds *therefore 'word' is said of what emanates by way of image*. (The codex siglum is illegible in the OCR.)
+    **En.** Cf. Augustine, IX *On the Trinity*, c. 11, n. 16; and Anselm, *Monologion* c. 10. — Codices P Q W add *which is to be image*, and cod. O adds *therefore 'word' is said of what emanates by way of image*.
 
 [^6]: **La.** Cfr. August., VII. *de Trin.* c. 2. n. 3; et Anselm., *Monolog.* c. 38.
 
     **En.** Cf. Augustine, VII *On the Trinity*, c. 2, n. 3; and Anselm, *Monologion* c. 38.
 
-[^7]: **La.** Num. 13.
+[^7]: **La.** Num. 15.
 
     **En.** n. 13.
 
@@ -284,3 +284,7 @@ The second opinion is favored by St. Thomas in his *Commentary* (here q. 2, a. 2
 [^24]: **La.** In quaest. seq. Cfr. etiam d. 32. a. 2. q. 2. — Paulo superius post *ipsum Verbum* plurimi codd. cum ed. 1 omittunt *omnia*, quod utique cum Vat. supplendum est. — Cfr. Anselm., *Monolog.* c. 37.
 
     **En.** In the following question. Cf. also d. 32, a. 2, q. 2. — A little above after *ipsum Verbum* most codices with ed. 1 omit *omnia* ("all things"), which must in any case be supplied with the Vatican [edition]. — Cf. Anselm, *Monologion* c. 37.
+
+## Notes
+
+**Settled 2026-12-23.** Notes 5 and 7, p. 481, from the archive page image.

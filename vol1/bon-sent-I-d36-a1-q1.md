@@ -53,7 +53,7 @@ Si dicas, quod illud exemplar nihil est rei, ergo secundum illud non deberet dic
 
 2. Item, quod est in aliquo est in illo vel secundum se, vel secundum aliquid sui; sed res non est in Deo secundum se, quia tunc essentia rei esset in Deo[^6]; nec secundum aliquid sui, quia nihil de ipsa est aeternum sed totum ex tempore: ergo etc.
 
-3. Item, quod est in aliquo est in illo secundum esse actuale, vel[^7] potentiale; sed creatura non est in Deo secundum esse actuale, quia tunc actu esset: ergo si est in Deo, est secundum esse potentiale. Sed omne esse potentiale, secundum quod huiusmodi, est permutabile: si ergo creatura ab aeterno est in Deo secundum esse potentiale, ab aeterno est in Deo secundum esse mutabile. Sed hoc falsum: ergo et primum.
+3. Item, quod est in aliquo est in illo secundum esse actuale, vel potentiale; sed creatura non est in Deo secundum esse actuale, quia tunc actu esset: ergo si est in Deo, est secundum esse potentiale. Sed omne esse potentiale, secundum quod huiusmodi, est permutabile: si ergo creatura ab aeterno est in Deo secundum esse potentiale, ab aeterno est in Deo secundum esse mutabile. Sed hoc falsum: ergo et primum.
 
 4. Item, si creatura dicitur esse in Deo, quia potest esse a Deo: ergo cum ab aeterno esse a Deo sit impossibile[^8], non erit creatura ab aeterno in Deo ratione potentiae.
 
@@ -61,7 +61,7 @@ Si dicas, quod illud exemplar nihil est rei, ergo secundum illud non deberet dic
 
 > *Res sunt in Deo ab aeterno secundum similitudinis praesentiam atque secundum causativam potentiam, sed non secundum realem existentiam.*
 
-**Respondeo:** Dicendum, quod aliquid dicitur esse in aliquo tripliciter: vel secundum actualem
+**Respondeo:** Dicendum, quod aliquid dicitur esse in aliquo tripliciter: vel[^7] secundum actualem
 
 <!-- page 621 -->
 
@@ -113,7 +113,7 @@ If you say that that exemplar is nothing of the thing, therefore according to it
 
 2. Likewise, what is in something is in it either according to itself, or according to something of itself; but a thing is not in God according to itself, since then the essence of the thing would be in God[^6]; nor according to something of itself, since nothing of it is eternal but the whole [is] from time: therefore etc.
 
-3. Likewise, what is in something is in it according to actual being, or[^7] potential; but a creature is not in God according to actual being, since then it would actually be: therefore if it is in God, it is according to potential being. But every potential being, insofar as it is such, is changeable: if therefore a creature is in God from eternity according to potential being, from eternity it is in God according to changeable being. But this is false: therefore so is the first.
+3. Likewise, what is in something is in it according to actual being, or potential; but a creature is not in God according to actual being, since then it would actually be: therefore if it is in God, it is according to potential being. But every potential being, insofar as it is such, is changeable: if therefore a creature is in God from eternity according to potential being, from eternity it is in God according to changeable being. But this is false: therefore so is the first.
 
 4. Likewise, if a creature is said to be in God because it can be from God: therefore since for anything to be from God from eternity is impossible[^8], a creature will not be in God from eternity by reason of potency.
 
@@ -121,7 +121,7 @@ If you say that that exemplar is nothing of the thing, therefore according to it
 
 > *Things are in God from eternity according to the presence of a likeness and according to causative potency, but not according to real existence.*
 
-**I respond:** It must be said that something is said to be in something else in three ways: either according to actual
+**I respond:** It must be said that something is said to be in something else in three ways: either[^7] according to actual
 
 <!-- page 621 -->
 
@@ -157,25 +157,25 @@ What is objected: that what is in God is unchangeable; it must be said that this
 
     **En.** In this proposition the idea in the created mind is said to be something produced by the thing, inasmuch as the intelligible species, produced in the soul from the object, concurs as the principle *by which* together with the action of the soul for the production of the exemplar or idea. This does not apply to the divine ideas. Cf. Dionysius, *On the Divine Names* c. 8, § 8.
 
-[^3]: **La.** Aristot., VII. *Metaph.* text. 8. (VI. c. 3.) ait: καὶ γὰρ τὸ χωριστὸν καὶ τὸ τόδε τι ὑπάρχειν δοκεῖ μάλιστα τῇ οὐσίᾳ[?], quae verba in antiqua versione Veneta (1489) sic Latinis redduntur: «Etenim separabile et hoc aliquid inesse videtur maxime substantiae». Cfr. etiam lib. *de Praedicam.* c. *de Substantia*, ex quo plura citantur infra d. 37. p. I. a. 2. q. I. fundam. 3. Hinc Scholastici substantiam vocant *hoc aliquid*. Similiter etiam Aristoteles eam vocat *quod vere est*, de quo vide supra pag. 407, nota 1. Accidens autem dicitur esse *alicuius*. Similiter et Aristot., VII. *Metaph.* text. 2. (VI. c. 1.) docet, accidentia non tam esse *entia*, quam *quid entis*, scil. vel quantitatem vel qualitatem substantiae. Sensus verborum S. Doctoris est, similitudo (exemplar, idea) producta in anima non est substantia, sed accidens. — In fine argumenti pro *et sic* cod. V *et si sic*.
+[^3]: **La.** Aristot., VII. *Metaph.* text. 8. (VI. c. 3.) ait: καὶ γὰρ τὸ χωριστὸν καὶ τὸ τόδε τι ὑπάρχειν δοκεῖ μάλιστα τῇ οὐσίᾳ, quae verba in antiqua versione Veneta (1489) sic Latine redduntur: «Etenim separabile et hoc aliquid inesse videtur maxime substantiae». Cfr. etiam lib. *de Praedicam.* c. *de Substantia*, ex quo plura citantur infra d. 37. p. I. a. 2. q. 1. fundam. 3. Hinc Scholastici substantiam vocant *hoc aliquid*. Similiter etiam Aristoteles eam vocat *quod vere est*, de quo vide supra pag. 407, nota 1. Accidens autem dicitur esse *alicuius*. Similiter et Aristot., VII. *Metaph.* text. 2. (VI. c. 1.) docet, accidentia non tam esse *entia*, quam *quid entis*, scil. vel quantitatem vel qualitatem substantiae. Sensus verborum S. Doctoris est, similitudo (exemplar, idea) producta in anima non est substantia, sed accidens. — In fine argumenti pro *et sic* cod. V *et si sic*.
 
-    **En.** Aristotle, *Metaphysics* VII, text 8 (VI, c. 3) says: καὶ γὰρ τὸ χωριστὸν καὶ τὸ τόδε τι ὑπάρχειν δοκεῖ μάλιστα τῇ οὐσίᾳ[?], which words in the old Venetian version (1489) are rendered into Latin thus: "For the separable and the *this something* seems most of all to be in substance." Cf. also the book *On the Categories*, c. *On Substance*, from which more is cited below at d. 37, p. I, a. 2, q. I, *fundam.* 3. Hence the Scholastics call substance *hoc aliquid* ("this something"). Likewise Aristotle also calls it *what truly is*, on which see above p. 407, n. 1. An accident, however, is said to be *of something*. Likewise Aristotle, *Metaphysics* VII, text 2 (VI, c. 1) teaches that accidents are not so much *beings* as *something of being*, namely either a quantity or a quality of a substance. The sense of the words of the holy Doctor is that a likeness (exemplar, idea) produced in the soul is not a substance, but an accident. — At the end of the argument, in place of *et sic*, codex V [reads] *et si sic*.
+    **En.** Aristotle, *Metaphysics* VII, text 8 (VI, c. 3) says: καὶ γὰρ τὸ χωριστὸν καὶ τὸ τόδε τι ὑπάρχειν δοκεῖ μάλιστα τῇ οὐσίᾳ, which words in the old Venetian version (1489) are rendered into Latin thus: "For the separable and the *this something* seems most of all to be in substance." Cf. also the book *On the Categories*, c. *On Substance*, from which more is cited below at d. 37, p. I, a. 2, q. 1, *fundam.* 3. Hence the Scholastics call substance *hoc aliquid* ("this something"). Likewise Aristotle also calls it *what truly is*, on which see above p. 407, n. 1. An accident, however, is said to be *of something*. Likewise Aristotle, *Metaphysics* VII, text 2 (VI, c. 1) teaches that accidents are not so much *beings* as *something of being*, namely either a quantity or a quality of a substance. The sense of the words of the holy Doctor is that a likeness (exemplar, idea) produced in the soul is not a substance, but an accident. — At the end of the argument, in place of *et sic*, codex V [reads] *et si sic*.
 
 [^4]: **La.** Nam agens actione sua transmutando materiam educit sibi similem formam ex ipsa, quae per se est indifferens ad diversas formas.
 
     **En.** For the agent, by its action transmuting the matter, draws forth from it a form similar to itself, [a matter] which in itself is indifferent to diverse forms.
 
-[^5]: **La.** Aristot., IV. *Phys.* text. I. (c. 1.): *Etenim quae sunt omnes existimant alicubi esse, quod vero non est, nusquam esse.* — Mox pro *et ita* codd. T X *ergo*.
+[^5]: **La.** Aristot., IV. *Phys.* text. 1. (c. 1.): *Etenim quae sunt omnes existimant alicubi esse, quod vero non est, nusquam esse.* — Mox pro *et ita* codd. T X *ergo*.
 
-    **En.** Aristotle, *Physics* IV, text I (c. 1): "For all consider that what is, is somewhere, but what is not, is nowhere." — Soon, in place of *et ita*, codices T X [read] *ergo*.
+    **En.** Aristotle, *Physics* IV, text 1 (c. 1): "For all consider that what is, is somewhere, but what is not, is nowhere." — Soon, in place of *et ita*, codices T X [read] *ergo*.
 
 [^6]: **La.** Et per consequens essentia creaturae esset essentia Dei. — Pro *essentia rei*, quae lectio habetur in codd. C F K T et aliis, non pauci codd. falso *essentia Dei*, Vat. *essentialiter*. Paulo superius pro *in illo* multi codd. *ab illo*, cui lectioni contextus repugnat. — De maiori huius argumenti cfr. Aristot., IV. *Phys.* text. 24. (c. 3.).
 
     **En.** And consequently the essence of the creature would be the essence of God. — In place of *essentia rei*, which reading is found in codices C F K T and others, not a few codices wrongly [read] *essentia Dei*; the Vatican [edition] [reads] *essentialiter*. A little earlier, in place of *in illo*, many codices [read] *ab illo*, a reading to which the context is repugnant. — On the major of this argument cf. Aristotle, *Physics* IV, text 24 (c. 3).
 
-[^7]: **La.** Pro *vel* codd. T Z *scilicet*. Iidem codd. cum pluribus aliis subinde *secundum* vel omittunt, et pro tertio *vel* substituunt *et*.
+[^7]: **La.** Pro *vel* codd. T Z *scilicet*. Iidem codd. cum pluribus aliis subinde secundum *vel* omittunt, et pro tertio *vel* substituunt *et*.
 
-    **En.** In place of *vel*, codices T Z [read] *scilicet*. The same codices with several others sometimes omit *secundum* or, and in place of the third *vel* substitute *et*.
+    **En.** In place of *vel*, codices T Z [read] *scilicet*. The same codices with several others thereafter omit the second *vel*, and in place of the third *vel* substitute *et*.
 
 [^8]: **La.** Sive cum repugnet, res a Deo creari ab aeterno.
 
@@ -204,3 +204,7 @@ What is objected: that what is in God is unchangeable; it must be said that this
 [^14]: **La.** Supple cum Vat. *ab aeterno*.
 
     **En.** Supply with the Vatican [edition] *ab aeterno* ("from eternity").
+
+## Notes
+
+**Settled 2026-12-23.** The Greek of note 3 and the wording and place of note 7, p. 620, from the archive page image.

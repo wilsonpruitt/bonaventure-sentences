@@ -135,9 +135,9 @@ Beyond the solution of the proposed question in the response, the account of *wo
 
     **En.** Under this respect Aristotle, VI *Topics* c. 3 (c. 4), says: *These* (genus and differences) *however are simply more known and prior to the species; for the genus and difference do away with the species, on which account these are prior to the species. And they are more known; for when the species is known, it is necessary that the genus and differences be known; for whoever knows man, also knows walking animal; but when the genus and difference are known, it is not necessary that the species also be known; on which account the species is the less known*. — A little before, in place of *omne*, which we have restored from MSS. B O P Q, the Vatican [edition] [reads] *esse*.
 
-[^3]: **La.** Vide supra pag. 487, nota 5.
+[^3]: **La.** Vide supra pag. 457, nota 5.
 
-    **En.** See above p. 487, n. 5.
+    **En.** See above p. 457, n. 5.
 
 [^4]: **La.** Vers. 5.
 
@@ -151,6 +151,10 @@ Beyond the solution of the proposed question in the response, the account of *wo
 
     **En.** Cf. Aristotle, VI *Ethics* c. 3, where the five intellectual habits, namely art, science, prudence, wisdom, [and] understanding, are brought forward; and c. 7, where wisdom is more fully explained. — Just below, in place of *speciei*, the Vatican [edition] and cod. cc have *specierum*.
 
-[^7]: **La.** Cap. 33. — Mox Vat. afferens textum Anselmi, paucis tantum codd. suffragantibus, *formal acies cognitionis in se talem* pro *formatur acies cogitationis meae in talem*. Verba *in se* loco nostrae lectionis *meae in* non paucis mss. et in ed. 1 exstant, sed falso; nostrae lectioni suffragatur cod. [?] cum originali.
+[^7]: **La.** Cap. 33. — Mox Vat. afferens textum Anselmi, paucis tantum codd. suffragantibus, *format acies cognitionis in se talem* pro *formatur acies cogitationis meae in talem*. Verba *in se* loco nostrae lectionis *meae in* non paucis mss. et in ed. 1 exstant, sed falso; nostrae lectioni suffragatur cod. O cum originali.
 
-    **En.** Chapter 33. — Just below, the Vatican [edition], in giving the text of Anselm, with only a few codices in support, [reads] *formal acies cognitionis in se talem* in place of *formatur acies cogitationis meae in talem*. The words *in se*, in place of our reading *meae in*, are present in not a few manuscripts and in ed. 1, but falsely; our reading is supported by cod. [?] together with the original.
+    **En.** Chapter 33. — Just below, the Vatican [edition], in giving the text of Anselm, with only a few codices in support, [reads] *format acies cognitionis in se talem* in place of *formatur acies cogitationis meae in talem*. The words *in se*, in place of our reading *meae in*, are present in not a few manuscripts and in ed. 1, but falsely; our reading is supported by cod. O together with the original.
+
+## Notes
+
+**Settled 2026-12-23.** Notes 3 and 7, p. 487, from the archive page image.

@@ -79,9 +79,9 @@ bene repraesentat foeditatem diaboli, et tunc foeda est. Et ideo Hilarius, appro
 
 **I.** De ipsa ratione appropriationis et de duplici eius radice cfr. infra d. 34. q. 3, ubi etiam sermo est de appropriatione qua Patri tribuitur potentia, Filio sapientia, Spiritui S. bonitas; tertiam appropriationem vide hic a. 2. q. 3. (cfr. *Breviloq.* p. 1. c. 6.). In hac quaestione egregie exponitur appropriatio ex S. Hilario sumta.
 
-Notandum est, quod in Filio sit ratio summae *pulcritudinis* ex duplice capite: ex parte Patris, quem perfectissima similitudine exprimit, et ex parte exemplatorum. Plura de ratione pulcritudinis vide II. *Sent.* d. 9. q. 8; IV. *Sent.* d. 49. p. II. a. 2. q. [?] in fundam.; *Itiner. mentis in Deum* c. 2; *Hexaem.* Serm. 6. 20. — Mentione digna est etiam doctrina in solut. ad. 2.
+Notandum est, quod in Filio sit ratio summae *pulcritudinis* ex duplice capite: ex parte Patris, quem perfectissima similitudine exprimit, et ex parte exemplatorum. Plura de ratione pulcritudinis vide II. *Sent.* d. 9. q. 8; IV. *Sent.* d. 49. p. II. a. 2. q. 1. in fundam.; *Itiner. mentis in Deum* c. 2; *Hexaem.* Serm. 6. 20. — Attentione digna est etiam doctrina in solut. ad. 2.
 
-**II.** Alex. Hal., *S.* p. I. q. 67. m. 1. — Scot., I. *Report.* d. 34. q. 3. — S. Thom., hic q. 2 [?]; *S.* I. q. 39. a. 8. — B. Albert., hic a. 8. 6. 7; *S.* p. I. tr. 12. q. 48. m. 2. — Ægid. R., hic 2. princ. q. 2. — Petr. a Tar., hic [?]. — Richard. a Med., hic a. 2. q. 1. — Henr. Gand., [?] 71. q. 4. — Durand., hic q. 3. — Dionys. Carth., hic q. [?]. — Biel, hic q. [?].
+**II.** Alex. Hal., *S.* p. I. q. 67. m. 1. — Scot., I. *Report.* d. 34. q. 3. — S. Thom., hic q. 2. a. 1; *S.* I. q. 39. a. 8. — B. Albert., hic a. 5. 6. 7; *S.* p. I. tr. 12. q. 48. m. 2. — Ægid. R., hic 2. princ. q. 2. — Petr. a Tar., hic q. 2. a. 1. 2. 3. — Richard. a Med., hic a. 2. q. 1. — Henr. Gand., *S.* a. 71. q. 4. — Durand., hic q. 3. — Dionys. Carth., hic q. 1. — Biel, hic q. unica.
 
 ---
 
@@ -135,9 +135,9 @@ And therefore Hilary, when appropriating *species* or beauty to the Son, appropr
 
 **I.** Concerning the very nature of *appropriation* and its twofold root, cf. below d. 34, q. 3, where there is also discussion of the appropriation by which *power* is attributed to the Father, *wisdom* to the Son, *goodness* to the Holy Spirit; for the third appropriation see here a. 2, q. 3 (cf. *Breviloquium* p. 1, c. 6). In this question the appropriation drawn from St. Hilary is excellently expounded.
 
-It must be noted that in the Son the account of supreme *beauty* is found from a twofold source: from the side of the Father, whom he expresses with the most perfect likeness, and from the side of the things exemplified. For more on the account of beauty see II *Sent.* d. 9, q. 8; IV *Sent.* d. 49, p. II, a. 2, q. [?] in *fundam.*; *Itinerarium mentis in Deum* c. 2; *Hexaemeron* Sermo 6, n. 20. — Worthy of mention also is the doctrine in the solution to [obj.] 2.
+It must be noted that in the Son the account of supreme *beauty* is found from a twofold source: from the side of the Father, whom he expresses with the most perfect likeness, and from the side of the things exemplified. For more on the account of beauty see II *Sent.* d. 9, q. 8; IV *Sent.* d. 49, p. II, a. 2, q. 1 in *fundam.*; *Itinerarium mentis in Deum* c. 2; *Hexaemeron* Sermo 6, n. 20. — Worthy of attention also is the doctrine in the solution to [obj.] 2.
 
-**II.** Alex. Hal., *S.* p. I, q. 67, m. 1. — Scotus, I *Report.* d. 34, q. 3. — St. Thom., here q. 2 [?]; *S.* I, q. 39, a. 8. — B. Albert, here a. 8, 6, 7; *S.* p. I, tr. 12, q. 48, m. 2. — Ægid. R., here 2. *princ.* q. 2. — Petr. a Tar., here [?]. — Richard. a Med., here a. 2, q. 1. — Henr. Gand., [?] 71, q. 4. — Durand., here q. 3. — Dionys. Carth., here q. [?]. — Biel, here q. [?].
+**II.** Alex. Hal., *S.* p. I, q. 67, m. 1. — Scotus, I *Report.* d. 34, q. 3. — St. Thom., here q. 2, a. 1; *S.* I, q. 39, a. 8. — B. Albert, here a. 5, 6, 7; *S.* p. I, tr. 12, q. 48, m. 2. — Ægid. R., here 2. *princ.* q. 2. — Petr. a Tar., here q. 2, a. 1, 2, 3. — Richard. a Med., here a. 2, q. 1. — Henr. Gand., *S.* a. 71, q. 4. — Durand., here q. 3. — Dionys. Carth., here q. 1. — Biel, here the only q.
 
 ---
 
@@ -210,3 +210,5 @@ It must be noted that in the Son the account of supreme *beauty* is found from a
 ## Notes
 
 [Notes pending]
+
+**Settled 2026-12-23.** Six doubtful places of the scholion, p. 545, from the archive page image.
