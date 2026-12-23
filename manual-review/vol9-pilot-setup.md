@@ -267,4 +267,4 @@ Only in part, and mostly it cannot: these are a scribe's outlines, chains of hea
 
 - 33 files, about 79,500 Latin words, 1,116 notes: the sermons on the Virgin (pp. 633-721), *De diversis* (pp. 723-731), *Ars concionandi* (pp. 8-21). Volume: 434 files. Pages with no file: 3-7 (the editors' introduction, by ruling) and 22, 462, 632, 722 (blank, measured).
 - RULED (Wilson, 2026-12-23): both word lists accepted; a translator's note (`tr-quem`) at Augustine's *quam constat nullum habuisse peccatum* (p. 654, and again p. 702; Augustine has *quem*, of Christ). Open: work-close.
-- Found, not fixed: old files in Vols I and IV with wrong `printed_pages` (`I-d14-a2-q1`, `-a2-q2`, `-dubia`; `IV-d16-p1-a4-q1`, `IV-d17-p3-a1-q1`, `IV-d19-a3-q1`; `IV-d9-a1-q1` has a string, not a list), and about ten single pages in those volumes that no file claims. Page references from other volumes to those pages can link to the wrong text.
+- Old page numbers in Vols I-IV: DONE 2026-12-23 (`tools/fix-page-marks.py`, `e4cc881f`). Printed text missing from Vols I-IV: `manual-review/vols1-4-missing-text.md`.
