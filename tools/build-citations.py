@@ -1507,6 +1507,8 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-assumtio-s1", "apparatus:p690-8", "p690-8", "Ps 64:9", "Ps 64:10",
+     "p. 690 n. 8 prints `Ps. 64, 9`; the verse the body quotes, `Visitasti terram et inebriasti eam`, is 64:10"),
     ("bon-sbmv-annuntiatio-s3", "apparatus:p667-4", "p667-4", "Ps 23:25", "Ps 43:25",
      "p. 667 n. 4 prints `Ps. 23, 25`; the verse it quotes, `Conglutinatus est in terra venter noster`, is Ps 43:25"),
     ("bon-sbmv-annuntiatio-s3", "apparatus:p671-3", "p671-3", "Prov 1:15", "Sap 1:15",
@@ -2044,6 +2046,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-sbmv-assumtio-s1", "apparatus:p689-8", "pag. 235",
+     "`Bonav., II. Sent. pag. 235, notam 1` is a page of Tome II (the Commentary on II Sent.), not of Tome IX. NOT a printed slip."),
     ("bon-sbmv-annuntiatio-s1", "apparatus:p657-3", "pag. 308",
      "`P. Fidelis a Fanna, Ratio novae collect. etc., pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ars-n30-41", "apparatus:p18-8", "pag. 12",

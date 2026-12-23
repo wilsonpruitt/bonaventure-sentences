@@ -8571,6 +8571,21 @@ KNOWN_TOTALS_VOL9 = {
     669: 8,  # annuntiatio-s3
     670: 7,  # annuntiatio-s3
     671: 10,  # nn. 1-7 annuntiatio-s3 (n. 7 runs over the gutter), nn. 8-10 annuntiatio-s4
+    672: 9,  # annuntiatio-s4
+    673: 8,  # annuntiatio-s4
+    674: 6,  # annuntiatio-s4
+    675: 8,  # annuntiatio-s4
+    676: 6,  # annuntiatio-s4
+    677: 9,  # nn. 1-7 annuntiatio-s4, nn. 8-9 annuntiatio-s5
+    682: 7,  # nn. 1-3 annuntiatio-s5, nn. 4-7 annuntiatio-s6
+    683: 7,  # annuntiatio-s6
+    684: 5,  # annuntiatio-s6
+    685: 8,  # annuntiatio-s6
+    686: 10,  # annuntiatio-s6
+    687: 10,  # nn. 1-6 annuntiatio-s6, nn. 7-10 assumtio-s1
+    688: 10,  # assumtio-s1
+    689: 10,  # assumtio-s1
+    690: 9,  # assumtio-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
