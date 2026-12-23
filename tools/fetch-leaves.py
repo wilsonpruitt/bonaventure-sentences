@@ -16,7 +16,9 @@ import argparse, os, subprocess, sys, time
 from PIL import Image
 
 # leaf number in the archive's page/n<leaf>.jpg = printed page + LEAF_OFFSET (PDF page = leaf + 1)
-ITEMS = {"vol9": ("doctorisseraphic09bona", 27)}
+ITEMS = {"vol9": ("doctorisseraphic09bona", 27), "vol2": ("doctorisseraphic02bona", 21), "vol3": ("doctorisseraphic03bona", 21),
+         "vol4": ("doctorisseraphic04bona", 19), "vol5": ("doctorisseraphic05bona", 75), "vol6": ("doctorisseraphic06bona", 41),
+         "vol1": ("doctorisseraphic11bona", 101)}          # Vol I from p. 417 on is its second part: see leaf()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT, CAP = "/tmp/leaves", 1568
 
@@ -28,9 +30,10 @@ def pages(spec):
 
 
 def leaf(vol, p):
-    path = os.path.join(ROOT, "raw", "vision", vol, f"p-{p:03d}.png")
+    # Vols I-VI: a folder of their own, because raw/vision/volN holds old renders of the PDF under the same names
+    path = os.path.join(ROOT, "raw", "vision", vol if vol == "vol9" else vol + "-leaf", f"p-{p:03d}.png")
     if not os.path.exists(path):
-        item, off = ITEMS[vol]
+        item, off = ITEMS[vol] if (vol, p > 416) != ("vol1", True) else ("doctorisseraphic12bona", -411)
         url = f"https://archive.org/download/{item}/page/n{p + off}.jpg"
         os.makedirs(os.path.dirname(path), exist_ok=True)
         part = f"{path}.{os.getpid()}.part"

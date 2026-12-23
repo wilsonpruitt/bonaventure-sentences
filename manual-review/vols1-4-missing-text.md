@@ -1,7 +1,7 @@
 # Vols I-IV: printed text that is not in our files (found 2026-12-23)
 
-How it was found: `tools/fix-page-marks.py` could not place Vol I p. 228; the reverse check (`tools/check-sent-coverage.py`, then
-a stricter pass) looked for runs of legible printed words that no file of that page has. Runs under about 24 words, and
+How it was found: `tools/fix-page-marks.py` could not place Vol I p. 228; the reverse check (`tools/find-missing-text.py`, after
+a first rough pass) looked for runs of legible printed words that no file of that page has. Runs under about 24 words, and
 pages the archive's OCR could not read (list printed by `fix-page-marks.py`), are NOT covered, so this is a minimum.
 
 ## Main text missing (Bonaventure or Lombard)
