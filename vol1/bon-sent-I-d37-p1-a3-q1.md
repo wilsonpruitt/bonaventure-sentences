@@ -189,10 +189,14 @@ That a sensible soul has being more perfectly than an incorruptible body is more
 
     **En.** Supply with codex H *plus* ("more").
 
-[^10]: **La.** Respicitur illud Boeth., III. *de Consol.* metr. 9: *Tu numeris elementa ligas, ut frigora flammis, Arida conveniant liquidis, ne purior ignis Evolet, aut mersas deducant pondera terras.*
+[^10]: **La.** Respicitur illud Boeth., III. *de Consol.* metr. 9: *Terrarum caelique Sator, qui tempus ab aevo / Ire iubes stabilisque manens das cuncta moveri.*
 
-    **En.** Reference is made to that [verse of] Boethius, *On the Consolation* III, metre 9: "Thou bindest the elements by numbers, that cold may agree with flame, the dry with the liquid, lest the purer fire fly off, or weights drag down the submerged lands."
+    **En.** Reference is made to that [verse of] Boethius, *On the Consolation* III, metre 9: "Sower of the lands and of heaven, who biddest time go forth from eternity, and, abiding stable, givest all things to be moved."
 
 [^11]: **La.** Scilicet *intentionales*, quae concurrunt ad actum cognitionis.
 
     **En.** Namely *intentional* [species], which concur in the act of cognition.
+
+## Notes
+
+**Settled 2026-12-23.** n. 10 given the two verses that are printed, p. 647, from the archive page image.

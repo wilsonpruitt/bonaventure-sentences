@@ -202,10 +202,14 @@ and the text, because it is said, that he carried fire and a sword.
 
     **En.** Edition 1 [reads] *praecepit*.
 
-[^12]: **La.** *Glossa* ad *Genesis* 22, et textus ipse Vulgatae, qui memorat Abraham portasse ignem et gladium (cfr. v. 6).
+[^12]: **La.** Gen. 22, 6: *Ipse vero portabat in manibus ignem et gladium.* — Glossa ordinaria, ibid. in v. 5: *Indubitanti animo mactare filium volebat.*
 
-    **En.** The *Gloss* on *Genesis* 22, and the text itself of the Vulgate, which records that Abraham carried fire and a sword (cf. v. 6).
+    **En.** Gen. 22:6: "And he himself carried in his hands fire and a sword." — The *Glossa ordinaria*, ibid. on v. 5: "With undoubting mind he was willing to slay his son."
 
-[^13]: **La.** OCR garble in raw line 42612: « *quod aliquid sit simul ens et non-ens* » read as printed; no codex variant noted in apparatus.
+[^13]: **La.** In Vat. et cod. cc deest *simul*.
 
-    **En.** Editorial note: the OCR at raw line 42612 reads « *that anything be at the same time being and non-being* » as printed; no codex variant is noted in the apparatus.
+    **En.** In the Vatican edition and codex cc *simul* ("at the same time") is wanting.
+
+## Notes
+
+**Settled 2026-12-23.** nn. 12 and 13 given their printed text, p. 847, from the archive page image.

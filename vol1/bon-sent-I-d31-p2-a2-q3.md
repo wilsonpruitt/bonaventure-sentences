@@ -151,9 +151,9 @@ Likewise, the person of the Holy Spirit according to the account of intellection
 
     **En.** Cf. above p. 342, note 6. — A little above, in place of *debet*, codex M [reads] *videtur*.
 
-[^4]: **La.** Vers. 14. — Paulo ante pro *quoniam* codd. aa l. ih [?] *concordia et pax idem*.
+[^4]: **La.** Vers. 14. — Paulo ante pro *quoniam* codd. aa bb *quia concordia et pax idem*.
 
-    **En.** Verse 14. — A little before, in place of *quoniam*, codices aa l. ih[?] [read] *concordia et pax idem*.
+    **En.** Verse 14. — A little before, in place of *quoniam*, codices aa, bb [read] *quia concordia et pax idem* ("because concord and peace are the same").
 
 [^5]: **La.** Vers. 20.
 
@@ -190,3 +190,7 @@ Likewise, the person of the Holy Spirit according to the account of intellection
 [^13]: **La.** Intellige: *unitate et concordia*.
 
     **En.** Understand: *of unity and of concord*.
+
+## Notes
+
+**Settled 2026-12-23.** n. 4 settled, p. 548, from the archive page image.

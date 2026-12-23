@@ -115,9 +115,9 @@ Thirdly it is asked whether the aforesaid names, namely *equal* and *like*, expr
 
     **En.** In place of *ei*, which is the reading of nearly all the codices, the Vatican [edition] with codex cc [reads] *si*, codices G S *si ei*. Near the end of the argument the Vatican [reads] *ergo non adaequat se, nec alii aequatur* in place of *ergo non adaequatur nec a se; nec ab alio aequatur*, which is what codices K M T ff have, and also *alio* but omitting *a* and *ab*; codex P [reads] *ergo non adaequat se alii nec ab alio aequatur*, with which reading edition 1 agrees, omitting only *alii*.
 
-[^3]: **La.** Cfr. pag. 346, nota 3. — Proxime ante *similiter* Vat. omittit *consimiliter*; male.
+[^3]: **La.** Cfr. pag. 346, nota 5. — Proxime ante *similiter* Vat. omittit *consimiliter*; male.
 
-    **En.** Cf. p. 346, n. 3. — Just before *similiter* the Vatican [edition] omits *consimiliter*; wrongly.
+    **En.** Cf. p. 346, n. 5. — Just before *similiter* the Vatican [edition] omits *consimiliter*; wrongly.
 
 [^4]: **La.** Supple: *similiter*, i. e. indifferentia aequaliter respicit utrumque extremum. — Pro *et* ed. 1 *etiam*.
 
@@ -131,6 +131,10 @@ Thirdly it is asked whether the aforesaid names, namely *equal* and *like*, expr
 
     **En.** Several codices, such as AFGHIK (T from the first hand) V etc., omit *hoc*, in place of which codices P Q (T from the second hand) Z ee substitute *convenientiam* ["agreement"]; in edition 1, in place of *addunt super hoc* one reads *superaddit*.
 
-[^7]: **La.** Cod. [?] hic addit *et de causatis illis quae non plene et perfecte recipiunt similitudinem suae causae*. Cfr. d. 19. p. 1. q. 3. ad 4.
+[^7]: **La.** Cod. O hic addit *et de causatis illis quae non plene et perfecte recipiunt similitudinem suae causae*. Cfr. d. 19. p. 1. q. 3. ad 4.
 
-    **En.** A codex [siglum illegible in OCR] here adds *et de causatis illis quae non plene et perfecte recipiunt similitudinem suae causae* ["and concerning those caused things which do not fully and perfectly receive the likeness of their cause"]. Cf. d. 19, p. 1, q. 3, ad 4.
+    **En.** Codex O here adds *et de causatis illis quae non plene et perfecte recipiunt similitudinem suae causae* ["and concerning those caused things which do not fully and perfectly receive the likeness of their cause"]. Cf. d. 19, p. 1, q. 3, ad 4.
+
+## Notes
+
+**Settled 2026-12-23.** nn. 3 and 7 settled, p. 537, from the archive page image.

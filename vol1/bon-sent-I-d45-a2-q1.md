@@ -55,7 +55,7 @@ Et quod sit causa, ostenditur sic.
 
 <!-- page 804 -->
 
-est sufficientius et nobiliorem effectum producit; sed natura sufficientior est in agendo et paucioribus indiget et nobiliorem effectum producit quam ars sive agens voluntarium: ergo etc. — Item, quod[^8] non quantum ad modum, videtur, quia agens, quod dat producto proprietates naturales consimiles, agit per modum naturae; sed Deus effectibus suis dat unitatem, veritatem et bonitatem; nec potest facere sine his, et istae sunt proprietates naturales divinae substantiae: ergo Deus agit per modum naturae, non voluntatis.
+est sufficientius et nobiliorem effectum producit; sed natura sufficientior est in agendo et paucioribus indiget et nobiliorem effectum producit quam ars sive agens voluntarium[^8]: ergo etc. — Item, quod non quantum ad modum, videtur, quia agens, quod dat producto proprietates naturales consimiles, agit per modum naturae; sed Deus effectibus suis dat unitatem, veritatem et bonitatem; nec potest facere sine his, et istae sunt proprietates naturales divinae substantiae: ergo Deus agit per modum naturae, non voluntatis.
 
 4. Item, omne agens voluntarie est agens praeconcipiendo; sed Deus non agit praeconcipiendo, sicut dicit Dionysius *de Divinis Nominibus*[^9]: quia, sicut sol non praeconcipiendo illuminat, sic Deus non praeconcipiendo creat: ergo etc.
 
@@ -122,7 +122,7 @@ That it is the cause is shown thus.
 
 <!-- page 804 -->
 
-is more sufficient and produces a more noble effect; but nature is more sufficient in acting and needs fewer [aids] and produces a more noble effect than art or a voluntary agent: therefore, etc. — Likewise, that[^8] [the will is] not [a cause] as regards the mode [of acting] appears, because the agent which gives the product properties like to its own natural [properties] acts by way of nature; but God gives to his effects unity, truth, and goodness; nor can he make [them] without these, and these are the natural properties of the divine substance: therefore God acts by way of nature, not of will.
+is more sufficient and produces a more noble effect; but nature is more sufficient in acting and needs fewer [aids] and produces a more noble effect than art or a voluntary agent[^8]: therefore, etc. — Likewise, that [the will is] not [a cause] as regards the mode [of acting] appears, because the agent which gives the product properties like to its own natural [properties] acts by way of nature; but God gives to his effects unity, truth, and goodness; nor can he make [them] without these, and these are the natural properties of the divine substance: therefore God acts by way of nature, not of will.
 
 4. Likewise, every voluntary agent is an agent by pre-conceiving; but God does not act by pre-conceiving, as Dionysius says *On the Divine Names*[^9]: since, just as the sun illuminates without pre-conceiving, so God creates without pre-conceiving: therefore, etc.
 
@@ -192,9 +192,9 @@ tend ». Whence « the divine love is a certain eternal cycle, [going forth] fro
 
      **En.** After *virtutem* the Vatican edition repeats *agendi*, and a little below, after *per modum naturae*, codex bb reads *melior est et nobilior: ergo* ("[it] is better and more noble: therefore").
 
-[^8]: **La.** *Quod* sc. voluntas sit causa. — Codd. nonnulli pro *quod non quantum ad modum* legunt *quod non est causa quantum ad modum*. [?]
+[^8]: **La.** Aristot., II. *Ethic.* c. 6: *Virtus vero omni arte exactior est et melior, quemadmodum etiam natura.*
 
-     **En.** *Quod* — namely, that the will be cause. — Some codices, for *quod non quantum ad modum*, read *quod non est causa quantum ad modum*. [?]
+    **En.** Aristotle, *Ethics* II, c. 6: "But virtue is more exact and better than every art, as nature also is."
 
 [^9]: **La.** Cap. 4. § 1. Verba Dionysii iuxta versionem Scoti Erigenae haec sunt: *Etenim, sicut quidem qui secundum nos est sol non cogitans aut praeeligens, sed eo esse* [*eo ipso quod est*] *illuminat omnia quae participare lumen eius secundum propriam potentiam sunt rationem; sic et optimum* [*quod est*] *super solem, ut super obscuram imaginem, excellenter principale exemplum ipsi subsistentiae omnibus existentibus proportionaliter supermittit totius bonitatis radios.* — De propos. maiori cfr. Aristot., III. *Ethic.* c. 1. seqq., et supra pag. 714, nota 3.
 
@@ -267,3 +267,5 @@ The OCR running head at line 38141 reads "DIST. XLV. ART. II. QUAEST. I. 803" �
 - [^15] *acim aeternus* — OCR clearly reads `acim aeternus` (line 38133) for what Quaracchi notes is a probable scribal error of *cyclus aeternus*; rendered with bracketed reconstruction and [?] flag per spec.
 
 **Body [?] flags inline: 0** in main Latin/English bodies. Both `[?]`s sit inside apparatus prose (footnotes [^8] and [^15]).
+
+**Settled 2026-12-23.** n. 8 given its printed text (it had held a guess of ours) and place, p. 804, from the archive page image.

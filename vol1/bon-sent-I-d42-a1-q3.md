@@ -353,9 +353,9 @@ Setting aside this subtle question concerning the impossible *per accidens*, you
 
      **En.** Codices BD and edition I [read] *vel etiam* ("or also"). A little before, in place of *argumentatur* ("is argued") codices PQ [read] *arguitur*, the Vatican [edition] *quaeretur* ("will be asked").
 
-[^22]: **La.** Vat. omittit *quod*; cod. R *non quod adhuc quod est impossibile*.[?]
+[^22]: **La.** Vat. omittit *quod*; cod. H voci *quod* adiungit *est impossibile*.
 
-     **En.** The Vatican [edition] omits *quod*; codex R [reads] *non quod adhuc quod est impossibile* ("not that, while yet, which is impossible").[?]
+    **En.** The Vatican [edition] omits *quod*; codex H adds to the word *quod* *est impossibile* ("is impossible").
 
 [^23]: **La.** Vat. cum cod. cc, mutata interpunctione, sic: *si autem nihil: dico, quod ita iam potest dici.*
 
@@ -405,17 +405,17 @@ Setting aside this subtle question concerning the impossible *per accidens*, you
 
      **En.** *Futurum* ("future") is defined by the early Scholastics: *"that which is ordered or determined in its causes for receiving existence at a following time."* With this definition little agrees that which is proposed by others in these words: *"the future is that which now is not, but in a following duration will be,"* so that the essence of *future* imports nothing other than the negation of existence "for now," and existence "for then."
 
-[^35]: **La.** Supple *non* codd. R V *praeteritum*. — Paulo inferius pro *imperfectio* codd. M X *imperfectionis*.
+[^35]: **La.** Supple cum codd. R Y *praeteritum*. — Paulo inferius pro *imperfectio* codd. M X *imperfectionis*.
 
-     **En.** Supply *non*; codices R V [read] *praeteritum*. — A little below, in place of *imperfectio* codices M X [read] *imperfectionis*.
+    **En.** Supply with codices R, Y *praeteritum* ("a past thing"). — A little below, in place of *imperfectio* codices M, X [read] *imperfectionis*.
 
 [^36]: **La.** Ed. I *faceret*.
 
      **En.** Edition I [reads] *faceret*.
 
-[^37]: **La.** Eiusdem sententiae Aristot. fuisse videtur; nam VI. *Ethic.* c. 2. laudans Agathonem sic ait: «Idcirco recte Agatho [negat]: *Hoc namque solo ipse privatur Deus: Ut facta minime infecta possit reddere*». Quae verba Averroes sic commentatur: *Illud quod iam fuit, necessarium est, idem quod non est possibile, nisi ut sit.* Et propterea videbatur quibusdam antiquorum, vel Deum privari potentia potest, sed impotentia; addit: quia quod prius adipiscitur et indistinguitur[?].
+[^37]: **La.** Eiusdem sententiae Aristot. fuisse videtur; nam VI. *Ethic.* c. 2. laudans Agathonem sic ait: «Idcirco recte Agatho inquit: *Re namque sola hac ipse privatur Deus, / Ut facta minime infecta possit reddere*». Quae verba Averroes sic commentatur: *Illud quod iam fuit, necessarium est, ideo quod non est possibile, nisi ut sit. Et propterea videbatur quibusdam antiquorum, vel Deum privatum esse potestate in hac specie ex factis solummodo, intendo, quod faciat non fuisse quod iam fuit.* Cfr. etiam Aristot., I. *de Caelo et Mundo*, text. 138. (c. 12.).
 
-     **En.** Aristotle seems to have been of the same judgment; for in book VI of the *Ethics* c. 2, praising Agathon, he speaks thus: "Hence Agathon rightly [denies]: *'For of this alone is God himself deprived — that what has been done could be rendered undone.'"* Which words Averroes thus comments: *"That which has already been is necessary — i.e. it is not possible [for it] to be other than that it [should] be."* And on this account it seemed to certain of the ancients either [that God is deprived... — the OCR is corrupt here; the closing thought appears to be: that God can be deprived not by power but by impotence, since what one previously attains is also indistinguishable from him.][?]
+    **En.** Aristotle seems to have been of the same judgment; for in *Ethics* VI, c. 2, praising Agathon, he speaks thus: "Therefore Agathon rightly says: *For of this thing alone is God himself deprived, that he should be able to render things done undone.*" Which words Averroes comments on thus: "That which has already been is necessary, for the reason that it is not possible except that it be. And on this account it seemed to certain of the ancients even that God is deprived of power in this kind of things done alone, I mean, that he should make not to have been what has already been." Cf. also Aristotle, *On the Heaven and the World* I, text 138 (c. 12).
 
 [^p754-7]: **La.** Nequaquam idem esse praeteritionem et hanc successionem temporalem, facile ex eo intelligitur, quod, si ponamus, Deum creasse unam tantum creaturam, et uno momento existentem, dici posset, hanc creaturam fuisse, sed non posset dici, ipsam intercludi in successione temporali, cum ei aliud ens neque antecesserit neque successerit. — In principio huius propositionis pro *Patet etiam, quod praeteritio* Vat. *Patet etiam, quod praeteritum*.
 
@@ -456,3 +456,5 @@ Setting aside this subtle question concerning the impossible *per accidens*, you
 ## Notes
 
 **Added 2026-12-23.** in argument 1 the text of Luke 1:37, p. 750; nn. 7–11 of p. 754; the rest of n. 7 of p. 751 ([^14]); n. 1 of p. 754 ([^32]) from the page; the note markers, which stood one place off through the question, set at their printed places; three notes that had been made up for markers without a printed note ([^42]–[^44]) taken out; *omni creato*, *privationem distinctionis* (p. 754) corrected, from the archive page image.
+
+**Settled 2026-12-23.** nn. 22, 35 and 37 given as printed, pp. 752-754; n. 11 of p. 754 confirmed, from the archive page image.
