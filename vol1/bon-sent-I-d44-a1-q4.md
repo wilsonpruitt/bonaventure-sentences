@@ -36,7 +36,7 @@ format_version: 1
 
 Quarto quaeritur, utrum potuerit facere mundum antiquiorem. Et quod sic, videtur.
 
-1. Secundae Petri ultimo: *Mille anni apud Deum sicut una dies.* Et in Psalmo: *Mille anni ante oculos tuos tanquam dies hesterna, quae praeteriit;* pari ratione centum millia annorum: ergo si Deus potuit facere mundum ante diem hesternam, potuit per centum millia annorum ante. Et si hoc, esset antiquior: ergo etc.
+1. Secundae Petri ultimo[^p787-2]: *Mille anni apud Deum sicut una dies.* Et in Psalmo: *Mille anni ante oculos tuos tanquam dies hesterna, quae praeteriit;* pari ratione centum millia annorum: ergo si Deus potuit facere mundum ante diem hesternam, potuit per centum millia annorum ante. Et si hoc, esset antiquior: ergo etc.
 
 2. Item, divina potentia et operatio non dependet nec a materia nec a tempore: ergo qua ratione potest in uno instanti, potest in alio; sed qua ratione in posteriori, eadem ratione in priori. Et si hoc, mundus potuit fieri antiquior: ergo etc.
 
@@ -107,7 +107,7 @@ Explicite et in eadem cum Seraphico sententia hanc quaestionem tractant: Petr. a
 
 In the fourth place it is asked whether [God] could have made the world older. And that he could, it seems.
 
-1. Second [Letter] of Peter, last [chapter]: *A thousand years before God are as one day*. And in the Psalm: *A thousand years before thy eyes are as yesterday's day, which is past;* by parallel reasoning, a hundred thousand years also: therefore if God could make the world before yesterday, he could [make it] a hundred thousand years before. And if this, it would be older: therefore etc.
+1. Second [Letter] of Peter, last [chapter][^p787-2]: *A thousand years before God are as one day*. And in the Psalm: *A thousand years before thy eyes are as yesterday's day, which is past;* by parallel reasoning, a hundred thousand years also: therefore if God could make the world before yesterday, he could [make it] a hundred thousand years before. And if this, it would be older: therefore etc.
 
 2. Likewise, divine power and operation does not depend either on matter or on time: therefore by whatever reason [he can act] in one instant, [he can act] in another; but by whatever reason in a later [instant], by the same reason in an earlier; and if this, the world could have been made older: therefore etc.
 
@@ -172,6 +172,10 @@ Explicitly and in the same opinion as the Seraphic [Doctor], the following treat
 ---
 
 ## Apparatus
+
+[^p787-2]: **La.** Vers. 8. — Locus ex Psalm. mox cit. est Psalm. 89, 4.
+
+     **En.** Verse 8. — The place from the Psalm cited soon after is Psalm 89:4.
 
 [^1]: **La.** Cfr. August., XI. de Civ. Dei, c. 5. et 6.
 
@@ -244,3 +248,7 @@ Explicitly and in the same opinion as the Seraphic [Doctor], the following treat
 [^18]: **La.** Pro *Sed* Vat. *Si quaeratur*. Proxime ante pro *in statu finito* cod. O *in statu aliquo in instanti finito*.
 
      **En.** In place of *Sed* ("But") the Vatican [reads] *Si quaeratur* ("If it be asked"). Just before, in place of *in statu finito* ("in a finite state") codex O [reads] *in statu aliquo in instanti finito* ("in some state in a finite instant").
+
+## Notes
+
+**Added 2026-12-23.** n. 2 of p. 787, from the archive page image.

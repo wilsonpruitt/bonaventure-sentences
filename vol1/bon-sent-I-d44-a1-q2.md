@@ -70,11 +70,11 @@ Ex his patent rationes inductae ad primam partem; procedunt enim de proprietatib
 
 <!-- page 785 -->
 
-non facit, quod hoc iudicatur invidia, et frequenter dimittit propter invidiam, et qui caret invidia e converso facit; sic Deus carens invidia fecit; et sic intelligitur verbum Augustini.
+non facit, quod hoc[^p785-1] iudicatur invidia, et frequenter dimittit propter invidiam, et qui caret invidia e converso facit; sic Deus carens invidia fecit; et sic intelligitur verbum Augustini.
 
-*Ad 3.* Ad illud quod obiicitur, quod agens ex tota potentia producit optime: dicendum, quod agens ex tota potentia quidam agit secundum impetum, quidam secundum artem et sapientiam. Et qui secundum impetum agit facit quanto melius potest; qui agit secundum artem et sapientiam agit quantum vult et quantum congruit, salvo ordine, quia « sapientis est ordinare ». Ideo quaedam facit bona, quaedam meliora, quaedam optima. Et sic patet, quod illud non sequitur.
+*Ad 3.* Ad illud quod obiicitur, quod agens ex tota potentia producit optime: dicendum, quod agens ex tota potentia quidam agit secundum impetum, quidam secundum artem et sapientiam. Et qui secundum impetum agit facit quanto melius potest; qui agit secundum artem et sapientiam agit quantum vult et quantum congruit, salvo ordine, quia « sapientis est ordinare[^p785-2] ». Ideo quaedam facit bona, quaedam meliora, quaedam optima. Et sic patet, quod illud non sequitur.
 
-*Ad 4.* Ad illud quod obiicitur, quod bonum summum summe se diffundit; dicendum, quod hoc verum est de diffusione naturali, de voluntaria sive a proposito non est verum. Primo modo est diffusio in productione personarum, secundo modo in productione creaturarum.
+*Ad 4.* Ad illud quod obiicitur, quod bonum summum summe se diffundit; dicendum, quod hoc verum est de diffusione naturali, de voluntaria sive a proposito[^p785-3] non est verum. Primo modo est diffusio in productione personarum, secundo modo in productione creaturarum.
 
 ### Scholion
 
@@ -130,11 +130,11 @@ From these things the reasons brought forward to the first part are clear; for t
 
 <!-- page 785 -->
 
-does not, [in which case] this is judged envy, and he often refrains on account of envy, and one who lacks envy does the opposite; so God, lacking envy, made [things]; and so is Augustine's word to be understood.
+does not, [in which case] this[^p785-1] is judged envy, and he often refrains on account of envy, and one who lacks envy does the opposite; so God, lacking envy, made [things]; and so is Augustine's word to be understood.
 
-*Ad 3.* To that which is objected, that an agent [acting] from its whole power produces in the best way: it must be said that an agent [acting] from its whole power acts in one of two ways: some act according to impulse, some according to art and wisdom. And he who acts according to impulse makes [a thing] as good as he can; he who acts according to art and wisdom acts as much as he wills and as much as is fitting, with order preserved, since « it belongs to the wise man to set things in order ». Therefore he makes some things good, some better, some best. And thus it is clear that this does not follow.
+*Ad 3.* To that which is objected, that an agent [acting] from its whole power produces in the best way: it must be said that an agent [acting] from its whole power acts in one of two ways: some act according to impulse, some according to art and wisdom. And he who acts according to impulse makes [a thing] as good as he can; he who acts according to art and wisdom acts as much as he wills and as much as is fitting, with order preserved, since « it belongs to the wise man to set things in order[^p785-2] ». Therefore he makes some things good, some better, some best. And thus it is clear that this does not follow.
 
-*Ad 4.* To that which is objected, that the supreme good supremely diffuses itself: it must be said that this is true of natural diffusion; of voluntary or purposeful [diffusion] it is not true. In the first mode the diffusion is in the production of [the divine] persons; in the second mode, in the production of creatures.
+*Ad 4.* To that which is objected, that the supreme good supremely diffuses itself: it must be said that this is true of natural diffusion; of voluntary or purposeful [diffusion][^p785-3] it is not true. In the first mode the diffusion is in the production of [the divine] persons; in the second mode, in the production of creatures.
 
 ### Scholion
 
@@ -188,3 +188,18 @@ does not, [in which case] this is judged envy, and he often refrains on account 
 
      **En.** The following question.
 
+[^p785-1]: **La.** Vat. *ex hoc*. Paulo post eadem Vat. cum cod. cc omittit *sic Deus carens invidia fecit*.
+
+     **En.** The Vatican edition reads *ex hoc* ("from this"). A little later the same Vatican with codex cc omits *sic Deus carens invidia fecit* ("so God, lacking envy, made").
+
+[^p785-2]: **La.** Cfr. supra pag. 685, nota 1. De divisione agentium in agentia *secundum impetum* (impetus est antiqua versio Graecae vocis ὁρμή, ut videre est in antiquis edd. Aristot. atque etiam in Damasc., II. de Fide orthod. c. 22, et significat modum agendi ex naturali necessitate procedentem) et agentia *secundum artem*, vide Aristot., I. Metaph. c. 1. (ex quo iam supra pag. 600, nota 2. aliqua exscripsimus), et VI. Ethic. c. 4, ubi Philosophus, postquam sic definivit artem: «ars est habitus quidam cum ratione effectivus», ait: «Neque enim eorum est ars, quae ex necessitate vel sunt vel fiunt, neque eorum quae sunt *secundum naturam*; in se enim haec principium habent». Quomodo sapientia se habeat ad artem, vide ibid. c. 7. — Paulo superius Vat. bis *quoddam* pro *quidam*, et deinde *Et quod* pro *Et qui* ac *quod agit* pro *qui agit*.
+
+     **En.** Cf. above p. 685, note 1. On the division of agents into agents *according to impulse* (*impetus* is the ancient version of the Greek word ὁρμή, as can be seen in the ancient editions of Aristotle and also in Damascene, *On the Orthodox Faith* II, c. 22, and it signifies a mode of acting that proceeds from natural necessity) and agents *according to art*, see Aristotle, *Metaphysics* I, c. 1 (from which we have already copied out some things above, p. 600, note 2), and *Ethics* VI, c. 4, where the Philosopher, after he has thus defined art: «art is a certain habit productive with reason», says: «For art is not of those things which are or come to be of necessity, nor of those things which are *according to nature*; for these have their principle in themselves». How wisdom stands to art, see ibid., c. 7. — A little above, the Vatican twice reads *quoddam* ("something") for *quidam* ("some [agent]"), and then *Et quod* for *Et qui* and *quod agit* for *qui agit* ("he who acts").
+
+[^p785-3]: **La.** Cfr. supra d. 40. a. 3. q. 1. — Paulo ante pro *de voluntaria* Vat. *sed de voluntario*, nonnulli codd. et ed. 1 *sed de voluntaria*.
+
+     **En.** Cf. above d. 40, a. 3, q. 1. — A little earlier, for *de voluntaria* ("of voluntary [diffusion]") the Vatican reads *sed de voluntario* ("but of the voluntary"), some codices and ed. 1 *sed de voluntaria* ("but of voluntary [diffusion]").
+
+## Notes
+
+**Added 2026-12-23.** nn. 1–3 of p. 785, from the archive page image.

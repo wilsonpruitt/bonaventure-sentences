@@ -71,17 +71,17 @@ Quod autem cognoscat se et alia eodem modo sive uniformiter, ostenditur sic.
 
 > *Una cognitione et eodem modo cognoscit Deus se et alia a se.*
 
-**Respondeo:** Dicendum, quod est quaedam cognitio, quae causatur et ortum habet a cognoscibili: et haec, quoniam a cognoscibili causatur et dependet, variatur secundum exigentiam cognoscibilis quantum ad rem et modum. Est et alia cognitio, quae secundum rem idem est quod cognoscens et a cognoscibili non causatur nec dependet: et haec accipit identitatem quantum ad rem et modum a parte cognoscentis, non a parte cogniti.
+**Respondeo:** Dicendum, quod est quaedam cognitio, quae causatur et ortum habet a cognoscibili: et haec, quoniam a cognoscibili causatur et dependet, variatur secundum exigentiam cognoscibilis quantum ad rem et modum[^p693-1]. Est et alia cognitio, quae secundum rem idem est quod cognoscens et a cognoscibili non causatur nec dependet: et haec accipit identitatem quantum ad rem et modum a parte cognoscentis, non a parte cogniti.
 
 Quoniam igitur divina cognitio a rebus non dependet nec causatur, sed est idem quod Deus, et Deus eadem essentia et eodem modo se habens: ideo una cognitione et eodem modo cognoscit Deus se et alia a se, quia per se ipsum nullo modo variatum nec diversificatum.
 
-Ad intelligentiam autem obiectorum notandum, quod per respectum ad cognoscentem cognitio eodem modo comparatur et eodem modo est, quia secundum illam comparationem habet esse[^6]; et sic procedunt primae rationes ostendentes, quod eodem modo cognoscit se et alia. Per respectum ad cognitum, licet sit eodem modo, tamen alio modo comparatur: nam ad Deum secundum rationem identitatis, ad creaturam secundum rationem diversitatis et causalitatis, et ideo ad creaturam secundum rationem ideandi, ad Deum vero minime; et hoc probant rationes inductae ad secundam partem, quod alio modo comparatur, et hoc modo concedendum est. Si ergo inferat quod alio modo sit, ratio non valet, quia cognitio Dei non recipit modum essendi nec nobilitatem a cognito.
+Ad intelligentiam autem obiectorum notandum, quod per respectum ad cognoscentem cognitio eodem modo comparatur et eodem modo est, quia secundum illam comparationem habet esse[^6]; et sic procedunt primae rationes ostendentes, quod eodem modo cognoscit se et alia. Per respectum ad cognitum, licet sit eodem modo[^p693-3], tamen alio modo comparatur: nam ad Deum secundum rationem identitatis, ad creaturam secundum rationem diversitatis et causalitatis, et ideo ad creaturam secundum rationem ideandi, ad Deum vero minime; et hoc probant rationes inductae ad secundam partem, quod alio modo comparatur, et hoc modo concedendum est[^p693-4]. Si ergo inferat quod alio modo sit, ratio non valet, quia cognitio Dei non recipit modum essendi nec nobilitatem a cognito.
 
 **Ad argumenta in oppositum:**
 
 *Ad 1. 2.* Et sic patent duo obiecta de idea et diversitate.
 
-*Ad 3.* Ad illud quod obiicitur tertio, quod nihil est commune Creatori et creaturae; dicendum, quod verum est de communitate secundum eandem comparationem; sed secundum aliam et aliam nihil prohibet, quod aliquid sit veritas creaturae et similitudo Dei, similiter, quod aliquid sit veritas Dei et similitudo creaturae. Et quoniam ratio cognoscendi accipitur penes utrumque modum, ideo cognitio potest esse communis.
+*Ad 3.* Ad illud quod obiicitur tertio, quod nihil est commune Creatori et creaturae; dicendum, quod verum est de communitate[^p693-5] secundum eandem comparationem; sed secundum aliam et aliam nihil prohibet, quod aliquid sit veritas creaturae et similitudo Dei, similiter, quod aliquid sit veritas Dei et similitudo creaturae. Et quoniam ratio cognoscendi accipitur penes utrumque modum, ideo cognitio potest esse communis.
 
 *Ad 4.* Ad illud quod obiicitur ultimo, dicendum, quod tenet, cum cognitio causatur a cognito; non autem tenet cum non causatur, sicut in proposito.
 
@@ -137,17 +137,17 @@ That he knows himself and other things in the same way, that is, uniformly, is s
 
 > *By one cognition and in the same way God knows himself and the things other than himself.*
 
-**I respond:** It must be said that there is a certain cognition which is caused and takes its origin from the knowable: and this one, since it is caused by and depends on the knowable, is varied according to the requirement of the knowable as regards thing and mode. There is also another cognition which according to the thing is the same as the knower and is neither caused nor depends on the knowable: and this one receives identity as regards thing and mode from the side of the knower, not from the side of the known.
+**I respond:** It must be said that there is a certain cognition which is caused and takes its origin from the knowable: and this one, since it is caused by and depends on the knowable, is varied according to the requirement of the knowable as regards thing and mode[^p693-1]. There is also another cognition which according to the thing is the same as the knower and is neither caused nor depends on the knowable: and this one receives identity as regards thing and mode from the side of the knower, not from the side of the known.
 
 Since therefore divine cognition does not depend on things and is not caused [by them], but is the same as God, and God is keeping himself in the same essence and in the same mode: therefore by one cognition and in the same way God knows himself and the things other than himself, since [he is] in no way varied or diversified through himself.
 
-For the understanding of the objections, however, it must be noted that with respect to the knower the cognition is compared in the same way and is in the same way, since according to that comparison it has being[^6]; and so the first arguments proceed, showing that he knows himself and other things in the same way. With respect to the known, although it is in the same way, yet it is compared in another way: for to God [it is compared] according to the *ratio* of identity, to the creature according to the *ratio* of diversity and of causality, and therefore to the creature according to the *ratio* of being-an-idea-[for], but to God by no means; and this the arguments adduced for the second part prove, that it is compared in another way, and in this way it must be conceded. If therefore one infers that it is in another way, the argument is not valid, since the cognition of God does not receive its mode of being or nobility from the known.
+For the understanding of the objections, however, it must be noted that with respect to the knower the cognition is compared in the same way and is in the same way, since according to that comparison it has being[^6]; and so the first arguments proceed, showing that he knows himself and other things in the same way. With respect to the known, although it is in the same way[^p693-3], yet it is compared in another way: for to God [it is compared] according to the *ratio* of identity, to the creature according to the *ratio* of diversity and of causality, and therefore to the creature according to the *ratio* of being-an-idea-[for], but to God by no means; and this the arguments adduced for the second part prove, that it is compared in another way, and in this way it must be conceded[^p693-4]. If therefore one infers that it is in another way, the argument is not valid, since the cognition of God does not receive its mode of being or nobility from the known.
 
 **To the arguments on the opposite side:**
 
 *To 1. 2.* And so the two objects [of the cognition] — concerning idea and diversity — are made plain.
 
-*To 3.* To that which is objected in the third [argument], that nothing is common to the Creator and the creature; it must be said that [this] is true of community according to the same comparison; but according to one and another [comparison] nothing prohibits that something be a truth of the creature and a likeness of God, and likewise that something be a truth of God and a likeness of the creature. And since the *ratio* of knowing is taken according to either mode, the cognition can be common.
+*To 3.* To that which is objected in the third [argument], that nothing is common to the Creator and the creature; it must be said that [this] is true of community[^p693-5] according to the same comparison; but according to one and another [comparison] nothing prohibits that something be a truth of the creature and a likeness of God, and likewise that something be a truth of God and a likeness of the creature. And since the *ratio* of knowing is taken according to either mode, the cognition can be common.
 
 *To 4.* To that which is objected last, it must be said that [it] holds when the cognition is caused by the known; but it does not hold when it is not caused, as in [the present] case.
 
@@ -173,14 +173,34 @@ For the understanding of the objections, however, it must be noted that with res
 
      **En.** Cf. above d. 35, q. 1, and following.
 
-[^4]: **La.** Supple cum cod. Z *cognoscendi*. Immediate ergo non cod. V *ergo nec*.
+[^4]: **La.** Supple cum cod. Z *cognoscendi*. Immediate ante pro *ergo non* cod. V *ergo nec*.
 
-     **En.** Supply with codex Z *cognoscendi* ["of knowing"]. Immediately following, in place of *ergo non*, codex V [reads] *ergo nec* ["therefore neither"].
+     **En.** Supply with codex Z *cognoscendi* ["of knowing"]. Immediately before, in place of *ergo non*, codex V [reads] *ergo nec* ["therefore neither"].
 
-[^5]: **La.** Intellige cum cod. Q (in marg.) *creatura*.
+[^5]: **La.** Intellige cum cod. Q (in marg.) *creatura*. Paulo inferius post *cognosci* in codd. L O repetitur *a Deo*.
 
-     **En.** Understand with codex Q (in margin) *creatura* ["the creature"].
+     **En.** Understand with codex Q (in margin) *creatura* ["the creature"]. A little below, after *cognosci* ["to be known"], in codices L O *a Deo* ["by God"] is repeated.
 
-[^6]: **La.** In codd. L repetitur *a Deo*.
+[^p693-1]: **La.** Nam cognitio *rei* nobilioris est nobilior quam rei ignobilioris, et *modus* cognoscendi rem per praesentiam (intuitive) nobilior quam modus cognoscendi per similitudinem vel per abstractionem. Vide supra d. 3. p. I. q. 1. fundam. 3.
 
-     **En.** In codices L there is repeated *a Deo* ["from God"].
+     **En.** For the cognition of a nobler *thing* is nobler than that of a less noble thing, and the *mode* of knowing a thing through presence (intuitively) is nobler than the mode of knowing through a likeness or through abstraction. See above d. 3, p. I, q. 1, fundamentum 3.
+
+[^6]: **La.** Simul audi: cognitio divina. — Aliis verbis: Deus cognoscit se et alia uniformiter, quia cognoscit se et alia uno eodemque medio, scil. sua essentia.
+
+     **En.** Understand along with it: the divine cognition. — In other words: God knows himself and other things uniformly, because he knows himself and other things by one and the same medium, namely by his essence.
+
+[^p693-3]: **La.** Ex codd. R (T a secunda manu) V aa et ed. 1 restituimus vocem *modo*. Vat., quae hanc vocem suppressit, pro *eodem* substituit *eadem*, paucis mss. suffragantibus. Paulo inferius post *minime* cod. X repetit *secundum rationem ideandi*.
+
+     **En.** From codices R (T by a second hand) V aa and ed. 1 we have restored the word *modo* ["way"]. The Vatican, which suppressed this word, for *eodem* substitutes *eadem* ["the same"], a few manuscripts supporting. A little below, after *minime* ["by no means"], codex X repeats *secundum rationem ideandi* ["according to the *ratio* of being-an-idea"].
+
+[^p693-4]: **La.** Codd. U X *et hoc concedendum est*; Vat. *hoc modo sunt concedendae*. Eadem Vat. mox pro *sit* ponit *est sic*.
+
+     **En.** Codices U X [read] *et hoc concedendum est* ["and this must be conceded"]; the Vatican *hoc modo sunt concedendae* ["in this way they are to be conceded"]. The same Vatican soon after puts *est sic* ["is so"] for *sit* ["is"].
+
+[^p693-5]: **La.** Plures codd. ut R S T W X *communicato*.
+
+     **En.** Several codices, such as R S T W X, [read] *communicato* ["of the communicated"].
+
+## Notes
+
+**Added 2026-12-23.** nn. 1–5 of p. 693; the end of n. 5 of p. 692, which had stood as [^6], joined to [^5], from the archive page image.

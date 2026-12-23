@@ -49,21 +49,21 @@ Secundo quaeritur, utrum obduratio sit a Deo sive sit effectus Dei reprobantis. 
 
 7. Item, «*si aliquid per sui praesentiam causa est alicuius, per sui absentiam est causa oppositi*», haec est alia maxima Philosophi[^7]; sed Deus per sui praesentiam est causa mollificationis cordis: ergo per sui absentiam est causa obdurationis.
 
-8. Item, si aliqua duo sunt omnino similia, aut <!-- page 720 -->proprietas aliqua non inest uni, quae non insit alii, aut si inest, aliunde inest. Ponantur ergo hic duo parvuli, sicut Iacob et Esau[^8]: Deus unum obdurat, ut Esau, alterum non obdurat, ut Iacob: ergo cum sint similes omnino quantum ad naturam et quantum ad merita, aliunde venit obduratio. Sed non est dare nisi a Deo, ergo etc. *Si tu dicas, quod a diabolo*; contra: esto quod diabolus nullo modo se intromittat, nihilominus iste obduraretur.
+8. Item, si aliqua duo sunt omnino similia, aut <!-- page 720 -->proprietas aliqua non inest uni, quae non insit alii, aut si inest, aliunde inest. Ponantur ergo hic duo parvuli, sicut Iacob et Esau[^8]. Deus unum obdurat, ut Esau, alterum non obdurat, ut Iacob: ergo cum sint similes omnino quantum ad naturam et quantum ad merita, aliunde venit obduratio. Sed non est dare nisi a Deo, ergo etc. *Si tu dicas, quod a diabolo*; contra: esto quod diabolus nullo modo se intromittat, nihilominus iste obdurabitur.
 
 9. Item, omnis effectus, sive positivus sive defectivus, habet causam proximam et immediatam: quaero ergo, quae sit causa obdurationis proxima: aut enim *culpa originalis*, aut *actualis*, aut *usus liberi arbitrii*, aut *aliquid aliud*. Non culpa originalis, quia tunc omnes obdurarentur; similiter nec *culpa actualis*, quia tunc omnis actualiter peccans obduraretur; nec *usus liberi arbitrii*, quia obduratio, ut est connotatum reprobationis[^9], est in parvulis, in quibus non est usus liberi arbitrii. Restat ergo, quod *voluntas Dei* sit causa, et hoc videtur, quia ea posita ponitur effectus. Si enim Deus non vult istius misereri, necesse est, eum obdurari.
 
-**Contra:** 1. Iesum acuto[^10], *Omnia qui erat odit ad me, ego victum facio*; ergo paratus est immuno omnes simpliciter; ergo defectus illustrationis non venit ex parte Dei, sed ex parte nostra.
+**Contra:** 1. Ioannis sexto[^10]: *Omnis qui venit ad me, non eiiciam foras*: ergo paratus est Dominus omnes amplecti: ergo defectus illustrationis non venit ex parte Dei, sed ex parte nostra.
 
-2. Item, Apocalypsis tertio[^11]: *Ecce ego ad ostium et pulso, si quis mihi aperuerit*, intrabo *ad illum* etc. Sed si perceperat, voluerunt hospitari, nec recumdunt in domo, non est causa ex parte sui, sed nostra suscipi: ergo similiter et obdurationis non est causa, nisi qui non recipit Deum pulsantem.
+2. Item, Apocalypsis tertio[^11]: *Ecce sto ad ostium et pulso, si quis mihi aperuerit, intrabo ad illum* etc. Sed si peregrinus, volens hospitari, non recumbit in domo, non est causa ex parte sui, sed solum ostiarii: ergo similiter et obdurationis non est causa, nisi qui non recipit Deum pulsantem.
 
-3. Item, Augustinus super illud Ioannis[^12] *Ecce in tenebris lucet*, dicit: «*Sicut enim positis in sole praesente est lux, et ipse aborto est luci, et omni impietas, qui mens est ouli; pravorum est nubeculae*», si ipse est absoulus. Si ergo bonum est nimulae, quae caecitas siue privatio actus videtur non sit a sole, patet quod nec obduratio est a Deo.
+3. Item, Augustinus super illud Ioannis[^12]: *Lux in tenebris lucet*, dicit: «Sicut caeco posito in sole praesens est lux, et ipse absens est luci, sic omni iniquo, qui caecus est corde, praesens est sapientia, et ipse est absens». Si ergo bonum est simile, cum caecitas sive privatio actus videndi non sit a sole, patet quod nec obduratio est a Deo.
 
-4. Item, Anselmus[^13]: «*Non ideo non habet bonus gratiam, quia Deus non dat, sed quia homo non accipit*»; ergo non debet dici obduratio esse a Deo.
+4. Item, Anselmus[^13]: «Non ideo non habet homo gratiam, quia Deus non dat, sed quia homo non accipit»: ergo non debet dici obduratio esse a Deo.
 
-5. Item, ratione videtur, quia «*quinta est ultima ablactio*»[^14]; sed obduratio est proximum inter omnia mala: ergo ipsum non efficit Deus, qui est optimus.
+5. Item, *ratione* videtur, quia «optimi est optima adducere[^14]»; sed obduratio est pessimum inter omnia mala: ergo ipsam non efficit Deus, qui est optimus.
 
-6. Item, obduratio anima reddit animam impotentem ad bonum, ergo est defectus; sed defectus est non habet causam, aut si habet, habet causam deficientem[^15]. Deus autem nullam est causa deficiens: ergo obduratio nullo modo est a Deo.
+6. Item, obduratio animae reddit animam impotentem ad bonum, ergo est defectus; sed defectus aut non habet causam, aut si habet, habet causam deficientem[^15], Deus autem nullius est causa deficiens: ergo obduratio nullo modo est a Deo.
 
 ### Conclusio.
 
@@ -73,7 +73,7 @@ Secundo quaeritur, utrum obduratio sit a Deo sive sit effectus Dei reprobantis. 
 
 **Ad argumenta:**
 
-*Ad 1. 2. 3.* Illae igitur tres auctoritates Apostoli scilicet, Augustini et Glossae, et consimiles, quae dicunt, Deum obdurasse aliquem, intelliguntur quantum ad rationem *ordinis*, non quantum ad rationem *defectus*, quia per comparationem ad *defectum* solum comparatur in ratione *permittentis*, non *efficientis*. Et est exemplum: si aliquis esset dignus perire fame, et alius posset eum pascere, et iusto indicio nollet eum pascere: si quaereretur, quae fuit in isto causa mortis, responderetur, quod defectus cibi; ille vero non diceretur occidisse, sed permisisse. Si *rursus* quaereretur, utrum iste iuste fecerit, diceretur, quod sic; cum tamen *nihil fecerit*, quia ipsum *non facere*
+*Ad 1. 2. 3.* Illae igitur tres auctoritates Apostoli scilicet, Augustini et Glossae, et consimiles, quae dicunt, Deum obdurasse aliquem, intelliguntur quantum ad rationem *ordinis*, non quantum ad rationem *defectus*, quia per comparationem ad *defectum* solum comparatur in ratione *permittentis*, non *efficientis*. Et est exemplum: si aliquis esset dignus perire fame, et alius posset eum pascere, et iusto iudicio nollet eum pascere: si quaereretur, quae fuit in isto causa mortis, responderetur, quod defectus cibi; ille vero non diceretur occidisse, sed permisisse. Si *rursus* quaereretur, utrum iste iuste fecerit, diceretur, quod sic; cum tamen *nihil fecerit*, quia ipsum *non facere*
 
 <!-- page 721 -->
 
@@ -126,21 +126,17 @@ Secondly it is asked whether obduration is from God or whether it is an effect o
 
 9. Likewise, every effect, whether positive or defective, has a proximate and immediate cause: I ask therefore what is the proximate cause of obduration: either *original* fault, or *actual*, or *the use of free choice*, or *something else*. Not original fault, because then all would be hardened; likewise not *actual* fault, because then everyone actually sinning would be hardened; nor *the use of free choice*, because obduration, insofar as it is the *connoted [term] of reprobation*[^9], is in infants, in whom there is no use of free choice. There remains therefore that the *will of God* is the cause, and this seems [to follow] because, given it, the effect is given. For if God does not will to have mercy on this man, it is necessary that he be hardened.
 
-[Note: see ambiguities log — the closing sentence of fundamentum 9 is OCR-bled in raw lines 29991–29995; the gist from PDF: *therefore from these four exhausted possibilities it follows that obduration is something which God in some way wills to bring about*.]
+**On the contrary:** 1. John, sixth [chapter][^10]: *Every one that cometh to me, I will not cast out*: therefore the Lord is ready to embrace all: therefore the defect of illumination does not come from God's side, but from ours.
 
-**On the contrary:**
+2. Likewise, Apocalypse, third [chapter][^11]: *Behold, I stand at the gate and knock; if any man shall open to me, I will come in to him* etc. But if a pilgrim, wishing to be lodged, does not recline in the house, the cause is not on his side, but only on that of the doorkeeper: therefore likewise of obduration too there is no cause but he who does not receive God knocking.
 
-1. [Cited from] Isaiah[^10]: *He invites all who come to him*; therefore he is ready to enlighten all simply; therefore the defect of illumination does not come from God's side, but from ours.
+3. Likewise, Augustine on that [text] of John[^12]: *The light shineth in darkness*, says: «As to a blind man placed in the sun the light is present, and he himself is absent from the light, so to every wicked man, who is blind in heart, wisdom is present, and he himself is absent». If therefore the good is similar, since blindness or the privation of the act of seeing is not from the sun, it is plain that neither is obduration from God.
 
-2. Likewise, in *Apocalypse* third[^11]: *Behold I stand at the door and knock; if any man hear my voice and open to me, I will come in to him* etc. But if [men] perceive [his knock] and refuse him hospitality, and do not lodge him in the house, the cause is not on his side but on ours that he is not received: therefore likewise of obduration there is no cause, except him who does not receive God knocking.
+4. Likewise, Anselm[^13]: «A man does not lack grace because God does not give it, but because the man does not receive it»: therefore obduration ought not to be said to be from God.
 
-3. Likewise, Augustine on that text of John[^12]: *Behold the light shineth in darkness*, says: «*For just as for those placed in the sun, when it is present, there is light, and the sun itself shines on the light, and on every impiety; the [defect] of perverse minds is the [defect] of the little cloud*», if it is itself absent. If therefore the *little cloud*, which is a blindness or privation of vision, is not from the sun, it is plain that neither is obduration from God.
+5. Likewise, by *reason* it seems so, because «it belongs to the best to bring forth the best[^14]»; but obduration is the worst among all evils: therefore God, who is the best, does not effect it.
 
-4. Likewise, Anselm[^13]: «*The good man does not lack grace because God does not give it, but because the man does not receive it*»; therefore obduration ought not to be said to be from God.
-
-5. Likewise, by reason it seems so, because «*the fifth [is the ultimate] privation*»[^14]; but obduration is the worst of all evils: therefore the supremely good God does not bring it about.
-
-6. Likewise, obduration renders the soul powerless for the good, therefore it is a defect; but a defect either has no cause, or, if it does, has a deficient cause[^15]. But God is in no way a deficient cause: therefore obduration is in no way from God.
+6. Likewise, obduration of the soul renders the soul powerless for the good, therefore it is a defect; but a defect either has no cause, or, if it has, has a deficient cause[^15]; but God is the deficient cause of nothing: therefore obduration is in no way from God.
 
 ### Conclusion.
 
@@ -206,37 +202,37 @@ And therefore it must be said that he speaks of the *proximate and immediate* ca
 
      **En.** Book II *Physics*, text 30 (c. 3): *Moreover the same is the cause of contraries; for what when present is the cause of this, we sometimes make this same as absent the cause of the contrary, as the absence of the helmsman the cause of the ship's wreck, of which his presence was the cause of safety.* — For *sed*, which immediately follows, the Vatican edition has *ergo si*, the codices and the first edition opposing. Then before the words *per sui absentiam*, not a few codices with the Vatican edition omit *ergo*, which we have restored from codex Z and the first edition.
 
-[^8]: **La.** Vat. omittit *sibi*; cod. H bene exhibet *sibi invicem*.
+[^8]: **La.** Rom. 9, 11. seqq. Cfr. August., I. de Diversis Qq. ad Simplic. q. 2. n. 4. seqq.
 
-     **En.** The Vatican edition omits *sibi*; codex H rightly exhibits *sibi invicem* (to one another).
+     **En.** Rom. 9:11 ff. Cf. Augustine, *On Diverse Questions to Simplician* I, q. 2, n. 4 ff.
 
 [^9]: **La.** Sicut praedestinatio gratiam connotat ut effectum temporalem, sic reprobatio obdurationem, quae, ut Alex. Hal., S. p. I. q. 29. m. 5. a. 3. ait, duplex est: una est *generalis* omnium qui ab Adam per concupiscentiam seminalem descendunt, haec sequitur peccatum originale...; alia est *specialis*, quae, inquam, est in adultis, qui habent voluntatem et propositum resistendi beneficiis Dei.
 
      **En.** [Editorial reading: *consolidation of reprobation*. See ambiguities log.]
 
-[^10]: **La.** [Locus referred to in the Contra is from Isaiah; full citation OCR-illegible at this point. See ambiguities log.]
+[^10]: **La.** Vers. 37, ubi Vulgata *Eum* pro *Omnis*.
 
-     **En.** [Reference to Isaiah; locus uncertain in this OCR-bled passage.]
+     **En.** Verse 37, where the Vulgate has *Eum* ("Him") for *Omnis* ("Every one").
 
-[^11]: **La.** *Apoc.* 3, 20.
+[^11]: **La.** Vers. 20.
 
-     **En.** *Apocalypse* 3, 20.
+     **En.** Verse 20.
 
-[^12]: **La.** [Reference is to Augustine, *Tract. in Ioan.* on Io. 1, 5; precise citation OCR-bled here. See ambiguities log.]
+[^12]: **La.** Cap. 1, 5. — Tract. 1. n. 19: *Quomodo homo positus in sole caecus, praesens est illi sol, sed ipse soli absens est; sic omnis stultus, omnis iniquus, omnis impius caecus est corde. Praesens est sapientia, sed cum caeco praesens est, oculis eius absens est; non quia ipsa illi absens est, sed quia ipse ab illa absens est.* — Mox pro *bonum* ed. 1 *hoc*, et paulo post pro *est a Deo* codd. P Q *sit a Deo*.
 
-     **En.** [Augustine on John 1:5; OCR-bled.]
+     **En.** Chapter 1:5. — *Tractate* 1, n. 19: *As when a blind man is placed in the sun, the sun is present to him, but he himself is absent from the sun; so every fool, every wicked man, every impious man is blind in heart. Wisdom is present, but when it is present to a blind man, it is absent from his eyes; not because it is absent from him, but because he is absent from it.* — Soon after, for *bonum* ("the good") ed. 1 reads *hoc* ("this"), and a little later for *est a Deo* ("is from God") codices P Q read *sit a Deo* ("may be from God").
 
-[^13]: **La.** Anselm., *de Concordia praescientiae* (or *de Casu diab.*); precise reference OCR-bled here.
+[^13]: **La.** Libr. de Casu diaboli, in quo quidem quod hic de homine dicitur, de diabolo docetur et probatur per totum librum, praemissis in c. 1. his verbis: *vide si non solum* homini, *sed et Angelo potest dici, quia non habet quod non accepit*. Cfr. et libr. de Concord. praesc. Dei cum lib. arb. q. 3. c. 5. seqq., ubi eadem sententia insinuatur, sed relate ad hominem.
 
-     **En.** Anselm, *On the Concord of Foreknowledge* (or *On the Fall of the Devil*); OCR-bled.
+     **En.** The book *On the Fall of the Devil*, in which indeed what is here said of man is taught of the devil and proved through the whole book, these words being set first in c. 1: *see whether not only to* man, *but also to the Angel it can be said that he has nothing which he has not received*. Cf. also the book *On the Concord of God's Foreknowledge with Free Choice*, q. 3, c. 5 ff., where the same opinion is suggested, but in relation to man.
 
-[^14]: **La.** [OCR-bled philosophical maxim; possibly *quod ultimum est privationis*. See ambiguities log.]
+[^14]: **La.** Dionys., de Div. Nom. c. 4. § 19. Cfr. infra d. 44. a. 1. q. 2, ubi haec sententia ex Platone confirmatur.
 
-     **En.** [Reading uncertain — see ambiguities log.]
+     **En.** Dionysius, *On the Divine Names*, c. 4, § 19. Cf. below d. 44, a. 1, q. 2, where this opinion is confirmed from Plato.
 
-[^15]: **La.** [OCR-bled apparatus footnote at end of Contra 6. Refers to Augustine on causa deficiens.]
+[^15]: **La.** Cfr. supra pag. 627, nota 10.
 
-     **En.** [OCR-bled.]
+     **En.** Cf. above p. 627, note 10.
 
 [^16]: **La.** Quae sunt duae primae species qualitatis, ab Aristotele in libr. *de Praedicam.* c. de Qualitate recensitae, de quibus vide supra d. 3. p. II. a. I. q. 3. in corp., et a. 2. q. 1. ad 1. — Cod. R ante verba *et habitus* interiicit *sive potentiae*, et subinde post *obduratio* omittit *et*. Mox post *per modum* Vat. adicit *praevisionis et*; demum cod. cc pro *privationis* substituit *praevisionis*.
 
@@ -273,3 +269,7 @@ And therefore it must be said that he speaks of the *proximate and immediate* ca
 [^26]: **La.** Respicitur illud *Eccle.* 4, 10: *Vae soli, quia cum ceciderit, non habet sublevantem se.*
 
      **En.** Reference is to *Ecclesiastes* 4, 10: *Woe to him that is alone, for when he falleth, he hath none to lift him up.*
+
+## Notes
+
+**Added 2026-12-23.** the six arguments *Contra* and nn. 1, 3–8 of p. 720 ([^8], [^10]–[^15]), which had been garbled or left as placeholders, from the archive page image.
