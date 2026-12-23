@@ -2054,6 +2054,14 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p682-3", "tom. III. pag. 389",
+     "`ed. Vaticana (tom. III. pag. 389)` is a page of the Vatican edition of Bonaventure, not of the Quaracchi Tome III. NOT a printed slip; no corpus target."),
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p682-3", "pag. 389",
+     "`in textu Vaticanae (pag. 389 col. II.)` is a page of the Vatican edition of Bonaventure. NOT a printed slip; no corpus target."),
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p682-3", "loc. cit.",
+     "`Bonelli (loc. cit. col. 641)` is a column of Bonelli's Supplement, tom. III. NOT a printed slip; no corpus target."),
+    ("bon-sbmv-annuntiatio-s5", "apparatus:p682-3", "pag. 22",
+     "`ex Comment. Bonav. in Lucam pag. 22 n. 46-49` is a page of Tome VII (the Commentary on Luke, bon-luc-c1-v26-38; p. 678 n. 1 names the tome), not of Tome IX. NOT a printed slip."),
     ("bon-sbmv-assumtio-s1", "apparatus:p689-8", "pag. 235",
      "`Bonav., II. Sent. pag. 235, notam 1` is a page of Tome II (the Commentary on II Sent.), not of Tome IX. NOT a printed slip."),
     ("bon-sbmv-annuntiatio-s1", "apparatus:p657-3", "pag. 308",
