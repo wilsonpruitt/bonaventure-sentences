@@ -598,9 +598,9 @@ seeing that he does not repent of it in the whole course of his life: therefore 
 
      **En.** Psalm 2:8; the following passage is Matthew 8:11. — Lower down Bonelli, for *of those possessing*, wrongly *of those presiding*, against A C.
 
-[^p543-12]: **La.** Cap. 36. n. 70: *In Evangelio* [Ioan. 14, 2.] *Veritas dicit: In domo Dei mansiones multae sunt. Sed in eisdem multis mansionibus erit aliquo modo ipsa retributionum diversitas consors, quia tanta vis [amoris] in illa pace nos sociat, ut quod in se quisque non acceperit, hoc se accepisse in alio exsultet.* — Bonelli post *pax* addit: *quam etiam require inter gradus proficiendi in amore Dei;* et citat Gregor., V. Moral. c. 46. n. 86.
+[^p543-12]: **La.** Cap. 36. n. 70: *In Evangelio* [Ioan. 14, 2.] *Veritas dicit: In domo Dei mansiones multae sunt. Sed in eisdem multis mansionibus erit aliquo modo ipsa retributionum diversitas consors, quia tanta vis [amoris] in illa pace nos sociat, ut quod in se quisque non acceperit, hoc se accepisse in alio exsultet.* — Bonelli post *fine* addit: *quam etiam require inter gradus proficiendi in amore Dei;* et citat Gregor., V. Moral. c. 46. n. 86.
 
-     **En.** Chapter 36, n. 70: *In the Gospel* [John 14:2] *Truth says: In the house of God there are many mansions. But in those same many mansions the very diversity of rewards will in some way be a sharer, because so great a force [of love] joins us together in that peace, that what each one has not received in himself, this he rejoices to have received in another.* — Bonelli after *peace* adds: *which look for also among the degrees of advancing in the love of God;* and he cites Gregory, *Morals* V, c. 46, n. 86.
+     **En.** Chapter 36, n. 70: *In the Gospel* [John 14:2] *Truth says: In the house of God there are many mansions. But in those same many mansions the very diversity of rewards will in some way be a sharer, because so great a force [of love] joins us together in that peace, that what each one has not received in himself, this he rejoices to have received in another.* — Bonelli after *at the end* adds: *which look for also among the degrees of advancing in the love of God;* and he cites Gregory, *Morals* V, c. 46, n. 86.
 
 [^p544-1]: **La.** A C *corporalis.*
 
@@ -1266,3 +1266,5 @@ A tool that scanned zero chunks and printed a clean verdict has said nothing, so
 - Marginalia will stay dense (170 over fifteen leaves here) and, since Sermo III's Summarium announces *Pars I / Pars II / Pars III* as this one's did, the `Pars N.` marginale will again be the body's only printed notice of the structure — **which means the Summarium is again the only thing carrying it into the rendered text.**
 
 ⛔ **`bon-serm-s3` owns its own two commits, its registry line for division 3 (subtitle verified in place — it is anchored, and the note that anchors it is p. 553 n. 3), its ledger line, and the `next-session-resume.md` advance.** ⛔ **Push and deploy remain Wilson's separate per-action hard stops, and the deploy boundary is the work close at p. 579 — which is also the end of Vol V.** ⚠ Never `git stash` in this repo.
+
+**Settled 2026-12-23.** A word of note 12 of p. 543 (*fine,* not *pax*), read at the head of p. 544, from the archive page image.
