@@ -30,7 +30,7 @@ format_version: 1
 
 <!-- page 565 -->
 
-### Articulus II. *De sigillo confessionis.*[^1]
+### Articulus II. *De sigillo confessionis.*
 
 Consequenter quantum ad secundum articulum quaeritur de sigillo confessionis. Et circa hoc tria quaeruntur.
 
@@ -44,7 +44,7 @@ Tertio, utrum illud quod dupliciter novit sacerdos, scilicet per confessionem et
 
 Quantum ad primum ostenditur, quod non possit revelare.
 
-1. Augustinus, *de Poenitentia,* distinctione sexta[^4][^5]: «Sacerdos ante omnia caveat, ne de his qui ei confitentur peccata sua, alicui recitet»[^2][^3].
+1. Augustinus, *de Poenitentia,* distinctione sexta[^5]: «Sacerdos ante omnia caveat, ne de his qui ei confitentur peccata sua, alicui recitet».
 
 <!-- page 566 -->
 
@@ -104,7 +104,7 @@ De 3. quaestione: Alex. Hal., loc. cit. § 3. — S. Thom., loc. cit. a. 3; Supp
 
 <!-- page 565 -->
 
-### Article II. *On the seal of confession.*[^1]
+### Article II. *On the seal of confession.*
 
 Consequently, as regards the second article, inquiry is made concerning the seal of confession. And about this three things are asked.
 
@@ -118,7 +118,7 @@ Third, whether that which a priest knows in two ways — namely through confessi
 
 As regards the first, it is shown that he cannot reveal it.
 
-1. Augustine, *On Penance,* distinction six[^4][^5]: «Let the priest above all things take care that he recount to no one concerning those who confess their sins to him»[^2][^3].
+1. Augustine, *On Penance,* distinction six[^5]: «Let the priest above all things take care that he recount to no one concerning those who confess their sins to him».
 
 <!-- page 566 -->
 
@@ -178,18 +178,6 @@ On the 3rd question: Alex. of Hales, loc. cit. § 3. — St. Thomas, loc. cit. a
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; the plain-numbered markers (1–5) are p. 565's sequence, and the letter-suffixed markers (1a–9a) are p. 566's sequence.
 
-[^1]: **La.** Art. 2. q. 1. Cfr. Benedict. XIV. constitutio *Suprema,* ubi decernit, poenitentes nomina complicum non debere revelare; constitut. *Ubi primum,* in qua prohibet confessarios, quod astringant poenitentes ad nomina complicum revelanda. Cfr. etiam ipsius constitut. *Ad eradicandam.*
-    **En.** Art. 2, q. 1. Cf. Benedict XIV, constitution *Suprema,* where he decrees that penitents are not to reveal the names of accomplices; [and] the constitution *Ubi primum,* in which he forbids confessors to bind penitents to reveal the names of accomplices. Cf. also his constitution *Ad eradicandam.*
-
-[^2]: **La.** Vide Daniel 3, 26. seqq. — Inferius pro *et possit* edd. *ut possit;* et *Et quia sacerdos* pro *Sacerdos autem.*
-    **En.** See Daniel 3, 26 ff. — Below, for *et possit* (and he may be able) the editions [read] *ut possit* (that he may be able); and *Et quia sacerdos* (And because the priest) for *Sacerdos autem* (But the priest).
-
-[^3]: **La.** Cod. F *veniam.* Mox pro *non iniuriam* codd. L bb *et ei nullam iniuriam* (codd. V W Z *et ei non iniuriam*).
-    **En.** Codex F [reads] *veniam* (pardon). Soon, for *non iniuriam* (no injury), codices L bb [read] *et ei nullam iniuriam* (and no injury to him) (codices V W Z [read] *et ei non iniuriam,* and to him no injury).
-
-[^4]: **La.** Vide scholion ad I. huius articuli quaest.
-    **En.** See the scholion on question I of this article.
-
 [^5]: **La.** Cap. 2. (correctores Gratiani notant, capitulum hoc esse incerti auctoris; vide hic lit. Magistri, c. 9.). Pro *Augustinus* edd. *Gregorius;* sub Augustini nomine similis canon habetur alibi, nempe C. 3. q. 7. c. 7: *Sacerdos ut sapiens et perfectus medicus primum sciat curare peccata sua, et postea aliena vulnera detergere et sanare, et non publicare* (sumtus ex opere *de Salutaribus Documentis,* c. 32. olim Augustino attributo, quod autem est Paulini Foroiuliensis sive Aquileiensis).
     **En.** Chapter 2. (The correctors of Gratian note that this chapter is of uncertain authorship; see here the text of the Master, c. 9.) For *Augustinus* the editions [read] *Gregorius;* under the name of Augustine a similar canon is found elsewhere, namely C. 3. q. 7. c. 7: *Let the priest, as a wise and perfect physician, first know how to cure his own sins, and afterwards to wipe clean and heal the wounds of others, and not to publish them* (taken from the work *On Salutary Counsels,* c. 32, formerly attributed to Augustine, but which is of Paulinus of Forum Iulii or Aquileia).
 
@@ -242,3 +230,5 @@ On the 3rd question: Alex. of Hales, loc. cit. § 3. — St. Thomas, loc. cit. a
 - *After* (`bon-sent-IV-d21-p2-a2-q2`, *Utrum confitens possit licentiare confessarium*): opens at p. 567 bottom-left and carries all of p. 567's apparatus footers (q2 nn. 1–4). q2 (and q3) inherit the shared Articulus II scholion above by reference.
 
 **[?] flags.** None. All readings resolved against the PDF bands. Minor silent OCR corrections per the Vol IV override (e.g. `ARTIGULUS`→*Articulus,* `qnaeritur`→*quaeritur,* `Iria`→*tria,* `conlra`→*contra,* `raanifestare`→*manifestare,* `coufessus`→*confessus*).
+
+**Added 2026-12-23.** Corrected against the archive page image of p. 565: printed notes 1-4 of that page had stood here as notes 1-4, set at places where the page has no note. They belong to a. 1, q. 3 (`bon-sent-IV-d21-p2-a1-q3`, notes 7-10), a question that had been left out. The numbering of this file therefore begins at 5; the remarks on them above no longer hold.

@@ -99,13 +99,13 @@ But to that which has been said before — namely that God always sees all thing
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi critical apparatus (*Notae ad Libr. Sententiarum*, reflowed from the two-column footer band on printed pp. 682–683; on each printed page the notes were renumbered from 1, but here they run consecutively 1–8) in Latin, followed by an English rendering.
 
-[^1]: **La.** Vat. cum edd. 2, 3 *sub*.
+[^1]: **La.** Cod. D *minui*, cod. E *minui vel mutari*.
 
-     **En.** The Vatican edition with editions 2 and 3 [reads] *sub* [in place of *mutari*].
+     **En.** Codex D [reads] *minui* ("to be diminished"), codex E *minui vel mutari* ("to be diminished or changed").
 
-[^2]: **La.** Cap. 13. n. 22. Sequens locus est c. 14. — In ultimo textu solummodo Vat. et edd. 1, 5, 6, 8, 9 post *inamissibilis* addunt *et invariabilis*, refragante etiam originali. Immediate post pro *quod scire* legit Vat. *quod sapere vel scire*; originale *quod scire vel sapere*. Cod. D *minui*, cod. E *minui vel mutari*.
+[^2]: **La.** Cap. 13. n. 22. Sequens locus est c. 14. n. 23; sed a Magistro aliquae propositiones transponuntur et aliquae omittuntur. Tertius locus est ibid. iterum c. 13. n. 22. — In ultimo textu solummodo Vat. et edd. 4, 5, 6, 8, 9 post *inamissibilis* addunt *et invariabilis*, refragante etiam originali. Immediate post pro *quod scire* legit Vat. *quod sapere vel scire*; originale *quod scire vel sapere*.
 
-     **En.** [Augustine, *On the Trinity* book XV,] c. 13, n. 22. The next passage [quoted] is c. 14. — In the last text, only the Vatican edition and editions 1, 5, 6, 8, 9 after *inamissibilis* ("unlosable") add *et invariabilis* ("and unchangeable") — the original [of Augustine] also opposing. Immediately after, in place of *quod scire* ("what [it is] to know"), the Vatican reads *quod sapere vel scire* ("what [it is] to be wise or to know"); the original [reads] *quod scire vel sapere* ("what [it is] to know or to be wise"). Codex D [reads] *minui* ("to be diminished"), codex E *minui vel mutari* ("to be diminished or changed").
+     **En.** [Augustine, *On the Trinity* book XV,] c. 13, n. 22. The next passage [quoted] is c. 14, n. 23; but some propositions are transposed by the Master and some omitted. The third passage is ibid., again c. 13, n. 22. — In the last text, only the Vatican edition and editions 4, 5, 6, 8, 9 after *inamissibilis* ("unlosable") add *et invariabilis* ("and unchangeable") — the original [of Augustine] also opposing. Immediately after, in place of *quod scire* ("what [it is] to know"), the Vatican reads *quod sapere vel scire* ("what [it is] to be wise or to know"); the original [reads] *quod scire vel sapere* ("what [it is] to know or to be wise").
 
 [^3]: **La.** Cod. R addit *vel mutari*.
 
@@ -135,4 +135,4 @@ But to that which has been said before — namely that God always sees all thing
 
 ## Notes
 
-[No editorial notes beyond the apparatus above.]
+**Added 2026-12-23.** Notes 1 and 2 of p. 682 as printed, from the archive page image: note 2 had lost two sentences, and note 1 had held the note of the preceding dubia (now in `bon-sent-I-d38-dubia`).

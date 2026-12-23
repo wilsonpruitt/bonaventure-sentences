@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum ad completum et integrum esse baptismi sit necessaria fides alicuius articuli"
 title_en: "Whether for the complete and entire being of baptism faith in some article is necessary"
-printed_pages: [68, 69]
-pdf_pages: [88, 89]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 68–69"
+printed_pages: [68, 69, 70]
+pdf_pages: [88, 89, 90]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 68–70"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from PDF column bands (Vol II override, raw lines 7894–8202), fresh literal English translation, full apparatus from PDF footers (19 entries: p.68 notes 2–10 = [^2]–[^10]; p.69 notes 1–10 = [^11]–[^20]). 2026-06-19 fix: restored dropped p.69 footers 6–10 (re-read both p.69 columns) and corrected a prior off-by-one in the p.69 apparatus (notes had been shifted; the columba/Augustine, Cod. Z dantis, and III Sent. d.27 notes were missing from the body); scholion in a1-q1 (2026-06-19)"
@@ -71,6 +71,10 @@ Et ex hoc patet, cuius articuli fidei sit necessaria, scilicet *passionis,* a qu
 
 *Ad 3.* Ad illud quod obiicitur, quod non differt a Sacramentis legis veteris; dicendum, quod immo, quia illa habebant efficaciam a fide *specialis personae,* unde parvulus iustificabatur in fide parentum; haec autem habent a fide *Ecclesiae.* — Alia etiam differentia est, quia illa totam efficaciam habebant a *fide,* haec autem non tantum habent a fide, sed etiam a *pactione* divina, quae ipsum opus operatum ordinavit ad gratiam percipiendam; illa vero solum *per accidens* iustificabant, sola circumcisione excepta, quae virtutem habuit a *fide Ecclesiae* et ex *pactione Dei.* Dominus enim pactum fecit, cum dixit Marci ultimo[^20]: *Qui crediderit et baptizatus fuerit, salvus erit;* et similiter Genesis decimo septimo: *Ponam pactum meum* etc.
 
+<!-- page 70 -->
+
+*Ad 4.* Ad illud quod obiicitur, quod fides Trinitatis magis videtur necessaria; dicendum, quod necessaria est utraque, sicut tactum est, sicut etiam utriusque fit professio; magis tamen appropriatur virtus et efficacia fidei passionis Christi, quoniam ob meritum passionis Christi tota Trinitas est liberalior ad dandam specialem gratiam in baptismo[^p70-1]: et hinc est, quod fides passionis exprimitur *facto*, sed fides Trinitatis exprimitur *verbo.* Et sic patet, quae sint necessaria ad integritatem baptismi[^p70-2].
+
 ## English
 
 ### Question III. *Whether for the complete and entire being of baptism faith in some article is necessary.*
@@ -115,6 +119,10 @@ And from this it is clear of which article faith is necessary, namely [the artic
 *To 2.* To that which is objected concerning charity, the answer is already clear: because it does not so fittingly agree as faith, for the aforesaid reasons; and yet the faith of the true Church is not without charity[^19].
 
 *To 3.* To that which is objected, that it does not differ from the Sacraments of the old law; it must be said that, on the contrary [it does], because those had their efficacy from the faith of a *particular person,* whence an infant was justified in the faith of its parents; but these have it from the faith of the *Church.* — There is also another difference, because those had their whole efficacy from *faith,* but these have it not only from faith, but also from the divine *covenant,* which ordained the work-itself-done unto the receiving of grace; whereas those justified only *per accidens,* with circumcision alone excepted, which had its power from the *faith of the Church* and from the *covenant of God.* For the Lord made a covenant when he said, in the last [chapter] of Mark[^20]: *Whoever shall have believed and been baptized shall be saved;* and likewise Genesis, chapter seventeen: *I will set my covenant* etc.
+
+<!-- page 70 -->
+
+*To 4.* To that which is objected, that faith in the Trinity seems more necessary; it must be said that both are necessary, as has been touched on, just as also a profession of both is made; yet the power and efficacy of faith in the Passion of Christ are more appropriated to it, because on account of the merit of the Passion of Christ the whole Trinity is more liberal in giving a special grace in baptism[^p70-1]: and hence it is that faith in the Passion is expressed by the *deed*, but faith in the Trinity is expressed by the *word.* And so it is clear what things are necessary to the integrity of baptism[^p70-2].
 
 ## Apparatus
 
@@ -177,6 +185,12 @@ And from this it is clear of which article faith is necessary, namely [the artic
 [^20]: **La.** Vers. 16. — Seq. textus est Gen. 17, 2. et 7. — De duplici hac differentia vide supra d. I. p. I. q. 5. et p. II. a. I. q. I. seqq. — Aliquanto superius non pauci codd. omittunt *parvulus,* ed. 1 legit *unde iustificabant.*
     **En.** Verse 16 [Mark 16:16]. — The following text is Genesis 17:2 and 7. — On this twofold difference see above, d. 1, part I, q. 5, and part II, a. I, q. I, and following. — Somewhat above, not a few codices omit *parvulus* ("the infant"); ed. 1 reads *unde iustificabant* ("whence they justified").
 
+[^p70-1]: **La.** Cfr. III. Sent. d. 20. q. 5. — Superius pro *utriusque* fere omnes codd. *in utrisque*. Inferius pro *quae sint* codd. R S *quod fides sit*.
+    **En.** Cf. III. Sent. d. 20. q. 5. — Above, for *utriusque* (of each) almost all codices read *in utrisque* (in each). Below, for *quae sint* (what they may be) codices R S read *quod fides sit* (that faith may be).
+
+[^p70-2]: **La.** Vide scholion ad 1. huius articuli quaest.
+    **En.** See the scholion to question 1 of this article.
+
 ## Notes
 
 - **Provenance.** Latin re-set from the PDF column bands of printed pp. 68–69 (PDF 88–89) per the Vol II/IV override (PDF-priority in the two-column cascade-shattered regions), cross-checked against raw OCR lines 7894–8202. Offset `pdf = printed + 20`; column split x≈1780 (the default 1880/1660 clipped a column edge on these pages, per the a1-q2 hand-off).
@@ -198,3 +212,5 @@ And from this it is clear of which article faith is necessary, namely [the artic
 - **Scholion.** No standalone scholion for q3 — the article-level scholion is in **a1-q1** (covers q1–q3); the p.68 footer note 1's directive *«Vide scholion ad praecedentem quaest.»* confirms the shared scholion convention across Art. I. (Earlier this note wrongly relegated p.69 footers 7–9 to that scholion; they are q3 body notes — corrected 2026-06-19.)
 - **No `[?]` flags** — all readings legible at 450 dpi; editorial codex variants in `[^2]`, `[^8]`, `[^10]`, `[^12]`, `[^15]`, `[^17]`, `[^18]`, `[^20]` transcribed verbatim from the footer.
 - **Hand-off forward to d3-p1-a2-q1 (ARTICULUS II):** Art. II header at raw **L8203** (`De his quae pertinent ad formam verbi`), with a **short article opener** — `Consequenter est quaestio de forma verbi... et circa hoc quaeruntur tria` — that, per the locked chunking convention, **folds into a2-q1** (no standalone divisio chunk). Art. II has **three** quaestiones (Primo/Secundo/Tertio quaeritur): q1 *Utrum verbum exprimens actum baptizandi sit de necessitate formae baptizandi* (QUAESTIO I header at raw L8216), q2 *Utrum expressio totius Trinitatis sit de necessitate baptismi,* q3 *de variatione formae.* a2-q1 begins on p.69/70 (running head `DIST. III. P. I. ART. II. QUAEST. II.` confirms Art. II on p.71). a2-q1 picks up the p.69 footer's tail-end body notes only if its videtur runs onto p.69; otherwise its apparatus starts on p.70.
+
+**Added 2026-12-23.** The reply to argument 4, p. 70, from the archive page image, with notes 1 and 2 of that page, which had been given to `bon-sent-IV-d3-p1-a2-q1`.

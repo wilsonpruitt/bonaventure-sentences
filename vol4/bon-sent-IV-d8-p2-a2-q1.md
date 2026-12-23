@@ -72,7 +72,7 @@ Potest tamen dici, quod ad utrumque comparetur ratione eorum, ex quibus conficit
 
 ### Scholion
 
-> *Scholion proprium articuli II; hic redditur tantum sectio quaestioni 1 deputata (n. «1.», de essentia eucharistiae / quid sit res et Sacramentum). Sectio «II.» et apparatus «De hac 2. quaestione», in pag. 197 sequentia, quaestioni 2 deputantur et ad chunk* `bon-sent-IV-d8-p2-a2-q2` *pertinent.*
+> *Scholion est utriusque quaestionis articuli II; sectio I. ad quaestionem 1, sectio II. ad quaestionem 2 pertinet.*
 
 1. Auctoritate Concilii Tridentini (Sess. XIII. can. 4.) constat, eucharistiam non consistere in solo «usu, dum sumitur; sed ante vel post et in hostiis seu particulis consecratis, quae post communionem reservantur vel supersunt», esse verum corpus Christi. Hinc concludere licet, essentiam eucharistiae consistere in re permanenti, et sumtionem eiusdem nec esse Sacramentum ab illa re permanenti distinctum, nec partem ipsius integralis, sed potius applicationem huius Sacramenti. Variae tamen de essentia huius Sacramenti in scholis exortae sunt sententiae; communius autem non approbatur opinio quorundam, quod
 
@@ -81,6 +81,10 @@ Potest tamen dici, quod ad utrumque comparetur ratione eorum, ex quibus conficit
 consistat vel in verbis consecrationis, vel in ipsa actione consecrativa (cui secundae opinioni prius favit S. Thom. in Comment., quam reliquit in Summa). S. Bonaventura tenet, species consecratas, prout et connotant et continent corpus et sanguinem Christi, constituere essentialiter Sacramentum eucharistiae; ita ut species illae et corpus Christi completam habeant rationem Sacramenti, et species visibiles significent primario corpus Christi et secundario gratiam sacramentalem (cfr. infra d. 10. p. I. dub. 3. 4.). Idem in re docent Alex. Hal., S. Thom. in Sum., Scot. aliique communius, si praescindimus a quibusdam rebus secundariis.
 
 De hac I. quaestione: Alex. Hal., S. p. IV. q. 10. m. 3. a. 3. — Scot., hic q. I. circa finem. — S. Thom., hic q. I. a. I. quaestiunc. I; S. III. q. 73. a. 1. — B. Albert., hic a. 12. — Petr. a Tar., hic q. I. a. I. — Richard. a Med., hic a. I. q. I. — Durand., hic q. I. — Dionys. Carth., de hac et seq. q. hic q. 1.
+
+II. Licet eucharistia, cum sub utraque specie verum sumatur Sacramentum (cfr. Concil. Trident. Sess. 21. c. 3.), *materialiter* et *physice* dici possit esse *duplex* Sacramentum, revera tamen est *unum* specie infima Sacramentum, «unitate integritatis, non indivisibilitatis», ut dicit Scot. (hic q. 1. n. 4.). Exceptis paucis antiquis doctoribus, ita cum Ss. Bonav., Thoma, nec non Alexandro et Catechismo Rom. (p. II. c. 4. q. 10.) tenet communissima sententia.
+
+De hac 2. quaestione praeter Scotum: Alex. Hal., loc. cit. a. 1. — S. Thom., hic q. 1. a. 1. quaestiunc. 2; S. loc. cit. a. 2. — B. Albert., hic a. 13. — Petr. a Tar., loc. cit. a. 2. — Richard. a Med., hic a. 1. q. 2.
 
 ---
 
@@ -126,13 +130,17 @@ It can nevertheless be said that it is compared to both by reason of those thing
 
 ### Scholion
 
-> *Article-level scholion; only the section keyed to Question 1 is rendered here (n. «1.,» on the essence of the eucharist / what is the reality and what the Sacrament). The section «II.» and the «On this second question» reference list, which follow on p.197, are keyed to Question 2 and belong to the chunk* `bon-sent-IV-d8-p2-a2-q2`.
+> *The scholion belongs to both questions of article II; section I. pertains to Question 1, section II. to Question 2.*
 
 1. By the authority of the Council of Trent (Sess. XIII, can. 4) it is established that the eucharist does not consist in its use alone, «while it is being received; but before or after, and in the hosts or consecrated particles which after communion are reserved or remain over», it is the true body of Christ. From this it is permissible to conclude that the essence of the eucharist consists in an abiding reality, and that the receiving of the same is neither a Sacrament distinct from that abiding reality, nor an integral part of it, but rather an application of this Sacrament. Various opinions, however, have arisen in the schools concerning the essence of this Sacrament; but the opinion of some is not more commonly approved, namely that
 
 it consists either in the words of consecration, or in the consecrating action itself (to which second opinion S. Thomas earlier inclined in the Commentary, which he abandoned in the Summa). S. Bonaventure holds that the consecrated species, inasmuch as they both connote and contain the body and blood of Christ, essentially constitute the Sacrament of the eucharist; so that those species and the body of Christ have the complete account of a Sacrament, and the visible species signify primarily the body of Christ and secondarily sacramental grace (cf. below d. 10, p. I, dub. 3, 4). The same in substance is taught by Alexander of Hales, S. Thomas in the Summa, Scotus, and others more commonly, if we set aside certain secondary matters.
 
 On this first question: Alexander of Hales, *Summa* pt. IV, q. 10, m. 3, a. 3. — Scotus, here q. I, near the end. — S. Thomas, here q. I, a. I, quaestiuncula I; *Summa* III, q. 73, a. 1. — B. Albert, here a. 12. — Peter of Tarentaise, here q. I, a. I. — Richard of Mediavilla, here a. I, q. I. — Durandus, here q. I. — Dionysius the Carthusian, on this and the following question, here q. 1.
+
+II. Although the eucharist, since the true Sacrament is received under each species (cf. Council of Trent, Sess. XXI, c. 3), can be said *materially* and *physically* to be a *twofold* Sacrament, yet in reality it is *one* Sacrament in its lowest species, «by a unity of integrity, not of indivisibility», as Scotus says (here q. 1, n. 4). With the exception of a few ancient doctors, so holds the most common opinion, with SS. Bonaventure and Thomas, and also Alexander and the Roman Catechism (p. II, c. 4, q. 10).
+
+On this second question, besides Scotus: Alexander of Hales, loc. cit. a. 1. — S. Thomas, here q. 1, a. 1, quaestiuncula 2; *Summa*, loc. cit. a. 2. — B. Albert, here a. 13. — Peter of Tarentaise, loc. cit. a. 2. — Richard of Mediavilla, here a. 1, q. 2.
 
 ---
 
@@ -185,3 +193,5 @@ On this first question: Alexander of Hales, *Summa* pt. IV, q. 10, m. 3, a. 3. �
 **`[?]` flags.** None unresolved. Minor OCR garbles silently corrected against the bands: *Sacramenium/Sacramenlum*→Sacramentum, *lertii*→tertii, *heterogeneum/homogeneum* restored, *characteris/charaderis*→character/charactere, *compingentium* (note 8 itself records the variant *coniungentium*/*contingentium*), *cibare*. In *Ad 3.4* the OCR carried an intrusive token after "naturalem aptitudinem" ("sonaiam") with no Latin sense and no support in the PDF band — treated as scanner noise and dropped.
 
 **J4 Class B fix (2026-07-17).** `[^3]` was defined in the Apparatus but anchored nowhere in either body (orphaned definition). Verified against the printed page (450 dpi, `/tmp/colcrop/vol4-p196-L-{0,1}.png`): the printed superscript **³** sits on *copulatis*, in "...et sic habet similitudinem cum corpore mystico, quod constat ex fidelibus puris, fide et caritate copulatis³. Et si obiicias, quod est diversarum operationum..." — this matches the def's content exactly (def 3: "Cfr. hic in lit. Magistri, c. 7, verba Augustini" = the Augustinian formula of the mystical body bound by faith/charity that Bonaventure is echoing here; "De seq. obiectione vide Rom. 13, 4 seq., et I. Cor. 12, 12 seqq." = the "following objection," i.e. *Et si obiicias, quod est diversarum operationum*, immediately after). Added `[^3]` in the Latin body at *copulatis* and mirrored it in the English body at the corresponding "charity" (end of "joined together by faith and charity"). No other text changed.
+
+**Added 2026-12-23.** Section II of the scholion, on question 2, with its references, p. 197, from the archive page image. It had been left out of both question files.

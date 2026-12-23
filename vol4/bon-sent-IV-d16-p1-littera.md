@@ -5,23 +5,35 @@ book: 4
 distinctio: 16
 pars: 1
 type: littera
-title_la: "De ordine eorum quae concurrunt ad poenitentiam (pars II — pp. 381–382)"
-title_en: "On the order of those things which concur to penance (part two — pp. 381–382)"
-printed_pages: [381, 382]
-pdf_pages: [401, 402]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 381–382"
+title_la: "De ordine eorum quae concurrunt ad poenitentiam (Littera Magistri, Caps. I–VI, pp. 380–382)"
+title_en: "On the order of those things which concur to penance (the Master's text, Chaps. I–VI, pp. 380–382)"
+printed_pages: [380, 381, 382]
+pdf_pages: [400, 401, 402]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 380–382"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — tail of the Lombard littera of d.XVI (Pars I Caps continuing through Cap. VI on the worthy/false fruits of penance, true vs. false satisfaction; Pars II Caps IV–VI on the three actions of penance and satisfaction for venial sins), up to the COMMENTARIUS. Latin re-set from IA djvu OCR (raw lines 43355–43578) with PDF column-band authority on the cascade-fragmented two-column body + footers (pp. 381–382, vol4 split x=1880, offset +20), fresh literal English, full apparatus from the per-page NOTAE blocks (p.381: 5 littera notes; p.382: 4 littera notes = 9 entries; the COMMENTARIUS NOTAE belong to the following commentary chunk), no scholion, no [?] flags (2026-06-22)"
 format_version: 1
 ---
 
-# Distinctio XVI — Littera Magistri (pp. 381–382)
+# Distinctio XVI — Littera Magistri (pp. 380–382)
 ## *De ordine eorum quae concurrunt ad poenitentiam*
 
 ---
 
 ## Latin
+<!-- page 380 -->
+
+### Pars I.
+
+### Cap. I. *De tribus in poenitentia considerandis, scilicet compunctione, confessione, satisfactione.*
+
+In perfectione autem poenitentiae tria observanda sunt, scilicet compunctio cordis, confessio oris, satisfactio operis. Unde Ioannes, os aureum[^p380-1]: « Perfecta poenitentia cogit peccatorem omnia libenter ferre: in corde eius contritio, in ore confessio, in opere tota humilitas. Haec est fructifera poenitentia »; ut, sicut tribus modis Deum offendimus, scilicet corde, ore et manu; ita tribus modis satisfaciamus. « Sunt enim tres peccati differentiae, ut ait Augustinus[^p380-2], et in corde et in facto et in consuetudine vel verbo, tanquam tres mortes: una quasi *in domo*, scilicet cum in corde consentitur libidini; altera iam quasi prolata *extra portam*, cum in factum procedit assensio; tertia cum malae consuetudinis tanquam mole premitur animus, vel noxiae defensionis clypeo armatur, quasi *in sepulcro* iam putens. Haec sunt tria genera mortuorum, quae legitur Dominus suscitasse ». Huic igitur triplici morti triplici remedio occurritur: *contritione, confessione, satisfactione*. *Compunctio* nobis commendatur ibi[^p380-3]: *Scindite corda vestra et non vestimenta vestra; confessio* ibi: *Iustus in principio sermonis accusator est sui*; vere enim confitetur qui se accusat, qui exsecrando malum sibi imputat. Et ibi: *Effundite coram illo corda vestra*. Item: *Confitemini alterutrum peccata vestra*.
+
+### Cap. II. *Quae sit vera satisfactio.*
+
+*Satisfactio* a Ioanne[^p380-4] praecipitur, ubi ait: *Facite dignos fructus poenitentiae*, scilicet ut secundum qualitatem et quantitatem culpae sit qualitas et quantitas poenae. « Non enim par debet esse fructus boni operis eius qui nihil vel minus peccavit, et eius qui gravius cecidit ». — Ideo discretio poenitenti valde necessaria est, ut illa gerat, quae Augustinus[^p380-5] tradit dicens: « Consideret qualitatem criminis in loco, in tempore, in perseverantia, in varietate personae, et quali hoc fecerit tentatione, et in ipsius vitii multiplici exsecutione. Oportet enim, poenitere fornicantem secundum excellentiam sui status vel officii, vel secundum modum meretricis et in modo operis sui, et qualiter turpitudinem egerit: si in loco sacrato, si in tempore orationi constituto, ut sunt festivitates et tempora ieiunii. Consideret, quantum perseveraverit, et defleat, quod perseveranter peccaverit; et quanta victus fuerit impugnatione — sunt enim qui non solum non vincuntur, sed ultro se peccato offerunt nec exspectant tentationem, sed praeveniunt voluptatem — et pertractet secum, quam multiplici actione vitii delectabiliter peccavit. Omnis ista varietas confitenda est et deflenda, ut, cum cognoverit, quod peccatum est, cito inveniat Deum propitium. In cognoscendo augmentum peccati inveniat, cuius aetatis fuerit, cuius sapientiae et ordinis. Immo-
+
 <!-- page 381 -->
 
 retur in singulis istis et sentiat modum criminis, purgans lacrymis omnem qualitatem vitii, defleat virtutem, qua interim caruit. Dolendum est enim, non solum quod peccavit, sed quia se virtute privavit. Defleat etiam, quoniam *offendens in uno factus est omnium reus*[^1]. Ingratus enim exstitit qui plenus virtutibus Deum omnino non timuit. In hoc enim quisque peccator fit culpabilior, quo est Deo *acceptior*; ideo enim Adam plus peccavit, quia omni bono abundavit. Alio etiam modo offendens in uno factus est omnium reus: quia omnis *virtus* patitur detrimentum ab uno vitio ».
@@ -51,9 +63,21 @@ Quae autem pro venialibus sit satisfactio sufficiens, Augustinus insinuat, ita i
 ---
 
 ## English
+<!-- page 380 -->
+
+### Part I.
+
+### Chap. I. *On the three things to be considered in penance, namely compunction, confession, satisfaction.*
+
+Now in the perfection of penance three things are to be observed, namely compunction of heart, confession of mouth, satisfaction of work. Whence John, the golden mouth[^p380-1]: « Perfect penance compels the sinner to bear all things willingly: in his heart contrition, in his mouth confession, in his work entire humility. This is fruitful penance »; so that, as we offend God in three ways, namely with heart, mouth and hand, so in three ways we may make satisfaction. « For there are three differences of sin, as Augustine says[^p380-2], in the heart, and in the deed, and in habit or in word, as it were three deaths: one as it were *in the house*, namely when there is consent in the heart to lust; another as it were already carried *outside the gate*, when the assent proceeds to the deed; the third when the mind is pressed down by the mass, as it were, of evil habit, or is armed with the shield of a harmful defence, as if already stinking *in the tomb*. These are the three kinds of the dead whom the Lord is read to have raised ». This threefold death, therefore, is met with a threefold remedy: with *contrition, confession, satisfaction*. *Compunction* is commended to us there[^p380-3]: *Rend your hearts, and not your garments; confession* there: *The just is the accuser of himself in the beginning of his speech*; for he truly confesses who accuses himself, who, in execrating the evil, imputes it to himself. And there: *Pour out your hearts before him*. Likewise: *Confess your sins one to another*.
+
+### Chap. II. *What true satisfaction is.*
+
+*Satisfaction* is commanded by John[^p380-4], where he says: *Bring forth fruits worthy of penance*, namely that according to the quality and quantity of the fault there be the quality and quantity of the penalty. « For the fruit of good work ought not to be equal in him who has sinned not at all or less, and in him who has fallen more gravely ». — Therefore discretion is very necessary to the penitent, that he may carry out those things which Augustine[^p380-5] hands down, saying: « Let him consider the quality of the crime in place, in time, in perseverance, in the variety of person, and by what sort of temptation he did this, and in the manifold execution of the vice itself. For the fornicator must repent according to the excellence of his state or office, or according to the measure of the harlot, and in the manner of his work, and how he did the shameful thing: whether in a sacred place, whether in a time appointed for prayer, as are feasts and times of fasting. Let him consider how long he persevered, and let him bewail that he sinned perseveringly; and by how great an assault he was overcome — for there are those who not only are not overcome, but of their own accord offer themselves to sin, and do not await the temptation, but go before the pleasure — and let him ponder with himself with how manifold an action of the vice he sinned with delight. All this variety is to be confessed and bewailed, that, when he has recognized that it is a sin, he may quickly find God propitious. In recognizing the increase of the sin, let him find of what age he was, of what wisdom and order. Let him
+
 <!-- page 381 -->
 
-— …in each of these things, and let him perceive the measure of the crime, purging with tears every quality of the vice; let him bewail the virtue which in the meantime he lacked. For one must grieve, not only that he sinned, but that he deprived himself of virtue. Let him bewail also, since *offending in one he is made guilty of all*[^1]. For ungrateful he showed himself who, full of virtues, feared not God at all. For in this each sinner is made the more culpable, by which he is the more *acceptable* to God; for so Adam sinned the more, because he abounded in every good. In another way too, offending in one he is made guilty of all: because every *virtue* suffers detriment from a single vice ».
+linger in each of these things, and let him perceive the measure of the crime, purging with tears every quality of the vice; let him bewail the virtue which in the meantime he lacked. For one must grieve, not only that he sinned, but that he deprived himself of virtue. Let him bewail also, since *offending in one he is made guilty of all*[^1]. For ungrateful he showed himself who, full of virtues, feared not God at all. For in this each sinner is made the more culpable, by which he is the more *acceptable* to God; for so Adam sinned the more, because he abounded in every good. In another way too, offending in one he is made guilty of all: because every *virtue* suffers detriment from a single vice ».
 
 « Let him place himself wholly in the judgment and power of the priest, reserving nothing of himself to himself, so that, at his bidding, he be ready to do all things for the recovery of the life of the soul which he would do for avoiding the death of the body, and this with desire, because he recovers an infinite life. For with joy ought he to do, being about to be immortal, what he would do, being about to die, for the deferring of death: let him ever beseech God, let him offer to God his mind and the contrition of his heart, and then also what he can of his possession; then, if he offers anything, let him offer it secure: *The Lord had respect to Abel and to his gifts*[^2]; he says first to *Abel* than to his *gifts.* In the judgment of the heart, therefore, the alms of the giver are to be weighed; nor is it to be considered *how much,* but *with what mind, with what affection* he gives what he can. He therefore who wishes to redeem his sins by the offering of temporal things, let him first offer his mind. Let him beware, lest, led by shame, he divide his confession with himself, so as to wish to manifest different things to different priests. For some conceal from one what they keep to be manifested to another; which is to praise oneself and to tend to hypocrisy and ever to lack pardon, to which by *scraps* they think to attain. Let him beware also, lest he approach the Lord's body before a good conscience strengthen him; and let him grieve that he does not yet dare to take the saving food which he much desires. Let him also restrain himself from games, from the spectacles of the world, who wishes to obtain the perfect grace of remission. These are the worthy fruits of penance, snaring the captive soul and keeping it in freedom ». And below[^3]: « Let the soul seek *worthy fruits,* even if not worthy of penance. For there are worthy fruits of the virtues which do not suffice for penitents. For penance demands graver ones, that by grief and groans the dead may obtain life ». — From these things it is shown what are the *worthy fruits* of penance, by which true satisfaction is fulfilled, and that not all *worthy fruits* are *worthy fruits* of penance; which is understood of that penance which is of greater crimes. For those things do not suffice for those grievously offending which suffice for those sinning less or little.
 
@@ -82,6 +106,21 @@ But what satisfaction is sufficient for venial sins, Augustine intimates, thus s
 ## Apparatus
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Quaracchi restarts footnote numbering on each printed page; within this file the markers are numbered continuously 1–9. Page-block split: 1–5 = p.381 (the *NOTAE AD LIBR. SENTENTIARUM* block, 5 notes); 6–9 = p.382 (the littera portion of the footer, 4 notes, above the *NOTAE AD COMMENTARIUM* block which belongs to the following commentary chunk).
+
+[^p380-1]: **La.** Can. *Perfecta poenitentia* (8.), de Poenitentia dist. 3, ubi citatur illa homilia de poenitentia, quae in ed. Maurina non invenitur. — Inferius post *ore et* ex codd. et ed. 1 substituimus *manu* pro *opere*.
+     **En.** Canon *Perfecta poenitentia* (8), *On Penance*, dist. 3, where that homily on penance is cited, which is not found in the Maurist edition. — Below, after *ore et* [mouth and], we have substituted, from the codices and ed. 1, *manu* [hand] for *opere* [work].
+
+[^p380-2]: **La.** Libr. I. de Serm. Domini in monte, c. 12. n. 37, et C. *Sicut tribus* (21.), ibid. dist. 2, in quo textu plures edd. praefigunt *libidini* voci *assensio*, et inferius ante *malae consuetudinis* Vat. et edd. 4, 6, 8 cum originali addunt *vi*; denique edd., excepta 1, substituunt *foetens* pro *putens*, refragantibus codd. et originali. — Respiciuntur Matth. 9, 25; Luc. 7, 14; Ioan. 11, 43.
+     **En.** *On the Lord's Sermon on the Mount*, book I, c. 12, n. 37, and the canon *Sicut tribus* (21), ibid. dist. 2, in which text several editions prefix *libidini* [to lust] to the word *assensio* [assent], and below, before *malae consuetudinis* [of evil habit], the Vatican edition and edd. 4, 6, 8, with the original, add *vi* [by the force]; finally the editions, except 1, substitute *foetens* for *putens* [stinking], against the codices and the original. — Matthew 9:25, Luke 7:14 and John 11:43 are regarded.
+
+[^p380-3]: **La.** Ioel 2, 13; seq. locus est Prov. 18, 17; tertius Ps. 61, 9; quartus Iac. 5, 16.
+     **En.** Joel 2:13; the following passage is Proverbs 18:17; the third Ps. 61:9; the fourth James 5:16.
+
+[^p380-4]: **La.** Matth. 3, 8; Luc. 3, 8. — Seq. locus est in Glossa super ult. locum, cfr. Gregor., I. Homil. in Evang., homil. 20. n. 8.
+     **En.** Matthew 3:8; Luke 3:8. — The following passage is in the Gloss upon the last place; cf. Gregory, *Homilies on the Gospels*, book I, homily 20, n. 8.
+
+[^p380-5]: **La.** (Inter opera eius) de Vera et falsa Poenitentia c. 14. n. 29; C. *Consideret* (1.), ibid. d. 5.
+     **En.** (Among his works) *On True and False Penance*, c. 14, n. 29; the canon *Consideret* (1), ibid. d. 5.
 
 [^1]: **La.** Iac. 2, 10. Ed. 8 post *omnium* addit *per ingratitudinem,* et superius pro *etiam, quoniam* cod. D *ergo quod.* — Seq. locus est cit. libro *de Vera* etc. c. 10. n. 30. 31, et can. cit.
      **En.** Jas. 2:10. Ed. 8 after *omnium* adds *per ingratitudinem,* and above, for *etiam, quoniam,* cod. D has *ergo quod.* — The following passage is the cited book *On True [and False Penance]* etc., c. 10, nn. 30–31, and the cited canon.
@@ -121,3 +160,5 @@ But what satisfaction is sufficient for venial sins, Augustine intimates, thus s
 **Hand-offs.** Picked up: the opening fragment *retur* continues *Immo-* from the tail of the prior littera segment (p.380). Forwarded: the *COMMENTARIUS IN DISTINCTIONEM XVI. / Pars I / DIVISIO TEXTUS* and its *NOTAE AD COMMENTARIUM* footer begin immediately after this chunk on p.382 and belong to the divisio chunk.
 
 **[?] flags.** None. Body and all 9 footer notes resolved against the PDF column bands.
+
+**Added 2026-12-23.** The opening of the distinction, Caps. I and II, with their 5 notes, p. 380, from the archive page image. The file had begun in mid-word at p. 381; the remarks above that call it the second half of the text no longer hold. Marginal headings of p. 380: *De partibus integrantibus, et dubium 1; Chrysostomus; Dubium 2; Augustinus; Dubium 3; Dubium 4; Dubium 7* (cut by the edge of the scan)*; Glossa; Augustinus*.

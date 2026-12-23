@@ -6,9 +6,9 @@ distinctio: 28
 type: littera
 title_la: "Distinctio XXVIII littera Magistri (capp. I — VII)"
 title_en: "Lombard's text on Distinction XXVIII (chapters I — VII)"
-printed_pages: [493, 494]
-pdf_pages: [83, 84]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 493–494 (Petri Lombardi Sententiarum Lib. I, Dist. XXVIII, capp. I — VII). OCR source: raw/bonaventure_vol1_pt2_raw.txt (volume I, part 2)."
+printed_pages: [492, 493, 494]
+pdf_pages: [82, 83, 84]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 492–494 (Petri Lombardi Sententiarum Lib. I, Dist. XXVIII, capp. I — VII). OCR source: raw/bonaventure_vol1_pt2_raw.txt (volume I, part 2)."
 has_scholion: false
 has_apparatus: true
 line_start: 7590
@@ -26,13 +26,17 @@ format_version: 1
 
 ## Latin
 
-<!-- page 493 -->
+<!-- page 492 -->
 
 ### DISTINCTIO XXVIII.
 
-#### Cap. I. *[Conclusio capituli praecedentis: ingenitus relative dicitur et de solo Patre.]*
+#### Cap. I. *Quod non tantum tres sunt proprietates personarum.*
 
-...et ingenitus, non tamen indicat diversam substantiam, quia sicut filius ad patrem, et non-filius ad non-patrem refertur, ita genitus ad genitorem, et non-genitus ad non-genitorem referatur necesse est[^1]». Ecce evidenter ostendit, quod ingenitus relative dicitur et de solo Patre accipitur, aliaque notio est, qua dicitur ingenitus, alia, qua pater. Atque tantum valet, cum dicitur ingenitus, quantum non-genitus vel non-filius.
+Praeterea considerare oportet, quod non tantum tres praedictae proprietates sive notiones in personis sunt, verum etiam aliae, quae aliis notantur nominibus. Nam etiam hoc nomen *ingenitus* relative dicitur de Patre tantum, et aliam designat notionem quam Pater vel Genitor. Non est enim idem *esse patrem* et *esse ingenitum*, id est, non ea notione *pater* dicitur, qua *ingenitus*. *Pater* enim, ut praedictum est[^p492-1], dicitur secundum proprietatem generationis, *ingenitus* autem secundum proprietatem innascibilitatis. Differt ergo Pater a Filio auctoritate generationis, differt etiam proprietate innascibilitatis, id est, quia ingenitus. Unde Augustinus, distinguens inter proprietatem, qua dicitur *pater*, et illam, qua dicitur *ingenitus*, in quinto libro *de Trinitate*[^p492-2] sic ait: «Non est hoc dicere *ingenitum* quod est *patrem* dicere; quia etsi Filium non genuisset, nihil prohiberet dicere eum ingenitum. Et si gignat quisque filium, non ex eo ipse est ingenitus, quia geniti homines gignunt alios». Non ergo ideo dicitur *pater*, quia *ingenitus*; ideoque[^p492-3], cum «de Deo Patre utrumque dicatur, alia notio est, qua intelligitur *genitor*, alia, qua *ingenitus*. *Genitor* enim dicitur ad genitum, id est filium. Cum vero *ingenitus* dicitur, non quid sit, sed quid non sit, dicitur». «Hoc exemplis planum faciendum est. Quod dicitur *ingenitus*, hoc ostenditur, quod non sit filius; sed *genitus* et *ingenitus* commode dicuntur, *filius* autem latine dicitur, sed ut dicatur *infilius*, non admittit loquendi consuetudo; nihil tamen intellectui demitur, si dicatur *non-filius*; quemadmodum etiam, si dicatur *non-genitus* pro eo quod dicitur *ingenitus*, nihil aliud dicitur. Ideo non est in rebus considerandum, quid vel sinat vel non sinat dici usus sermonis nostri, sed quis rerum ipsarum intellectus eluceat. Non ergo iam tantum dicamus *ingenitum*, sed etiam *non-genitum*, quod tantum valet. Nunquid ergo aliud dicimus, quam *non-filium*? Negativa porro particula non id efficit, ut quod sine illa relative dicitur, eadem praeposita, substantialiter dicatur; sed id tantum negatur, quod sine illa aiebatur, sicut in aliis praedicamentis, cum dicimus: homo est, substantiam designamus. Qui ergo dicit: non homo est, non aliud genus praedicamenti enuntiat, sed tantum illud negat. Sicut ergo secundum substantiam aio: homo est, sic secundum substantiam nego, cum dico: non homo est. At si tantum valet quod dicitur *genitus*, quantum valet quod dicitur *filius*, tantundem ergo valet quod dicitur *non-genitus*, quantum valet quod dicitur *non-filius*. Relative autem negamus dicendo *non-filius*, relative igitur negamus dicendo[^p492-4] *non-genitus*. *Ingenitus* porro quid est nisi *non-genitus*? Non ergo receditur a relativo praedicamento, cum *ingenitus* dicitur. Sicut enim *genitus* non ad se dicitur, sed quod ex genitore sit; ita, cum dicitur *ingenitus*, non ad se dicitur, sed quod ex genitore non sit, ostenditur. Utrumque tamen relative dicitur. Quod autem relative pronuntiatur non indicat substantiam. Quamvis ergo diversum sit *genitus*
+
+<!-- page 493 -->
+
+et ingenitus, non tamen indicat diversam substantiam, quia sicut filius ad patrem, et non-filius ad non-patrem refertur, ita genitus ad genitorem, et non-genitus ad non-genitorem referatur necesse est[^1]». Ecce evidenter ostendit, quod ingenitus relative dicitur et de solo Patre accipitur, aliaque notio est, qua dicitur ingenitus, alia, qua pater. Atque tantum valet, cum dicitur ingenitus, quantum non-genitus vel non-filius.
 
 #### Cap. II. *An solus Pater debeat dici non-genitus vel non-filius, sicut dicitur ingenitus.*
 
@@ -66,13 +70,17 @@ Illud etiam sciri oportet, quia cum supra[^13] dictum sit, imaginem relative dic
 
 ## English
 
-<!-- page 493 -->
+<!-- page 492 -->
 
 ### DISTINCTION XXVIII.
 
-#### Cap. I. *[Conclusion of the preceding chapter: "unbegotten" is said relatively and of the Father alone.]*
+#### Cap. I. *That there are not only three properties of the persons.*
 
-"...and *unbegotten*, yet it does not indicate a different substance, because just as *son* is referred to *father*, and *non-son* to *non-father*, so it is necessary that *begotten* be referred to *begetter*, and *non-begotten* to *non-begetter*[^1]." Behold, he plainly shows that *unbegotten* is said relatively and is taken of the Father alone, and that the notion by which He is called *unbegotten* is one thing, and the notion by which [He is called] *Father* is another. And it has the same force, when *unbegotten* is said, as *non-begotten* or *non-Son*.
+Furthermore it is necessary to consider that there are in the persons not only the three aforesaid properties or notions, but also others, which are noted by other names. For this name *unbegotten* also is said relatively of the Father alone, and designates another notion than *Father* or *Begetter*. For *to be Father* and *to be unbegotten* are not the same, that is, He is not called *Father* by that notion by which [He is called] *unbegotten*. For He is called *Father*, as was said before[^p492-1], according to the property of generation, but *unbegotten* according to the property of innascibility. The Father therefore differs from the Son by the authorship of generation; He differs also by the property of innascibility, that is, because He is unbegotten. Whence Augustine, distinguishing between the property by which He is called *Father* and that by which He is called *unbegotten*, in the fifth book *On the Trinity*[^p492-2] speaks thus: "To say *unbegotten* is not the same as to say *Father*; because even if He had not begotten the Son, nothing would forbid calling Him unbegotten. And if anyone beget a son, he is not by that fact himself unbegotten, since men who are begotten beget others." Not for this reason, therefore, is He called *Father*, because He is *unbegotten*; and therefore[^p492-3], since "both are said of God the Father, the notion by which He is understood to be *begetter* is one, and that by which [He is understood to be] *unbegotten* is another. For *begetter* is said in reference to the begotten, that is, the son. But when *unbegotten* is said, there is said not what He is, but what He is not." "This must be made plain by examples. By saying *unbegotten*, this is shown, that He is not son; but *begotten* and *unbegotten* are conveniently said, and *filius* [son] is said in Latin, but the custom of speaking does not admit that *infilius* [un-son] be said; yet nothing is taken away from the understanding if *non-son* be said; just as also, if *non-begotten* be said for that which is called *unbegotten*, nothing else is said. Therefore in things it is not to be considered what the usage of our speech either allows or does not allow to be said, but what understanding of the things themselves shines forth. Let us therefore now not only say *unbegotten*, but also *non-begotten*, which has the same force. Do we then say anything else than *non-son*? Now the negative particle does not bring it about that what without it is said relatively should, when the same is prefixed, be said substantially; but that alone is denied which without it was affirmed, as in the other predicaments, when we say: he is a man, we designate substance. He therefore who says: he is not a man, does not declare another genus of predicament, but only denies that one. As therefore according to substance I affirm: he is a man, so according to substance I deny, when I say: he is not a man. But if to say *begotten* has as much force as to say *son*, then to say *non-begotten* has just as much force as to say *non-son*. Now we deny relatively in saying *non-son*; relatively therefore we deny in saying[^p492-4] *non-begotten*. And what is *unbegotten* but *non-begotten*? One does not therefore depart from the relative predicament when *unbegotten* is said. For as *begotten* is not said in reference to itself, but [says] that he is from a begetter; so, when *unbegotten* is said, it is not said in reference to itself, but it is shown that He is not from a begetter. Yet both are said relatively. But what is pronounced relatively does not indicate substance. Although, therefore, *begotten* is different from
+
+<!-- page 493 -->
+
+*unbegotten*, yet it does not indicate a different substance, because just as *son* is referred to *father*, and *non-son* to *non-father*, so it is necessary that *begotten* be referred to *begetter*, and *non-begotten* to *non-begetter*[^1]." Behold, he plainly shows that *unbegotten* is said relatively and is taken of the Father alone, and that the notion by which He is called *unbegotten* is one thing, and the notion by which [He is called] *Father* is another. And it has the same force, when *unbegotten* is said, as *non-begotten* or *non-Son*.
 
 #### Cap. II. *Whether the Father alone ought to be called non-begotten or non-Son, just as He is called unbegotten.*
 
@@ -106,7 +114,23 @@ This too must be known: that although it has been said above[^13] that *image* i
 
 ## Apparatus
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi critical apparatus (NOTAE AD LIBR. SENTENTIARUM, reflowed from the two-column footnote bands on printed pp. 493–494) in Latin, followed by an English rendering. Notes 1–6 are from the page-bottom band of p. 493; 7–15 are from p. 494.
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi critical apparatus (NOTAE AD LIBR. SENTENTIARUM, reflowed from the two-column footnote bands on printed pp. 492–494) in Latin, followed by an English rendering. Notes 1–6 are from the page-bottom band of p. 493; 7–15 are from p. 494.
+
+[^p492-1]: **La.** Dist. XXVI. c. 2, et d. XXVII. c. 1. et seqq.
+
+    **En.** Distinction XXVI, c. 2, and d. XXVII, c. 1 and following.
+
+[^p492-2]: **La.** Cap. 6. n. 7. In eodem capitulo occurrunt quae sequuntur, sed multis omissis et transpositis.
+
+    **En.** Chapter 6, n. 7. In the same chapter occur the words that follow, but with many things omitted and transposed.
+
+[^p492-3]: **La.** Vat. sola *Idem*, et mox cum ed. 8 *dicitur* pro *dicatur*; denique cum aliis edd., dempta 1, *ostenditur* pro *dicitur* contra codd. et originale.
+
+    **En.** The Vatican alone [reads] *Idem* ("the same [Augustine]"), and just after, with edition 8, *dicitur* in place of *dicatur*; finally, with the other editions except 1, *ostenditur* ("is shown") in place of *dicitur* ("is said"), against the codices and the original.
+
+[^p492-4]: **La.** Haec verba: *non-filius, relative igitur negamus dicendo* in Vat. et aliis edd., excepta 1, perperam omittuntur. Exstant in originali et omnibus codd.
+
+    **En.** These words: *non-filius, relative igitur negamus dicendo* ("*non-son*; relatively therefore we deny in saying"), are wrongly omitted in the Vatican and the other editions, except 1. They stand in the original and in all the codices.
 
 [^1]: **La.** Omnia praecedentia a verbis *Hoc exemplis* sumta sunt ex V. *de Trin.* c. 7. n. 8, paucis mutatis. — Paulo post Vat. perperam *alia* pro *aliaque*, ed. 1 *alia quoque*.
 
@@ -167,3 +191,7 @@ This too must be known: that although it has been said above[^13] that *image* i
 [^15]: **La.** *Num.* 8.
 
     **En.** *N.* 8.
+
+## Notes
+
+**Added 2026-12-23.** The opening of the distinction and nearly the whole of Cap. I, with its printed title and 4 notes, p. 492, from the archive page image. The file had opened in mid-sentence at p. 493 under a chapter title of our own making. Marginal headings of p. 492: *De notione ingenitus; Augustinus; Ingenitus idem ac non-genitus.*

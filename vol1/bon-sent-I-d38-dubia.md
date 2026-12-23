@@ -66,7 +66,7 @@ Item quaeritur de hoc verbo Augustini: *Deus per Prophetam praedixit infidelitat
 
 <!-- page 682 -->
 
-dici; sed non propter hoc revelatur, sive quia dicenti non creditur, sive quia dictum de conditione intelligitur, sive intelligens intelligit de alio, non de se ipso. Et quia verbum Isaiae prophetae comminatorie et generaliter erat dictum, et hominibus iam in parte incredulis non advertentibus, omnibus his modis potuit intelligi, ut esset praedictio, non revelatio.
+dici; sed non propter hoc revelatur, sive quia dicenti non creditur, sive quia dictum de[^p682-1] conditione intelligitur, sive intelligens intelligit de alio, non de se ipso. Et quia verbum Isaiae prophetae comminatorie et generaliter erat dictum, et hominibus iam in parte incredulis non advertentibus, omnibus his modis potuit intelligi, ut esset praedictio, non revelatio.
 
 ---
 
@@ -112,7 +112,7 @@ Likewise it is asked concerning this saying of Augustine: *God through the Proph
 
 <!-- page 682 -->
 
-told; but not on this account is it revealed, either because the speaker is not believed, or because the saying is understood of a [conditional] condition, or [because] the one understanding understands [it] of another, not of himself. And since the word of Isaiah the Prophet was uttered minatorily and generally, and to men in part already unbelieving and not heeding, it could be understood in all these ways, so as to be a prediction, not a revelation.
+told; but not on this account is it revealed, either because the speaker is not believed, or because the saying is understood of[^p682-1] a condition, or [because] the one understanding understands [it] of another, not of himself. And since the word of Isaiah the Prophet was uttered minatorily and generally, and to men in part already unbelieving and not heeding, it could be understood in all these ways, so as to be a prediction, not a revelation.
 
 ---
 
@@ -169,3 +169,11 @@ told; but not on this account is it revealed, either because the speaker is not 
 [^13]: **La.** Libr. XI. c. 18. n. 24. seq. et c. 26. n. 33. Immediate post Vat. cum nonnullis codd. *ubi* pro *qui*.
 
     **En.** [Augustine, *On Genesis to the Letter*,] Book XI, c. 18, n. 24 ff. and c. 26, n. 33. Immediately after, the Vatican edition with some codices reads *ubi* in place of *qui*.
+
+[^p682-1]: **La.** Vat. cum edd. 3, 5 *sub*.
+
+    **En.** The Vatican edition with edd. 3, 5 reads *sub* ("under [a condition]").
+
+## Notes
+
+**Added 2026-12-23.** Note 1 of p. 682 with its marker, from the archive page image; it had been put in dist. XXXIX, `bon-sent-I-d39-littera`.

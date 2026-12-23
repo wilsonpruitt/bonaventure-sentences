@@ -68,7 +68,7 @@ uno modo secundum rationem *inhiantis* ante habitam cognitionem; alio modo secun
 
 *Ad 3.* Ad illud quod obiicitur, quod aeque immediate procedit Spiritus sanctus; dicendum, quod verum est; sed tamen Spiritus sanctus ita procedit immediate, quod etiam mediante Filio; et ita ex illa ratione oportet praeintelligi emanationem Filii.
 
-*Ad 4.* Ad illud quod obiicitur, quod quanto aliquid communius, tanto prius; dicendum, quod verum est *in absolutis*, sed non tenet *in respectivis*, ut patet in generatione et creatione. — Potest tamen dici, quod istud intelligitur de eo quod est commune[^16] communitate *praedicationis*; sed communis spiratio est communis communitate non tantum praedicationis, quia dicitur de Patre et Filio, sed etiam *cuiusdam concordiae et connexionis*; et tale commune secundum rationem concordiae et amicitiae *praesupponit* concordantes et connexos, *non praeit*: et sic patet illud.
+*Ad 4.* Ad illud quod obiicitur, quod quanto aliquid communius, tanto prius; dicendum, quod verum est *in absolutis*, sed non tenet *in respectivis*, ut patet[^p226-3] in generatione et creatione. — Potest tamen dici, quod istud intelligitur de eo quod est commune[^16] communitate *praedicationis*; sed communis spiratio est communis communitate non tantum praedicationis, quia dicitur de Patre et Filio, sed etiam[^p226-5] *cuiusdam concordiae et connexionis*; et tale commune secundum rationem concordiae et amicitiae *praesupponit* concordantes et connexos, *non praeit*: et sic patet illud.
 
 ### Scholion
 
@@ -114,7 +114,7 @@ Fourthly and last it is asked, which of these two emanations — namely *generat
 
 *To 3.* To what is objected, that the Holy Spirit proceeds equally immediately; it must be said that this is true; but yet the Holy Spirit so proceeds immediately, that He also [proceeds] with the Son as medium; and so on this account the emanation of the Son must be pre-understood.
 
-*To 4.* To what is objected, that the more common, the prior; it must be said that this is true *in absolute* [terms], but does not hold *in respective* [terms], as is plain in *generation* and *creation*. — Yet it can be said that this is understood of what is common[^16] by the *commonness of predication*; but common spiration is common by a commonness not only of *predication* — because it is said of the Father and the Son — but also of *a certain concord and connection*; and such a common, according to the formal character of concord and friendship, *presupposes* the concordant and connected, [and] *does not precede* [them]: and so that [point] is plain.
+*To 4.* To what is objected, that the more common, the prior; it must be said that this is true *in absolute* [terms], but does not hold *in respective* [terms], as is plain[^p226-3] in *generation* and *creation*. — Yet it can be said that this is understood of what is common[^16] by the *commonness of predication*; but common spiration is common by a commonness not only of *predication* — because it is said of the Father and the Son — but also[^p226-5] of *a certain concord and connection*; and such a common, according to the formal character of concord and friendship, *presupposes* the concordant and connected, [and] *does not precede* [them]: and so that [point] is plain.
 
 ### Scholion
 
@@ -178,17 +178,25 @@ In the conclusion all the ancient scholastics agree: Alexander of Hales, S. p. I
 
     **En.** The Vatican with codex cc badly and against the other codices and ed. 1 omits *ita*.
 
-[^14]: **La.** Cod. T cum ed. 1 *consideratur*.
+[^14]: **La.** Plurimi codd. cum ed. 1 omittunt *duplicem*, Vat. vero omittit *dupliciter*; occasio huius omissionis ex repetitione dictorum terminorum praestabatur; lectionem nostram, quae subnexis congruit, exhibetur in cod. T et a secunda manu in cod. ff. — Mox sub verbo *inhiantis* intelligas vehementer desiderantis, sicuti sub verbo *complectentis* intendas fruentis.
 
-    **En.** Codex T with ed. 1 reads *consideratur*.
+    **En.** Very many codices with ed. 1 omit *duplicem* ("twofold"), but the Vatican omits *dupliciter* ("in two ways"); the occasion of this omission was given by the repetition of the said terms; our reading, which agrees with what is subjoined, is given in cod. T and by a second hand in cod. ff. — Just after, by the word *inhiantis* ("yearning") understand one vehemently desiring, as by the word *complectentis* ("embracing") take one enjoying.
 
-[^15]: **La.** [Augustini *De Trin.* XV] c. 15, n. 25.
+[^15]: **La.** Cap. 13. n. 22. Codices, capitulum in librum mutantes, falso legunt *in decimo tertio et decimo quinto*. — Paulo ante in Vat. et cod. cc *plenitudinem* loco *similitudinem*, sed incongrue et contra vetustiores codd. cum ed. 1.
 
-    **En.** [Augustine, *De Trin.* XV,] c. 15, n. 25.
+    **En.** C. 13, n. 22. The codices, changing the chapter into a book, falsely read *in the thirteenth and fifteenth*. — A little before, the Vatican and cod. cc have *plenitudinem* ("fullness") in place of *similitudinem* ("likeness"), but incongruously and against the older codices with ed. 1.
 
-[^16]: **La.** Vat. cum cod. cc *commune est*; codd. plures *id quod*.
+[^p226-3]: **La.** Ex mss. et ed. 1 restituimus verbum *patet*.
 
-    **En.** The Vatican with codex cc reads *commune est*; several codices [read] *id quod*.
+    **En.** From the mss. and ed. 1 we have restored the word *patet* ("is plain").
+
+[^16]: **La.** Plures mss. ut I T Y Z cum ed. 1 *communius*.
+
+    **En.** Several mss., as I, T, Y, Z, with ed. 1 read *communius* ("more common").
+
+[^p226-5]: **La.** Vat. absque auctoritate codd. et edd. 1, 2, 3 repetit hic *communitate*.
+
+    **En.** The Vatican, without the authority of the codices and edd. 1, 2, 3, here repeats *communitate* ("by the commonness").
 
 ## Notes
 
@@ -207,3 +215,5 @@ The *ordo intelligendi* question. Conclusion: in the *order of understanding*, t
 - *appetitus complectentis* — embracing after knowledge: perfection, attributed to the Holy Spirit.
 
 This is the same imperfection/perfection split Bonaventure uses elsewhere when reading Augustine on appetite-before-cognition.
+
+**Added 2026-12-23.** Notes 1-5 of p. 226 as printed, from the archive page image. Two were missing; the three that stood here as notes 14-16 did not agree with the page (note 15 had c. 15, n. 25 for c. 13, n. 22). In note 14 the page prints *lectionem nostram ... exhibetur*, kept as printed.

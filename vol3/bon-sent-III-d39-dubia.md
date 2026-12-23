@@ -6,9 +6,9 @@ distinctio: 39
 type: dubia
 title_la: "Dubia circa litteram Magistri"
 title_en: "Doubts concerning the text of the Master"
-printed_pages: [880, 881, 882]
-pdf_pages: [902, 903, 904]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 880–882"
+printed_pages: [880, 881, 882, 883]
+pdf_pages: [902, 903, 904, 905]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 880–883"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands (raw 61080–61233), fresh literal English, full apparatus per-page restart renumbered continuous (25 entries), has_scholion:false, 4 dubia (2026-06-13)"
@@ -75,6 +75,20 @@ Item quaeritur de hoc quod dicit: *Sine dubitatione minus malum est per deos fal
 
 **Respondeo:** Dicendum, quod in iuramento illo, quo quis iurat[^23] per falsos deos, duo sunt, videlicet illud quod asseritur, et illud, per quod asseritur. Respiciendo illud quod asseritur, sic est minus malum, et sic loquitur Augustinus[^24], quia ex illa parte asseritur verum, et ex alia parte falsum. Respiciendo vero ad illud, per quod iuratur, maius malum est iurare verum per falsos deos, quam falsum per verum Deum; et secundum istam viam procedit obiectio[^25].
 
+<!-- page 883 -->
+
+### Dub. V.
+
+Item quaeritur de hoc quod dicit: *Qui provocat hominem ad iurationem et scit, eum falsum iurare, vincit homicidam.* Contra hoc est: quia iudex sciens, aliquem iurare falsum, tenetur nihilominus ex officio ab eo exigere iuramentum: ergo videtur, quod faciendo illud, ad quod tenetur, peccat mortaliter occidendo proximum.
+
+**Respondeo:** Dicendum, quod exigens iuramentum aut est persona *publica*, aut *privata*. Si *publica*; sic tenetur exigere secundum iuris ordinem, sive sciat, sive nesciat, ipsum falsum iurare, quia non imputatur sibi. Verbum autem Augustini[^p883-1] intelligitur de persona *privata*, quae non compellitur ex iuris ordine iuramentum exigere, sed ex propria voluntate.
+
+### Dub. VI.
+
+Item quaeritur de hoc quod dicit, quod *sancta Synodus decrevit, quod omnes fideles ieiuni ad sacramentum accedant*; appellat enim sacramentum ipsum iuramentum. Sed contra hoc *obiicitur*, quia iuramentum non est opus privilegiatum, immo potius pertinet[^p883-2] ad imperfectos quam ad perfectos: ergo non videtur, quod circa ipsum sit huiusmodi solemnitas ieiunii observanda.
+
+**Respondeo:** Dicendum, quod hoc non est propter privilegium, sed magis propter periculum, quia post cibum et potum homo pronior est ad multiloquium; et ideo facilius caderet homo in periurium. — *Praeterea*, ideo institutum est, ut ieiuno stomacho fiat iuramentum, quatenus per hoc insinuetur, quod cum magna reverentia nomen divinum est in testimonium invocandum et non passim pro quacumque causa. Excipitur autem bonum pacis propter hoc, quod ipsum est maxime appetendum, et eius oppositum maxime fugiendum. Unde quia in reformando pacem mora trahit periculum ad se, propter hoc in casu isto non ita servatur ieiunium[^p883-3].
+
 ## English
 
 <!-- page 880 -->
@@ -128,6 +142,20 @@ To that which is asked: what difference is imported by this preposition *by*, an
 Likewise it is asked about that which he says: *Without doubt it is a lesser evil to swear truthfully by false gods than to swear deceitfully by the true God.* **On the contrary:** idolatry is a greater sin than perjury, whether it be true or false; the idolater[^22] in swearing commits idolatry, since he venerates the idol by the very act of swearing by it: therefore he who swears truly by false gods sins more than he who swears falsely by the true God.
 
 **I respond:** It must be said that in that oath by which someone swears[^23] by false gods there are two things, namely that which is asserted, and that by which it is asserted. Regarding that which is asserted, in this way it is a lesser evil, and thus Augustine speaks[^24], because on that side the truth is asserted, and on the other side falsehood. But regarding that by which one swears, it is a greater evil to swear truly by false gods than falsely by the true God; and along this path the objection proceeds[^25].
+
+<!-- page 883 -->
+
+### Doubt V.
+
+Likewise it is asked about that which he says: *He who provokes a man to an oath, and knows that he swears falsely, surpasses a murderer.* Against this it is: that a judge, knowing that someone swears falsely, is nonetheless bound by his office to exact an oath from him: therefore it seems that, in doing that to which he is bound, he sins mortally by killing his neighbour.
+
+**I respond:** It must be said that he who exacts an oath is either a *public* or a *private* person. If *public*; then he is bound to exact it according to the order of law, whether he knows or does not know that the man swears falsely, because it is not imputed to him. But the word of Augustine[^p883-1] is understood of a *private* person, who is not compelled by the order of law to exact an oath, but [does so] of his own will.
+
+### Doubt VI.
+
+Likewise it is asked about that which he says, that *the holy Synod decreed that all the faithful approach the sacrament fasting*; for he calls the oath itself a sacrament. But against this it is *objected*, that an oath is not a privileged work, but rather pertains[^p883-2] to the imperfect than to the perfect: therefore it does not seem that such a solemnity of fasting is to be observed concerning it.
+
+**I respond:** It must be said that this is not on account of a privilege, but rather on account of a danger, because after food and drink a man is more prone to much speaking; and therefore a man would more easily fall into perjury. — *Furthermore*, it was instituted that an oath be made on an empty stomach for this reason, that by this it might be intimated that the divine name is to be called into testimony with great reverence, and not everywhere for any cause whatever. But the good of peace is excepted, for this reason, that it is most of all to be desired, and its opposite most of all to be fled. Hence, because in restoring peace delay draws danger to itself, on this account in that case the fast is not so observed[^p883-3].
 
 ## Apparatus
 
@@ -208,6 +236,18 @@ Likewise it is asked about that which he says: *Without doubt it is a lesser evi
 [^25]: **La.** Codd., excepto cod. A, et edd. 1, 2 omittunt *obiectio*, pro quo Vat. *ratio.* — Cfr. de hoc dubio Alex. Hal., S. p. III. q. 31. m. 3. a. 2. § 3; B. Albert., hic a. 6. ad 3; Petr. a Tar. et Richard. a Med., hic circa lit.
      **En.** The codices, except codex A, and editions 1, 2 omit *the objection*, for which the Vatican edition reads *the reason.* — Cf. on this doubt Alexander of Hales, *Summa*, p. III, q. 31, m. 3, a. 2, § 3; Bl. Albert, here a. 6, ad 3; Peter of Tarentaise and Richard of Mediavilla, here on the text.
 
+[^p883-1]: **La.** In textu huius dubii propositum. — Cfr. de hoc dubio Alex. Hal., S. p. III. q. 31. m. 2. a. 6. § 2; Petr. a Tar., hic q. 2. a. 7.
+
+    **En.** Set down in the text of this doubt. — Cf. on this doubt Alexander of Hales, S. p. III, q. 31, m. 2, a. 6, § 2; Peter of Tarentaise, here q. 2, a. 7.
+
+[^p883-2]: **La.** Pro *potius pertinet* edd. *pertinet tam*.
+
+    **En.** For *potius pertinet* ("rather pertains") the editions read *pertinet tam* ("pertains as much").
+
+[^p883-3]: **La.** Idem dub. solvit S. Thom. et Petr. a Tar., hic circa lit.
+
+    **En.** The same doubt is solved by St. Thomas and Peter of Tarentaise, here on the text.
+
 ## Notes
 
 - **Provenance:** raw `bonaventure_vol3_raw.txt` lines 61080–61233; printed pp. 880–882 (PDF pp. 902–904, offset pdf = printed + 22). Bound forward at `DISTINCTIO XL.` (raw 61234, top of p.883). The chunk holds exactly four dubia (Dub. I–IV); Dub. V/VI in the raw at 61254+ belong to d.40 and are excluded.
@@ -221,3 +261,5 @@ Likewise it is asked about that which he says: *Without doubt it is a lesser evi
 - **`has_scholion: false`** — verified body-only. The only "scholion" string in the range is the apparatus redirect *Vide scholion ad I. huius articuli quaest.* (a3-q3's p.880 footer n.9, not part of this chunk).
 - **Apparatus count = 25, marker pairing complete.** p.881 footers 1–12 → [^1]–[^12]; p.882 footers 1–13 → [^13]–[^25]. Every printed footer opener was ground-truthed on the 450 dpi bands; no OCR opener was collapsed. The two trailing notes on p.882 ([^24] *In ipso textu huius dubii*, [^25] the *obiectio/ratio* variant + cross-references) are distinct printed entries.
 - **`[?]` flags:** none. All footers resolved cleanly against the 450 dpi PDF bands; no illegible spots remain in this chunk.
+
+**Added 2026-12-23.** Doubts V and VI with their 3 notes, p. 883, from the archive page image. The remarks above that this distinction has four doubts only, and that Dub. V and VI belong to d. 40, are wrong.

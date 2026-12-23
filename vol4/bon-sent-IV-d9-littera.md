@@ -70,8 +70,8 @@ According to these two modes of taking, the understanding of certain ambiguously
 
 ## Apparatus
 
-[^1]: **La.** Glossa ad I. Cor. 11, 20, apud Lyranum. (Notae ad Libr. Sententiarum, n. 1.) Subsequuntur loci Augusti.: primus Serm. 71. (alias 11. de Verbis Dom.) c. 11. n. 17; C. *Quid est Christum* (46.), de Consecrat. dist. 2; et alter libr. Sentent. Prosperi (inter opera August.) n. 341; C. *Qui discordat* (65.), ibid.
-    **En.** Gloss on 1 Cor. 11:20, in Lyra. The passages of Augustine follow: the first, Sermon 71 (formerly 11, *On the Words of the Lord*) c. 11, n. 17; canon *Quid est Christum* (46), *De Consecratione* dist. 2; and the other from the book of *Sentences* of Prosper (among the works of Augustine) n. 341; canon *Qui discordat* (65), ibid.
+[^1]: **La.** Glossa ad I. Cor. 11, 29, apud Lyranum. (Notae ad Libr. Sententiarum, n. 1.) Subsequuntur loci Augusti.: primus Serm. 71. (alias 11. de Verbis Dom.) c. 11. n. 17; C. *Quid est Christum* (46.), de Consecrat. dist. 2; et alter libr. Sentent. Prosperi (inter opera August.) n. 341; C. *Qui discordat* (65.), ibid.
+    **En.** Gloss on 1 Cor. 11:29, in Lyra. The passages of Augustine follow: the first, Sermon 71 (formerly 11, *On the Words of the Lord*) c. 11, n. 17; canon *Quid est Christum* (46), *De Consecratione* dist. 2; and the other from the book of *Sentences* of Prosper (among the works of Augustine) n. 341; canon *Qui discordat* (65), ibid.
 
 [^2]: **La.** In Ioan. Evang. tr. 25. n. 12; C. *Ut quid paras* (47.), ibid.; seq. locus ibid. tr. 26. n. 1, et in can. eodem (August.: *panem vivum* pro *panem et vinum*); tertius locus ibid. n. 18; C. 46. supra cit., qui integre legitur apud Bedam in I. Cor. 11, 27, in quo loco citatur Ioan. 6, 57.
     **En.** *On the Gospel of John*, tr. 25, n. 12; canon *Ut quid paras* (47), ibid.; the following passage ibid. tr. 26, n. 1, and in the same canon (Augustine: *living bread* for *bread and wine*); the third passage ibid. n. 18; canon 46 cited above, which is read in full in Bede on 1 Cor. 11:27, in which place John 6:57 is cited.
@@ -119,3 +119,5 @@ According to these two modes of taking, the understanding of certain ambiguously
 **Neighbor footers seen but excluded.** The d.8 *Dub. II / Respondeo* footer (raw context above L22542) and all p.200 COMMENTARIUS footers (left col nn.1–3, right col n.4 + NOTAE AD COMMENTARIUM n.1) belong to neighboring chunks (d.8 littera/dubia and d9-divisio respectively).
 
 **[?] flags.** None. All readings resolved against the PDF bands; the Quaracchi apparatus for the littera was reconstructed continuously from the page-restarted footers ([^7]–[^10] are editorially keyed to the named sources, marked in the per-entry notes).
+
+**Added 2026-12-23.** Corrected in note 1 against the archive page image, p. 199: *I. Cor. 11, 29*, for 20.

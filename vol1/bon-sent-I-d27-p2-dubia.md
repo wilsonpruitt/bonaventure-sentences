@@ -65,7 +65,7 @@ Item quaeritur de hoc quod dicit: *Secundum nomina substantiae dicitur: illud de
 
 Item quaeritur de hoc, quod statim addit ibi: *Licet illa nomina substantiam non significent*; quia si hoc, ergo significant relationem; ergo hoc nomen *Deus* significat relationem. Et iterum, si non significant substantiam, sed relationem, ergo possunt pro eis poni nomina relativa: ergo Pater de Patre.
 
-**Respondeo:** Dicendum, quod *dici hoc de hoc* est dupliciter, scilicet secundum idem nomen, vel secundum aliud. Secundum idem non potest esse, nisi conveniat duobus; et quia nomina duabus personis convenientia fere omnia sunt essentialia, licet aliqua sint notionalia; ideo regula Magistri ut plurimum veritatem habet. Tamen quidam libri habent *maxime*[^7]; in quibus non est, potest poni pro glossa; et sic cessat obiectio, quia Magister non intendit excludere nisi nomina propria, quae dicuntur de uno solo. — Quod obiicitur, quod nomina non significant substantiam; dicendum, quod significationem accipit pro suppositione, et tantum valet *non significant* quantum *non supponunt*.
+**Respondeo:** Dicendum, quod *dici hoc de hoc* est dupliciter, scilicet secundum idem nomen, vel secundum aliud. Secundum idem non potest esse, nisi conveniat duobus; et quia nomina duabus personis convenientia fere omnia sunt essentialia, licet aliqua sint notionalia; ideo regula Magistri ut plurimum veritatem habet. Tamen quidam libri habent *maxime*[^7]; in quibus non est, potest poni pro glossa; et sic cessat obiectio, quia Magister non intendit excludere nisi nomina propria, quae dicuntur de uno solo. — Quod obiicitur, quod nomina non significant substantiam; dicendum, quod significationem accipit pro suppositione, et tantum valet *non significant* quantum *non supponunt*[^p492-2].
 
 ---
 
@@ -105,7 +105,7 @@ Likewise it is asked about what he says: *According to the names of substance it
 
 Likewise it is asked about what he immediately adds there: *Although those names do not signify substance*; for if this [is so], then they signify a relation; therefore this name *God* signifies a relation. And again, if they do not signify substance but relation, then relative names can be put in their place: therefore Father from Father.
 
-**I respond:** It must be said that to say *this of that* is twofold, namely according to the same name, or according to another. According to the same [name] it cannot be, unless it belongs to two; and because the names belonging to two persons are nearly all essential, though some are notional; therefore the Master's rule for the most part holds true. However, certain books have *maxime* ("most of all")[^7]; in those in which it is not [present], it can be put as a gloss; and so the objection ceases, because the Master does not intend to exclude any [names] except proper [ones], which are said of one alone. — As to the objection that the names do not signify substance; it must be said that he takes "signification" for "supposition", and *non significant* ("they do not signify") amounts to *non supponunt* ("they do not supposit").
+**I respond:** It must be said that to say *this of that* is twofold, namely according to the same name, or according to another. According to the same [name] it cannot be, unless it belongs to two; and because the names belonging to two persons are nearly all essential, though some are notional; therefore the Master's rule for the most part holds true. However, certain books have *maxime* ("most of all")[^7]; in those in which it is not [present], it can be put as a gloss; and so the objection ceases, because the Master does not intend to exclude any [names] except proper [ones], which are said of one alone. — As to the objection that the names do not signify substance; it must be said that he takes "signification" for "supposition", and *non significant* ("they do not signify") amounts to *non supponunt* ("they do not supposit")[^p492-2].
 
 ---
 
@@ -137,6 +137,14 @@ Likewise it is asked about what he immediately adds there: *Although those names
 
     **En.** The text of Augustine is had here in the *littera* of the Master, c. 5. — This doubt is also resolved by B. Albert, here a. 9, and Richard [of Middleton], here near the *littera*.
 
-[^7]: **La.** [Vat.] nunc legitur tantum; vide lit. Magistri hic c. 5. — Paulo ante pro *ut plurimum* cod. cc *ut in pluribus*.
+[^7]: **La.** Pro *maxime* nunc legitur *tantum*; vide lit. Magistri hic c. 5. — Paulo ante pro *ut plurimum* cod. cc *ut in pluribus*.
 
-    **En.** [The Vatican edition] now reads only [*maxime*]; see the *littera* of the Master here c. 5. — A little before, in place of *ut plurimum* ("for the most part") codex *cc* [reads] *ut in pluribus* ("as in many [books]").
+    **En.** For *maxime* ("most of all") there is now read *tantum* ("only"); see the *littera* of the Master here c. 5. — A little before, in place of *ut plurimum* ("for the most part") codex *cc* [reads] *ut in pluribus* ("as in many [books]").
+
+[^p492-2]: **La.** Cfr. supra pag. 98, Scholion.
+
+    **En.** Cf. above p. 98, Scholion.
+
+## Notes
+
+**Added 2026-12-23.** Note 2 of p. 492 with its marker, and the opening words of note 1 (our note 7), which stood wrong, from the archive page image.

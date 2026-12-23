@@ -4,11 +4,11 @@ volume: 1
 book: 1
 distinctio: 13
 type: littera
-title_la: "Utrum Spiritus sanctus debeat dici ingenitus, cum non sit genitus"
-title_en: "Whether the Holy Spirit ought to be called unbegotten, since he is not begotten"
-printed_pages: [229]
-pdf_pages: [331]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), p. 229"
+title_la: "Distinctio XIII — Littera Magistri: Quare Spiritus sanctus, cum sit de substantia Patris, non dicatur genitus; et utrum debeat dici ingenitus"
+title_en: "Distinction XIII — Lombard's text: Why the Holy Spirit, since he is of the substance of the Father, is not called begotten; and whether he ought to be called unbegotten"
+printed_pages: [228, 229]
+pdf_pages: [330, 331]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 228–229"
 has_scholion: false
 has_apparatus: true
 line_start: 43446
@@ -20,19 +20,37 @@ format_version: 1
 
 # bon-sent-I-d13-littera
 
-## *Littera Magistri — Utrum Spiritus sanctus debeat dici ingenitus*
+## *Littera Magistri — Quare Spiritus sanctus non dicatur genitus, et utrum debeat dici ingenitus*
 
 ---
 
 ## Latin
 
-<!-- page 229 -->
+<!-- page 228 -->
 
 # DISTINCTIO XIII.
 
-…Deo sit, nec tamen ipse Filius sit, quoniam procedendo, non nascendo legitur esse de Deo, iam superius, quantum visum est, disputavimus.
+### Cap. I. *Quare Spiritus sanctus, cum sit de substantia Patris, non dicatur genitus, sed tantum procedens.*
 
-### *Utrum Spiritus sanctus debeat dici ingenitus, cum non sit genitus.*
+Post haec[^p228-1] considerandum est, quantum a talibus, quales nos sumus, intelligi potest, cum Spiritus sanctus procedat de Patre et sit de substantia Patris, cur non dicatur esse natus, sed potius procedere; et cur non dicatur filius. Quare autem Spiritus sanctus non dicatur vel sit natus, et ideo non sit filius, Augustinus ostendit in decimo quinto libro *de Trinitate*[^p228-2] ita dicens: « Si Spiritus sanctus filius diceretur, amborum utique Filius diceretur, quod absurdissimum est. Filius quippe nullus est duorum nisi patris et matris. Absit autem, ut inter Deum Patrem et Deum Filium tale aliquid suspicemur ». Absurdissime ergo filius diceretur amborum, id est Patris et Filii. « Amborum enim filius diceretur, si eum ambo genuissent, quod abhorret omnium sanorum sensus. Non igitur ab utroque est genitus, sed procedit ab utroque amborum Spiritus[^p228-3] ». His verbis ostenditur, cur Spiritus sanctus, cum sit de Patre, non tamen dicatur genitus vel filius.
+
+### Cap. II. *Cur Filius dicatur procedere, cum Spiritus sanctus non dicatur gigni.*
+
+Cum autem Spiritus sanctus non dicatur genitus, sed tantum procedens, quaeri solet, cur Filius non dicitur tantum genitus, sed et procedens; sicut ipse in Evangelio Ioannis[^p228-4] ait: *Ego ex Deo processi vel exivi, et veni in mundum*. Non ergo tantum Spiritus sanctus procedit a Patre, sed etiam Filius. Ad quod dicimus, quod cum uterque procedat a Patre, dissimiliter tamen. Nam « Spiritus sanctus, ut ait Augustinus in quinto libro *de Trinitate*[^p228-5], procedit a Patre non quomodo natus, sed quomodo datus » vel Donum. Filius autem processit nascendo, exiit ut genitus. Ac per hoc illud elucescit, ut potest, scilicet cur Spiritus sanctus etiam non sit filius, cum et ipse a Patre exeat, « ideo scilicet[^p228-6] non dicitur filius, quia neque natus est, sicut Unigenitus, neque factus, ut per Dei gratiam in adoptionem nasceretur, sicut nos ».
+
+### Cap. III. *Quod non potest mortalis distinguere inter generationem Filii et processionem Spiritus sancti.*
+
+Inter generationem vero Filii et processionem Spiritus sancti, dum hic vivimus, distinguere non sufficimus. Unde Augustinus Maximino praemissam quaestionem refricanti, scilicet quaerenti, cur Spiritus sanctus non diceretur filius, cum de Patris esset substantia, respondens sic ait[^p228-7]: « Quaeris a me, si de substantia Patris est Filius, de substantia Patris est etiam Spiritus sanctus, cur unus filius sit, et alius non sit filius. Ecce respondeo, sive capias sive non capias: de Patre est Filius, de Patre est Spiritus sanctus, sed ille genitus est, iste procedens; ideo ille Filius est Patris, de quo est genitus; iste autem Spiritus est utriusque, quoniam de utroque procedit. Sed ideo, cum de illo loqueretur, ait[^p228-8]: *De Patre procedit*, quoniam Pater processionis eius est auctor, qui talem Filium genuit et gignendo ei dedit, ut etiam de ipso procederet Spiritus sanctus. Nam nisi procederet etiam de ipso, non diceret discipulis[^p228-9]: *Accipite Spiritum sanctum*, eumque insufflando daret, ut, a se quoque procedere significans, aperte ostenderet flando, quod spirando dabat occulte. Quia ergo, si nasceretur, non tantum de Patre nec tantum de Filio, sed de ambobus utique nasceretur; sine dubio filius diceretur amborum. Ac per hoc, quia filius amborum nullo modo esset, non oportuit nasci eum de ambobus. Amborum est ergo Spiritus[^p228-10], procedendo de ambobus ».
+
+### *Differentia inter nasci et procedere est occulta.*
+
+« Quid autem inter nasci et procedere intersit, de illa excellentissima natura loquens explicare quis potest? Non[^p228-11] omne quod procedit, nascitur, quamvis omne procedat, quod nascitur; sicut non omne quod bipes est, homo est, quamvis bipes sit omnis, qui homo est. Hoc scio; distinguere autem inter illam generationem et hanc processionem nescio, non valeo, non sufficio. Ac per hoc, quia et illa et ista est ineffabilis, sicut Propheta de Filio loquens ait[^p228-12]: *Generationem eius quis enarrabit?* ita de Spiritu sancto verissime dicitur: processionem eius quis enarrabit? Satis sit ergo nobis, quia non est a se ipso Filius, sed ab illo de quo natus est, non est a se ipso Spiritus sanctus, sed ab illo de quo procedit, et quia de utroque procedit, sicut iam ostendimus[^p228-13] ». De Spiritu sancto, quomodo ipse de
+
+<!-- page 229 -->
+
+Deo sit, nec tamen ipse Filius sit, quoniam procedendo, non nascendo legitur esse de Deo, iam superius, quantum visum est, disputavimus.
+
+### Cap. IV. *Utrum Spiritus sanctus debeat dici ingenitus, cum non sit genitus.*
 
 Nunc considerandum est, cum Spiritus sanctus non sit genitus, utrum debeat dici ingenitus. Ad quod dicimus, Spiritum sanctum nec genitum nec ingenitum debere dici. Unde Augustinus *ad Orosium*[^1] ait: « Spiritum sanctum nec genitum nec ingenitum fides certa declarat; quia si dixerimus ingenitum, duos patres affirmare videbimur; si autem genitum, duos filios credere culpamur. » Sicut enim solus Filius dicitur genitus, ita et solus Pater dicitur ingenitus, eo quod ab alio non sit. Unde Augustinus in decimo quinto libro *de Trinitate*[^2]: « Pater, inquit, solus non est de alio, ideo solus appellatur ingenitus, non quidem in Scripturis, sed in consuetudine disputantium et de re tanta sermonem qualem valuerint proferentium. Filius autem de Patre natus est, et Spiritus sanctus de Patre principaliter et communiter de utroque procedit. Ideoque cum Spiritum sanctum genitum non dicamus, dicere tamen non audemus ingenitum, ne in hoc vocabulo vel duos patres in illa Trinitate, vel duos, qui non sunt de alio, quispiam suspicetur. » Ecce his verbis aperte ostendit, Spiritum sanctum nec genitum nec ingenitum debere dici.
 
@@ -52,13 +70,31 @@ Quod autem Hieronymus ita acceperit, ostenditur ex verbis suis, quibus in eodem 
 
 ## English
 
-<!-- page 229 -->
+<!-- page 228 -->
 
 # Distinction XIII.
 
-…that he is from God, yet is not himself the Son — for he is read of as being from God by proceeding, not by being born — we have already disputed above, so far as it seemed fit.
+### Chapter I. *Why the Holy Spirit, since he is of the substance of the Father, is not called begotten, but only proceeding.*
 
-### *Whether the Holy Spirit ought to be called unbegotten, since he is not begotten.*
+After these things[^p228-1] it must be considered, so far as it can be understood by such as we are, since the Holy Spirit proceeds from the Father and is of the substance of the Father, why he is not said to be born, but rather to proceed; and why he is not called son. Now why the Holy Spirit is neither called nor is born, and therefore is not son, Augustine shows in the fifteenth book *On the Trinity*[^p228-2], speaking thus: "If the Holy Spirit were called son, he would assuredly be called the Son of both, which is most absurd. For no one is the son of two save of a father and a mother. But far be it from us to suspect any such thing between God the Father and God the Son." Most absurdly, therefore, would he be called the son of both, that is, of the Father and the Son. "For he would be called the son of both, if both had begotten him, which the mind of all who are sane abhors. He is not, then, begotten of both, but proceeds from both as the Spirit of both[^p228-3]." By these words it is shown why the Holy Spirit, although he is from the Father, is nevertheless not called begotten or son.
+
+### Chapter II. *Why the Son is said to proceed, when the Holy Spirit is not said to be begotten.*
+
+But since the Holy Spirit is not called begotten, but only proceeding, it is customarily asked why the Son is not called only begotten, but also proceeding; as he himself says in the Gospel of John[^p228-4]: *I from God proceeded, or came forth, and am come into the world*. Not only, therefore, does the Holy Spirit proceed from the Father, but the Son also. To which we say that, although each proceeds from the Father, yet they do so in unlike ways. For "the Holy Spirit," as Augustine says in the fifth book *On the Trinity*[^p228-5], "proceeds from the Father not as one born, but as one given," or as the Gift. The Son, however, proceeded by being born, he came forth as begotten. And hereby this becomes clear, so far as it can, namely why the Holy Spirit too is not son, although he also comes forth from the Father: "for this reason, namely[^p228-6], he is not called son, because he was neither born, like the Only-begotten, nor made, so as by the grace of God to be born unto adoption, as we are."
+
+### Chapter III. *That a mortal cannot distinguish between the generation of the Son and the procession of the Holy Spirit.*
+
+Between the generation of the Son, however, and the procession of the Holy Spirit, while we live here, we do not suffice to distinguish. Hence Augustine, answering Maximinus, who was raking up the foregoing question, asking, that is, why the Holy Spirit was not called son, since he was of the substance of the Father, speaks thus[^p228-7]: "You ask me, if the Son is of the substance of the Father, and the Holy Spirit also is of the substance of the Father, why the one is son and the other is not son. Behold, I answer, whether you grasp it or do not grasp it: from the Father is the Son, from the Father is the Holy Spirit; but the former is begotten, the latter proceeding; therefore the former is the Son of the Father, of whom he is begotten; but the latter is the Spirit of both, since he proceeds from both. But for this reason, when he spoke of him, he said[^p228-8]: *He proceedeth from the Father*, because the Father is the author of his procession, who begot such a Son and in begetting gave him that from him also the Holy Spirit should proceed. For unless he proceeded from him also, he would not say to the disciples[^p228-9]: *Receive ye the Holy Spirit*, and give him by breathing on them, so that, signifying that he proceeds from himself also, he might show openly by blowing what he was giving secretly by spirating. Because, therefore, if he were born, he would be born not of the Father only, nor of the Son only, but assuredly of both, he would without doubt be called the son of both. And hereby, because he would in no way be the son of both, it was not fitting that he be born of both. Therefore he is the Spirit[^p228-10] of both, by proceeding from both."
+
+### *The difference between being born and proceeding is hidden.*
+
+"But what the difference is between being born and proceeding, who, speaking of that most excellent nature, can explain? Not[^p228-11] everything that proceeds is born, although everything proceeds that is born; just as not everything that is two-footed is a man, although everyone is two-footed who is a man. This I know; but how to distinguish between that generation and this procession I know not, I have not the strength, I do not suffice. And hereby, because both the former and the latter are ineffable, just as the Prophet, speaking of the Son, says[^p228-12]: *Who shall declare his generation?* so of the Holy Spirit it is most truly said: who shall declare his procession? Let it therefore be enough for us that the Son is not from himself, but from him of whom he was born; that the Holy Spirit is not from himself, but from him from whom he proceeds, and that he proceeds from both, as we have already shown[^p228-13]." Concerning the Holy Spirit, how he is from
+
+<!-- page 229 -->
+
+God, and yet is not himself the Son, since he is read to be from God by proceeding, not by being born, we have already disputed above, so far as it seemed fit.
+
+### Chapter IV. *Whether the Holy Spirit ought to be called unbegotten, since he is not begotten.*
 
 Now it must be considered, since the Holy Spirit is not begotten, whether he ought to be called unbegotten. To which we say, that the Holy Spirit ought to be called neither begotten nor unbegotten. Hence Augustine, *to Orosius*[^1], says: "Sure faith declares the Holy Spirit to be neither begotten nor unbegotten; for if we say unbegotten, we shall seem to affirm two fathers; but if begotten, we are blamed for believing two sons." For just as the Son alone is called begotten, so also the Father alone is called unbegotten, in that he is not from another. Hence Augustine in the fifteenth book *On the Trinity*[^2]: "The Father alone," he says, "is not from another, and for that reason he alone is called unbegotten — not indeed in the Scriptures, but in the usage of disputants who utter such speech as they were able concerning so great a matter. But the Son is born of the Father, and the Holy Spirit proceeds principally from the Father, and from both in common. And therefore, although we do not call the Holy Spirit begotten, yet we do not dare to call him unbegotten, lest by this word someone should suspect either two fathers in that Trinity, or two persons who are not from another." Behold, by these words he plainly shows that the Holy Spirit ought to be called neither begotten nor unbegotten.
 
@@ -78,7 +114,59 @@ That Jerome did so understand the term is shown from his own words, which he use
 
 ## Apparatus
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation, taken from the Quaracchi apparatus on p. 229.
+> The numbered footnotes below correspond to markers in both the Latin body above and the English translation, taken from the Quaracchi apparatus on pp. 228–229.
+
+[^p228-1]: **La.** Ed. 1 sola *hoc*.
+
+    **En.** Edition 1 alone reads *hoc* ("after this").
+
+[^p228-2]: **La.** Cap. 27. n. 48; et Tract. 99. in Ioan. n. 9. — Etiam verba praecedentia secundum sensum ex eodem loco excerpta sunt. — Post *Trinitate* Vat. et edd. 4, 8 omittunt *ita*; in fine loci codd. A C D *suspicetur* pro *suspicemur*.
+
+    **En.** Ch. 27, n. 48; and Tractate 99 on John, n. 9. — The preceding words also are excerpted, according to the sense, from the same place. — After *Trinitate* the Vatican edition and edd. 4, 8 omit *ita*; at the end of the passage codices A, C, D read *suspicetur* ("anyone should suspect") for *suspicemur* ("we should suspect").
+
+[^p228-3]: **La.** August. ibid. c. 26. n. 47, in quo loco sola Vat. post *ambo* perperam addit *et*. Deinde cod. B cum Augustino habet *ab omnium sanorum sensibus*. Denique contra Augustinum et omnes mss. legunt edd. *Non ergo* pro *Non igitur*.
+
+    **En.** Augustine, ibid., ch. 26, n. 47, in which passage the Vatican edition alone wrongly adds *et* after *ambo*. Then codex B, with Augustine, has *ab omnium sanorum sensibus* ("[is abhorrent] to the minds of all who are sane"). Finally, against Augustine and all the manuscripts, the editions read *Non ergo* for *Non igitur*.
+
+[^p228-4]: **La.** Cap. 16, 27. et 28. Vulgata: *Ego a Deo exivi. Exivi a Patre et veni in mundum*. Sed Ioan. 8, 42. legitur: *ex Deo processi*; unde Magister dicit: *processi vel exivi*.
+
+    **En.** Ch. 16:27 and 28. The Vulgate: *I came out from God. I came forth from the Father, and am come into the world*. But at John 8:42 there is read: *from God I proceeded*; whence the Master says: *proceeded, or came forth*.
+
+[^p228-5]: **La.** Cap. 14. n. 15, unde et sumta sunt quae post interposita verba Magistri sequuntur.
+
+    **En.** Ch. 14, n. 15, whence are also taken the words that follow after the interposed words of the Master.
+
+[^p228-6]: **La.** Vat. et edd. 4, 5, 6, 8 *Spiritus* pro *scilicet*. Mox cod. C verbo *natus est* praemittit *ipse*.
+
+    **En.** The Vatican edition and edd. 4, 5, 6, 8 read *Spiritus* for *scilicet*. Just after, codex C prefixes *ipse* to the words *natus est*.
+
+[^p228-7]: **La.** Libr. II. c. 14. n. 1; in quo loco edd. 1, 8 indebite omittunt *sit* ante *et alius*. Mox ante *Spiritus sanctus* solummodo codd. A C addunt *etiam*.
+
+    **En.** Bk. II, c. 14, n. 1; in which passage edd. 1, 8 unduly omit *sit* before *et alius*. Just after, before *Spiritus sanctus*, only codices A, C add *etiam*.
+
+[^p228-8]: **La.** Ioan. 15, 26; Vulgata *a Patre procedit*. — Paulo ante sola ed. 1 cum originali omittit *est* ante *utriusque*.
+
+    **En.** John 15:26; the Vulgate has *a Patre procedit*. — A little before, ed. 1 alone, with the original, omits *est* before *utriusque*.
+
+[^p228-9]: **La.** Ioan. 20, 22.
+
+    **En.** John 20:22.
+
+[^p228-10]: **La.** Contradicentibus mss., ed. 1 et textu Augustini, Vat. cum aliis edd. addit *sanctus*.
+
+    **En.** Against the manuscripts, ed. 1 and the text of Augustine, the Vatican edition with the other editions adds *sanctus* ("Holy").
+
+[^p228-11]: **La.** Ed. 1 adiungit *enim*, et paulo infra post *illam* addit *Verbi*.
+
+    **En.** Edition 1 adjoins *enim* ("for"), and a little below, after *illam*, adds *Verbi* ("of the Word").
+
+[^p228-12]: **La.** Isai. 53, 8.
+
+    **En.** Isaiah 53:8.
+
+[^p228-13]: **La.** Loc. cit. — Paulo infra ed. 5 *ipse Deus sit de Deo* pro *ipse de Deo sit*.
+
+    **En.** Loc. cit. — A little below, ed. 5 reads *ipse Deus sit de Deo* ("he himself is God from God") for *ipse de Deo sit*.
 
 [^1]: **La.** In dialogo nempe quaestionum sub titulo *ad Orosium*, quaest. 2. Sed supposititium est hoc opus. In fine huius loci ed. 8 cum originali *culpabimur* pro *culpamur*.
 
@@ -114,4 +202,6 @@ That Jerome did so understand the term is shown from his own words, which he use
 
 ## Notes
 
-Lombard's d.13 in the Quaracchi text is a single short chapter responding to a question raised at the end of d.12: since the Holy Spirit is not *genitus*, must he be called *ingenitus*? Lombard's answer is to refuse the dilemma — with Augustine — and then to harmonise Jerome's apparently contrary usage by distinguishing two senses of *ingenitus*: (i) "not from another" (Augustine, said only of the Father), and (ii) "not begotten" (Jerome, applicable to the Holy Spirit). The Bonaventurian commentary that follows (in `bon-sent-I-d13-p1-divisio` and the question articles) takes up this same distinction and probes its theological consequences.
+Lombard's d.13 in the Quaracchi text has four chapters. The first three ask why the Holy Spirit is not called begotten, why the Son is also said to proceed, and whether a mortal can tell the generation from the procession. The fourth asks: since the Holy Spirit is not *genitus*, must he be called *ingenitus*? Lombard's answer is to refuse the dilemma — with Augustine — and then to harmonise Jerome's apparently contrary usage by distinguishing two senses of *ingenitus*: (i) "not from another" (Augustine, said only of the Father), and (ii) "not begotten" (Jerome, applicable to the Holy Spirit). The Bonaventurian commentary that follows (in `bon-sent-I-d13-p1-divisio` and the question articles) takes up this same distinction and probes its theological consequences.
+
+**Added 2026-12-23.** Caps. I and II and the greater part of Cap. III, with their 13 notes and the marginal heading *Differentia inter nasci et procedere*, p. 228, from the archive page image; also the number of Cap. IV, p. 229. The file had opened in mid-sentence at p. 229.

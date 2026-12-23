@@ -36,35 +36,37 @@ Consequenter est quaestio de forma verbi, quae attendenda est in baptismo, et ci
 ### QUAESTIO I.
 ### *Utrum verbum exprimens actum baptizandi sit de necessitate formae baptizandi.*
 
-Et quod verbum exprimens actum[^1] sit necessarium, videtur:
+Et quod verbum exprimens actum[^4] sit necessarium, videtur:
 
-1. Quia hanc formam servat tota Ecclesia: *Ego baptizo in nomine Patris et Filii et Spiritus sancti. Amen.*
+1. Quia hanc formam servat tota Ecclesia: *Ego te baptizo in nomine Patris et Filii et Spiritus sancti. Amen.*
 
 2. Item, Alexander tertius[^2] dicit: « Si quis puerum ter in aqua merserit dicendo: In nomine Patris et Filii et Spiritus sancti, nisi dicat: ego baptizo te; talis mersio non potest esse baptismus ».
 
-3. Item, ratione videtur, quia nihil est magis necessarium ad baptismum quam intentio baptizantis; aeque enim est necessaria intentio, ut fides[^3]: ergo nihil est magis de necessitate formae quam verbum exprimens intentionem; sed tale est hoc verbum *baptizo*: ergo si aliquid est de necessitate formae baptizandi, verbum baptizandi est de necessitate.
+3. Item, ratione videtur, quia nihil est magis necessarium ad baptismum quam intentio baptizantis; aeque enim est necessaria intentio, ut fides[^p70-5]: ergo nihil est magis de necessitate formae quam verbum exprimens intentionem; sed tale est hoc verbum *baptizo*: ergo si aliquid est de necessitate formae baptizandi, verbum baptizandi est de necessitate.
 
 **Contra:**
-1. Verba non sunt de necessitate Sacramenti, nisi illa quibus Dominus contulit virtutem in instituendo; sed cum instituit formam, non dedit virtutem huic verbo *baptizo*: ergo non est de necessitate. Quod non dederit, patet, quia Matthaei ultimo[^4] traditur forma: *Docete omnes gentes, baptizantes eos in nomine Patris et Filii et Spiritus sancti*: si ergo daretur virtus huic verbo *baptizantes*, non liceret mutare participium: ergo nulla virtus tradita est ei.
+1. Verba non sunt de necessitate Sacramenti, nisi illa quibus Dominus contulit virtutem in instituendo; sed cum instituit formam, non dedit virtutem huic verbo *baptizo*: ergo non est de necessitate. Quod non dederit, patet, quia Matthaei ultimo[^5] traditur forma: *Docete omnes gentes, baptizantes eos in nomine Patris et Filii et Spiritus sancti*: si ergo daretur virtus huic verbo *baptizantes*, non liceret mutare participium: ergo nulla virtus tradita est ei.
 
-2. Item, quod non sit necessarium propter intentionem, videtur: quia actus baptizandi aeque bene vel magis exprimit intentionem, ut *verbum*: ergo videtur, quod superfluat, vel saltem non sit verbum necessarium. Quod autem actus exprimat[^5], patet per simile: quia, cum quis signat se signo sanctae crucis, sufficit dicere: In nomine Patris et Filii et Spiritus sancti, nec oportet addere *signo*.
+2. Item, quod non sit necessarium propter intentionem, videtur: quia actus baptizandi aeque bene vel magis exprimit intentionem, ut *verbum*: ergo videtur, quod superfluat, vel saltem non sit verbum necessarium. Quod autem actus exprimat[^6], patet per simile: quia, cum quis signat se signo sanctae crucis, sufficit dicere: In nomine Patris et Filii et Spiritus sancti, nec oportet addere *signo*.
 
-3. Item, si est necessarium exprimere actum[^6] in Sacramentis propter intentionem: ergo cum intentio sit necessaria in Sacramento eucharistiae, similiter deberet exprimi in forma, et si non exprimitur, non est Sacramentum; sed hoc est falsum: ergo et primum.
+3. Item, si est necessarium exprimere actum[^7] in Sacramentis propter intentionem: ergo cum intentio sit necessaria in Sacramento eucharistiae, similiter deberet exprimi in forma, et si non exprimitur, non est Sacramentum; sed hoc est falsum: ergo et primum.
 
 > **CONCLUSIO.**
 > Verbum exprimens actum baptizandi est de necessitate formae.
 
-**Respondeo:** Dicendum, quod, sicut dicit auctoritas Alexandri, verbum baptizandi est de necessitate formae. Ratio autem, quare est de necessitate, est institutio. Ratio autem institutionis est, quia intentio necessaria est Sacramento, et[^7] hoc est Sacramentum necessitatis et est ad alterum. Ideo propter periculum defectus intentionis proprio verbo expressa est ibi in forma. — Ex his patent obiecta.
-
-<!-- page 71 -->
+**Respondeo:** Dicendum, quod, sicut dicit auctoritas Alexandri, verbum baptizandi est de necessitate formae. Ratio autem, quare est de necessitate, est institutio. Ratio autem institutionis est, quia intentio necessaria est Sacramento, et[^8] hoc est Sacramentum necessitatis et est ad alterum. Ideo propter periculum defectus intentionis proprio verbo expressa est ibi in forma. — Ex his patent obiecta.
 
 **Ad obiecta:**
 
-1. Quod enim obiicitur, quod Dominus non tradidit in forma[^8]; dicendum, quod Dominus, antequam illud diceret, formam instituerat, quam modo servat Ecclesia et accepit ab Apostolis. Illud autem, quod dicitur Matthaei ultimo, fuit commemoratio iam institutae; aut si Christus ipse non instituit, instituit Ecclesia instinctu Spiritus sancti, et hoc tantum est, ac si ipse proprio ore dixisset. Tota enim Trinitas approbat quod ipse Spiritus sanctus inspirat fieri, sicut illud quod Christus instituit.
+1. Quod enim obiicitur, quod Dominus non tradidit in forma[^9]; dicendum, quod Dominus,
 
-2. Ad illud quod obiicitur, quod non oportet, quia actus intentionem exprimit: dicendum, quod immo oportet, quia actus potest fieri multiplici intentione; potest enim quis immergere, ut ludat, ut corpus abluat, ut baptizet. Et quia actus multiplici intentione fieri poterat, ideo non determinate intentionem baptizandi exprimebat; sed actus signandi una intentione principali consuevit fieri: ideo non est simile[^9].
+<!-- page 71 -->
 
-3. Ad illud quod obiicitur de eucharistia, dicendum, quod non est Sacramentum necessitatis et praeterea non est ad alterum; et iterum, cum maiori fit solemnitate: et ideo intentio ibi colligitur, non evagatur tunc; propterea non est necesse exprimi verbo, et ideo non oportuit institui, nec per consequens observari. — Alia ratio est huius, sed infra[^10] dicetur, cum agetur de forma eucharistiae.
+antequam illud diceret, formam instituerat, quam modo servat Ecclesia et accepit ab Apostolis. Illud autem, quod dicitur Matthaei ultimo, fuit commemoratio iam institutae; aut si Christus ipse non instituit, instituit Ecclesia instinctu Spiritus sancti, et hoc tantum est, ac si ipse proprio ore dixisset. Tota enim Trinitas approbat quod ipse Spiritus sanctus inspirat fieri, sicut illud quod Christus instituit.
+
+2. Ad illud quod obiicitur, quod non oportet, quia actus intentionem exprimit: dicendum, quod immo oportet, quia actus potest fieri multiplici intentione; potest enim quis immergere, ut ludat, ut corpus abluat, ut baptizet. Et quia actus multiplici intentione fieri poterat, ideo non determinate intentionem baptizandi exprimebat; sed actus signandi una intentione principali consuevit fieri: ideo non est simile[^10].
+
+3. Ad illud quod obiicitur de eucharistia, dicendum, quod non est Sacramentum necessitatis et praeterea non est ad alterum; et iterum, cum maiori fit solemnitate: et ideo intentio ibi colligitur, non evagatur tunc; propterea non est necesse exprimi verbo, et ideo non oportuit institui, nec per consequens observari. — Alia ratio est huius, sed infra[^p71-2] dicetur, cum agetur de forma eucharistiae.
 
 ### SCHOLION
 
@@ -85,35 +87,37 @@ Next there is a question about the form of the word, which must be attended to i
 ### QUESTION I.
 ### *Whether the word expressing the act of baptizing belongs to the necessity of the form of baptizing.*
 
-And that the word expressing the act[^1] is necessary, it seems:
+And that the word expressing the act[^4] is necessary, it seems:
 
-1. Because the whole Church keeps this form: *I baptize in the name of the Father and of the Son and of the Holy Spirit. Amen.*
+1. Because the whole Church keeps this form: *I baptize you in the name of the Father and of the Son and of the Holy Spirit. Amen.*
 
 2. Likewise, Alexander III[^2] says: « If anyone immerses a child three times in water, saying: In the name of the Father and of the Son and of the Holy Spirit, unless he say: I baptize you; such an immersion cannot be a baptism ».
 
-3. Likewise, it seems by reason, because nothing is more necessary for baptism than the intention of the one baptizing; for the intention is as necessary as faith[^3]: therefore nothing belongs more to the necessity of the form than the word expressing intention; but such is this word *I baptize*: therefore if anything belongs to the necessity of the form of baptizing, the word of baptizing belongs to the necessity.
+3. Likewise, it seems by reason, because nothing is more necessary for baptism than the intention of the one baptizing; for the intention is as necessary as faith[^p70-5]: therefore nothing belongs more to the necessity of the form than the word expressing intention; but such is this word *I baptize*: therefore if anything belongs to the necessity of the form of baptizing, the word of baptizing belongs to the necessity.
 
 **On the contrary:**
-1. Words do not belong to the necessity of the Sacrament, except those to which the Lord conferred power in instituting it; but when He instituted the form, He did not give power to this word *I baptize*: therefore it does not belong to the necessity. That He did not give it is evident, because in the last [chapter] of Matthew[^4] the form is handed down: *Teach all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit*: if therefore power were given to this word *baptizing*, it would not be permitted to change the participle: therefore no power has been handed down to it.
+1. Words do not belong to the necessity of the Sacrament, except those to which the Lord conferred power in instituting it; but when He instituted the form, He did not give power to this word *I baptize*: therefore it does not belong to the necessity. That He did not give it is evident, because in the last [chapter] of Matthew[^5] the form is handed down: *Teach all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit*: if therefore power were given to this word *baptizing*, it would not be permitted to change the participle: therefore no power has been handed down to it.
 
-2. Likewise, that it is not necessary on account of intention, it seems: because the act of baptizing expresses intention equally well or more, than the *word*: therefore it seems that it is superfluous, or at least is not a necessary word. But that the act expresses [it][^5] is evident by a similar case: because, when someone signs himself with the sign of the holy cross, it suffices to say: In the name of the Father and of the Son and of the Holy Spirit, nor is it necessary to add *with the sign*.
+2. Likewise, that it is not necessary on account of intention, it seems: because the act of baptizing expresses intention equally well or more, than the *word*: therefore it seems that it is superfluous, or at least is not a necessary word. But that the act expresses [it][^6] is evident by a similar case: because, when someone signs himself with the sign of the holy cross, it suffices to say: In the name of the Father and of the Son and of the Holy Spirit, nor is it necessary to add *with the sign*.
 
-3. Likewise, if it is necessary to express the act[^6] in the Sacraments on account of intention: therefore since intention is necessary in the Sacrament of the Eucharist, it ought likewise to be expressed in the form, and if it is not expressed, it is not a Sacrament; but this is false: therefore the first [is false] also.
+3. Likewise, if it is necessary to express the act[^7] in the Sacraments on account of intention: therefore since intention is necessary in the Sacrament of the Eucharist, it ought likewise to be expressed in the form, and if it is not expressed, it is not a Sacrament; but this is false: therefore the first [is false] also.
 
 > **CONCLUSION.**
 > The word expressing the act of baptizing belongs to the necessity of the form.
 
-**I respond:** It must be said that, as the authority of Alexander says, the word of baptizing belongs to the necessity of the form. But the reason why it belongs to the necessity is the institution. And the reason for the institution is that intention is necessary to the Sacrament, and[^7] this is the Sacrament of necessity and is ordered to another. Therefore on account of the danger of a defect of intention it was expressed there in the form by its proper word. — From these things the objections are clear.
-
-<!-- page 71 -->
+**I respond:** It must be said that, as the authority of Alexander says, the word of baptizing belongs to the necessity of the form. But the reason why it belongs to the necessity is the institution. And the reason for the institution is that intention is necessary to the Sacrament, and[^8] this is the Sacrament of necessity and is ordered to another. Therefore on account of the danger of a defect of intention it was expressed there in the form by its proper word. — From these things the objections are clear.
 
 **To the objections:**
 
-1. For what is objected, that the Lord did not hand it down in the form[^8]; it must be said that the Lord, before He said that, had instituted the form, which the Church now keeps and received from the Apostles. But that which is said in the last [chapter] of Matthew was a commemoration of the [form] already instituted; or, if Christ Himself did not institute it, the Church instituted it by the prompting of the Holy Spirit, and this is as much as if He Himself had said it with His own mouth. For the whole Trinity approves what the Holy Spirit Himself inspires to be done, just as that which Christ instituted.
+1. For what is objected, that the Lord did not hand it down in the form[^9]; it must be said that the Lord,
 
-2. To what is objected, that it is not necessary, because the act expresses intention: it must be said that on the contrary it is necessary, because the act can be done with manifold intention; for someone can immerse [another] in order to play, in order to wash the body, in order to baptize. And because the act could be done with manifold intention, therefore it did not determinately express the intention of baptizing; but the act of signing is wont to be done with one principal intention: therefore it is not a similar case[^9].
+<!-- page 71 -->
 
-3. To what is objected concerning the Eucharist, it must be said that it is not a Sacrament of necessity and moreover is not ordered to another; and again, it is done with greater solemnity: and therefore the intention there is gathered together, it does not wander then; therefore it is not necessary that it be expressed by a word, and therefore it did not need to be instituted, nor consequently observed. — There is another reason for this, but it will be said below[^10], when the form of the Eucharist is treated.
+before He said that, had instituted the form, which the Church now keeps and received from the Apostles. But that which is said in the last [chapter] of Matthew was a commemoration of the [form] already instituted; or, if Christ Himself did not institute it, the Church instituted it by the prompting of the Holy Spirit, and this is as much as if He Himself had said it with His own mouth. For the whole Trinity approves what the Holy Spirit Himself inspires to be done, just as that which Christ instituted.
+
+2. To what is objected, that it is not necessary, because the act expresses intention: it must be said that on the contrary it is necessary, because the act can be done with manifold intention; for someone can immerse [another] in order to play, in order to wash the body, in order to baptize. And because the act could be done with manifold intention, therefore it did not determinately express the intention of baptizing; but the act of signing is wont to be done with one principal intention: therefore it is not a similar case[^10].
+
+3. To what is objected concerning the Eucharist, it must be said that it is not a Sacrament of necessity and moreover is not ordered to another; and again, it is done with greater solemnity: and therefore the intention there is gathered together, it does not wander then; therefore it is not necessary that it be expressed by a word, and therefore it did not need to be instituted, nor consequently observed. — There is another reason for this, but it will be said below[^p71-2], when the form of the Eucharist is treated.
 
 ### SCHOLION
 
@@ -127,14 +131,12 @@ And that the word expressing the act[^1] is necessary, it seems:
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi note in Latin (**La.**) followed by an English rendering (**En.**). Quaracchi restarts footnote numbering on each printed page; this chunk draws notes 1–10 from p. 70 and notes 1–2 from p. 71.
 
-[^1]: **La.** Cfr. III. Sent. d. 20. q. 5. — Superius pro *utriusque* fere omnes codd. *in utrisque*. Inferius pro *quae sint* codd. R S *quod fides sit*.
-    **En.** Cf. III. Sent. d. 20. q. 5. — Above, for *utriusque* (of each) almost all codices read *in utrisque* (in each). Below, for *quae sint* (what they may be) codices R S read *quod fides sit* (that faith may be).
 
 [^2]: **La.** Cap. *Si quis puerum.* X. (lib. III. tit. 42.) de Baptismo et eius effectu: Si quis puerum ter in aqua immerserit in nomine Patris et Filii et Spiritus sancti, amen, et non dixerit: Ego baptizo te in nomine Patris et Filii et Spiritus sancti, non est puer baptizatus.
     **En.** Chapter *Si quis puerum*, in the Decretals X. (bk. III. tit. 42.) On Baptism and its effect: If anyone immerses a child three times in water in the name of the Father and of the Son and of the Holy Spirit, amen, and does not say: I baptize you in the name of the Father and of the Son and of the Holy Spirit, the child is not baptized.
 
-[^3]: **La.** Vide scholion ad I. huius articuli quaest.
-    **En.** See the scholion to Question I of this article.
+[^p70-5]: **La.** Vide infra d. 6. p. II. a. 2. q. 1. — Circa finem arg. post *formae* non pauci codd. omittunt *baptizandi*.
+    **En.** See below d. 6. p. II. a. 2. q. 1. — Near the end of the argument, after *formae* (of the form), not a few codices omit *baptizandi* (of baptizing).
 
 [^4]: **La.** Codd. F H *actum baptizandi.*
     **En.** Codices F H read *actum baptizandi* (the act of baptizing).
@@ -148,14 +150,17 @@ And that the word expressing the act[^1] is necessary, it seems:
 [^7]: **La.** Codd. M O *verbum.*
     **En.** Codices M O read *verbum* (word).
 
-[^8]: **La.** Codd. H *et quia.*
-    **En.** Codices H read *et quia* (and because).
+[^8]: **La.** Cod. H *et quia.*
+    **En.** Codex H reads *et quia* (and because).
 
 [^9]: **La.** Codd. M O *quod verba non sunt de necessitate Sacramenti, nisi illa, quibus Dominus contulit virtutem*, cod. Z *quod Dominus non tradiderit virtutem illi verbo.* In fine arg. codd. C H S addunt *fieri.*
     **En.** Codices M O read *quod verba non sunt de necessitate Sacramenti, nisi illa, quibus Dominus contulit virtutem* (that words do not belong to the necessity of the Sacrament, except those to which the Lord conferred power), codex Z *quod Dominus non tradiderit virtutem illi verbo* (that the Lord did not hand down power to that word). At the end of the argument codices C H S add *fieri* (to be done).
 
 [^10]: **La.** *Idem pluribus verbis dicit Alex. Hal., S. p. IV. q. 8. m. 3. a. 3. § 2. — Circa initium solut. post* dicendum, *quod supplevimus ex cod. Z* immo, *pro quo multi codd. corrupte scribunt* non; *codd. H P legunt* quod non sufficit, quia.
-    **En.** Alexander of Hales says the same in many words, *Summa* p. IV. q. 8. m. 3. a. 3. § 2. — Near the beginning of the solution, after *dicendum* (it must be said), *quod* (that) we have supplied from codex Z; *immo* (on the contrary), for which many codices corruptly write *non* (not); codices H P read *quod non sufficit, quia* (that it does not suffice, because). [Note: Quaracchi p. 71 note 2 (*Dist. 8. p. II. a. 1. q. 1.*) gives the cross-reference for the "below" mentioned in reply 3 — the form of the Eucharist treated at IV Sent. d. 8.]
+    **En.** Alexander of Hales says the same in many words, *Summa* p. IV. q. 8. m. 3. a. 3. § 2. — Near the beginning of the solution, after *dicendum* (it must be said), *quod* (that) we have supplied from codex Z; *immo* (on the contrary), for which many codices corruptly write *non* (not); codices H P read *quod non sufficit, quia* (that it does not suffice, because).
+
+[^p71-2]: **La.** Dist. 8. p. II. a. 1. q. 1.
+    **En.** Dist. 8. p. II. a. 1. q. 1.
 
 ## Notes
 
@@ -170,3 +175,5 @@ And that the word expressing the act[^1] is necessary, it seems:
 **⚠ RECONCILIATION — p. 69 footer notes 6–10 (for the coordinator).** The a1-q3 hand-off guessed p. 69 notes 6–10 were "a1-q1 scholion/columba material" — that guess is wrong. PDF page 69 (col bands p069-{L,R}-2) confirms p. 69 has footer notes **1–10**: left col = 2–5, right col = **6 (*Vide infra d. 4. p. I. a. 1. q. 1.*), 7 (*August. in Ioan. Evang. tr. 6 — the* columba */unity-of-baptism /* contra Donatistas *material*), 8 (*Cod. Z addit* dantis, id est), 9 (*Cfr. III. Sent. d. 27. a. 2. q. 1.*), 10 (*Vers. 16 — Gen. 17, 2 et 7*)**. All five anchor to **a1-q3 body on p. 69** (the *columba* / faith-as-image / unity-of-Ecclesia passage), NOT to this Art.II material. a1-q3's status string claims only "p.69 notes 1–5", so **notes 6–10 were DROPPED from a1-q3** — coordinator should reopen `bon-sent-IV-d3-p1-a1-q3.md` and add them. They are confirmed NOT mine; nothing orphaned here.
 
 **[?] flags.** None. OCR garbles (Alexander VIII proposition, Catechismus Rom. quote) verified against the 450 dpi column bands; readings are confident.
+
+**Added 2026-12-23.** Corrected against the archive page images of pp. 70 and 71. Notes 1 and 2 of p. 70, which had stood here as notes 1 and 3, belong to the end of a. 1, q. 3 and are now there (`bon-sent-IV-d3-p1-a1-q3`); this had put the markers of this file one or two places away from their notes. Every marker is now at its printed place, note 5 of p. 70 (*Vide infra d. 6*) and note 2 of p. 71 are added, *te* is restored in the first argument, and the page turn is at its exact word. The page-split map above no longer holds.

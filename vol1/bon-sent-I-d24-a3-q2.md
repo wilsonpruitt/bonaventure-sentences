@@ -68,11 +68,11 @@ Propter hoc dicendum, quod huiusmodi nomina important unitatem formalem sive ess
 
 <!-- page 431 -->
 
-ut hoc nomen *Deus*, quod quidem supponit personas. Et quia tale est hoc nomen *Deus*, ideo conceditur: *Deus est trinus*, non: *deitas est trina*: quia *deitas* non supponit personam; similiter nec hoc *trinitas*; et sic patent omnia.
+ut hoc nomen *Deus*, quod quidem supponit personas. Et quia tale[^p431-1] est hoc nomen *Deus*, ideo conceditur: *Deus est trinus*, non: *deitas est trina*: quia *deitas* non supponit personam; similiter nec hoc nomen *trinitas*; et sic patent omnia.
 
 ### Scholion
 
-In solut. ad 3. S. Doctor refugit[?] locutionem *deitas est trina*. Tamen in hymno: « Sacris solemniis iuncta sint gaudia » (Officium in festo Corp. Christi), cuius auctor fertur esse S. Thomas, legitur: « Te trinitas unaque poscimus ». Dici potest, quod hic abstracti [ponitur] pro concreto. Auctores vide in quaest. praeced.
+In solut. ad 3. S. Doctor reiicit locutionem *deitas est trina*. Tamen in hymno: « Sacris solemniis iuncta sint gaudia » (Officium in festo Corp. Christi), cuius auctor fertur esse S. Thomas, legitur: « Te trina Deitas unaque poscimus ». Dici potest, quod hic abstractum sumitur pro concreto. Auctores vide in quaest. praeced.
 
 ---
 
@@ -114,11 +114,11 @@ On account of this it must be said that names of this sort import formal unity, 
 
 *To 3.* To that which is objected, that it is not said *the essence [is] three*, nor *trinity [is] three*[^11]; it must be said that this name *three* imports unity as in concretion, and so as inhering in several. And therefore of it alone is it said that it imports unity as in concretion,
 
-as [does] this name *God*, which indeed stands for the persons. And because this name *God* is such, therefore it is conceded: *God is three*, [but] not: *the deity is three*: because *deity* does not stand for a person; likewise neither does this *trinity*; and so all things are plain.
+as [does] this name *God*, which indeed stands for the persons. And because this name *God* is such[^p431-1], therefore it is conceded: *God is three*, [but] not: *the deity is three*: because *deity* does not stand for a person; likewise neither does this name *trinity*; and so all things are plain.
 
 ### Scholion
 
-In the solution to [objection] 3, the holy Doctor shrinks from[?] the locution *deitas est trina* ("the deity is three"). Yet in the hymn « Sacris solemniis iuncta sint gaudia » (Office on the feast of *Corpus Christi*), whose author is reputed to be St. Thomas, one reads: « Te trinitas unaque poscimus » ("Thee, both Trinity and one, we beseech"). It can be said that here the abstract [stands] for the concrete. For the [other] authors see in the preceding question.
+In the solution to [objection] 3, the holy Doctor rejects the locution *deitas est trina* ("the deity is three"). Yet in the hymn « Sacris solemniis iuncta sint gaudia » (Office on the feast of *Corpus Christi*), whose author is reputed to be St. Thomas, one reads: « Te trina Deitas unaque poscimus » ("Thee, O Godhead three and one, we beseech"). It can be said that here the abstract is taken for the concrete. For the [other] authors see in the preceding question.
 
 ---
 
@@ -169,3 +169,11 @@ In the solution to [objection] 3, the holy Doctor shrinks from[?] the locution *
 [^11]: **La.** Codd. VZ omittunt *neque trinitas trina*.
 
     **En.** Codd. VZ omit *neque trinitas trina* ("nor: trinity is three").
+
+[^p431-1]: **La.** In cod. T additur *nomen*. In fine responsionis ex plurimis mss. substituimus *omnia* pro *obiecta*.
+
+    **En.** In cod. T *nomen* ("name") is added. At the end of the reply we have substituted, from very many mss., *omnia* ("all things") for *obiecta* ("the objections").
+
+## Notes
+
+**Added 2026-12-23.** Note 1 of p. 431 with its marker; the word *nomen* before *trinitas*; and three readings of the scholion that stood wrong or with a query (*reiicit*, *Te trina Deitas*, *abstractum sumitur*), p. 431, from the archive page image.

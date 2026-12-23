@@ -65,11 +65,11 @@ Unde dicunt, quod sapientia non est ad modum aliarum proprietatum. — Sed haec 
 
 <!-- page 666 -->
 
-Et ideo secundus modus dicendi est, quod Augustinus intelligit de sapientia increata, quae est in sapientibus et attingit ubique propter sui munditiam. — Sed cum Augustinus intendat ponere exemplum in creaturis, non videtur adhuc hoc esse secundum eius intellectum. Et iterum, ipse dicit quod illa sapientia est aequalis in duobus, qui sunt aequaliter sapientes, non autem in aliis: ergo videtur loqui de habitu.
+Et ideo secundus modus dicendi est, quod Augustinus intelligit de sapientia increata, quae est in sapientibus et attingit ubique propter sui munditiam[^p666-1]. — Sed cum Augustinus intendat ponere exemplum in creaturis, non videtur adhuc hoc esse secundum eius intellectum. Et iterum, ipse dicit quod illa sapientia est aequalis in duobus, qui sunt aequaliter sapientes, non autem in aliis: ergo videtur loqui de habitu.
 
 Et ideo est tertius modus, quod ipse loquitur de unitate per conformitatem. — Sed illud adhuc non esset sufficienter dictum, quia tunc maior esset in duobus quam in uno, sicut patet in duobus divitibus, qui sunt in divitiis conformes et aequales.
 
-Propter hoc dicendum, quod similitudo sive intentio in anima habet comparari ad animam, in qua est, et ad illud cuius est. Et quoniam ortum habet ab eo cuius est, et ad illud dicitur; ideo similitudines unius rei in animabus pluribus, quia in unam et eandem veritatem ducunt, et tantum una, quantum duae, hinc est, quod per comparationem ad illud cuius sunt, habent unitatem, nec maius sunt duae quam una, similiter nec sapientia; sed in comparatione ad animas, quae per illas cognoscunt, habent pluralitatem, et plus sunt duae quam una. Et ideo patet, quod non potest poni omnino simile, quia res differunt intentione sive similitudine; in Deo autem, in quo non differunt, patens est, quod unus potest esse in multis. Et sic patent cetera obiecta.
+Propter hoc dicendum, quod similitudo sive intentio in anima habet comparari ad animam, in qua est, et ad illud cuius est. Et quoniam ortum habet ab eo cuius est, et ad illud dicitur; ideo similitudines unius rei in animabus pluribus, quia in unam et eandem veritatem ducunt, et tantum una, quantum duae, hinc est, quod[^p666-2] per comparationem ad illud cuius sunt, habent unitatem, nec maius sunt duae quam una, similiter nec sapientia; sed in comparatione ad animas, quae per illas cognoscunt, habent pluralitatem, et plus sunt duae quam una. Et ideo patet, quod non potest poni omnino simile, quia res differunt intentione sive similitudine[^p666-3]: in Deo autem, in quo non differunt, patens est, quod unus potest esse in multis. Et sic patent cetera obiecta.
 
 ---
 
@@ -109,17 +109,15 @@ Likewise it is asked concerning what he says, that *the same wisdom is in two pe
 
 **I respond:** It must be said that for this some have wished to say that the same created wisdom would be in two wise persons, and they give this to be understood through two suppositions. One is that the species of a thing in the soul does not differ in essence from the thing outside. The other supposition is that two wise persons can know the same thing, namely one *enuntiabile*, which has been said to be singular. And this last [point] needs no persuasion; but they first show that it is the same, because a thing is known through the same things by which the thing has being[^9]. If therefore a thing has being through its form, therefore [it has it] also to be known; and the form of the thing is truly in the soul, and since the intellect knows through that form, and it happens that two persons know and think altogether the same, that [form] is not only a true form but also one. And that this is true they persuade through this, that if a form can according to truth produce a like form in matter and make itself in foreign matter, why is it not similar in the soul, which is more apt for receiving? Hence they also say that Augustine thought thus.
 
-Hence they say that wisdom is not after the manner of the other properties. — But this position deviates from Augustine, because Augustine[^10] wishes, and the other Saints, that to be in plural altogether-distinct things does not befit one and the same creature except by miracle. And again, this position is founded upon a falsehood[^11]: because if the truth of being-an-ass were in the soul, why would the soul not be said to be an ass? And again, even if there were [such a] truth, still it would not be the same, because no form, when it generates itself, generates itself altogether the same, but of necessity the essence is multiplied in the generating and the generated, except in God:
+Hence they say that wisdom is not after the manner of the other properties. — But this position deviates from Augustine, because Augustine[^10] wishes, and the other Saints, that to be in plural altogether-distinct things does not befit one and the same creature except by miracle. And again, this position is founded upon a falsehood[^11]: because if the truth of being-an-ass were in the soul, why would the soul not be said to be an ass? And again, even if there were [such a] truth, still it would not be the same, because no form, when it generates itself, generates itself altogether the same, but of necessity the essence is multiplied in the generating and the generated, except in God: and it does not avail to the proposition.
 
 <!-- page 666 -->
 
-and it does not avail to the proposition.
-
-And therefore the second mode of speaking is that Augustine understands [this] of uncreated wisdom, which is in the wise and reaches everywhere on account of its purity. — But since Augustine intends to set an example in creatures, this still does not seem to be according to his understanding. And again, he himself says that that wisdom is equal in two persons who are equally wise, but not in others: therefore he seems to speak of a habit.
+And therefore the second mode of speaking is that Augustine understands [this] of uncreated wisdom, which is in the wise and reaches everywhere on account of its purity[^p666-1]. — But since Augustine intends to set an example in creatures, this still does not seem to be according to his understanding. And again, he himself says that that wisdom is equal in two persons who are equally wise, but not in others: therefore he seems to speak of a habit.
 
 And therefore there is a third mode, that he speaks of unity by conformity. — But that still would not be sufficiently said, because then it would be greater in two than in one, as is plain in two rich men who are conformed and equal in riches.
 
-On account of this it must be said that the likeness or intention in the soul has to be compared to the soul in which it is, and to that of which it is. And since it has its origin from that of which it is, and is said with respect to that; therefore the likenesses of one thing in plural souls, since they lead into one and the same truth, and two are as much [one] as one, hence it is that by comparison to that of which they are, they have unity, nor are two greater than one, nor likewise is the wisdom; but in comparison to the souls, which know through them, they have plurality, and two are more than one. And therefore it is plain that an altogether-similar [case] cannot be set down, because things differ in intention or likeness; but in God, in whom they do not differ, it is plain that one [wisdom] can be in many. And so the rest of the objections are plain.
+On account of this it must be said that the likeness or intention in the soul has to be compared to the soul in which it is, and to that of which it is. And since it has its origin from that of which it is, and is said with respect to that; therefore the likenesses of one thing in plural souls, since they lead into one and the same truth, and two are as much [one] as one, hence it is that[^p666-2] by comparison to that of which they are, they have unity, nor are two greater than one, nor likewise is the wisdom; but in comparison to the souls, which know through them, they have plurality, and two are more than one. And therefore it is plain that an altogether-similar [case] cannot be set down, because things differ in intention or likeness[^p666-3]; but in God, in whom they do not differ, it is plain that one [wisdom] can be in many. And so the rest of the objections are plain.
 
 ---
 
@@ -168,3 +166,19 @@ On account of this it must be said that the likeness or intention in the soul ha
 [^11]: **La.** Vat. cum cod. cc addit *fundatur ei*. — Cod. Y addit *scilicet rei in causa*. Aliquanto inferius ante *non valet* Vat. cum aliquibus codd. interiicit *ideo*.
 
     **En.** The Vatican edition with cod. cc adds *fundatur ei*. — Cod. Y adds *scilicet rei in causa*. Somewhat lower, before *non valet*, the Vatican edition with some codices interjects *ideo*.
+
+[^p666-1]: **La.** Sap. 7, 24, ubi Vulgata: *attingit autem ubique propter suam munditiam*.
+
+    **En.** Wisdom 7:24, where the Vulgate has: *attingit autem ubique propter suam munditiam* ("and reacheth everywhere by reason of her purity").
+
+[^p666-2]: **La.** Oratio *hinc est, quod* est quaedam repetitio particulae *ideo*, paulo superius collocatae. — Paulo ante pro *et tantum* sola Vat. *est tantum*.
+
+    **En.** The phrase *hinc est, quod* ("hence it is that") is a kind of repetition of the particle *ideo* ("therefore"), placed a little above. — A little before, for *et tantum* the Vatican edition alone reads *est tantum*.
+
+[^p666-3]: **La.** Sensus est: eaedem res habent diversas intentiones sive similitudines in diversis animabus, et diversae res habent diversas intentiones in eadem anima. — Paulo ante voci *intentione* Vat. praefigit *ab*, ed. 1 *sua*, cod. F *a sua*. — Hoc dubium solvitur etiam a B. Alberto, hic a. 27, a S. Thoma, a Petro a Tar. et a Richardo, hic circa lit.
+
+    **En.** The sense is: the same things have diverse intentions or likenesses in diverse souls, and diverse things have diverse intentions in the same soul. — A little before, to the word *intentione* the Vatican edition prefixes *ab*, ed. 1 *sua*, cod. F *a sua*. — This doubt is resolved also by Bl. Albert, here a. 27, by St. Thomas, by Peter of Tarentaise and by Richard, here on the text.
+
+## Notes
+
+**Added 2026-12-23.** Notes 1-3 of p. 666 with their markers, from the archive page image.
