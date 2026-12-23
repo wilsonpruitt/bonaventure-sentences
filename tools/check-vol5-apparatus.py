@@ -8595,6 +8595,9 @@ KNOWN_TOTALS_VOL9 = {
     693: 11,  # nn. 1-4 assumtio-s2, nn. 5-11 assumtio-s3
     694: 10,  # assumtio-s3
     695: 8,  # nn. 1-5 assumtio-s3, nn. 6-8 assumtio-s4 (n. 6 runs over the gutter)
+    696: 6,  # assumtio-s4
+    697: 11,  # assumtio-s4
+    698: 12,  # assumtio-s4
     699: 11,  # assumtio-s5
     700: 10,  # nn. 1-7 assumtio-s5, nn. 8-10 assumtio-s6
     701: 19,  # assumtio-s6

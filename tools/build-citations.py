@@ -378,6 +378,8 @@ def scan_scripture_apparatus(text, cfg):
         pre = text[max(0, m.start() - 6): m.start()].lower()
         if pre.endswith("in ") or pre.endswith("super "):
             continue
+        if key == "Rom" and re.search(r"\bBrev(?:iar)?\.\s+$", text[max(0, m.start() - 12): m.start()]):
+            continue                         # `Breviar. Roman. 3. Noct.` is the Roman Breviary, not Romans 3
         if key.endswith("*"):
             n = apparatus_numeral_before(text, m.start())
             if n:
@@ -1507,6 +1509,16 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-assumtio-s4", "apparatus:p698-1", "p698-1", "Ps 45:4", "Ps 45:5",
+     "p. 698 n. 1 prints `Psalm. 45, 4. seq.`; the body quotes `Fluminis impetus laetificat civitatem Dei`, Ps 45:5"),
+    ("bon-sbmv-annuntiatio-s6", "apparatus:p686-4", "p686-4", "Ps 9:3", "Ps 9:24",
+     "p. 686 n. 4 prints `Ps. 9, 3` (counted from the second part of the Psalm); the body quotes `laudatur peccator in desideriis animae suae`, Vulgate 9:24"),
+    ("bon-sbmv-assumtio-s6", "apparatus:p701-5", "p701-5", "Ps 88:36", "Ps 88:38",
+     "p. 701 n. 5 prints `Ps. 88, 36`; the body quotes `testis in caelo fidelis`"),
+    ("bon-sbmv-nativitas-mariae-s2", "apparatus:p711-8", "p711-8", "Ps 57:8", "Ps 57:9",
+     "p. 711 n. 8 prints `Ps. 57, 8`; the body quotes `Supercecidit ignis, et non viderunt solem`"),
+    ("bon-sbmv-nativitas-mariae-s3", "apparatus:p713-4", "p713-4", "Ps 64:9", "Ps 64:10",
+     "p. 713 n. 4 prints `Psalm. 64, 9`; the body quotes `Visitasti terram et inebriasti eam`"),
     ("bon-sbmv-annuntiatio-s5", "apparatus:p679-6", "p679-6", "Ps 18:6", "Ps 18:7",
      "p. 679 n. 6 prints `Psalm. 18, 6`; the body quotes `qui se abscondat a calore eius` (p. 673 n. 3 has the right number)"),
     ("bon-sbmv-annuntiatio-s5", "apparatus:p680-7", "p680-7", "Eccli 19:12", "Eccli 18:12",
@@ -2054,6 +2066,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-sbmv-assumtio-s4", "apparatus:p695-6", "pag. 192",
+     "`P. Fidelis Ratio etc. pag. 192 seq.` is a page of Fidelis a Fanna's Ratio novae collectionis, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-sbmv-annuntiatio-s5", "apparatus:p682-3", "tom. III. pag. 389",
      "`ed. Vaticana (tom. III. pag. 389)` is a page of the Vatican edition of Bonaventure, not of the Quaracchi Tome III. NOT a printed slip; no corpus target."),
     ("bon-sbmv-annuntiatio-s5", "apparatus:p682-3", "pag. 389",
