@@ -61,17 +61,17 @@ accipit a Gregorio, qui dicit super quintum Canticorum[^4], « quod Deus est in 
 
 Diversitas autem modorum essendi accipitur penes diversitatem effectuum, et non qualemcumque, sed solum trimembrem. Quidam enim est effectus, secundum quem comparatur res[^7] ad Deum per modum exeuntis; et hi omnes continentur sub modo naturae, extenso nomine. Quidam per modum redeuntis; et hic est effectus gratiae inchoatae, vel consummatae, vel gloriae, et quantum ad hunc est secundus modus essendi. Quidam est effectus, secundum quem comparatur creatura ad Deum ut perveniens[^8], et hic est effectus unionis, in qua uniuntur in unitate personae creatura et Creator, ut homo-Deus. Quoniam igitur tres sunt modi effectuum, secundum quos creatura diversimode comparatur ad Deum; ideo tantum tribus modis dicitur esse in rebus.
 
-Et primus — qui attenditur quantum ad exitum, assimilatur lineae rectae; secundus, quantum ad reditum, lineae reflexae; tertius, quantum ad perfectionem, assimilatur circulo. Et primus quidem modus similis est lineae; secundus, quia includit primum, similis est superficiei; tertius, quia utrumque, similis est soliditati. Et ideo optime dicit Apostolus ad Colossenses secundo[^9], quod *in Christo tota divinitas habitat corporaliter*: est enim perfectissime, quia est ad modum circuli, quae est natura perfecta, et per modum altitudinis, quae est quantitas perfecta. Ex his patet sufficientia et distinctio, et solutio obiectorum.
+Et primus — qui attenditur quantum ad exitum, assimilatur lineae rectae; secundus, quantum ad reditum, lineae reflexae; tertius, quantum ad perfectionem, assimilatur circulo. Et primus quidem modus similis est lineae; secundus, quia includit primum, similis est superficiei; tertius, quia utrumque, similis est soliditati. Et ideo optime dicit Apostolus ad Colossenses secundo[^9], quod *in Christo tota divinitas habitat corporaliter*: est enim perfectissime, quia est ad modum circuli, quae est natura perfecta, et per modum altitudinis[^10], quae est quantitas perfecta. Ex his patet sufficientia et distinctio, et solutio obiectorum.
 
 Assignatio autem beati Gregorii accipitur quantum ad conditiones modorum essendi. In his enim
 
 <!-- page 649 -->
 
-tribus circumloquitur beatus Gregorius perfectionem modorum existendi Deum in omnibus, in quibus est, hoc modo. Aliquid enim est in aliquo secundum *praesentialitatis indistantiam*, ut contentum in continente, ut aqua in vase; aliquid secundum *virtutis influentiam*, ut motor in mobili; aliquid secundum *intimitatis existentiam*, ut illud quod est continens intra, ut anima in corpore[^10]. Et omne quod perfecte est in re, necesse est esse quantum ad hanc triplicem conditionem; et hoc modo est Deus. Et ideo dicitur esse potentialiter, praesentialiter et essentialiter, quia secundum praesentialitatis indistantiam, secundum virtutis influentiam, secundum intimitatis existentiam.
+tribus circumloquitur beatus Gregorius perfectionem modorum existendi Deum in omnibus, in quibus est, hoc modo. Aliquid enim est in aliquo secundum *praesentialitatis indistantiam*, ut contentum in continente, ut aqua in vase; aliquid secundum *virtutis influentiam*, ut motor in mobili; aliquid secundum *intimitatis existentiam*, ut illud quod est continens intra, ut anima in corpore[^p649-1]. Et omne quod perfecte est in re, necesse est esse quantum ad hanc triplicem conditionem; et hoc modo est Deus. Et ideo dicitur esse potentialiter, praesentialiter et essentialiter, quia secundum praesentialitatis indistantiam, secundum virtutis influentiam, secundum intimitatis existentiam.
 
 Et sic patet distinctio, sufficientia et ordo, quoniam secundum rationem intelligendi conditiones istae se habent per additionem, et ideo bene ordinat beatus Gregorius, primo praesentialiter etc.
 
-Aliqui tamen huiusmodi conditiones voluerunt distinguere penes substantiam, virtutem et operationem. Sed licet modus existendi essentialiter respondeat substantiae, et potentialiter virtuti, tamen praesentialiter non respondet operationi; nam praesens est aliquis alicui, etiamsi non operetur.
+Aliqui tamen huiusmodi conditiones voluerunt distinguere penes substantiam, virtutem et operationem[^p649-2]. Sed licet modus existendi essentialiter respondeat substantiae, et potentialiter virtuti, tamen praesentialiter non respondet operationi; nam praesens est aliquis alicui, etiamsi non operetur.
 
 Aliqui accipiunt penes genera causarum. Sed nec illud videtur conveniens, quia essentialiter consistere non connotat genus causalitatis.
 
@@ -120,17 +120,17 @@ Another mode he takes from Gregory, who says on the fifth [chapter] of Canticles
 
 But the diversity of the modes of being is taken according to the diversity of effects, and not just any [diversity], but only a three-membered one. For there is a certain effect according to which a thing[^7] is compared to God by way of going-out (*exeuntis*); and all these are contained under the mode of nature, in an extended sense of the name. There is another by way of returning (*redeuntis*); and this is the effect of grace inchoate, or consummated, or of glory, and as to this is the second mode of being. There is another effect, according to which the creature is compared to God as arriving (*perveniens*)[^8], and this is the effect of union, in which creature and Creator are united in unity of person, as the God-man. Therefore since there are three modes of effects, according to which the creature is compared to God in diverse ways, therefore he is said to be in things in only three modes.
 
-And the first — which is attended to with respect to *going-out* — is likened to a straight line; the second, with respect to *return*, to a reflected line; the third, with respect to *perfection*, is likened to a circle. And the first mode indeed is similar to a line; the second, because it includes the first, is similar to a surface; the third, because [it includes] both, is similar to solidity. And therefore the Apostle most aptly says to the Colossians, second [chapter][^9], that *in Christ the whole divinity dwells corporeally*: for he is [there] most perfectly, since he is after the manner of a circle, which is a perfect nature, and after the manner of altitude, which is a perfect quantity. From these the sufficiency and the distinction, and the solution of the objections, is clear.
+And the first — which is attended to with respect to *going-out* — is likened to a straight line; the second, with respect to *return*, to a reflected line; the third, with respect to *perfection*, is likened to a circle. And the first mode indeed is similar to a line; the second, because it includes the first, is similar to a surface; the third, because [it includes] both, is similar to solidity. And therefore the Apostle most aptly says to the Colossians, second [chapter][^9], that *in Christ the whole divinity dwells corporeally*: for he is [there] most perfectly, since he is after the manner of a circle, which is a perfect nature, and after the manner of altitude[^10], which is a perfect quantity. From these the sufficiency and the distinction, and the solution of the objections, is clear.
 
 But the assignation of blessed Gregory is taken with respect to the conditions of the modes of being.
 
 <!-- page 649 -->
 
-For in these three [terms] blessed Gregory circumlocutes the perfection of the modes of God's existing in all [things] in which he is, in this way. For something is in something according to *the indistance of presentiality*, as the contained in the container, as water in a vessel; something according to *the influence of power*, as the mover in the mobile; something according to *the existence of intimacy*, as that which is containing within, as the soul in the body[^10]. And everything that is perfectly in a thing must necessarily be [there] as to this threefold condition; and in this mode is God. And therefore he is said to be potentially, presentially, and essentially, since [he is] according to the indistance of presentiality, according to the influence of power, according to the existence of intimacy.
+For in these three [terms] blessed Gregory circumlocutes the perfection of the modes of God's existing in all [things] in which he is, in this way. For something is in something according to *the indistance of presentiality*, as the contained in the container, as water in a vessel; something according to *the influence of power*, as the mover in the mobile; something according to *the existence of intimacy*, as that which is containing within, as the soul in the body[^p649-1]. And everything that is perfectly in a thing must necessarily be [there] as to this threefold condition; and in this mode is God. And therefore he is said to be potentially, presentially, and essentially, since [he is] according to the indistance of presentiality, according to the influence of power, according to the existence of intimacy.
 
 And thus the distinction, sufficiency, and order are clear, since according to the account of understanding these conditions are related by addition, and therefore blessed Gregory orders well, first *presentially* etc.
 
-Some however have wished to distinguish such conditions according to substance, power, and operation. But although the mode of existing essentially answers to substance, and potentially to power, nevertheless presentially does not answer to operation; for someone is present to someone, even if he does not operate.
+Some however have wished to distinguish such conditions according to substance, power, and operation[^p649-2]. But although the mode of existing essentially answers to substance, and potentially to power, nevertheless presentially does not answer to operation; for someone is present to someone, even if he does not operate.
 
 Some take [them] according to the genera of causes. But neither does that seem fitting, since to subsist essentially does not connote a genus of causality.
 
@@ -187,3 +187,15 @@ Some [take them] according to the trinity of the vestige, namely mode, species, 
 [^10]: **La.** Cod. T in margine *soliditatis*, qui terminus magis conveniens esse videtur.
 
     **En.** Codex T in the margin [reads] *soliditatis*, which term seems to be more fitting.
+
+[^p649-1]: **La.** Aristot. I. de Anima, text. 90. (c. 5.): *Videtur enim contra magis anima corpus continere, egrediente enim exspirat et putrescit.*
+
+    **En.** Aristotle, *On the Soul* I, text 90 (c. 5): *For on the contrary the soul seems rather to contain the body, for when it departs [the body] expires and decays.*
+
+[^p649-2]: **La.** Plura de his in Scholio huic quaestioni addito. — Paulo inferius post *praesentialiter* Vat. sine causa et absque auctoritate codd. adiungit *principaliter*, et post pauca pro *alicui* substituit *alicubi*.
+
+    **En.** More on these things in the Scholion added to this question. — A little below, after *praesentialiter* ("presentially"), the Vatican edition without cause and without the authority of the codices adds *principaliter* ("principally"), and after a few words for *alicui* ("to someone") substitutes *alicubi* ("somewhere").
+
+## Notes
+
+**Added 2026-12-23.** nn. 1 and 2 of p. 649; the marker of [^10], a note of p. 648, moved to *altitudinis*, from the archive page image.

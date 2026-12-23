@@ -11,7 +11,7 @@ title_en: "Whether the exclusive word *solus* is truly added to a personal term 
 printed_pages: [385, 386]
 pdf_pages: [487, 488]
 source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 385–386"
-has_scholion: false
+has_scholion: true
 has_apparatus: true
 line_start: 66680
 line_end: 66952
@@ -76,6 +76,12 @@ Si autem faciat exclusionem respectu principalis compositionis, locutio est fals
 
 3. 4. Ad illud quod obiicitur, quod dictio exclusiva excludit alium; dicendum, quod excludit omne aliud vel alium, quod non praedicatur nec subiicitur, sed associatur, sive sit aliud in forma, sive in supposito. Et quoniam Pater cum Filio respectu praedicati substantialis associatur[^16], ideo respectu illius excluduntur invicem; et quia pars non associatur, ideo non excluditur. Unde identitas maior vel minor nihil facit ad exclusionem, sed ratio associandi vel non associandi. Et si obiiciat[^17], quod addita definito non excludit definitionem, et antecedenti, non excludit consequens; breviter dicendum, quod si consequens ita sequitur, quod non ponat associationem, et definitio non claudat in se diversum, tunc non excludit. Si vero aliter est, tunc excludit, et contradictorie opposita implicantur in antecedente: unde hic implicatur contradictio: *tantum Pater est*. Huic autem positioni concordat Augustinus[^18], qui negat hanc: *solus Pater est Deus*, et consimiles.
 
+### Scholion
+
+**I.** In solut. ad 3. 4. iterum obiicitur: «Quod dictio exclusiva addita definito non excludit definitionem, et antecedenti, non excludit consequens». Ad hoc S. Bonav. respondet cum distinctione. Quando consequens est de ratione antecedentis, sicut risibile sequitur ut *proprium* ad *homo*, et definitio est de ratione definiti, ita ut nihil reale addat, sicut animal est de ratione hominis, tunc obiectio conceditur. Nam additio exclusiva *solus* addita homini non excludit nec *animal* nec *risibile*, unde non sequitur: solus homo currit, ergo risibile (animal) non currit. Quando vero inter utrumque in utroque casu est distinctio realis, sicuti est inter patrem creatum ut antecedens eiusque filium ut consequens, tunc dictio exclusiva addita antecedenti excludit consequens. In Deo etiam «etsi Pater et Filius sunt eiusdem essentiae, tamen Filius non est de ratione Patris sub ratione, qua Pater est». Ita Richard. a Med., hic q. 3. ad 3.
+
+**II.** In sententia principali omnes doctores conveniunt. Sed iterum S. Thomas in Comment. (hic q. 1. a. 2.) et Petr. a Tar. (hic q. 1. a. 3.) aliquam distinctionem aliam adhibent, sicut in praecedenti quaestione. Volunt enim, quod si *alius* intelligatur neutraliter, tunc «nec Filius nec Spiritus sanctus excluditur», et ideo vera est locutio «solus Pater est Deus». Sed satis sit de his subtilitatibus. — Alex. Hal., S. p. I. q. 66. m. 3. a. 1. — S. Thom., loc. cit. et S. I. q. 31. a. 4. — B. Albert., hic a. 2. 5. — Richard. a Med., hic q. 3. — Aegid. R., hic 1. princ. q. 2.
+
 ---
 
 ## English
@@ -123,6 +129,12 @@ But if it makes an exclusion in respect of the principal composition, the locuti
 2. To that which is objected secondly, that *the Father alone* is equivalent to this: *no one except the Father*; it must be said that it is false; because *nemo* (no one) is distributed for nature, not for person; but *solus* is added to a personal term, therefore it excludes a person; therefore properly speaking, this is false: *the Father alone knows the Son*, although this is true: *no one knows the Son except the Father*, because the sense is: *no one*, that is, no nature[^15], except the one who is of the same nature, as the Father.
 
 3. 4. To that which is objected, that an exclusive word excludes another; it must be said that it excludes everything else (*aliud*) or another (*alium*) which is neither predicated nor made subject, but is associated, whether it be other in form or in supposit. And since the Father is associated[^16] with the Son in respect of a substantial predicate, therefore in respect of that one they exclude one another; and because a part is not associated, therefore it is not excluded. Hence greater or lesser identity does nothing toward exclusion, but [only] the ground of associating or not associating. And if it be objected[^17], that added to a defined term it does not exclude the definition, and to an antecedent it does not exclude the consequent; briefly it must be said that if the consequent so follows that it does not posit association, and the definition does not enclose in itself something diverse, then it does not exclude. But if it is otherwise, then it does exclude, and contradictorily opposed [propositions] are implied in the antecedent: whence here a contradiction is implied: *only the Father is*. With this position Augustine agrees[^18], who denies this: *the Father alone is God*, and similar [propositions].
+
+### Scholion
+
+**I.** In the solution to 3 and 4 it is again objected: «That an exclusive word added to the thing defined does not exclude the definition, and [added] to the antecedent, does not exclude the consequent». To this St. Bonaventure responds with a distinction. When the consequent is of the account of the antecedent, as *risible* follows as a *property* upon *man*, and the definition is of the account of the thing defined, so that it adds nothing real, as *animal* is of the account of *man*, then the objection is conceded. For the exclusive addition *alone*, added to *man*, excludes neither *animal* nor *risible*; whence it does not follow: man alone runs, therefore the risible (the animal) does not run. But when in either case there is a real distinction between the two, as there is between a created father as antecedent and his son as consequent, then the exclusive word added to the antecedent excludes the consequent. In God too, «although the Father and the Son are of the same essence, yet the Son is not of the account of the Father under the account by which he is Father». So Richard of Mediavilla, here q. 3, ad 3.
+
+**II.** In the principal opinion all the doctors agree. But again St. Thomas in the *Commentary* (here q. 1, a. 2) and Peter of Tarentaise (here q. 1, a. 3) employ a certain other distinction, as in the preceding question. For they hold that if *another* is understood in the neuter, then «neither the Son nor the Holy Spirit is excluded», and therefore the locution «the Father alone is God» is true. But let this be enough about these subtleties. — Alex. of Hales, *S.* p. I, q. 66, m. 3, a. 1. — St. Thomas, loc. cit. and *S.* I, q. 31, a. 4. — Bl. Albert, here a. 2, 5. — Richard of Mediavilla, here q. 3. — Giles of Rome, here 1st princ., q. 2.
 
 ---
 
@@ -201,3 +213,7 @@ But if it makes an exclusion in respect of the principal composition, the locuti
 [^18]: **La.** Libr. VI. *de Trin*. c. 9. n. 10; hic in lit. Magistri, c. 2.
 
     **En.** Book VI *On the Trinity*, c. 9, n. 10; here in the *littera* of the Master, c. 2.
+
+## Notes
+
+**Added 2026-12-23.** the whole Scholion (I–II), p. 386, from the archive page image.

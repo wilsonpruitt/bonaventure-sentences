@@ -33,7 +33,7 @@ format_version: 1
 
 Tertio et ultimo quaeritur, utrum haec trinitas imaginis, scilicet mentis, notitiae et amoris, ducat necessario in cognitionem Trinitatis quantum ad personas. Et videtur quod sic:
 
-1. Quia in hac trinitate imaginis est relatio[^1]; non est relatio nisi quoad personas: ergo etc.
+1. Quia in hac trinitate imaginis est relatio; sed in Deo non est relatio nisi quoad personas: ergo etc.
 
 2. Item, in hac trinitate est distinctio, quia notitia non est amor; sed in Deo non est distinctio nisi personarum: ergo etc.
 
@@ -53,17 +53,17 @@ Tertio et ultimo quaeritur, utrum haec trinitas imaginis, scilicet mentis, notit
 
 > **Conclusio.** Ratio sola ab hac trinitate mentis, notitiae et amoris non ascendit ad cognitionem Trinitatis.
 
-**Respondeo:** Dicendum, quod per hanc trinitatem est attribuendo ea quae in hac trinitate sunt illi summae Trinitati. Sed hoc potest esse dupliciter. Aut enim ista tria possunt Deo attribui secundum substantiam, ut per mentem[^5] intelligamus mentem in Deo, et per notitiam in anima notitiam in Deo, et sic de tertio; et sic non ducit in cognitionem Trinitatis nisi quantum ad appropriata; et sic intellexerunt philosophi.
+**Respondeo:** Dicendum, quod per hanc trinitatem contingit cognoscere Trinitatem in Deo, et hoc est attribuendo ea quae in hac trinitate sunt illi summae Trinitati. Sed hoc potest esse dupliciter. Aut enim ista tria possunt Deo attribui secundum substantiam, ut per mentem[^5] intelligamus mentem in Deo, et per notitiam in anima notitiam in Deo, et sic de tertio; et sic non ducit in cognitionem Trinitatis nisi quantum ad appropriata; et sic intellexerunt philosophi.
 
 Possunt etiam ista[^6] trahi ad Deum ratione proprietatum, quae sunt ordo et origo, distinctio et relatio; et sic ducunt in cognitionem Trinitatis quoad propria.
 
 Sed ista ponere vel intelligere in Deo potest fides, sed[^7] non ratio; et ita perfecta cognitio imaginis non habetur nisi a fide. Unde bene concedendum est, quod imago, perfecte cognita ut imago, ducit in cognitionem Trinitatis, non autem simpliciter. Et per hoc patet utraque pars.
 
-**Ad 1 et 2.** Ad illud quod obiicitur de amore, dicendum, quod amor potest dicere complacentiam, et sic est commune; vel potest dicere connexionem sive communionem vel donum, et sic habet rationem personae.[^8]
+**Ad 1 et 2.** Ad illud quod obiicitur de amore, dicendum, quod amor potest dicere complacentiam, et sic est commune; vel potest dicere connexionem sive communionem vel donum, et sic habet rationem personae.
 
 ### Scholion
 
-**I.** Hanc quaestionem alii antiquiores Scholastici praeter Aegid. (hic 3. princ. q. 2. a. 4.) ex professo non tractant. Solutio eius pendet ab iisdem principiis, quae supra p. I. q. I. posita sunt. De proprietatibus divinarum personarum, et quatenus important ordinem et originem, relationem et distinctionem cfr. infra dd. 26. et 33. — S. Doctor primum et ultimum obiectum non solvit explicite, quia solutionis principia continentur clare in corp. quaestionis; secundum et tertium breviter solvit, loquendo expresse tantum de amore essentiali et personali, quod ad notitiam facile applicare potest.
+**I.** Hanc quaestionem alii antiquiores Scholastici praeter Aegid. (hic 3. princ. q. 2. a. 4.) ex professo non tractant. Solutio eius pendet ab iisdem principiis, quae supra p. I. q. 4. posita sunt. De proprietatibus divinarum personarum, et quatenus important ordinem et originem, relationem et distinctionem cfr. infra dd. 26. et 33. — S. Doctor primum et ultimum obiectum non solvit explicite, quia solutionis principia continentur clare in corp. quaestionis; secundum et tertium breviter solvit, loquendo expresse tantum de amore essentiali et personali, quod ad notitiam facile applicare potest.
 
 ---
 
@@ -73,7 +73,7 @@ Sed ista ponere vel intelligere in Deo potest fides, sed[^7] non ratio; et ita p
 
 Thirdly and lastly it is asked whether this trinity of the image — namely of mind, knowledge, and love — necessarily leads to knowledge of the Trinity with respect to the persons. And it seems that it does:
 
-1. Because in this trinity of the image there is relation[^1]; but there is no relation except with regard to persons: therefore etc.
+1. Because in this trinity of the image there is relation; but in God there is no relation except with regard to persons: therefore etc.
 
 2. Likewise, in this trinity there is distinction, since knowledge is not love; but in God there is no distinction except of persons: therefore etc.
 
@@ -91,17 +91,17 @@ Thirdly and lastly it is asked whether this trinity of the image — namely of m
 
 > **Conclusion.** Reason alone does not ascend from this trinity of mind, knowledge, and love to knowledge of the Trinity.
 
-**I respond:** It must be said that through this trinity [knowledge of the Trinity is had] by attributing those things which are in this trinity to that highest Trinity. But this can be done in two ways. For either these three can be attributed to God according to substance — so that by *mind*[^5] we understand the mind in God, and by *knowledge in the soul* knowledge in God, and so of the third; and in this way it does not lead to knowledge of the Trinity except as regards the appropriated [attributes]; and thus the philosophers understood it.
+**I respond:** It must be said that through this trinity it is possible to know the Trinity in God, and this is by attributing those things which are in this trinity to that highest Trinity. But this can be done in two ways. For either these three can be attributed to God according to substance — so that by *mind*[^5] we understand the mind in God, and by *knowledge in the soul* knowledge in God, and so of the third; and in this way it does not lead to knowledge of the Trinity except as regards the appropriated [attributes]; and thus the philosophers understood it.
 
 These [three] can also[^6] be carried over to God by reason of properties, which are order and origin, distinction and relation; and in this way they lead to knowledge of the Trinity with regard to what is proper [to the persons].
 
 But to posit or to understand these in God is something faith can do, but[^7] not reason; and so the perfect knowledge of the image is not had except by faith. Hence it should rightly be granted that the image, perfectly known *as* image, leads to knowledge of the Trinity — but not without qualification. And by this both sides are made clear.
 
-**To 1 and 2.** To that which is objected concerning love, it must be said that *love* can signify complacency, and so it is common [to the persons]; or it can signify connection or communion or gift, and so it has the character of a person.[^8]
+**To 1 and 2.** To that which is objected concerning love, it must be said that *love* can signify complacency, and so it is common [to the persons]; or it can signify connection or communion or gift, and so it has the character of a person.
 
 ### Scholion
 
-**I.** This question, apart from Giles [of Rome] (here, third principle, q. 2, a. 4), the other older Scholastics do not treat *ex professo*. Its solution depends on the same principles which were laid down above in p. I, q. I. Concerning the properties of the divine persons, and insofar as they import order and origin, relation and distinction, see below, dd. 26 and 33. — The Holy Doctor does not explicitly resolve the first and the last objection, because the principles of their solution are clearly contained in the body of the question; the second and third he resolves briefly, speaking expressly only of essential and personal love — which can easily be applied to knowledge.
+**I.** This question, apart from Giles [of Rome] (here, third principle, q. 2, a. 4), the other older Scholastics do not treat *ex professo*. Its solution depends on the same principles which were laid down above in p. I, q. 4. Concerning the properties of the divine persons, and insofar as they import order and origin, relation and distinction, see below, dd. 26 and 33. — The Holy Doctor does not explicitly resolve the first and the last objection, because the principles of their solution are clearly contained in the body of the question; the second and third he resolves briefly, speaking expressly only of essential and personal love — which can easily be applied to knowledge.
 
 ---
 
@@ -109,34 +109,30 @@ But to posit or to understand these in God is something faith can do, but[^7] no
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Each entry gives the Quaracchi editors' note in Latin (**La.**) followed by an English rendering (**En.**).
 
-[^1]: **La.** Cap. 4. n. 4: *Recte igitur diximus, haec tria, cum perfecta sunt, esse consequenter aequalia.* [Augustinus, *De Trinitate* lib. IX, c. 4, n. 4.]
+[^2]: **La.** Plurimi codd. omittunt *unius*; Vat. vero omittit *nascentis*, pro quo tamen omnes codd. possunt allegari, licet propter abbreviationem in tantum sint dubiae lectionis, in quantum legi potest vel *nascentis* vel *nativitatis* vel cum ed. 1 *nascibilitatis*. Iuxta regulam illam palaeographicam, secundum quam in similibus casibus, nisi sensus obstet, brevius vocabulum sit eligendum, posuimus *nascentis*, retinentes insuper cum codd. H I T et ed. 1 verbum *unius*. Cfr. infra d. 13. q. 3.
 
-     **En.** Chapter 4, n. 4: *We have therefore rightly said that these three, when they are perfect, are consequently equal.* [Augustine, *On the Trinity*, bk. IX, c. 4, n. 4.]
+     **En.** Very many codices omit *unius* ("of one"); the Vatican edition, however, omits *nascentis* ("being born"), for which nevertheless all the codices can be adduced, although because of the abbreviation they are of doubtful reading, inasmuch as one can read either *nascentis* or *nativitatis* ("of the nativity") or, with ed. 1, *nascibilitatis* ("of nascibility"). According to that palaeographical rule by which in like cases, unless the sense stands in the way, the shorter word is to be chosen, we have put *nascentis*, retaining besides, with codices H I T and ed. 1, the word *unius*. Cf. below, d. 13, q. 3.
 
-[^2]: **La.** Cod. Z addit *quod non valet*. Paulo ante plures codd. ut A G I T cc post *solutio* ponunt punctum, deinde cod. cc post *obiicitur* adiungit *dicendum*; nihil tamen immutandum duximus.
+[^3]: **La.** Vat. praeter fidem mss. et edd. 1, 2, 3, 6 legit sic: *tertio reperitur amor*. Cod. X explicative post *tertio* addit *loco*. Ed. 1 *tertius* pro *tertio*. Cod. N post *trinitate* habet *est notitia, quae appropriatur Filio, et amor, qui est*.
 
-     **En.** Codex Z adds *quod non valet*. A little earlier several codices, such as A, G, I, T, cc, place a period after *solutio*, and then codex cc, after *obiicitur*, appends *dicendum*; we have, however, judged that nothing should be altered.
+     **En.** The Vatican edition, against the witness of the manuscripts and editions 1, 2, 3, 6, reads thus: *tertio reperitur amor* ("thirdly love is found"). Codex X, by way of explanation, after *tertio* adds *loco* ("in the third place"). Ed. 1 reads *tertius* ("the third") for *tertio*. Codex N after *trinitate* has *est notitia, quae appropriatur Filio, et amor, qui est* ("there is knowledge, which is appropriated to the Son, and love, which is").
 
-[^3]: **La.** Hic a. 2. q. I. ad I.
+[^4]: **La.** Ope mss. et ed. 1 restituimus indebite omissum *necessario*.
 
-     **En.** Here, a. 2, q. I, *ad* I.
+     **En.** By the help of the manuscripts and ed. 1 we have restored the unduly omitted *necessario* ("necessarily").
 
-[^4]: **La.** Art. I. q. 3.
+[^5]: **La.** Cod. I Y hic addunt bene et cum subnexis cohaerenter *in anima*.
 
-     **En.** Art. I, q. 3.
+     **En.** Codices I Y here add, well and coherently with what is subjoined, *in anima* ("in the soul").
 
-[^5]: **La.** Supple: *mens, notitia et amor*. — Mox codd. inter se non conveniunt, alii ut A G H K T etc. cum Vat. legunt *qualitas*, alii vero ut B D E F H I X Z cum ed. 1 *qualitates*, quos sequimur.
+[^6]: **La.** Codd. M aa bb non inepte adiiciunt *tria*.
 
-     **En.** Supply: *mind, knowledge, and love*. — Shortly afterwards the codices do not agree among themselves: some, such as A, G, H, K, T, etc., together with the Vatican edition, read *qualitas*; others, however, such as B, D, E, F, H, I, X, Z, together with edition 1, read *qualitates*, which reading we follow.
+     **En.** Codices M aa bb not unsuitably add *tria* ("three").
 
-[^6]: **La.** Mendum Vat. *ex hoc* pro *et hoc est*, et paulo post *conclusit* pro *concludit* castigatur ex mss. et edd. 1, 2, 3, 6.
+[^7]: **La.** Vat. *et*, sed obstant plurimi codd. cum ed. 1.
 
-     **En.** The error of the Vatican edition, *ex hoc* for *et hoc est*, and a little after *conclusit* for *concludit*, is corrected from the manuscripts and editions 1, 2, 3, 6.
+     **En.** The Vatican edition reads *et* ("and"), but very many codices with ed. 1 stand against it.
 
-[^7]: **La.** Vat. contra mss. et ed. I *sed* loco *nisi*. Paulo ante codd. P Q *ultra* pro *extra*; deinde nonnulli codd. ut D E F H K Y *aliud*, cod. T *alterum*, codd. L O *aliquid* loco *alium*. Codd. Q (T in margine) post *substantiae* addunt *quia per se non agit*; lectio non spernenda.
+## Notes
 
-     **En.** The Vatican edition, against the manuscripts and edition 1, reads *sed* in place of *nisi*. A little earlier codices P, Q read *ultra* for *extra*; then several codices, such as D, E, F, H, K, Y, *aliud*; codex T, *alterum*; codices L, O, *aliquid* in place of *alium*. Codices Q (and T in the margin) after *substantiae* add *quia per se non agit*; a reading not to be despised.
-
-[^8]: **La.** Ita codd. Q T cum ed. I; multi codd. ut A B E F G H K P X Y Z aa etc. *et sic*, Vat. *sic, quae* et paulo infra post *intelligentia* ponit punctum, quo posito argumentum, quod explicatur in Scholio, perturbatur. In fine Vat. contra mss. et edd. I, 2, 3 *substantiales*.
-
-     **En.** So codices Q, T with edition I; many codices, such as A, B, E, F, G, H, K, P, X, Y, Z, aa, etc., read *et sic*; the Vatican edition reads *sic, quae* and a little below, after *intelligentia*, places a period — and once that period is placed, the argument which is explained in the Scholion is disturbed. At the end the Vatican edition, against the manuscripts and editions I, 2, 3, reads *substantiales*.
+**Added 2026-12-23.** the six notes printed for this question on p. 93 (nn. 1–6, here [^2]–[^7]), with *sed in Deo* (p. 92) and *contingit cognoscere Trinitatem in Deo, et hoc* (p. 93) in the text; the notes that stood here before were nn. 1–8 of p. 92, which belong to the preceding question and stand there ([^14]–[^21]), from the archive page image.

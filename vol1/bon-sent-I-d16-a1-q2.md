@@ -79,9 +79,9 @@ Quod dicitur, quod nemo scit, utrum odio, an amore dignus sit: verum est[^18], n
 
 dupliciter considerari: vel ut res absolutae, vel ut signa et nutus ducentia in aliud[^20]. Primo modo si amentur et considerentur, retardant intellectum et affectum; secundo modo iuvant; et sic est in apparitione visibili, quia ibi consideratur creatura ut signum faciens aliud in intellectum venire[^21].
 
-*Ad 4.* Ad illud quod obiicitur: quare non est triplex genus missionis secundum triplex genus cognitionis? dicendum, quod etsi cognitio sit de ratione missionis, non tamen quaecumque vel cuiuslibet, sed inhabitantis. Et quia duplex est modus inhabitandi, ut praehabitum est[^22], ideo tantum est duplex modus mittendi, licet plures sint modi cognoscendi. — Vel aliter dicendum, quod Deus in via non cognoscitur nisi aut in effectu, aut in signo. Si in effectu, cum effectus ille sit gratia gratum faciens, quae in sola cadit mente, sic est missio invisibilis; si in signo, cum signum sit quod offert se sensui, sic est visibilis. Quia vero imaginaria est earum rerum, quarum imagines in interiori sensu exprimuntur, Deus autem non est talis, ideo de eo non est ponere huiusmodi cognitionem.
+*Ad 4.* Ad illud quod obiicitur: quare non est triplex genus missionis secundum triplex genus cognitionis? dicendum, quod etsi cognitio sit de ratione missionis, non tamen[^p282-3] quaecumque vel cuiuslibet, sed inhabitantis. Et quia duplex est modus inhabitandi, ut praehabitum est[^22], ideo tantum est duplex modus mittendi, licet plures sint modi cognoscendi. — Vel aliter dicendum, quod Deus in via non cognoscitur nisi aut in effectu, aut in signo. Si in effectu, cum effectus ille sit gratia gratum faciens, quae in sola cadit mente, sic est missio invisibilis; si in signo, cum signum sit quod offert se sensui[^p282-5], sic est visibilis. Quia vero imaginaria est earum rerum, quarum imagines in interiori sensu exprimuntur, Deus autem non est talis, ideo de eo non est ponere huiusmodi cognitionem.
 
-*Ad ultimum (Praeterea).* Ad illud quod ultimo quaeritur, quare non fuit missio visibilis ad manifestandam inhabitationem Filii; dicendum, quod *Filium inhabitare* est dupliciter: aut per gratiam unionis, aut per gratiam sanctificationis. Primo modo non fuit necessaria manifestatio sive visibilis missio, quia plenissime erat in homine sibi unito, in quo operabatur opera visibilia, in quibus manifestabatur; et ideo non oportebat, alia signa visibilia adhiberi. Secundo vero modo non habuit missionem manifestantem inhabitationem talem, quia sanctificatio appropriatur Spiritui sancto; unde sufficiebat, esse missionem visibilem ad manifestandam ipsius inhabitationem, cui sanctificatio appropriatur, cum inhabitatio Filii et Spiritus sancti sint indivisae. Manifestato, quod in homine inhabitet Spiritus sanctus, sufficienter ostenditur, quod et Filius.
+*Ad ultimum (Praeterea).* Ad illud quod ultimo quaeritur, quare non fuit missio visibilis ad manifestandam inhabitationem Filii; dicendum, quod *Filium inhabitare* est dupliciter: aut per gratiam unionis, aut per gratiam sanctificationis. Primo modo non fuit necessaria manifestatio sive visibilis missio, quia plenissime erat in homine sibi unito, in quo operabatur opera visibilia, in quibus manifestabatur; et ideo non oportebat, alia signa visibilia adhiberi. Secundo vero modo non habuit missionem manifestantem inhabitationem talem, quia sanctificatio appropriatur Spiritui sancto; unde sufficiebat, esse missionem visibilem ad manifestandam ipsius inhabitationem, cui sanctificatio appropriatur[^p282-6], cum inhabitatio Filii et Spiritus sancti sint indivisae. Manifestato, quod in homine inhabitet Spiritus sanctus, sufficienter ostenditur, quod et Filius.
 
 ### Scholion
 
@@ -139,9 +139,9 @@ To what is said, that no one knows whether he is worthy of hatred or of love: it
 
 *To 3.* As to what is objected, that visibles impede the affect; it must be said, that visibles can be considered in two ways: either as absolute things, or as signs and beckonings leading to something else[^20]. In the first way, if they are loved and considered [as such], they retard the intellect and affect; in the second way they help; and so it is in visible apparition, because there a creature is considered as a sign making something else come into the intellect[^21].
 
-*To 4.* As to what is objected: why is there not a threefold kind of mission according to the threefold kind of cognition? it must be said, that even though cognition belongs to the account of mission, yet not [cognition] of any kind whatever, but [the cognition] of one indwelling. And since the mode of indwelling is twofold, as was had before[^22], therefore there are only two modes of being sent, although there are several modes of knowing. — Or it must be said otherwise, that God in this life is known only either in an effect, or in a sign. If in an effect, since that effect is grace making one pleasing, which falls only into the mind, thus there is invisible mission; if in a sign, since a sign is what offers itself to sense, thus there is visible [mission]. Now since [the mode] is imaginary of those things whose images are expressed in the interior sense, but God is not such, therefore no such cognition is to be posited concerning him.
+*To 4.* As to what is objected: why is there not a threefold kind of mission according to the threefold kind of cognition? it must be said, that even though cognition belongs to the account of mission, yet not[^p282-3] [cognition] of any kind whatever, but [the cognition] of one indwelling. And since the mode of indwelling is twofold, as was had before[^22], therefore there are only two modes of being sent, although there are several modes of knowing. — Or it must be said otherwise, that God in this life is known only either in an effect, or in a sign. If in an effect, since that effect is grace making one pleasing, which falls only into the mind, thus there is invisible mission; if in a sign, since a sign is what offers itself to sense[^p282-5], thus there is visible [mission]. Now since [the mode] is imaginary of those things whose images are expressed in the interior sense, but God is not such, therefore no such cognition is to be posited concerning him.
 
-*To the last (Furthermore).* As to what is asked last, why there was no visible mission for manifesting the indwelling of the Son; it must be said, that *the Son's indwelling* is twofold: either through the grace of union, or through the grace of sanctification. In the first mode no manifestation or visible mission was necessary, because he was most fully in the man united to himself, in whom he was working visible works, in which he was manifested; and therefore it was not necessary that other visible signs be applied. But in the second mode he did not have a mission manifesting such an indwelling, because sanctification is appropriated to the Holy Spirit; whence it sufficed that there be a visible mission for manifesting the indwelling of him to whom sanctification is appropriated, since the indwelling of the Son and of the Holy Spirit are undivided. When it is manifested that the Holy Spirit indwells in man, it is sufficiently shown that the Son also [does].
+*To the last (Furthermore).* As to what is asked last, why there was no visible mission for manifesting the indwelling of the Son; it must be said, that *the Son's indwelling* is twofold: either through the grace of union, or through the grace of sanctification. In the first mode no manifestation or visible mission was necessary, because he was most fully in the man united to himself, in whom he was working visible works, in which he was manifested; and therefore it was not necessary that other visible signs be applied. But in the second mode he did not have a mission manifesting such an indwelling, because sanctification is appropriated to the Holy Spirit; whence it sufficed that there be a visible mission for manifesting the indwelling of him to whom sanctification is appropriated[^p282-6], since the indwelling of the Son and of the Holy Spirit are undivided. When it is manifested that the Holy Spirit indwells in man, it is sufficiently shown that the Son also [does].
 
 ### Scholion
 
@@ -241,10 +241,24 @@ To what is said, that no one knows whether he is worthy of hatred or of love: it
 
     **En.** Augustine, *On Christian Doctrine* II, ch. 1, n. 1: *For a sign is a thing which, beyond the appearance which it presents to the senses, makes something else come into thought of itself.*
 
-[^22]: **La.** Hic, in corp. quaest. — Codd. cum ed. 1 omittunt *tamen*. Mox cod. V *cuiuscumque* pro *cuiuslibet*.
+[^p282-3]: **La.** Codd. cum ed. 1 omittunt *tamen*. Mox cod. V *cuiuscumque* pro *cuiuslibet*.
 
-    **En.** Here, in the body of the question. — The codices with edition 1 omit *tamen*. Soon after, codex V [reads] *cuiuscumque* for *cuiuslibet*.
+    **En.** The codices with ed. 1 omit *tamen* ("yet"). Soon after, codex V reads *cuiuscumque* ("of whatever [kind]") for *cuiuslibet* ("of any kind whatever").
+
+[^22]: **La.** Hic, in corp. quaest.
+
+    **En.** Here, in the body of the question.
+
+[^p282-5]: **La.** Cfr. August., II. de Doctr. christ. c. 1. n. 1. Vide supra ad 3. — Paulo infra unus alterque codex ut aa bb *exteriori* pro *interiori*.
+
+    **En.** Cf. Augustine, *On Christian Doctrine* II, c. 1, n. 1. See above, to 3. — A little below one or another codex, as aa bb, reads *exteriori* ("exterior") for *interiori* ("interior").
+
+[^p282-6]: **La.** Cod. O, addendo hic *praeterea*, verba sequentia tanquam novum argumentum exhibet; sed, ut videtur, minus bene. In fine responsionis plurimi codd. cum ed. 1 post *quod* omittunt *et*.
+
+    **En.** Codex O, by adding here *praeterea* ("furthermore"), presents the following words as a new argument; but, as it seems, less well. At the end of the response very many codices with ed. 1 omit *et* ("also") after *quod*.
 
 ## Notes
 
 [Notes pending]
+
+**Added 2026-12-23.** nn. 5 and 6 of p. 282; n. 3, which had been run into n. 4 ([^22]), given its own place, from the archive page image.

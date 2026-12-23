@@ -218,4 +218,12 @@ From the foregoing it is gathered that the name *person* in the Trinity holds a 
 
 [^24]: **La.** Libr. III. *de Fide orthodoxa*, c. 5, ubi sic ait: *Unam in divinitate naturam confitemur, tres autem personas vere existentes dicimus*.
 
+    Nota bene: Codices huic distinctioni addunt IV. caput: *Nunc de proprietatibus*, quod in principio distinctionis XXVI. legitur. Sed illud ibi ponendum erat, quia S. Bonaventura in divisione textus hoc capitulum ut partem distinctionis XXVI. commemorat.
+
     **En.** Book III *On the Orthodox Faith*, c. 5, where he thus says: *We confess in the divinity one nature, but we say that there are three persons truly existing.*
+
+    Note well: The codices add to this distinction a fourth chapter: *Nunc de proprietatibus* ("Now concerning the properties"), which is read at the beginning of distinction XXVI. But it was to be placed there, because St. Bonaventure in the division of the text mentions this chapter as part of distinction XXVI.
+
+## Notes
+
+**Added 2026-12-23.** the editors' *Nota bene* on a fourth chapter, printed without a number after n. 2 (here at the end of [^24]), p. 434, from the archive page image.

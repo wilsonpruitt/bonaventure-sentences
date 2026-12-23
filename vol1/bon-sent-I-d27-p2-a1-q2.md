@@ -61,7 +61,7 @@ habitu, non in actu, sicut aeterna dispositio et praedestinatio; contra: si nunq
 
 > **CONCLUSIO.** *Verbum aeternum importat etiam respectum ad creaturam per modum exemplaritatis dispositivae et virtutis operativae.*
 
-**Respondeo:** Dicendum est, sicut dicit Anselmus[^13], quod tunc verbum dicitur vel generatur, quando mente similitudo vel imago alicuius cognoscibilis concipitur; et verbum illud respicit, quod respicit similitudo concepta. Quoniam igitur mens nostra non simul nec uno et eodem videt se et alia, ideo alio verbo dicit se, et alio alia, immo aliis: tot enim in ea sunt verba, quot intellecta. Summus autem Spiritus in Patre se et omnia uno aspectu et eodem cognoscit; et cum intelligit se et alia, cognoscit se ut aliorum principium. Et quia in ipso vis conceptiva concipit similitudinem, omnia circumplectentem sub intuitu uno sive aspectu, concipit sive generat unum Verbum, quod est similitudo Patris imitativa et similitudo rerum exemplativa et similitudo operativa; et ita tenet quasi medium, et dicitur Pater operari per Verbum; et ulterius ipsi Verbo attribuitur, quod sit Dei virtus et Dei sapientia[^14].
+**Respondeo:** Dicendum est, sicut dicit Anselmus[^13], quod tunc verbum dicitur vel generatur, quando mente similitudo vel imago alicuius cognoscibilis concipitur; et verbum illud respicit, quod respicit similitudo concepta. Quoniam igitur mens nostra non simul nec uno[^p485-7] et eodem videt se et alia, ideo alio verbo dicit se, et alio alia, immo aliis: tot enim in ea sunt verba, quot intellecta. Summus autem Spiritus in Patre se et omnia uno aspectu et eodem cognoscit; et cum intelligit se et alia, cognoscit se[^p485-8] ut aliorum principium. Et quia in ipso vis conceptiva concipit similitudinem, omnia circumplectentem sub intuitu uno sive aspectu, concipit sive generat unum Verbum, quod est similitudo Patris imitativa et similitudo rerum exemplativa et similitudo operativa; et ita tenet quasi medium, et dicitur Pater operari per Verbum; et ulterius ipsi Verbo attribuitur, quod sit Dei virtus et Dei sapientia[^14].
 
 Et ita patet, quod Verbum divinum dicit respectum ad Patrem, dicentem ipsum, a quo generatur, per omnia consimilem. Dicit etiam respectum ad creaturam per modum exemplaritatis dispositivae et virtutis operativae. Et quia ista non dicunt respectum in actu, sed solum in habitu, dico, quod sicut exemplar dicit respectum in habitu, et potentia similiter — quia multa scit Deus et potest, quae non facit — sic et Verbum aeternum. Unde sicut supra[^15] dictum est de Dono, ita etiam nunc intelligendum de Verbo.
 
@@ -131,7 +131,7 @@ not in act, like the eternal disposition and predestination; on the contrary: if
 
 > **CONCLUSION.** *The eternal Word also imports a relation to the creature by way of dispositive exemplarity and operative power.*
 
-**I respond:** It must be said, as Anselm says[^13], that a word is then spoken or generated, when in the mind a likeness or image of some knowable thing is conceived; and that word looks toward what the conceived likeness looks toward. Since therefore our mind does not see itself and other things together, nor by one and the same act, it speaks itself by one word, and other things by another, indeed by others: for there are as many words in it as things understood. But the supreme Spirit in the Father knows Himself and all things by one and the same gaze; and when He understands Himself and other things, He knows Himself as the principle of others. And because in Him the conceiving power conceives a likeness embracing all things under one intuition or gaze, He conceives or generates one Word, which is the imitative likeness of the Father and the exemplative likeness of things and the operative likeness; and so it holds, as it were, a middle place, and the Father is said to operate through the Word; and further it is attributed to the Word itself that it is the power of God and the wisdom of God[^14].
+**I respond:** It must be said, as Anselm says[^13], that a word is then spoken or generated, when in the mind a likeness or image of some knowable thing is conceived; and that word looks toward what the conceived likeness looks toward. Since therefore our mind does not see itself and other things together, nor by one[^p485-7] and the same act, it speaks itself by one word, and other things by another, indeed by others: for there are as many words in it as things understood. But the supreme Spirit in the Father knows Himself and all things by one and the same gaze; and when He understands Himself and other things, He knows Himself[^p485-8] as the principle of others. And because in Him the conceiving power conceives a likeness embracing all things under one intuition or gaze, He conceives or generates one Word, which is the imitative likeness of the Father and the exemplative likeness of things and the operative likeness; and so it holds, as it were, a middle place, and the Father is said to operate through the Word; and further it is attributed to the Word itself that it is the power of God and the wisdom of God[^14].
 
 And so it is clear that the divine Word bears a relation to the Father, who speaks it, by whom it is generated, in all things like Him. It also bears a relation to the creature by way of dispositive exemplarity and operative power. And because these do not bespeak relation in act, but only in habit, I say that, just as exemplar bespeaks relation in habit, and so does power — because God knows and can do many things which He does not — so also the eternal Word. Hence as was said above[^15] of the Gift, so likewise it is now to be understood of the Word.
 
@@ -223,6 +223,14 @@ namely from what cognition the Word is produced — whether from some actual cog
 
     **En.** *Monologion*, cc. 31, 33. The following propositions contain a summary of what Anselm in the cited place, cc. 32–36, teaches. — The Vatican wrongly has *Augustine* for *Anselm*.
 
+[^p485-7]: **La.** Codd. L O adiungunt *aspectu*, et subinde post *eodem* cod. V inserit *verbo*. Mox codd. C F G I L O R S U Y Z aa et alii pro *verbo* inepte substituunt *modo*.
+
+    **En.** Codices L O add *aspectu* ("gaze"), and then after *eodem* ("the same") codex V inserts *verbo* ("word"). Soon after, codices C F G I L O R S U Y Z aa and others unsuitably substitute *modo* ("manner") for *verbo*.
+
+[^p485-8]: **La.** Ex multis codd. ut F G I L O P Q T V X Z aa cc et sex primis edd. revocavimus voculam *se*, quae a Vat. abest. Mox cod. W *complectentem* pro *circumplectentem*. Paulo inferius non pauci codd. cum edd. 2, 3, 4, 5, 6 verbo *concepit* praefigunt *et* (quam particulam hic accipias pro *etiam*).
+
+    **En.** From many codices, such as F G I L O P Q T V X Z aa cc, and the first six editions we have recalled the little word *se* ("Himself"), which is absent from the Vatican edition. Soon after, codex W reads *complectentem* ("containing") for *circumplectentem* ("embracing"). A little below, not a few codices with editions 2, 3, 4, 5, 6 prefix *et* to the word *concepit* ("conceived") (which particle you may here take for *etiam*, "also").
+
 [^14]: **La.** Cfr. I. Cor. 1, 24; et infra d. 32. a. 2. q. 2.
 
     **En.** Cf. I Cor. 1:24; and below d. 32. a. 2. q. 2.
@@ -262,3 +270,7 @@ namely from what cognition the Word is produced — whether from some actual cog
 [^23]: **La.** *De Vera Religione*, c. 55. n. 113, ubi originale *recurrimus* pro *reducimur*. — Paulo ante codd. P Q tum post *et Deum*, tum post *ad Deum* addunt *Patrem*.
 
     **En.** *On True Religion*, c. 55, n. 113, where the original reads *recurrimus* for *reducimur*. — A little before, codices P Q add *Patrem* both after *et Deum* and after *ad Deum*.
+
+## Notes
+
+**Added 2026-12-23.** nn. 7 and 8 of p. 485, from the archive page image.

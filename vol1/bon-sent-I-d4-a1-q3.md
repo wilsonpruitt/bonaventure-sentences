@@ -11,7 +11,7 @@ title_en: "Whether it can be said congruously according to the rules of grammar:
 printed_pages: [101, 102]
 pdf_pages: [203, 204]
 source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 101–102"
-has_scholion: false
+has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 24233-24413), full apparatus from raw OCR (10 entries: 6 from p.101 footer Q.III-portion + 4 from p.102 footer Q.III-portion = sequuntur/Priscian/Vat-potest-intellectum/Supplevimus-cum), prior misplaced [^7]/[^8] (Vat.subiectum, Cod.R-genuit) removed (raw OCR shows them as p.101 footer entries 1+3 anchored to Q.II body above, not Q.III), body anchors placed at OCR-marker positions, fresh literal English, [?] flags on ambiguous spots (2026-05-12); polish-pass 2026-05-12: 4 [?] flags resolved via 600dpi PDF eyes-on (p.101 [^5] Priscian c.5 confirmed; p.102 body 'sic nec hoc nomen Deus' OCR `''` artifact, no superscript on hoc)"
 line_start: 24233
@@ -60,6 +60,12 @@ Tertio quaeritur, utrum hoc nomen *Deus* grammatice significet pluralem numerum,
 
 **3. 4.** Ad illud quod obiicitur, quod principium uni soli convenit, similiter et *phoenix*; dicendum, quod convenire uni soli est tripliciter. Aut enim est, quia imponitur nomen a forma immultiplicabili, ut in propriis nominibus; et sic tollit pluralitatem re et consignificatione. Aut imponitur a forma, quae nata est communicari, quamvis non communicetur propter determinationem, ut cum[^10] dicitur: *principium creaturarum*. Aut propter defectum materiae, ut *phoenix*; et tale tollit pluralitatem secundum rem, non secundum consignificationem, quia potest consignificari talis forma, ut potest multiplicari per supposita.
 
+### Scholion
+
+**I.** Non est hic quaestio de illo fundamentali dogmate, quod Deus sit unus (quod probatum est supra, d. 2. q. 1.), sed de hoc: utrum nomen *Deus* ratione trium personarum possit pluraliter inflecti. De hoc argumento S. Doctor bis disputat, scil. hic quoad *modum dicendi*, infra vero, d. 23. a. 2. q. 3. iterum quoad *rem* sive veritatem intrinsecam. Quaestio hic discussa, quae spectat potius ad grammaticam, inde orta videtur, quod apud Hebraeos in voce Heloim pluralis adhibetur (cfr. 1. arg. ad oppositum). Hoc explicandum esse ex propria indole Hebraicae linguae asserit S. Bonav., cui consentit S. Thom. S. I. q. 39. a. 3. ad 2.
+
+**II.** Idem docent: Alex. Hal., S. p. I. q. 50. m. 2; sed triplicem distinctionem hic in corp. positam habet ibid. m. 1. — Scot., hic q. 1. 2. — S. Thom., hic q. 1. a. 2. ad 3; S. I. q. 13. a. 9. — B. Albert., I. Sent. d. 2. a. 22. — Petrus a Tar., hic q. 4. a. 2. — Henr. Gand., S. a. 34. q. 2. n. 28.
+
 ---
 
 ## English
@@ -97,6 +103,12 @@ Thirdly it is asked, whether this name *God* grammatically signifies the plural 
 **2.** To that which is objected, that the true presupposes the congruous; it must be said that incongruity is twofold: one is from disharmony of accidents[^8], as *Cato's is*; the other from disharmony of understandings, as when it is said: *several Peters*. The first incongruity takes away truth and falsity; but the second incongruity has falsity conjoined: and therefore, because through negation falsity is removed, and the Saints prefer to speak truly than to preserve the propriety of speech and speak less truly, therefore they deny *several gods*. It could[^9] nevertheless be said, that although this utterance *gods* is not a significative utterance according to art and imposition, it is nevertheless a significative utterance from the accommodation of usage, as *olli* for *illi*: and therefore the affirmative generates a false understanding, and the negative a true [understanding], although not grammatically.
 
 **3. 4.** To that which is objected, that *principle* belongs to one alone, and likewise *phoenix*; it must be said that to belong to one alone is in three ways. For either it is because the name is imposed from an unmultipliable form, as in proper names; and thus it removes plurality in reality and in cosignification. Or it is imposed from a form which is suited by nature to be communicated, although it is not communicated because of determination, as when[^10] it is said: *principle of creatures*. Or on account of a defect of matter, as *phoenix*; and such [a name] removes plurality according to the thing, not according to cosignification, because such a form can be cosignified, as it can be multiplied through supposits.
+
+### Scholion
+
+**I.** The question here is not about that fundamental dogma, that God is one (which was proved above, d. 2, q. 1), but about this: whether the name *God* can, by reason of the three persons, be inflected in the plural. On this subject the Holy Doctor disputes twice, namely here as to the *manner of speaking*, but below, d. 23, a. 2, q. 3, again as to the *thing* or intrinsic truth. The question discussed here, which looks rather to grammar, seems to have arisen from this, that among the Hebrews the plural is used in the word *Heloim* (cf. the 1st argument for the opposite). St. Bonaventure asserts that this is to be explained from the proper character of the Hebrew language, and St. Thomas agrees with him, *S.* I, q. 39, a. 3, ad 2.
+
+**II.** The same is taught by: Alex. of Hales, *S.* p. I, q. 50, m. 2; but the threefold distinction set down here in the body he has in the same place, m. 1. — Scotus, here q. 1, 2. — St. Thomas, here q. 1, a. 2, ad 3; *S.* I, q. 13, a. 9. — Bl. Albert, I *Sent.* d. 2, a. 22. — Peter of Tarentaise, here q. 4, a. 2. — Henry of Ghent, *S.* a. 34, q. 2, n. 28.
 
 ---
 
@@ -143,3 +155,7 @@ Thirdly it is asked, whether this name *God* grammatically signifies the plural 
 [^10]: **La.** Supplevimus ex mss. et primis sex edd. *cum*. In fine responsionis antiquiores codd. cum ed. 1 *significari* pro *consignificari*.
 
     **En.** We have supplied *cum* (when) from the manuscripts and the first six editions. At the end of the response, the more ancient codices with edition 1 [read] *significari* (to be signified) in place of *consignificari* (to be cosignified).
+
+## Notes
+
+**Added 2026-12-23.** the whole Scholion (I–II), p. 102, from the archive page image.

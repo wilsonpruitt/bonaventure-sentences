@@ -72,7 +72,7 @@ Propter hoc ad intelligentiam obiectorum intelligendum, sicut praenotatum est[^9
 
 *Ad 1.* Ad illud ergo quod obiicitur, quod alio est Deus, alio est Pater; dicendum, quod ablativus facit rationem dicendi vel denominandi; unde et alietas, per ablativum significata, attenditur solum quantum ad modum, non quantum ad essentiam, ut patet.
 
-*Ad 2.* Ad illud similiter quod obiicitur, quod non idem est principium distinguendi et uniendi; patet responsio, quia proprietas distinguit in eo, quod differens non essentia, sed modo; qui modus non dicit compositionem, quia transit in substantiam; nec dicit solum intellectum, quia res est et manet respectu obiecti.
+*Ad 2.* Ad illud similiter quod obiicitur, quod non idem est principium distinguendi et uniendi; patet responsio, quia proprietas distinguit in eo, quod differens non essentia[^p575-8], sed modo; qui modus non dicit compositionem, quia transit in substantiam; nec dicit solum intellectum, quia res est et manet respectu obiecti.
 
 *Ad 3.* Ad illud quod obiicitur, quod non praedicatur de substantia, nisi[^13] quod est in substantia; di-
 
@@ -141,7 +141,7 @@ For this reason, for the understanding of the objections, it must be understood,
 
 *To 1.* To that which is objected, that by one thing he is God, by another he is Father; it must be said that the ablative makes the manner of speaking or denominating; whence also the otherness signified by the ablative is regarded only as to mode, not as to essence, as is plain.
 
-*To 2.* Likewise to that which is objected, that the principle of distinguishing and of uniting is not the same; the response is plain, because property distinguishes in this — that what differs does so not by essence, but by mode; which mode does not state composition, because it passes into substance; nor does it state only an intellectual concept, because it is a thing and remains in respect to the object.
+*To 2.* Likewise to that which is objected, that the principle of distinguishing and of uniting is not the same; the response is plain, because property distinguishes in this — that what differs does so not by essence[^p575-8], but by mode; which mode does not state composition, because it passes into substance; nor does it state only an intellectual concept, because it is a thing and remains in respect to the object.
 
 *To 3.* To that which is objected, that nothing is predicated of substance unless[^13] it is in substance;
 
@@ -182,26 +182,40 @@ it must be said that it is not predicated of substance as of a subject, nor by i
 [^5]: **La.** In Magistri, c. 3. Cfr. et supra d. 6. dub. 2, et d. 19, lit. II. q. 2. ad 1.
     **En.** In the Master [Lombard], c. 3. Cf. also above d. 6, dub. 2, and d. 19, *littera* II, q. 2, ad 1.
 
-[^6]: **La.** Pro *per se vera* codd. L *quia per se nota*. Paulo inferius pro *autem* Vat. cum paucis mss. et ed. 1 *est*. Cfr. Anselm., Monolog. c. 13.
-    **En.** For *per se vera* (true through itself) codices L read *quia per se nota* (because known through itself). A little below, for *autem* (but) the Vatican edition with a few manuscripts and the first edition reads *est* (is). Cf. Anselm, *Monologion*, c. 13.
+[^6]: **La.** Pro *per se vera* codd. L O *quasi per se nota*. Paulo inferius pro *autem* Vat. cum paucis mss. et ed. 1 *est*.
 
-[^7]: **La.** Cap. 1. — Pictaviensis, qui subinde commemoratur, non est ille Petrus Pictaviensis, qui Cancellarius fuit Universitatis Parisiensis scripsitque «Quinque libros Sententiarum» (†1205), sed est Gilb. Porretanus, Episcopus quondam Pictaviensis. — Aliquanto inferius verbis *divina essentia* cod. T praefigit *in*.
-    **En.** Chapter 1. — The Poitevin who is repeatedly mentioned is not that Peter of Poitiers who was Chancellor of the University of Paris and wrote the *Five Books of Sentences* (†1205), but rather Gilbert Porreta, formerly Bishop of Poitiers. — Somewhat below, before the words *divina essentia* (divine essence) codex T prefixes *in*.
+    **En.** For *per se vera* (true through itself) codices L O read *quasi per se nota* (as if known through itself). A little below, for *autem* (but) the Vatican edition with a few manuscripts and the first edition reads *est* (is).
 
-[^8]: **La.** Sic codd. G H K R T V X Y π et alii, Vat. *distincta*. Paulo inferius pro *qui* codd. bb *quia*, et dein post *personam* Vat. interiicit *solum*.
-    **En.** Thus read codices G H K R T V X Y π and others; the Vatican edition reads *distincta* (distinct). A little below, for *qui* (which) codices bb read *quia* (because), and then after *personam* (person) the Vatican edition interjects *solum* (only).
+[^7]: **La.** Cfr. Anselm., Monolog. c. 13.
+
+    **En.** Cf. Anselm, *Monologion*, c. 13.
+
+[^8]: **La.** Cap. 1. — *Pictaviensis*, qui subinde commemoratur, non est ille Petrus Pictaviensis, qui Cancellarius fuit Universitatis Parisiensis scripsitque «Quinque libros Sententiarum», in quorum primo c. 25. seq. opinionem hic allatam impugnat († 1205), sed est Gilb. Porretanus, Episcopus quondam Pictaviensis. — Aliquanto inferius verbis *divina essentia* cod. T praefigit *in*.
+
+    **En.** Chapter 1. — The Poitevin who is repeatedly mentioned is not that Peter of Poitiers who was Chancellor of the University of Paris and wrote the *Five Books of Sentences*, in the first of which, c. 25 f., he attacks the opinion brought forward here († 1205), but rather Gilbert Porreta, formerly Bishop of Poitiers. — Somewhat below, before the words *divina essentia* (divine essence) codex T prefixes *in*.
 
 [^9]: **La.** Quaest. praeced., et d. 26. q. 2. — Paulo post pro *divina substantia* cod. bb *divina essentia*.
     **En.** The preceding question, and d. 26, q. 2. — A little after, for *divina substantia* (divine substance) codex bb reads *divina essentia* (divine essence).
 
-[^10]: **La.** Intellige: aliquid, sive entitatem relativam, quae, dum nihilo opponitur, *res* vocatur.
+[^10]: **La.** Sic codd. G H K R T V X Y ff et alii, Vat. *distincta*. Paulo inferius pro *qui* codd. I bb *quia*, et dein post *personam* Vat. interiicit *solum*.
+
+    **En.** Thus read codices G H K R T V X Y ff and others; the Vatican edition reads *distincta* (distinct). A little below, for *qui* (which) codices I bb read *quia* (because), and then after *personam* (person) the Vatican edition interjects *solum* (only).
+
+[^11]: **La.** Intellige: aliquid, sive entitatem relativam, quae, dum nihilo opponitur, *res* vocatur.
+
     **En.** Understand: something, that is, a relative entity, which, when it is opposed to nothing, is called *a thing*.
 
-[^11]: **La.** Vat., omissis vocibus *non, quia nec*, *non* particula in ante *essentia*, sic: *essentia autem nec refertur* etc. Nostra lectio est communis codd. et edd. 1, 2, 3, 4, 5. Paulo superius post *secundum eos* cod. T adiicit *tantum*. Pro *Sunt tamen in essentia divina* codd. G H K P Q S T V et alii *sed tamen in divina essentia*. In fine corp. ante *essentia* cod. T omittit *in*.
+[^12]: **La.** Vat., omissis vocibus *non, quia nec*, *non* particula in ante *essentia*, sic: *essentia autem nec refertur* etc. Nostra lectio est communis codd. et edd. 1, 2, 3, 4, 5. Paulo superius post *secundum eos* cod. T adiicit *tantum*. Pro *Sunt tamen in essentia divina* codd. G H K P Q S T V et alii *sed tamen in divina essentia*. In fine corp. ante *essentia* cod. T omittit *in*.
+
     **En.** The Vatican edition, omitting the words *non, quia nec* and the particle *non* before *in essentia*, reads thus: *but the essence is not referred* etc. Our reading is the common one of the codices and editions 1, 2, 3, 4, 5. A little above, after *secundum eos* (according to them) codex T adds *tantum* (only). For *Sunt tamen in essentia divina* (yet they are in the divine essence) codices G H K P Q S T V and others read *sed tamen in divina essentia* (but yet in the divine essence). At the end of the body, before *essentia*, codex T omits *in*.
 
-[^12]: **La.** Codd. aa bb clarius: *quia proprietas non distinguit in eo quod differunt in essentia*. Cod. M post *differens* inserit *est*.
+[^p575-8]: **La.** Codd. aa bb clarius: *quia proprietas non distinguit in eo quod differunt in essentia*. Cod. M post *differens* inserit *est*.
+
     **En.** Codices aa, bb more clearly: «because property does not distinguish in that they differ in essence». Codex M after *differens* inserts *est* (is).
 
-[^13]: **La.** Postulante contextu, ex cod. Z restituimus *nisi*. Plures codd. ut X V aa bb cc pro *nisi quod* minus bene exhibent *quod non*. Mox post *dicendum, quod* supple: *proprietas*. Dein pro *ut de subiecto* non pauci codd. perperam *vel de subiecto*, cod. L *ut substantia*.
-    **En.** As the context demands, we have restored *nisi* (unless) from codex Z. Several codices, such as X V aa bb cc, less well read *quod non* (what does not) instead of *nisi quod*. Soon after *dicendum, quod* supply *proprietas* (property). Then for *ut de subiecto* (as of a subject) not a few codices wrongly read *vel de subiecto* (or of a subject); codex L reads *ut substantia* (as substance).
+[^13]: **La.** Postulante contextu, ex cod. Z restituimus *nisi*. Plures codd. ut X Y aa bb cc pro *nisi quod* minus bene exhibent *quod non*. Mox post *dicendum, quod* supple: *proprietas*. Dein pro *ut de subiecto* non pauci codd. perperam *vel de subiecto*, cod. L *ut substantia*.
+    **En.** As the context demands, we have restored *nisi* (unless) from codex Z. Several codices, such as X Y aa bb cc, less well read *quod non* (what does not) instead of *nisi quod*. Soon after *dicendum, quod* supply *proprietas* (property). Then for *ut de subiecto* (as of a subject) not a few codices wrongly read *vel de subiecto* (or of a subject); codex L reads *ut substantia* (as substance).
+
+## Notes
+
+**Added 2026-12-23.** in n. 3 of p. 575 ([^8]) the words on Peter of Poitiers' first book; the notes [^7]–[^12] had stood one place off and were set at their printed markers, n. 2 given its own place, from the archive page image.

@@ -62,6 +62,10 @@ Item obiicitur contra illud quod ibi nulla penitus est diversitas, sicut nec sin
 
 **Respondeo:** Dicendum, quod facienda est vis in verbo[^13]. Diversitas enim attenditur quantum ad principia essentialia sive substantialia. Quia ergo in divinis quantum ad substantialia nulla cadit differentia; ideo dicit, quod nulla diversitas; ideo non sequitur, quod penitus omnimoda[^12] est[^14] identitas, nisi addatur determinatio, scilicet quoad essentialia; et sic patet illud.
 
+### Ad lectorem
+
+**AD LECTOREM.** Publicata prima huius editionis distributione, a pluribus viris eruditis observatum est, expedire, ut deinceps aliquatenus restringamus numerum notarum *criticarum*: satis iam probatum esse, editionem Vaticanam saepe et in minutiis saepissime ab antiquis codicibus dissidere; lectores autem operum S. Bonaventurae fere omnes parum curare, ut in notis ratio reddatur de parvis verborum mutationibus in textu factis, quando ipsae sensum minime tangant. Auctoritate horum virorum confirmati, saepius deinceps corrigemus huiusmodi menda et defectus Vaticanae editionis, quin in notis huius rei mentionem faciamus. Nihil tamen in textu mutabimus, nisi suffulti auctoritate antiquiorum codicum, saltem eorum quibus maior praestanda est fides.
+
 ---
 
 ## English
@@ -95,6 +99,10 @@ Likewise it is asked about what Augustine says, that it was permitted by the nec
 Likewise it is objected against [the saying] that there is no diversity at all there, as neither singularity; because if this is true, then there is every identity there: therefore [identity] of natures and of persons.
 
 **I respond:** It must be said that emphasis must be put on the word[^13]. For diversity is regarded as to essential or substantial principles. Since therefore in the divine [things] as to substantials no difference falls; therefore he says that there is no diversity; [but] therefore it does not follow that there is altogether all-encompassing[^12] [identity], nor is[^14] [it the case that] identity [is so simply], unless a determination be added, namely as to essentials; and so that [saying] is clear.
+
+### To the reader
+
+**TO THE READER.** When the first distribution of this edition had been published, it was observed by several learned men that it is expedient that from here on we somewhat restrict the number of the *critical* notes: that it has now been sufficiently proved that the Vatican edition often, and in small matters very often, departs from the ancient codices; but that almost all the readers of the works of St. Bonaventure care little that in the notes an account be given of small changes of words made in the text, when these do not at all touch the sense. Confirmed by the authority of these men, we shall from here on more often correct faults and defects of this kind in the Vatican edition without making mention of the matter in the notes. Yet we shall change nothing in the text unless supported by the authority of the older codices, at least of those to which the greater trust is to be given.
 
 ---
 
@@ -161,3 +169,5 @@ Likewise it is objected against [the saying] that there is no diversity at all t
 ## Notes
 
 This chunk contains DUB. I, DUB. II, DUB. III, and DUB. IV — the full set of four dubia for d.23. The pt1 OCR (lines 71288–71373) breaks off mid-sentence in the body of DUB. II's response at *Potest enim esse comparatio entis ad ipsum*; the continuation is taken verbatim from `raw/bonaventure_vol1_pt2_raw.txt` lines 60–141 (printed page 417). Page 417 is set in two columns in the IA OCR: column A carries the end of DUB. II's response, the DUB. III header, and the start of DUB. III's response; column B carries the rest of DUB. III's response, the DUB. IV header, and DUB. IV's body. The columns have been re-flowed into the linear order col-A-then-col-B above. The full footer apparatus from p. 417 (8 notes) is appended to the 6 surviving notes from p. 416, giving 14 total apparatus entries [^1]–[^14].
+
+**Added 2026-12-23.** the editors' notice *Ad lectorem*, printed across the foot of p. 417 below the notes, from the archive page image.

@@ -7,9 +7,9 @@ quaestio: 3
 type: quaestio
 title_la: "Utrum hic liber sive theologia sit contemplationis gratia, an ut boni fiamus, sive utrum sit scientia speculativa, an practica"
 title_en: "Whether this book, or theology, is for the sake of contemplation or that we may become good — that is, whether it is a speculative or a practical science"
-printed_pages: [12, 13]
-pdf_pages: [114, 115]
-source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 12–13"
+printed_pages: [12, 13, 14]
+pdf_pages: [114, 115, 116]
+source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 12–14"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from the IA djvu OCR (raw L10627–10906) per the Vol I recipe with all three printed pages read at the plate as arbiter of the page span, marker positions, marginalia and every apparatus digit, fresh literal English translation, four-part Scholion in both languages, full apparatus from the per-page footers (p. 12 nn. 1–6 inherited, p. 13 nn. 1–9 — 15 entries owned; p. 14's ten notes all belong to bon-sent-I-proem-q4 and this chunk's Scholion carries no anchors), p. 14's Scholion continuation re-set from the plate because the raw cascade-shatters it, marginalia trimmed from the body and transcribed in the Notes, no [?] flags (2026-08-20)"
@@ -68,6 +68,8 @@ Concedendum ergo, quod est, ut boni fiamus.
 **II.** In corp. tangitur quaestio inter scholasticos agitata, utrum theologia sit *sapientia,* quod communiter affirmatur, cfr. Alex. Hal., S. p. I. q. 1. m. 1. — Scot., I. Sent. Prolog. q. 3. — S. Thom., I. Sent. Prolog. a. 1. q. 3; S. I. q. 1. a. 6. — B. Albert., I. Sent. d. 1. a. 4. ad 1. — Richard. a Med., I. Sent. Prolog. q. 5. ad 3. — Aegid. R., I. Sent. Prolog. p. 2. q. 1. — Petr. a Tar., I. Sent. Prolog. q. 1. — Henr. Gand., S. a. 6. q. 2. — Durand., I. Sent. Prolog. q. 1. in fine.
 
 **III.** In ipsa solutione quaestionis cum Seraphico Doctore et re et modo loquendi conveniunt Alex. Hal., B. Albert., Petr. a Tar., Aegid. R., Thom. de Argentina. S. Thom. in Commentar. in Sent. loco infra cit. simpliciter dicit: Ergo (scientia sacra) non est practica, sed speculativa; in Summa vero: Comprehendit sub se utrumque, magis vero est speculativa quam practica. Haec ultima solutio parum distat a doctrina Seraphici, quod patet sic.
+
+<!-- page 14 -->
 
 1. Uterque admittit praeter scientiam speculativam et practicam tertium membrum, quod simul utrumque continet. Licet Scotus (Prolog. q. 4.) de hac divisione male sentiat, tamen fere ab omnibus et rationabiliter admittitur et bene defenditur ab Aegid. Rom. loc. cit. Ita habitus theologicae scientiae, cum sit superioris ordinis, quia fundatur in principiis fidei, quae imperatur a voluntate et involvit inclinationem in Deum, videtur esse eminenter speculativus et aliquo modo practicus; habet enim virtutem et intellectum illuminandi et affectum inflammandi. Unde saltem in sensu largo haec scientia potest appellari practica, licet ex parte *obiecti* non immediate dirigat operationem, quia ex parte *finis* de sui ratione inclinat ad amorem Dei. Pro explicatione servire potest III. Sent. d. 23. a. 1. q. 2. in corp.
 
@@ -317,3 +319,5 @@ printed page 13/14 of tom. 1". Vols II and IV have been pointing at these two le
 Nothing was repaired here.
 
 **No `[?]` flags.**
+
+**Added 2026-12-23.** the page turn to p. 14 in the Scholion, before *1. Uterque admittit*, from the archive page image.

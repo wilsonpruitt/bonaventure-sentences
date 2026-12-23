@@ -82,7 +82,7 @@ Si *voluntas est principium*, concomitante natura, sic est processio Spiritus sa
 
 ### Scholion
 
-**I.** De diversis modis volendi, quae hic tanguntur, Seraphicus in anecdota quaestione disputata: *utrum stent simul Trinitas et summa necessitas*, haec habet: «Est voluntas *accedens*, i. e. de novo adveniens; et haec non est in Deo. Est iterum voluntas *antecedens*; et haec est in Deo, sed non respectu sui, sed respectu creati, quod antecedit natura et aeternitate. Est tertio voluntas *concomitans et acceptans*; et haec est in Deo respectu sui et respectu creati; approbat enim et acceptat voluntas divina omne bonum sive creatum sive increatum, sive contingens sive necessarium».
+**I.** De diversis modis *volendi*, qui hic tanguntur, Seraphicus in anecdota quaestione disputata: *utrum stent simul Trinitas et summa necessitas*, haec habet: «Est voluntas *accedens*, i. e. de novo adveniens; et haec non est in Deo, nec respectu sui nec respectu creati propter Dei immutabilitatem et necessitatem. Est iterum voluntas *antecedens*; et haec est in Deo, sed non respectu sui, sed respectu creati, quod antecedit (supple ipse) natura et aeternitate. Est tertio voluntas *concomitans et acceptans*; et haec est in Deo respectu sui et respectu creati; approbat enim et acceptat voluntas divina omne bonum sive creatum sive increatum, sive contingens sive necessarium. Tripliciter ergo dicta necessitate et voluntate, tertius modus utriusque competit Trinitati summae, scilicet *voluntas acceptabilis* et *necessitas immutabilitatis*: voluntas, inquam, acceptans propter summam caritatem in producente et summam bonitatem in producto, quae duo necessario claudunt in se voluntatem complacentiae» etc.
 
 **II.** Quoad processionem Spiritus sancti secundum rationem voluntatis cfr. infra d. 10. a. 1. q. 1. — Circa differentiam inter generationem et spirationem cfr. infra d. 26. q. 1. et ibi Scholion.
 
@@ -144,7 +144,7 @@ If *the will is the principle*, with nature concomitant — so is the procession
 
 ### Scholion
 
-**I.** On the various modes of willing touched on here, the Seraphic in a certain disputed unpublished question — *whether the Trinity and supreme necessity stand together* — has the following: «There is *accedent* will, i.e., coming anew; and this is not in God. There is also *antecedent* will, and this is in God, but not with respect to Himself, but with respect to the created — which it antecedes in nature and in eternity. There is third the *concomitant and accepting* will, and this is in God with respect to Himself and with respect to the created; for the divine will approves and accepts every good — whether created or uncreated, whether contingent or necessary».
+**I.** On the various modes of willing touched on here, the Seraphic in a certain disputed unpublished question — *whether the Trinity and supreme necessity stand together* — has the following: «There is *accedent* will, i.e., coming anew; and this is not in God, neither with respect to Himself nor with respect to the created, on account of God's immutability and necessity. There is also *antecedent* will, and this is in God, but not with respect to Himself, but with respect to the created — which He (supply: Himself) antecedes in nature and in eternity. There is third the *concomitant and accepting* will, and this is in God with respect to Himself and with respect to the created; for the divine will approves and accepts every good — whether created or uncreated, whether contingent or necessary. Necessity and will being therefore spoken of in three ways, the third mode of each befits the supreme Trinity, namely *acceptable will* and the *necessity of immutability*: a will, I say, which accepts on account of the supreme charity in the one producing and the supreme goodness in the one produced, which two necessarily enclose in themselves the will of complacency» etc.
 
 **II.** On the procession of the Holy Spirit according to the account of will, see below d. 10, a. 1, q. 1. — On the difference between generation and spiration, see below d. 26, q. 1, and the Scholion there.
 
@@ -239,3 +239,7 @@ If *the will is the principle*, with nature concomitant — so is the procession
 [^21]: **La.** Revocamus ex vetustioribus mss. et ed. I in Vat. et cod. cc omissum *quod obiicitur* et paulo infra substituimus *coniunctione* loco *communicatione*. Circa finem solutionis cod. B *adminiculo* pro *adiuvante*.
 
     **En.** We restore from the older manuscripts and the first edition the phrase *quod obiicitur* ("which is objected"), omitted in the Vatican edition and codex *cc*, and a little below we substitute *coniunctione* ("conjunction") for *communicatione* ("communication"). Near the end of the solution, codex *B* [reads] *adminiculo* ("by the help") for *adiuvante* ("helping").
+
+## Notes
+
+**Added 2026-12-23.** three passages left out of the quotation in Scholion I, p. 128, from the archive page image.

@@ -11,7 +11,7 @@ title_en: "In what relation that ablative is construed when it is said: The Fath
 printed_pages: [559, 560, 561]
 pdf_pages: [149, 150, 151]
 source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 559–561"
-has_scholion: false
+has_scholion: true
 has_apparatus: true
 line_start: 14247
 line_end: 14434
@@ -86,6 +86,14 @@ Concedendae ergo sunt rationes ad hoc inductae, quia ablativus habet aliquo modo
 
 *Ad 5.* Ad illud quod ultimo obiicitur, quod forma praecedit illud cuius est forma; dicendum, quod loquitur de forma, secundum quod habet rationem causae, quia sic praecedit; sed ablativus cadit a ratione causalitatis, quia construitur per modum effectus formalis. Patet ergo, quod quodam modo est ibi ratio formae, quodam modo ratio signi; et in hoc patet responsio ad omnia quaesita.
 
+### Scholion
+
+**I.** Sententiam S. Doctoris de hac quaestione sic explicat Petrus a Tar. (hic q. 1. a. 1.): «Ablativus dicit habitudinem *effectus* secundum rem, habitudinem vero *formae* solum secundum modum significandi, scilicet secundum denominationem, sicut cum dicitur: isti loquuntur verbo, vel currunt cursu, vel agunt actione. Idem quippe significatur per verbum et ablativum, sed per ablativum ut qualitas denominans, per verbum ut actus a supposito egrediens; sicut cum dicitur: Pater dicit Verbum vel diligit Spiritum S. Utrumque enim dicit et actum notionalem et personam, quae quasi forma denominans significatur, cum additur nomen personae».
+
+**II.** Solut. ad 1. eruitur ex duplici distinctione. Prima est circa locutionem *alio a se*, quatenus intelligitur vel *aliud in essentia*, vel *alius in persona*. Secunda (sumta ex Hugone) est circa duplicem *modum*, quo aliquis aliquem amat, scil. vel amore, quem amans ut accidens et aliud a se producit, vel amore essentiali, qui est idem ac amans. — Solutiones, quae sequuntur, supponunt, quod in Patre et Filio est duplex amor, *essentialis* et *notionalis*, quorum modorum alter intelligi potest sine altero, licet non realiter in his personis distinguantur.
+
+Auctores alios vide in Scholio praecedenti.
+
 ---
 
 ## English
@@ -147,6 +155,14 @@ The reasons brought forward to this effect are therefore to be conceded, since t
 
 *To 5.* To what is objected last, that form precedes that of which it is the form; it must be said that he is speaking of form according as it has the relation of cause, because thus it precedes; but the ablative falls away from the relation of causality, because it is construed in the manner of a formal effect. It is plain, therefore, that in some way there is here the relation of form, in some way the relation of a sign; and in this lies the response to all that has been asked.
 
+### Scholion
+
+**I.** The opinion of the Holy Doctor on this question is thus explained by Peter of Tarentaise (here q. 1, a. 1): «The ablative states the relation of an *effect* according to the thing, but the relation of a *form* only according to the mode of signifying, namely according to denomination, as when it is said: these speak by a word, or run by a running, or act by an action. For the same thing is signified by the verb and the ablative, but by the ablative as a denominating quality, by the verb as an act going forth from the supposit; as when it is said: the Father speaks the Word or loves the Holy Spirit. For each states both the notional act and the person, which is signified as it were as a denominating form, when the name of the person is added».
+
+**II.** The solution to 1 is drawn from a twofold distinction. The first concerns the locution *by another than himself*, inasmuch as there is understood either *another thing in essence*, or *another in person*. The second (taken from Hugh) concerns the twofold *mode* in which someone loves someone, namely either by a love which the lover produces as an accident and as something other than himself, or by an essential love, which is the same as the lover. — The solutions which follow suppose that in the Father and the Son there is a twofold love, *essential* and *notional*, of which modes the one can be understood without the other, although they are not really distinguished in these persons.
+
+For other authors see the preceding Scholion.
+
 ---
 
 ## Apparatus
@@ -175,3 +191,6 @@ The reasons brought forward to this effect are therefore to be conceded, since t
 [^8]: **La.** Non invenitur in Hugone, sed in opusculo impresso inter opera Richardi a S. Vict., cui titulus: *Quomodo Spiritus sanctus est amor Patris et Filii*, ubi legitur: «Similiter quod Pater Spiritu sancto diligere dicitur, non sic intelligitur, quasi Spiritus sanctus auctor et origo existat dilectionis, quae Pater est, et pro arbitrio amat quod amat, sed quod Pater eam dilectionem, qua Filius diligitur et Spiritus sanctus est, spirat et illius auctor et origo existat... Animus humanus amor non est, sed ab ipso amor procedit, et ideo se ipso non diligit, sed amore, qui a se ipso procedit. Pater vero amor est, et Spiritus sanctus eius amor est, et ideo Pater diligit se ipso, diligit Spiritu sancto; diligit se ipso amore, diligit suo amore... Si recte diligere diceris amore, qui de te procedit, cur Pater et Filius non recte dicantur diligere amore, qui ex ipsis procedit? Haeccine, frater, est illa quaestio, quam insolubilem putant, insolubilem et dicunt et scribunt?»
     **En.** It is not found in Hugh, but in a little work printed among the works of Richard of St. Victor, with the title *In what manner the Holy Spirit is the love of the Father and the Son*, where it reads: «Likewise, that the Father is said to love by the Holy Spirit is not understood as if the Holy Spirit existed as the author and origin of the love which the Father is, and at his pleasure loves what he loves, but rather that the Father spirates that love by which the Son is loved and which the Holy Spirit is, and is its author and origin... The human soul is not love, but love proceeds from it, and therefore it does not love by itself, but by the love which proceeds from itself. But the Father is love, and the Holy Spirit is his love, and therefore the Father loves by himself, he loves by the Holy Spirit; he loves by himself by love, he loves by his own love... If you are rightly said to love by the love which proceeds from you, why may not the Father and the Son rightly be said to love by the love which proceeds from them? Is this, brother, that question which they reckon insoluble, and call and write of as insoluble?»
 
+## Notes
+
+**Added 2026-12-23.** the whole Scholion (I–II), p. 561, from the archive page image.

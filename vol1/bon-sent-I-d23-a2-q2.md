@@ -52,11 +52,11 @@ Secundo quaeritur de numeratione illius nominis *essentia*. Et quod non numeretu
 
 > **Conclusio.** *Essentia non numeratur in divinis, quia una eademque natura non numerata est in tribus personis.*
 
-**Respondeo:** Dicendum, quod in omni substantia, cuius est esse et operari, necessario intelligimus naturam et habentem naturam. Cum ergo hoc[^10] sit in Deo, intelligimus in Deo naturam et habentem naturam. Et naturam dicimus substantiam vel essentiam; habentem naturam dicimus personam. Quoniam[^11] ergo in creatura rationali contingit, unam personam habere plures naturas, scilicet corporalem et spiritualem: sic a contrario sensu in Deo propter summam simplicitatem contingit, unam naturam
+**Respondeo:** Dicendum, quod in omni substantia, cuius est esse et operari, necessario intelligimus naturam et habentem naturam. Cum ergo hoc[^10] sit in Deo, intelligimus in Deo naturam et habentem naturam. Et naturam dicimus substantiam vel essentiam; habentem naturam dicimus personam. Quoniam[^11] ergo in creatura rationali contingit, unam personam habere plures naturas, scilicet corporalem et spiritualem: sic a contrario sensu in Deo propter summam
 
 <!-- page 414 -->
 
-haberi a pluribus, quoniam contingit eam haberi alio et alio modo; et hoc non potest esse ab eodem.
+simplicitatem contingit, unam naturam haberi a pluribus, quoniam[^p414-1] contingit eam haberi alio et alio modo; et hoc non potest esse ab eodem.
 
 Quia ergo una tantum est natura habita et non numerata, ideo tantum dicitur una substantia et essentia; quia vero plures habentes, ideo plures personae, nulla omnino repugnantia existente.
 
@@ -64,9 +64,9 @@ Quia ergo una tantum est natura habita et non numerata, ideo tantum dicitur una 
 
 1. Ad illud ergo quod obiicitur de essentia per hoc quod Augustinus dicit: *Haec tria*; dicendum, quod minus expresse loquitur et improprie; et ideo verbum eius est exponendum.
 
-2. 3. Ad illud quod obiicitur, quod ideo tres personae, quia *persona* est commune, et quilibet est persona etc.; dicendum, quod non dicit totam rationem, sed partem quantum ad verbum exterius; ideo oportet intelligere, quod ibi additur: quia est commune quod distinguitur. Unde Pater est persona et Filius est persona, non eadem, sed alia.
+2. 3. Ad illud quod obiicitur, quod ideo tres personae[^p414-2], quia *persona* est commune, et quilibet est persona etc.; dicendum, quod non dicit totam rationem, sed partem quantum ad verbum exterius; ideo oportet intelligere, quod ibi[^p414-3] additur: quia est commune quod distinguitur. Unde Pater est persona et Filius est persona, non eadem, sed alia.
 
-4. Ad ultimum quod obiicitur, dicendum, quod *ens* aliquando dicitur substantive, et sic non trahit numerum aliunde; aliquando tenetur adiective, et sic trahit numerum a supposito, et sic non numeratur forma; et hoc modo non sequitur, quod sint plures entitates, nec de hoc verbo *sunt*, quod plura esse.
+4. Ad ultimum quod obiicitur, dicendum, quod *ens* aliquando dicitur substantive, et sic non trahit numerum aliunde; aliquando[^p414-4] tenetur adiective, et sic trahit numerum a supposito, et sic non numeratur forma; et hoc modo non sequitur, quod sint plures entitates, nec de hoc verbo *sunt*, quod plura esse.
 
 ### Scholion
 
@@ -74,7 +74,7 @@ Quia ergo una tantum est natura habita et non numerata, ideo tantum dicitur una 
 
 **II.** In solut. ad 4. verba: «Non trahit numerum aliunde» sic intelligenda sunt: cum *ens* in genere masculino iam significat suppositum, a se, non ab alio supposito, trahit numerum. Sed *ens* in genere neutro non significat suppositum, sed essentiam seu formam; unde si ipsi adiunguntur termini numerales sive partitivi, ut *aliud*, *alterum*, multiplicatio significatur essentiae sive formae, quod in divinis est omnino falsum.
 
-**III.** Alex. Hal., S. p. I. q. 49. m. 3. — S. Thom., I. Sent. d. 25. q. 1. a. 4; S. I. q. 39. a. 1. 2. — B. Albert., de hac et seq. hic a. 6. 7. — Petr. a Tar., hic q. 2. a. 3. — Richard. a Med., hic a. 2. q. 3. — Dionys. Carth., hic q. 2.
+**III.** Alex. Hal., S. p. I. q. 49. m. 3. — S. Thom., I. Sent. d. 25. q. 1. a. 4; S. I. q. 39. a. 1. 2. — B. Albert., de hac et seq. hic a. 6. 7. — Petr. a Tar., hic q. 2. a. 3. — Richard. a Med., hic a. 2. q. 3. — Dionys. Carth., hic q. 2. in fine.
 
 ---
 
@@ -102,7 +102,7 @@ Secondly it is asked concerning the numeration of that name *essence*. And that 
 
 > **Conclusion.** *Essence is not numbered in the divine, since one and the same nature, [being] not numbered, is in the three persons.*
 
-**I respond:** It must be said that in every substance, whose [property] it is to be and to operate, we necessarily understand the nature and the having-of-nature. Since therefore this[^10] is the case in God, we understand in God a nature and one having a nature. And we call the nature *substance* or *essence*; the one having the nature we call *person*. Since[^11] therefore in the rational creature it happens that one person has several natures, namely a corporeal and a spiritual: so by contrary sense in God, on account of [his] supreme simplicity, it happens that one nature is had by several, since it happens to be had in one and another mode; and this cannot be from the same [supposit].
+**I respond:** It must be said that in every substance, whose [property] it is to be and to operate, we necessarily understand the nature and the having-of-nature. Since therefore this[^10] is the case in God, we understand in God a nature and one having a nature. And we call the nature *substance* or *essence*; the one having the nature we call *person*. Since[^11] therefore in the rational creature it happens that one person has several natures, namely a corporeal and a spiritual: so by contrary sense in God, on account of [his] supreme simplicity, it happens that one nature is had by several, since[^p414-1] it happens to be had in one and another mode; and this cannot be from the same [supposit].
 
 Since therefore there is only one nature [that is] had and not numbered, therefore only one substance and essence is spoken of; but since [there are] several having [the nature], therefore [there are] several persons, with no incompatibility at all existing.
 
@@ -110,9 +110,9 @@ Since therefore there is only one nature [that is] had and not numbered, therefo
 
 1. To that, then, which is objected concerning *essence* through what Augustine says: *These three*; it must be said that he is speaking less expressly and improperly; and therefore his word is to be interpreted.
 
-2. 3. To that which is objected, that [there are] therefore three persons, because *person* is common, and each one is a person etc.; it must be said that he is not stating the whole reason, but [only] a part as regards the outward word; therefore one must understand that it is added there: because what is common is what is distinguished. Whence the Father is person and the Son is person, not the same [person], but another.
+2. 3. To that which is objected, that [there are] therefore three persons[^p414-2], because *person* is common, and each one is a person etc.; it must be said that he is not stating the whole reason, but [only] a part as regards the outward word; therefore one must understand that it is added there[^p414-3]: because what is common is what is distinguished. Whence the Father is person and the Son is person, not the same [person], but another.
 
-4. To the last [argument] which is objected, it must be said that *being* (*ens*) is sometimes said substantively, and so it does not draw number from elsewhere; sometimes it is taken adjectivally, and so it draws number from the supposit, and so the form is not numbered; and in this mode it does not follow that there are several entities, nor [from] this verb *they are*, that [there are] several to-be's.
+4. To the last [argument] which is objected, it must be said that *being* (*ens*) is sometimes said substantively, and so it does not draw number from elsewhere; sometimes[^p414-4] it is taken adjectivally, and so it draws number from the supposit, and so the form is not numbered; and in this mode it does not follow that there are several entities, nor [from] this verb *they are*, that [there are] several to-be's.
 
 ### Scholion
 
@@ -120,7 +120,7 @@ Since therefore there is only one nature [that is] had and not numbered, therefo
 
 **II.** In the solution to [argument] 4, the words «It does not draw number from elsewhere» are to be understood thus: since *ens* in the masculine gender already signifies a supposit, it draws number from itself, not from another supposit. But *ens* in the neuter gender does not signify a supposit, but the essence or form; whence if numerical or partitive terms — such as *aliud*, *alterum* — are joined to it, multiplication of essence or form is signified, which in divine matters is altogether false.
 
-**III.** Alex. of Hales, *S.* p. I, q. 49, m. 3. — St. Thomas, I *Sent.* d. 25, q. 1, a. 4; *S.* I, q. 39, a. 1–2. — Bl. Albert, on this and the following, here a. 6, 7. — Peter of Tarentaise, here q. 2, a. 3. — Richard of Mediavilla, here a. 2, q. 3. — Dionys. the Carthusian, here q. 2.
+**III.** Alex. of Hales, *S.* p. I, q. 49, m. 3. — St. Thomas, I *Sent.* d. 25, q. 1, a. 4; *S.* I, q. 39, a. 1–2. — Bl. Albert, on this and the following, here a. 6, 7. — Peter of Tarentaise, here q. 2, a. 3. — Richard of Mediavilla, here a. 2, q. 3. — Dionys. the Carthusian, here q. 2, at the end.
 
 ---
 
@@ -171,3 +171,23 @@ Since therefore there is only one nature [that is] had and not numbered, therefo
 [^11]: **La.** Sequimur plurimos codd. et ed. 1 substituendo *Quoniam* pro *Quomodo*, et paulo infra post *sic* expungendo *et*.
 
     **En.** We follow very many codices and edition 1 in substituting *Quoniam* ("Since") in place of *Quomodo* ("How"), and a little below, after *sic*, in expunging *et* ("and").
+
+[^p414-1]: **La.** Maior numerus mss. cum ed. 1 *quoniam* loco *quia*. Paulo infra post *Quia ergo* auctoritate antiquiorum codd. et ed. 1 posuimus cohaerenter cum praecedentibus *una* pro *eadem*. Mox post *essentia* codd. aa bb repetunt *et non numerata*, et post *ideo plures* cod. K addit *dicuntur*.
+
+    **En.** The greater number of the manuscripts with ed. 1 reads *quoniam* in place of *quia* ("since", "because"). A little below, after *Quia ergo*, on the authority of the older codices and ed. 1 we have put, coherently with what precedes, *una* ("one") for *eadem* ("the same"). Soon after *essentia* codices aa bb repeat *et non numerata* ("and not numbered"), and after *ideo plures* codex K adds *dicuntur* ("are said").
+
+[^p414-2]: **La.** Ex codd. K P Q aa et ed. 1 adiecimus *personae*, et mox ex cod. H et ed. 1 pro *quaelibet* substituimus *quilibet*, scil. Pater et Filius et Spiritus sanctus, sicuti in *tertia* obiectione exhibetur; proponit siquidem S. Doctor breviter *secundam* et *tertiam* obiectionem. Quo attento, et lectio in textum recepta vera comprobatur (ex ipsis obiectionum verbis), et ratio insinuatur diversarum in mss. existentium lectionum. Nam praeter lectionem iam ex Vat. allatam ab aliquibus codd. ut A T ponitur *ideo* pro *quilibet*, ab aliis pro *quilibet*, *est persona*, immo in codd. P Q verba *et quilibet est persona* simpliciter omittuntur.
+
+    **En.** From codices K P Q aa and ed. 1 we have added *personae* ("persons"), and soon after, from codex H and ed. 1, for *quaelibet* we have substituted *quilibet* ("each one"), namely the Father and the Son and the Holy Spirit, as is set out in the *third* objection; for the Holy Doctor briefly puts forward the *second* and *third* objection. When this is attended to, both the reading received into the text is proved true (from the very words of the objections), and the reason is suggested for the diverse readings existing in the manuscripts. For besides the reading already cited from the Vatican edition, by some codices, as A T, *ideo* ("therefore") is put for *quilibet*, by others for *quilibet*, *est persona* ("is a person"); indeed in codices P Q the words *et quilibet est persona* ("and each one is a person") are simply omitted.
+
+[^p414-3]: **La.** August., VII. de Trin. c. 4-6, ubi haec propositio continetur quoad sensum in his, quae ibi dicit contra Sabellium, qui locus a Magistro habetur in cap. 4. Clarius adhuc ab August. in c. 5. et 6. explanatur, quod persona dicit aliquid commune quod *distinguitur*, essentia vero commune aliquid indistinctum. — In fine responsionis post *alia* Vat. cum cod. cc minus apte et contra antiquiores codd. cum ed. 1 addit *et alia*.
+
+    **En.** Augustine, *On the Trinity* VII, c. 4–6, where this proposition is contained as to the sense in what he there says against Sabellius, which place is had by the Master in c. 4. It is explained yet more clearly by Augustine in c. 5 and 6, that *person* says something common which *is distinguished*, but *essence* something common [that is] undistinguished. — At the end of the response, after *alia* ("another"), the Vatican edition with codex cc, less aptly and against the older codices with ed. 1, adds *et alia* ("and another").
+
+[^p414-4]: **La.** Plurimi codd. cum ed. 1 minus congruenter *alio modo* pro *aliquando*. In fine responsionis auctoritate codd. H P Q Z aa supplevimus *sunt*, quod contextus omnino exigit.
+
+    **En.** Very many codices with ed. 1, less fittingly, read *alio modo* ("in another way") for *aliquando* ("sometimes"). At the end of the response, on the authority of codices H P Q Z aa, we have supplied *sunt* ("they are"), which the context altogether requires.
+
+## Notes
+
+**Added 2026-12-23.** nn. 1–4 of p. 414 and the last words of the Scholion; the page turn set at its exact word, from the archive page image.

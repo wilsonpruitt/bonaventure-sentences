@@ -11,7 +11,7 @@ title_en: "Whether a plurality of persons is to be posited in God"
 printed_pages: [53, 54]
 pdf_pages: [155, 156]
 source: "S. Bonaventurae, Opera Omnia, Tomus I (Quaracchi, 1882), pp. 53–54"
-has_scholion: false
+has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 16890-17108), fresh literal English translation, full apparatus from raw OCR (18 entries from p.52-54 footer blocks), [?] flags on ambiguous spots (2026-05-10 d.1-d.10 rechunk pipeline from-scratch); 2026-05-10 Bucket 1 PDF verification — p.53-54 footer entries confirmed against 600dpi PDF eyes-on (raw/vision/vol1/p-053.png + p-054.png); 2 corrections (fn14 ferme→fere; fn17 unitas→nulla resolved [?]), 1 [?] flag resolved"
 format_version: 1
@@ -63,6 +63,12 @@ Secundo quaeritur, utrum sit ponere in Deo personarum pluralitatem. Et quod sic,
 
 4. Ad illud quod obiicitur, quod in primo est status; dicendum, quod sicut in essentiis una est essentia prima, a qua sunt aliae et ad quam, sic et[^17] in personis est una persona, a qua sunt aliae et ad quam; et in illa est status originis, quia illa a nullo, et haec est persona Patris. Unde Augustinus[^18] illi personae appropriat unitatem, dicens: « In Patre unitas » etc.
 
+### Scholion
+
+**I.** Infra d. 3. p. I. q. 4. S. Doctor docet, mysterium sanctissimae Trinitatis sola fide cognosci posse. Inde patet, quo sensu argumenta rationis in hac quaestione et alibi allata intelligenda sint, scil. non ut stricte demonstrativa, sed tantum ut persuasiva sive probabilia per quandam congruentiam ex principiis fidei resultantem. Scot. hic q. 7. diffuse de valore horum argumentorum disputat et inter alia etiam argumentum hic secundo loco positum refellere nititur. — Quoad argumentum ex quarta suppositione sumtum cfr. infra d. 28. q. 1. — Quot modis sacra Scriptura doceat personarum pluralitatem in Deo, breviter docetur infra, hic dub. 8. — Eadem fere argumenta exhibent Alex. Hal. (qui diffuse hanc materiam tractat, et ex quo, teste Dionysio Carth., plurima posteriorum doctorum argumenta sumta videntur), S. Thom., Richard., qui addit quintum argumentum, aliique.
+
+**II.** S. Bonav., Breviloq. p. I. c. 2; Itiner. mentis c. 6; Hexaëm. Serm. 11. et 21. — Alex. Hal., S. p. I. q. 14. m. 1. 5. 6. — Scot., hic q. 4. 7; Report. hic q. 5. — S. Thom., hic q. 1. a. 4; S. I. q. 30. a. 1. 2; S. c. Gent. IV. c. 26; Quodl. 7. a. 6. — B. Albert. M., hic a. 20; S. p. I. tr. 6. q. 29. a. 2. m. 1. — Petr. a Tar., hic q. 2. a. 1. — Richard. a Med., hic a. 2. q. 1. — Aegid. R., hic 2. princ. q. 1. — Henr. Gand., S. a. 53. q. 8. — Durand., hic q. 4. — Dionys., hic q. 5. — Biel, hic q. 11.
+
 ---
 
 ## English
@@ -102,6 +108,12 @@ Secondly it is asked whether a plurality of persons is to be posited in God. And
 3. To that which is objected, that plurality is repugnant to simplicity; it must be said that there is a certain plurality by *addition*; and this is repugnant; another by *origin*; and this neither adds nor composes nor is repugnant to simplicity, but rather to solitude; and so it is in divine matters, as will be clear below[^16].
 
 4. To that which is objected, that rest is in the first; it must be said that just as among essences there is one first essence, from which the others are and toward which, so also[^17] among the persons there is one person, from which the others are and toward which; and in him is the rest of origin, because he is from no one, and this is the person of the Father. Hence Augustine[^18] appropriates to that person unity, saying: "In the Father is unity," etc.
+
+### Scholion
+
+**I.** Below, d. 3, p. I, q. 4, the Holy Doctor teaches that the mystery of the most holy Trinity can be known by faith alone. Hence it is clear in what sense the arguments of reason brought forward in this question and elsewhere are to be understood, namely not as strictly demonstrative, but only as persuasive or probable through a certain congruence resulting from the principles of faith. Scotus, here q. 7, disputes at length on the worth of these arguments, and among other things strives to refute also the argument placed here in the second place. — As to the argument taken from the fourth supposition cf. below, d. 28, q. 1. — In how many ways sacred Scripture teaches a plurality of persons in God is briefly taught below, here dub. 8. — Almost the same arguments are set out by Alex. of Hales (who treats this matter at length, and from whom, on the testimony of Dionysius the Carthusian, very many arguments of the later doctors seem to have been taken), St. Thomas, Richard, who adds a fifth argument, and others.
+
+**II.** St. Bonaventure, *Breviloquium* p. I, c. 2; *Itinerarium mentis* c. 6; *Hexaëmeron*, Serm. 11 and 21. — Alex. of Hales, *S.* p. I, q. 14, m. 1, 5, 6. — Scotus, here q. 4, 7; *Report.* here q. 5. — St. Thomas, here q. 1, a. 4; *S.* I, q. 30, a. 1, 2; *S. c. Gent.* IV, c. 26; *Quodl.* 7, a. 6. — Bl. Albert the Great, here a. 20; *S.* p. I, tr. 6, q. 29, a. 2, m. 1. — Peter of Tarentaise, here q. 2, a. 1. — Richard of Mediavilla, here a. 2, q. 1. — Giles of Rome, here 2nd princ., q. 1. — Henry of Ghent, *S.* a. 53, q. 8. — Durandus, here q. 4. — Dionysius, here q. 5. — Biel, here q. 11.
 
 ---
 
@@ -182,3 +194,7 @@ Secondly it is asked whether a plurality of persons is to be posited in God. And
 [^18]: **La.** Libr. I. *de Doctr. christ.* c. 5. n. 5: *In Patre unitas, in Filio aequalitas, in Spiritu S. unitatis aequalitatisque concordia*.
 
     **En.** Book I, *On Christian Doctrine*, c. 5, n. 5: *In the Father is unity, in the Son equality, in the Holy Spirit the concord of unity and equality*.
+
+## Notes
+
+**Added 2026-12-23.** the whole Scholion (I–II), p. 54, from the archive page image.

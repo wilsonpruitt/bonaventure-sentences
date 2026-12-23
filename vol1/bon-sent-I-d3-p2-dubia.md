@@ -30,7 +30,7 @@ format_version: 1
 
 In parte ista circa litteram quaeritur de hoc quod dicit: *Imago Dei permanet*. Contra: Psalmus[^1]: *Domine, in civitate imaginem ipsorum ad nihilum rediges*.
 
-**Respondeo:** Imago dicitur dupliciter: quantum ad substantiale esse; et haec[^2] respicit trinitatem[^3] potentiarum et ordinem et aequalitatem, et sic semper permanet; alio modo prout supra esse addit bene esse[^4], ut decorem et honorem; et haec[^5] potest perdi, quia *homo, cum in honore esset, non intellexit*[^6].
+**Respondeo:** Imago dicitur dupliciter: quantum ad substantiale esse; et haec[^5] respicit trinitatem potentiarum et ordinem et aequalitatem, et sic semper permanet; alio modo prout supra esse addit bene esse, ut decorem et honorem; et haec potest perdi, quia *homo, cum in honore esset, non intellexit*[^6].
 
 ### Dub. II.
 
@@ -78,7 +78,7 @@ Item quaeritur de hoc quod dicit, quod intellexit, Deum habere sapientiam, quae 
 
 In this part concerning the text, a question is raised about what he says: *The image of God remains*. On the contrary, the Psalm[^1]: *Lord, in the city you will reduce their image to nothing*.
 
-**Respondeo:** "Image" is said in two ways: with respect to substantial being; and this[^2] regards the trinity[^3] of powers, their order, and their equality, and in this way it always remains; in another way, insofar as it adds to being a well-being[^4], such as beauty and honor; and this[^5] can be lost, since *man, when he was in honor, did not understand*[^6].
+**Respondeo:** "Image" is said in two ways: with respect to substantial being; and this[^5] regards the trinity of powers, their order, and their equality, and in this way it always remains; in another way, insofar as it adds to being a well-being, such as beauty and honor; and this can be lost, since *man, when he was in honor, did not understand*[^6].
 
 ### Dub. II.
 
@@ -127,18 +127,6 @@ Likewise it is asked about what he says, that he understood that God has wisdom,
 [^1]: **La.** Ps. 72, 20, ubi Vulgata post *civitate* addit *tua* et loco *ipsorum* cum Vat. habet *eorum*.
 
     **En.** Ps. 72:20, where the Vulgate adds *tua* ("your") after *civitate* and, in place of *ipsorum*, has with the Vatican edition *eorum* ("of them").
-
-[^2]: **La.** Vat. *et*, sed obstant plurimi codd. cum ed. 1.
-
-    **En.** The Vatican edition reads *et* ("and"), but very many codices, with ed. 1, stand against [that reading].
-
-[^3]: **La.** Codd. M aa bb non inepte adiiciunt *tria*.
-
-    **En.** Codd. M, aa, bb not unfittingly add *tria* ("three").
-
-[^4]: **La.** Cod. IY hic addunt *bene et cum subnexis cohaerenter*.
-
-    **En.** Codices I, Y here add *bene et cum subnexis cohaerenter* ("well, and coherently with what follows").
 
 [^5]: **La.** Vat. hic et paulo infra *hoc*, sed minus bene et contra plures mss. et ed. 1.
 
@@ -215,3 +203,7 @@ Likewise it is asked about what he says, that he understood that God has wisdom,
 [^23]: **La.** Ed. 1 *non immediate*. — Cfr. de hoc dubio d. 32. a. 2. q. 1.
 
     **En.** Ed. 1 reads *non immediate* ("not immediately"). — Cf. on this doubt, d. 32, a. 2, q. 1.
+
+## Notes
+
+**Corrected 2026-12-23.** Three notes printed on p. 93 (nn. 4–6) that stood here as [^2]–[^4] were moved to the preceding question (a. 2, q. 3), whose text they belong to, and [^5] was set at the first *haec*, from the archive page image.
