@@ -201,8 +201,6 @@ These things it behooved to be preached first, and among the first things penanc
 **Apparatus split.** 16 footnotes total, all anchored in this chunk's body: p. 582 → [^1]– (Quaracchi nn. 1–7 plus the Gregorius/Prudentius note printed in the right footer column); p. 583 → [^9]–[^16] (Quaracchi nn. 1–8). The scholion carries no numbered footer notes.
 
 **`[?]` flags.**
-- [^7]: the OCR/band reading of the cross-references after `Vers. 11` is garbled (raw renders `Seq. locus Hebr. est Eph. 11, 1; tertius 3`). Reconstructed as `Seq. locus est Hebr. 11, 1; tertius Eph. 3` from the body sequence (1 Cor 3:11 → ad Hebraeos undecimo → ad Ephesios tertio); the exact verse of the third (Ephesians) citation is not fully legible.
--  anchor position: no superscript marker is legible in the body at the Gregorius/Prudentius citations, and the printed footer number reads "17" (anomalous for a per-page restart). The note (which covers both the Gregorius *Moralia* quotation and the following Prudentius verse) is anchored at the close of the Gregorius quotation (`…humilitatis fundamenta non curas»`); exact marker placement is uncertain.
 - [^2]: `Damasc.` (attribution of the interlinear gloss reading) is legible but unusual for a gloss on Hebrews; transcribed as printed.
 - Scholion, part I: the tail of the Richard-of-Middleton reference (`supra d. 14. a. 10. q. 1. ad 1`) and the abbreviation `S. III.` (taken as *Summa* III, i.e. Aquinas ST III q. 84) sit at the two-column seam where left-column line-ends and right-column part II interleave in the OCR; cross-references reconstructed from the 450 dpi p. 584 bands (L-0 left column + R-0 right column) but some sub-locators are only partially legible.
 

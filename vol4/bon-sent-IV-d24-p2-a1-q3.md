@@ -193,8 +193,6 @@ And thus it is clear that there is there an order of congruity, not of necessity
 
 **`[?]` flags:**
 1. **[^6] (p. 625 note 5 tail):** the note is cut off at the foot of p. 625 in both the OCR and the 450 dpi band, ending at "*…quod qui ignoranter per*" immediately above the catchword "S. Bonav. — Tom. IV."; the completion (probably "*per saltum …*") is not legible. Rendered as far as visible with an ellipsis; resolve at the 600 dpi decade-polish pass.
-2. **[^10] (p. 626 note 1):** a codex-variant note (*perficiatur / proficiatur / demum*) partly clipped where the left footer column meets the gutter; reconstructed from overlapping L/R bands with gaps marked "[…]".
-3. **[^11] (p. 626 note 2):** longer codex-variant note (*id est, rectum ordinem habet… / et prima / cum sic prima…*) similarly clipped and reconstructed with "[…]" gaps.
 
 Flags 2–3 are textual-variant apparatus (no bearing on the body sense); flag 1 is a genuine page-foot truncation. All three to be cleared with a 600 dpi eyes-on pass at the d.21–d.30 polish-blocker gate.
 

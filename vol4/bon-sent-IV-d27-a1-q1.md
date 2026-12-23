@@ -211,7 +211,6 @@ On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 1
 
 **Apparatus count: 10 footnotes** — p. 675 notes 2–6 (5), p. 676 notes 1–5 (5). Per-page numbering restarts (Quaracchi convention), so markers are page-prefixed (`p675-`, `p676-`). **Shared-page split:** p. 675's footer **note 1 is claimed by the d.27 divisio chunk** (its marker sits in the DIVISIO TEXTUS: *In secunda… confirmat*), not here — verify at the seam when that chunk is promoted.
 
-**[?] flags:**
 
 **Added 2026-12-23.** Section III of the scholion, p. 677. From the archive page image.
 

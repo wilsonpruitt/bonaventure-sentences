@@ -227,6 +227,5 @@ On the 3rd question, besides the places cited: B. Albert, here a. 10. — Richar
 
 **Apparatus count: 15 footnotes** — p. 661 notes 4–5 (2), p. 662 notes 1–12 (12), p. 663 note 1 (1). Per-page numbering restarts (Quaracchi convention), so markers are page-prefixed (`p661-`, `p662-`, `p663-`). **Shared-page split:** p. 661's footer notes **1–3 are claimed by the d.26 divisio chunk**, not here (verify at the seam when that chunk is promoted); p. 663's footer notes **2–8 belong to `bon-sent-IV-d26-a1-q2`** (QUAESTIO II).
 
-**[?] flags:**
 
 **Settled 2026-12-23.** Scholion III (p. 663): *rem tangit*, from the archive page image.

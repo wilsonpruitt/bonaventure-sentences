@@ -209,7 +209,6 @@ the soul is disposed, that grace may be given for a *more perfect remedy*. Whenc
 - **p. 669 (shared with a2-q3).** Printed footer numbers 1–12. Notes 1–5 attach to this quaestio's replies (Matt. 19:11 *verbum istud*; *cum Deo*; *de Simonia*; *de Conditionibus*; Jer. 15:19 *pretiosum a vili separare*) → [^14]–[^18]. Notes 6–12 belong to a2-q3 (which begins lower on p. 669) and are NOT claimed here.
 
 **`[?]` flags.**
-- [^17] (p. 669 printed note 4): the variant clause `...quae etiam inferius pro alias [codd. ER addunt ___]` is cut off at the very foot of the left footnote column; the word(s) the codices ER add could not be read from the 450 dpi band. Flagged pending a 600 dpi re-read at the d.20 polish gate.
 - Minor: [^3]'s cross-reference `ad 3` follows the IA djvu OCR; one band glimpse suggested `ad 5`. Left as `ad 3` (OCR-supported); low stakes.
 
 **Settled 2026-12-23.** Note 17 (p. 669, n. 4): its end put back, from the archive page image.

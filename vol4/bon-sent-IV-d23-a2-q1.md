@@ -205,7 +205,6 @@ On the 4th question: St. Thomas, loc. cit., a. 4. — Bl. Albert, here a. 20. �
 
 **Scholion disposition.** The Article II scholion (OCR garbled the header as `SCHOLIOK`; the band `vol4-p597-L-1.png` shows the printed centered header **SCHOLION**) sits entirely on p.597 and is rendered in full here (La + En) as the last subsection. Its four sections cover **all four questions of Article II**: **I** = q1 (the minister — Trent on presbyters as proper ministers), **II** = q2, **III** = q3 (parts of the body anointed), **IV** = q4 (repetition of the unction). Therefore siblings **a2-q2, a2-q3, a2-q4 render no scholion** (`has_scholion: false` on each).
 
-**[?] flags.**
 
 **Marginalia trimmed.** Quaracchi's inline editorial marginal glosses ("Ad oppositum.", "Conclusio", "Notandum.") were dropped per the corpus OCR-cleanup convention (centered section headers CONCLUSIO / SCHOLION are preserved as structural headings).
 
