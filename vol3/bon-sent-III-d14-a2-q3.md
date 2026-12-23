@@ -308,17 +308,21 @@ Opinion 5, which distinguishes in God the objects of the knowledge of *vision* a
 [^p314-5]: **La.** Art. I. q. 1. — Paulo inferius pro *cum illud* codd. K T U X *cum igitur illud*.
      **En.** Art. I. q. 1. — A little below, for *cum illud* codd. K T U X read *cum igitur illud*.
 
-[^p314-6]: **La.** Cfr. supra pag. 308, nota 6. — Mox pro *iudicandi* cod. Z *iudicare*.
-     **En.** Cfr. above p. 308, note 6. — Presently, for *iudicandi* cod. Z reads *iudicare*.
+[^p314-6]: **La.** Cfr. supra pag. 305, nota 6. — Mox pro *iudicandi* cod. Z *iudicare*.
 
-[^p314-7]: **La.** Dist. 35. q. 5, ubi plura Augustini testimonia allata sunt.
-     **En.** Dist. 35. q. 5, where several testimonies of Augustine have been adduced.
+     **En.** Cfr. above p. 305, note 6. — Presently, for *iudicandi* cod. Z reads *iudicare*.
 
-[^p314-8]: **La.** Cfr. etiam XII. de Civ. Dei, c. 18. — Paulo inferius pro *omnes numeri species* cod. K *omnes numeros et species*.
-     **En.** Cfr. also XII *On the City of God*, c. 18. — A little below, for *omnes numeri species* cod. K reads *omnes numeros et species*.
+[^p314-7]: **La.** Dist. 35. q. 5, ubi plura Augustini testimonia allata sunt. Cfr. etiam XII. de Civ. Dei, c. 18. — Paulo inferius pro *omnes numeri species* cod. K *omnes numeros et species*.
 
-[^p314-9]: **La.** Cod. N addit *aspectu*, codd. F U *modo* (fortasse legendum est *medio*).
+     **En.** Dist. 35. q. 5, where several testimonies of Augustine have been adduced. Cfr. also XII *On the City of God*, c. 18. — A little below, for *omnes numeri species* cod. K reads *omnes numeros et species*.
+
+[^p314-8]: **La.** Cod. N addit *aspectu*, codd. F U *modo* (fortasse legendum est *medio*).
+
      **En.** Cod. N adds *aspectu*, codd. F U read *modo* (perhaps it should be read *medio*).
+
+[^p314-9]: **La.** Cfr. hic lit. Magistri, c. 1, ubi Fulgentius allegatur. Hieronym., Epist. 36. (alias 125.) ad Damas. n. 15. ait, nullum hominem, excepto eo qui ob nostram salutem carnem est dignatus induere, plenam habuisse scientiam et certissimam veritatem. Et Damasc., III. de Fide orthod. c. 21: *Nos... dicimus... eundem simul Deum et hominem et qui sciat omnia; in ipso enim sunt omnes thesauri sapientiae et scientiae absconditi* (Coloss. 2, 3.). — Cod. S sic prosequitur: *quia omnis sapientia creata finita est et limitata. Et praeterea* etc.
+
+     **En.** Cf. here the text of the Master, c. 1, where Fulgentius is cited. Jerome, *Letter* 36 (otherwise 125) to Damasus, n. 15, says that no man, except him who for our salvation deigned to put on flesh, has had full knowledge and most certain truth. And Damascene, *On the Orthodox Faith* III, c. 21: *We... say... that the same is at once God and man, and one who knows all things; for in him are hid all the treasures of wisdom and knowledge* (Coloss. 2:3). — Codex S continues thus: *quia omnis sapientia creata finita est et limitata. Et praeterea* etc. ("because all created wisdom is finite and limited. And besides", etc.).
 
 [^p315-1]: **La.** Circa finem. In testimon. allato textus origin. ante *ipsa sapientia* exhibet praepositionem *ex*, deinde *concepit* pro *possedit* (Vat. *possidet*). Alterius testimonii verba originalia videsis supra pag. 297, nota 4. In initio huius secundi testimonii edd. pro *unum* substituunt *ipsum*, et deinde omittunt *praeter divinam*.
      **En.** Near the end. In the testimony adduced, the original text presents before *ipsa sapientia* the preposition *ex*, then *concepit* for *possedit* (Vat. *possidet*). The original words of the other testimony you may see above p. 297, note 4. At the beginning of this second testimony the editions substitute *ipsum* for *unum*, and then omit *praeter divinam*.
@@ -410,3 +414,5 @@ Opinion 5, which distinguishes in God the objects of the knowledge of *vision* a
 **Hand-offs.** *Picked up* (from d14-a2-q2, commit 248b0d6): **p.312 footers 1 & 2** = `[^p312-1]` (`Edd. cum multis codd. perperam et ideo non sic oportet…`, anchors q3 fund-prelude `sic¹`) and `[^p312-2]` (`Vers. 34. Cfr. hic lit. Magistri, c. I.`, anchors `Ioannis tertio²`). q2 held no p.312 footer. *Forwarded* (to d14-a3-q1): the **p.318 footer** `Libr. III. de Fide orthod. c. 21. — In conclus. arg. pro non potest… non cognoscet edd. non posset… non cognosceret.` is the ART. III q1 opener footer (Damascenus, `1. Primo per illud quod dicit Damascenus¹`), NOT q3's. q3 consumed pp.312–317 footers and no p.318 footer.
 
 **`[?]` flags.** None. The entire range was legible at 450 dpi; the Respondeo, all six opiniones, the nine solutiones, the epilogue, and the four-section scholion were re-set column-by-column from the PDF, and every footer was read from the printed band in page order.
+
+**Added 2026-12-23.** n. 9 of p. 314; nn. 7 and 8, of which n. 7 had been divided in two, given back their own numbers, from the archive page image.

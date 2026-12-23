@@ -8,10 +8,10 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum per passionem Christi facta fuerit chirographorum deletio"
 title_en: "Whether through the passion of Christ the blotting out of the bond was accomplished"
-printed_pages: [402, 403, 404]
-pdf_pages: [424, 425, 426]
-source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 402–404"
-has_scholion: false
+printed_pages: [402, 403, 404, 405]
+pdf_pages: [424, 425, 426, 427]
+source: "S. Bonaventurae, Opera Omnia, Tomus III (Quaracchi, 1887), pp. 402–405"
+has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from 450 dpi PDF bands + IA djvu OCR cross-check (raw 28071–28246), fresh literal English translation, full apparatus per-page restart (p.402 nn.2–4 picked up from a1-q1 hand-off; p.403 nn.1–10; p.404 nn.1–6); no q2-specific scholion (the article scholion is held by a1-q1 and forward-covers q2–q4); no [?] flags (450 dpi legible) (2026-06-05)"
 format_version: 1
@@ -82,6 +82,22 @@ Quoniam igitur Christus per passionem suam non solum impetravit nobis remissione
 
 Ad illa vero, quae quaerebantur ultimo, patet responsio per ea quae dicta sunt in huius responsionis principio, sicut planum est pertractanti.
 
+### Scholion
+
+<!-- page 405 -->
+
+**I.** *Chirographum* apud iuris peritos *proprie* vocatur scriptum, quo quis sua manu alicui promittit aliquid, vel creditoribus suis cavet; hic ab Apostolo sumitur *metaphorice*, ut auctor bene explicat. — Notanda est in solut. ad 1. communis et necessaria distinctio *effectus* passionis secundum *sufficientiam* et *efficaciam*; item in solut. ad 4. id quod de *poena*, *culpa* et *reatu* dicitur.
+
+Explicite hanc quaestionem tractant Alex. Hal., S. p. III. q. 18. m. 6. a. 4. § 1; B. Albert., hic a. 3, et Dionys. Carth., hic q. 1. (qui tantum refert solutionem S. Bonav.). Alii Scholastici eam omittunt; tamen S. Thom. et Richard. a Med., hic circa lit. Magistri, paucis verbis ipsam tangunt.
+
+**II.** Quoad seq. (3.) quaestionem propositio Abaelardi, «quod Christus non assumsit carnem, ut nos a iugo diaboli liberaret», reprobata est a Concilio Senonensi (an. 1140), approbante Innocentio II, et refutata a S. Bernardo (Tract. de erroribus Abaelardi c. 5. seqq.), et ab omnibus posterioribus Scholasticis; qui tamen in explicatione aliquatenus inter se differunt. — De duplici manu diaboli loquitur etiam Petr. a Tar. eodem modo, ut auctor noster. Paulo aliter duplicem manum diaboli designat iam Guliel. Antissiodorensis (Sum. aurea, III. tr. 1. c. 8. in fine) his verbis: «Et ideo *dicitur* diabolus habuisse duas manus: manum *attrahentem*, qua trahebat omnes ad inferos, quae amputata est ei quantum ad bonos; et manum *flagellantem*, quae debilitata est, quoniam non habet tantam potestatem *intrandi in corpora* hominum et eos vexandi, sicut solebat; *vexat* tamen bonos ad exercitium, ut prius».
+
+De hac (3.) quaestione: Alex. Hal., loc. cit. a. 3. — Scot., IV. Sent. d. 47. q. 1. n. 8; III. Sent. d. 20. q. unica n. 6. — S. Thom., hic a. 2; S. III. q. 49. a. 2. — B. Albert., hic a. 4. — Petr. a Tar., hic q. 2. a. 1. — Richard. a Med., hic a. 1. q. 2. — Dionys. Carth., de hac et seq. hic q. 1.
+
+**III.** Quaestio 4. agit simul de poena aeterna et de poena temporali, dum plures antiqui commentatores Lombardi de utraque speciatim tractant atque simili modo, adhibitis tamen variis distinctionibus, solvunt. Supponitur autem in solutionibus obiectorum distinctio inter *sufficientiam* et *efficaciam* passionis, insuper quoad poenam *temporalem*, quod alia sit poena *naturalis*, sive toti naturae propter peccatum originale inflicta, quae *de facto* non tollitur nisi in futura vita beata; alia *personalis*, debita propter peccatum actuale; alia *poenitentialis*; alia poena *oppressiva* et *promotiva*. — De solutione ad 1. et causalitate passionis et resurrectionis vide supra q. 1.
+
+De hac 4. quaestione: Alex. Hal., loc. cit. q. 17. m. 4. a. 2. § 2. 3. — Scot., in utroque Scripto IV. Sent. d. 14. q. 1. 4. — S. Thom., hic a. 3. quaestunc. 1. 2; S. loc. cit. a. 3. — B. Albert., hic a. 6. 7. — Petr. a Tar., hic q. 3. a. 1. 2. — Richard. a Med., hic a. 1. q. 2. 3. — Durand., hic q. 1.
+
 ---
 
 ## English
@@ -137,6 +153,20 @@ Since, therefore, Christ through his passion obtained for us not only the remiss
 5. To that which is asked: who held that bond? it must be said, as was touched upon, that both God and man and the devil held it, but God as judge, man as defendant, the devil as accuser. And just as a thief bears the mark against himself, so[^p404-6] man bore the bond against his own self, nor through that bond was any right acquired for the devil. For although man was justly detained, he himself [the devil] nevertheless detained [him] unjustly. Nor in the blotting out of it was any prejudice done to the divine justice, but rather satisfaction was made to it through the benefit of the mercy of the Redeemer.
 
 But to those things which were asked last, the response is evident through the things that have been said in the beginning of this response, as is plain to one who works it through.
+
+### Scholion
+
+**I.** *Chirographum* ("bond") among those skilled in law *properly* names a writing by which someone promises something to another by his own hand, or gives security to his creditors; here it is taken by the Apostle *metaphorically*, as the author well explains. — To be noted in the solution to 1 is the common and necessary distinction of the *effect* of the passion according to *sufficiency* and *efficacy*; likewise in the solution to 4 what is said of *punishment*, *fault* and *guilt*.
+
+This question is treated explicitly by Alex. of Hales, *S.* p. III, q. 18, m. 6, a. 4, § 1; Bl. Albert, here a. 3; and Dionysius the Carthusian, here q. 1 (who only reports the solution of St. Bonaventure). The other Scholastics omit it; yet St. Thomas and Richard of Mediavilla, here on the text of the Master, touch on it in a few words.
+
+**II.** As to the following (3rd) question, the proposition of Abelard, «that Christ did not assume flesh in order to free us from the yoke of the devil», was condemned by the Council of Sens (1140), with the approval of Innocent II, and refuted by St. Bernard (*Treatise on the Errors of Abelard*, c. 5 ff.), and by all the later Scholastics; who yet in the explanation differ somewhat among themselves. — Of the twofold hand of the devil Peter of Tarentaise also speaks in the same way as our author. Somewhat differently William of Auxerre already designates the twofold hand of the devil (*Summa aurea* III, tr. 1, c. 8, at the end) in these words: «And therefore the devil *is said* to have had two hands: a *drawing* hand, by which he drew all to hell, which has been cut off from him as to the good; and a *scourging* hand, which has been weakened, since he does not have so great a power of *entering the bodies* of men and of vexing them as he used to; yet he *vexes* the good for [their] exercise, as before».
+
+On this (3rd) question: Alex. of Hales, loc. cit. a. 3. — Scotus, IV *Sent.* d. 47, q. 1, n. 8; III *Sent.* d. 20, q. unica, n. 6. — St. Thomas, here a. 2; *S.* III, q. 49, a. 2. — Bl. Albert, here a. 4. — Peter of Tarentaise, here q. 2, a. 1. — Richard of Mediavilla, here a. 1, q. 2. — Dionysius the Carthusian, on this and the following, here q. 1.
+
+**III.** Question 4 treats at once of eternal punishment and of temporal punishment, whereas several ancient commentators on the Lombard treat of each separately and solve [it] in a like manner, yet employing various distinctions. In the solutions of the objections there is supposed the distinction between the *sufficiency* and the *efficacy* of the passion, and moreover, as to *temporal* punishment, that one punishment is *natural*, or inflicted on the whole nature on account of original sin, which *in fact* is not taken away except in the future blessed life; another *personal*, owed on account of actual sin; another *penitential*; another a punishment that is *oppressive* and [another that is] *promotive*. — On the solution to 1 and the causality of the passion and the resurrection see above, q. 1.
+
+On this 4th question: Alex. of Hales, loc. cit. q. 17, m. 4, a. 2, § 2, 3. — Scotus, in both Writings, IV *Sent.* d. 14, q. 1, 4. — St. Thomas, here a. 3, quaestiunc. 1, 2; *S.* loc. cit. a. 3. — Bl. Albert, here a. 6, 7. — Peter of Tarentaise, here q. 3, a. 1, 2. — Richard of Mediavilla, here a. 1, q. 2, 3. — Durandus, here q. 1.
 
 ---
 
@@ -217,3 +247,5 @@ But to those things which were asked last, the response is evident through the t
 **Hand-off forwarded to a1-q3.** QUAESTIO III (*Utrum per passionem Christi liberati simus a potestate diaboli*) begins on printed **p.405** (PDF 427), **raw line 28247** (`Tertio quaeritur, utrum per passionem liberati simus a potestate diaboli. Et quod sic, videtur: 1. Apocalypsis vigesimo: Vidi Angelum descendentem de caelo, et apprehendit draconem, qui est diabolus…; 2. Item, Ioannis duodecimo: Nunc iudicium est mundi, nunc princeps huius mundi eiicietur foras…; 3. Item, Christus, dux noster, vicit diabolum…`). The QUAESTIO IV boundary follows further on. **Migrating footers (p.405):** none migrate *into* q2; q3 picks up the p.405 footer sequence in full (its own per-page restart). a1-q1's scholion already covers q3's scholion need (scholion part II, "Quoad seq. (3.) quaestionem"). Offset reminder: pdf = printed + 22.
 
 **[?] flags.** None — the 450 dpi bands were fully legible across pp.402–404.
+
+**Added 2026-12-23.** the whole Scholion (I–III), p. 405; it is printed after this question, and is not, as said above, a part of the scholion of q. 1, from the archive page image.

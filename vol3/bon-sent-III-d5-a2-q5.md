@@ -72,6 +72,8 @@ Quinto quaeritur, utrum concedenda sit haec: Filius Dei assumsit humanitatem. Et
 
 **I.** Pro intelligentia huius quaestionis notandum est quod dicit Alex. Hal., S. p. III. q. 4. m. 8. ad 3: Differt «dicere *humanam naturam* et *hominem* et *humanitatem,* quia humana natura dicit componentia unita, homo vero nominat *quod est* ex his; humanitas vero nominat illud *quo est*». — Sed ipsum vocabulum *humanitas* iterum diversimode intelligi potest. Praeter tres modos in corp. quaest. relatos est quartus, qui in arg. 2. ad oppos. tangitur, scilicet prout humana natura prorsus abstracte est in intellectu humano. Manifestum autem est, quod incarnatio, si ad hunc sensum restringeretur, non esset nisi *fictio* (cfr. supra a. 1. q. 1, et S. Thom., S. III. q. 4. a. 4.). Item interdum ille terminus sumitur pro *tota specie* sive pro omnibus eius individuis, de quo sensu supra d. 2. a. 1. q. 3. actum est.
 
+Quaestio S. Bonav. militat contra 1. articulum primae trium opinionum (de quibus infra d. 6. post *divisionem textus* et deinde passim agitur) in quo scilicet asseritur, Verbum assumsisse quidem verum corpus et animam, quin tamen ex earum coniunctione resultaret tertium aliquid, id est *vera humanitas*. Hic error iam tactus est supra d. 2. a. 2. q. 3.
+
 **II.** Alii antiqui commentatores Petri Lombardi rem principalem quaestionis tractant vel tangunt supra in dist. 2, scilicet S. Thom., ibi q. 1. a. 3. quaestiunc. 3. (cfr. S. III. q. 6. a. 5.). — B. Albert., ibi a. 5. — Petr. a Tar., ibi q. 1. a. 3. — Richard. a Med., ibi a. 1. q. 1. — Aegid. R., ibi q. 1. a. 1. dub. lat. — Durand., ibi q. 2. — Dionys. Carth., ibi q. 5.
 
 ---
@@ -120,7 +122,9 @@ Fifthly it is asked whether this is to be conceded: the Son of God assumed human
 
 **I.** For the understanding of this question it must be noted what Alexander of Hales says, S. p. III. q. 4. m. 8. ad 3: It differs "to say *human nature* and *man* and *humanity,* because human nature names the united components, man, however, names *that which is* out of these; but humanity names that *by which it is*." — But the very word *humanity* can again be understood in diverse ways. Besides the three modes set forth in the body of the question, there is a fourth, which is touched upon in the second argument to the opposite, namely insofar as human nature is altogether abstractly in the human intellect. Now it is manifest that the Incarnation, if it were restricted to this sense, would be nothing but a *fiction* (cf. above a. 1. q. 1, and St. Thomas, S. III. q. 4. a. 4.). Likewise, that term is sometimes taken for the *whole species* or for all its individuals, in which sense it was treated above in d. 2. a. 1. q. 3.
 
-**II.** Other ancient commentators on Peter Lombard treat or touch upon the principal matter of the question above in distinction 2, namely St. Thomas, there q. 1. a. 3. little-question 3 (cf. S. III. q. 6. a. 5.). — Bl. Albert, there a. 5. — Peter of Tarentaise, there q. 1. a. 3. — Richard of Middleton, there a. 1. q. 1. — Giles of Rome, there q. 1. a. 1. broad doubt. — Durandus, there q. 2. — Dionysius the Carthusian, there q. 5.
+The question of St. Bonaventure fights against the 1st article of the first of the three opinions (which are treated below, d. 6, after the *division of the text*, and then in various places), in which, namely, it is asserted that the Word assumed indeed a true body and soul, yet without there resulting from their conjunction some third thing, that is, a *true humanity*. This error was already touched on above, d. 2, a. 2, q. 3.
+
+**II.** Other ancient commentators on Peter Lombard treat or touch upon the principal matter of the question above in distinction 2, namely St. Thomas, there q. 1. a. 3. little-question 3 (cf. S. III. q. 6. a. 5.). — Bl. Albert, there a. 5. — Peter of Tarentaise, there q. 1. a. 3. — Richard of Middleton, there a. 1. q. 1. — Giles of Rome, there q. 1. a. 1. lateral doubt (*dub. lat.*). — Durandus, there q. 2. — Dionysius the Carthusian, there q. 5.
 
 ---
 
@@ -198,3 +202,5 @@ Fifthly it is asked whether this is to be conceded: the Son of God assumed human
 **[?] flags:** none.
 
 **Marginal labels** rendered inline in parentheses, not as anchors: *Fundamenta, Ad oppositum, Quaestio incidens, Tripliciter dicitur humanitas, Conclusio cum triplici applicatione, Corollarium, Solutio oppositorum, Alia solutio cum distinctione, Notandum* (×2), *Ad quaestionem incidentem.*
+
+**Added 2026-12-23.** the last paragraph of Scholion I, p. 142, from the archive page image.

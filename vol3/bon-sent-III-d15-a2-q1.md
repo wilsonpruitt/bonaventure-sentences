@@ -52,15 +52,15 @@ Circa primum sic proceditur et quaeritur, utrum Christus habuerit ignorantiam in
 
 5. Item, Christus in sua infantia habuit defectum eloquentiae, quamvis esset Verbum Patris, ut veritatem humanae naturae in se ostenderet[^p336-5]: ergo pari ratione, quamvis esset sapientia Patris, secundum humanam naturam debuit habere defectum sapientiae. Sed hic est ignorantia: ergo etc.
 
-6. Item, quamvis Christus esset virtus Patris — iuxta illud quod dicit Apostolus primae ad Corinthios primo: *Dicimus Christum Dei virtutem et Dei sapientiam* — habuit tamen defectum virium iuxta exigentiam humanae naturae: videtur igitur pari ratione, quod habuerit defectum sapientiae.
+6. Item, quamvis Christus esset virtus Patris — iuxta illud quod dicit Apostolus primae ad Corinthios primo[^p336-6]: *Dicimus Christum Dei virtutem et Dei sapientiam* — habuit tamen defectum virium iuxta exigentiam humanae naturae: videtur igitur pari ratione, quod habuerit defectum sapientiae.
 
 **Sed contra:**
 
-1. Assumtio carnis fuit opus divinae sapientiae; sed sapientia, secundum quod huiusmodi, non est principium ignorantiae: ergo Christus non assumsit defectum illum, qui est ignorantia[^p337-1].
+1. Assumtio carnis fuit opus divinae sapientiae; sed sapientia, secundum quod huiusmodi, non est principium ignorantiae: ergo Christus non assumsit defectum illum, qui est ignorantia[^p336-7].
 
 <!-- page 337 -->
 
-2. Item, Christus venerat nos docere; sed ignorantis non est docere: ergo non debuit ignorantiam assumere.
+2. Item, Christus venerat nos docere; sed ignorantis non est docere[^p337-1]: ergo non debuit ignorantiam assumere.
 
 3. Item, nulli nisi scienti credendum est; sed Christus ad hoc venit in carnem, ut crederemus in eum[^p337-2]: ergo videtur, quod cum sapientia debuerit venire, non cum ignorantia.
 
@@ -130,13 +130,13 @@ Concerning the first one proceeds thus, and it is asked, whether Christ had igno
 
 5. Likewise, Christ in his infancy had a defect of eloquence, although he was the Word of the Father, in order to show in himself the truth of human nature[^p336-5]: therefore by parity of reasoning, although he was the wisdom of the Father, according to human nature he ought to have had a defect of wisdom. But this is ignorance: therefore etc.
 
-6. Likewise, although Christ was the power of the Father — according to that which the Apostle says in the first [Epistle] to the Corinthians, chapter one: *We declare Christ to be the power of God and the wisdom of God* — yet he had a defect of strength according to the exigency of human nature: it seems therefore by parity of reasoning that he had a defect of wisdom.
+6. Likewise, although Christ was the power of the Father — according to that which the Apostle says in the first [Epistle] to the Corinthians, chapter one[^p336-6]: *We declare Christ to be the power of God and the wisdom of God* — yet he had a defect of strength according to the exigency of human nature: it seems therefore by parity of reasoning that he had a defect of wisdom.
 
 **On the contrary:**
 
-1. The assumption of flesh was the work of divine wisdom; but wisdom, as such, is not the principle of ignorance: therefore Christ did not assume that defect which is ignorance[^p337-1].
+1. The assumption of flesh was the work of divine wisdom; but wisdom, as such, is not the principle of ignorance: therefore Christ did not assume that defect which is ignorance[^p336-7].
 
-2. Likewise, Christ had come to teach us; but it does not belong to one who is ignorant to teach: therefore he ought not to assume ignorance.
+2. Likewise, Christ had come to teach us; but it does not belong to one who is ignorant to teach[^p337-1]: therefore he ought not to assume ignorance.
 
 3. Likewise, one is to be believed only if he is knowing; but Christ came in the flesh to this end, that we might believe in him[^p337-2]: therefore it seems that he ought to have come with wisdom, not with ignorance.
 
@@ -195,6 +195,14 @@ On the 3rd question: Alexander of Hales, loc. cit. § 5. — St. Thomas, here lo
 [^p336-5]: **La.** Cfr. supra d. 3. p. II. a. 3. q. 1. — Mox post *humanam naturam* edd. subdunt *tamen*, et non pauci codd. deinde pro *sed hic* substituunt *sed haec.*
     **En.** Cf. above, d. 3, p. II, a. 3, q. 1. — Presently, after *human nature* the editions add *yet*, and not a few codices then, for *but this* [masc.], substitute *but these* [fem.].
 
+[^p336-6]: **La.** Vers. 24. — Anselm., II. Cur Deus homo, c. 13. hanc profert obiectionem: *Quamvis sit immortalis futurus ex divina natura, mortalis tamen erit ex humana. Nam cur non similiter poterit ille homo esse vere ignorans, sicut vere mortalis erit?*
+
+    **En.** Verse 24. — Anselm, *Why God Became Man* II, c. 13, brings forward this objection: *Although he is to be immortal by the divine nature, yet he will be mortal by the human. For why will that man not in like manner be able to be truly ignorant, as he will be truly mortal?*
+
+[^p336-7]: **La.** Ad hoc et seq. arg. notamus illa verba Anselmi, II. Cur Deus homo, c. 13: *Illa*, inquit, *hominis assumtio in unitatem personae Dei non nisi sapienter a summa Sapientia fiet; et ideo non assumet in homine quod nullo modo utile, sed valde noxium est ad opus, quod idem homo facturus est. Ignorantia namque ad nihilum illi utilis esset, sed ad multa noxia. Quomodo enim tot et tanta opera, quae facturus est, faciet sine summa Sapientia? aut quomodo illi homines credent, si eum scient nescium? Si autem nescient; ad quid erit ei utilis ignorantia illa* etc.
+
+    **En.** On this and the following argument we note those words of Anselm, *Why God Became Man* II, c. 13: *That assumption of man*, he says, *into the unity of the person of God will be done only wisely by the highest Wisdom; and therefore it will not assume in the man what is in no way useful, but very harmful, for the work which the same man is to do. For ignorance would be useful to him for nothing, but harmful for many things. For how will he do so many and so great works, which he is to do, without the highest Wisdom? Or how will men believe him, if they shall know him to be ignorant? But if they shall not know [it]; to what will that ignorance be useful to him*, etc.
+
 [^p337-1]: **La.** Cfr. supra pag. 286, nota 5.
     **En.** Cf. above, p. 286, note 5.
 
@@ -245,3 +253,5 @@ On the 3rd question: Alexander of Hales, loc. cit. § 5. — St. Thomas, here lo
 - *Forwarded* to **d15-a2-q2** (raw ~23656): **QUAESTIO II** (`Utrum in Christo fuerit passio tristitiae`) opens at the bottom of p.338 L/R and continues onto p.339+. The **p.338 footer band belongs to a2-q2** (the *Fundamenta* args' notes: August., *de Civ. Dei*; Damasc., *de Fide orthod.*; Seneca *Epist. 86 / de Clementia / de Tranquillitate*; etc.) — capture those as a2-q2's first apparatus block. a2-q2's scholion is **forward-covered by this q1 scholion §II** (see above), so a2-q2 likely carries no standalone scholion — verify on the page where its CONCLUSIO closes.
 
 **[?] flags.** None. The region is fully legible at 450 dpi; no genuine OCR ambiguity remains. (The p.337 footer-1 anchor placement is noted in the page-split map above, not an ambiguity.)
+
+**Added 2026-12-23.** nn. 6 and 7 of p. 336; the marker of n. 1 of p. 337 moved to its printed place, from the archive page image.

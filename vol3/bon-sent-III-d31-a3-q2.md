@@ -31,9 +31,9 @@ format_version: 1
 
 Secundo quaeritur, utrum caritas habeat in patria dilatari. Et quod sic, videtur.
 
-1. De perfectione caritatis est latitudo[^1]: si igitur caritas in patria efficietur perfectior, necessario sequitur, quod efficietur latior.
+1. De perfectione caritatis est latitudo[^2]: si igitur caritas in patria efficietur perfectior, necessario sequitur, quod efficietur latior.
 
-2. Item, quanto Deus magis habitat in corde, tanto magis cor hominis dilatatur ad bona[^2]; sed excellentiori modo habitabit Deus in homine in statu patriae quam in statu viae: igitur habitus caritatis in patria plus habet de latitudine.
+2. Item, quanto Deus magis habitat in corde, tanto magis cor hominis dilatatur ad bona[^p690-3]; sed excellentiori modo habitabit Deus in homine in statu patriae quam in statu viae: igitur habitus caritatis in patria plus habet de latitudine.
 
 <!-- page 691 -->
 
@@ -59,15 +59,15 @@ Concedendum est igitur, quod caritas in patria dilatabitur quantum ad liberalita
 
 1. Ad illud ergo quod primo obiicitur in contrarium, quod virtus magis unita plus est infinita; dicendum, quod diligere multa est dupliciter: aut multa ut *multa*, aut multa *relata ad unum*. Quoniam igitur in patria Deus erit *omnia in omnibus*[^10], et in omnibus diligetur Deus; hinc est, quod caritas ex conversione sui ad multa et dilatatione non dispergetur, sed potius colligetur. Unde talis dilatatio et virtutis unio non habent repugnantiam, immo potius una istarum conditionum sequitur ad reliquam.
 
-2. Ad illud quod obiicitur, quod nunc diligimus praescitos et praedestinatos, in patria tantum praedestinatos; iam patet responsio: quia loquitur de latitudine ex parte *numerositatis diligibilium*. *Praeterea*, cum erit completus numerus electorum et collectus in unum, ita quod quilibet eorum notus erit cuilibet, plures habebit tunc caritas, erga quos possit et habeat affici *specialiter* et distincte, quam habeat in statu viae.
+2. Ad illud quod obiicitur, quod nunc diligimus praescitos et praedestinatos, in patria tantum praedestinatos; iam patet responsio: quia loquitur de latitudine ex parte *numerositatis diligibilium*. *Praeterea*, cum erit completus numerus electorum et collectus in unum, ita quod quilibet eorum notus erit[^11] cuilibet, plures habebit tunc caritas, erga quos possit et habeat affici *specialiter* et distincte, quam habeat in statu viae.
 
-3. Ad illud quod obiicitur de inimicis, similiter respondendum est. Hoc enim accidit, quia illi qui sunt in patria, inimicos non habent, quin sint beatificabiles; vel non habebunt post diem iudicii alios
+3. Ad illud quod obiicitur de inimicis, similiter respondendum est. Hoc enim accidit, quia illi qui sunt in patria, inimicos non habent, quin[^12] sint beatificabiles; vel non habebunt post diem iudicii alios
 
 <!-- page 692 -->
 
 inimicos quam damnatos; si tamen haberent, amplius eos diligerent, quam faciebant, cum essent in statu viae.
 
-4. Ad illud quod ultimo obiicitur de numero diligendorum, iam responsum est; quia non dicimus, caritatem dilatari propter diligendorum numerositatem, sed propter maiorem affectus liberalitatem. *Praeterea*, ratio illa non cogit, quia, quamvis non sint plura diligenda in *generalitate* quam quatuor[^11], in *speciali* tamen et in particulari nihil impedit, diligendorum numerum augmentari; ad quae omnia, cum caritas familiariter et intense convertitur, non immerito dicitur dilatari[^12].
+4. Ad illud quod ultimo obiicitur de numero diligendorum, iam responsum est; quia non dicimus, caritatem dilatari propter diligendorum numerositatem, sed propter maiorem affectus liberalitatem. *Praeterea*, ratio illa non cogit, quia, quamvis non sint plura diligenda in *generalitate* quam quatuor[^p692-1], in *speciali* tamen et in particulari nihil impedit, diligendorum numerum augmentari; ad quae omnia, cum caritas familiariter et intense convertitur, non immerito dicitur dilatari[^p692-2].
 
 ---
 
@@ -77,9 +77,9 @@ inimicos quam damnatos; si tamen haberent, amplius eos diligerent, quam facieban
 
 Secondly it is asked, whether charity is to be dilated in the fatherland. And that it is so, seems [to be the case].
 
-1. Breadth belongs to the perfection of charity[^1]: if therefore charity in the fatherland is made more perfect, it necessarily follows that it is made broader.
+1. Breadth belongs to the perfection of charity[^2]: if therefore charity in the fatherland is made more perfect, it necessarily follows that it is made broader.
 
-2. Likewise, the more God dwells in the heart, the more the heart of man is dilated unto good things[^2]; but God will dwell in man in a more excellent manner in the state of the fatherland than in the state of the way: therefore the habit of charity in the fatherland has more of breadth.
+2. Likewise, the more God dwells in the heart, the more the heart of man is dilated unto good things[^p690-3]; but God will dwell in man in a more excellent manner in the state of the fatherland than in the state of the way: therefore the habit of charity in the fatherland has more of breadth.
 
 3. Likewise, the greater the virtue and goodness is, the more ample and more liberal is its diffusion[^3]; but in the fatherland charity will grow according to virtue and goodness: therefore, and consequently, it will grow according to the amplitude of its communication.
 
@@ -103,11 +103,11 @@ It must be conceded therefore that charity in the fatherland will be dilated as 
 
 1. To that, then, which is first objected on the contrary, that virtue more united is more infinite; it must be said that to love many things is twofold: either many things as *many*, or many things *related to one*. Since therefore in the fatherland God will be *all in all*[^10], and in all God will be loved; hence it is that charity, from its conversion to many things and its dilation, will not be dispersed, but rather gathered together. Hence such dilation and the union of virtue have no repugnance; nay rather, one of these conditions follows upon the other.
 
-2. To that which is objected, that now we love the foreknown and the predestined, in the fatherland the predestined only; the response is already clear: because it speaks of breadth on the part of the *numerousness of the lovable things*. *Moreover*, when the number of the elect will be complete and gathered into one, so that each of them will be known to each, charity will then have more toward whom it can and may be affected *specially* and distinctly, than it has in the state of the way.
+2. To that which is objected, that now we love the foreknown and the predestined, in the fatherland the predestined only; the response is already clear: because it speaks of breadth on the part of the *numerousness of the lovable things*. *Moreover*, when the number of the elect will be complete and gathered into one, so that each of them will be[^11] known to each, charity will then have more toward whom it can and may be affected *specially* and distinctly, than it has in the state of the way.
 
-3. To that which is objected concerning enemies, it must be answered in like manner. For this happens because those who are in the fatherland have no enemies, but [only such as] are capable of beatitude; or they will not have, after the day of judgment, any other enemies than the damned; yet if they did have them, they would love them more than they did when they were in the state of the way.
+3. To that which is objected concerning enemies, it must be answered in like manner. For this happens because those who are in the fatherland have no enemies, but [only such as][^12] are capable of beatitude; or they will not have, after the day of judgment, any other enemies than the damned; yet if they did have them, they would love them more than they did when they were in the state of the way.
 
-4. To that which is lastly objected concerning the number of the things to be loved, the answer has already been given; because we do not say that charity is dilated on account of the numerousness of the things to be loved, but on account of the greater liberality of affection. *Moreover*, that reason does not compel, because, although there are not more things to be loved in *generality* than four[^11], yet in the *special* and in the particular nothing prevents the number of the things to be loved from being increased; and when charity is converted familiarly and intensely to all these things, it is not without reason said to be dilated[^12].
+4. To that which is lastly objected concerning the number of the things to be loved, the answer has already been given; because we do not say that charity is dilated on account of the numerousness of the things to be loved, but on account of the greater liberality of affection. *Moreover*, that reason does not compel, because, although there are not more things to be loved in *generality* than four[^p692-1], yet in the *special* and in the particular nothing prevents the number of the things to be loved from being increased; and when charity is converted familiarly and intensely to all these things, it is not without reason said to be dilated[^p692-2].
 
 ---
 
@@ -115,11 +115,12 @@ It must be conceded therefore that charity in the fatherland will be dilated as 
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. **La.** gives the Quaracchi note verbatim (Vulgate numbering for scripture); **En.** gives the literal English.
 
-[^1]: **La.** Cfr. supra d. 14. a. 1. q. 1. et q. 3. ad 6. — In principio solut. pro *beatificatio* cod. Z *beatitudo*; deinde inferius cod. Y ante *conformetur* repetit *Deo*. Circa finem solut. pro *approximare* Vat. *proximare*, cod. Z *appropinquare*.
-    **En.** Cf. above, d. 14, a. 1, q. 1, and q. 3, ad 6. — At the beginning of the solution, for *beatificatio* cod. Z [reads] *beatitudo*; then further below cod. Y before *conformetur* repeats *Deo*. Near the end of the solution, for *approximare* the Vatican [edition reads] *proximare*, cod. Z *appropinquare*.
-
 [^2]: **La.** August., *Serm.* 358. (alias 36. ex Sirmond.) n. 4: *Audi Apostolum, quam latum est mandatum caritatis: Caritas autem Dei diffusa est in cordibus vestris* (Rom. 5, 5.). *Non dixit inclusa, sed diffusa. Verbum enim, quod est inclusa, quasi angustias sonat; quod est diffusa, latitudinem insinuat. Latum ergo mandatum tuum valde* (Ps. 118, 96.). Cfr. supra pag. 664, nota 5. — In conclus. pro ultimo *efficietur* codd. AU *efficiatur*: edd. bis *efficitur* pro *efficietur*.
     **En.** Augustine, *Sermon* 358 (alias 36, from Sirmond), n. 4: "Hear the Apostle, how broad is the commandment of charity: *But the charity of God is diffused in your hearts* (Rom. 5:5). He did not say *enclosed*, but *diffused*. For the word *enclosed* sounds, as it were, of straits; *diffused* suggests breadth. *Broad therefore is thy commandment exceedingly* (Ps. 118:96)." Cf. above, p. 664, note 5. — In the conclusion, for the last *efficietur* codd. AU [read] *efficiatur*: the editions twice [read] *efficitur* for *efficietur*.
+
+[^p690-3]: **La.** August., Serm. 23. (alias 122. de Diversis) c. 7. n. 7: *Si tibi aliquis magnus patronus diceret: habitabo apud te; quid faceres. Cum angusta domus esset, procul dubio turbareris... Noli timere adventum Dei tui, noli timere affectum Dei tui; non te angustat, cum venerit, immo veniendo dilatabit te. Nam ut scias, quoniam dilatabit te, non solum adventum suum promisit:* Habitabo in eis, *sed etiam ipsam latitudinem, addendo:* Et deambulabo (II. Cor. 6, 16.). *Latitudinem istam, si diligis, vides. Timor tormentum habet, ergo angustias habet; ac per hoc amor latitudinem habet. Vide latitudinem caritatis:* Quoniam caritas Dei diffusa est, *inquit* (Rom. 5, 5.), in cordibus nostris etc.
+
+    **En.** Augustine, *Sermon* 23 (otherwise 122, *On Various Matters*), c. 7, n. 7: *If some great patron should say to you: I will dwell with you; what would you do? Since the house was narrow, you would without doubt be troubled... Fear not the coming of your God, fear not the affection of your God; he does not straiten you when he has come, but rather by coming will enlarge you. For that you may know that he will enlarge you, he promised not only his coming:* I will dwell in them, *but also that very breadth, by adding:* And I will walk [among them] (II Cor. 6:16). *This breadth, if you love, you see. Fear has torment, therefore it has straits; and by this love has breadth. See the breadth of charity:* Because the charity of God is poured forth, *he says* (Rom. 5:5), in our hearts, etc.
 
 [^3]: **La.** Colligitur ex illo axiomate Dionysii: *bonum est diffusivum sui*; de quo videsis tom. I. pag. 804, nota 6.
     **En.** It is gathered from that axiom of Dionysius: *the good is diffusive of itself*; concerning which see vol. I, p. 804, note 6.
@@ -139,8 +140,8 @@ It must be conceded therefore that charity in the fatherland will be dilated as 
 [^8]: **La.** Cod. A adiicit *potius*. Mox pro *pauciora enim non pauci* codd. *pauciora autem*. Aliquanto inferius pro *diligendi erunt* codd. F K N T U V aa bb *diligendi sunt*.
     **En.** Cod. A adds *potius*. Shortly, for *pauciora enim non pauci* the codd. [read] *pauciora autem*. Somewhat below, for *diligendi erunt* codd. F K N T U V aa bb [read] *diligendi sunt*.
 
-[^9]: **La.** Cod. L *amantissimus*. Pro *sit* cod. K *erit*.
-    **En.** Cod. L [reads] *amantissimus*. For *sit* cod. K [reads] *erit*.
+[^9]: **La.** Cod. L *amatissimus*. Pro *sit* cod. K *erit*.
+    **En.** Cod. L [reads] *amatissimus* ("most beloved"). For *sit* cod. K [reads] *erit*.
 
 [^10]: **La.** Epist. I. Cor. 15, 28. — Paulo superius ante *est dupliciter* codd. F G K T U Z inserunt *hoc*, et deinde ante *relata ad unum* cod. U inserit *ut*.
     **En.** Epistle, I Cor. 15:28. — A little above, before *est dupliciter* codd. F G K T U Z insert *hoc*, and then before *relata ad unum* cod. U inserts *ut*.
@@ -148,8 +149,17 @@ It must be conceded therefore that charity in the fatherland will be dilated as 
 [^11]: **La.** Cfr. supra pag. 686, nota 3. — Codd. H N T U V Z *sit*.
     **En.** Cf. above, p. 686, note 3. — Codd. H N T U V Z [read] *sit*.
 
-[^12]: **La.** Codd. iii et edd. 1, 2 *qui non*, Vat. et *Supplement.* Sum. Alex. Hal. collat. 75. a. 2. nec non *Supplement.* — Pro *beatificabiles* subinde codd. substituunt *beati*.
-    **En.** Codd. iii and edd. 1, 2 [read] *qui non*, the Vatican [edition] and the *Supplement* to the *Summa* of Alexander of Hales, collation 75, a. 2, and also the *Supplement*. — For *beatificabiles* the codd. thereupon substitute *beati*.
+[^12]: **La.** Codd. H U et edd. 1, 2 *qui non*, Vat. et *Supplement.* Sum. Alex. Hal. collat. 75. a. 2. nec non aliquot codd. *qui*, cod. O *cum*, qui cod. et subinde pro *beatificabiles* substituit *beati*.
+
+    **En.** Codd. H U and edd. 1, 2 [read] *qui non* ("who [are] not"), the Vatican [edition] and the *Supplement* to the *Summa* of Alexander of Hales, collation 75, a. 2, and also some codd. *qui* ("who"), cod. O *cum* ("since"), which codex also thereupon for *beatificabiles* ("capable of beatitude") substitutes *beati* ("blessed").
+
+[^p692-1]: **La.** Vide supra d. 28. q. 6.
+
+    **En.** See above, d. 28, q. 6.
+
+[^p692-2]: **La.** Vide scholion ad praecedentem quaest.
+
+    **En.** See the scholion on the preceding question.
 
 ## Notes
 
@@ -172,3 +182,5 @@ It must be conceded therefore that charity in the fatherland will be dilated as 
 **[?] flags.** None. The two-column cascade-fragmented Respondeo (*duplex latitudo*), the Solutio oppositorum replies 1–4, and the p.691/p.692 footer blocks were all resolved against the 450 dpi PDF column bands; all 12 NOTAE entries are legible.
 
 **Alignment check.** PASSED, no q-swap. Opener (raw 47967) `Secundo quaeritur, utrum caritas habeat in patria dilatari` = printed title `Utrum caritas habeat in patria dilatari` (1:1) = the ART-III TRACTATIO's second member (*utrum contingat, caritatis habitum in patria dilatari*, per a3-q1). `title_la` follows the TRACTATIO phrasing per the a3-q1 sibling precedent; the printed quaestio-title wording is preserved in the `### Quaestio II` heading. No STOP.
+
+**Added 2026-12-23.** n. 3 of p. 690 and nn. 1–2 of p. 692; the markers [^2], [^11] and [^12] set at their printed places; n. 1 of p. 690 given back to the preceding question, from the archive page image.
