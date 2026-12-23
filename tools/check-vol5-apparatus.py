@@ -8303,6 +8303,18 @@ KNOWN_TOTALS_VOL9 = {
     408: 9,  # post-pentecosten-14-s1
     409: 10,  # post-pentecosten-14-s1
     410: 13,  # nn. 1-2 post-pentecosten-14-s1, nn. 3-13 its s2
+    411: 7,  # post-pentecosten-15-s1
+    412: 7,  # post-pentecosten-15-s1
+    413: 9,  # nn. 1-4 post-pentecosten-15-s1, nn. 5-9 its s2
+    414: 14,  # nn. 1-9 post-pentecosten-15-s3, nn. 10-14 its s4
+    415: 8,  # post-pentecosten-16-s1
+    416: 7,  # post-pentecosten-16-s1
+    417: 9,  # nn. 1-6 post-pentecosten-16-s1, nn. 7-9 its s2
+    418: 12,  # nn. 1-5 post-pentecosten-16-s2, nn. 6-10 its s3, nn. 11-12 post-pentecosten-17-s1
+    419: 7,  # post-pentecosten-17-s1
+    420: 9,  # post-pentecosten-17-s1
+    421: 10,  # nn. 1-4 post-pentecosten-17-s1, nn. 5-10 its s2
+    422: 12,  # nn. 1-3 post-pentecosten-17-s2, nn. 4-12 its s3
 }
 
 KNOWN_TOTALS_BY_VOL = {
