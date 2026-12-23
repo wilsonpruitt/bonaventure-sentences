@@ -24,3 +24,12 @@ Run from `/Users/wilsonpruitt/bonaventure-sentences`. Our files hold the Latin o
 
 ## Report, briefly
 Per page: what was missing and what you did (or false alarm); words added; checks; `[?]`; anything uncertain; anything else you noticed missing on those pages.
+
+# Second round (2026-12-23): settling the leftovers
+
+The worklist is `manual-review/leftovers.tsv`: `SUSPECT` is Latin of ours that neither of two machine readings finds on the page (invented, paraphrased, or only badly scanned); `OPEN NOTE` is a note with a placeholder or `[?]`; `BODY[?]` is a flag in the body. Everything above still holds, and:
+
+- Compare the item with the page image. If ours is what is printed, leave it and say so. If not, put in what is printed, Latin and English, under the old label. Settle every `[?]`: remove it when the image gives the reading; keep it, with a word in Notes, only where the print itself cannot be read. A `[?]` or `(?)` the editors print stays.
+- A note that is ours and not on the page (an explanation, a guess, a remark about the OCR) goes, with its markers, unless it helps the reader: then it becomes `[^tr-...]`, "Translator's note: ...", marked in the English only. Pointer lines of ours ("no scholion of its own; see ...") may stay.
+- **While a page is open, check its other notes and the place of every marker** in your file against the image: slipped markers were common, and no script can find them. Correct what is wrong. Do not open further pages for this.
+- Report as before, with a count: sound / replaced / removed / still open.
