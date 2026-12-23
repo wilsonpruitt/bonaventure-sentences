@@ -8496,6 +8496,15 @@ KNOWN_TOTALS_VOL9 = {
     607: 11,  # nn. 1-7 dies-animarum-s1, nn. 8-11 its s2
     608: 11,  # dies-animarum-s2 (n. 1 runs over the gutter)
     609: 5,  # n. 1 dies-animarum-s2 (runs over the gutter), nn. 2-5 angeli-s1
+    610: 8,  # angeli-s1-a
+    611: 10,  # angeli-s1-a
+    612: 8,  # angeli-s1-a
+    613: 6,  # angeli-s1-a
+    614: 5,  # nn. 1-3 angeli-s1-a, nn. 4-5 its -b
+    615: 9,  # angeli-s1-b
+    616: 10,  # angeli-s1-b (n. 5 runs over the gutter)
+    617: 7,  # angeli-s1-b
+    618: 10,  # nn. 1-7 angeli-s1-b, nn. 8-10 angeli-s2
 }
 
 KNOWN_TOTALS_BY_VOL = {
