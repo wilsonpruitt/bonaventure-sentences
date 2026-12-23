@@ -1507,6 +1507,20 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-purificatio-s1", "apparatus:p633-4", "p633-4", "Ps 11:6", "Ps 11:7",
+     "p. 633 n. 4 prints `Psalm. 11, 6`; the body quotes `Eloquia Domini, eloquia casta`"),
+    ("bon-sbmv-purificatio-s1", "apparatus:p634-5", "p634-5", "1Ioan 5:3", "1Ioan 5:8",
+     "p. 634 n. 5 prints `I. Ioan. 5, 3`; the note itself quotes `Tres sunt, qui testimonium dant in terra: Spiritus et aqua et sanguis`"),
+    ("bon-sbmv-purificatio-s1", "apparatus:p635-5", "p635-5", "Ps 54:19", "Ps 54:20",
+     "p. 635 n. 5 prints `Ps. 54, 19`; the body quotes `non est illis commutatio`"),
+    ("bon-sbmv-purificatio-s2", "apparatus:p641-5", "p641-5", "Ps 45:4", "Ps 45:5",
+     "p. 641 n. 5 prints `Ps. 45, 4`; the body quotes `Sanctificavit tabernaculum suum Altissimus`"),
+    ("bon-sbmv-purificatio-s2", "apparatus:p645-3", "p645-3", "Ps 6:6", "Ps 6:7",
+     "p. 645 n. 3 prints `Ps. 6, 6. 7`; the body quotes `Lavabo per singulas noctes lectum meum` (v. 7) and `Turbatus est a furore oculus meus` (v. 8)"),
+    ("bon-sbmv-purificatio-s2", "apparatus:p645-7", "p645-7", "Ps 103:16", "Ps 103:15",
+     "p. 645 n. 7 prints `Psalm. 103, 16`; the body quotes `Ut exhilaret faciem in oleo`"),
+    ("bon-sbmv-purificatio-s2", "apparatus:p647-6", "p647-6", "Ps 123:6", "Ps 123:7",
+     "p. 647 n. 6 prints `Ps. 123, 6`; the body quotes `Anima nostra sicut passer erepta est`"),
     ("bon-ssanct-angeli-s3", "apparatus:p620-2", "p620-2", "Ps 35:3", "Ps 35:4",
      "p. 620 n. 2 prints `Ps. 35, 3`; the body quotes `Noluit intelligere, ut bene ageret`"),
     ("bon-ssanct-angeli-s3", "apparatus:p620-2", "p620-2", "Ps 57:4", "Ps 57:5",
@@ -1781,6 +1795,10 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ars-n30-41", "apparatus:p16-24", "loc. cit.", "unbind"),  # Augustine, On Christian Doctrine IV, not Sap 6
+    ("bon-ars-n30-41", "apparatus:p17-1", "loc. cit.", "unbind"),  # Augustine, On Christian Doctrine IV
+    ("bon-ars-n30-41", "apparatus:p17-1", "ibid.", "unbind"),  # Augustine, On Christian Doctrine IV
+    ("bon-sbmv-purificatio-s2", "latin_body", "ibid", "retarget", "Num 19:9"),  # `sicut ibidem dicitur` is the book of Numbers just quoted (p645-2), not 1 Tim 4
     ("bon-ssanct-dies-animarum-s1", "latin_body", "ibid", "retarget", "Act 11:24"),  # `et de Barnaba, ibidem` is the Acts (p606-6), not 2 Cor 11
     ("bon-ssanct-dies-animarum-s2", "latin_body", "ibid", "unbind"),  # `in Aegypto mortui et ibidem ... sepulti` is the adverb, not 2 Reg 14
     ("bon-ssanct-franciscus-s5", "apparatus:p593-7", "ibid.", "unbind"),  # Acta Sanctorum, life of Ignatius, not Eph 2
@@ -1996,6 +2014,10 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ars-n30-41", "apparatus:p18-8", "pag. 12",
+     "`Ed. Augustae Taurin. an. 1833, pag. 12` is a page of the Turin edition of the Rhetorica ad Herennium, not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-sbmv-purificatio-s1", "apparatus:p633-1", "pag. 190",
+     "`et Ratio etc. pag. 190 seqq.` is a page of Fidelis a Fanna's Ratio novae collectionis, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-angeli-s5-a", "apparatus:p622-2", "pag. 395",
      "`la Scienza e la fede, volum. 76. pag. 395. seqq.` is a page of a Neapolitan periodical, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-angeli-s1-b", "apparatus:p615-6", "pag. 20",

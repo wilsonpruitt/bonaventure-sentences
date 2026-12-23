@@ -7910,6 +7910,20 @@ KNOWN_TOTALS_VOL8 = {
 
 # Vol IX: notes per page, counted on the archive page image. pp. 30 and 34 are shared with sermons not yet built.
 KNOWN_TOTALS_VOL9 = {
+    8: 22,   # ars-n1-14, from the note to the title; the editors' introduction above it has none on this page
+    9: 19,   # ars-n1-14
+    10: 17,
+    11: 15,  # all in ars-n1-14 (n. 15 opens at the foot without a note)
+    12: 14,  # ars-n15-28
+    13: 18,
+    14: 16,  # n. 9 runs over the gutter
+    15: 29,  # n. 14 runs over the gutter
+    16: 24,  # nn. 1-15 ars-n15-28, nn. 16-18 ars-n29, nn. 19-24 ars-n30-41
+    17: 12,  # ars-n30-41
+    18: 13,  # n. 8 runs over the gutter
+    19: 21,  # n. 1 ars-n30-41, nn. 2-21 ars-n42-51
+    20: 13,  # ars-n42-51
+    21: 6,
     23: 4,   # adventus-1-s1 (pp. 23-26 all s1); n. 1 runs over the gutter
     24: 10,
     25: 12,  # n. 3 runs over the gutter
@@ -8518,6 +8532,41 @@ KNOWN_TOTALS_VOL9 = {
     629: 7,  # angeli-s5-b
     630: 7,  # angeli-s5-b
     631: 3,  # angeli-s5-b (the end of the Sermones de sanctis)
+    633: 5,  # purificatio-s1
+    634: 7,  # purificatio-s1; n. 2 crosses the gutter
+    635: 5,  # purificatio-s1
+    636: 8,  # purificatio-s1
+    637: 9,  # purificatio-s1, Collatio from n. 8
+    638: 6,  # purificatio-s1 Collatio
+    639: 9,  # purificatio-s1 Collatio
+    640: 9,  # purificatio-nn. 1-7 s1, nn. 8-9 s2
+    641: 6,  # purificatio-s2; n. 3 crosses the gutter
+    642: 7,  # purificatio-s2
+    643: 8,  # purificatio-s2
+    644: 6,  # purificatio-s2, Collatio from n. 5
+    645: 7,  # purificatio-s2 Collatio
+    646: 7,  # purificatio-s2 Collatio
+    647: 7,  # purificatio-s2 Collatio
+    648: 11, # purificatio-nn. 1-4 s2, nn. 5-11 s3
+    649: 13,  # nn. 1-11 purificatio-s3, nn. 12-13 purificatio-s4
+    650: 8,  # purificatio-s4
+    651: 8,  # purificatio-s4
+    652: 11,  # purificatio-s4
+    653: 10,  # nn. 1-8 purificatio-s4, nn. 9-10 purificatio-s5
+    654: 9,  # purificatio-s5
+    655: 8,  # purificatio-s5
+    656: 8,  # purificatio-s5
+    657: 10,  # nn. 1-2 purificatio-s5, nn. 3-10 annuntiatio-s1 (n. 3 runs over the gutter)
+    658: 11,  # annuntiatio-s1 (n. 6 runs over the gutter)
+    659: 12,  # nn. 1-10 annuntiatio-s1, nn. 11-12 annuntiatio-s2
+    660: 8,  # annuntiatio-s2
+    661: 8,  # annuntiatio-s2
+    662: 6,  # annuntiatio-s2
+    663: 6,  # annuntiatio-s2
+    664: 8,  # annuntiatio-s2
+    665: 10,  # annuntiatio-s2
+    666: 12,  # annuntiatio-s2 (n. 7 runs over the gutter)
+    667: 7,  # n. 1 annuntiatio-s2, nn. 2-7 annuntiatio-s3
 }
 
 KNOWN_TOTALS_BY_VOL = {
