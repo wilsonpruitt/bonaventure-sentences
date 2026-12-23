@@ -8613,6 +8613,23 @@ KNOWN_TOTALS_VOL9 = {
     711: 11,  # nativitas-mariae-s2
     712: 9,  # n. 1 nativitas-mariae-s2, nn. 2-9 nativitas-mariae-s3
     713: 12,  # nn. 1-10 nativitas-mariae-s3, nn. 11-12 nativitas-mariae-s4
+    714: 9,  # nativitas-mariae-s4
+    715: 8,  # n. 1 nativitas-mariae-s4, nn. 2-8 nativitas-mariae-s5
+    716: 10,  # nativitas-mariae-s5
+    717: 9,  # nativitas-mariae-s5
+    718: 10,  # nativitas-mariae-s5
+    719: 13,  # n. 1 nativitas-mariae-s5, nn. 2-13 nativitas-mariae-s6
+    720: 17,  # nativitas-mariae-s6
+    721: 10,  # nn. 1-5 nativitas-mariae-s6, nn. 6-10 nativitas-mariae-s7 (n. 6 runs over the gutter)
+    723: 5,  # sdiv-varii-s1 (n. 1 runs over the gutter)
+    724: 7,  # sdiv-varii-s1
+    725: 6,  # nn. 1-3 sdiv-varii-s1, nn. 4-6 sdiv-varii-s2
+    726: 7,  # sdiv-varii-s2
+    727: 11,  # sdiv-varii-s2
+    728: 10,  # sdiv-varii-s2
+    729: 10,  # nn. 1-7 sdiv-varii-s2, nn. 8-10 sdiv-varii-s3
+    730: 12,  # sdiv-varii-s3
+    731: 12,  # nn. 1-2 sdiv-varii-s3, nn. 3-12 sdiv-varii
 }
 
 KNOWN_TOTALS_BY_VOL = {

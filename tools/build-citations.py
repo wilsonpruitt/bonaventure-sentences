@@ -1509,6 +1509,12 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-nativitas-mariae-s6", "apparatus:p720-8", "p720-8", "Ps 17:28", "Ps 17:29",
+     "p. 720 n. 8 prints `Ps. 17, 28`; the body quotes `Quoniam tu illuminas lucernam meam, Domine`, Vulgate 17:29"),
+    ("bon-sbmv-nativitas-mariae-s6", "apparatus:p720-15", "p720-15", "Ps 35:5", "Ps 35:6",
+     "p. 720 n. 15 prints `Ps. 35, 5`; the body quotes `Domine, in caelo misericordia tua`, Vulgate 35:6"),
+    ("bon-sbmv-nativitas-mariae-s7", "apparatus:p721-10", "p721-10", "Ps 35:9", "Ps 35:10",
+     "p. 721 n. 10 prints `Ps. 35, 9`; the body quotes `Apud te est fons vitae`, Vulgate 35:10"),
     ("bon-sbmv-assumtio-s4", "apparatus:p698-1", "p698-1", "Ps 45:4", "Ps 45:5",
      "p. 698 n. 1 prints `Psalm. 45, 4. seq.`; the body quotes `Fluminis impetus laetificat civitatem Dei`, Ps 45:5"),
     ("bon-sbmv-annuntiatio-s6", "apparatus:p686-4", "p686-4", "Ps 9:3", "Ps 9:24",
@@ -1845,6 +1851,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-sdiv-varii-s1", "apparatus:p723-1", "ibid.", "unbind-all"),  # `ibid. cod. ...` in the list of manuscripts is the same library, not Mich 6
     ("bon-sbmv-annuntiatio-s2", "latin_body", "ibid", "unbind-all"),  # `possent ibidem mutuo confoveri` is the adverb; `ratio ibidem redditur` is Eccli 9:5, already recorded from p661-8
     ("bon-sbmv-annuntiatio-s2", "apparatus:p666-7", "ibid.", "unbind"),  # Gregory on Ezechiel, not Isai 33
     ("bon-ars-n30-41", "apparatus:p16-24", "loc. cit.", "unbind"),  # Augustine, On Christian Doctrine IV, not Sap 6
@@ -2066,6 +2073,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-sdiv-varii-s3", "apparatus:p731-2", "pag. 312, nota 1",
+     "`P. Fidelis a Fanna Ratio etc. pag. 312, nota 1` is a page of Fidelis a Fanna's Ratio novae collectionis, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-sent-IV-d6-p1-a1-q2", "apparatus:18", "tom. IX. pag. 689",
      "`ed. Migne tom. IX. pag. 689 sequ.` is Augustine in Migne (Vol IV was printed in 1889, before Tome IX). NOT a printed slip; no corpus target."),
     ("bon-sent-IV-d6-p1-a1-q2", "apparatus:19", "loc. cit.",
