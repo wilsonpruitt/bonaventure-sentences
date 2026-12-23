@@ -1507,6 +1507,30 @@ def _skip_as_antecedent(p):
 # a chunk's Notes have recorded and a gate has ruled on. ⚠ VOL IX IS DIFFERENT (its ruling 29):
 # there the record moves to the verse actually quoted, `raw_text` staying as printed.
 PRINTED_SLIPS = [
+    ("bon-sbmv-purificatio-s3", "latin_body", "p649-4", "Iac 4:4", "Iac 1:4",
+     "the body prints `Iacobi quarto`; the verse quoted, `Patientia opus perfectum habet`, is James 1:4"),
+    ("bon-sbmv-purificatio-s4", "apparatus:p651-1", "p651-1", "3Reg 7:51", "3Reg 7:40",
+     "p. 651 n. 1 prints `III. Reg. 7, 51`; the body quotes `perfecit Hiram omne opus regis Salomonis in templo Domini`"),
+    ("bon-sbmv-purificatio-s4", "apparatus:p651-7", "p651-7", "Ps 47:9", "Ps 47:10",
+     "p. 651 n. 7 prints `Ps. 47, 9`; the body quotes `Suscepimus, Deus, misericordiam tuam`"),
+    ("bon-sbmv-purificatio-s4", "apparatus:p651-8", "p651-8", "Ps 84:7", "Ps 84:8",
+     "p. 651 n. 8 prints `Psalm. 84, 7`; the body quotes `Ostende nobis, Domine, misericordiam tuam`"),
+    ("bon-sbmv-purificatio-s4", "apparatus:p652-7", "p652-7", "Ps 17:6", "Ps 17:7",
+     "p. 652 n. 7 prints `Psalm. 17, 6`; the body quotes `In tribulatione mea invocavi Dominum`"),
+    ("bon-sbmv-purificatio-s5", "apparatus:p655-2", "p655-2", "Ps 6:6", "Ps 6:7",
+     "p. 655 n. 2 prints `Ps. 6, 6`; the body quotes `Lavabo per singulas noctes lectum meum`"),
+    ("bon-sbmv-purificatio-s5", "apparatus:p657-2", "p657-2", "Ps 41:4", "Ps 41:5",
+     "p. 657 n. 2 prints `Ps. 41, 4`; the body quotes `Effudi in me animam meam`"),
+    ("bon-sbmv-annuntiatio-s1", "apparatus:p657-6", "p657-6", "Ps 84:1", "Ps 84:2",
+     "p. 657 n. 6 prints `Ps. 84, 1`; the body quotes `Benedixisti, Domine, terram tuam`"),
+    ("bon-sbmv-annuntiatio-s1", "apparatus:p657-8", "p657-8", "Ps 103:11", "Ps 103:10",
+     "p. 657 n. 8 prints `Psalm. 103, 11`; the body quotes `Inter medium montium pertransibunt aquae`"),
+    ("bon-sbmv-annuntiatio-s1", "apparatus:p658-9", "p658-9", "Ps 92:6", "Ps 92:4",
+     "p. 658 n. 9 prints `Psalm. 92, 6`; the body quotes `Mirabiles elationes maris`"),
+    ("bon-sbmv-annuntiatio-s1", "apparatus:p659-3", "p659-3", "Ps 18:5", "Ps 18:6",
+     "p. 659 n. 3 prints `Psalm. 18, 5`; the body quotes `In sole posuit tabernaculum suum`"),
+    ("bon-sbmv-annuntiatio-s1", "apparatus:p659-5", "p659-5", "Ps 8:5", "Ps 8:6",
+     "p. 659 n. 5 prints `Ps. 8, 5`; the body quotes `Minuisti eum paulo minus ab Angelis`"),
     ("bon-sbmv-purificatio-s1", "apparatus:p633-4", "p633-4", "Ps 11:6", "Ps 11:7",
      "p. 633 n. 4 prints `Psalm. 11, 6`; the body quotes `Eloquia Domini, eloquia casta`"),
     ("bon-sbmv-purificatio-s1", "apparatus:p634-5", "p634-5", "1Ioan 5:3", "1Ioan 5:8",
@@ -1795,6 +1819,8 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-sbmv-annuntiatio-s2", "latin_body", "ibid", "unbind-all"),  # `possent ibidem mutuo confoveri` is the adverb; `ratio ibidem redditur` is Eccli 9:5, already recorded from p661-8
+    ("bon-sbmv-annuntiatio-s2", "apparatus:p666-7", "ibid.", "unbind"),  # Gregory on Ezechiel, not Isai 33
     ("bon-ars-n30-41", "apparatus:p16-24", "loc. cit.", "unbind"),  # Augustine, On Christian Doctrine IV, not Sap 6
     ("bon-ars-n30-41", "apparatus:p17-1", "loc. cit.", "unbind"),  # Augustine, On Christian Doctrine IV
     ("bon-ars-n30-41", "apparatus:p17-1", "ibid.", "unbind"),  # Augustine, On Christian Doctrine IV
@@ -2014,6 +2040,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-sbmv-annuntiatio-s1", "apparatus:p657-3", "pag. 308",
+     "`P. Fidelis a Fanna, Ratio novae collect. etc., pag. 308` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ars-n30-41", "apparatus:p18-8", "pag. 12",
      "`Ed. Augustae Taurin. an. 1833, pag. 12` is a page of the Turin edition of the Rhetorica ad Herennium, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-sbmv-purificatio-s1", "apparatus:p633-1", "pag. 190",
