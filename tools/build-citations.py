@@ -1572,6 +1572,7 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-stemp-pentecoste-s10", "apparatus:p346-2", "ibid.", "unbind"),  # the opusculum de Triplici Via, not Isa 4,4
     ("bon-stemp-resurrectio-s3", "latin_body", "ibid", "unbind"),  # `sequitur ibidem decimo quinto` is 2 Kings 15, not 14; p278-12 carries both
     ("bon-stemp-coena-domini-s1", "apparatus:p249-4", "ibid", "unbind"),
     ("bon-ioan-c10-v22-42", "apparatus:p393-13", "ibid.", "unbind"),

@@ -8092,6 +8092,22 @@ KNOWN_TOTALS_VOL9 = {
     328: 12,  # nn. 1-7 infra-octavam-ascensionis-s1, nn. 8-12 s2
     329: 11,  # infra-octavam-ascensionis-s2
     330: 9,  # nn. 1-5 infra-octavam-ascensionis-s2, nn. 6-9 pentecoste-s1
+    331: 7,  # pentecoste s1
+    332: 9,  # pentecoste s1
+    333: 13,  # pentecoste nn. 1-4 s1, 5-13 s2
+    334: 12,  # pentecoste s2; n. 12 runs on to p. 335
+    335: 14,  # pentecoste nn. 1-6 s3, 7-12 s4, 13-14 s5
+    336: 14,  # pentecoste nn. 1-12 s5, 13-14 s6
+    337: 8,  # pentecoste nn. 1-3 s6, 4-8 s7
+    338: 7,  # pentecoste s7
+    339: 10,  # pentecoste nn. 1-7 s7, 8-10 s8
+    340: 12,  # pentecoste s8
+    341: 10,  # pentecoste nn. 1-3 s8, 4-10 s9
+    342: 10,  # pentecoste s9
+    343: 11,  # pentecoste s9
+    344: 7,  # pentecoste s9
+    345: 17,  # pentecoste nn. 1-4 s9, 5-17 s10
+    346: 9,  # pentecoste s10
     347: 10,  # post-pentecosten-1-s1
     348: 10,  # post-pentecosten-1-s1 (n. 2 runs over the gutter)
     349: 12,  # nn. 1-4 post-pentecosten-1-s1, nn. 5-12 its s2 (n. 5 runs over the gutter)
