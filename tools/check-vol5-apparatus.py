@@ -8265,6 +8265,18 @@ KNOWN_TOTALS_VOL9 = {
     303: 16,  # nn. 1-7 post-pascha-2-s4, nn. 8-16 its s5 (n. 8 runs over the gutter)
     304: 11,  # post-pascha-2-s5
     305: 11,  # post-pascha-2-s5
+    373: 9,  # post-pentecosten-4-s1
+    374: 8,  # post-pentecosten-4-s1
+    375: 11,  # n. 1 post-pentecosten-4-s1, nn. 2-8 its s2, nn. 9-11 post-pentecosten-5-s1
+    376: 9,  # post-pentecosten-5-s1
+    377: 8,  # post-pentecosten-5-s1
+    378: 9,  # n. 1 post-pentecosten-5-s1, nn. 2-6 its s2 (n. 6 runs over the gutter), nn. 7-9 post-pentecosten-6-s1
+    379: 7,  # post-pentecosten-6-s1
+    380: 13,  # nn. 1-10 post-pentecosten-6-s1, nn. 11-13 its s2
+    381: 10,  # nn. 1-2 post-pentecosten-6-s2, nn. 3-7 its s3, nn. 8-10 post-pentecosten-7-s1
+    382: 9,  # post-pentecosten-7-s1
+    383: 9,  # post-pentecosten-7-s1
+    384: 17,  # nn. 1-7 post-pentecosten-7-s2, nn. 8-14 its s3, nn. 15-17 post-pentecosten-8-s1
 }
 
 KNOWN_TOTALS_BY_VOL = {
