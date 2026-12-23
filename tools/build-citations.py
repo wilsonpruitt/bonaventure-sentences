@@ -1742,6 +1742,8 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-stemp-post-pentecosten-22-s6", "apparatus:p447-6", "pag. 684",
+     "`inter opera spuria Senecae, ed. Basil. 1529, pag. 684` is a page of the Basel Seneca of 1529, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-stemp-post-pentecosten-3-s1", "apparatus:p369-1", "d. 11. a. 3. q. 2.",
      "Printed slip. II Sent. d. 11 has two articles only; a. 2. q. 2 (on the increase of the guardian Angel's joy) is probably meant. The digits on the page are clear."),
     ("bon-stemp-post-pentecosten-2-s3", "apparatus:p360-12", "tom. IV. pag. 41",

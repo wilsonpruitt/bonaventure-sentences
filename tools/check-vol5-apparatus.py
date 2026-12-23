@@ -8351,6 +8351,9 @@ KNOWN_TOTALS_VOL9 = {
     461: 3,  # post-pentecosten-24-s6; the last leaf of the Sermones de tempore
     445: 10,  # n. 1 post-pentecosten-22-s3, nn. 2-8 its s4, nn. 9-10 its s5
     446: 10,  # nn. 1-7 post-pentecosten-22-s5, nn. 8-10 its s6
+    447: 8,  # post-pentecosten-22-s6
+    448: 11,  # post-pentecosten-22-s6
+    449: 8,  # nn. 1-5 post-pentecosten-22-s6, nn. 6-8 its Collatio
 }
 
 KNOWN_TOTALS_BY_VOL = {
