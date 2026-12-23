@@ -73,7 +73,7 @@ Concedo ergo, quod indulgentiae, quantum est ex parte dantis, tantum valent, qua
 aequaliter omnibus, sed secundum existimationem eius, quam habuit vel habere debuit qui indulgentiam fecit; quam non oportuit exprimere, quia omnes fideles debent illud in corde praesupponere, quod dona et miserationes sancti Spiritus donentur cum[^12] aequo libramine. Nec hoc debet aliquem ab his retrahere, quia semper plus valent, si homo sit in caritate, quam valeat obsequium vel aliud aliquid, pro quo indulgentia conceditur vel donatur. — Et ex hoc patent omnia obiecta[^13].
 
 ### Scholion
-The Articulus Unicus scholion is rendered in full with Question 1 (`bon-sent-IV-d20-p2-a1-q1`); see there. *Scholion Articuli Unici cum Quaestione I editur; vide ibi.*
+The scholion on this question (section IV) is rendered with Question 3 (`bon-sent-IV-d20-p2-a1-q3`), where it is printed; see there. *Scholion ad hanc quaestionem (n. IV.) cum Quaestione III editur; vide ibi.*
 
 ---
 
@@ -121,7 +121,7 @@ I grant therefore that indulgences, as far as concerns the one giving, are worth
 equally for all, but according to the estimation of him who had, or ought to have had, [it] who made the indulgence; which it was not necessary to express, because all the faithful ought to presuppose in their heart that the gifts and mercies of the Holy Spirit are bestowed with[^12] an equal balance. Nor ought this to draw anyone away from these things, because they always avail more, if a man be in charity, than any service or anything else avails for which an indulgence is granted or given. — And from this all the objections are clear[^13].
 
 ### Scholion
-The Articulus Unicus scholion is rendered in full with Question 1 (`bon-sent-IV-d20-p2-a1-q1`); see there.
+The scholion on this question (section IV) is rendered with Question 3 (`bon-sent-IV-d20-p2-a1-q3`), where it is printed; see there.
 
 ---
 

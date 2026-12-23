@@ -9,9 +9,9 @@ quaestio: 3
 type: quaestio
 title_la: "A quo possit relaxatio satisfactionis fieri"
 title_en: "From whom the relaxation of satisfaction can be made"
-printed_pages: [534, 535]
-pdf_pages: [554, 555]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 534–535"
+printed_pages: [534, 535, 536]
+pdf_pages: [554, 555, 556]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 534–536"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from IA djvu OCR (raw lines 59085–59293) with PDF column-band reflow (vol4 two-column, VOL II OVERRIDE), fresh literal English translation, full apparatus from raw OCR (11 entries), scholion cross-ref only (lives with a1-q1) (2026-06-23)"
@@ -67,7 +67,22 @@ Concedendum igitur est, quod indulgentias facere non tantum non conceditur laici
 Ad illud quod quaeritur ultimo, utrum episcopus possit indulgentias facere in aliena dioecesi; dicunt aliqui, quod sicut potest ligare et solvere in aliena dioecesi ex consensu dioecesani, ita et relaxationem facere; et ita duae virtutes concurrunt in unam; et tantum possunt, si sunt multi, quantum si unus solus. — Sed tunc non videtur esse aliud quam deceptio, si hoc esset. Ideo dicendum, quod quia relaxatio dicit thesauri communicationem et ulterius auctoritatem, quod episcopus in *aliena* dioecesi potest *communicare bona sua* subditis alienis, bona, inquam, suae dioecesis; *propriis* autem subditis *relaxare* sive indulgere. Unde istae relaxationes *propriis subditis* verae sunt *relaxationes,* si contingat, subditos pergere ad obtinendam indulgentiam, quam ibi facit episcopus; alienis vero potius[^11] sunt *communicationes* quam *relaxationes* — per quem modum abbates, priores, ministri communicant bona sui collegii — nisi forte hoc sit ex consensu et voluntate proprii episcopi. Et hoc dicitur de Poenitentiis et remissionibus: « Quod autem consuluisti », et infra: « Cum a non suo iudice ligari nullus valeat vel absolvi, remissiones illis prodesse tantummodo arbitramur, quibus proprii iudices indulserunt ».
 
 ### Scholion
-*Scholion ad articulum unicum penes quaestionem primam — vide bon-sent-IV-d20-p2-a1-q1.*
+
+**I.** Quod Summus Pontifex secundum plenitudinem potestatis et singuli episcopi secundum limitationem canonum exclusive possint concedere indulgentias; docetur etiam in prop. 26. et 28. inter citt. 39 articulos proponendos asseclis Wikleffi et Hussii, et in prop. 13. Lutheri reprobata.
+
+*De eadem quaestione:* Alex. Hal., S. p. IV. q. 23. m. 3. — S. Thom., hic q. 1. a. 4. quaestiunc. 1. 2. 3; Suppl. q. 26. a. 1. 2. 3. — B. Albert., hic a. 20-22. — Petr. a Tar., hic q. 3. a. 2. quaestiunc. 1. 3. 4. — Richard. a Med., hic a. 5. q. 1-3. — Durand., hic q. 5. — Dionys. Carth., hic q. 4.
+
+<!-- page 536 -->
+
+**II.** In 4. quaestione affirmanda omnes consentiunt, approbante praxi Ecclesiae. — Cfr. Alex. Hal., loc. cit. m. 4. — S. Thom., loc. cit. a. 3. quaestiunc. 3; Suppl. q. 25. a. 3. — B. Albert., hic a. 17. ad 5-7. — Petr. a Tar., loc. cit. quaestiunc. 5. — Richard. a Med., hic a. 3. q. 1. ad 1. — Dionys. Carth., hic. q. 3.
+
+**III.** Circa 5. quaestionem est doctrina communis, quod indulgentiae a praelatis applicatae animabus in purgatorio existentibus ipsis prodesse possint, non quidem per modum *absolutionis* sive sententiae iudicialiter prolatae, sed per modum *suffragii;* quod confirmatur reprobatione 6. propositionis Petri Oxomensis a Sixto IV. facta, item 22. prop. Synodi Pistoriensis. — Ad rem observat S. Thom. (infra d. 45. q. 2. a. 3. quaestiunc. 2): « Nec tamen sequitur, quod praelatus Ecclesiae possit pro suo arbitrio animas a purgatorio liberare, quia ad hoc, quod indulgentiae valeant, requiritur causa conveniens indulgentias concedendi ». De suffragiis pro defunctis cfr. etiam S. Bonav., infra d. 45. a. 2.
+
+*De 5. quaestione:* Alex. Hal. loc. cit. m. 5. — S. Thom., loc. cit.; Suppl. q. 71. a. 6. 10. — B. Albert., hic a. 18. — Petr. a Tar., loc. cit. a. 3. quaestiunc. 2. — Richard. a Med., hic a. 3. q. 3. — Durand., infra d. 45. q. 1. — Dionys. Carth., hic q. 4.
+
+**IV.** Quoad 6. quaestionem constat, ad acquirendam indulgentiam ex parte quidem poenitentis omnino requiri *statum gratiae;* nec ullus unquam doctor catholicus docuit vel contrarium, vel quod indulgentiae concedantur ad condonanda peccata quoad *culpam,* ut detrahendi causa Ecclesiae imponi solet. Communiter etiam docetur, quod ex parte poenitentis praeter peccatum mortale etiam alia obstacula vel *omnino,* vel ex *parte* impedire possint, quominus indulgentia ab Ecclesia promulgata acquiratur. — Haec autem quaestio loquitur de valore indulgentiae in se considerato, sive utrum obiective eadem quantitas effectus largiatur omnibus, qui opus praescriptum faciant, licet hoc propter diversas circumstantias facile evadat uni, difficile alii. — Guliel. Parisien., S. Thom. et Petr. a Tar. praeferunt opinionem 2. hic relatam; B. Albert. consentit nostro Doctori, et Richard. tantum cum distinctione quadam. Dionys. Carth. (hic q. 4.) censet, opinionem S. Thomae magis consonam esse formae concessionis usitatae, sed alteram S. Bonaventurae aestimari consonantiorem rationi et aequitati, cui favet etiam Henr. Gand. (Quodl. 15. q. 14), diffuse de hac re disputans.
+
+*De hac 6. quaestione:* Alex. Hal., loc. cit. m. 7. — S. Thom., hic q. 1. a. 3. quaestiunc. 2; Suppl. q. 25. a. 2. — B. Albert., hic q. 17. — Petr. a Tar., hic q. 3. a. 3. quaestiunc. 1. — Richard. a Med., hic a. 3. q. 2. — Durand., hic q. 4. — Dionys. Carth., hic q. 3.
 
 ---
 
@@ -114,7 +129,22 @@ It must therefore be granted that to make indulgences is not only not conceded t
 To that which is asked lastly, whether a bishop can make indulgences in another's diocese; some say that just as he can bind and loose in another's diocese by the consent of the diocesan, so also make a relaxation; and thus two powers concur into one; and they can do as much, if they are many, as if one alone. — But then it would seem to be nothing other than a deception, if this were so. Therefore it must be said that, since relaxation signifies a communication of the treasury and further an authority, a bishop can in *another's* diocese *communicate his own goods* to the subjects of another, the goods, I say, of his own diocese; but to his *own* subjects he can *relax* or grant indulgence. Hence these relaxations to one's *own subjects* are true *relaxations,* if it happens that subjects go to obtain the indulgence which the bishop makes there; but with respect to others they are rather[^11] *communications* than *relaxations* — in the manner in which abbots, priors, and ministers communicate the goods of their college — unless perhaps this be by the consent and will of their own bishop. And this is said in the [title] On Penances and Remissions: « As to what you have consulted », and below: « Since no one can be bound or absolved by a judge not his own, we judge remissions to profit only those to whom their own judges have granted them ».
 
 ### Scholion
-*Scholion to the single article is placed with the first question — see bon-sent-IV-d20-p2-a1-q1.*
+
+**I.** That the Supreme Pontiff according to the fullness of power, and the single bishops according to the limitation of the canons, can exclusively grant indulgences, is taught also in prop. 26 and 28 among the 39 articles cited, to be proposed to the followers of Wycliffe and Hus, and in the condemned prop. 13 of Luther.
+
+*On the same question:* Alexander of Hales, Summa p. IV, q. 23, m. 3. — St. Thomas, here q. 1, a. 4, quaestiuncula 1, 2, 3; Suppl. q. 26, a. 1, 2, 3. — Bl. Albert, here a. 20–22. — Peter of Tarentaise, here q. 3, a. 2, quaestiuncula 1, 3, 4. — Richard of Mediavilla, here a. 5, q. 1–3. — Durandus, here q. 5. — Dionysius the Carthusian, here q. 4.
+
+<!-- page 536 -->
+
+**II.** In affirming the 4th question all agree, the practice of the Church approving it. — Cf. Alexander of Hales, loc. cit. m. 4. — St. Thomas, loc. cit. a. 3, quaestiuncula 3; Suppl. q. 25, a. 3. — Bl. Albert, here a. 17, to 5–7. — Peter of Tarentaise, loc. cit. quaestiuncula 5. — Richard of Mediavilla, here a. 3, q. 1, to 1. — Dionysius the Carthusian, here q. 3.
+
+**III.** Concerning the 5th question it is the common doctrine that indulgences applied by prelates to souls existing in purgatory can profit them, not indeed in the manner of an *absolution* or of a sentence judicially pronounced, but in the manner of a *suffrage;* which is confirmed by the condemnation of the 6th proposition of Peter of Osma made by Sixtus IV, likewise of the 22nd prop. of the Synod of Pistoia. — To the point St. Thomas observes (below, d. 45, q. 2, a. 3, quaestiuncula 2): « Nor yet does it follow that a prelate of the Church can at his own will free souls from purgatory, because for this, that indulgences be valid, there is required a fitting cause for granting indulgences ». On suffrages for the dead cf. also St. Bonaventure, below, d. 45, a. 2.
+
+*On the 5th question:* Alexander of Hales, loc. cit. m. 5. — St. Thomas, loc. cit.; Suppl. q. 71, a. 6, 10. — Bl. Albert, here a. 18. — Peter of Tarentaise, loc. cit. a. 3, quaestiuncula 2. — Richard of Mediavilla, here a. 3, q. 3. — Durandus, below, d. 45, q. 1. — Dionysius the Carthusian, here q. 4.
+
+**IV.** As regards the 6th question it is established that for acquiring an indulgence there is altogether required, on the part of the penitent, the *state of grace;* nor has any catholic doctor ever taught either the contrary, or that indulgences are granted for the pardoning of sins as to *guilt,* as is wont to be imputed to the Church for the sake of detraction. It is also commonly taught that on the part of the penitent, besides mortal sin, other obstacles also can *altogether* or in *part* hinder the indulgence promulgated by the Church from being acquired. — But this question speaks of the value of an indulgence considered in itself, or whether objectively it bestows the same quantity of effect on all who do the work prescribed, although on account of diverse circumstances this turns out easy for one, difficult for another. — William of Paris, St. Thomas and Peter of Tarentaise prefer the 2nd opinion here related; Bl. Albert agrees with our Doctor, and Richard only with a certain distinction. Dionysius the Carthusian (here q. 4) judges that the opinion of St. Thomas is more consonant with the customary form of the grant, but that the other, that of St. Bonaventure, is esteemed more consonant with reason and equity; which Henry of Ghent also favours (Quodlibet 15, q. 14), disputing at length on this matter.
+
+*On this 6th question:* Alexander of Hales, loc. cit. m. 7. — St. Thomas, here q. 1, a. 3, quaestiuncula 2; Suppl. q. 25, a. 2. — Bl. Albert, here q. 17. — Peter of Tarentaise, here q. 3, a. 3, quaestiuncula 1. — Richard of Mediavilla, here a. 3, q. 2. — Durandus, here q. 4. — Dionysius the Carthusian, here q. 3.
 
 ---
 
@@ -159,12 +189,14 @@ To that which is asked lastly, whether a bishop can make indulgences in another'
 
 **Provenance.** Latin re-set from the IA djvu OCR (raw lines 59085–59293) with the vol4 two-column PDF column-band reflow per the VOL II OVERRIDE (PDF authoritative in cascade-shattered Respondeo/Solutio/footer regions; OCR base for clean running prose). Bands `/tmp/colcrop/vol4-p534-{L,R}-{0,1,2}.png` and `vol4-p535-{L,R}-{0,1,2}.png`; offset pdf = printed + 20. Opener verified "Tertio quaeritur, a quo possit relaxatio fieri"; running heads "DIST. XX. P. II. ART. UNICUS QUAEST. III." confirmed on pp. 534–535.
 
-**Page span.** Quaestio III opens mid-page in the right column of p. 534 (after q2's tail "...data est rectoribus Ecclesiae") and closes at the end of p. 535 right column ("...quibus proprii iudices indulserunt»."). The body does NOT extend onto p. 536, which is entirely the Articulus-Unicus SCHOLION (sections II, III, IV) — that scholion lives with this article's q1 (`bon-sent-IV-d20-p2-a1-q1`, scholion section I begins on p. 535 left column under `SCHOLION`). Hence `has_scholion: false` here, with a one-line cross-reference only.
+**Page span.** Quaestio III opens mid-page in the right column of p. 534 (after q2's tail "...data est rectoribus Ecclesiae") and closes at the end of p. 535 right column ("...quibus proprii iudices indulserunt»."). The body does NOT extend onto p. 536, which is entirely the Articulus-Unicus SCHOLION (sections II, III, IV) — that scholion begins on p. 535 after this question, treats questions 3–6, and is rendered here whole (2026-12-23); the scholion in the Quaestio I file is another, on questions 1 and 2.
 
-**Footer split.** Page 534's footers 1–6 all attach to q3 body markers ([^1]–[^6]). Page 535's left-column footers 1–4 attach: [^7] (Accedentibus ad nos), [^8] (Bernard de Consideratione), [^9] (Codd. A H communicare), [^10] (1 Cor. 3:22); page 535's right-column footers 5–6 → [^11] (Edd. + Extra lib. V tit. 38). The SCHOLION's own footer apparatus (the "De eadem quaestione: Alex. Hal...." reference blocks on pp. 535–536) belongs to the a1-q1 scholion chunk, not here.
+**Footer split.** Page 534's footers 1–6 all attach to q3 body markers ([^1]–[^6]). Page 535's left-column footers 1–4 attach: [^7] (Accedentibus ad nos), [^8] (Bernard de Consideratione), [^9] (Codd. A H communicare), [^10] (1 Cor. 3:22); page 535's right-column footers 5–6 → [^11] (Edd. + Extra lib. V tit. 38). The SCHOLION's own footer apparatus (the "De eadem quaestione: Alex. Hal...." reference blocks on pp. 535–536) is part of the scholion rendered above.
 
 **[?] flags.**
 - [^1] anchor: the page-footer "Vide scholion ad praecedentem quaest." has no unambiguous printed superscript in the OCR; the superscript glyphs visible in the column band run 2–6. Anchor placed at the opening clause "a quolibet sacerdote" as the most plausible referent (the question's framing referred back to the prior question's scholion). [?] — re-verify anchor against a 600 dpi pull in the d.20 decade-polish pass.
 - [^4] "Dist. 18. p. II. q. 3." and the Vat. variant *primum/secundum* read cleanly; no flag.
 
-**Hand-off to q4.** Quaestio IV (*A quo …* continues) begins at raw line 59294, on printed p. 536 right column (after the scholion). No q3 body or footer migrates forward; the p. 536 scholion material is q1's, not q4's. q4 starts fresh — no parked footer to pick up from q3.
+**Hand-off to q4.** Quaestio IV (*A quo …* continues) begins at raw line 59294, on printed p. 536 right column (after the scholion). No q3 body or footer migrates forward; the p. 536 scholion material stands here, not with q4. q4 starts fresh — no parked footer to pick up from q3.
+
+**Added 2026-12-23.** Scholion of pp. 535–536 (on questions 3–6), from the archive page image.

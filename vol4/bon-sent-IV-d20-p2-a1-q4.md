@@ -60,11 +60,11 @@ et bonam voluntatem, si plena est et non deficiat, quantum in se est, reputat pr
 
 1. Ad illud ergo quod obiicitur, quod est simonia, quia datur spirituale pro temporali; dicendum, quod falsum est, immo maior poena commutatur in minorem et residuum solvit pastor Ecclesiae de gratia. — Vel dicendum, quod non dat indulgentiam pro eleemosyna exteriori considerans *datum*, sed *fructum*, videlicet quia ex radice bonae voluntatis procedit.
 
-2. Ad illud quod obiicitur, quod spiritualis eleemosyna maior est; dicendum, quod in donatione indulgentiae non consideratur operis *nobilitas*[^10], quia tunc magis deberet dari docentibus quam peregrinantibus; sed consideratur hoc, quod illud opus sit *merae voluntatis*, non necessitatis, sit etiam quid taxabile, sit etiam aliquo modo *poenale*; haec enim omnia considerat qui indulgentiam praestat.
+2. Ad illud quod obiicitur, quod spiritualis eleemosyna maior est; dicendum, quod in donatione indulgentiae non consideratur operis *nobilitas*, quia tunc magis deberet dari docentibus quam peregrinantibus; sed consideratur hoc, quod illud opus sit *merae voluntatis*, non necessitatis, sit etiam quid taxabile, sit etiam aliquo modo *poenale*; haec enim omnia considerat qui indulgentiam praestat.
 
-3. Ad illud quod obiicitur de ruina spirituali, dicendum, quod, sicut tactum est[^11], pro talibus tenetur homo orare. *Praeterea*, non est bonum talia publicare; ruinam autem materialem Ecclesiae publicare non dicit aliquod malum nec infamiam. *Praeterea*, magis potest homo subvenire ad relevandum inopiam Ecclesiae quam ad ponendum ibi concordiam, quia primum est opus humanum, secundum vero est opus divinum.
+3. Ad illud quod obiicitur de ruina spirituali, dicendum, quod, sicut tactum est[^10], pro talibus tenetur homo orare. *Praeterea*, non est bonum talia publicare; ruinam autem materialem Ecclesiae publicare non dicit aliquod malum nec infamiam. *Praeterea*, magis potest homo subvenire ad relevandum inopiam Ecclesiae quam ad ponendum ibi concordiam, quia primum est opus humanum, secundum vero est opus divinum.
 
-4. Ad illud quod obiicitur de ingressu in religionem, dicendum, quod sicut indulgentiae non debent dari indignis, ita nec debent dari nisi *indigentibus*; veri autem religiosi, qui statum aggrediuntur perfectionis, potius spiritualia bona aliis largiuntur, quam aliunde mendicent. Unde hic maxime verum est quod dicitur Actuum vigesimo: *Beatius est magis dare quam accipere.* In temporalibus autem non habet veritatem, nisi quando donans dat de proprio labore, et accipiens accipit ex torpore.
+4. Ad illud quod obiicitur de ingressu in religionem, dicendum, quod sicut indulgentiae non debent dari indignis, ita nec debent dari nisi *indigentibus*; veri autem religiosi, qui statum aggrediuntur perfectionis, potius spiritualia bona aliis largiuntur, quam aliunde mendicent. Unde hic maxime verum est quod dicitur Actuum vigesimo[^11]: *Beatius est magis dare quam accipere.* In temporalibus autem non habet veritatem, nisi quando donans dat de proprio labore, et accipiens accipit ex torpore.
 
 Ad illud quod quaeritur de illo qui dat sola voluntate, dicendum, quod secundum peritos non habet totam indulgentiam, quidquid isti vulgares praedicatores dicant; tamen valet eis tam nobile propositum ad augmentum caritatis et per consequens contritionis, et ita ad remissionem poenae. Indulgentiae enim non intelliguntur dari pro sola *voluntate*, sed pro *effectu*; unde qui habet *voluntatem et effectum* indulgentiam consequitur; alius, qui habet voluntatem solam, ex devotione habet meritum magnum, licet non *omnimodum* consequatur effectum[^12].
 
@@ -101,11 +101,11 @@ Alongside this it is asked: if someone takes the cross and has the vow and a per
 
 1. To that, then, which is objected, that it is simony, because a spiritual thing is given for a temporal one; it must be said that it is false, rather the greater punishment is commuted into a lesser one and the pastor of the Church pays the remainder out of grace. — Or it must be said that he does not give the indulgence for the outward alms, considering the *thing given*, but the *fruit*, namely because it proceeds from the root of a good will.
 
-2. To that which is objected, that spiritual almsgiving is greater; it must be said that in the giving of an indulgence the *nobility*[^10] of the work is not considered, since then it ought rather to be given to those who teach than to pilgrims; but this is considered, that that work be of *mere will*, not of necessity, that it be also something assessable, that it be also in some way *penal*; for he who grants the indulgence considers all these things.
+2. To that which is objected, that spiritual almsgiving is greater; it must be said that in the giving of an indulgence the *nobility* of the work is not considered, since then it ought rather to be given to those who teach than to pilgrims; but this is considered, that that work be of *mere will*, not of necessity, that it be also something assessable, that it be also in some way *penal*; for he who grants the indulgence considers all these things.
 
-3. To that which is objected concerning spiritual ruin, it must be said that, as has been touched on[^11], a man is bound to pray for such things. *Moreover*, it is not good to publicize such things; but to publicize the material ruin of the Church expresses no evil nor infamy. *Moreover*, a man can more readily come to the relief of the Church's want than to the establishing of concord there, because the first is a human work, but the second is a divine work.
+3. To that which is objected concerning spiritual ruin, it must be said that, as has been touched on[^10], a man is bound to pray for such things. *Moreover*, it is not good to publicize such things; but to publicize the material ruin of the Church expresses no evil nor infamy. *Moreover*, a man can more readily come to the relief of the Church's want than to the establishing of concord there, because the first is a human work, but the second is a divine work.
 
-4. To that which is objected concerning entrance into religion, it must be said that just as indulgences ought not to be given to the unworthy, so neither ought they to be given except to the *needy*; but true religious, who undertake the state of perfection, rather bestow spiritual goods on others than beg them from elsewhere. Whence here most truly does that hold which is said in Acts the twentieth: *It is more blessed to give than to receive.* But in temporal things it does not hold true, except when the giver gives from his own labor, and the receiver receives out of sloth.
+4. To that which is objected concerning entrance into religion, it must be said that just as indulgences ought not to be given to the unworthy, so neither ought they to be given except to the *needy*; but true religious, who undertake the state of perfection, rather bestow spiritual goods on others than beg them from elsewhere. Whence here most truly does that hold which is said in Acts the twentieth[^11]: *It is more blessed to give than to receive.* But in temporal things it does not hold true, except when the giver gives from his own labor, and the receiver receives out of sloth.
 
 To that which is asked concerning him who gives by will alone, it must be said that according to the learned he does not have the whole indulgence, whatever those common preachers may say; nevertheless so noble a resolve avails them for the increase of charity and consequently of contrition, and thus for the remission of punishment. For indulgences are not understood to be given for the *will* alone, but for the *effect*; whence he who has *the will and the effect* obtains the indulgence; another, who has the will alone, out of devotion has great merit, although he does not obtain the *full* effect[^12].
 
@@ -133,8 +133,8 @@ To that which is asked concerning him who gives by will alone, it must be said t
 [^6]: **La.** Ut insinuat Cassiodor. supra pag. 423, nota 10. allegatus. — Superius pro *tunc indulgentia fit* cod. F *videtur tunc indulgentiam fieri.*
      **En.** As Cassiodorus suggests, cited above on p. 423, note 10. — Above, for *tunc indulgentia fit* ["then the indulgence is made"] codex F reads *videtur tunc indulgentiam fieri* ["then the indulgence seems to be made"].
 
-[^7]: **La.** Vers. 4. — Pro *principis* codd. A H K V *principalitas.*
-     **En.** [Esther, ch. I,] v. 4. — For *principis* ["of the prince"] codices A H K V read *principalitas* ["princely rank"].
+[^7]: **La.** Vers. 4. — Pro *principis* codd. A H K V *principalitatis.*
+     **En.** [Esther, ch. I,] v. 4. — For *principis* ["of the prince"] codices A H K V read *principalitatis* ["of princely rank"].
 
 [^8]: **La.** Psalm. 150, 1: *Laudate Dominum in Sanctis eius.* — Pro *distribui* cod. F *solvi*, codd. E W *absolvi*, alii *dissolvi.* Verbis *et laus* cod. G interserit *quoniam*; idem cod. G inferius pro *visitatione basilicarum* substituit *visitatione reliquiarum.*
      **En.** Psalm 150:1: *Praise the Lord in His holy places [in His Saints].* — For *distribui* ["to be distributed"] codex F reads *solvi*, codices E W *absolvi*, others *dissolvi.* To the words *et laus* codex G inserts *quoniam*; the same codex G below substitutes *visitatione reliquiarum* ["the visiting of relics"] for *visitatione basilicarum* ["the visiting of basilicas"].
@@ -145,24 +145,24 @@ To that which is asked concerning him who gives by will alone, it must be said t
 [^10]: **La.** Supra q. 1. fundam. 5. et ad 6, q. 2. in corp. et q. 3. ad 3. 4.
      **En.** Above, q. 1, foundation 5 and to 6; q. 2, in the body; and q. 3, to [arguments] 3 [and] 4.
 
-[^11]: **La.** Act. XX, 35. — Superius pro *veri autem* non pauci codd. [*vere*?][?], et subinde pro *mendicent* plures codd. et edd. [*mendicarent*?][?]. In fine solut. pro *torpore* cod. K (1ª secunda manu) [...?][?].
-     **En.** Acts 20:35. — Above, for *veri autem* ["but true (religious)"] not a few codices read [*vere*?][?], and thereupon for *mendicent* ["may beg"] many codices and editions [read *mendicarent*?][?]. At the end of the solution, for *torpore* ["sloth"] codex K (first hand, by a second hand) [reads...?][?].
+[^11]: **La.** Vers. 35. — Superius pro *veri autem* non pauci codd. *viri autem*, et subinde pro *mendicent* plures codd. et edd. *vindicent.* In fine solut. pro *torpore* cod. K (I a secunda manu) *necessitate.*
+     **En.** Verse 35. — Above, for *veri autem* ["but true (religious)"] not a few codices read *viri autem* ["but religious men"], and thereupon for *mendicent* ["beg"] several codices and the editions *vindicent* ["claim"]. At the end of the solution, for *torpore* ["sloth"] codex K (I by a second hand) reads *necessitate* ["necessity"].
 
-[^12]: **La.** [...] cod. K *licet non omnino consequatur* [supple: indulgentiam]. Superius post *sed pro effectu* Vat. addit *cum voluntate*[?]. — Vide scholion ad praecedentem quaest.
-     **En.** [...] codex K reads *licet non omnino consequatur* ["although he does not wholly obtain it"] [supply: the indulgence]. Above, after *sed pro effectu* ["but for the effect"] the Vatican edition adds *cum voluntate*[?] ["with the will"]. — See the scholion to the preceding question.
+[^12]: **La.** Cod. K *licet non omnino consequatur* [supple: indulgentiam]. Superius post *sed pro effectu* Vat. addit *cum voluntate.* — Vide scholion ad praecedentem quaest.
+     **En.** Codex K reads *licet non omnino consequatur* ["although he does not wholly obtain it"] [supply: the indulgence]. Above, after *sed pro effectu* ["but for the effect"] the Vatican edition adds *cum voluntate* ["with the will"]. — See the scholion to the preceding question.
 
 ---
 
 ## Notes
 
-**Scholion:** None in this chunk. The Articulus Unicus carries a single scholion, which is rendered with the first question of the article. *(La.* Scholion ad Articulum Unicum cum quaestione I exhibetur. *En.* The scholion to the sole Article is given with Question I.) — see `bon-sent-IV-d20-p2-a1-q1`.
+**Scholion:** None in this chunk. The scholion printed at the top of p. 536, whose section II is on this question, belongs to the preceding question and is rendered with it (`bon-sent-IV-d20-p2-a1-q3`).
 
 **Provenance:** Latin re-set verbatim from IA djvu OCR (raw lines 59294–59409), cross-checked against PDF column bands `/tmp/colcrop/vol4-p536-{L,R}-{0,1,2}.png` and `vol4-p537-{L,R}-{0,1,2}.png` (offset pdf = printed + 20). This is a two-column page; the OCR interleaves columns, so the body was reflowed column-by-column (p.536 L→R, p.537 L→R). q4 occupies both columns of p.536 and the top of both columns of p.537; QUAESTIO V begins at the foot of p.537 left column (running head "QUAEST. V" reflects the page's last-beginning question, not q4).
 
 **Page-footer split:** p.536 carries a self-contained footer sequence 1–5, all belonging to q4 (rendered as [^1]–[^5]). p.537 carries a footer sequence whose entries 1–4 (Cassiodor / Esther v.4 / Ps. 150 / Edd.) belong to q4's Contra-tail, Respondeo and reply 2 (rendered as [^6]–[^10] to keep markers unique within this chunk), and entries 5–7 belong to q4's replies 3–4 and the incidental-question reply (rendered [^11]–[^12], with [^11] absorbing the Act. XX,35 + variant note; the small "Supra q.1 fundam. 5…" note is folded into [^10] as its variant block). p.537 footer 8 (Chrysostom on Matt. 16, with *Argg. pro parte affirmativa* marginal) opens QUAESTIO V and is NOT part of this chunk — hand it to q5.
 
-**[?] flags (gutter-clipped readings in p.537 right-column footers, low confidence):**
-- [^11]: the variant readings for *veri autem* and *mendicent*, and the tail of the *torpore*/cod. K note, are clipped at the column gutter in the PDF bands — conjectural fills marked `[?]`. Resolve at 600 dpi in the d.11–d.20 decade-polish pass.
-- [^12]: opening words of the entry and the Vatican addition after *sed pro effectu* are clipped — `[?]` on *cum voluntate*. The closing cross-reference "Vide scholion ad praecedentem quaest." is legible.
+**[?] flags.** None: those formerly on [^11] and [^12] were resolved from the archive page image (2026-12-23).
 
 **Marginal labels** in the source (not part of the running text): *Fundamenta.* (beside the pro-arguments), *Ad oppositum.* (beside Contra), *Conclusio.*, *Notandum.* (thrice, beside the Respondeo and replies 2–4), *Ad quaest. incid.* (beside the incidental-question reply). These are editorial side-glosses and are omitted from the body per project convention.
+
+**Added 2026-12-23.** The gaps in notes 6 and 7 of p. 537 filled; the markers of its notes 5 and 6 moved to their printed places, from the archive page image.

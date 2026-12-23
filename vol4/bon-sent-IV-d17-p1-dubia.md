@@ -153,8 +153,8 @@ Likewise it is asked about this, that he says: *Let him sleep in sackcloth.* For
 [^1]: **La.** Vide scholion ad praecedentem quaest.
      **En.** See the scholion on the preceding question.
 
-[^2]: **La.** Cfr. II. Sent. d. 40. a. 1. q. 3. — Pro *verum*, quod exhibent codd. H L U (bb a secunda manu) et codd. F G K omittunt, alii cum edd. *aut.* — Idem dub. solvit B. Albert., hic a. 2; S. Thom. et Richard. a Med., hic circa lit.
-     **En.** Cf. II *Sentences*, d. 40, a. 1, q. 3. — For *verum* ("true"), which codices H L U (bb by a second hand) exhibit and codices F G K omit, others with the editions [read] *aut* ("or"). — The same doubt is resolved by Blessed Albert, here a. 2; St. Thomas and Richard of Mediavilla, here on the text.
+[^2]: **La.** Cfr. II. Sent. d. 40. a. 1. q. 3. — Pro *verum*, quod exhibent codd. H L U (bb a secunda manu) et codd. F G I K omittunt, alii cum edd. *aut.* — Idem dub. solvit B. Albert., hic a. 2; S. Thom. et Richard. a Med., hic circa lit.
+     **En.** Cf. II *Sentences*, d. 40, a. 1, q. 3. — For *verum* ("true"), which codices H L U (bb by a second hand) exhibit and codices F G I K omit, others with the editions [read] *aut* ("or"). — The same doubt is resolved by Blessed Albert, here a. 2; St. Thomas and Richard of Mediavilla, here on the text.
 
 [^3]: **La.** Vide infra p. II. a. 2. q. 3. et d. 18. p. I. a. 2. q. 1. scholion. — Idem dub. solvunt Alex. Hal., S. p. IV. q. 18. m. 4. a. 5. § 7; B. Albert., hic a. 6; S. Thom. et Richard. a Med., hic circa lit.
      **En.** See below, p. II, a. 2, q. 3, and d. 18, p. I, a. 2, q. 1, scholion. — The same doubt is resolved by Alexander of Hales, *Summa*, p. IV, q. 18, m. 4, a. 5, § 7; Blessed Albert, here a. 6; St. Thomas and Richard of Mediavilla, here on the text.
