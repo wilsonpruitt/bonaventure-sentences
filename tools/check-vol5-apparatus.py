@@ -8406,6 +8406,22 @@ KNOWN_TOTALS_VOL9 = {
     512: 10,  # vincentius
     513: 8,  # nn. 1-6 vincentius, nn. 7-8 agatha
     514: 9,  # nn. 1-3 agatha, nn. 4-9 mathias-s1 (n. 4 runs over the gutter)
+    515: 7,  # mathias-s1
+    516: 11,  # mathias-s1
+    517: 10,  # nn. 1-8 mathias-s1, nn. 9-10 mathias-s2
+    518: 10,  # mathias-s2
+    519: 6,  # nn. 1-3 mathias-s2, nn. 4-6 marcus-s1 (n. 4 runs over the gutter)
+    520: 8,  # marcus s1
+    521: 7,  # marcus s1; n. 4 runs over the gutter
+    522: 5,  # marcus s1; n. 3 runs over the gutter
+    523: 8,  # marcus s1
+    524: 10,  # nn. 1-6 marcus s1 (n. 6 runs over the gutter), nn. 7-10 s2
+    525: 12,  # marcus s2
+    526: 13,  # marcus s2
+    527: 11,  # marcus s2
+    528: 12,  # nn. 1-3 marcus s2, nn. 4-12 s3
+    529: 8,  # marcus s3
+    530: 16,  # nn. 1-10 marcus s3, nn. 11-16 philippus-iacobus
 }
 
 KNOWN_TOTALS_BY_VOL = {

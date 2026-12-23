@@ -1667,6 +1667,9 @@ PRINTED_SLIPS = [
 #   "retarget" `II. Sent. lit. Magistri, d. XV. c. 7, et ibid. Comment. a. 2. q. 3` names its own
 #              locus (the Commentary on the same book and distinction).
 D1_SITES = [
+    ("bon-ssanct-vincentius", "apparatus:p512-8", "ibid.", "unbind"),  # Gregory, Moralia VI, not John 12,24
+    ("bon-ssanct-mathias-s2", "latin_body", "ibid", "retarget", "Prov 24:30"),  # `dicitur ibidem: Per agrum hominis pigri` follows Proverbs 12 (p519-2), not Gen 1
+    ("bon-ssanct-marcus-s1", "apparatus:p520-3", "ibid", "unbind"),  # Baronius, Annales
     ("bon-ssanct-agnes-s1", "apparatus:p503-4", "loc. cit.", "unbind"),  # Surius
     ("bon-ssanct-agnes-s1", "apparatus:p505-6", "loc. cit.", "unbind"),  # Surius
     ("bon-ssanct-agnes-s1", "apparatus:p505-9", "loc. cit.", "unbind"),  # Surius
@@ -1868,6 +1871,10 @@ def apply_printed_slips(rows):
 # blanked, so a standing `forward` / `dangling` / wrong `chunk` edge is retired by a recorded reason.
 # Keyed narrowly: (chunk, section, raw_text) must match EXACTLY ONE record, else it is reported stale.
 CROSSREF_SLIPS = [
+    ("bon-ssanct-marcus-s1", "apparatus:p519-4", "pag. 298",
+     "`P. Fidelis a Fanna, Ratio novae collectionis etc. pag. 298` is a page of Fidelis a Fanna's *Ratio novae collectionis* (1874), not of Tome IX. NOT a printed slip; no corpus target."),
+    ("bon-ssanct-marcus-s1", "apparatus:p519-4", "pag. 269",
+     "`Echard O. P., Scriptores O. P. pag. 269` is a page of Echard's *Scriptores Ordinis Praedicatorum*, not of Tome IX. NOT a printed slip; no corpus target."),
     ("bon-ssanct-agnes-s2", "apparatus:p505-10", "tom. V. pag. 144",
      "`Hauréau, Notices et Extraits etc., tom. V. pag. 144-154` is a page of Hauréau, not of Tome V of this edition. NOT a printed slip; no corpus target."),
     ("bon-ssanct-stephanus-s1", "apparatus:p478-9", "pag. 150",
