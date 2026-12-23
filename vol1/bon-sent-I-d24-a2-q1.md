@@ -154,7 +154,7 @@ Likewise the reasons for the opposite part proceed according as number imports a
 
 ## Apparatus
 
-> The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Footnotes 1–10 are drawn from the footer of printed page 425; the footer of printed page 426 is absent in the IA djvu OCR (two body markers on p. 426 are flagged with `[?]` and noted in the ambiguities log).
+> The numbered footnotes below correspond to the markers in the Latin body above and in the English translation.
 
 [^1]: **La.** Circa principium. — In Vat. et cod. cc, omissis verbis *in littera*, legitur *auctoritate* pro *per auctoritatem*. Paulo infra nonnulli codd. ut A T U X cum ed. 1 *auctoritatem* loco *auctoritates*.
 
