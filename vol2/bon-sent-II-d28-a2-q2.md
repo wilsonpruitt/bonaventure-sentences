@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum liberum arbitrium, omni gratia destitutum, possit alicui tentationi resistere"
 title_en: "Whether free choice, deprived of all grace, can resist any temptation"
-printed_pages: [684, 685, 686, 687]
-pdf_pages: [706, 707, 708, 709]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 684–687"
+printed_pages: [684, 685, 686, 687, 688]
+pdf_pages: [706, 707, 708, 709, 710]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 684–688"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set column-by-column from PDF (Vol II inversion; raw OCR lines 47714–47987 for clean prose), fresh literal English translation, full apparatus from raw OCR + PDF footer bands (24 entries [^1]–[^24]), SCHOLION I–II from OCR, no [?] flags (2026-05-29)"
@@ -99,7 +99,7 @@ ideo sola divina praesentia per propriam naturam conservat creaturas. Liberum au
 
 1. Ad rationes vero ad oppositum, quibus ostenditur, quod non possit tentationi resistere; facile est respondere. Si enim concludant, quod necesse haberet aliquando cadere; de plano sunt concedendae. Si autem quis per eas velit arguere de libero arbitrio, quod in omni tentatione succumberet; responderi potest ad primum de oratione, quod illud petitur, non quia non possit alicui tentationi resistere, sed quia non potest omni resistere per se.
 
-2. Ad illud quod obiicitur, quod libero arbitrio eligitur malum, gratia desistente; dicendum, quod illud non intelligitur semper, sed aliquando.
+2. Ad illud quod obiicitur, quod libero arbitrio eligitur[^p687-4] malum, gratia desistente; dicendum, quod illud non intelligitur semper, sed aliquando.
 
 3. Ad illud quod obiicitur, quod velle naturae semper superatur; dicendum, quod hoc non intelligitur, quia in omni tentatione discedat homo a naturali rectitudine voluntatis, sed quia illa rectitudo non est tantae virtutis, quod possit absque gratia Dei eripere hominem a servitute peccati.
 
@@ -107,14 +107,16 @@ ideo sola divina praesentia per propriam naturam conservat creaturas. Liberum au
 
 5. Ad illud quod obiicitur, quod liberum arbitrium sequitur affectum praedominantem; dicendum, quod affectus non praedominatur in homine respectu cuiuslibet mali, quod suggeritur, sicut patet, cum avaro suggeritur bonorum suorum dissipatio, vel prodigo bonorum suorum retentio; et ideo non sequitur, quod consentiat omni peccato. Praeterea, qui afficitur circa aliquid in habitu, potest ex aliqua consideratione magis affici circa eius oppositum in actu, sicut homo frequenter irascitur circa rem, quam multum diligit.
 
-6. Ad illud quod obiicitur de claudicatione pedis, dicendum, quod non est simile, quia actus ambulationis nunquam separari potest a dispositione claudicationis in pede claudo. Non sic autem est de actu affectionis respectu deordinationis, quae est in libero arbitrio, propter multitudinem motuum et affectuum, qui consurgunt in nobis ex diversitate considerationum, sicut praetactum est, ob quam modo movetur homo ad unum, modo ad eius oppositum, et ideo aliquando motu recto, aliquando obliquo. Per haec autem, quae dicta sunt, patet responsio ad obiecta, et etiam ad consimilia, quae obiici possunt in hac materia.
+6. Ad illud quod obiicitur de claudicatione pedis, dicendum, quod non est simile, quia actus ambulationis nunquam separari potest a dispositione claudicationis in pede claudo. Non sic autem est de actu affectionis respectu deordinationis, quae est in libero arbitrio, propter multitudinem motuum et affectuum, qui consurgunt in nobis ex diversitate considerationum, sicut praetactum est[^p687-6], ob quam modo movetur homo ad unum, modo ad eius oppositum, et ideo aliquando motu recto, aliquando obliquo. Per haec autem, quae dicta sunt, patet responsio ad obiecta, et etiam ad consimilia, quae obiici possunt in hac materia.
 
-Ad illas autem duas Glossas, quae in solvendo adductae sunt, quibus videtur innui, quod liberum arbitrium absque gratia omni tentationi non possit resistere; dicendum, quod intelligendae sunt, non quia diabolus plenum posse habeat super hominem quantum ad actum tentandi, et quod homo nullo modo possit ei resistere; sed hoc intelligitur quantum ad hoc, quod posse habet in eius morte ad infernalia supplicia, nullo impediente, pertrahere, ita quod homo viribus eius non potest resistere.
+Ad illas autem duas Glossas, quae in solvendo[^p687-7] adductae sunt, quibus videtur innui, quod liberum arbitrium absque gratia omni tentationi non possit resistere; dicendum, quod intelligendae sunt, non quia diabolus plenum posse habeat super hominem quantum ad actum tentandi, et quod homo nullo modo possit ei resistere; sed hoc intelligitur quantum ad hoc, quod posse habet in eius morte ad infernalia supplicia, nullo impediente, pertrahere, ita quod homo viribus eius non potest resistere.
 
 ### Scholion
 **I.** Solutio huius et seq. quaestionis, opposita duobus extremis erroribus, ex iisdem principiis eruitur. Ad hanc (2.) quaestionem spectat prop. 30. Baii, reprobata a s. Sede, in qua negatur, «tentationi ulli sine gratiae ipsius (Christi) adiutorio resistere hominem posse sic, ut in eam non inducatur, aut ab ea non superetur»; item prop. 28: «Pelagianus est error dicere, quod liberum arbitrium valet ad ullum peccatum vitandum». Ad sequentem (3.) quaest. refertur eiusdem prop. 25: «Omnia opera infidelium sunt peccata, et philosophorum virtutes sunt vitia»; item prop. 27: «Liberum arbitrium sine gratiae Dei adiutorio non nisi ad peccandum valet» (cfr. etiam prop. 22.).
 
-**II.** Quoad hanc (2.) quaest. vide hic dub. 3. et supra a. 1. q. 2. — De eadem Alex. Hal., S. p. II. q. 106. m. 10. § 2. — Scot., in utroque Scripto, hic q. unica. — S. Thom., hic a. 2; S. I. II. q. 109. a. 8; S. c. Gent. III. c. 160; de Verit. q. 22. a. 5. ad 7, q. 24. a. 12. — Petr. a Tar., hic q. 2. a. 2. — Richard. a Med., hic a. 2. q. 3. — Aegid. R., hic q. 2. a. 2. dub. lat. 1, — Durand., hic q. 3. — Dionys. Carth., de hac et seq. q. hic q. 1.
+**II.** Quoad hanc (2.) quaest. vide hic dub. 3. 4. et supra a.
+<!-- page 688 -->
+1. q. 2. — De eadem Alex. Hal., S. p. II. q. 106. m. 10. § 2. — Scot., in utroque Scripto, hic q. unica. — S. Thom., hic a. 2; S. I. II. q. 109. a. 8; S. c. Gent. III. c. 160; de Verit. q. 22. a. 5. ad 7, q. 24. a. 12. — Petr. a Tar., hic q. 2. a. 2. — Richard. a Med., hic a. 2. q. 3. — Aegid. R., hic q. 2. a. 2. dub. lat. 1. — Durand., hic q. 3. — Dionys. Carth., de hac et seq. q. hic q. 1.
 
 ---
 
@@ -182,7 +184,7 @@ By what has now been said the answer to the question proposed is clear, and the 
 
 1. To the reasons for the opposite, by which it is shown that it cannot resist temptation; it is easy to answer. For if they conclude that it would have to fall sometimes; they are plainly to be granted. But if anyone should wish through them to argue concerning free choice that it would succumb in every temptation; it can be answered to the first, concerning the prayer, that it is asked, not because it cannot resist some temptation, but because it cannot resist every one of itself.
 
-2. To that which is objected, that by free choice evil is chosen, grace withdrawing; it must be said that that is not understood always, but sometimes.
+2. To that which is objected, that by free choice evil is chosen[^p687-4], grace withdrawing; it must be said that that is not understood always, but sometimes.
 
 3. To that which is objected, that the willing of nature is always overcome; it must be said that this is not understood as if in every temptation man departs from the natural rectitude of the will, but because that rectitude is not of such power that it can without God's grace rescue man from the servitude of sin.
 
@@ -190,14 +192,14 @@ By what has now been said the answer to the question proposed is clear, and the 
 
 5. To that which is objected, that free choice follows the predominant affection; it must be said that the affection does not predominate in man with respect to every evil that is suggested, as is clear, when to the miser the squandering of his goods is suggested, or to the prodigal the retention of his goods; and therefore it does not follow that he consents to every sin. Moreover, he who is affected toward something in habit can from some consideration be more affected toward its opposite in act, as a man frequently is angry over a thing which he greatly loves.
 
-6. To that which is objected about the limping of the foot, it must be said that it is not similar, because the act of walking can never be separated from the disposition of limping in a lame foot. But it is not so concerning the act of affection with respect to the disorder which is in free choice, because of the multitude of motions and affections which arise in us from the diversity of considerations, as was touched on, by which a man is moved now to one thing, now to its opposite, and therefore sometimes by a straight motion, sometimes by a crooked one. By these things, however, which have been said, the answer to the objections is clear, and also to similar ones which can be objected in this matter.
+6. To that which is objected about the limping of the foot, it must be said that it is not similar, because the act of walking can never be separated from the disposition of limping in a lame foot. But it is not so concerning the act of affection with respect to the disorder which is in free choice, because of the multitude of motions and affections which arise in us from the diversity of considerations, as was touched on[^p687-6], by which a man is moved now to one thing, now to its opposite, and therefore sometimes by a straight motion, sometimes by a crooked one. By these things, however, which have been said, the answer to the objections is clear, and also to similar ones which can be objected in this matter.
 
-But to those two Glosses, which were adduced in the solving, by which it seems to be intimated that free choice without grace cannot resist every temptation; it must be said that they are to be understood, not as if the devil had full power over man as to the act of tempting, and that man could in no way resist him; but this is understood as to this, that he has the power, in man's death, to drag [him] to infernal punishments, with nothing hindering, so that man cannot resist his strength.
+But to those two Glosses, which were adduced in the solving[^p687-7], by which it seems to be intimated that free choice without grace cannot resist every temptation; it must be said that they are to be understood, not as if the devil had full power over man as to the act of tempting, and that man could in no way resist him; but this is understood as to this, that he has the power, in man's death, to drag [him] to infernal punishments, with nothing hindering, so that man cannot resist his strength.
 
 ### Scholion
 **I.** The solution of this and of the following question, opposed to the two extreme errors, is drawn out from the same principles. To this (2nd) question pertains proposition 30 of Baius, reproved by the Holy See, in which it is denied that "a man can so resist any temptation without the help of His (Christ's) grace, that he is not led into it, or not overcome by it"; likewise proposition 28: "It is a Pelagian error to say that free choice avails for avoiding any sin." To the following (3rd) question is referred his proposition 25: "All the works of unbelievers are sins, and the virtues of the philosophers are vices"; likewise proposition 27: "Free choice without the help of God's grace avails only for sinning" (cf. also proposition 22).
 
-**II.** Concerning this (2nd) question see here dubium 3, and above article 1, question 2. — On the same Alexander of Hales, *Summa* p. II, q. 106, m. 10, § 2. — Scotus, in both *Scripta,* here the single question. — St. Thomas, here a. 2; *Summa* I-II, q. 109, a. 8; *Summa contra Gentiles* III, c. 160; *de Veritate* q. 22, a. 5 ad 7, q. 24, a. 12. — Peter of Tarentaise, here q. 2, a. 2. — Richard of Mediavilla, here a. 2, q. 3. — Giles of Rome, here q. 2, a. 2, Latin dubium 1, — Durandus, here q. 3. — Dionysius the Carthusian, on this and the following question here q. 1.
+**II.** Concerning this (2nd) question see here dubia 3, 4, and above article 1, question 2. — On the same Alexander of Hales, *Summa* p. II, q. 106, m. 10, § 2. — Scotus, in both *Scripta,* here the single question. — St. Thomas, here a. 2; *Summa* I-II, q. 109, a. 8; *Summa contra Gentiles* III, c. 160; *de Veritate* q. 22, a. 5 ad 7, q. 24, a. 12. — Peter of Tarentaise, here q. 2, a. 2. — Richard of Mediavilla, here a. 2, q. 3. — Giles of Rome, here q. 2, a. 2, lateral dubium 1. — Durandus, here q. 3. — Dionysius the Carthusian, on this and the following question here q. 1.
 
 ---
 
@@ -274,8 +276,20 @@ But to those two Glosses, which were adduced in the solving, by which it seems t
 [^23]: **La.** Cap. 6.
     **En.** Chapter 6.
 
+[^p687-4]: **La.** Edd. *quod liberum arbitrium eligit.*
+
+    **En.** The editions [read] *that free choice chooses.*
+
 [^24]: **La.** Scil. quia, licet iam sit remissum peccatum orig., remanet necessitas moriendi. — Ordo solut. hic differt ab ordine argg.
     **En.** Namely because, although original sin has now been remitted, the necessity of dying remains. — The order of the solutions here differs from the order of the arguments.
+
+[^p687-6]: **La.** In solut. ad 4. — Cfr. August., de Perfectione iustitiae hominis, c. 2. n. 4. seqq., quo loco tamen contra Caelestium necessitas gratiae premitur ad *sanationem* claudicationis hominis interioris.
+
+    **En.** In the solution to 4. — Cf. Augustine, *On the Perfection of Man's Justice,* c. 2, n. 4 ff., in which place, however, against Caelestius the necessity of grace is pressed for the *healing* of the inner man's limping.
+
+[^p687-7]: **La.** Id est in corp. quaest., et quidem pro secunda opinione. — Paulo inferius pro *absque gratia omni tentationi* edd., excepta 1, *absque omni gratia tentationi.*
+
+    **En.** That is, in the body of the question, and indeed for the second opinion. — A little below, for *absque gratia omni tentationi* (without grace every temptation) the editions, except 1, [read] *absque omni gratia tentationi* (without any grace a temptation).
 
 ## Notes
 
@@ -294,3 +308,5 @@ But to those two Glosses, which were adduced in the solving, by which it seems t
 **has_scholion = TRUE** — q2 carries SCHOLION I (joint solution-principle note covering q2 + q3 + the Baius props) + SCHOLION II (commentator roll for q2). SCHOLION III–IV belong to a2-q3.
 
 **[?] flags:** none. The raw OCR for this chunk was unusually clean (minimal cascade-fragmentation); all readings confirmed against the 450 dpi column bands.
+
+**Settled 2026-12-23.** Notes 4, 6 and 7 of p. 687, which were missing, and the reference to dub. 4 in the scholion, from the archive page image.

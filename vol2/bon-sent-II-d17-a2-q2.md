@@ -8,9 +8,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum corpus Adae constitutum fuerit ex natura pure elementari."
 title_en: "Whether the body of Adam was constituted from a purely elemental nature."
-printed_pages: [421, 422, 423]
-pdf_pages: [443, 444, 445]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 421–423"
+printed_pages: [420, 421, 422, 423]
+pdf_pages: [442, 443, 444, 445]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 420–423"
 has_scholion: false
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from 450 dpi PDF column-band reads (Vol II Override), fresh literal English translation, full apparatus from PDF footers (17 entries), no scholion of its own (forwarded by [^17] to q1 scholion) (2026-05-25)"
@@ -25,11 +25,13 @@ format_version: 1
 
 ## Latin
 
-<!-- page 421 -->
+<!-- page 420 -->
 
 ### Quaestio II. *Utrum corpus Adae constitutum fuerit ex natura pure elementari.*
 
-Secundo quaeritur, utrum corpus primi hominis constitutum fuerit de natura pure elementari, an simul cum natura elementari concurrerit natura caelestis ad eius constitutionem. Et quod simul cum elementari concurrat natura caelestis ad corporis humani constitutionem, videtur: *Ad oppositum.*
+Secundo quaeritur, utrum corpus Adae sive corpus primi hominis constitutum fuerit de natura pure elementari, an simul cum natura elementari ad eius constitutionem concurrerit natura caelestis. Et quod simul cum elementari concurrat natura caelestis ad corporis humani constitutionem, videtur: *Ad oppositum.*
+
+<!-- page 421 -->
 
 1. *Primo* per Augustinum *super Genesim ad litteram*[^1], qui dicit, quod anima mediante luce corpus vivificat et administrat; et eadem est sententia Avicennae. Si ergo corpus humanum sic conditum est, ut natum esset ab anima vivificari, videtur, quod ad eius constitutionem concurrerit natura lucis; et haec est natura caelestis: ergo etc.
 
@@ -99,7 +101,7 @@ Iuxta hanc tertiam viam, quae probabilior est et planior, patet responsio ad qua
 
 ### Question II. *Whether the body of Adam was constituted from a purely elemental nature.*
 
-Secondly, it is asked whether the body of the first man was constituted of a purely elemental nature, or whether together with the elemental nature there concurred a celestial nature in his constitution. And that together with the elemental there concurs a celestial nature in the constitution of the human body, it seems:
+Secondly, it is asked whether the body of Adam, or the body of the first man, was constituted of a purely elemental nature, or whether together with the elemental nature a celestial nature concurred in its constitution. And that together with the elemental there concurs a celestial nature in the constitution of the human body, it seems:
 
 *To the contrary [side affirming celestial nature].*
 
@@ -262,3 +264,5 @@ According to this third way, which is more probable and more straightforward, th
 - **Marginal labels preserved inline** per locked Vol II convention: *Ad oppositum.*, *Fundamenta.*, *Opinio 1.*, *Improbatur.*, *Opinio 2.*, *Non probatur.*, *Opinio 3 cum distinctione.*, *Membrum 1 distinctionis.*, *Conclusio 1.*, *Membrum 2.*, *Conclusio 2.*, *Solutio oppositorum.*, *Triplex lux.*, *Notandum.* (×2).
 - **No `[?]` flags** — all 17 anchors + 15 marginal labels crisp at 450 dpi across pp.420–423. OCR around raw 29621–29846 is two-column cascade-fragmented (CONCLUSIO splice at raw line ~147 of the auto-chunk + diagonal token reorder around Opinio 3 *Membrum 1*); column-band PDF read authoritative per Vol II Override.
 - **Pars-split**: confirmed NO pars split for d.17 (`DIST. XVII. ART. II.` running heads only). PDF offset +22 → pdf_pages [442, 443, 444, 445].
+
+**Settled 2026-12-23.** The wording of the opening sentence and its page, 420, from the archive page image.

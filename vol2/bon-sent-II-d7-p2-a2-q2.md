@@ -9,9 +9,9 @@ quaestio: 2
 type: quaestio
 title_la: "Utrum verarum formarum inductio sit a spiritu maligno."
 title_en: "Whether the inducing of true forms is from an evil spirit."
-printed_pages: [200, 201, 202, 203]
-pdf_pages: [222, 223, 224, 225]
-source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 200–203"
+printed_pages: [200, 201, 202, 203, 204]
+pdf_pages: [222, 223, 224, 225, 226]
+source: "S. Bonaventurae, Opera Omnia, Tomus II (Quaracchi, 1885), pp. 200–204"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 14531–14766) cross-verified column-by-column against 450 dpi PDF colcrops (incoming Q2 boundary at p.200 bot + outgoing Q3 split at p.204), fresh literal English translation, full 29-entry apparatus from raw OCR (p.200 ¹² + p.201 ¹⁻⁹ + p.202 ¹⁻⁸ + p.203 ¹⁻¹⁰), SCHOLION I–II (no III), one [?] flag on [^28] body anchor placement (2026-05-19)"
@@ -117,9 +117,11 @@ Si autem quaeras, quomodo discernantur huiusmodi miracula; dicendum, quod etsi c
 
 ### Scholion.
 
-**I.** In hac quaestione attentione digna sunt quae dicuntur in corp. de differentia actionis in triplici agente, qui sunt Deus, natura, ars (cfr. hic dub. 3.); item, quae in solut. ad 5. pro parte affirm. occurrunt de ratione seminali, valde distante ab actu completo, et in fine de veris et falsis miraculis (cfr. infra d. 36. a. 3. q. 1. ad 3, d. 37. a. 2. q. 2. ad 4; IV. Sent. d. 12. p. I. a. 1. q. 2. ad 3. et a. 2. q. 3.). — In solut. ad 1. (pro parte negat.) tangitur quaestio de praestigiis magorum Pharaonis (Exod. 7. et 8.). Quidam dixerunt, serpentes et ranas a magis istis productos vel a daemonibus aliunde allatos et suppositos esse (ita Lyranus in Exod.), vel fuisse tantum phantasticas illusiones. Sed Alex. Hal. (S. p. II. q. 43. m. 1.) putat, magos ope naturae et daemonum ea animalia vere produxisse, cui sententiae suffragantur S. Thom., B. Albert., Petr. a Tar., Richard. a Med., Dionys. Carth., et favet etiam S. Bonav. De potentia daemonum respectu specierum intentionalium cfr. infra d. 8. p. II. q. 3.
+**I.** In hac quaestione attentione digna sunt quae dicuntur in corp. de differentia actionis in triplici agente, qui sunt Deus, natura, ars (cfr. hic dub. 3.); item, quae in solut. ad 5. pro parte affirm. occurrunt de ratione seminali, valde distante ab actu completo, et in fine de veris et falsis miraculis (cfr. infra d. 36. a. 3. q. 1. ad 3, d. 37. a. 2. q. 2. ad 4; IV. Sent. d. 12. p. I. a. 1. q. 2. ad 3. et a. 2. q. 3.). — In solut. ad 1. (pro parte negat.) tangitur quaestio de praestigiis magorum Pharaonis (Exod. 7. et 8.). Quidam dixerunt, serpentes et ranas a magis istis productos vel a daemonibus aliunde allatos et suppositos esse (ita Lyranus in Exod.), vel fuisse tantum phantasticas illusiones. Sed Alex. Hal. (S. p. II. q. 43. m. 1.) putat, magos ope naturae
+<!-- page 204 -->
+et daemonum ea animalia vere produxisse, cui sententiae suffragantur S. Thom., B. Albert., Petr. a Tar., Richard. a Med., Dionys. Carth., et favet etiam S. Bonav. De potentia daemonum respectu specierum intentionalium cfr. infra d. 8. p. II. q. 3.
 
-**II.** In conclusionibus alii doctores satis conveniunt: Alex. Hal., S. p. II. q. 43. m. 2, q. 18. m. 2. a. 2. — Scot. apud Hier. a Montefortino, t. II. q. 16. a. 1. — S. Thom., hic q. 3. a. 1; S. I. q. 65. a. 4; de Potent. q. 6. a. 5; S. c. Gent. III. c. 103; de Malo, q. 16. a. 9. 10. — B. Albert., hic a. 6. seqq.; S. p. II. tr. 8. q. 30. m. 1. — Petr. a Tar., hic q. 3. a. 1. 2. — Richard. a Med., hic a. 4. q. 1. — Aegid. R., hic q. 3. a. 1.2. — Durand., hic q. 1. — Dionys. Carth., hic q. 3.
+**II.** In conclusionibus alii doctores satis conveniunt: Alex. Hal., S. p. II. q. 43. m. 2, q. 75. m. 2. a. 2. — Scot. apud Hier. a Montefortino, t. II. q. 65. a. 4. — S. Thom., hic q. 3. a. 1; S. I. q. 65. a. 4; de Potent. q. 6. a. 5; S. c. Gent. III. c. 103; de Malo, q. 16. a. 9. 10. — B. Albert., hic a. 6. seqq.; S. p. II. tr. 8. q. 30. m. 1. — Petr. a Tar., hic q. 3. a. 1. 2. — Richard. a Med., hic a. 4. q. 1. — Aegid. R., hic q. 3. a. 1.2. — Durand., hic q. 4. — Dionys. Carth., hic q. 5.
 
 ---
 
@@ -207,7 +209,7 @@ But if you ask how such miracles are to be discerned, it must be said that, alth
 
 **I.** In this question what is said in the body concerning the difference of action in the threefold agent — God, nature, art — is worthy of attention (cf. here Dub. 3.); likewise, what occurs in the solution *ad 5* on the affirmative side, concerning the seminal reason as very distant from completed act, and at the end concerning true and false miracles (cf. below d. 36. a. 3. q. 1. ad 3; d. 37. a. 2. q. 2. ad 4; IV. Sent. d. 12. p. I. a. 1. q. 2. ad 3 and a. 2. q. 3.). — In the solution *ad 1* on the negative side, the question is touched on concerning the prodigies of Pharaoh's magicians (Exod. 7 and 8). Some have said that the serpents and frogs were produced by those magicians, or were brought from elsewhere and substituted by the demons (so Lyranus on Exodus), or were merely phantastic illusions. But Alex. of Hales (S. p. II. q. 43. m. 1.) holds that the magicians, by the help of nature and demons, truly produced those animals — a view supported by St. Thomas, B. Albert, Peter of Tarentaise, Richard of Mediavilla, Dionysius Carthusian — and St. Bonaventure also favors it. On the power of demons with respect to intentional species, cf. below d. 8. p. II. q. 3.
 
-**II.** In their conclusions other doctors sufficiently agree: Alex. of Hales, S. p. II. q. 43. m. 2; q. 18. m. 2. a. 2. — Scotus, in Hier. of Montefortino, t. II. q. 16. a. 1. — St. Thomas, here q. 3. a. 1; S. I. q. 65. a. 4; de Potent. q. 6. a. 5; S. c. Gent. III. c. 103; de Malo, q. 16. a. 9, 10. — B. Albert, here a. 6. seqq.; S. p. II. tr. 8. q. 30. m. 1. — Peter of Tarentaise, here q. 3. a. 1, 2. — Richard of Mediavilla, here a. 4. q. 1. — Aegidius Romanus, here q. 3. a. 1, 2. — Durandus, here q. 1. — Dionysius Carthusian, here q. 3.
+**II.** In their conclusions other doctors sufficiently agree: Alex. of Hales, S. p. II. q. 43. m. 2; q. 75. m. 2. a. 2. — Scotus, in Hier. of Montefortino, t. II. q. 65. a. 4. — St. Thomas, here q. 3. a. 1; S. I. q. 65. a. 4; de Potent. q. 6. a. 5; S. c. Gent. III. c. 103; de Malo, q. 16. a. 9, 10. — B. Albert, here a. 6. seqq.; S. p. II. tr. 8. q. 30. m. 1. — Peter of Tarentaise, here q. 3. a. 1, 2. — Richard of Mediavilla, here a. 4. q. 1. — Aegidius Romanus, here q. 3. a. 1, 2. — Durandus, here q. 4. — Dionysius Carthusian, here q. 5.
 
 ---
 
@@ -357,3 +359,5 @@ But if you ask how such miracles are to be discerned, it must be said that, alth
 
 **[?] flags (1):**
 - **[^28] body anchor placement**: per the s45 verified findings, p.203 note ⁹ (*Haec ratio assignatur in libro III. Recognit. Clement. …*) anchors at the OPENING of the *Reiectio Boni* paragraph (probably *Unde sic Deus temperat⁹* — placed here — or *compulsus?⁹*), since note ⁹ precedes ¹⁰ numerically and so its body anchor must precede *magi* (which is ¹⁰ = [^29]). Placed at *Unde sic Deus temperat*; if the d.10 600 dpi polish-blocker reveals the marker is actually at *miraculis compulsus?*, move accordingly.
+
+**Settled 2026-12-23.** Four references of the scholion, no. II, p. 204, from the archive page image.
