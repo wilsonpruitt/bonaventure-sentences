@@ -21947,6 +21947,124 @@ bon-vit-c7-13	8	p177-4	augustine	sermones		cited		218. (alias 76. de Diversis) c
 bon-vit-c7-13	8	p178-5	augustine	de-gratia-et-libero-arbitrio		cited		c. 6. n. 14. seqq. I	6.14.1	title	August. de Gratia et lib. arb. c. 6. n. 14. seqq. I
 bon-vit-c7-13	8	p178-8	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 25. n. 1	2.25.1	title	Gregor. II. Homil. in Evang. homil. 25. n. 1
 bon-vit-c7-13	8	p178-8	augustine	in-ioannis-evangelium		cited		tr. 67. n. 2.	67.2	title	August. in Ioan. Evang. tr. 67. n. 2.
+bon-ars-n30-41	9	p16-21	augustine	de-doctrina-christiana		cited	4	Cap. 2, n. 3.	4.2.3	body-join+title	Augustinus … Cap. 2, n. 3.
+bon-ars-n30-41	9	p16-24	augustine	de-doctrina-christiana		cited		c. 11. n. 26	11.26	anaphor	August., loc. cit. c. 11. n. 26, et dein c. 12. n. 27.
+bon-ars-n30-41	9	p17-1	augustine	de-doctrina-christiana		cited		c. 28, n. 61.	28.61	anaphor	August., loc. cit. c. 28, n. 61. Seq. locus ibid. c. 15. n. 32.
+bon-ars-n30-41	9	p17-3	jerome	de-nominibus-hebraicis		cited				title	Hieron. … de Nominibus Hebraicis
+bon-ars-n30-41	9	p17-3	isidore	etymologiae		cited		lib. VII. c. 6	7.6	title	Isidor. Etymol. lib. VII. c. 6
+bon-ars-n30-41	9	p17-4	gregory-the-great	homiliae-in-ezechielem		cited		lib. II. homil. 2. n. 12. seq.	2.2.12	body-join+note-title	Gregorius … In Ezech. lib. II. homil. 2. n. 12. seq. De interpretatione nominis Iacob vide eundem, II. Moral. c. 35. n. 57
+bon-ars-n30-41	9	p17-4	gregory-the-great	moralia		cited	2	c. 35. n. 57.	2.35.57	body-join+continued	… II. Moral. c. 35. n. 57.
+bon-ars-n30-41	9	p17-7	aristotle	topica		cited	6		6	body-join+note-title	Aristoteles … Libr. VI. Topic.; Boeth., Libr. de Definitione.
+bon-ars-n30-41	9	p17-8	porphyry	isagoge		cited				body-join+note-title	Porphyrius … Libr. Praedicab. de Specie, c. 3.
+bon-ars-n30-41	9	p17-9	aristotle	topica		cited	1	c. 14. (alias 16.).	1.14.16	title	Aristot. I. Topic. c. 14. (alias 16.).
+bon-ars-n30-41	9	p18-8	cicero	de-inventione		cited	1	c. 42.	1.42	title	Cicero lib. I. Rhetoric. c. 42.
+bon-ars-n30-41	9	p18-9	gregory-the-great	regula-pastoralis		cited		p. III. c. 36.	3.36	title	Gregor. Pastoral. p. III. c. 36.
+bon-ars-n42-51	9	p20-13	aristotle	analytica-posteriora		cited	1	c. 2	1.2	title	Aristot. I. Poster. c. 2
+bon-ars-n42-51	9	p20-13	aristotle	metaphysica		cited	1	c. 4. (alias 3.)	1.4.3	title	Aristot. … I. Metaph. c. 4. (alias 3.)
+bon-ars-n42-51	9	p21-1	priscian			cited		libr. I. c. 2, n. 4	1.2.4	no-title	Priscian., libr. I. c. 2, n. 4: Littera igitur est nota elementi et velut imago quaedam vocis litteratae. Et c. 1. n. 1. distinguuntur quatu
+bon-ars-n42-51	9	p21-4	augustine	de-doctrina-christiana		cited	1	c. 2. n. 2	1.2.2	title	August. I. de Doctrina christian. c. 2. n. 2
+bon-sbmv-annuntiatio-s1	9	p658-4	john-damascene	de-fide-orthodoxa		cited	3	c. 6.	3.6	title	Damasc. III. de Fide orthod. c. 6.
+bon-sbmv-annuntiatio-s1	9	p658-5	ambrose	in-lucam		cited	2	n. 19.	2.19	title	Ambros. II. in Luc. n. 19.
+bon-sbmv-annuntiatio-s1	9	p658-6	jerome	epistolae		cited		9.	9	title	Hieron. Epist. 9.
+bon-sbmv-annuntiatio-s1	9	p659-1	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 26. n. 1.	2.26.1	title	Gregor. II. Homil. in Evang. homil. 26. n. 1.
+bon-sbmv-annuntiatio-s1	9	p659-8	bernard			cited		homil. 2.	2	no-title	Bernard., homil. 2. super Missus est, n. 11.
+bon-sbmv-annuntiatio-s2	9	p660-3	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nomin. Hebraic.
+bon-sbmv-annuntiatio-s2	9	p660-5	bernard			cited		homil. 2.	2	no-title	Bernard., homil. 2. super Missus est, n. 4. et Luc. 10, 42. seq.
+bon-sbmv-annuntiatio-s2	9	p660-8	hugh-of-st-victor	de-virginitate-mariae		cited		Cap. 2.	2	body-join+title	Hugo … Cap. 2. — Sequuntur Ps. 44, 3. et I. Petr. 1, 19.
+bon-sbmv-annuntiatio-s2	9	p661-6	jerome	epistolae		cited		22.	22	title	Hieron. Epist. 22.
+bon-sbmv-annuntiatio-s2	9	p661-7	augustine	epistolae		cited		140. (alias 120.) n. 4.	140.120.4	title	August. Epist. 140. (alias 120.) n. 4.
+bon-sbmv-annuntiatio-s2	9	p663-6	bernard			cited		homil. 1.	1	no-title	Bernard., homil. 1. super Missus est, n. 9.
+bon-sbmv-annuntiatio-s2	9	p664-2	bernard			cited		homil. 1.	1	no-title	Bernard., homil. 1. super Missus est, n. 7. et homil. 2. n. 9.
+bon-sbmv-annuntiatio-s2	9	p664-7	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. de Domin. infra Octav. Assumt. B. V. M. n. 4, ubi respicitur Gen. 3, 15.
+bon-sbmv-annuntiatio-s2	9	p665-6	gregory-the-great	moralia		cited	1	c. 27. n. 38	1.27.38	body-join+note-title	Gregorius … Libr. I. Moral. c. 27. n. 38; sequitur Luc. 11, 24. seqq.
+bon-sbmv-annuntiatio-s3	9	p667-6	dionysius	de-caelesti-hierarchia		cited		c. 1. § 3.	1.3	body-join+note-title	Dionysius … De Caelesti Hierarch. c. 1. § 3.
+bon-sbmv-annuntiatio-s4	9	p672-2	bernard	epistolae		cited		174.	174	body-join+note-title	Bernardus … Epist. 174. ad canonicos Lugdunenses, n. 5; sequitur Exod. 40, 9. 31. seq.
+bon-sbmv-annuntiatio-s4	9	p672-4	anselm	de-conceptu-virginali		cited		c. 18.	18	body-join+note-title	Anselmus … De Conceptu virgin. c. 18. — Sequitur auctor sermonis de Assumt. B. V. M. ad Paulam et Eustoch. (inter opera H
+bon-sbmv-annuntiatio-s4	9	p672-6	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nomin. Hebraic.
+bon-sbmv-annuntiatio-s4	9	p672-7	bernard	sermones		cited		2.	2	body-join+note-title	Bernardus … Serm. 2. in Pentecost. n. 4, ubi respicitur Luc. 1, 48.
+bon-sbmv-annuntiatio-s4	9	p672-8	augustine	sermones		cited				title	August. … de Verb. Apost.
+bon-sbmv-annuntiatio-s4	9	p673-1	bernard	sermones		cited		4.	4	body-join+note-title	Bernardus … Serm. 4. in Assumt. B. V. M. n. 6. — Sequuntur Ezech. 34, 24. et Anselm., Orat. 52. (alias 51.).
+bon-sbmv-annuntiatio-s4	9	p673-3	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. de Domin. infra Octav. Assumt. B. V. M. n. 2, ubi alluditur ad Ps. 18, 7.
+bon-sbmv-annuntiatio-s4	9	p673-5	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. de Nativ. B. V. M. n. 7, ubi respicitur Luc. 1, 30.
+bon-sbmv-annuntiatio-s4	9	p673-8	augustine			cited				body-join	Augustinus … Libr. Sentent. Prosperi n. 15; Can. Extra catholicam (71.) C. 1. q. 1; sequitur Matth. 28, 20.
+bon-sbmv-annuntiatio-s4	9	p674-5	augustine	epistolae		cited		137. (alias 3.) c. 1. n. 3	137.3.1.3	title	August. Epist. 137. (alias 3.) c. 1. n. 3
+bon-sbmv-annuntiatio-s4	9	p677-3	aristotle	analytica-posteriora		cited	1	c. 25. n. 3.	1.25.3	title	Aristot. I. Analyt. poster. c. 25. n. 3.
+bon-sbmv-annuntiatio-s4	9	p677-7	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 37. n. 1.	2.37.1	title	Gregor. II. Homil. in Evang. homil. 37. n. 1.
+bon-sbmv-annuntiatio-s5	9	p678-2	bernard	epistolae		cited		174. n. 5.	174.5	title	Bernard. Epist. 174. n. 5.
+bon-sbmv-annuntiatio-s5	9	p678-5	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. de Domin. infra Octav. Assumt. B. V. M. n. 4, ubi respicitur Gen. 3, 15. Immediate post afferuntur eiusd
+bon-sbmv-annuntiatio-s5	9	p678-5	augustine	de-natura-et-gratia		cited		c. 36. n. 42.	36.42	title	August. de Nat. et grat. c. 36. n. 42.
+bon-sbmv-annuntiatio-s5	9	p679-4	bernard			cited		serm. 1.	1	no-title	Bernard., serm. 1. de Domin. post Octav. Epiph. n. 2. et auctor serm. de Assumt. B. V. M. (inter opera
+bon-sbmv-annuntiatio-s5	9	p679-5	bernard	sermones		cited		4.	4	body-join+note-title	Bernardus … Serm. 4. in Assumt. B. V. M. n. 5, ubi respicitur Luc. 10, 42. — Sequitur eiusdem serm. 2. in Adventu Dom. n. 
+bon-sbmv-assumtio-s1	9	p689-5	jerome	de-nominibus-hebraicis		cited				title	Hieron. de Nomin. Hebraic.
+bon-sbmv-assumtio-s1	9	p689-6	gregory-the-great	homiliae-in-ezechielem		cited	1	homil. 10. n. 41.	1.10.41	title	Gregor. I. Homil. in Ezech. homil. 10. n. 41.
+bon-sbmv-assumtio-s1	9	p689-8	hugh-of-st-victor	in-hierarchiam-caelestem		cited	1		1	body-join+note-title	Hugonem … Libr. I. Exposit. in Hierarch. caelest. S. Dionysii, c. 2. Vide etiam Bonav., II. Sent. pag. 235, notam 1. et 
+bon-sbmv-assumtio-s1	9	p690-2	augustine	de-genesi-ad-litteram		cited	12	c. 35. n. 68.	12.35.68	body-join+note-title	Augustinum … Libr. XII. de Genesi ad litteram, c. 35. n. 68.
+bon-sbmv-assumtio-s1	9	p690-7	bernard			cited		homil. 2.	2	no-title	Bernard., homil. 2. super Missus est, n. 17.
+bon-sbmv-assumtio-s2	9	p691-6	hugh-of-st-victor	de-arrha-animae		cited				body-join+note-title	Hugonem … De Arrha animae. — Sequuntur Sap. 7, 26. et Ier. 6, 2.
+bon-sbmv-assumtio-s2	9	p691-7	bernard			cited		homil. 2.	2	no-title	Bernard., homil. 2. super Missus est, n. 2.
+bon-sbmv-assumtio-s3	9	p693-7	augustine	de-civitate-dei		cited	10	Cap. 8. n. 2.	10.8.2	body-join+title	Augustinum … Cap. 8. n. 2.
+bon-sbmv-assumtio-s3	9	p693-9	bernard	sermones		cited		4.	4	body-join+note-title	Bernardus … Serm. 4. in Assumt. B. V. M. n. 5. — Sequitur auctor serm. de Assumt. B. V. M. (inter opera Hieron.) c. 5, ubi
+bon-sbmv-assumtio-s3	9	p693-11	bernard	sermones		cited		2.	2	body-join+note-title	Bernardus … Serm. 2. in Pentec. n. 4.
+bon-sbmv-assumtio-s3	9	p694-4	gregory-the-great	dialogi		cited	4	c. 14.	4.14	body-join+note-title	Gregorius … Libr. IV. Dialog. c. 14.
+bon-sbmv-assumtio-s4	9	p697-11	augustine	de-civitate-dei		cited	8	c. 4.	8.4	title	August. VIII. de Civ. Dei c. 4.
+bon-sbmv-assumtio-s4	9	p698-12	bernard			cited		serm. 1.	1	no-title	Bernard., serm. 1. in Assumt. B. V. M. n. 4.
+bon-sbmv-assumtio-s5	9	p699-9	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. in Domin. infra Octav. Assumt. B. V. M. n. 3, ubi alluditur ad I. Tim. 6, 16.
+bon-sbmv-assumtio-s6	9	p701-7	bernard			cited		serm. 4.	4	no-title	Bernard., serm. 4. in Assumt. B. V. M. n. 5; sequuntur Hebr. 9, 11. et Ier. 31, 22.
+bon-sbmv-assumtio-s6	9	p701-8	john-damascene	de-fide-orthodoxa		cited	3	c. 1.	3.1	body-join+note-title	Damascenus … Libr. III. de Fide orthod. c. 1.
+bon-sbmv-assumtio-s6	9	p702-2	augustine	de-natura-et-gratia		cited		Cap. 36. n. 42.	36.42	body-join+title	Augustinus … Cap. 36. n. 42.
+bon-sbmv-assumtio-s6	9	p703-1	aristotle	metaphysica		cited	2	text. 1.	2.1	title	Aristot. II. Metaph. text. 1.
+bon-sbmv-assumtio-s6	9	p703-3	anselm	de-conceptu-virginali		cited		c. 18.	18	body-join+note-title	Anselmus … De Conceptu virg. c. 18.
+bon-sbmv-assumtio-s6	9	p703-11	bernard			cited		homil. 4.	4	no-title	Bernard., homil. 4. super Missus est, n. 4, ubi respicitur Luc. 1, 35. et Matth. 19, 12.
+bon-sbmv-assumtio-s6	9	p704-5	dionysius	de-caelesti-hierarchia		cited		c. 7. § 1.	7.1	body-join+note-title	Dionysius … De Caelest. Hierarch. c. 7. § 1. apud Hugon. a S. Victore.
+bon-sbmv-assumtio-s6	9	p706-7	bernard	sermones		cited		2.	2	body-join+note-title	Bernardus … Serm. 2. in Pentec. n. 4. — Sequitur Sap. 7, 12, ubi respiciuntur verba praecedentia: et laetatus sum in omnib
+bon-sbmv-nativitas-mariae-s1	9	p708-1	bernard			cited		serm. 4.	4	no-title	Bernard., serm. 4. in Assumt. B. V. M. n. 5. et Ier. 31, 22.
+bon-sbmv-nativitas-mariae-s2	9	p708-12	augustine	de-civitate-dei		cited	22	c. 19. n. 2	22.19.2	body-join+title	Augustinus … Libr. XXII. c. 19. n. 2, ubi pro partium situs textus originalis habet partium congruentia.
+bon-sbmv-nativitas-mariae-s2	9	p711-2	augustine			cited		n. 2	2	no-title	August., n. 2, ubi respicitur Luc. 1, 28.
+bon-sbmv-nativitas-mariae-s5	9	p715-6	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sbmv-nativitas-mariae-s5	9	p715-6	bede	de-tabernaculo		cited	1	c. 4.	1.4	title	Beda I. de Tabernac. c. 4.
+bon-sbmv-nativitas-mariae-s5	9	p715-7	augustine	de-sancta-virginitate		cited		Cap. 13. n. 12.	13.12	body-join+title	Augustinus … Cap. 13. n. 12. — Sequitur Iob 17, 14.
+bon-sbmv-nativitas-mariae-s5	9	p716-9	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sbmv-nativitas-mariae-s5	9	p717-5	aristotle	ethica-nicomachea		cited	2	c. 6.	2.6	title	Aristot. II. Ethic. c. 6.
+bon-sbmv-nativitas-mariae-s5	9	p717-7	bernard	sermones		cited				body-join+note-title	Bernardus … Serm. in Domin. infra Oct. Assumt. B. V. M. n. 3. — Sequuntur Coloss. 2, 3. et Exod. 25, 20.
+bon-sbmv-nativitas-mariae-s5	9	p718-2	bernard			cited		homil. 2.	2	no-title	Bernard., homil. 2. super Missus est, n. 17.
+bon-sbmv-nativitas-mariae-s6	9	p720-7	augustine	sermones		cited		88. (alias 18. de Verbis Dom.) c. 6. n. 6.	88.18.6.6	body-join+note-title	Augustinus … Serm. 88. (alias 18. de Verbis Dom.) c. 6. n. 6. — Sequuntur Ioan. 3, 20. et Ps. 49, 21.
+bon-sbmv-purificatio-s1	9	p633-5	boethius	de-consolatione		cited	5	pros. 4.	5.4	title	Boeth. V. de Consol. pros. 4.
+bon-sbmv-purificatio-s1	9	p634-4	anselm	de-conceptu-virginali		cited		c. 18.	18	body-join+note-title	Anselmus … De Conceptu Virgin. c. 18. — Sequuntur Ezech. 32, 14. seq. et Isai. 19, 1.
+bon-sbmv-purificatio-s1	9	p635-5	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 26. n. 10.	2.26.10	body-join+note-title	Gregorius … Libr. II. Homil. in Evang. homil. 26. n. 10. — Sequitur Ps. 54, 19. et respicitur Exod. 5, 2. seqq. (de corde 
+bon-sbmv-purificatio-s1	9	p637-1	augustine	de-trinitate		cited	12	c. 13. n. 20	12.13.20	title	August. XII. de Trin. c. 13. n. 20
+bon-sbmv-purificatio-s1	9	p637-1	peter-lombard	collectanea		cited		11, 1-3.	11.1.3	title	Petr. Lombard. in I. Cor. 11, 1-3.
+bon-sbmv-purificatio-s1	9	p637-7	bede	in-lucam		cited	1	2, 24.	1.2.24	body-join+note-title	Beda … Libr. I. in Luc. 2, 24. et Homil. de Purificat. B. Virginis Mariae.
+bon-sbmv-purificatio-s1	9	p637-7	bede	homiliae		cited				body-join+continued	… Homil.
+bon-sbmv-purificatio-s1	9	p638-2	aristotle	ethica-nicomachea		cited	2	c. 1.	2.1	title	Aristot. II. Ethic. c. 1.
+bon-sbmv-purificatio-s1	9	p639-9	ovid	metamorphoses		cited	1	v. 85.	1.85	title	Ovid. I. Metamorph. v. 85.
+bon-sbmv-purificatio-s1	9	p640-1	jerome	epistolae		cited		52.	52	title	Hieron. Epist. 52.
+bon-sbmv-purificatio-s2	9	p641-5	bernard	epistolae		cited		174. n. 5.	174.5	title	Bernard. Epist. 174. n. 5.
+bon-sbmv-purificatio-s2	9	p643-5	dionysius	de-divinis-nominibus		cited		c. 4. § 15.	4.15	title	Dionys. de Divin. Nom. c. 4. § 15.
+bon-sbmv-purificatio-s2	9	p644-1	vitae-patrum	vitae-patrum		cited	5		5	unique-title	Libr. V. de Vitis Patrum, libellus quintus de fornicatione n. 37.
+bon-sbmv-purificatio-s2	9	p644-6	gregory-the-great	dialogi		cited	1	c. 4.	1.4	title	Gregor. I. Dialog. c. 4.
+bon-sbmv-purificatio-s2	9	p646-1	dionysius	de-caelesti-hierarchia		cited		c. 3. § 2. et c. 10.	3.2.10	body-join+note-title	Dionysius … De Caelesti Hierarch., c. 3. § 2. et c. 10.
+bon-sbmv-purificatio-s2	9	p646-6	augustine	de-libero-arbitrio		cited	1	c. 4. n. 10.	1.4.10	body-join+note-title	Augustinum … Libr. I. de Lib. Arb. c. 4. n. 10.
+bon-sbmv-purificatio-s2	9	p646-7	augustine	sermones		cited		61. (alias 5. de Verb. Dom.) c. 9. n. 10.	61.5.9.10	title	August. Serm. 61. (alias 5. de Verb. Dom.) c. 9. n. 10.
+bon-sbmv-purificatio-s4	9	p652-7	john-damascene	de-fide-orthodoxa		cited	3	c. 24.	3.24	title	Damasc. III. de Fide orthod. c. 24.
+bon-sbmv-purificatio-s4	9	p653-4	gregory-the-great	moralia		cited	18	c. 48. n. 78.	18.48.78	title	Gregor. XVIII. Moral. c. 48. n. 78.
+bon-sbmv-purificatio-s4	9	p653-5	dionysius	de-divinis-nominibus		cited		c. 4. § 15.	4.15	title	Dionys. de Divin. Nomin. c. 4. § 15.
+bon-sbmv-purificatio-s4	9	p653-7	augustine	de-civitate-dei		cited	22	c. 30. n. 5.	22.30.5	title	August. XXII. de Civ. Dei c. 30. n. 5.
+bon-sbmv-purificatio-s5	9	p654-1	bernard	epistolae		cited		174. n. 5.	174.5	title	Bernard. Epist. 174. n. 5.
+bon-sbmv-purificatio-s5	9	p654-2	anselm	de-conceptu-virginali		cited		c. 18.	18	title	Anselm. de Conceptu Virgin. c. 18.
+bon-sbmv-purificatio-s5	9	p654-5	augustine	de-natura-et-gratia		cited		c. 36. n. 42.	36.42	title	August. de Nat. et Grat. c. 36. n. 42.
+bon-sbmv-purificatio-s5	9	p656-4	augustine	de-doctrina-christiana		cited	1	c. 10. n. 10	1.10.10	body-join+title	Augustinus … Libr. I. c. 10. n. 10; sequuntur Ioan. 15, 2. et I. Tim. 4, 8; Vulgata nunc legit: Pietas ad omnia utilis est.
+bon-sdiv-varii-s1	9	p723-5	gregory-the-great	moralia		cited	33	c. 23. n. 43.	33.23.43	title	Gregor. XXXIII. Moral. c. 23. n. 43.
+bon-sdiv-varii-s1	9	p724-5	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 5. n. 3.	1.5.3	body-join+note-title	Gregorium … Libr. I. Homil. in Evang. homil. 5. n. 3.
+bon-sdiv-varii-s1	9	p724-6	gregory-the-great	moralia		cited	21	c. 2. n. 4.	21.2.4	body-join+note-title	Gregorius … Libr. XXI. Moral. c. 2. n. 4. — Respiciuntur Ier. 9, 21. et Matth. 12, 36.
+bon-sdiv-varii-s2	9	p726-3	bernard			cited		serm. 22.	22	no-title	Bernard., serm. 22. in Cant. n. 7.
+bon-sdiv-varii-s2	9	p727-9	bernard			cited		serm. 61.	61	no-title	Bernard., serm. 61. in Cant. n. 8.
+bon-sdiv-varii-s2	9	p727-11	glossa	ordinaria		cited				title	Glossa ordinaria
+bon-sdiv-varii-s2	9	p727-11	john-chrysostom	opus-imperfectum-in-matthaeum	true	cited		homil. 35.	35	inter-opera	Opere imperf. in Matth. (inter opera Chrysost.) homil. 35. desumta 
+bon-sdiv-varii-s2	9	p729-5	gregory-the-great	dialogi		cited	3	c. 7.	3.7	title	Gregor. III. Dialog. c. 7.
+bon-sdiv-varii-s2	9	p729-6	bernard	sermones		cited		61.	61	title	Bernard. Serm. 61.
+bon-sdiv-varii-s3	9	p731-2	thomas-aquinas	summa-theologiae		cited				title	S. Thomae … S.
+bon-sdiv-varii	9	p731-6	gregory-the-great	regula-pastoralis		cited		p. 3.	3	body-join+note-title	Gregorius … Regula pastor., p. 3. in prolog. — Sequitur Prov. 5, 16; Glossa est ordinaria apud Lyranum, paucis mutatis.
+bon-sdiv-varii	9	p731-6	glossa	ordinaria		cited				title	Glossa … ordinaria
 bon-ssanct-agnes-s1	9	p501-10	augustine	de-spiritu-et-anima	true	cited		c. 16.	16	inter-opera	de Spiritu et anima (inter opera August.), c. 16. — Sequitur 
 bon-ssanct-agnes-s1	9	p502-13	gregory-the-great	homiliae-in-evangelia		cited	1	homil. 11. n. 3.	1.11.3	body-join+note-title	Gregorius … Libr. I. Homil. in Evang. homil. 11. n. 3.
 bon-ssanct-agnes-s1	9	p503-1	gregory-the-great	homiliae-in-evangelia		cited	2	homil. 34. n. 11.	2.34.11	title	Gregor. II. Homil. in Evang. homil. 34. n. 11.
