@@ -147,8 +147,8 @@ And thus it is clear that there is there an order of congruity, not of necessity
 [^5]: **La.** Hic c. 1. Cfr. c. 2. 3. et 13.
     **En.** Here, c. 1. Cf. cc. 2, 3, and 13.
 
-[^6]: **La.** Cap. 1. Cfr. nota penultima. — Seq. locus habetur Extra lib. V. tit. 29, in quo decernitur, quod qui ignoranter per [saltum …][?].
-    **En.** Chapter 1. Cf. the penultimate note. — The following passage is found in the *Extra*, book V, title 29, in which it is decreed that one who ignorantly [was ordained] by [a leap …][?].
+[^6]: **La.** Cap. 1. Cfr. nota penultima. — Seq. locus habetur Extra lib. V. tit. 29, in quo decernitur, quod qui ignoranter per saltum de subdiacono presbyter fit, post poenitentiam in diaconum ordinetur, et hac ordinatione facta, ordinem sacerdotii exercere possit. — De *maiori* vide Aristot., XI. Metaph. c. 1. (X. c. 1.), et Porphyr., de Praedicab. c. *de Communit. et different. generis,* seqq.
+    **En.** Chapter 1. Cf. the penultimate note. — The following passage is found in the *Extra*, book V, title 29, in which it is decreed that he who ignorantly by a leap becomes presbyter from subdeacon should, after penance, be ordained deacon, and, this ordination having been made, may exercise the order of priesthood. — On the *major* see Aristotle, *Metaphysics* XI, c. 1 (X, c. 1), and Porphyry, *On the Predicables,* c. *On the Community and Difference of Genus,* and following.
 
 [^7]: **La.** Epist. I. Cor. 15, 46: *Sed non prius quod spiritale est, sed quod animale, deinde quod spiritale.* — De officio exorcistae et acolythi cfr. hic lit. Magistri, c. 7. et 8.
     **En.** 1 Corinthians 15:46: *But it is not the spiritual that is first, but the animal, and then the spiritual.* — On the office of the exorcist and the acolyte, cf. here the *littera* of the Master, cc. 7 and 8.
@@ -195,3 +195,5 @@ And thus it is clear that there is there an order of congruity, not of necessity
 3. **[^11] (p. 626 note 2):** longer codex-variant note (*id est, rectum ordinem habet… / et prima / cum sic prima…*) similarly clipped and reconstructed with "[…]" gaps.
 
 Flags 2–3 are textual-variant apparatus (no bearing on the body sense); flag 1 is a genuine page-foot truncation. All three to be cleared with a 600 dpi eyes-on pass at the d.21–d.30 polish-blocker gate.
+
+**Added 2026-12-23.** The end of note 5 of p. 625. From the archive page image.

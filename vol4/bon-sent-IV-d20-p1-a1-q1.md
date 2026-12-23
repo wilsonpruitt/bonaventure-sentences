@@ -242,8 +242,8 @@ On Question 6: St. Thomas, below d. 21. q. I. a. 1. quaestiuncula 2. — Bl. Alb
 [^11b]: **La.** Vide infra apparatum p. 519; cremabilia introduci non possunt in patriam.
      **En.** See below the apparatus on p. 519; combustibles cannot be brought into the fatherland.
 
-[^12b]: **La.** Loci scholion sequens (§ I–VII) hic plene redditur.
-     **En.** The scholion following on this place (§ I–VII) is here rendered in full.
+[^12b]: **La.** Cfr. infra d. 45. a. 1. q. 2. — De ipsa solut. vide August., Enchirid. c. 109. n. 29.
+     **En.** Cf. below, d. 45, a. 1, q. 2. — On the solution itself see Augustine, *Enchiridion,* c. 109, n. 29.
 
 ---
 
@@ -272,3 +272,5 @@ On Question 6: St. Thomas, below d. 21. q. I. a. 1. quaestiuncula 2. — Bl. Alb
 **Cross-chunk hand-offs.** The divisio/littera chunk (raw above L57354, the Littera Magistri Caps. IV–VI on p.516 + COMMENTARIUS / DIVISIO TEXTUS / TRACTATIO QUAESTIONUM + ARTICULUS UNICUS opener on pp.516–517) owns everything above `QUAESTIO I.` including the six-question TRACTATIO list. **Hand-off to q2 (a1-q2, raw 57562+):** q2 ("Utrum poena purgatorii sit maxima poenarum temporalium") opens on p.519 left col. **after** this scholion and runs onto p.520; it opens its own per-page footer sequence. No footer migrates from this q1 to q2, and q2 must reference THIS chunk's `### Scholion` (§II "Quoad 2. quaestionem" + §III address q2/q3).
 
 **[?] flags.** None unresolved. Notable silent OCR corrections from the PDF bands: arg 1 *Ipse autem salvus erit, sic tamen quasi per ignem* (OCR fragmented across columns); Contra 2 *veniam dimidiam sperare est impietas* (OCR `veniam dimidiam`); Respondeo *universae viae Domini misericordia et veritas* (OCR `verilas`); reply 6 *cremabilia / parvulorum / adultorum / limbo / infernalis* (OCR scattered). The marginal rubrics in the columns (*Ad oppositum.*, *Conclusio.*, *Ratio.*, *Solutio oppositorum.*, *Aliter.*, and the truncated side-glosses *Di...tas*, *Pri...*, *Setj...*) are editorial side-notes, omitted from the body per corpus convention.
+
+**Added 2026-12-23.** Note 1 of p. 519, for which a remark of the first transcriber had stood. From the archive page image.

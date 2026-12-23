@@ -167,8 +167,8 @@ To that which is asked, why the Church adds solemnities of this kind; it must be
 [^19]: **La.** Vide III. Sent. d. 15. dub. 4. et d. 16. a. 2. q. 3.
      **En.** See III Sent., d. 15, doubt 4, and d. 16, a. 2, q. 3.
 
-[^20]: **La.** Innocent. III, loc. cit., haec recolligens. — Mox post *unum* edd. addunt cetera.
-     **En.** Innocent III, loc. cit., gathering these things up. — Soon after *unum* the editions add the rest.
+[^20]: **La.** Innocent. III, loc. cit., praedicta recolligens ait: Quae sunt simul viginti quinque, qui numerus per se ductus semper in se ipsum reducitur, si ducatur in infinitum. Quantumlibet enim multiplicetur eucharistiae Sacramentum, semper est idem sacrificium. — Pro *numerus quadratus respectu quinarii super se reflexi,* quod praebent codd. D F G H (I a secunda manu) Q U (aa addit perperam *cubicus*), cod. B *quadratus,* alii codd. et edd. *cubicus,* sed falso. Cfr. I. Sent. d. 2. q. 4. scholion, ubi numerus cubicus vocatur *quadratus solidus,* et S. Bonav., Hexaëm. serm. 4, ubi, recensens primos numeros *cubicos,* dicit, « scilicet 8 et 27, quia bis duo bis octo faciunt; ter tria ter sunt 27 ». — Idem dub. solvit S. Thom., hic circa lit.
+     **En.** Innocent III, in the place cited, gathering up the foregoing, says: Which together are twenty-five, a number which, multiplied by itself, is always brought back to itself, if it be multiplied to infinity. For however much the Sacrament of the Eucharist be multiplied, it is always the same sacrifice. — For *a number square in respect of five bent back upon itself,* which codices D F G H (I by a second hand) Q U offer (aa wrongly adds *cubic*), codex B reads *square,* the other codices and the editions *cubic,* but falsely. Cf. I Sent., d. 2, q. 4, scholion, where a cubic number is called a *solid square,* and St. Bonaventure, *Hexaëmeron,* serm. 4, where, reckoning up the first *cubic* numbers, he says « namely 8 and 27, because twice two twice make eight; three times three thrice are 27 ». — St. Thomas solves the same doubt, here on the text.
 
 ## Notes
 
@@ -193,3 +193,5 @@ To that which is asked, why the Church adds solemnities of this kind; it must be
 **Pars II boundary / hand-off to divisio:** Everything from the centered **COMMENTARIUS IN DISTINCTIONEM XII / Pars II / De frequentatione eucharistiae** header onward (printed p.288; raw L33016 ff., "Pars II." / DIVISIO TEXTUS "Supra egit Magister de fractione, hic agit ... de frequentatione. Et quoniam hoc Sacramentum frequentari contingit et a sacerdote conficiente et a populo...") is excluded here and owned by `bon-sent-IV-d12-p2-divisio`. The p.288 running heads still read "DIST. XII. P. I. DUBIA" for the columns holding Dub. IV tail + Dub. V (Pars I), with the Pars II material beginning lower on the page.
 
 **[?] flags:** none. All five dubia bodies and all twenty apparatus entries read cleanly from the PDF column bands. (Footer 20 / Innocent recap is OCR-truncated past "ait:" in the raw text; its lemma is given in abbreviated reconstructed form — confidence high, it is the standard Innocent recap formula gathering the foregoing.)
+
+**Added 2026-12-23.** Note 7 of p. 288 (running on to p. 289), which had stood in a short paraphrase. From the archive page image.

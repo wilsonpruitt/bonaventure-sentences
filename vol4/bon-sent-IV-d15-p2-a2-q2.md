@@ -58,19 +58,19 @@ cit Matthaei decimo septimo[^10]: *Hoc genus daemoniorum non eiicitur nisi in or
 
 **Ad argumenta:**
 
-*Ad 1.* Ad illud ergo quod obiicitur in contrarium, quod non placet Deo etc.; dicendum, quod Deo non placet afflictio carnis sive eius maceratio secundum se, sed in quantum in ea punitur spiritus — quia « dolor non est carnis, sed animae in carne », ut dicit Augustinus[^11] — et in quantum talis poena procedit a poena doloris spiritualis, vel non, sicut hypocrita, exterius tantum puniat; et contra hoc est illud Ioelis, quia non dolebant animo, sed signo.
+*Ad 1.* Ad illud ergo quod obiicitur in contrarium, quod non placet Deo etc.; dicendum, quod Deo non placet afflictio carnis sive eius maceratio secundum se, sed in quantum in ea punitur spiritus — quia « dolor non est carnis, sed animae in carne », ut dicit Augustinus[^11] — et in quantum talis poena procedit a poena doloris spiritualis, ut non, sicut hypocrita, exterius tantum puniat; et contra hoc est illud Ioelis, quia non dolebant animo, sed signo.
 
-*Ad 2.* Ad illud quod obiicitur, quod ad modicum valet; dicendum, quod hoc est, vel quia uni soli vel ad modicum comparatione pietatis.
+*Ad 2.* Ad illud quod obiicitur, quod ad modicum valet; dicendum, quod hoc est, vel quia uni soli vel ad modicum comparatione pietatis[^p373-4].
 
-*Ad 3.* Ad illud quod obiicitur, quod caro non est causa; dicendum, quod etsi non sit causa, est tamen occasio; occasiones autem sunt praecidendae.
+*Ad 3.* Ad illud quod obiicitur, quod caro non est causa; dicendum, quod etsi non sit causa, est tamen occasio; occasiones autem sunt praecidendae[^p373-5].
 
-*Ad 4.* Ad illud quod obiicitur, quod est instrumentum; dicendum, quod duplex est instrumentum, scilicet separatum, et hoc non est puniendum; et coniunctum, quale est caro, et hoc sic, quia, hoc punito, punitur spiritus.
+*Ad 4.* Ad illud quod obiicitur, quod est instrumentum; dicendum, quod duplex est instrumentum, scilicet separatum, et hoc non est puniendum; et coniunctum, quale est caro, et hoc sic[^p373-6], quia, hoc punito, punitur spiritus.
 
-*Ad 5.* Ad illud quod obiicitur, quod fovendus est inimicus; dicendum, quod caro fovenda est et servanda, sed inimicitia carnis non est fovenda, immo ad concordiam spiritus revocanda; et quia hoc fit per ieiunium et flagella, ideo est punienda. — Et per hoc patet, quod naturale est carnem diligere et fovere, sed carnis lasciviam fovere est corruptionis et vitii.
+*Ad 5, 6.* Ad illud quod obiicitur, quod fovendus est inimicus; dicendum, quod caro fovenda est et servanda, sed inimicitia carnis non est fovenda, immo ad concordiam spiritus revocanda; et quia hoc fit per ieiunium et flagella, ideo est punienda. — Et per hoc patet, quod naturale est carnem diligere et fovere, sed carnis lasciviam fovere est corruptionis et vitii[^p373-7].
 
-*Ad 7.* Ad illud quod obiicitur, quod diminuit vitam; dicendum, quod diminuere vitam vel accelerare mortem, aut est ex intentione, aut praeter. Si ex intentione, peccatum est; et sic intelligit Hieronymus. Aut praeter intentionem, et tunc aut dando operam rei licitae, aut non dando licitae, vel utili, sed supervacaneae, vel malae. Primo modo non est peccatum, sed secundo — tamen dicunt aliqui, quod abstinentia non accelerat mortem; sed tamen non credo, immo gravis poenitentia bene accelerat.
+*Ad 7.* Ad illud quod obiicitur, quod diminuit vitam; dicendum, quod diminuere vitam vel accelerare mortem, aut est ex intentione, aut praeter. Si ex intentione, peccatum est; et sic intelligit Hieronymus. Aut praeter intentionem, et tunc aut dando operam rei licitae, aut non dando licitae, vel utili, sed supervacaneae, vel malae. Primo modo non est peccatum, sed secundo sic. — Aliqui tamen dicunt, quod abstinentia non accelerat mortem[^p373-8]; sed tamen non credo, immo gravis poenitentia bene accelerat.
 
-*Ad 8.* Ad illud quod obiicitur, quod non est medium in ieiunio; dicendum, quod immo; sed hoc non est medium sobrietatis, sed medium iustitiae; quia ieiunio punit quis suam carnem; sed in hac punitione servandum est ita medium, ut nec nimis lente puniat, ita quod vitia carnis vivant, nec ita acerbe, ut natura deficiat. Unde Bernardus[^12]: « Oportet carnem reprimere, non exstinguere ». Nec istud impedit, quin sit medium, quia ad extremum declinat. Nam in patientia medium est fere omnia sustinere, in continentia etiam semper abstinere.
+*Ad 8.* Ad illud quod obiicitur, quod non est medium in ieiunio; dicendum, quod immo; sed hoc non est medium sobrietatis, sed medium iustitiae; quia ieiunio punit quis suam carnem; sed in hac punitione servandum est ita medium, ut nec nimis lente puniat, ita quod vitia carnis vivant, nec ita acerbe, ut natura deficiat. Unde Bernardus[^12]: « Oportet carnem reprimere, non exstinguere ». Nec istud impedit, quin sit medium, quia ad extremum declinat. Nam in patientia medium est fere omnia sustinere, in continentia etiam semper abstinere[^p373-10].
 
 ---
 
@@ -106,19 +106,19 @@ Secondly it is asked whether one can make satisfaction by fasting. And that one 
 
 **To the arguments:**
 
-*To 1.* To that, then, which is objected to the contrary, that it does not please God etc.; it must be said that the affliction of the flesh or its mortification does not please God in itself, but insofar as in it the spirit is punished — because « pain is not of the flesh, but of the soul in the flesh », as Augustine says[^11] — and insofar as such punishment proceeds from the punishment of spiritual sorrow, or not, [where] like the hypocrite he punishes outwardly only; and against this is that saying of Joel, that they did not grieve in mind, but in sign.
+*To 1.* To that, then, which is objected to the contrary, that it does not please God etc.; it must be said that the affliction of the flesh or its mortification does not please God in itself, but insofar as in it the spirit is punished — because « pain is not of the flesh, but of the soul in the flesh », as Augustine says[^11] — and insofar as such punishment proceeds from the punishment of spiritual sorrow, so that one does not, like the hypocrite, punish outwardly only; and against this is that saying of Joel, that they did not grieve in mind, but in sign.
 
-*To 2.* To that which is objected, that it avails to little; it must be said that this is so, either because [it avails] to one alone or to little by comparison with piety.
+*To 2.* To that which is objected, that it avails to little; it must be said that this is so, either because [it avails] to one alone or to little by comparison with piety[^p373-4].
 
-*To 3.* To that which is objected, that the flesh is not the cause; it must be said that even if it is not the cause, it is nevertheless the occasion; and occasions are to be cut off.
+*To 3.* To that which is objected, that the flesh is not the cause; it must be said that even if it is not the cause, it is nevertheless the occasion; and occasions are to be cut off[^p373-5].
 
-*To 4.* To that which is objected, that it is an instrument; it must be said that an instrument is twofold, namely separate, and this is not to be punished; and conjoined, such as the flesh is, and this thus [is to be punished], because, when this is punished, the spirit is punished.
+*To 4.* To that which is objected, that it is an instrument; it must be said that an instrument is twofold, namely separate, and this is not to be punished; and conjoined, such as the flesh is, and this thus[^p373-6] [is to be punished], because, when this is punished, the spirit is punished.
 
-*To 5.* To that which is objected, that the enemy is to be cherished; it must be said that the flesh is to be cherished and preserved, but the enmity of the flesh is not to be cherished, indeed it is to be recalled to the concord of the spirit; and because this is done through fasting and scourges, therefore it is to be punished. — And by this it is clear that it is natural to love and cherish the flesh, but to cherish the wantonness of the flesh is [a matter] of corruption and of vice.
+*To 5, 6.* To that which is objected, that the enemy is to be cherished; it must be said that the flesh is to be cherished and preserved, but the enmity of the flesh is not to be cherished, indeed it is to be recalled to the concord of the spirit; and because this is done through fasting and scourges, therefore it is to be punished. — And by this it is clear that it is natural to love and cherish the flesh, but to cherish the wantonness of the flesh is [a matter] of corruption and of vice[^p373-7].
 
-*To 7.* To that which is objected, that it diminishes life; it must be said that to diminish life or to hasten death is either from intention, or beside [it]. If from intention, it is a sin; and thus Jerome understands [it]. Or beside intention, and then either in giving attention to a licit thing, or in not giving [attention] to a licit or useful [thing], but to a superfluous, or an evil one. In the first way it is not a sin, but in the second — yet some say that abstinence does not hasten death; but nevertheless I do not believe [this], indeed grave penance does well hasten [it].
+*To 7.* To that which is objected, that it diminishes life; it must be said that to diminish life or to hasten death is either from intention, or beside [it]. If from intention, it is a sin; and thus Jerome understands [it]. Or beside intention, and then either in giving attention to a licit thing, or in not giving [attention] to a licit or useful [thing], but to a superfluous, or an evil one. In the first way it is not a sin, but in the second it is. — Yet some say that abstinence does not hasten death[^p373-8]; but nevertheless I do not believe [this], indeed grave penance does well hasten [it].
 
-*To 8.* To that which is objected, that there is no mean in fasting; it must be said that indeed [there is]; but this is not the mean of sobriety, but the mean of justice; because by fasting one punishes his own flesh; but in this punishment such a mean is to be kept, that he neither punish too slackly, so that the vices of the flesh live, nor so harshly, that nature fail. Whence Bernard[^12]: « It behooves [us] to repress the flesh, not to extinguish it ». Nor does this prevent its being a mean, because it inclines toward the extreme. For in patience the mean is to bear well-nigh all things, in continence also always to abstain.
+*To 8.* To that which is objected, that there is no mean in fasting; it must be said that indeed [there is]; but this is not the mean of sobriety, but the mean of justice; because by fasting one punishes his own flesh; but in this punishment such a mean is to be kept, that he neither punish too slackly, so that the vices of the flesh live, nor so harshly, that nature fail. Whence Bernard[^12]: « It behooves [us] to repress the flesh, not to extinguish it ». Nor does this prevent its being a mean, because it inclines toward the extreme. For in patience the mean is to bear well-nigh all things, in continence also always to abstain[^p373-10].
 
 ---
 
@@ -159,8 +159,26 @@ Secondly it is asked whether one can make satisfaction by fasting. And that one 
 [^11]: **La.** Libr. XIV. de Civ. Dei, c. 15. n. 2: Dolores porro, qui dicuntur carnis, animae sunt in carne et ex carne. Quid enim caro per se ipsam sine anima vel dolet, vel concupiscit? Cfr. tom. III. pag. 346, nota 7. — Superius post *dicendum* codd. brevius *quod non afflictio carnis* etc.
      **En.** *On the City of God* book XIV, c. 15, n. 2: « Moreover the pains which are called of the flesh, are of the soul in the flesh and from the flesh. For what does the flesh of itself, without the soul, either feel pain at, or desire? » Cf. vol. III, p. 346, note 7. — Above, after *dicendum,* the codices more briefly [read] *that not the affliction of the flesh* etc.
 
-[^12]: **La.** Epist. ad Fratres de Monte Dei (inter opera Bernardi), lib. I. c. 11. n. 32: Modus in omnibus habendus est; affligendum aliquando corpus est, sed non conterendum etc. Cfr. Serm. 3. in Circumcisione Domini, n. 11. et Serm. 40. de Diversis, n. 7. Verba ipsa magis respondent Gregor., XX. Moral. c. 41. n. 78: Per abstinentiam quippe carnis vitia sunt exstinguenda non caro. Cfr. ibid. XXX. c. 18. n. 63; I. Homil. in Ezech. homil. 7. n. 10. et 11; homil. 7. n. 19. — Pro *vivant* cod. bb *virescant.*
-     **En.** *Letter to the Brethren of Mont Dieu* (among the works of Bernard), book I, c. 11, n. 32: « A measure is to be kept in all things; the body is sometimes to be afflicted, but not crushed » etc. Cf. *Sermon 3 on the Circumcision of the Lord,* n. 11, and *Sermon 40 on Sundry Matters,* n. 7. The words themselves correspond rather to Gregory, *Morals* book XX, c. 41, n. 78: « For by abstinence the vices of the flesh are to be extinguished, not the flesh. » Cf. ibid. book XXX, c. 18, n. 63; Homilies on Ezekiel, homily 7, n. 10 and 11; homily 7, n. 19. — For *vivant* (live) codex bb [reads] *virescant* (flourish).
+[^p373-4]: **La.** Cfr. supra p. I. q. 2. ad 1.
+     **En.** Cf. above, p. I, q. 2, to 1.
+
+[^p373-5]: **La.** Vide supra a. 1. q. 1.
+     **En.** See above, a. 1, q. 1.
+
+[^p373-6]: **La.** Edd. *et hoc est puniendum.* — Ambros., loc. supra pag. 372. nota 5. cit., addit: Sed [caro] plerumque peccati *ministra.*
+     **En.** The editions read *and this is to be punished.* — Ambrose, in the place cited above, p. 372, note 5, adds: But [the flesh is] for the most part the *handmaid* of sin.
+
+[^p373-7]: **La.** Cfr. August., de Utilitate ieiunii, c. 4. n. 4. seqq.; de Continentia, c. 8. n. 19; I. de Doctr. christiana, c. 24. n. 24. seq.; Enarrat. in Ps. 146. n. 16. — Superius pro *concordiam* cod. H *amicitiam.*
+     **En.** Cf. Augustine, *On the Usefulness of Fasting,* c. 4, n. 4 ff.; *On Continence,* c. 8, n. 19; *On Christian Doctrine* I, c. 24, n. 24 f.; *Expositions on the Psalms,* Ps. 146, n. 16. — Above, for *concord* codex H reads *friendship.*
+
+[^p373-8]: **La.** Eccli. 37, 34: Propter crapulam multi obierunt, qui autem abstinens est adiiciet vitam.
+     **En.** Ecclesiasticus 37:34: By surfeiting many have perished; but he that is temperate shall prolong life.
+
+[^12]: **La.** Epist. ad Fratres de Monte Dei (inter opera Bernardi), lib. I. c. 11. n. 32: Modus in omnibus habendus est; affligendum aliquando corpus est, sed non conterendum etc. Cfr. Serm. 3. in Circumcisione Domini, n. 11. et Serm. 40. de Diversis, n. 7. Verba ipsa magis respondent Gregor., XX. Moral. c. 41. n. 78: Per abstinentiam quippe carnis vitia sunt exstinguenda non caro. Cfr. ibid. XXX. c. 18. n. 63; I. Homil. in Ezech. homil. 7. n. 10. et II. homil. 7. n. 19. — Pro *vivant* cod. bb *virescant.*
+     **En.** *Letter to the Brethren of Mont Dieu* (among the works of Bernard), book I, c. 11, n. 32: « A measure is to be kept in all things; the body is sometimes to be afflicted, but not crushed » etc. Cf. *Sermon 3 on the Circumcision of the Lord,* n. 11, and *Sermon 40 on Sundry Matters,* n. 7. The words themselves correspond rather to Gregory, *Morals* book XX, c. 41, n. 78: « For by abstinence the vices of the flesh are to be extinguished, not the flesh. » Cf. ibid. book XXX, c. 18, n. 63; Homilies on Ezekiel, I, homily 7, n. 10, and II, homily 7, n. 19. — For *vivant* (live) codex bb [reads] *virescant* (flourish).
+
+[^p373-10]: **La.** Aristot., II. Ethic. c. 6: Quemadmodum autem temperantiae et fortitudinis nullus est excessus aut defectus, propterea quod medium ipsum extremum etiam quodam modo est; ita neque illorum [furti, homicidii] mediocritas ulla aut excessus aut defectus esse potest, sed utcumque agantur, peccatum est. Omnino enim neque exsuperationis aut defectionis mediocritas, neque mediocritatis exsuperatio aut defectio ulla est. — Vide scholion ad praecedentem quaest.
+     **En.** Aristotle, *Ethics* II, c. 6: But just as there is no excess or defect of temperance and fortitude, because the mean itself is in a certain way also an extreme; so neither of those things [theft, homicide] can there be any mean or excess or defect, but however they be done, there is sin. For in general there is neither a mean of excess or of defect, nor any excess or defect of the mean. — See the scholion to the preceding question.
 
 ---
 
@@ -175,3 +193,5 @@ Secondly it is asked whether one can make satisfaction by fasting. And that one 
 **Hand-off to q3 (`bon-sent-IV-d15-p2-a2-q3`, Utrum contingat satisfacere oratione):** the p373 footer also carries q3's opening notes (Gregor. *Moral.*; Eccli. 37, 34; *Epist. ad Fratres de Monte Dei*) at raw ~42688–42710 — q3 should pick those up; q3's body opener "Tertio quaeritur, utrum contingat satisfacere oratione" begins at raw 42686.
 
 **[?] flags.** None. OCR garbles resolved cleanly against the PDF bands (`conliugat`→`contingat`, `Secando`→`Secundo`, `horaicida`→`homicida`; `consumtio` retained as Quaracchi spelling). The Ad-replies skip a reply *Ad 6*: the printed text answers obj. 5 and obj. 6 together (the "Et per hoc patet…" clause of *Ad 5* dispatches the "natural to cherish the flesh" of obj. 6), then resumes at *Ad 7*. Rendered as printed.
+
+**Added 2026-12-23.** Notes 4–8 and 10 of p. 373; three readings of the replies corrected. From the archive page image.

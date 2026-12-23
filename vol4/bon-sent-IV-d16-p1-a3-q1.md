@@ -72,7 +72,7 @@ lum prona, quae pronitas ex opposito respondet contritioni, sicut culpa ex oppos
 
 *Ad 4.* Ad illud quod obiicitur, quod habet partem et partem; dicendum, quod forma quae habet partem et partem, aut educitur de materia, aut ab agente exit. Si educitur de materia; sic, quia ibi habet partem suae essentiae, cum est ibi contrarium, pro eo quod contraria habent unam naturam communem, educitur successive, ut albedo. Forma vero, quae totaliter est ab extrinseco, tota et simul datur, qualis est forma luminis, quae, quamvis habeat partem et partem, non tamen in materia, quia eius oppositum est privatio. Talis est contritio, quasi motus procedens a gratia et libero arbitrio, non de materia eductus.
 
-*Ad 5.* Ad illud quod obiicitur, quod contrarium habet in materia; dicendum, quod est habere contrariam dispositionem in materia, nullo tamen modo resistentem; et haec non facit successionem in inductione formae nec in praeparatione, ut cum Deus de aqua vinum fecit. Et est habere ut resistentem informationi; et tunc est successio in inductione, ut
+*Ad 5.* Ad illud quod obiicitur, quod contrarium habet in materia; dicendum, quod est habere contrariam dispositionem in materia, nullo tamen modo resistentem; et haec non facit successionem in inductione formae nec in praeparatione, ut cum Deus de aqua vinum fecit[^p391-11]. Et est habere ut resistentem informationi; et tunc est successio in inductione, ut
 
 <!-- page 392 -->
 
@@ -134,7 +134,7 @@ vil, which proneness corresponds, as its opposite, to contrition, just as fault 
 
 *To 4.* As to what is objected, that it has part and part; it must be said that a form which has part and part is either educed from matter or proceeds from an agent. If it is educed from matter; thus, because there it has a part of its essence, since the contrary is there, inasmuch as contraries have one common nature, it is educed successively, as whiteness. But a form which is wholly from without is given whole and at once, such as is the form of light, which, although it has part and part, yet not in matter, because its opposite is privation. Such is contrition, as a motion proceeding from grace and free will, not educed from matter.
 
-*To 5.* As to what is objected, that the contrary has [a disposition] in the matter; it must be said that there is a having of a contrary disposition in the matter, yet in no way resisting; and this does not make succession in the induction of the form nor in the preparation, as when God made wine from water. And there is a having [of it] as resisting the in-formation; and then there is succession in the induction, as
+*To 5.* As to what is objected, that the contrary has [a disposition] in the matter; it must be said that there is a having of a contrary disposition in the matter, yet in no way resisting; and this does not make succession in the induction of the form nor in the preparation, as when God made wine from water[^p391-11]. And there is a having [of it] as resisting the in-formation; and then there is succession in the induction, as
 
 <!-- page 392 -->
 
@@ -184,6 +184,9 @@ when from hot cold comes to be. And there is a having [of it] as resisting not t
 [^11]: **La.** Ita codd. BE (TUX a secunda manu), codd. FG habet *successionem et collationem*, alii codd. et edd. habet *successivum et collativum* (codd. H L bb *et collationem*). — Cfr. Aristot., II. de Anima, text. 144. seqq. (III. c. 2.), ubi idem docet de sensu communi respectu sensationum sensuum externorum. Vide etiam II. Sent. d. 42. a. 2. q. 1. ad 1, ubi dicitur, quod multa simul possumus intelligere et velle, in quantum unum sunt. — Superius pro *discursus* ed. 1 cum plurimis codd. *dissensus* (*descensus*?).
      **En.** So codices B, E (T, U, X by a second hand); codices F, G have *successionem et collationem*; other codices and editions have *successivum et collativum* (codices H, L, bb *et collationem*). — Cf. Aristotle, *On the Soul* II, text 144 ff. (III, c. 2), where he teaches the same concerning the common sense with respect to the sensations of the external senses. Cf. also II *Sent.*, d. 42, a. 2, q. 1, ad 1, where it is said that we can understand and will many things at once, insofar as they are one. — Above, for *discursus* the first edition with very many codices reads *dissensus* (*descensus*?).
 
+[^p391-11]: **La.** Ioan. 2, 7. seqq. — Immediate post Vat. omittit integram propos. *Et est habere... frigidum.* Subinde post *pronitas* edd. supplent *ad peccatum,* et plurimi codd. perperam omittunt *non* ante *in prima inductione.*
+     **En.** John 2:7 ff. — Immediately after, the Vatican edition omits the whole proposition *And there is a having... cold.* Then after *proneness* the editions supply *to sin,* and very many codices wrongly omit *not* before *in the first induction.*
+
 ## Notes
 
 **Provenance.** Latin re-set from IA djvu OCR (raw lines 44444–44632, `bonaventure_vol4_raw.txt`) cross-checked against 450 dpi PDF column bands (`/tmp/colcrop/vol4-p390-{L,R}-{1,2}`, `p391-{L,R}-{0,1,2}`, `p392-{L,R}-0`). The OCR is heavily cascade-shattered here (two-column bleed, diagonal one-token-per-line fragmentation across the Respondeo/Solutio/Scholion), so per the VOL II OVERRIDE the PDF column bands were authoritative for those regions; the OCR remained the base only for clean running prose and footnote-marker spacing.
@@ -200,3 +203,5 @@ when from hot cold comes to be. And there is a having [of it] as resisting not t
 - [^3]: the OCR footer reads "Ut ostenditur infra a. 1. q. 1." but the marker stands at *q1* itself; this is the Quaracchi cross-reference as printed (likely a forward pointer the editors set to the resolution; left verbatim). Flagged [?] in case a closer pass reads "a. 1. q. 2."
 - [^9]: the lemma "1. Cor. 15, 52" — the OCR garbles the chapter/verse ("\\'6, o-2"); read from PDF + standard Vulgate reference (*in ictu oculi* = 1 Cor 15:52). Confident.
 - Hand-off to **q2** (`bon-sent-IV-d16-p1-a3-q2`): q2 opens at "QUAESTIO II. Utrum homo debeat semper conteri." (bottom of p. 392 / raw ~44633). q2 owns p. 392's footers 4–7 and should reference THIS chunk's Scholion II for its own scholion coverage.
+
+**Added 2026-12-23.** Note 11 of p. 391. From the archive page image.

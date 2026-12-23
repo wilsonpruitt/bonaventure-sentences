@@ -52,21 +52,21 @@ Circa primum, quod non sit necesse poenitere de originali, videtur:
 
 **Contra:**
 
-1. De eo, de quo iuste arguitur homo ab alio, iuste arguitur a se ipso; sed Augustinus dicit in libro *de Correctione et gratia*[^4], quod peccator pro originali est arguendus: ergo peccator debet arguere se ipsum; sed homo de culpa arguit se ipsum per poenitentiam: ergo etc.
+1. De eo, de quo iuste arguitur homo ab alio, iuste arguitur a se ipso; sed Augustinus dicit in libro *de Correctione et gratia*[^5], quod peccator pro originali est arguendus: ergo peccator debet arguere se ipsum; sed homo de culpa arguit se ipsum per poenitentiam: ergo etc.
 
-2. Item, sicut *ira per zelum* detestatur homo omnem iniustitiam in alio, ita poenitentia omnem iniustitiam in se ipso; sed originale est iniustitia in homine: ergo est detestanda per poenitentiam, et sic etc.
+2. Item, sicut *ira per zelum* detestatur homo omnem iniustitiam in alio, ita poenitentia omnem iniustitiam in se ipso[^6]; sed originale est iniustitia in homine: ergo est detestanda per poenitentiam, et sic etc.
 
 3. Item, omnis qui vult Deo reconciliari, necesse habet detestari omne quod a Deo separat; sed originale separat: ergo etc.
 
-4. Item, de peccato, de quo iuste punitur a Deo, debet poenitens punire se ipsum; sed pro originali iuste punitur homo a Deo poena carentiae, quae est maxima poena, quia maximum damnum[^5]: ergo pro eo debet se punire.
+4. Item, de peccato, de quo iuste punitur a Deo, debet poenitens punire se ipsum; sed pro originali iuste punitur homo a Deo poena carentiae, quae est maxima poena, quia maximum damnum[^7]: ergo pro eo debet se punire.
 
 > **Conclusio.** Quoad adultos scientes se habere peccatum originale, congruum est, ut hoc eis actu displiceat, tamen non est eis necessarium de eo conteri et poenitere.
 
-**Respondeo:** Dicendum, quod de originali peccato est loqui communiter et specialiter. Communiter, ut est in omnibus[^6]; et sic ad eius deletionem non requiritur aliquis actus ex parte eius, in quo est, ut patet in parvulo. — Est etiam loqui specialiter, quantum ad adultos, qui se habere nesciunt; et quantum ad hos non oportet quod aliquis actus detestationis interveniat. — Est iterum loqui quantum ad adultos, qui se habere sciunt; et quantum ad tales congruum est, ut sibi displiceat, congruum, inquam, quod displiceat non in speciali, sed in generali, quia debet displicere omne quod a Deo separat; conteri autem non est necessarium[^7].
+**Respondeo:** Dicendum, quod de originali peccato est loqui communiter et specialiter. Communiter, ut est in omnibus[^8]; et sic ad eius deletionem non requiritur aliquis actus ex parte eius, in quo est, ut patet in parvulo. — Est etiam loqui specialiter, quantum ad adultos, qui se habere nesciunt; et quantum ad hos non oportet quod aliquis actus detestationis interveniat. — Est iterum loqui quantum ad adultos, qui se habere sciunt; et quantum ad tales congruum est, ut sibi displiceat, congruum, inquam, quod displiceat non in speciali, sed in generali, quia debet displicere omne quod a Deo separat; conteri autem non est necessarium[^9].
 
-Ratio autem, quare non est necesse, ut conteratur, est, quia non est actu nostro commissum; et sic, licet in adulto sit talis originalis displicentia, non tamen est poenitentia, quia poenitentia, sicut ostensum est[^8], proprie est respectu voliti.
+Ratio autem, quare non est necesse, ut conteratur, est, quia non est actu nostro commissum; et sic, licet in adulto sit talis originalis displicentia, non tamen est poenitentia, quia poenitentia, sicut ostensum est[^p404-6], proprie est respectu voliti.
 
-Rationes igitur probantes, quod non est necessaria poenitentia ad deletionem originalis, verae sunt et concedendae. Rationes omnes ad oppositum procedentes probant, quod congruum est, ut originale displiceat adulto, ne velit amplius in illo remanere[^9]; sed quod teneatur *se affligere*, non concludunt, vel etiam poenitere.
+Rationes igitur probantes, quod non est necessaria poenitentia ad deletionem originalis, verae sunt et concedendae. Rationes omnes ad oppositum procedentes probant, quod congruum est, ut originale displiceat adulto, ne velit amplius in illo remanere[^p404-7]; sed quod teneatur *se affligere*, non concludunt, vel etiam poenitere.
 
 **Ad argumenta in oppositum:**
 
@@ -114,21 +114,21 @@ Concerning the first point, that it is not necessary to repent of original sin, 
 
 **On the contrary:**
 
-1. Concerning that of which a man is justly accused by another, he is justly accused by himself; but Augustine says in the book *On Correction and Grace*[^4] that the sinner is to be accused for original sin: therefore the sinner ought to accuse himself; but a man accuses himself of fault through penance: therefore etc.
+1. Concerning that of which a man is justly accused by another, he is justly accused by himself; but Augustine says in the book *On Correction and Grace*[^5] that the sinner is to be accused for original sin: therefore the sinner ought to accuse himself; but a man accuses himself of fault through penance: therefore etc.
 
-2. Likewise, just as by *zealous anger* a man detests every injustice in another, so by penance every injustice in himself; but original sin is an injustice in man: therefore it is to be detested through penance, and so etc.
+2. Likewise, just as by *zealous anger* a man detests every injustice in another, so by penance every injustice in himself[^6]; but original sin is an injustice in man: therefore it is to be detested through penance, and so etc.
 
 3. Likewise, everyone who wills to be reconciled to God must necessarily detest everything that separates from God; but original sin separates: therefore etc.
 
-4. Likewise, of the sin for which one is justly punished by God, the penitent ought to punish himself; but for original sin man is justly punished by God with the punishment of privation, which is the greatest punishment, because the greatest loss[^5]: therefore he ought to punish himself for it.
+4. Likewise, of the sin for which one is justly punished by God, the penitent ought to punish himself; but for original sin man is justly punished by God with the punishment of privation, which is the greatest punishment, because the greatest loss[^7]: therefore he ought to punish himself for it.
 
 > **Conclusion.** As regards adults who know they have original sin, it is fitting that this should actually displease them; nevertheless it is not necessary for them to be contrite over it and to repent.
 
-**I respond:** It must be said that one may speak of original sin in a general way and in a special way. Generally, as it is in all[^6]; and thus for its deletion no act is required on the part of him in whom it is, as is clear in the case of an infant. — One may also speak of it specially, as regards adults who do not know they have it; and as regards these there is no need that any act of detestation intervene. — Again, one may speak as regards adults who know they have it; and as regards such it is fitting that it displease them — fitting, I say, that it displease not in particular, but in general, since one ought to be displeased at everything that separates from God; but to be contrite is not necessary[^7].
+**I respond:** It must be said that one may speak of original sin in a general way and in a special way. Generally, as it is in all[^8]; and thus for its deletion no act is required on the part of him in whom it is, as is clear in the case of an infant. — One may also speak of it specially, as regards adults who do not know they have it; and as regards these there is no need that any act of detestation intervene. — Again, one may speak as regards adults who know they have it; and as regards such it is fitting that it displease them — fitting, I say, that it displease not in particular, but in general, since one ought to be displeased at everything that separates from God; but to be contrite is not necessary[^9].
 
-Now the reason why it is not necessary that one be contrite is that it was not committed by our own act; and so, although in an adult there be such a displeasure at original sin, it is nevertheless not penance, since penance, as has been shown[^8], is properly in respect of something willed.
+Now the reason why it is not necessary that one be contrite is that it was not committed by our own act; and so, although in an adult there be such a displeasure at original sin, it is nevertheless not penance, since penance, as has been shown[^p404-6], is properly in respect of something willed.
 
-Therefore the reasons proving that penance is not necessary for the deletion of original sin are true and to be granted. All the reasons proceeding to the opposite prove that it is fitting that original sin displease the adult, lest he wish to remain any longer in it[^9]; but that he is bound *to afflict himself* they do not conclude, nor even to repent.
+Therefore the reasons proving that penance is not necessary for the deletion of original sin are true and to be granted. All the reasons proceeding to the opposite prove that it is fitting that original sin displease the adult, lest he wish to remain any longer in it[^p404-7]; but that he is bound *to afflict himself* they do not conclude, nor even to repent.
 
 **To the arguments to the contrary:**
 
@@ -152,17 +152,14 @@ Therefore the reasons proving that penance is not necessary for the deletion of 
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. They reproduce the Quaracchi editors' critical apparatus. Quaracchi restarts footnote numbering on each printed page; the entries below are given in printed order across pp. 403–404.
 
-[^1]: **La.** Codd. F G *poenitentia*.
-     **En.** Codices F G read *poenitentia* ("penance").
+[^1]: **La.** Cfr. II. Sent. d. 31. a. 2. q. 3.
+     **En.** Cf. *Sentences* II, d. 31, a. 2, q. 3.
 
-[^2]: **La.** Hic c. 4.
-     **En.** Here, c. 4.
+[^2]: **La.** Vide pro hoc et seqq. argg. supra d. 14. p. I. dub. 4. definitiones poenitentiae.
+     **En.** For this and the following arguments see above, d. 14, p. I, dub. 4, the definitions of penance.
 
-[^3]: **La.** Cfr. II. Sent. d. 31. a. [3. q. 1.] — Vide pro hoc et seqq. argg. supra d. 14. p. I. dub. 1. definitiones poenitentiae.
-     **En.** Cf. *Sentences* II, d. 31, a. [3, q. 1]. — For this and the following arguments see above d. 14, p. I, dub. 1, the definitions of penance.
-
-[^4]: **La.** Ut ostensum est supra d. 1. p. 1. a. 1. q. 1.
-     **En.** As was shown above, d. 1, p. 1, a. 1, q. 1.
+[^3]: **La.** Ut ostensum est supra d. 4. p. I. a. 1. q. 1.
+     **En.** As was shown above, d. 4, p. I, a. 1, q. 1.
 
 [^5]: **La.** August., *de Correptione et gratia*, c. 6. n. 9: «An vero ideo *pravitas ista* corripienda non est in homine, quia non eius propria qui corripitur, sed communis est omnibus? Immo vero corripiatur et in singulis quod est omnium... Corripiatur ergo origo damnabilis, ut ex dolore correptionis voluntas regenerationis oriatur». Ultima verba respicit S. Bonav. in solut. huius obiect.
      **En.** Augustine, *On Correction and Grace*, c. 6, n. 9: «But is *that depravity* therefore not to be reproved in a man because it is not proper to him who is reproved, but is common to all? On the contrary, let that which belongs to all be reproved also in each one... Let the damnable origin, then, be reproved, so that from the pain of reproof the will to regeneration may arise». St. Bonaventure has these last words in view in his solution of this objection.
@@ -179,11 +176,17 @@ Therefore the reasons proving that penance is not necessary for the deletion of 
 [^9]: **La.** Ita cod. X, cuius lectio confirmatur tum ex subnexis, tum ex codd. F G, qui minus bene ponunt *conteri autem de ipso specialiter non est necessarium*; alii codd. vel et hoc [scil. *displicere*] est necessarium (non apte, cum ante de eadem re dicatur *congruum est*), vel cum edd. perperam *nec* [cod. E *non*] *est necessarium*, vel, ut codd. M O, haec verba omittunt.
      **En.** So codex X, whose reading is confirmed both by what follows and by codices F G, which less well read *conteri autem de ipso specialiter non est necessarium* ("but to be contrite over it in particular is not necessary"); other codices read either *and this* [namely "*to be displeased*"] *is necessary* (not aptly, since just before it is said of the same matter that it *is fitting*), or with the editions wrongly *nor* [cod. E *not*] *is it necessary*, or, as codices M O, omit these words.
 
-[^10]: **La.** In fundam. 2. — Codd. R T sensum sic exprimunt per *poenitentiam*, edd. legunt *poenitentia est ad detestandum*. Inferius post *dicendum* substituimus lectionem codd. M T U X, in aliis et edd. legitur: *quod verum est, attamen non contractum* (cfr. tom. II. pag. 767, nota 6. et pag. 826, nota 1.).
-     **En.** On fundamentum 2. — Codices R T express the sense thus by *poenitentiam*; the editions read *poenitentia est ad detestandum* ("penance is to detest"). Below, after *dicendum*, we have substituted the reading of codices M T U X; in the others and the editions it reads: *quod verum est, attamen non contractum* (cf. vol. II, p. 767, note 6, and p. 826, note 1).
+[^p404-6]: **La.** In fundam. 2. — August., de Correptione et gratia, c. 6. n. 9: « Nec attendunt, si nondum regenerati sunt, primam esse causam, cur obiurgati, quod sint inobedientes Deo, *sibi debeant displicere,* quia fecit *Deus hominem rectum* [Eccle. 7, 30.] ab initio humanae creaturae, et non est *iniquitas apud Deum* » [Rom. 9, 14.]. Haec verba praemittit Augustinus iis, quae superius allegata sunt.
+     **En.** In the 2nd fundamentum. — Augustine, *On Correction and Grace,* c. 6, n. 9: « Nor do they consider, if they are not yet regenerated, that this is the first cause why, when rebuked because they are disobedient to God, *they ought to be displeasing to themselves,* that *God made man right* [Eccles. 7:30] from the beginning of the human creation, and there is no *injustice with God* » [Rom. 9:14]. These words Augustine sets before those which were cited above.
 
-[^11]: **La.** Dist. 1. p. 1. a. [1. q. 2.] — Superius pro *sine omni*, quod exhibent codd. A F G I O U X Z, alii codd. et edd. etiam *bene ab omni*. In principio solut. multi codd. omittunt *a Deo*.
-     **En.** D. 1, p. 1, a. [1, q. 2]. — Above, in place of *sine omni* ("without any"), which codices A F G I O U X Z give, other codices and the editions also read *bene ab omni*. At the beginning of the solution many codices omit *a Deo* ("by God").
+[^p404-7]: **La.** Cfr. supra nota 1.
+     **En.** Cf. above, note 1.
+
+[^10]: **La.** Codd. R T sensum sic exprimunt per *poenitentiam*, edd. legunt *poenitentia est ad detestandum*. Inferius post *dicendum* substituimus lectionem codd. M O T U X, in aliis et edd. legitur: *quod verum est, attamen non contractum* (cfr. tom. II. pag. 767, nota 6. et pag. 826, nota 4.).
+     **En.** Codices R T express the sense thus by *poenitentiam*; the editions read *poenitentia est ad detestandum* ("penance is to detest"). Below, after *dicendum*, we have substituted the reading of codices M O T U X; in the others and the editions it reads: *quod verum est, attamen non contractum* (cf. vol. II, p. 767, note 6, and p. 826, note 4).
+
+[^11]: **La.** Dist. 4. p. I. a. 1. q. 2. — Superius pro *sine omni*, quod exhibent codd. A F G I O U X Z, alii codd. et edd. etiam *bene ab omni*. In principio solut. multi codd. omittunt *a Deo*.
+     **En.** Dist. 4, p. I, a. 1, q. 2. — Above, in place of *sine omni* ("without any"), which codices A F G I O U X Z give, other codices and the editions also read *bene ab omni*. At the beginning of the solution many codices omit *a Deo* ("by God").
 
 ## Notes
 
@@ -197,3 +200,5 @@ Therefore the reasons proving that penance is not necessary for the deletion of 
 - [^3]: "II. Sent. d. 31. a." truncated; supplied "[3. q. 1.]" as the standard reference (the footer ran off the column band) — `[?]` low-confidence on the exact a./q. numerals.
 - [^11]: "Dist. 1. p. 1. a." truncated; supplied "[1. q. 2.]" by parallel to the body's "supra d. 1. p. 1. a. 1. q. 2." cross-reference — `[?]` low-confidence on numerals.
 No other ambiguous readings; OCR + PDF agreed cleanly on the body.
+
+**Added 2026-12-23.** Notes 6 and 7 of p. 404; notes 3–5 of p. 403 and the reference of note 9 of p. 404 set right (notes 1 and 2 of p. 403 belong to the divisio), and the markers moved to their printed places. The old label 4, which held note 5 of p. 403, is given up: its text stands under label 3. From the archive page image.

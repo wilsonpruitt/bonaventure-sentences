@@ -8,11 +8,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum matrimonium sit coniunctio maris et feminae"
 title_en: "Whether marriage is the union of male and female"
-printed_pages: [675, 676]
-pdf_pages: [695, 696]
+printed_pages: [675, 676, 677]
+pdf_pages: [695, 696, 697]
 line_start: 73132
 line_end: 73309
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 675–676"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 675–677"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from 450 dpi PDF column bands (col-split L2120/R1780) corrected against IA djvu OCR (raw L73132–L73309), fresh literal English, full apparatus from page footers (10 entries: p.675 nn.2–6, p.676 nn.1–5; p.675 n.1 belongs to the d.27 divisio), Article I scholion (§§ I–II, both Art I qq.; §II register-tail continues on p.677) held whole here (2026-07-05)"
@@ -78,7 +78,13 @@ De 1. quaestione praeter citatos locos: Scot., hic q. 1. et supra d. 16. q. unic
 
 **II.** De nomine *matrimonii* etiam alii coaevi magistri referunt easdem vel similes etymologias, plerumque parum solidas.
 
+<!-- page 677 -->
+
 — Cfr. S. Thom., locc. citt. quaestiunc. 2. et a. 2. — B. Albert., hic a. 1. — Petr. a Tar., loc. cit. a. 2. — Richard. a Med., hic a. 1. q. 1.
+
+**III.** De duabus seq. (2.) articuli quaestionibus antiqui Scholastici satis conveniunt. Posterius autem respectu matrimoniorum christianorum, quae habent rationem *Sacramenti,* exorta est controversia, de qua vide infra d. 28. q. 5. scholion. — De pluribus quaestionibus ad consensum spectantibus cfr. infra d. 28-30; vide etiam hic dub. 2. de promissione *ficta.*
+
+*De utraque quaestione:* Scot., hic q. 2; Report. q. 1. — S. Thom., hic q. 1. a. 2; Suppl. q. 45. a. 1. 2. — B. Albert., hic a. 4. — Petr. a Tar., hic q. 2. a. 1. 2. — Richard. a Med., hic a. 1. q. 2. — Durand., hic q. 1. — Dionys. Carth., hic q. 1.
 
 ---
 
@@ -135,6 +141,10 @@ On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 1
 **II.** Concerning the name *matrimony*, other contemporary masters too report the same or similar etymologies, for the most part not very solid.
 
 — Cf. St. Thomas, in the places cited, quaestiuncula 2 and a. 2. — B. Albert, here a. 1. — Peter of Tarentaise, loc. cit., a. 2. — Richard of Mediavilla, here a. 1, q. 1.
+
+**III.** On the two questions of the following (2nd) article the ancient Scholastics sufficiently agree. But later, with respect to the marriages of Christians, which have the account of a *Sacrament,* a controversy arose, on which see below, d. 28, q. 5, scholion. — On several questions regarding consent cf. below, d. 28–30; see also here dub. 2, on the *feigned* promise.
+
+*On both questions:* Scotus, here q. 2; *Report.*, q. 1. — St. Thomas, here q. 1, a. 2; Suppl., q. 45, a. 1, 2. — B. Albert, here a. 4. — Peter of Tarentaise, here q. 2, a. 1, 2. — Richard of Mediavilla, here a. 1, q. 2. — Durandus, here q. 1. — Dionysius the Carthusian, here q. 1.
 
 ---
 
@@ -197,9 +207,11 @@ On the 1st question, besides the places cited: Scotus, here q. 1 and above, d. 1
 - **p. 676** (running head "676 — SENTENTIARUM LIB. IV."): *Contra* args. 4–5 (arg. 5 OCR'd as "D."), the CONCLUSIO, the Respondeo, the four replies (1 / 2 / 3 / 4–5), and the ARTICLE I **SCHOLION** §I + the *De 1. quaestione* register (both columns, small type below a rule). Footer note-series **1–5**, all this quaestio's (`p676-1…5`).
 - **p. 677** (running head "DIST. XXVII. ART. I. QUAEST. II. — 677"): the scholion §II doctor-register tail (*— Cfr. S. Thom., locc. citt. quaestiunc. 2…*, held here), then **`III. De duabus seq. (2.) articuli quaestionibus`** (which pertains to **Article II** — not part of this Article I scholion) and QUAESTIO II. This chunk takes only the scholion §II tail from p. 677; p. 677's body + its own footer series belong to `bon-sent-IV-d27-a1-q2`.
 
-**Scholion disposition — this is the Article I scholion (owned here).** Its header glyph OCR-garbles to `SCHOLIOK` (the PDF prints a clean `SCHOLION.`), located at raw ~L73272. Placed **last** in each language block per the parser gotcha. It has **two numbered sections and covers both questions of Article I**: **§ I** = the definitions of marriage (Thomas: genus of *coniunctio* / *vinculum*; Hugh of St. Victor's *definitio per causam*; the third *consortium vitae* definition; Albert on the decretists) + the doctor-register *De 1. quaestione* (→ **q. 1**, *utrum coniunctio*); **§ II** = *De nomine matrimonii* (the etymologies) + its doctor-register (*— Cfr. S. Thom., quaestiunc. 2…*) (→ **q. 2**, *quid sit nomine*, the sibling chunk `d27-a1-q2`, which therefore has no scholion of its own). It carries no keyed `[^N]` markers (unkeyed editorial prose). `has_scholion: true` set.
+**Scholion disposition — this is the Article I scholion (owned here).** Its header glyph OCR-garbles to `SCHOLIOK` (the PDF prints a clean `SCHOLION.`), located at raw ~L73272. Placed **last** in each language block per the parser gotcha. It has **three numbered sections (the third added 2026-12-23) and covers both questions of Article I**: **§ I** = the definitions of marriage (Thomas: genus of *coniunctio* / *vinculum*; Hugh of St. Victor's *definitio per causam*; the third *consortium vitae* definition; Albert on the decretists) + the doctor-register *De 1. quaestione* (→ **q. 1**, *utrum coniunctio*); **§ II** = *De nomine matrimonii* (the etymologies) + its doctor-register (*— Cfr. S. Thom., quaestiunc. 2…*) (→ **q. 2**, *quid sit nomine*, the sibling chunk `d27-a1-q2`, which therefore has no scholion of its own). It carries no keyed `[^N]` markers (unkeyed editorial prose). `has_scholion: true` set.
 
 **Apparatus count: 10 footnotes** — p. 675 notes 2–6 (5), p. 676 notes 1–5 (5). Per-page numbering restarts (Quaracchi convention), so markers are page-prefixed (`p675-`, `p676-`). **Shared-page split:** p. 675's footer **note 1 is claimed by the d.27 divisio chunk** (its marker sits in the DIVISIO TEXTUS: *In secunda… confirmat*), not here — verify at the seam when that chunk is promoted.
 
 **[?] flags:**
 - **Scholion §I register, `Richard. a Med., supra d. 26. a. 4.[?] q. 1.`** — the digit after `a.` in the Richard-of-Mediavilla back-reference is ambiguous on the band: it reads as **`4`** (open-top four glyph), but the IA djvu OCR read it as `a. i.` (i.e. `a. 1.`). Rendered `a. 4[?]` per the band. Not doctrinally load-bearing (a doctor-citation register digit); to be resolved at the d.21–d.30 decade-gate 600 dpi pass.
+
+**Added 2026-12-23.** Section III of the scholion, p. 677. From the archive page image.

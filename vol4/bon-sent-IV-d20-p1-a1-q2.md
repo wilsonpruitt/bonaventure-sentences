@@ -35,30 +35,30 @@ Secundo quaeritur, utrum poena purgatoria sit maxima poenarum temporalium. Et qu
 
 2. Item, in littera[^2] dicit, quod «excellit omnem poenam, quam unquam passus sit aliquis in hac vita.»
 
-3. Item, ratione videtur: quia quanto quis est debilior, tanto iudex puniens minori poena debet esse contentus: ergo quanto est fortior, tanto exigitur ab eo poena gravior; sed spiritus separatus improportionaliter est fortior, quam sit totum coniunctum sive homo totus; sed post hanc vitam est spiritus separatus: ergo videtur, quod gravius puniatur.
+3. Item, ratione videtur: quia quanto quis[^3] est debilior, tanto iudex puniens minori poena debet esse contentus: ergo quanto est fortior, tanto exigitur ab eo poena gravior; sed spiritus separatus improportionaliter est fortior, quam sit totum coniunctum sive homo totus; sed post hanc vitam est spiritus separatus: ergo videtur, quod gravius puniatur.
 
 4. Item, spiritus separatus a carne semper gravius peccat quam spiritus carni unitus; sed malum poenae proportionatur malo culpae, et malum culpae semper gravius est in spiritu separato: ergo pari ratione et malum poenae.
 
-5. Item, maior et gravior est poena passionis quam poena compassionis; sed anima exuta punitur poena passionis, coniuncta vero poena compassionis: ergo etc.
+5. Item, maior et gravior est poena passionis quam poena compassionis; sed anima exuta punitur poena passionis, coniuncta vero poena compassionis[^p519-5]: ergo etc.
 
 6. Item, quanto poena est universalior, tanto gravior; sed anima exuta, cum punitur, tota punitur et secundum totum — cum enim sit simplex, ignis totam attingit — sed in praesenti vix aut nunquam aliqua poena totum hominem cruciat: ergo generaliter gravior est illa, quam sit aliqua temporalis poena.
 
 **Contra:**
 1. Deus retribuit unicuique secundum meritum suum, unde proportionaliter respondet poena reatui; sed cum quis moritur, reatus non intenditur: ergo nec poena debet intendi: ergo nec debet esse maior in futuro quam in praesenti.
 
-2. Item, quanto aliquid magis est passibile, adiunctum punienti magis patitur et gravius punitur[^3]; sed coniunctum magis est passibile quam anima secundum se: ergo adiunctum affligenti
+2. Item, quanto aliquid magis est passibile, adiunctum punienti magis patitur et gravius punitur[^p519-6]; sed coniunctum magis est passibile quam anima secundum se: ergo adiunctum affligenti
 
 <!-- page 520 -->
 
 magis patitur. Ergo si punitur coniunctum in praesenti, et in futuro anima separata: patet etc.
 
-3. Item, maior est passio, in qua agens est transmutans et abiiciens, quam ubi alterum horum deficit; sed in purgatorio anima punitur, ita quod non transmutatur, nec aliquid abiicitur, in praesenti autem a corpore fit abiectio[^4]: ergo videtur quod ista poena sit gravior.
+3. Item, maior est passio, in qua agens est transmutans et abiiciens, quam ubi alterum horum deficit; sed in purgatorio anima punitur, ita quod non transmutatur, nec aliquid abiicitur, in praesenti autem a corpore fit abiectio[^5]: ergo videtur quod ista poena sit gravior.
 
-4. Item, beatior erit anima, quando glorificabitur, corpore resumto, et similiter miserior, quando punietur, corpore resumto: ergo unio animae ad corpus potius facit ad poenae augmentum quam ad diminutionem: ergo ab oppositis, separatio facit potius ad diminutionem quam ad augmentum: ergo videtur, quod minus graviter puniatur in purgatorio anima separata quam nunc, cum sit coniuncta.
+4. Item, beatior erit anima, quando glorificabitur, corpore resumto[^4], et similiter miserior, quando punietur, corpore resumto: ergo unio animae ad corpus potius facit ad poenae augmentum quam ad diminutionem: ergo ab oppositis, separatio facit potius ad diminutionem quam ad augmentum: ergo videtur, quod minus graviter puniatur in purgatorio anima separata quam nunc, cum sit coniuncta.
 
 > **Conclusio.** Poena purgatorii in suo genere gravior est omni temporali poena, quam modo sustinet anima carni coniuncta.
 
-**Respondeo:** Dicendum, quod, sicut dicit Magister in littera[^5] et Sancti etiam multi dicunt, oportet nos concedere, etiamsi non appareat nobis ratio, quod poena purgatoria gravior est omni temporali poena, quam modo sustinet anima carni coniuncta. In huiusmodi autem magis adhaerendum est auctoritati quam rationi, pro eo quod illud est magis supra naturam et rationem quam secundum naturam et rationem. — Sane tamen hoc intelligendum, ut generaliter poena illa sit maior ista, secundum illam regulam Philosophi[^6]: «Si optimum in uno genere est melius optimo in alio genere, et hoc simpliciter illo melius.» Similiter intelligendum est hic, quod illa sit maior, non quia minima sit maior maxima in hoc genere, sed quia maxima in illo genere maior sit maxima in hoc genere. Sicut enim dicit beatus Gregorius[^7], quibusdam revelatum est, quasdam animas in umbra punitas esse.
+**Respondeo:** Dicendum, quod, sicut dicit Magister in littera[^p520-3] et Sancti etiam multi dicunt, oportet nos concedere, etiamsi non appareat nobis ratio, quod poena purgatoria gravior est omni temporali poena, quam modo sustinet anima carni coniuncta. In huiusmodi autem magis adhaerendum est auctoritati quam rationi, pro eo quod illud est magis supra naturam et rationem quam secundum naturam et rationem. — Sane tamen hoc intelligendum, ut generaliter poena illa sit maior ista, secundum illam regulam Philosophi[^6]: «Si optimum in uno genere est melius optimo in alio genere, et hoc simpliciter illo melius.» Similiter intelligendum est hic, quod illa sit maior, non quia minima sit maior maxima in hoc genere, sed quia maxima in illo genere maior sit maxima in hoc genere. Sicut enim dicit beatus Gregorius[^7], quibusdam revelatum est, quasdam animas in umbra punitas esse.
 
 Ad hoc autem, quod tenemus, intelligendum aliqui voluerunt assignare rationem naturalem, ostendentes, quod ex natura animae veniret, quod cum anima exuta patitur, per se ipsam patitur secundum se totam, et ideo poena modica est ei gravissima. — Sed hunc modum dicendi non approbat ratio catholica, quae in inferno credit animas gravius puniendas post corpora iam resumta; unde credendum est, quod iusti, qui igne conflagrationis in corpore purgabuntur in die iudicii, gravius punientur — quia brevius, et ideo intensius — quam qui nunc purgantur.
 
@@ -90,26 +90,26 @@ Secondly it is asked whether the punishment of purgatory is the greatest of temp
 
 2. Likewise, in the text[^2] he says that "it surpasses every punishment that anyone has ever suffered in this life."
 
-3. Likewise, it seems so by reason: because the weaker someone is, the lesser the punishment with which the punishing judge ought to be content; therefore the stronger he is, the heavier the punishment exacted from him; but a separated spirit is disproportionately stronger than the whole conjoined being, or the whole man; but after this life the spirit is separated: therefore it seems that it is punished more heavily.
+3. Likewise, it seems so by reason: because the weaker someone is[^3], the lesser the punishment with which the punishing judge ought to be content; therefore the stronger he is, the heavier the punishment exacted from him; but a separated spirit is disproportionately stronger than the whole conjoined being, or the whole man; but after this life the spirit is separated: therefore it seems that it is punished more heavily.
 
 4. Likewise, a spirit separated from the flesh always sins more heavily than a spirit united to the flesh; but the evil of punishment is proportioned to the evil of fault, and the evil of fault is always heavier in the separated spirit: therefore by parity of reasoning so too is the evil of punishment.
 
-5. Likewise, the punishment of suffering is greater and heavier than the punishment of compassion; but the stripped soul is punished by the punishment of suffering, the conjoined soul by the punishment of compassion: therefore etc.
+5. Likewise, the punishment of suffering is greater and heavier than the punishment of compassion; but the stripped soul is punished by the punishment of suffering, the conjoined soul by the punishment of compassion[^p519-5]: therefore etc.
 
 6. Likewise, the more universal a punishment is, the heavier it is; but the stripped soul, when it is punished, is punished wholly and according to its whole — for since it is simple, the fire reaches the whole of it — but in the present life scarcely or never does any punishment torment the whole man: therefore that punishment is generally heavier than any temporal punishment.
 
 **On the contrary:**
 1. God renders to each according to his merit, whence the punishment corresponds proportionally to the guilt; but when someone dies, the guilt is not intensified: therefore neither ought the punishment be intensified: therefore neither ought it be greater in the future than in the present.
 
-2. Likewise, the more passible a thing is, the more, when joined to the punisher, it suffers and is punished more heavily[^3]; but the conjoined thing is more passible than the soul taken in itself: therefore what is joined suffers more from what afflicts it. Therefore if the conjoined thing is punished in the present, in the future too the separated soul is punished: it is plain, etc.
+2. Likewise, the more passible a thing is, the more, when joined to the punisher, it suffers and is punished more heavily[^p519-6]; but the conjoined thing is more passible than the soul taken in itself: therefore what is joined suffers more from what afflicts it. Therefore if the conjoined thing is punished in the present, in the future too the separated soul is punished: it is plain, etc.
 
-3. Likewise, greater is the suffering in which the agent is both transmuting and casting out, than where one of these is lacking; but in purgatory the soul is punished in such a way that it is neither transmuted nor is anything cast out of it, whereas in the present life there is a casting-out from the body[^4]: therefore it seems that that punishment is heavier.
+3. Likewise, greater is the suffering in which the agent is both transmuting and casting out, than where one of these is lacking; but in purgatory the soul is punished in such a way that it is neither transmuted nor is anything cast out of it, whereas in the present life there is a casting-out from the body[^5]: therefore it seems that that punishment is heavier.
 
-4. Likewise, the soul will be more blessed when it is glorified with the body resumed, and likewise more wretched when it is punished with the body resumed: therefore the union of the soul to the body contributes more to the increase of punishment than to its diminution: therefore, conversely, separation contributes more to diminution than to increase: therefore it seems that the separated soul is punished less heavily in purgatory than now, when it is conjoined.
+4. Likewise, the soul will be more blessed when it is glorified with the body resumed[^4], and likewise more wretched when it is punished with the body resumed: therefore the union of the soul to the body contributes more to the increase of punishment than to its diminution: therefore, conversely, separation contributes more to diminution than to increase: therefore it seems that the separated soul is punished less heavily in purgatory than now, when it is conjoined.
 
 > **Conclusion.** The punishment of purgatory is, in its own kind, heavier than any temporal punishment which the soul joined to the flesh now sustains.
 
-**I respond:** It must be said that, as the Master says in the text[^5] and as many of the Saints too say, we must concede, even though no reason appears to us, that the punishment of purgatory is heavier than any temporal punishment which the soul joined to the flesh now sustains. In matters of this kind one must adhere to authority rather than to reason, for the reason that this is more above nature and reason than according to nature and reason. — Yet this is rightly to be understood so that that punishment is generally greater than this, according to that rule of the Philosopher[^6]: "If the best in one kind is better than the best in another kind, then it is also simply better than it." Likewise it is to be understood here, that the one is greater not because the least in this kind would be greater than the greatest, but because the greatest in that kind is greater than the greatest in this kind. For as blessed Gregory[^7] says, it was revealed to certain persons that certain souls were punished in shadow.
+**I respond:** It must be said that, as the Master says in the text[^p520-3] and as many of the Saints too say, we must concede, even though no reason appears to us, that the punishment of purgatory is heavier than any temporal punishment which the soul joined to the flesh now sustains. In matters of this kind one must adhere to authority rather than to reason, for the reason that this is more above nature and reason than according to nature and reason. — Yet this is rightly to be understood so that that punishment is generally greater than this, according to that rule of the Philosopher[^6]: "If the best in one kind is better than the best in another kind, then it is also simply better than it." Likewise it is to be understood here, that the one is greater not because the least in this kind would be greater than the greatest, but because the greatest in that kind is greater than the greatest in this kind. For as blessed Gregory[^7] says, it was revealed to certain persons that certain souls were punished in shadow.
 
 Now, with respect to what we hold, some have wished to assign a natural reason, showing that it would come from the nature of the soul that, when the stripped soul suffers, it suffers through its very self according to its whole self, and therefore a slight punishment is most grievous to it. — But this manner of speaking is not approved by Catholic reason, which believes that in hell souls are to be punished more heavily after the bodies are resumed; whence it must be believed that the just, who will be purged in the body by the fire of the conflagration on the day of judgment, will be punished more heavily — because more briefly, and therefore more intensely — than those who are now being purged.
 
@@ -142,11 +142,20 @@ and therefore as it were disproportionately it exacts a greater one, that it may
 [^3]: **La.** Edd. *quis iudicandus*.
      **En.** The editions read *quis iudicandus*.
 
-[^4]: **La.** Cfr. infra d. 45. a. 1. q. 2. — De ipsa solut. vide August., Enchirid. c. 109. n. 29.
-     **En.** Cf. below d. 45, a. 1, q. 2. — On the solution itself see Augustine, *Enchiridion* c. 109, n. 29.
+[^p519-5]: **La.** Scil. ratione corporis, in quo et cum quo patitur.
+     **En.** Namely by reason of the body, in which and with which it suffers.
+
+[^p519-6]: **La.** Cfr. supra pag. 483, nota 4.
+     **En.** Cf. above, p. 483, note 4.
 
 [^5]: **La.** Vide verba Aristot. supra pag. 389, nota 4.
      **En.** See the words of Aristotle above p. 389, note 4.
+
+[^4]: **La.** Cfr. infra d. 49. p. II. a. 1. q. 1.
+     **En.** Cf. below, d. 49, p. II, a. 1, q. 1.
+
+[^p520-3]: **La.** Hic c. 1. Cfr. Isidor., de Ordine creatur. c. 14. n. 12; Bernard., Serm. in obitu domni Humberti, n. 8. Richard. a Med. (hic a. 2. q. 1.) allegat etiam Algazel, V. Phys. c. 4. — Inferius pro *In huiusmodi* cod. aa *In hoc.*
+     **En.** Here, c. 1. Cf. Isidore, *On the Order of Creatures,* c. 14, n. 12; Bernard, *Sermon on the Death of Dom Humbert,* n. 8. Richard of Mediavilla (here, a. 2, q. 1) cites also Algazel, *Physics* V, c. 4. — Below, for *In such a matter* codex aa reads *In this.*
 
 [^6]: **La.** Libr. III. Topic. c. 2.
      **En.** *Topics* Book III, c. 2.
@@ -200,3 +209,5 @@ and therefore as it were disproportionately it exacts a greater one, that it may
 **Cross-chunk hand-off → q3.** QUAESTIO III ("*Utrum poena purgatorii sit voluntaria*") begins at raw line 57729 on printed p. 521 (right column), running head `DIST. XX. P. I. ART. UNICUS QUAEST. III.`. Its first footers on p. 521 (footer 7 = *Psalm. 32, 1. Vide I. Sent. d. 48...*, footers 8–10) belong to q3, not here.
 
 **[?] flags.** None. All readings resolved against the PDF bands; OCR garbles (`qnaeritur`, `seraper`, `abieclio`, `o20`, `321`→521, `Enrhirid.`, `palitur`) silently corrected per the OCR-cleanup rules.
+
+**Added 2026-12-23.** Notes 5 and 6 of p. 519 and 2 and 3 of p. 520; label 4 had held note 1 of p. 519, which belongs to Question I; the markers of note 4 of p. 519 and note 1 of p. 520 moved to their printed places. From the archive page image.

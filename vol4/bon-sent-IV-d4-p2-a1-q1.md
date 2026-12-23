@@ -9,11 +9,11 @@ quaestio: 1
 type: quaestio
 title_la: "Utrum baptismus flaminis sine baptismo fluminis sufficiat ad salutem"
 title_en: "Whether baptism of the Spirit without baptism of water suffices for salvation"
-printed_pages: [106, 107]
-pdf_pages: [126, 127]
+printed_pages: [106, 107, 108]
+pdf_pages: [126, 127, 128]
 line_start: 12291
 line_end: 12460
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 106–107"
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 106–108"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set verbatim from IA djvu OCR (raw lines 12291–12460) collated column-by-column against 450 dpi PDF bands (pp.106–108, Vol II override), fresh literal English translation, full apparatus from raw OCR footers (14 entries: picked-up p.106 notes 3–8 + q1's own p.107 notes 1–8), Article-I-level scholion (I–III, covers q1–q3) placed body-last, the short Art. I opener folded in (2026-06-19)"
@@ -67,6 +67,20 @@ Concedendum est ergo, quod baptismus flaminis sine baptismo fluminis sufficit, d
 
 *Ad 4.* Quod ultimo obiicitur iam solutum est, quia dicitur Sacramentum necessitatis, non quia sine ipso non possit homo salvari, sed quia ad hoc tenetur, si potest, et hoc neglecto, non potest salvari.
 
+### Scholion
+
+**I.** Baptismus *flaminis,* qui ab antiquis etiam *baptismus poenitentiae* vocabatur, est perfecta cordis contritio, vel perfecta caritas, quae semper includit, saltem implicite, votum Sacramenti, ut docet Concil. Trid. (Sess. XIV. c. 4.) his verbis: « Ipsam nihilominus reconciliationem ipsi contritioni sine Sacramenti voto, *quod in illa includitur,* non esse adscribendam ». — Ex ipsa ecclesiastica doctrina constat, baptismum necessarium esse ad salutem (Trid. Sess. VII. can. 4. de bapt.), ita tamen, ut baptismus flaminis in necessitate suppleat vices Sacramenti quoad effectum eiusdem *primarium* (infusionem gratiae), licet non
+
+<!-- page 108 -->
+
+imprimat characterem; unde (ibid. can. 4. de Sacramentis in genere) reprobantur docentes, sine Sacramentis novae legis, « aut eorum voto per solam fidem homines a Deo gratiam iustificationis adipisci, licet omnia singulis necessaria non sint ». — De fundam. 2. cfr. hic dub. 2. De diversis baptismorum speciebus diffusam texit disputationem Alex. Hal., S. p. IV. q. 8. m. 9. a. 1-5.
+
+*De hac 1. quaestione:* Alex. Hal., loc. cit. a. 4. § 4. — Scot., de hac et seqq. qq. hic q. 6. — S. Thom., hic q. 3. a. 3. quaestiunc. 1. 2; S. III. q. 66. a. 11. — B. Albert., de hac et seq. q. hic a. 6. — Petr. a Tar., hic q. 2. a. 2. — Richard. a Med., hic a. 2. q. 2. 3. — De hac et 2 seqq. qq. Durand., hic q. 8, et Dionys. Carth., hic q. 6.
+
+**II.** In 2. quaestione solvenda S. Bonav. sequitur Alexandrum Hal., et consentiunt etiam S. Thom. aliique plurimi. Cfr. Alex. Hal., loc. cit. a. 5. § 1. — S. Thom., hic loc. cit. quaestiunc. 3; S. loc. cit. a. 12. — Petr. a Tar., loc. cit. a. 3.
+
+**III.** Tertiam quaestionem alii auctores plerumque tantum in praecedentibus breviter tangunt (S. Thom., S. loc. cit. a. 11. ad 2.). Diffuse de eadem agit Alex. Hal. loc. cit. a. 4. § 1. 2. 3; breviter Richard. a Med., loc. cit. q. 1.
+
 ---
 
 ## English
@@ -112,7 +126,7 @@ It must therefore be granted that the baptism of the Spirit without the baptism 
 *To 4.* What is objected last is already solved, because it is called the Sacrament of necessity, not because without it a man cannot be saved, but because he is bound to it, if he is able, and this being neglected, he cannot be saved.
 
 ### Scholion
-**I.** Baptism of the Spirit [*flaminis*], which by the ancients was also called the baptism of penance, is perfect contrition of heart, or perfect charity, which always includes, at least implicitly, the vow [*votum*] of the Sacrament, as the Council of Trent teaches (Sess. XIV, c. 4) in these words: «Reconciliation itself is nonetheless not to be ascribed to that contrition apart from the vow of the Sacrament, which is included in it». — From the ecclesiastical teaching itself it is established that baptism is necessary for salvation (Trent, Sess. VII, can. 4 on baptism), yet in such a way that the baptism of the Spirit may in necessity supply the place of the Sacrament as to its primary effect (the infusion of grace), although it does not imprint the character; whence (ibid., can. 4 on the Sacraments in general) those are reproved who teach that, without the Sacraments of the new law, «or the vow of them, men obtain from God the grace of justification through faith alone, although all are not necessary for each one». — On *fundamentum* 2, cf. here *dub.* 2. The various kinds of baptisms Alexander of Hales weaves into a diffuse disputation, P. IV, q. 8, m. 9, a. 1–5. — On this first question: Alexander of Hales, loc. cit. a. 1, § 1. — Scotus, on this and the following questions, here q. 6. — St. Thomas, here q. 3, a. 3, quaestiunc. 1, 2; [Summa] III, q. 66, a. 11. — Bl. Albert, on this, here a. 6. — Peter of Tarentaise, here q. 2, a. 2. — Richard of Mediavilla, here q. 8, and Dionysius the Carthusian, here q. 6.
+**I.** Baptism of the Spirit [*flaminis*], which by the ancients was also called the baptism of penance, is perfect contrition of heart, or perfect charity, which always includes, at least implicitly, the vow [*votum*] of the Sacrament, as the Council of Trent teaches (Sess. XIV, c. 4) in these words: «Reconciliation itself is nonetheless not to be ascribed to that contrition apart from the vow of the Sacrament, which is included in it». — From the ecclesiastical teaching itself it is established that baptism is necessary for salvation (Trent, Sess. VII, can. 4 on baptism), yet in such a way that the baptism of the Spirit may in necessity supply the place of the Sacrament as to its primary effect (the infusion of grace), although it does not imprint the character; whence (ibid., can. 4 on the Sacraments in general) those are reproved who teach that, without the Sacraments of the new law, «or the vow of them, men obtain from God the grace of justification through faith alone, although all are not necessary for each one». — On *fundamentum* 2, cf. here *dub.* 2. The various kinds of baptisms Alexander of Hales weaves into a diffuse disputation, P. IV, q. 8, m. 9, a. 1–5. — On this first question: Alexander of Hales, loc. cit. a. 4, § 4. — Scotus, on this and the following questions, here q. 6. — St. Thomas, here q. 3, a. 3, quaestiunc. 1, 2; [Summa] III, q. 66, a. 11. — Bl. Albert, on this and the following question, here a. 6. — Peter of Tarentaise, here q. 2, a. 2. — Richard of Mediavilla, here a. 2, q. 2, 3. — On this and the 2 following questions Durandus, here q. 8, and Dionysius the Carthusian, here q. 6.
 
 **II.** In solving the second question St. Bonaventure follows Alexander of Hales, and St. Thomas and many others also agree. Cf. Alexander of Hales, loc. cit. a. 5, § 1. — St. Thomas, here loc. cit. quaestiunc. 3; [Summa], loc. cit. a. 12. — Peter of Tarentaise, loc. cit. a. 3.
 
@@ -183,3 +197,5 @@ It must therefore be granted that the baptism of the Spirit without the baptism 
 **Cross-chunk hand-off forwarded to `bon-sent-IV-d4-p2-a1-q2`:** (a) **QUAESTIO II header is OCR-dropped/garbled** — it lives at **raw L12461** (printed as `0U,\ESTIO IL` = *QUAESTIO II*), title at raw L12465: *Quis baptismus sit dignior, utrum baptismus aquae, an sanguinis* (whether the baptism of water or of blood is more worthy); incipit *Secundo quaeritur de praeeminentia istorum…* at raw L12468 — the a1-q2 chunk must **restore the dropped header**. (b) q2 begins on **printed p.108** (running head "108 SENTENTIARUM LIB. IV."), its title/incipit verified eyes-on in `/tmp/colcrop/vol4-p108-{L,R}-0.png`; q2's videtur args run down the page from there. (c) **q2 has NO scholion of its own** — the Art.-I scholion (covering q1–q3) is held here in q1; a1-q2 and a1-q3 should note `scholion pro quaest. praec. (a1-q1)`. (d) p.108 footer notes split by body anchor: the p.108 notes that key into the **q1 scholion** continuation (the bibliographic Alex. Hal./Durand./Dionys. refs at p.108 L/R foot) are already accounted for as the scholion's inline citations here; q2's own p.108 footers (Damascenus etc.) belong to a1-q2.
 
 **`[?]` flags:** none. The body, Conclusio, Respondeo, all four solutions, and the three scholion paragraphs are fully legible in the 450 dpi column bands and match the OCR. OCR header garbles (`SCHOLIOK`→SCHOLION, `c N c L u S 1 0`→CONCLUSIO, `0U,\ESTIO IL` flagged forward but not in this chunk's body) are mechanical letter-substitutions corrected against the clean PDF; not flagged. The Quaracchi marginal labels ("Ad oppositum", "Fundamenta", "Conclusio 1–4", "Epilogus", "Solutio oppositorum", "Notandum") are editorial side-glosses, not Bonaventure's text, and are omitted per convention.
+
+**Added 2026-12-23.** The Latin of the scholion of pp. 107–108, of which only the English had been entered; two references of its first list corrected. From the archive page image.

@@ -117,8 +117,8 @@ But how shall we understand that this guilt becomes that [other one]? It must be
 [^1]: **La.** Eccle. 9, 1: Nescit homo, utrum etc.
      **En.** Ecclesiastes 9:1: Man knoweth not whether [he be worthy of love or hatred], etc.
 
-[^2]: **La.** Vat. *quia*.
-     **En.** The Vatican edition [reads] *quia*.
+[^2]: **La.** Cfr. I. Sent. d. 17. p. I. q. 3. — Superius pro *cum ei* codd. F G *quando ei.* — Idem dub. solvunt B. Albert., hic a. 2; S. Thom., hic circa lit.
+     **En.** Cf. I Sent., d. 17, p. I, q. 3. — Above, for *cum ei* ("when to him") codices F G read *quando ei.* — The same doubt is solved by Bl. Albert, here a. 2; St. Thomas, here on the text.
 
 [^3]: **La.** Vers. 4: Tunc clamabunt ad Dominum, et non exaudiet eos. — Glossa est interlinearis apud Lyranum, in qua respicitur ad captivitatem Iudaeorum sub Nabuchodonosor et sub Romanis (cfr. Hieron. in hunc loc.).
      **En.** Verse 4: Then shall they cry to the Lord, and He will not hear them. — The Gloss is interlinear in Lyra, in which there is regard to the captivity of the Jews under Nabuchodonosor and under the Romans (cf. Jerome on this passage).
@@ -158,3 +158,5 @@ But how shall we understand that this guilt becomes that [other one]? It must be
 **Hand-off to Pars II.** The next chunk (Dist. XX, Pars II — COMMENTARIUS / DIVISIO TEXTUS) begins at the "DISTINCTIO XX, PARS II" / "ART. UNICUS QUAEST. I." header on p.528–529 (raw ~58528). No shared footer crosses the boundary: p.528's footer block (notes 1–7) is fully consumed by Dub. III–VI above. No `[?]` flags.
 
 **[?] flags.** None. OCR garbles in the cascade-shattered body (e.g. `invocalio 'notest Dupiexinvo-` for *invocatio potest ... Duplex invocatio*, `iiberlatem` for *libertatem*, `concrema-tionem` line-break) were all resolved unambiguously against the clean PDF column bands.
+
+**Added 2026-12-23.** Note 7 of p. 527, for which note 2 of that page (now in Question VI) had stood. From the archive page image.

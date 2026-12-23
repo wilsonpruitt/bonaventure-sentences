@@ -8,9 +8,9 @@ quaestio: 1
 type: quaestio
 title_la: "Quae sit illa potestas, quam Christus dare potuit ministris et non dedit"
 title_en: "What is that power which Christ could have given to ministers but did not give"
-printed_pages: [127, 128, 129]
-pdf_pages: [147, 148, 149]
-source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 127–129"
+printed_pages: [127, 128, 129, 130]
+pdf_pages: [147, 148, 149, 150]
+source: "S. Bonaventurae, Opera Omnia, Tomus IV (Quaracchi, 1889), pp. 127–130"
 has_scholion: true
 has_apparatus: true
 transcription_status: "Phase C Tier 2 complete — Latin re-set from PDF column bands (Vol IV PDF-priority inversion) + IA djvu OCR base (raw L14447–14739; Art. III opener folded in from L14447–14457); fresh literal English translation, full apparatus from PDF footers (25 entries: p.127 notes 4–12 picked up from a2-q2 hand-off, p.128 notes 1–9, p.129 notes 1–7; p.130 footers belong to following chunk a3-q2); Article-III scholion (I–IV, covering q1+q2) placed body-last here (2026-06-20)"
@@ -81,11 +81,17 @@ Patet igitur, de qua potestate Augustinus intellexerit, scilicet de potestate co
 
 **I.** Cum S. Augustinus (cfr. hic argg. 1. 2. ad oppos.) dixerit, Christum aliquam potestatem circa baptismum sibi retinuisse, quam tamen communicare potuerit; Magister (hic c. 3.), quaerens, quae sit talis potestas, resolvere videtur, quod minister per virtutem divinitus datam Deo possit proprie cooperari in interiore baptizati sanctificatione, sicut in bonis operibus liberum arbitrium cooperatur gratiae. Simul addit, etiam in *creando* similem cooperationem a causa secunda, Deo dante, fieri posse. — Assertio Magistri, sic intellecta, a ceteris Scholasticis improbatur (cfr. II. Sent. d. 44. dub. 3.). — S. Bonav. enumerat sex potestates circa baptismum; sed Alex. Hal. (S. p. IV. q. 8. m. 5. a. 1.) quinque tantum recenset, omittens scilicet potestatem *institutionis*. S. Thom. (hic q. 1. a. 1, et S. III. q. 64. a. 3. 4.) uno nomine potestatis *excellentiae*, quam tribuit Christo, comprehendit quatuor species (2. 3. 4. et 5.) hic relatas. Idem potestatem *cooperationis*, de qua est tota controversia, iterum quadrupliciter distinguit in Comment. (ibid. a. 2.): «Uno modo, sicut *adiuvans* ei cui auxilium praebet, cooperatur; alio modo, sicut *consilium praebens*; tertio modo, sicut quo mediante agens primum suum effectum inducit, sicut cooperantur *instrumenta* principali agenti; quarto modo, sicut *disponens* materiam ad effectum agentis principalis suscipiendum». Deinde dicit, quod quarto modo tum ex opere operante tum ex opere operato minister Deo in remissione peccatorum cooperari possit. Tertio vero modo, licet in aliquibus actionibus homo Deo cooperatur ut instrumentale agens, non tamen cooperatur in remissione peccatorum. In Summa vero (loc. cit. a. 3.) ipse dicit, quod Christus, «secundum quod est homo, operatur ad interiores effectus Sacramentorum meritorie et efficienter, sed instrumentaliter» (cfr. d. 1. p. I. q. 3. scholion).
 
-**II.** De sententia Magistri praedicta et de contraria communiter sustenta, quod talis potestas cooperationis non possit ministro conferri, S. Thom. (hic q. 1. a. 3.) dicit, quod «utraque opinio aliquo modo sustineri potest. Cooperatur enim aliquid Deo instrumentaliter duobus modis: uno modo ita, quod per virtutem aliquam habentem esse absolutum et completum in natura operetur ad effectum aliquem producendum non solum secundarium, sed principalem... et hoc modo accipiendo cooperationem, non poterat conferri homini, ut Deo cooperaretur in interiore mundatione, quae fit per gratiam.. Alio modo aliquid cooperatur Deo non per virtutem, quae habeat esse perfectum in natura, neque ad ultimum principalem effectum [scil. gratiam] pertingendo». Deinde asserit, ultimum hunc modum pertinere ad potestatem *excellentiae*, quae fuit in Christo homine; unde, absolute loquendo, etiam aliis potuisset a Deo dari. — Hinc patet, quae sit differentia inter opinionem SS. Thomae et Bonaventurae aliorumque. — De quaestione, utrum creatura instrumentaliter concurrere possit ad *creationem*, cfr. II. Sent. d. 1. p. I. a. 2. q. 2.
+**II.** De sententia Magistri praedicta et de contraria communiter sustenta, quod talis potestas cooperationis non possit ministro conferri, S. Thom. (hic q. 1. a. 3.) dicit, quod «utraque opinio aliquo modo sustineri potest. Cooperatur enim aliquid Deo instrumentaliter duobus modis: uno modo ita, quod per virtutem aliquam habentem esse absolutum et completum in natura operetur ad effectum aliquem producendum non solum secundarium, sed principalem... et hoc modo accipiendo cooperationem, non poterat conferri homini, ut Deo cooperaretur in interiore mundatione, quae fit per gratiam.. Alio modo ali-
+
+<!-- page 130 -->
+
+quid cooperatur Deo non per virtutem, quae habeat esse perfectum in natura, neque ad ultimum principalem effectum [scil. gratiam] pertingendo». Deinde asserit, ultimum hunc modum pertinere ad potestatem *excellentiae*, quae fuit in Christo homine; unde, absolute loquendo, etiam aliis potuisset a Deo dari. — Hinc patet, quae sit differentia inter opinionem SS. Thomae et Bonaventurae aliorumque. — De quaestione, utrum creatura instrumentaliter concurrere possit ad *creationem*, cfr. II. Sent. d. 1. p. I. a. 2. q. 2.
 
 **III.** De hac I. quaestione praeter locos citatos: Alex. Hal., loc. cit. a. 1. et 2. — Scot. rem tangit IV. Sent. d. 1. q. 3. n. 5. 6. — B. Albert., hic a. 4. — Petr. a Tar., hic q. 1. a. 2. 3. — Richard. a Med., hic a. 1. q. 2. 3. — Durand., hic q. 4. — Dionys. Carth., de hac et seq. q. hic q. 2.
 
-**IV.** De seq. (2.) quaestione cfr. III. Sent. d. 19. a. 1. q. 1.
+**IV.** De seq. (2.) quaestione cfr. III. Sent. d. 19. a. 1. q. 1. et scholion. S. Thom. (hic q. 1. a. 1.) de potestate *excellentiae,* quae soli Christo secundum naturam humanam competit, ad mentem S. Bonaventurae docet, quod « attenditur quantum ad tria: primo, quantum ad hoc quod ex *merito passionis* eius baptismus efficaciam habet... Secundo... quod Christus sine Sacramento Sacramentorum effectum conferre poterat quasi dominus et institutor Sacramentorum... Tertio... quod ad invocationem nominis eius dabatur remissio peccatorum in baptismo in primitiva Ecclesia » [de quo vide supra d. 3. p. I. a. 2. q. 2.]. — De virtute illa absoluta, quam idem in Summa humanitati Christi ut *instrumento coniuncto* tribuit, cfr. S. III. q. 62. a. 5. et q. 48. a. 6.
+
+*De eadem quaestione* agunt etiam: Alex. Hal., loc. cit. a. 3. — B. Albert., hic a. 6. — Petr. a Tar., loc. cit. a. 1. — Richard. a Med., loc. cit. q. 1. — Durand., hic q. 3.
 
 ---
 
@@ -152,7 +158,9 @@ It is clear, therefore, of what power Augustine understood, namely of the power 
 
 **III.** Concerning this first question, besides the places cited: Alexander of Hales, loc. cit. a. 1 and 2. — Scotus touches the matter, IV *Sentences*, d. 1, q. 3, n. 5, 6. — Blessed Albert, here a. 4. — Peter of Tarentaise, here q. 1, a. 2, 3. — Richard of Mediavilla, here a. 1, q. 2, 3. — Durandus, here q. 4. — Dionysius the Carthusian, on this and the following question, here q. 2.
 
-**IV.** Concerning the following (2nd) question, cf. III *Sentences*, d. 19, a. 1, q. 1.
+**IV.** Concerning the following (2nd) question, cf. III *Sentences*, d. 19, a. 1, q. 1, and the scholion. St. Thomas (here, q. 1, a. 1), concerning the power of *excellence,* which belongs to Christ alone according to his human nature, teaches according to the mind of St. Bonaventure that « it is considered as to three things: first, as to this, that from the *merit of his passion* baptism has its efficacy... Secondly... that Christ without the Sacrament could confer the effect of the Sacraments, as the lord and institutor of the Sacraments... Thirdly... that at the invocation of his name the remission of sins was given in baptism in the primitive Church » [on which see above, d. 3, p. I, a. 2, q. 2]. — On that absolute power which the same in the *Summa* attributes to the humanity of Christ as to a *conjoined instrument,* cf. *Summa* III, q. 62, a. 5, and q. 48, a. 6.
+
+*Of the same question* treat also: Alexander of Hales, loc. cit. a. 3. — Bl. Albert, here a. 6. — Peter of Tarentaise, loc. cit. a. 1. — Richard of Mediavilla, loc. cit. q. 1. — Durandus, here q. 3.
 
 ---
 
@@ -242,3 +250,5 @@ It is clear, therefore, of what power Augustine understood, namely of the power 
 - **Scholion:** Article-III-level scholion (sections **I–IV**, covering q1 *and* q2). It begins p. 129 right column, runs across to p. 130 left column (section IV ends just before QUAESTIO II on p. 130). Placed **body-last in this q1 chunk** per the corpus convention (article scholia live in the article's q1; cf. a2-q1 for d.5 a.2). The scholion carries its references inline (parenthetical) and has no separate footnote block.
 - **Hand-off forward to a3-q2** (QUAESTIO II, *Utrum Christo data sit potestas dimittendi peccata*, raw L14740, opens p. 130): the quaestio's fundamenta (1. Mt. 9 *Ut autem sciatis…* + Mt. ult. *Data est mihi omnis potestas*; 2. *ratione* — Christ redeemer/mediator; 3. human nature united to divine) + Contra (1. *Ille solus potest peccata dimittere qui potest animas vivificare*; 2.) + CONCLUSIO + Respondeo begin p. 130. **p. 130 footer notes 1–8 belong to a3-q2** (1=Vers. 6; 2=lit. Magistri c. 5; 3=III. Sent. d. 6 a. 2 q. 1; 4=In Ioan. Evang. tr. 19 n. 15; 5=August. In Ioan. Evang. tr. 1 n. 13; 6=Glossa ordinaria apud Strabum; 7=Eph. 4:8 / Ps. 67:19; 8=III. Sent. d. 20 q. 5). The Art. III scholion is **already fully placed here** — a3-q2 carries no scholion.
 - **`[?]` flags:** none. All body bands and footer notes legible at 450 dpi; the OCR garbles (column-shatter) were resolved entirely against the PDF column bands.
+
+**Added 2026-12-23.** The rest of section IV of the scholion, p. 130. From the archive page image.

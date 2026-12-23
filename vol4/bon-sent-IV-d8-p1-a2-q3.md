@@ -44,7 +44,7 @@ Tertio quaeritur de modo instituendi Sacramentum eucharistiae. Et cum institutio
 
 **Respondeo:** Dicendum, quod circa hoc sunt tres opiniones satis probabiles.
 
-Prima est, quod Dominus prius confecit, quam verbum instituerit, sicut prius baptizatus est, quam formam baptismi institueret. Et ratio eorum est, quia ipse, qui est Verbum Patris, confecit se ipso sine verbo: nobis autem, qui indigemus virtute Verbi, dedit formam post consecrationem.
+Prima est, quod Dominus prius confecit, quam verbum instituerit, sicut prius baptizatus est, quam formam baptismi institueret. Et ratio eorum est, quia ipse, qui est Verbum Patris, confecit se ipso sine verbo: nobis autem, qui indigemus virtute Verbi, dedit formam post consecrationem[^p187-1].
 
 Alia opinio est, quod Dominus confecit simul et verba protulit, sed bis protulit: primo in *occulto* ad conficiendum, secundo in *aperto* ad formam institutam manifestandam. Primum quidem intelligitur fecisse, cum dicitur: *Benedixit et fregit*; et exponunt: *Benedixit*, scilicet occulte dicendo: *Hoc est corpus meum*; et post *fregit* et distribuendo dixit aperte illud verbum: *Hoc est corpus meum*.
 
@@ -77,7 +77,7 @@ Third, it is asked concerning the manner of instituting the Sacrament of the euc
 
 **I respond:** It must be said that concerning this there are three opinions sufficiently probable.
 
-The first is that the Lord confected before he instituted the word, just as he was baptized before he instituted the form of baptism. And their reason is that he himself, who is the Word of the Father, confected by himself without a word: but to us, who lack the power of the Word, he gave the form after the consecration.
+The first is that the Lord confected before he instituted the word, just as he was baptized before he instituted the form of baptism. And their reason is that he himself, who is the Word of the Father, confected by himself without a word: but to us, who lack the power of the Word, he gave the form after the consecration[^p187-1].
 
 Another opinion is that the Lord confected and at the same time uttered the words, but he uttered them twice: first in *secret* for confecting, second *openly* for manifesting the form that was instituted. The first he is understood to have done when it is said: *He blessed and broke*; and they expound: *He blessed*, namely by saying secretly: *This is my body*; and afterward *he broke* and, distributing, he said openly that word: *This is my body*.
 
@@ -101,6 +101,9 @@ The third opinion is that the Lord at the same time confected and instituted the
 
 [^3]: **La.** Cfr. infra d. 10. p. I. q. 5, et Innocent. III, IV. *de Sacro altaris Mysterio*, c. 6.
     **En.** Cf. below, d. 10, p. I, q. 5, and Innocent III, *On the Sacred Mystery of the Altar*, Book IV, c. 6.
+
+[^p187-1]: **La.** Innocent. III, loc. cit., relatis illis opinionibus, quas S. Bonav. secundo et tertio loco allegat, dicit: « Sane dici potest, quod Christus virtute divina confecit et postea formam expressit, sub qua posteri benedicerent. Ipse namque per se virtute propria benedixit; nos autem ex illa virtute, quam indidit verbis ». Eandem opinionem tuetur Praepositivus, Sum. p. IV. S. Thom., hic q. 2. a. 1. quaestiunc. 1, censet: « Innocentius autem loquitur opinionem narrando, vel tangendo ordinem, quo virtus consecrationis a Christo, in quo primo erat, ad verba derivata est ». Secundam explicationem praefert Alex. Hal., S. p. IV. q. 10. m. 4. a. 2. § 2.
+    **En.** Innocent III, in the place cited, having related those opinions which St. Bonaventure alleges in the second and third place, says: « It can indeed be said that Christ confected by divine power and afterwards expressed the form under which those who came after should bless. For He Himself blessed of Himself by His own power; but we by that power which He put into the words ». The same opinion is defended by Praepositivus, *Summa* p. IV. St. Thomas, here q. 2, a. 1, quaestiunc. 1, judges: « But Innocent speaks by way of relating an opinion, or of touching on the order by which the power of consecration was derived from Christ, in whom it first was, to the words ». The second explanation is preferred by Alexander of Hales, *Summa* p. IV, q. 10, m. 4, a. 2, § 2.
 
 [^4]: **La.** Codd. F G I U *quamvis bene posset*. Inferius pro *communior* cod. U *certior*.
     **En.** Codices F G I U read *although he could well*. Below, for *communior* (more common), codex U reads *certior* (more certain).
@@ -130,8 +133,10 @@ The third opinion is that the Lord at the same time confected and instituted the
 - Picked up from **p.187 footers**: L-column nn. 2, 3, 4 and R-column n. 5 — all anchored in q3's Respondeo/Solutio (*quamvis posset*, *post confecit*, *Ad 1 benedictionem*, *Ad 2 distribueret*). Mapping: p.187 n.2→`[^4]`, n.3→`[^5]`, n.4→`[^6]`, n.5→`[^7]`.
 - Left to **DUBIA** (excluded): p.187 nn. 6, 7, 8 (Augustine *Confess.*, *Idem dub. solvit S. Thom.*, the Greek etymology of *eucharistia*) all anchor in DUB. I / DUB. II.
 
-**One footer not rendered (deliberate):** p.187 **n.1** (Innocent III, *relatis illis opinionibus...* — the source-note enumerating the three opiniones) has no single discrete body anchor; it is the umbrella attribution for the whole *tres opiniones* Respondeo rather than a marker-bearing clause. To respect the parser's strict `[^N]`-marker-pairing rule (every def needs a matching inline anchor in both bodies) it is documented here in Notes rather than rendered as an orphan apparatus entry. The chunk therefore renders **7** apparatus entries (`[^1]`–`[^7]`) with 7 matching pairs of body anchors.
+**One footer formerly not rendered (now restored as `p187-1`; its marker stands at the end of the first opinion):** p.187 **n.1** (Innocent III, *relatis illis opinionibus...* — the source-note enumerating the three opiniones) has no single discrete body anchor; it is the umbrella attribution for the whole *tres opiniones* Respondeo rather than a marker-bearing clause. To respect the parser's strict `[^N]`-marker-pairing rule (every def needs a matching inline anchor in both bodies) it is documented here in Notes rather than rendered as an orphan apparatus entry. The chunk therefore renders **7** apparatus entries (`[^1]`–`[^7]`) with 7 matching pairs of body anchors.
 
 **Scholion disposition.** `has_scholion: false`. No distinct q3 scholion exists; p.186 n.7 explicitly points to the scholion of the preceding quaestion, and p.187 n.5's tail (*Vide scholion ad 1. huius articuli quaest.*) points to the joint article scholion already rendered in `bon-sent-IV-d8-p1-a2-q1`.
 
 **`[?]` flags.** None. All eight footers and the body read cleanly from the PDF bands.
+
+**Added 2026-12-23.** Note 1 of p. 187. From the archive page image.

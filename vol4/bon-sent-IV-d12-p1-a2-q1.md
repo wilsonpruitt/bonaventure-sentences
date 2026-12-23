@@ -48,6 +48,12 @@ et Glossa hoc exponit de divitibus, qui offerebant panem ad consecrandum in magn
 
 **Sed contra:** 1. « Ex eisdem nutrimur, ex quibus sumus », sicut dicit Philosophus[^4]; sed non sumus ex accidentibus, sed ex substantiis: ergo cum species illae sint accidentia, patet, quod non nutriunt. Si dicas, quod miraculose convertuntur in substantiam; contra: si convertuntur in substantiam; cum sint multa accidentia, ergo in multas substantias debent converti: ergo quot accidentia sunt ibi, tot substantiae debent generari. Si tu dicas, quod quantitas convertitur in substantiam, quae est aliorum fundamentum; ergo si convertitur in substantiam, desinit esse quantitas: ergo desinit esse quantum. Sed omne alimentum auget per naturam quanti[^5]: ergo illud alimentum non poterit augere; illud etiam alimentum generatum carebit quantitate; quod est impossibile.
 
+2. Item, Sacramentum istud est cibus spiritualis; et ideo etiam est una *ratio congruitatis,* quare substantia transit, ne quaeratur refectio corporalis[^p275-5]: ergo si ob hanc causam transeat, non videtur, quod ultra remaneat illa virtus.
+
+3. Item, si cibus est corporalis, ergo sacerdos, qui cantavit unam Missam, non poterit cantare aliam, quia frangit ieiunium; quo fracto, licitum non est cantare; unde dicitur[^p275-6] sacerdotibus, ut eo die, quo plures Missas cantare debent, in prima non faciant purificationem; quodsi ita esset, quod species istae alerent, nulla videretur esse haec institutio.
+
+4. Item, hoc probatur auctoritate Ambrosii[^7], qui dixit de hoc Sacramento, quod « non est cibus ventris, sed mentis »; sed si converteretur in alimentum, vere esset cibus ventris: ergo etc.
+
 > **Conclusio.** Species illae possunt converti in alimentum.
 
 **Respondeo:** Dicendum, quod circa hoc duplex fuit opinio.
@@ -56,7 +62,7 @@ Aliqui dixerunt, quod accidentia illa non reficiunt nec convertuntur in alimentu
 
 Sed quoniam manifeste apparet in combustione specierum, quod resolvuntur in cineres; et si non alerent, non appareret, quomodo hoc Sacramentum latere possit, immo necesse esset deprehendi: ideo communior est opinio, quod percipiens Sacramentum alitur et nutritur; et illud satis probari potest ad sensum. Manifestum enim est percipienti, quod per sumptionem vini sive illius speciei sitis exstinguitur.
 
-1. Ad illud autem quod obiicitur in contrarium, quod alimentum est substantia, diversimode respondetur a diversis. — Aliqui enim dicunt, quod virtute supra naturam accidentia convertuntur in substantiam. Ille enim, qui virtute increata potens est supra naturam accidentia illa sustentare sine materia, ille virtutem[^7] dat, ut, desinentibus proprietatibus, non in nihil, sed in substantiam convertantur, in quam converteretur ipsa panis substantia, si adesset. Et hoc dicunt ipsum Sacramentum exigere, ne
+1. Ad illud autem quod obiicitur in contrarium, quod alimentum est substantia, diversimode respondetur a diversis. — Aliqui enim dicunt, quod virtute supra naturam accidentia convertuntur in substantiam. Ille enim, qui virtute increata potens est supra naturam accidentia illa sustentare sine materia, ille virtutem[^p275-9] dat, ut, desinentibus proprietatibus, non in nihil, sed in substantiam convertantur, in quam converteretur ipsa panis substantia, si adesset. Et hoc dicunt ipsum Sacramentum exigere, ne
 
 <!-- page 276 -->
 
@@ -118,6 +124,12 @@ and the Gloss expounds this of the rich, who offered bread for consecrating in g
 
 **On the contrary:** 1. "From the same things we are nourished, from which we are," as the Philosopher says[^4]; but we are not from accidents, but from substances: therefore since those species are accidents, it is clear that they do not nourish. If you say that they are miraculously converted into substance; on the contrary: if they are converted into substance; since they are many accidents, therefore they ought to be converted into many substances: therefore as many accidents as are there, so many substances ought to be generated. If you say that quantity is converted into substance, which is the foundation of the others; therefore if it is converted into substance, it ceases to be quantity: therefore it ceases to be quantified. But every nourishment increases by nature what is quantified[^5]: therefore that nourishment will not be able to increase; that generated nourishment will also lack quantity; which is impossible.
 
+2. Likewise, this Sacrament is spiritual food; and therefore this too is one *reason of congruity* why the substance passes away, lest bodily refreshment be sought[^p275-5]: therefore, if it passes away for this cause, it does not seem that that power remains any further.
+
+3. Likewise, if it is bodily food, therefore a priest who has sung one Mass will not be able to sing another, because he breaks the fast; which being broken, it is not lawful to sing; whence it is said[^p275-6] to priests that on the day on which they have to sing several Masses, they should not make the purification in the first; but if it were so, that these species nourished, this institution would seem to be null.
+
+4. Likewise, this is proved by the authority of Ambrose[^7], who said of this Sacrament that « it is not the food of the belly, but of the mind »; but if it were converted into nourishment, it would truly be the food of the belly: therefore etc.
+
 > **Conclusion.** Those species can be converted into nourishment.
 
 **I respond:** It must be said that concerning this there were two opinions.
@@ -126,7 +138,7 @@ Some have said that those accidents do not refresh nor are converted into nouris
 
 But since it manifestly appears in the burning of the species that they are resolved into ashes; and if they did not feed, it would not appear how this Sacrament could lie hidden, rather it would be necessary [for it] to be detected: therefore the more common opinion is that the one receiving the Sacrament is fed and nourished; and that can be sufficiently proven to sense. For it is manifest to the one receiving that by the taking of wine or of that species thirst is extinguished.
 
-1. But to that which is objected to the contrary, that nourishment is substance, it is answered in diverse ways by diverse [authors]. — For some say that by a power above nature the accidents are converted into substance. For he who by an uncreated power is able above nature to sustain those accidents without matter, he gives the power[^7] that, the properties ceasing, they be converted not into nothing, but into the substance into which the very substance of bread would be converted, if it were present. And they say that the Sacrament itself requires this, lest
+1. But to that which is objected to the contrary, that nourishment is substance, it is answered in diverse ways by diverse [authors]. — For some say that by a power above nature the accidents are converted into substance. For he who by an uncreated power is able above nature to sustain those accidents without matter, he gives the power[^p275-9] that, the properties ceasing, they be converted not into nothing, but into the substance into which the very substance of bread would be converted, if it were present. And they say that the Sacrament itself requires this, lest
 
 <!-- page 276 -->
 
@@ -172,23 +184,32 @@ generation or another change; it can well be said that, just as conversion is a 
 [^1]: **La.** Vers. 21. — Glossa Strabi, quae est ordinaria, non praecise eundem sensum habet. Verba eiusdem sunt: *Notat illos qui munera, quae offerebant altaribus pro sacrificio conficiendo, peracto illo, sibi resumebant, nec aliis non habentibus communicari sinebant, sed soli sumebant, ita ut inde etiam inebriarentur, aliis esurientibus.* Petr. Lombard., in hunc loc., eandem Glossam paulo fusius proponit, eo quidem modo, quod magis conveniat cum verbis S. Bonaventurae.
      **En.** Verse 21. — The Gloss of Strabo, which is the ordinary [Gloss], does not have precisely the same sense. Its words are: *He notes those who took back to themselves the gifts which they offered at the altars for confecting the sacrifice, when that was done, and did not allow them to be shared with others who did not have, but took them alone, so that thereby they were even inebriated, while others went hungry.* Peter Lombard, on this passage, sets forth the same Gloss a little more fully, in such a way indeed that it agrees more with the words of St. Bonaventure.
 
-[^2]: **La.** Cfr. Aristot., II. de Generat. et corrupt. text. 50. (c. 8.).
-     **En.** Cf. Aristotle, *On Generation and Corruption* II, text 50 (c. 8).
-
-[^3]: **La.** Cod. H *interdicitur*.
-     **En.** Codex H [reads] *interdicitur* (it is forbidden).
-
-[^4]: **La.** Cfr. Aristot., II. de Anima, text. 50. (c. 4.). — Inferius post *in sanguinem* cod. aa addit *et carnem hominis*.
+[^2]: **La.** Cfr. Aristot., II. de Anima, text. 50. (c. 4.). — Inferius post *in sanguinem* cod. aa addit *et carnem hominis*.
      **En.** Cf. Aristotle, *On the Soul* II, text 50 (c. 4). — Below, after *into blood*, codex aa adds *and the flesh of man*.
 
-[^5]: **La.** Vide supra a. 1. q. 2, et Hug. a S. Vict., II. de Sacram. p. VIII. c. 12. — Superius pro *irrevocabiliter* cod. bb *inevitabiliter*.
+[^3]: **La.** Vide supra a. 1. q. 2, et Hug. a S. Vict., II. de Sacram. p. VIII. c. 12. — Superius pro *irrevocabiliter* cod. bb *inevitabiliter*.
      **En.** See above a. 1. q. 2, and Hugh of St. Victor, *On the Sacraments* II. p. VIII. c. 12. — Above, for *irrevocabiliter* codex bb [reads] *inevitabiliter*.
+
+[^4]: **La.** Libr. II. de Generat. et corrupt. text. 50. (c. 8.).
+     **En.** *On Generation and Corruption* II, text 50 (c. 8).
+
+[^5]: **La.** Cfr. supra pag. 220, nota 1.
+     **En.** Cf. above, p. 220, note 1.
+
+[^p275-5]: **La.** Ut dictum est supra a. 1. q. 2. in corp. — Pro *transeat,* quod habent codd. M X, in aliis et edd. incongrue *transeunt.* In fine arg. cod. N addit *scilicet reficiendi corporaliter.*
+     **En.** As was said above, a. 1, q. 2, in the body. — For *transeat* ("passes away"), which codices M X have, the others and the editions incongruously read *transeunt.* At the end of the argument codex N adds *namely of refreshing bodily.*
+
+[^p275-6]: **La.** Cod. H *interdicitur*.
+     **En.** Codex H [reads] *interdicitur* (it is forbidden).
+
+[^7]: **La.** Libr. V. de Sacram. c. 4. n. 24. haec sententia, licet aliis verbis, invenitur et a Magistro, hic in lit. c. 4, allegatur. Cfr. de Mysteriis, c. 9. n. 58: *Non ergo corporalis esca, sed spiritualis est.* Finem arg. cod. R exhibet sic: *in alimentum, non esset cibus mentis; ergo etc.*
+     **En.** Book V *On the Sacraments* c. 4. n. 24; this sentence, although in other words, is found also from the Master, [and] is alleged here in the text c. 4. Cf. *On the Mysteries* c. 9. n. 58: *It is therefore not corporal food, but spiritual.* The end of the argument codex R exhibits thus: *into nourishment, it would not be the food of the mind; therefore etc.*
 
 [^6]: **La.** Supple: *reficere*.
      **En.** Supply: *to refresh*.
 
-[^7]: **La.** Libr. V. de Sacram. c. 4. n. 24. haec sententia, licet aliis verbis, invenitur et a Magistro, hic in lit. c. 4, allegatur. Cfr. de Mysteriis, c. 9. n. 58: *Non ergo corporalis esca, sed spiritualis est.* Finem arg. cod. R exhibet sic: *in alimentum, non esset cibus mentis; ergo etc.*
-     **En.** Book V *On the Sacraments* c. 4. n. 24; this sentence, although in other words, is found also from the Master, [and] is alleged here in the text c. 4. Cf. *On the Mysteries* c. 9. n. 58: *It is therefore not corporal food, but spiritual.* The end of the argument codex R exhibits thus: *into nourishment, it would not be the food of the mind; therefore etc.*
+[^p275-9]: **La.** Cod. I substituit *illa virtute* pro communi lectione *ille virtutem,* pro qua suffragatur Alex. Hal.
+     **En.** Codex I substitutes *by that power* for the common reading *he [gives] the power,* which Alexander of Hales supports.
 
 [^8]: **La.** Scilicet *quantitas*. Dicitur autem *primum accidentium*, quia sequitur materiam, quae est primum subiectum in substantia composita, dum *qualitas* se tenet ex parte formae, quae est in materia, ut in suo subiecto. — Non pauci codd. *principium accidentium*. Superius pro *post conversionem* edd. cum aliquot codd. *per conversionem*.
      **En.** Namely *quantity*. Now it is called the *first of the accidents*, because it follows matter, which is the first subject in a composite substance, while *quality* holds itself on the side of form, which is in matter, as in its subject. — Not a few codices [read] *principium accidentium* (the principle of the accidents). Above, for *post conversionem* the editions with several codices [read] *per conversionem*.
@@ -238,3 +259,5 @@ No footers spill into neighboring chunks within this q's body range; the p.274 A
 **Scholion disposition (★ ownership).** This chunk OWNS the Articulus II scholion in full (printed on p.277, ending at the foot of p.277-R immediately before QUAESTIO II on p.278). It is question-keyed across the article's three questions: **I** = a general preamble keyed to the article as a whole, with two numbered sub-points (1, 2) on the Scholastic axiom that accidents act in virtue of substance and on whether an accident can attain the production of substance — directly grounding THIS q1 (conversion into nourishment); **II** = "Conclusio 1. quaestionis" — the history and difficulty of q1's conclusion (Alger/Guitmund/William of Paris denial; Innocent III, Scotus, S. Thomas opinions); **III** = "Quoad 2. quaestionem" — the 2nd question (whether the species can convert other liquid into the Sacrament; liquor superfusus / admixture cases; Durandus, Richard, Scotus, S. Thomas, Alex. Hal.); **IV** = "In solvenda 3. quaestione" — the 3rd question (operations by nature vs. miracle; triplex distinctio actuum). Rendered in full (both languages), body-first / scholion-last per the parser gotcha. **Coverage: the scholion covers article q1–q3** (sections I+II → q1, III → q2, IV → q3). Sibling questions a2-q2 and a2-q3 should render `has_scholion: false` and point here. No second distinct scholion block exists for q2/q3 within this article — this single block on p.277 is the whole article's scholion, ending just before QUAESTIO II.
 
 **`[?]` flags.** [^14] — the printed footer anchored at *quia* ("nec facile est improbare, quia Sancti non multum de hoc loquuntur") sits in the inner-margin gutter of p.277-L and was not legible in the column band; the marker position is certain (the body word *quia* is confirmed) but the footer's exact wording could not be read at this dpi. Rendered with a conservative reconstruction and flagged for the d.20 decade-polish 600 dpi pass. All other readings resolved against the PDF bands. OCR garbles silently corrected per CLAUDE.md (e.g. `Prirao quaerilur`→`Primo quaeritur`, `ulruni`→`utrum`, `aciione`→`actione`, `Iransmutalo`→`transmutato`, `lioc`→`hoc`, `inconTeniens`→`inconveniens`, `coUimba`→`columba`, `Saci'amenti`→`Sacramenti`, `auclonlatera`→`auctoritatem`, `convertanlur`→`convertantur`, `Innocentii`, `obsequium`).
+
+**Added 2026-12-23.** Arguments 2–4 of the *Sed contra,* p. 275, and notes 4–6 and 9 of that page; the texts of its notes 1–3, which had been interchanged, set right. From the archive page image.
