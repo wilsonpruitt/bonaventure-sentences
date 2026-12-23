@@ -128,12 +128,14 @@ Second, it is asked, whether things are more truly in God than in the universe o
 
     **En.** Codex T [reads] *attendendum* ("must be attended to").
 
-[^4]: **La.** Cod. V *universalitatem.* Paulo post pro *cognoscit* Vat. cod. cc *praecognoscit.*
+[^4]: **La.** Cod. A *universalitatem.* Paulo post pro *cognoscit* Vat. cum cod. cc *praecognoscit.*
 
-    **En.** Codex V [reads] *universalitatem* ("universality") [for *generalitatem*]. A little later, for *cognoscit* ("knows"), the Vatican edition and codex cc [read] *praecognoscit* ("foreknows").
+    **En.** Codex A [reads] *universalitatem* ("universality") [for *generalitatem*]. A little later, for *cognoscit* ("knows"), the Vatican edition with codex cc [reads] *praecognoscit* ("foreknows").
 
 ---
 
 ## Notes
 
 [No editorial notes beyond the apparatus above.]
+
+**Settled 2026-12-23.** n. 4 corrected, p. 619. The opening of Article II, given above for the sake of the plan, is printed on p. 622, not on p. 619 (*Primo... Secundo*, as here), from the archive page image.

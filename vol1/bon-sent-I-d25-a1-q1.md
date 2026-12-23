@@ -108,7 +108,7 @@ In secunda parte solvitur obiectio, quod modi praedicandi secundum substantiam e
 
 Obiect. 7. eodem modo solvitur a S. Thoma (loc. cit. *Summae* ad 2.).
 
-**III.** Alex. Hal., S. p. I. q. 36. m. 2. — Scot., hic q. unica; Report. hic q. 1. — S. Thom., I. Sent. d. 23. q. 1. a. 3; S. I. q. 3. — Henr. Gand., S. a. 53. q. 1. 2. — Durand., I. Sent. q. 29. a. 4. — B. Albert., I. Sent. d. 23. a. 2; S. p. I. tr. 10. q. 44. m. 1. — Petr. a Tar., I. Sent. d. 23. q. 1. a. 2. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., I. Sent. d. 23. q. 1. a. 1. — Dionys. Carth., I. Sent. d. 23. q. 2. — Biel, hic q. unica.
+**III.** Alex. Hal., S. p. I. q. 56. m. 2. — Scot., hic q. unica; Report. hic q. 1. — S. Thom., I. Sent. d. 23. q. 1. a. 3; S. I. q. 29. a. 4. — B. Albert., I. Sent. d. 23. a. 2; S. p. I. tr. 10. q. 44. m. 1. — Petr. a Tar., I. Sent. d. 23. q. 1. a. 2. — Richard. a Med., hic a. 1. q. 1. — Aegid. R., I. Sent. d. 23. q. 3. — Henr. Gand., S. a. 53. q. 4. 5. — Durand., I. Sent. d. 23. q. 1. — Dionys. Carth., I. Sent. d. 23. q. 2. — Biel, hic q. unica.
 
 ---
 
@@ -182,7 +182,7 @@ In the second part is resolved an objection, that the modes of predicating accor
 
 Objection 7 is solved in the same way by St. Thomas (loc. cit. of the *Summa*, ad 2).
 
-**III.** Alex. Hal., *Summa* p. I, q. 36, m. 2. — Scotus, here q. unica; *Reportata* here q. 1. — St. Thomas, I *Sent.* d. 23, q. 1, a. 3; *Summa* I, q. 3. — Henry of Ghent, *Summa* a. 53, q. 1, 2. — Durandus, I *Sent.* q. 29, a. 4. — Bl. Albert, I *Sent.* d. 23, a. 2; *Summa* p. I, tr. 10, q. 44, m. 1. — Petrus a Tarantasia, I *Sent.* d. 23, q. 1, a. 2. — Richard of Mediavilla, here a. 1, q. 1. — Aegidius Romanus, I *Sent.* d. 23, q. 1, a. 1. — Dionysius the Carthusian, I *Sent.* d. 23, q. 2. — Biel, here q. unica.
+**III.** Alex. Hal., *Summa* p. I, q. 56, m. 2. — Scotus, here q. unica; *Reportata* here q. 1. — St. Thomas, I *Sent.* d. 23, q. 1, a. 3; *Summa* I, q. 29, a. 4. — Bl. Albert, I *Sent.* d. 23, a. 2; *Summa* p. I, tr. 10, q. 44, m. 1. — Petrus a Tarantasia, I *Sent.* d. 23, q. 1, a. 2. — Richard of Mediavilla, here a. 1, q. 1. — Aegidius Romanus, I *Sent.* d. 23, q. 3. — Henry of Ghent, *Summa* a. 53, q. 4, 5. — Durandus, I *Sent.* d. 23, q. 1. — Dionysius the Carthusian, I *Sent.* d. 23, q. 2. — Biel, here q. unica.
 
 ---
 
@@ -297,3 +297,7 @@ Objection 7 is solved in the same way by St. Thomas (loc. cit. of the *Summa*, a
 [^27]: **La.** Codd. et edd. *speciali*. Sed ex contextu et doctrina in respons. explicata visum est nobis constare, ponendum esse *in generali*.
 
     **En.** The codices and editions [read] *speciali* ("special"). But from the context and the doctrine explained in the response, it has seemed to us evident that *in generali* ("in the general") must be put.
+
+## Notes
+
+**Settled 2026-12-23.** References of scholion III put in order as printed, p. 439, from the archive page image.

@@ -150,14 +150,18 @@ And as to what is asked, whether *person* is common to created and uncreated per
 
     **En.** In many codices the words *ad res* ("to things") are absent; in ed. 1 *rerum* ("of things") is read in place of *ad res*. — Soon after, after *quod est* cod. T omits *esse*.
 
-[^6]: **La.** [?] — Apparatus entry not preserved in the OCR of pt2 for the p. 445 footer block. Body marker attaches to *analogice* in the second *Conclusio* (Sic dicendum quod hoc nomen *persona*, dictum de personis divinis ... ideo analogice et aequaliter).
+[^6]: **La.** Codd. aa bb cc cum ed. 1 *antonomastice*, non omnino perperam, quia antonomasia est figura, quae fit, quoties pro nomine proprio substituitur eius epitheton.
 
-    **En.** [?] — Apparatus entry not preserved in the OCR of pt2 for the p. 445 footer block. Body marker attaches to *analogice* ("analogically") in the second *Conclusio*.
+    **En.** Codices aa, bb, cc with ed. 1 read *antonomastice* ("by antonomasia"), not altogether wrongly, because antonomasia is the figure which occurs as often as its epithet is substituted for a proper name.
 
-[^7]: **La.** [?] — Apparatus entry not preserved in the OCR of pt2 for the p. 445 footer block. Body marker attaches to *cum* in the *Solutio ad 3* (et cum alia ratio distinguendi).
+[^7]: **La.** Ed. 1 subiicit *etiam*.
 
-    **En.** [?] — Apparatus entry not preserved in the OCR of pt2 for the p. 445 footer block. Body marker attaches to *cum* ("since") in the third solution.
+    **En.** Ed. 1 appends *etiam* ("also").
 
-[^8]: **La.** [?] — Apparatus entry not preserved in the OCR of pt2 for the p. 445 footer block. Body marker attaches to the closing *analogum* (Ideo nec ratione univocum est, sed solum analogum).
+[^8]: **La.** Cod. G *sola analogia*.
 
-    **En.** [?] — Apparatus entry not preserved in the OCR of pt2 for the p. 445 footer block. Body marker attaches to the closing *analogum* ("analogous").
+    **En.** Codex G reads *sola analogia* ("by analogy alone").
+
+## Notes
+
+**Settled 2026-12-23.** The three notes of p. 445 (nn. 6-8), until now blank, put in, from the archive page image.
