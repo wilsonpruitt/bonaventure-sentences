@@ -42,7 +42,7 @@ Et quod dicantur privative solum, videtur:
 
 1. Per auctoritatem Magistri in littera[^1], qui dicit, quod « horum usus magis inductus est causa privandi quam ponendi »; et videtur per auctoritates aliorum firmari auctoritas Magistri. Dicit enim Boethius in libro *de Trinitate*[^2]: « Illud vere unum est, in quo nullus est numerus»; sed in divinis unum est verissime: ergo in divinis non est numerus: ergo isti termini in divinis aut falso dicuntur, aut non praedicant numerum. Sed non dicunt aliud quam numerum, si aliquid ponunt: ergo etc.
 
-2. Item, Isidorus[^3] dicit, quod numerus est *virtus[?] memoris*, id est divisionis, secundum etymologiam; sed in Deo non cadit divisio, ergo nec numerus: ergo idem quod prius.
+2. Item, Isidorus[^3] dicit, quod numerus est *virtus memeris*, id est divisionis, secundum etymologiam; sed in Deo non cadit divisio, ergo nec numerus: ergo idem quod prius.
 
 3. Item, Philosophus[^4] dicit, quod « numerus est multitudo mensurata per unum »; sed in Deo non cadit mensuratio, cum ipse sit immensus: ergo etc.
 
@@ -70,11 +70,11 @@ Sed nec positio nec ratio positionis est[^10] conveniens, si interius attendatur
 
 <!-- page 426 -->
 
-se ipsam. Ponit enim, quod nomina designantia pluralitatem dicantur privative, similiter et nomina designantia unitatem. Et si hoc, si sic invicem opponuntur, ut utrumque sit privatio alterius, erit ibi circulatio in notificando; et si utrumque alterius privatio est — cum privatio non sit privationis, sed habitus — utrumque aliquid ponit; et ita, si dicuntur privative, dicuntur positive; et propterea[?] positio non est conveniens.
+se ipsam. Ponit enim, quod nomina designantia pluralitatem dicantur privative, similiter et nomina designantia[^p426-1] unitatem. Et si hoc, si sic invicem opponuntur, ut utrumque sit privatio alterius, erit ibi circulatio in notificando; et si utrumque alterius privatio est — cum privatio non sit privationis, sed habitus — utrumque aliquid ponit; et ita, si dicuntur privative, dicuntur positive; et propterea[^p426-2] positio non est conveniens.
 
-Ratio similiter positionis non est convenienter sumpta. Nam numerus importat distinctionem et super hoc compositionem *aggregationis*; et quamvis in divinis non sit aggregatio, nihilominus est distinctio; et ideo numerus non est simpliciter removendus a divinis, sed numerus talis. Et Magister omnino removet; ideo positione sua defecit. Et in isto articulo non sustinetur[?] communiter a magistris Parisiensibus.
+Ratio similiter positionis non est convenienter sumpta. Nam numerus importat distinctionem et super hoc compositionem *aggregationis*; et quamvis in divinis non sit aggregatio, nihilominus est distinctio; et ideo numerus non est simpliciter removendus a divinis, sed numerus talis. Et Magister omnino removet; ideo positione sua defecit. Et in isto articulo non sustinetur[^p426-3] communiter a magistris Parisiensibus.
 
-Concedendum ergo, quod huiusmodi nomina dicuntur positive, sicut probant rationes ad hoc inductae. Et concedendum, quod in divinis aliquo modo est numerus, aliquo modo non. Nam secundum quod dicit distinctionem personarum secundum originem, sic dicendum est esse in divinis; secundum autem quod aggregationem et divisionem substantialem dicit, non est ponendus numerus in divinis.
+Concedendum ergo, quod huiusmodi nomina dicuntur positive, sicut probant rationes ad hoc inductae. Et concedendum, quod in divinis aliquo modo est numerus, aliquo modo non. Nam secundum quod dicit *distinctionem personarum*[^p426-4] secundum originem, sic dicendum est esse in divinis; secundum autem quod aggregationem et divisionem substantialem dicit, non est ponendus numerus in divinis.
 
 Ex his patent obiecta. Nam rationes ad primam partem procedunt de numero secundum eam acceptionem, qua sumitur in his inferioribus quantum ad conditiones praedictas. Unde in sensu suo verum concludunt, quod ibi non est numerus.
 
@@ -86,7 +86,7 @@ Similiter rationes ad partem oppositam procedunt, secundum quod numerus distinct
 
 **I.** Circa quaestionem, quid numeri in divinis formaliter significent, eadem redit differentia opinionum, quam supra (a. 1. q. 1.) circa rationem unius observavimus. Sententiam Petri Lombardi, quam S. Bonav. minus sufficientem esse censet, S. Thom. tum in Comment. (hic q. 1. a. 1.), tum in Sum. (1. q. 30. a. 3.) approbat eamque in hoc sensu explicat, quod numerus in divinis sit transcendentalis, qui numeratis personis addat duplicem negationem, scil. negationem divisionis in se et indivisionis ab alio, et quod praeter hanc negationem nihil aliud significet. Quod autem contra hanc sententiam obiicitur, scilicet eam incidere « in circulationem », id est circulum vitiosum, Angelicus (S. loc. cit. ad 3.) solvere nititur hac assertione, quod non *unum* et *multum*, sed *unum* et *divisum* sint formaliter opposita. Ad quod contrariae sententiae assertores respondent, *divisum* et *multum* esse idem. — Ceterum duae sententiae in hac assertione conveniunt, numerum addere entitatibus illam duplicem negationem; differunt vero circa hoc, quid *unum* et *plura* formaliter significent in Deo. Hic iterum asserit S. Bonav., *unum*, sicut alii termini rerum simplicium, cognosci quidem et definiri per negationem tanquam quid notius, ipsam vero negationem esse potius aliquid consequens ad constitutionem unius et plurium; sicut etiam incommunicabilitas personam iam constitutam consequitur, ut in distinctione sequenti docetur. S. Thomas convenit cum Magistro in conclusione, sed aliquatenus differt ab ipso, procedendo ab alio fundamento, de quo videri potest Caietanus (ad S. I. q. 30. a. 3.).
 
-**II.** Cfr. praeter iam laudatos Alex. Hal., S. p. I. q. 65. m. 2. a. 1. — Petr. a Tar., hic. q. 2. a. 1. 2. — Richard. a Med., hic a. 2. q. 2. — Aegid. R., hic 1. princ. q. 2. — Henr. Gand., S. a. 73. q. 11. n. 8. et seq.; a. 74. q. 5[?]. n. 11; a. 75. q. 1. n. 9. — Dionys. Carth., hic q. 2. 3.
+**II.** Cfr. praeter iam laudatos Alex. Hal., S. p. I. q. 65. m. 2. a. 1. — Petr. a Tar., hic. q. 2. a. 1. 2. — Richard. a Med., hic a. 2. q. 2. — Aegid. R., hic 1. princ. q. 2. — Henr. Gand., S. a. 73. q. 11. n. 8. et seq.; a. 74. q. 5. n. 11; a. 75. q. 4. n. 9. — Dionys. Carth., hic q. 2. 3.
 
 ---
 
@@ -104,7 +104,7 @@ And that they are said only privatively is shown:
 
 1. By the authority of the Master in the *littera*[^1], who says that « the use of these is rather brought in for the sake of denying than of positing »; and the Master's authority seems to be confirmed by the authorities of others. For Boethius says in his book *On the Trinity*[^2]: « That is truly one in which there is no number »; but in God "one" is most truly: therefore in God there is no number: therefore these terms in God are either said falsely, or they do not predicate number. But they say nothing other than number, if they posit anything: therefore etc.
 
-2. Likewise, Isidore[^3] says that number is *the power[?] of the memorial-mark*, that is, of division, according to the etymology; but in God division does not occur, therefore neither does number: therefore the same as before.
+2. Likewise, Isidore[^3] says that number is *the power of the "memeris"*, that is, of division, according to the etymology; but in God division does not occur, therefore neither does number: therefore the same as before.
 
 3. Likewise, the Philosopher[^4] says that « number is a multitude measured by one »; but in God measuring does not occur, since he himself is immeasurable: therefore etc.
 
@@ -132,11 +132,11 @@ But neither the position nor the reason of the position is[^10] suitable, if att
 
 <!-- page 426 -->
 
-itself. For it posits that names designating plurality are said privatively, and similarly the names designating unity. And if so, [and] if they are thus mutually opposed, so that each is the privation of the other, there will be there a circle in making known; and if each is the privation of the other — since privation is not of privation, but of habit — each posits something; and so, if they are said privatively, they are said positively; and on this account[?] the position is not suitable.
+itself. For it posits that names designating plurality are said privatively, and similarly the names designating[^p426-1] unity. And if so, [and] if they are thus mutually opposed, so that each is the privation of the other, there will be there a circle in making known; and if each is the privation of the other — since privation is not of privation, but of habit — each posits something; and so, if they are said privatively, they are said positively; and on this account[^p426-2] the position is not suitable.
 
-The reason of the position is likewise not suitably taken. For number imports distinction and beyond this composition of *aggregation*; and although in God there is no aggregation, nevertheless there is distinction; and therefore number is not simply to be removed from God, but [only] such-and-such number. And the Master removes [it] altogether; therefore by his position he failed. And in this article he is not commonly upheld[?] by the masters of Paris.
+The reason of the position is likewise not suitably taken. For number imports distinction and beyond this composition of *aggregation*; and although in God there is no aggregation, nevertheless there is distinction; and therefore number is not simply to be removed from God, but [only] such-and-such number. And the Master removes [it] altogether; therefore by his position he failed. And in this article he is not commonly upheld[^p426-3] by the masters of Paris.
 
-It must therefore be conceded that such names are said positively, as the reasons adduced for this prove. And it must be conceded that in God in some way there is number, in some way not. For according as it expresses the distinction of persons according to origin, so it must be said to be in God; but according as it expresses aggregation and substantial division, number is not to be posited in God.
+It must therefore be conceded that such names are said positively, as the reasons adduced for this prove. And it must be conceded that in God in some way there is number, in some way not. For according as it expresses the *distinction of persons*[^p426-4] according to origin, so it must be said to be in God; but according as it expresses aggregation and substantial division, number is not to be posited in God.
 
 From these things the objections are plain. For the reasons for the first part proceed concerning number according to that acceptation in which it is taken in these lower things with respect to the aforesaid conditions. Whence in their own sense they conclude truly, that there is no number there.
 
@@ -148,7 +148,7 @@ Likewise the reasons for the opposite part proceed according as number imports a
 
 **I.** Concerning the question, what the numbers in God formally signify, the same difference of opinions returns which we observed above (a. 1, q. 1) concerning the account of *one*. The judgement of Peter Lombard, which St. Bonaventure judges to be less sufficient, St. Thomas both in his *Commentary* (here, q. 1, a. 1), and in the *Summa* (I, q. 30, a. 3), approves and explains in this sense, that number in God is transcendental, which adds to the persons numbered a twofold negation, namely the negation of division in itself and of indivision from another, and that beyond this negation it signifies nothing else. As to what is objected against this judgement, namely that it falls « into circulation », that is, into a vicious circle, the Angelic Doctor (*Summa* loc. cit. ad 3) endeavors to solve by this assertion, that not *one* and *many*, but *one* and *divided* are formally opposed. To which the assertors of the contrary judgement reply, that *divided* and *many* are the same. — For the rest, the two judgements agree in this assertion, that number adds to entities that twofold negation; but they differ on this, what *one* and *many* formally signify in God. Here again St. Bonaventure asserts that *one*, like the other terms of simple things, is indeed known and defined through negation as something more known [to us], but the negation itself is rather something consequent to the constitution of the one and the many; just as also incommunicability follows upon the person already constituted, as is taught in the following distinction. St. Thomas agrees with the Master in the conclusion, but differs from him in some measure, proceeding from another foundation, on which Cajetan (on *Summa* I, q. 30, a. 3) may be consulted.
 
-**II.** Cf., besides those already cited, Alexander of Hales, *Summa* p. I, q. 65, m. 2, a. 1. — Petrus a Tarantasia, here, q. 2, a. 1, 2. — Richard of Mediavilla, here a. 2, q. 2. — Aegidius Romanus, here 1 *princ.*, q. 2. — Henry of Ghent, *Summa* a. 73, q. 11, n. 8 ff.; a. 74, q. 5[?], n. 11; a. 75, q. 1, n. 9. — Dionysius the Carthusian, here q. 2, 3.
+**II.** Cf., besides those already cited, Alexander of Hales, *Summa* p. I, q. 65, m. 2, a. 1. — Petrus a Tarantasia, here, q. 2, a. 1, 2. — Richard of Mediavilla, here a. 2, q. 2. — Aegidius Romanus, here 1 *princ.*, q. 2. — Henry of Ghent, *Summa* a. 73, q. 11, n. 8 ff.; a. 74, q. 5, n. 11; a. 75, q. 4, n. 9. — Dionysius the Carthusian, here q. 2, 3.
 
 ---
 
@@ -164,9 +164,9 @@ Likewise the reasons for the opposite part proceed according as number imports a
 
     **En.** Chapter 2.
 
-[^3]: **La.** Locus citatus ex Isidoro nec inveniri nec a corruptione emendari potuit; maxima pars codicum habet *virtus vel nutus memoris*, pauci *nutus memoriae*. Idem locus apud B. Albertum hic a. 1. occurrit: *nutus memoris*; et in Comment. 1. Poster. tract. 2. c. 1. ait: *« Numerus enim fit ex iteratione unitatis secundum mentem acceptae, propter quod et numerus dicatur nutus mentis vel memoris, hoc est divisionis »*; et in antiquis edd. Commentarii S. Thomae, hic a. 2: *unicus merus scilicet divisionis*, quam lectionem per coniecturam parum feliciter P. Nicolai mutavit in *unius meros vel unius merismos*, scilicet *divisio*, adiungens: quod subiungitur ex Isidoro, nullibi apud illum occurrit. — In III. Etymolog. c. 3. Isidorus ait: *« Numerus est multitudo ex unitatibus constituta; nam unum semen numeri esse (volunt), non numerum. Numero nummus nomen dedit et a sui frequentatione vocabulum indidit »*. — In fine argumenti ante *numerus* Vat. perperam et praeter fidem mss. et edd. 1, 2, 3 omittit *nec*.
+[^3]: **La.** Locus citatus ex Isidoro nec inveniri nec a corruptione emendari potuit; maxima pars codicum habet *virtus* vel *nutus memeris*, pauci *nutus memoriae*. Idem locus apud B. Albertum, hic a. 1. occurrit: *nutus memeris*; et in Comment. 1. Poster. tract. 2. c. 1. ait: *« Numerus enim fit ex iteratione unitatis secundum mentem acceptae, propter quod et numerus dicatur nutus mentis vel memeris, hoc est divisionis »*; et in antiquis edd. Commentarii S. Thomae, hic a. 2: *unicus merus scilicet divisionis*, quam lectionem per coniecturam parum feliciter P. Nicolai mutavit in *unius meros vel unius merismos*, scilicet *divisio*, adiungens: quod subiungitur ex Isidoro, nullibi apud illum occurrit. — In III. Etymolog. c. 3. Isidorus ait: *« Numerus est multitudo ex unitatibus constituta; nam unum semen numeri esse (volunt), non numerum. Numero nummus nomen dedit et a sui frequentatione vocabulum indidit »*. — In fine argumenti ante *numerus* Vat. perperam et praeter fidem mss. et edd. 1, 2, 3 omittit *nec*.
 
-    **En.** The passage cited from Isidore could neither be found nor emended from corruption; the greater part of the codices has *virtus vel nutus memoris*, a few *nutus memoriae*. The same passage in Bl. Albert here a. 1 occurs as: *nutus memoris*; and in *Commentary on I Posterior [Analytics]*, tract. 2, c. 1, he says: *« For number arises from the iteration of unity received according to the mind, on account of which number is also called the nod (nutus) of the mind or of the memorial-mark, that is, of division »*; and in the old editions of the *Commentary* of St. Thomas, here a. 2: *unicus merus scilicet divisionis* ("a single 'merus' namely of division"), which reading P. Nicolai by conjecture not very felicitously changed into *unius meros vel unius merismos*, namely *divisio*, adding: that which is appended from Isidore, nowhere in him occurs. — In III *Etymologies* c. 3 Isidore says: *« Number is a multitude constituted of units; for they hold that the one is the seed of number, not [itself] a number. To "numerus" the "nummus" (coin) gave its name, and from its frequent use bestowed the term »*. — At the end of the argument, before *numerus*, the Vatican [edition], wrongly and against the trust of the mss. and editions 1, 2, 3, omits *nec*.
+    **En.** The passage cited from Isidore could neither be found nor emended from corruption; the greater part of the codices has *virtus* or *nutus memeris*, a few *nutus memoriae*. The same passage in Bl. Albert here a. 1 occurs as: *nutus memeris*; and in *Commentary on I Posterior [Analytics]*, tract. 2, c. 1, he says: *« For number arises from the iteration of unity received according to the mind, on account of which number is also called the nod (nutus) of the mind or of the "memeris", that is, of division »*; and in the old editions of the *Commentary* of St. Thomas, here a. 2: *unicus merus scilicet divisionis* ("a single 'merus' namely of division"), which reading P. Nicolai by conjecture not very felicitously changed into *unius meros vel unius merismos*, namely *divisio*, adding: that which is appended from Isidore, nowhere in him occurs. — In III *Etymologies* c. 3 Isidore says: *« Number is a multitude constituted of units; for they hold that the one is the seed of number, not [itself] a number. To "numerus" the "nummus" (coin) gave its name, and from its frequent use bestowed the term »*. — At the end of the argument, before *numerus*, the Vatican [edition], wrongly and against the trust of the mss. and editions 1, 2, 3, omits *nec*.
 
 [^4]: **La.** Libr. X. Metaph. text. 21. (IX. c. 6.).
 
@@ -192,6 +192,26 @@ Likewise the reasons for the opposite part proceed according as number imports a
 
     **En.** The Vatican [edition] with a few codices [reads] *est* in place of *videtur esse*, and then *ideo etiam* in place of *Et ideo*; after *dictiones* it adds *vel rationes* ("or accounts").
 
-[^10]: **La.** Vat. cum cod. cc *videtur esse*. Cod. W *continens veritatem* pro [...][?]
+[^10]: **La.** Vat. cum cod. cc *videtur esse*. Cod. W *continens veritatem* pro *conveniens*.
 
-    **En.** The Vatican [edition] with cod. cc [reads] *videtur esse*. Cod. W [reads] *continens veritatem* in place of [...][?] *(end of note truncated in the IA djvu OCR; see ambiguities log)*.
+    **En.** The Vatican [edition] with cod. cc [reads] *videtur esse*. Cod. W [reads] *continens veritatem* ("containing truth") in place of *conveniens* ("suitable").
+
+[^p426-1]: **La.** Auctoritate vetustiorum codd. et ed. 1 posuimus *designantia* pro *significantia*.
+
+    **En.** On the authority of the older codices and ed. 1 we have put *designantia* ("designating") for *significantia* ("signifying").
+
+[^p426-2]: **La.** Cod. Z cum ed. 1 *propter hoc*, cod. F *ita*, Vat. cum aliquibus codd. *sic*.
+
+    **En.** Codex Z with ed. 1 reads *propter hoc* ("because of this"), codex F *ita* ("so"), the Vatican edition with some codices *sic* ("thus").
+
+[^p426-3]: **La.** Vat. *tenetur*, sed contra fere omnes codd. et ed. 1.
+
+    **En.** The Vatican edition reads *tenetur* ("held"), but against nearly all the codices and ed. 1.
+
+[^p426-4]: **La.** Vat. contra plurimos codd. cum ed. 1 *personalem*. Mox post *dicendum est* supple cum Vat. *numerum*.
+
+    **En.** The Vatican edition, against most codices, with ed. 1 reads *personalem* ("personal"). Soon after, following *dicendum est* supply with the Vatican edition *numerum* ("number").
+
+## Notes
+
+**Settled 2026-12-23.** All flags settled (*memeris*, which the editors themselves leave corrupt in n. 3), n. 10 completed, the four notes of p. 426 that belong to this question put back, from the archive page image.
