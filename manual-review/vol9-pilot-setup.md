@@ -22,6 +22,12 @@ Run from `/Users/wilsonpruitt/bonaventure-sentences`. Keep your own temporary fi
 
 **Always the archive's page image, never the PDF:** the PDF's compression breaks letters and invents misprints.
 
+## Sermones de sanctis
+
+- Same skeleton with `work: "sermones-de-sanctis"`, ids `bon-ssanct-<day-slug>-s<N>` (as `show` prints them), breadcrumb `# Sermones de sanctis: ...`. Model file: `bon-ssanct-ioannes-baptista-s1.md` (Prothema and Collatio).
+- These sermons are long: watch the 6,500-word limit for a sermon with its Collatio.
+- Francis in his titles: *Seraphicus* seraphic, *stigmata* stigmata, *Pater noster Franciscus* "our Father Francis". Names of saints in their usual English form (Andrew, Nicholas, Stephen, Agnes, Matthias, Bartholomew).
+
 ## Working beside other agents
 
 - Two or three agents build neighbouring days in this repo at once. Touch only your own sermon files and your own lines in the shared files. Register a shared page's full note count only if it is not there yet.
