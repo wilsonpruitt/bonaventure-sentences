@@ -156,7 +156,7 @@ And thus it is clear that there is there an order of congruity, not of necessity
 [^8]: **La.** Cfr. hic lit. Magistri, c. 6. et 7, ubi de lectoribus et exorcistis. — Inferius pro *Sed ita* cod. E *et ita*, cod. K (I, a secunda manu) *quod si est ita*.
     **En.** Cf. here the *littera* of the Master, cc. 6 and 7, where he treats of lectors and exorcists. — Below, for *Sed ita* cod. E [reads] *et ita*, cod. K (family I, by a second hand) *quod si est ita*.
 
-[^9]: **La.** Vide Aristot. de Praedicam. c. de Priori, et III. Rhetor. c. 15. seqq. (c. 13. seqq.). — Superius cod. K *si quis* substituit *in epistolis*, in cod. Q autem secunda manus addidit *orator* post *si quis*.
+[^9]: **La.** Vide Aristot. de Praedicam. c. de Priori, et III. Rhetor. c. 15. seqq. (c. 13. seqq.). — Superius pro *si quis* cod. K substituit *in epistolis*, in cod. Q autem secunda manus addidit *orator* post *si quis*.
     **En.** See Aristotle, *Categories*, the chapter *On the Prior*, and *Rhetoric* III, cc. 15ff. (cc. 13ff.). — Above, cod. K substituted *in epistolis* [for *si quis*]; in cod. Q, however, a second hand added *orator* after *si quis*.
 
 [^10]: **La.** Plures codd. *perficiatur*, quae lectio confirmari videtur lectione incongrua plurium codd. *proficiatur*. Mox pro *deinde* cod. bb *demum*.
@@ -199,3 +199,5 @@ Flags 2–3 are textual-variant apparatus (no bearing on the body sense); flag 1
 **Added 2026-12-23.** The end of note 5 of p. 625. From the archive page image.
 
 **Settled 2026-12-23.** P. 626: notes 10 and 11 read in full, and the references of note 12 completed; the two queries in note 11 are the editors', from the archive page image.
+
+**Settled 2026-12-23.** Note 6 is complete (it runs over from the left to the right block); a word of note 9 corrected, p. 625, from the archive page image.

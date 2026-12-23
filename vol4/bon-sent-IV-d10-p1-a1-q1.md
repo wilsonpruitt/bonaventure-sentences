@@ -32,41 +32,41 @@ format_version: 1
 
 Et quod sit in altari secundum veritatem, videtur:
 
-1. *Quia* Dominus[^1] dixit: *Hoc est corpus meum*: ergo si mentiri non potuit, quod demonstravit fuit corpus suum; et dedit illum ritum, secundum quem ipse confecit: ergo cum modo conficitur secundum illum ritum, verum corpus Christi est in altari. Si dicas, quod illud non intelligitur per *identitatem*, sed per *significationem*, sicut illud[^2]: *Petra est Christus*; ergo secundum hoc per *significationem* similiter posset dici de manna, agno paschali et sacrificio Melchisedech: tunc ergo non erit differentia inter Sacramentum novae legis et veteris.
+1. *Quia* Dominus[^3] dixit: *Hoc est corpus meum*: ergo si mentiri non potuit, quod demonstravit fuit corpus suum; et dedit illum ritum, secundum quem ipse confecit: ergo cum modo conficitur secundum illum ritum, verum corpus Christi est in altari. Si dicas, quod illud non intelligitur per *identitatem*, sed per *significationem*, sicut illud[^4]: *Petra est Christus*; ergo secundum hoc per *significationem* similiter posset dici de manna, agno paschali et sacrificio Melchisedech: tunc ergo non erit differentia inter Sacramentum novae legis et veteris.
 
-2. Item, primae ad Corinthios decimo[^3]: *Panis, quem frangimus, nonne participatio corporis Domini est?* ergo etc. *Si dicas*, quod hoc similiter dicitur per significationem: *contra*: Apostolus postea infert undecimo capitulo: *Itaque qui manducat et bibit indigne reus est corporis et sanguinis Domini.* Sed si hoc verum esset, quia *signum*; tunc similiter, quia haec vox *Christus* est *signum*, qui pronuntiaret in peccato, esset reus corporis et sanguinis; quod falsum est.
+2. Item, primae ad Corinthios decimo[^5]: *Panis, quem frangimus, nonne participatio corporis Domini est?* ergo etc. *Si dicas*, quod hoc similiter dicitur per significationem: *contra*: Apostolus postea infert undecimo capitulo: *Itaque qui manducat et bibit indigne reus est corporis et sanguinis Domini.* Sed si hoc verum esset, quia *signum*; tunc similiter, quia haec vox *Christus* est *signum*, qui pronuntiaret in peccato, esset reus corporis et sanguinis; quod falsum est.
 
-3. Item, Matthaei ultimo[^4]: *Ecce ego vobiscum sum usque ad consummationem saeculi.* Constat, quod hoc non dicit quantum ad Apostolos, quia ante sunt mortui: ergo quantum ad credentes; sed non quantum ad effectum divinitatis et gratiae — quia secundum divinitatem est cum omnibus hominibus, secundum gratiam non est semper cum fidelibus omnibus — intelligit ergo secundum humanitatem. Sed hoc non visibiliter, sed sub Sacramento: ergo etc.
+3. Item, Matthaei ultimo[^6]: *Ecce ego vobiscum sum usque ad consummationem saeculi.* Constat, quod hoc non dicit quantum ad Apostolos, quia ante sunt mortui: ergo quantum ad credentes; sed non quantum ad effectum divinitatis et gratiae — quia secundum divinitatem est cum omnibus hominibus, secundum gratiam non est semper cum fidelibus omnibus — intelligit ergo secundum humanitatem. Sed hoc non visibiliter, sed sub Sacramento: ergo etc.
 
-4. Item, ratione videtur: quia caro Christi vere est cibus[^5]; sed cibus, qui non exponitur ad cibandum, est frustra: ergo si caro Christi non est frustra, exponitur ad cibandum. Sed non in se nec visibiliter, ne generet horrorem: ergo est vera caro Christi sub Sacramento.
+4. Item, ratione videtur: quia caro Christi vere est cibus[^7]; sed cibus, qui non exponitur ad cibandum, est frustra: ergo si caro Christi non est frustra, exponitur ad cibandum. Sed non in se nec visibiliter, ne generet horrorem: ergo est vera caro Christi sub Sacramento.
 
-5. Item, Christus pro salute nostra carnem suam veram exposuit ad patiendum, cum adhuc essemus iniusti[^6]: ergo si multo magis debet diligere iustos, carnem ergo suam veram exponet ad reficiendum, non tantum signa: ergo etc.
+5. Item, Christus pro salute nostra carnem suam veram exposuit ad patiendum, cum adhuc essemus iniusti[^8]: ergo si multo magis debet diligere iustos, carnem ergo suam veram exponet ad reficiendum, non tantum signa: ergo etc.
 
-6. Item, «*ars et virtus circa difficile*[^7]», et quanto difficilius est credere, tanto magis meritorium:
+6. Item, «*ars et virtus circa difficile*[^9]», et quanto difficilius est credere, tanto magis meritorium:
 
 <!-- page 217 -->
 
 sed quod Christus sit in Sacramento sicut in signo tantum, nullam habet difficultatem; quod autem sit in Sacramento veraciter, sicut in caelo, hoc maximam habet difficultatem: ergo hoc maxime meritorium est credere. Ergo si debuit facere, quod magis esset meritorium; patet etc.
 
-**Contra:** 1. Ostenditur, quod non sit ibi secundum veritatem, primo per *impossibilitatem*: quia corpus Christi non ante erat in altari, et nunc est: ergo aliquo genere motus est mutatum; sed non mutatione locali, quia tunc a caelo recederet[^8]: ergo aliquo alio genere mutationis. Sed aliae species motus solum cadunt circa mutabile et alterabile; corpus autem Christi glorificatum impossibile est variari: ergo etc.
+**Contra:** 1. Ostenditur, quod non sit ibi secundum veritatem, primo per *impossibilitatem*: quia corpus Christi non ante erat in altari, et nunc est: ergo aliquo genere motus est mutatum; sed non mutatione locali, quia tunc a caelo recederet[^10]: ergo aliquo alio genere mutationis. Sed aliae species motus solum cadunt circa mutabile et alterabile; corpus autem Christi glorificatum impossibile est variari: ergo etc.
 
-2. Item, nihil est nec potest esse extra terminum substantiae suae[^9]; sed corpus Christi in caelo existens habet ibi terminum suae substantiae: ergo impossibile est, quod sit alibi quam in caelo: ergo impossibile est, quod sit secundum veritatem in hoc Sacramento: ergo si est ibi, est solum sicut in signo.
+2. Item, nihil est nec potest esse extra terminum substantiae suae[^11]; sed corpus Christi in caelo existens habet ibi terminum suae substantiae: ergo impossibile est, quod sit alibi quam in caelo: ergo impossibile est, quod sit secundum veritatem in hoc Sacramento: ergo si est ibi, est solum sicut in signo.
 
-3. Item, hoc ipsum ostenditur propter *congruitatem*: quia Sacramenta instituta sunt propter humiliationem, ut homo in inferioribus se quaereret et inveniret salutem[^10]: ergo cum corpus Christi verum non sit inferius, non congruit Sacramento.
+3. Item, hoc ipsum ostenditur propter *congruitatem*: quia Sacramenta instituta sunt propter humiliationem, ut homo in inferioribus se quaereret et inveniret salutem[^12]: ergo cum corpus Christi verum non sit inferius, non congruit Sacramento.
 
-4. Item, omnia Sacramenta sunt ad Dei honorificationem et reverentiam; sed si corpus Christi verum esset ibi; cum reverentia sit a loco, in quo est, se elongare, sicut dictum est Moysi, Exodi tertio[^11]: *Solve calceamentum* etc., nullus deberet ad hoc Sacramentum accedere. Si ergo institutum est, ut homo accedat, salva reverentia; non est ibi corpus verum.
+4. Item, omnia Sacramenta sunt ad Dei honorificationem et reverentiam; sed si corpus Christi verum esset ibi; cum reverentia sit a loco, in quo est, se elongare, sicut dictum est Moysi, Exodi tertio[^13]: *Solve calceamentum* etc., nullus deberet ad hoc Sacramentum accedere. Si ergo institutum est, ut homo accedat, salva reverentia; non est ibi corpus verum.
 
-5. Item, hoc ipsum ostenditur etiam propter *inutilitatem*: quia Ioannis sexto[^12] dicitur: *Caro non prodest quidquam*: ergo caro secundum sui veritatem non reficit: ergo si non debet in hoc Sacramento esse aliquid, quod non prosit, non ergo est ibi Christus secundum carnem.
+5. Item, hoc ipsum ostenditur etiam propter *inutilitatem*: quia Ioannis sexto[^1b] dicitur: *Caro non prodest quidquam*: ergo caro secundum sui veritatem non reficit: ergo si non debet in hoc Sacramento esse aliquid, quod non prosit, non ergo est ibi Christus secundum carnem.
 
-6. Item, gratia, quae datur in hoc Sacramento, est a Deo; sed Deus Christus aeque bene operatur ubi non est secundum praesentiam corporis, sicut ubi est, — sicut patet in filio reguli, unde reprehenditur regulus, quia corporalem praesentiam quaerebat[^13] — ergo nulla esset ibi utilitas.
+6. Item, gratia, quae datur in hoc Sacramento, est a Deo; sed Deus Christus aeque bene operatur ubi non est secundum praesentiam corporis, sicut ubi est, — sicut patet in filio reguli, unde reprehenditur regulus, quia corporalem praesentiam quaerebat[^2b] — ergo nulla esset ibi utilitas.
 
 > **Conclusio.** Christum esse in Sacramento altaris secundum veritatem, et fidei pietas docet et Sacramenti dignitati congruit.
 
-**Respondeo:** Sicut tangit Magister[^1b], opinio quorundam fuit et error pessimus, quod Christus non esset in altari nisi tantum sicut in signo; et dicitur manducari, quia signum eius accipitur et manducatur. Et hoc quidem volunt habere per simile in aliis, quia in aqua baptismi non est gratia sicut contenta, sed tantum sicut in signo. Et ad hoc quidem videntur pietate moveri, quasi nemo sit dignus tangere, nedum comedere veram carnem Dei. — Sed iste est error pessimus et contra *pietatem fidei*, quae tantum sibi beneficium a Deo datum recognoscit et gratias agit, quod in carne sua et natura propria nobiscum sit. — Est etiam contra *Sacramenti dignitatem* et excellentiam, in quo relucet divina *potentia*, *sapientia* et *bonitas* altius ceteris Sacramentis; unde cetera Sacramenta excellit et quasi consummativum est aliorum omnium[^2b], sicut caritas omnium virtutum.
+**Respondeo:** Sicut tangit Magister[^3b], opinio quorundam fuit et error pessimus, quod Christus non esset in altari nisi tantum sicut in signo; et dicitur manducari, quia signum eius accipitur et manducatur. Et hoc quidem volunt habere per simile in aliis, quia in aqua baptismi non est gratia sicut contenta, sed tantum sicut in signo. Et ad hoc quidem videntur pietate moveri, quasi nemo sit dignus tangere, nedum comedere veram carnem Dei. — Sed iste est error pessimus et contra *pietatem fidei*, quae tantum sibi beneficium a Deo datum recognoscit et gratias agit, quod in carne sua et natura propria nobiscum sit. — Est etiam contra *Sacramenti dignitatem* et excellentiam, in quo relucet divina *potentia*, *sapientia* et *bonitas* altius ceteris Sacramentis; unde cetera Sacramenta excellit et quasi consummativum est aliorum omnium[^4b], sicut caritas omnium virtutum.
 
-Primum igitur hic manifestatur Dei *potentia* in operis singularitate. Cum enim panis in Christi corpus verum et integrum in multis altaribus convertitur, nullo remanente communi[^3b], et subito hoc fit: ostendit se Deus posse supra omnem potentiam operativam in conversione, supra *imaginativam* in hoc, quod idem est in pluribus locis, supra *intellectivam* in hoc, quod tam magnum et integrum in tam parva specie facit existere non contractum[^4b].
+Primum igitur hic manifestatur Dei *potentia* in operis singularitate. Cum enim panis in Christi corpus verum et integrum in multis altaribus convertitur, nullo remanente communi[^5b], et subito hoc fit: ostendit se Deus posse supra omnem potentiam operativam in conversione, supra *imaginativam* in hoc, quod idem est in pluribus locis, supra *intellectivam* in hoc, quod tam magnum et integrum in tam parva specie facit existere non contractum[^p217-10].
 
-1. Ex hoc patet responsio ad illud quod obiicitur de *impossibilitate*. — Dicendum enim est, quod quamvis natura hoc non possit facere neque ratio intelligere, tamen Deus potest multa in corpus Christi convertere; et ex hoc corpus Christi est in multis locis, non per mutationem, quae fit in Christo, sed in pane, qui convertitur in ipsum[^5b].
+1. Ex hoc patet responsio ad illud quod obiicitur de *impossibilitate*. — Dicendum enim est, quod quamvis natura hoc non possit facere neque ratio intelligere, tamen Deus potest multa in corpus Christi convertere; et ex hoc corpus Christi est in multis locis, non per mutationem, quae fit in Christo, sed in pane, qui convertitur in ipsum[^p217-11].
 
 <!-- page 218 -->
 
@@ -99,41 +99,41 @@ Apparet etiam tertio divina *bonitas* in utilitate. Nam ex hoc, quod Christus es
 
 That he is on the altar according to truth seems to be the case:
 
-1. *Because* the Lord[^1] said: *This is my body*: therefore, since he could not lie, what he indicated was his body; and he gave that rite according to which he himself consecrated: therefore, since it is now consecrated according to that rite, the true body of Christ is on the altar. If you say that this is not to be understood by *identity*, but by *signification*, like that text[^2]: *The Rock was Christ*; then accordingly, by *signification*, the same could likewise be said of the manna, the paschal lamb, and the sacrifice of Melchizedek: then therefore there will be no difference between the Sacrament of the new law and that of the old.
+1. *Because* the Lord[^3] said: *This is my body*: therefore, since he could not lie, what he indicated was his body; and he gave that rite according to which he himself consecrated: therefore, since it is now consecrated according to that rite, the true body of Christ is on the altar. If you say that this is not to be understood by *identity*, but by *signification*, like that text[^4]: *The Rock was Christ*; then accordingly, by *signification*, the same could likewise be said of the manna, the paschal lamb, and the sacrifice of Melchizedek: then therefore there will be no difference between the Sacrament of the new law and that of the old.
 
-2. Likewise, in the first to the Corinthians, the tenth[^3]: *The bread which we break, is it not the participation of the body of the Lord?* therefore etc. *If you say* that this too is said by signification: *on the contrary*: the Apostle afterwards adds in the eleventh chapter: *Therefore whoever eats and drinks unworthily is guilty of the body and blood of the Lord.* But if this were true because it is a *sign*; then likewise, since this word *Christ* is a *sign*, whoever should utter it in sin would be guilty of the body and blood; which is false.
+2. Likewise, in the first to the Corinthians, the tenth[^5]: *The bread which we break, is it not the participation of the body of the Lord?* therefore etc. *If you say* that this too is said by signification: *on the contrary*: the Apostle afterwards adds in the eleventh chapter: *Therefore whoever eats and drinks unworthily is guilty of the body and blood of the Lord.* But if this were true because it is a *sign*; then likewise, since this word *Christ* is a *sign*, whoever should utter it in sin would be guilty of the body and blood; which is false.
 
-3. Likewise, in the last [chapter] of Matthew[^4]: *Behold, I am with you until the consummation of the age.* It is established that he does not say this with respect to the Apostles, since they died beforehand: therefore with respect to believers; but not with respect to the effect of divinity and grace — since according to divinity he is with all men, and according to grace he is not always with all the faithful — therefore he understands it according to his humanity. But this not visibly, but under the Sacrament: therefore etc.
+3. Likewise, in the last [chapter] of Matthew[^6]: *Behold, I am with you until the consummation of the age.* It is established that he does not say this with respect to the Apostles, since they died beforehand: therefore with respect to believers; but not with respect to the effect of divinity and grace — since according to divinity he is with all men, and according to grace he is not always with all the faithful — therefore he understands it according to his humanity. But this not visibly, but under the Sacrament: therefore etc.
 
-4. Likewise, it seems so by reason: because the flesh of Christ is truly food[^5]; but food which is not set forth for feeding is in vain: therefore if the flesh of Christ is not in vain, it is set forth for feeding. But not in itself nor visibly, lest it generate horror: therefore the true flesh of Christ is under the Sacrament.
+4. Likewise, it seems so by reason: because the flesh of Christ is truly food[^7]; but food which is not set forth for feeding is in vain: therefore if the flesh of Christ is not in vain, it is set forth for feeding. But not in itself nor visibly, lest it generate horror: therefore the true flesh of Christ is under the Sacrament.
 
-5. Likewise, Christ for our salvation set forth his true flesh to suffer, while we were still unjust[^6]: therefore if he ought to love the just much more, he will then set forth his true flesh for refreshing, not merely signs: therefore etc.
+5. Likewise, Christ for our salvation set forth his true flesh to suffer, while we were still unjust[^8]: therefore if he ought to love the just much more, he will then set forth his true flesh for refreshing, not merely signs: therefore etc.
 
-6. Likewise, «*art and power are concerned with the difficult*[^7]», and the more difficult it is to believe,
+6. Likewise, «*art and power are concerned with the difficult*[^9]», and the more difficult it is to believe,
 
 <!-- page 217 -->
 
 the more meritorious: but that Christ should be in the Sacrament only as in a sign has no difficulty; whereas that he should be in the Sacrament truly, as in heaven, has the greatest difficulty: therefore to believe this is most meritorious. Therefore if he ought to do what would be more meritorious; it is clear etc.
 
-**On the contrary:** 1. It is shown that he is not there according to truth, first by *impossibility*: because the body of Christ was not before on the altar, and now is: therefore it has been changed by some kind of motion; but not by local motion, since then it would depart from heaven[^8]: therefore by some other kind of change. But the other species of motion fall only about what is changeable and alterable; but it is impossible for the glorified body of Christ to be varied: therefore etc.
+**On the contrary:** 1. It is shown that he is not there according to truth, first by *impossibility*: because the body of Christ was not before on the altar, and now is: therefore it has been changed by some kind of motion; but not by local motion, since then it would depart from heaven[^10]: therefore by some other kind of change. But the other species of motion fall only about what is changeable and alterable; but it is impossible for the glorified body of Christ to be varied: therefore etc.
 
-2. Likewise, nothing is nor can be outside the boundary of its own substance[^9]; but the body of Christ existing in heaven has there the boundary of its substance: therefore it is impossible for it to be anywhere but in heaven: therefore it is impossible for it to be according to truth in this Sacrament: therefore if it is there, it is only as in a sign.
+2. Likewise, nothing is nor can be outside the boundary of its own substance[^11]; but the body of Christ existing in heaven has there the boundary of its substance: therefore it is impossible for it to be anywhere but in heaven: therefore it is impossible for it to be according to truth in this Sacrament: therefore if it is there, it is only as in a sign.
 
-3. Likewise, this same thing is shown on account of *congruity*: because the Sacraments were instituted on account of humiliation, that man might seek and find salvation in lower things[^10]: therefore since the true body of Christ is not lower, it is not congruous to the Sacrament.
+3. Likewise, this same thing is shown on account of *congruity*: because the Sacraments were instituted on account of humiliation, that man might seek and find salvation in lower things[^12]: therefore since the true body of Christ is not lower, it is not congruous to the Sacrament.
 
-4. Likewise, all the Sacraments are for the honoring and reverence of God; but if the true body of Christ were there; since reverence is to withdraw from the place in which it is, as was said to Moses, in the third [chapter] of Exodus[^11]: *Loose your sandal* etc., no one ought to approach this Sacrament. If therefore it was instituted that man should approach, with reverence preserved; the true body is not there.
+4. Likewise, all the Sacraments are for the honoring and reverence of God; but if the true body of Christ were there; since reverence is to withdraw from the place in which it is, as was said to Moses, in the third [chapter] of Exodus[^13]: *Loose your sandal* etc., no one ought to approach this Sacrament. If therefore it was instituted that man should approach, with reverence preserved; the true body is not there.
 
-5. Likewise, this same thing is shown also on account of *uselessness*: because in the sixth [chapter] of John[^12] it is said: *The flesh profits nothing*: therefore the flesh according to its truth does not refresh: therefore if there ought not to be in this Sacrament anything that does not profit, then Christ is not there according to the flesh.
+5. Likewise, this same thing is shown also on account of *uselessness*: because in the sixth [chapter] of John[^1b] it is said: *The flesh profits nothing*: therefore the flesh according to its truth does not refresh: therefore if there ought not to be in this Sacrament anything that does not profit, then Christ is not there according to the flesh.
 
-6. Likewise, the grace which is given in this Sacrament is from God; but God-Christ works equally well where he is not according to bodily presence, as where he is, — as is clear in the case of the ruler's son, whence the ruler is reproached because he sought a bodily presence[^13] — therefore there would be no usefulness there.
+6. Likewise, the grace which is given in this Sacrament is from God; but God-Christ works equally well where he is not according to bodily presence, as where he is, — as is clear in the case of the ruler's son, whence the ruler is reproached because he sought a bodily presence[^2b] — therefore there would be no usefulness there.
 
 > **Conclusion.** That Christ is in the Sacrament of the altar according to truth, both the piety of faith teaches and the dignity of the Sacrament requires.
 
-**I respond:** As the Master touches upon[^1b], the opinion of certain men was — and a most wicked error — that Christ was not on the altar except only as in a sign; and he is said to be eaten because his sign is received and eaten. And they wish to support this by a likeness in other things, since in the water of baptism grace is not present as contained, but only as in a sign. And to this indeed they seem to be moved by piety, as if no one were worthy to touch, much less to eat, the true flesh of God. — But this is a most wicked error and against the *piety of faith*, which acknowledges so great a benefit given to it by God and gives thanks, that he is with us in his own flesh and proper nature. — It is also against the *dignity of the Sacrament* and its excellence, in which the divine *power*, *wisdom*, and *goodness* shine forth more loftily than in the other Sacraments; whence it surpasses the other Sacraments and is, as it were, the consummation of all the others[^2b], as charity is of all the virtues.
+**I respond:** As the Master touches upon[^3b], the opinion of certain men was — and a most wicked error — that Christ was not on the altar except only as in a sign; and he is said to be eaten because his sign is received and eaten. And they wish to support this by a likeness in other things, since in the water of baptism grace is not present as contained, but only as in a sign. And to this indeed they seem to be moved by piety, as if no one were worthy to touch, much less to eat, the true flesh of God. — But this is a most wicked error and against the *piety of faith*, which acknowledges so great a benefit given to it by God and gives thanks, that he is with us in his own flesh and proper nature. — It is also against the *dignity of the Sacrament* and its excellence, in which the divine *power*, *wisdom*, and *goodness* shine forth more loftily than in the other Sacraments; whence it surpasses the other Sacraments and is, as it were, the consummation of all the others[^4b], as charity is of all the virtues.
 
-First, therefore, here is manifested the *power* of God in the singularity of the work. For when the bread is converted into the true and whole body of Christ on many altars, with nothing common remaining[^3b], and this happens suddenly: God shows himself to be able beyond all operative power in the conversion, beyond the *imaginative* [power] in this, that the same thing is in several places, beyond the *intellective* [power] in this, that he makes so great and whole a thing to exist uncontracted in so small a species[^4b].
+First, therefore, here is manifested the *power* of God in the singularity of the work. For when the bread is converted into the true and whole body of Christ on many altars, with nothing common remaining[^5b], and this happens suddenly: God shows himself to be able beyond all operative power in the conversion, beyond the *imaginative* [power] in this, that the same thing is in several places, beyond the *intellective* [power] in this, that he makes so great and whole a thing to exist uncontracted in so small a species[^p217-10].
 
-1. From this is clear the response to the objection raised concerning *impossibility*. — For it must be said that, although nature cannot do this nor reason understand it, yet God can convert many things into the body of Christ; and from this the body of Christ is in many places, not by a change which occurs in Christ, but in the bread, which is converted into him[^5b].
+1. From this is clear the response to the objection raised concerning *impossibility*. — For it must be said that, although nature cannot do this nor reason understand it, yet God can convert many things into the body of Christ; and from this the body of Christ is in many places, not by a change which occurs in Christ, but in the bread, which is converted into him[^p217-11].
 
 <!-- page 218 -->
 
@@ -163,12 +163,6 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 
 > The numbered footnotes below correspond to markers in both the Latin body above and the English translation. Per Quaracchi's convention, footnote numbering restarts on each printed page; the suffixed labels (e.g. `^1b`, `^1c`) distinguish the per-page sequences for pp. 217 and 218.
 
-[^1]: **La.** Codd. G H M U Z *corpus Christi*.
-    **En.** Codices G H M U Z [read] *the body of Christ*.
-
-[^2]: **La.** Plurimi codd. male *damnabant*.
-    **En.** Most codices wrongly [read] *damnabant*.
-
 [^3]: **La.** Matth. 26, 26; Marc. 14, 22; Luc. 22, 19. — Inferius post *dedit* codd. W Y addunt *illis* (Alex. Hal. aliis). Cfr. supra d. 8. p. I. a. 2. q. 3.
     **En.** Matt. 26:26; Mark 14:22; Luke 22:19. — Below, after *dedit*, codices W Y add *illis* (Alexander of Hales [and] others). Cf. above, d. 8, p. I, a. 2, q. 3.
 
@@ -196,8 +190,8 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 [^11]: **La.** Aristot., IV. Phys. text. 14. (c. 2.): *Si igitur locus est quod primum continet unumquodque corpus, terminus utique erit; quare videbitur species ac forma cuiusque locus esse, quo terminatur magnitudo et materia magnitudinis*; haec [aliae versiones: *hic*] enim est uniuscuiusque terminus.
     **En.** Aristotle, *Physics* IV, text 14 (c. 2): *If therefore place is what first contains each body, it will indeed be a boundary; whence the species and form of each thing will seem to be its place, by which the magnitude and the matter of the magnitude is bounded*; for this [other versions: *here*] is the boundary of each thing.
 
-[^12]: **La.** Ut dictum est supra lit. Magistri, d. 1. c. 6, et Comment. p. 1. q. I. in corp. necnon dub. 8. — Superius pro *congruitatem* cod. X melius *incongruitatem*.
-    **En.** As was said above in the text of the Master, d. 1, c. 6, and the Commentary, p. 1, q. I, in the body, as well as doubt 8. — Above, for *congruity*, codex X better [reads] *incongruity*.
+[^12]: **La.** Ut dictum est supra lit. Magistri, d. 1. c. 5, et Comment. p. 1. q. 1. in corp. necnon dub. 8. — Superius pro *congruitatem* cod. X melius *incongruitatem*.
+    **En.** As was said above in the text of the Master, d. 1, c. 5, and the Commentary, p. 1, q. 1, in the body, as well as doubt 8. — Above, for *congruity*, codex X better [reads] *incongruity*.
 
 [^13]: **La.** Vers. 5. — Superius pro *honorificationem* codd. F G I L *honorem*, cod. H *honorationem*, cod. aa *honorificentiam*.
     **En.** Verse 5. — Above, for *honoring*, codices F G I L [have] *honor*, codex H *honoration*, codex aa *honorificence*.
@@ -217,17 +211,25 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 [^5b]: **La.** Cod. O supplet *subiecto* [*materia* corporibus communis *subiectum* vocatur ab Aristot., VII. Metaph. text. 7. seq.], quod codd. T U substituunt pro *subito*, ita legentes *communi et subiecto, sic ostendit* etc. Cfr. infra d. 12. p. 1. a. I. q. I. seqq. Edd. omittunt *hoc fit*.
     **En.** Codex O supplies *subject* [*matter* common to bodies is called the *subject* by Aristotle, *Metaphysics* VII, text 7 f.], which codices T U substitute for *suddenly*, thus reading *common and subject, thus he shows* etc. Cf. below d. 12, p. 1, a. I, q. I ff. The editions omit *this happens*.
 
-[^1c]: **La.** Cod. B addit *suae substantiae*, codd. F G I R V legunt *corpus Christi tantum habeat esse in caelo*.
-    **En.** Codex B adds *of its substance*, codices F G I R V read *that the body of Christ has being only in heaven*.
+[^p217-10]: **La.** Cfr. Innocent. III., loc. cit., c. 7, et Alanus ab Insulis, I. *Contra Haereticos*, c. 62.
 
-[^2c]: **La.** Vat. hic addit *multiplici*, et inferius post *sed* cum edd. *etiam*. Aliquanto superius pro *ipsos* Vat. *ipsum*.
-    **En.** The Vatican [edition] here adds *manifold*, and below after *but* with the editions [adds] *also*. Somewhat above, for *them* the Vatican [reads] *it*.
+    **En.** Cf. Innocent III, loc. cit., c. 7, and Alan of Lille, I *Against the Heretics*, c. 62.
+
+[^p217-11]: **La.** Cfr. Alan. ab Insulis, I. *contra Haereticos*, c. 58, ubi ostendit, quod haec mutatio non sit alteratio, nec alteritas, sed transsubstantiatio. Idem docetur infra d. 11. p. I. q. 1. seqq.
+
+    **En.** Cf. Alan of Lille, I *Against the Heretics*, c. 58, where he shows that this change is not alteration, nor otherness, but transubstantiation. The same is taught below, d. 11, p. I, q. 1 ff.
+
+[^1c]: **La.** Cod. B addit *suae substantiae*, codd. F G I K V legunt *corpus Christi tantum habeat esse in caelo*.
+    **En.** Codex B adds *of its substance*, codices F G I K V read *that the body of Christ has being only in heaven*.
+
+[^2c]: **La.** Vat. hic addit *multiplici*, et inferius post *sed* cum ed. 1 *etiam*. Aliquanto superius pro *ipsos* Vat. *ipsum*.
+    **En.** The Vatican [edition] here adds *manifold*, and below after *but* with ed. 1 [adds] *also*. Somewhat above, for *them* the Vatican [reads] *it*.
 
 [^3c]: **La.** Epist. 1. Cor. 10, 3: *Et omnes eandem escam spiritalem manducaverunt.*
     **En.** 1 Cor. 10:3: *And they all ate the same spiritual food.*
 
-[^4c]: **La.** Edd., omisso *dare*, hic addunt *instituere oblationem*. — Cfr. Innocent. III, loc. cit. c. 14.
-    **En.** The editions, omitting *to give*, here add *to institute the oblation*. — Cf. Innocent III, loc. cit., c. 14.
+[^4c]: **La.** Edd., omisso *dare*, hic addunt *instituere oblationem*. — Cfr. Innocent. III, loc. cit. c. 44.
+    **En.** The editions, omitting *to give*, here add *to institute the oblation*. — Cf. Innocent III, loc. cit., c. 44.
 
 [^5c]: **La.** Cod. L addit *enim*, edd. *autem*.
     **En.** Codex L adds *for*, the editions *however*.
@@ -235,11 +237,11 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 [^6c]: **La.** Respicitur II. Cor. 10, 5: *In captivitatem redigentes omnem intellectum in obsequium Christi.*
     **En.** Reference is made to 2 Cor. 10:5: *Bringing into captivity every understanding unto the obedience of Christ.*
 
-[^7c]: **La.** Cum codd. A F G (H a secunda manu) IV omisimus *a* ante *Deo*, pro quo cod. E *ab eo*.
-    **En.** With codices A F G (H by a second hand) IV we have omitted *a* [by] before *God*, for which codex E [reads] *ab eo* [from him].
+[^7c]: **La.** Cum codd. A F G (H a secunda manu) I V omisimus *a* ante *Deo*, pro quo cod. E *ab eo*.
+    **En.** With codices A F G (H by a second hand) I V we have omitted *a* [by] before *God*, for which codex E [reads] *ab eo* [from him].
 
-[^8c]: **La.** Libr. IV. de Fide orthod. c. 13. Cfr. supra pag. 188, nota 4. — Cod. H idem. *ipse offertur* pro *ipsum eundem offert*.
-    **En.** Book IV, *On the Orthodox Faith*, c. 13. Cf. above p. 188, note 4. — Codex H likewise [reads] *he himself is offered* for *one offers that same one*.
+[^8c]: **La.** Libr. IV. de Fide orthod. c. 13. Cfr. supra pag. 188, nota 4. — Cod. H *idem ipse offertur* pro *ipsum eundem offert*.
+    **En.** Book IV, *On the Orthodox Faith*, c. 13. Cf. above p. 188, note 4. — Codex H [reads] *the same one is himself offered* for *one offers that same one*.
 
 [^9c]: **La.** Cfr. hic lit. Magistri, c. 1. — Vat. *intelligitur de carnaliter intelligente*.
     **En.** Cf. here the text of the Master, c. 1. — The Vatican [reads] *it is understood of one understanding carnally*.
@@ -261,9 +263,9 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 - p. 218: *Ad 2* through *Ad 6*; Scholion §I begins (left col. bottom → right col. bottom).
 - p. 218 → 219: Scholion §I continues onto p. 219 left column (the "praecipue Concil. Trident. . . ." clause + the "De hac 1. quaestione" bibliography). Page-break comment placed mid-sentence in §I.
 
-**Footer-ownership (apparatus, 30 entries total, all anchored in this q1's body).**
-- p. 216: 9 footers — left col. 1–5 (here `^1`–`^5`), right col. 6–9 (here `^6`–`^9`). All anchor in the pro-arguments and contra args. 1–2. The DIVISIO chunk owns the p.216 footers anchored above the QUAESTIO I header (none in this range — the divisio's TRACTATIO/ARTICULUS opener carries no footers on this page band).
-- p. 217: 11 footers — left col. 1–5 (here `^10`–`^13` + `^1b`; note: the left-col. footer note 5 "Vers. 64" anchors at "Respondeo: Sicut tangit Magister" → rendered `^1b`), right col. 6–11 (here `^2b`–`^5b` and the scholion-side refs). Right-col. footer 11 ("Cfr. Alan. ab Insulis . . . c. 58, ubi") is cut at the page foot and continues into the p.218/219 scholion apparatus — it belongs to the Scholion §I bibliography, not the body, and is not separately rendered as a body footnote here (scholion text is self-contained with embedded citations).
+**Footer-ownership (apparatus, 28 entries total, all anchored in this q1's body).**
+- p. 216: 9 footers — nn. 1–2 anchor in the divisio and stand there; nn. 3–9 are `^3`–`^9` here.
+- p. 217: 11 footers — nn. 1–4 are `^10`–`^13`, nn. 5–9 `^1b`–`^5b`, nn. 10–11 `^p217-10` and `^p217-11` (n. 11 runs over to the foot of p. 218).
 - p. 218: 10 footers — left col. 1–4, right col. 5–10 (here `^1c`–`^10c`). All anchor in *Ad 2*–*Ad 6*.
 
 **Scholion disposition.** `has_scholion: true`. The Articulus Unicus carries a single SCHOLION whose bibliography is keyed by question. Only the **q1-keyed** material is rendered: §I (the Berengarius/heresy survey + Trent + "Hanc saluberrimam veritatem . . .") and *De hac 1. quaestione* (the q1 doctor-list). The **§II / *Quoad 2. quaestionem*** block (p.219, on quantity/concomitance) is q2-keyed and is **excluded** here — it belongs to a1-q2. The scholion text contains no `[^N]` markers (citations are inline).
@@ -273,3 +275,5 @@ There appears also, thirdly, the divine *goodness* in usefulness. For from this,
 **[?] flags.** None unresolved. Notable silent OCR corrections from PDF bands: arg. 4 *cibus* (OCR `cil^an-dum`→*cibandum*); Respondeo *consummativum* (OCR `consummalivum`); *Ad 2* *mystico* (OCR `myStico`); Damascene quote *carbo ignitus*; scholion *Carlostadio* (OCR `Carlesludio`/`Carlostadio` — PDF reads *Carlostadio*). Marginal rubrics in the right column (*Opinio haeretica*, *Reprobatur dupliciter*, *Conclusio*, *Ratio 1/2/3*, *Ad 1./2./3./4./5./6. oppos.*) are editorial side-notes, omitted from the body per corpus convention.
 
 **Settled 2026-12-23.** The scholion (pp. 218–219) agrees with the print, from the archive page image.
+
+**Settled 2026-12-23.** The notes of pp. 216-217 set at their printed places (they stood two places too early, notes 1 and 2 being those of the divisio), notes 10 and 11 of p. 217 put in, and small errors in five others corrected, from the archive page image.
