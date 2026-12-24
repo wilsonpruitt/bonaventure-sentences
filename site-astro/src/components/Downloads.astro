@@ -1,0 +1,33 @@
+---
+import fs from "node:fs";
+import { books, tomeOf, ROMAN, span } from "../lib/data.mjs";
+import Base from "../layouts/Base.astro";
+const key = (b) => (b.slug === "sentences" ? `sentences-${b.id}` : b.slug);
+const file = (b, l) => {
+  const p = `pdf/bonaventure-${key(b)}-${l}.pdf`;
+  return fs.existsSync(`public/${p}`) ? { href: `/${p}`, mb: (fs.statSync(`public/${p}`).size / 1e6).toFixed(1) } : null;
+};
+const tomes = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((t) => [t, books.filter((b) => tomeOf(b) === t)]);
+---
+<Base title="Download PDFs, St. Bonaventure" here="/downloads">
+  <main id="text" class="home">
+    <h1>Download as PDF</h1>
+    <p class="lede">One English and one Latin PDF for each work. Page numbers in brackets mark the printed Quaracchi pages, and the editors’ notes stand at the foot of each page.</p>
+    {tomes.map(([t, list]) => (
+      <section class="kind">
+        <h2>Quaracchi volume {ROMAN[t]}</h2>
+        <ul class="dl">
+          {list.map((b) => {
+            const en = file(b, "english"), la = file(b, "latin");
+            return (
+              <li>
+                <a href={b.path}>{b.slug === "sentences" ? `Commentary on the Sentences, ${b.titleEn}` : b.titleEn}</a>
+                <span>{en && <a href={en.href}>English, {en.mb} MB</a>}{la && <a href={la.href}>Latin, {la.mb} MB</a>}</span>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </main>
+</Base>

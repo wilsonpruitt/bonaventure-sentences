@@ -4,7 +4,7 @@
 Uses the page-marker, footnote and heading code of build-latin-pdf.py and
 build-english-pdf.py; only the cover and the file name differ from a tome.
 
-    python3 tools/build-work-pdf.py breviloquium
+    python3 tools/build-work-pdf.py breviloquium     # or: sentences-1, or: all
     -> site-astro/public/pdf/bonaventure-breviloquium-{english,latin}.pdf
 """
 import importlib.util
@@ -30,6 +30,33 @@ blp = bep.blp
 OUT = REPO / "site-astro" / "public" / "pdf"
 
 
+def key(book):
+    """File key: the slug, except the four Sentences books, which share one."""
+    return f"sentences-{book['id']}" if book["slug"] == "sentences" else book["slug"]
+
+
+TYPE_RANK = {"littera": 0, "littera-magistri": 0, "divisio": 1, "dubia": 3}
+
+
+def printed_order(book):
+    """Same rule as site-astro/src/lib/data.mjs: in a distinction with more than one
+    pars, rank by first printed page, then pars, then type, so each pars closes
+    before the next opens (content.json ranks type first)."""
+    if book["slug"] != "sentences":
+        return book
+    for d in book["distinctions"]:
+        qs = d["questions"]
+        if d["id"] == 0 or not any((q.get("pars") or 0) > 1 for q in qs):
+            continue
+
+        def k(iq):
+            i, q = iq
+            return ((q.get("pages") or [0])[0], q.get("pars") or (99 if q["type"] == "dubia" else 0),
+                    TYPE_RANK.get(q["type"], 2), q.get("articulus") or 0, q.get("quaestio") or 0, i)
+        d["questions"] = [q for _, q in sorted(enumerate(qs), key=k)]
+    return book
+
+
 def build(book, lang):
     tome = book.get("tome", book["id"])
     roman = blp.ROMAN[tome]
@@ -50,7 +77,7 @@ def build(book, lang):
         sub = f"Tomus {roman}, pp. {book['pages'][0]}–{book['pages'][1]}"
     assert "$worktitle$" in tpl, "cover text changed in the tome template"
     OUT.mkdir(parents=True, exist_ok=True)
-    pdf = OUT / f"bonaventure-{book['slug']}-{lang}.pdf"
+    pdf = OUT / f"bonaventure-{key(book)}-{lang}.pdf"
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         (t / "text.md").write_text(md)
@@ -69,10 +96,15 @@ def build(book, lang):
 
 def main():
     data = json.loads(blp.CONTENT.read_text())
-    for slug in sys.argv[1:]:
-        book = next(b for b in data if b["slug"] == slug)
+    args = sys.argv[1:]
+    books = data if args == ["all"] else [b for b in data if key(b) in args]
+    for book in books:
+        printed_order(book)
         for lang in ("english", "latin"):
-            build(book, lang)
+            try:
+                build(book, lang)
+            except Exception as e:  # keep going; report at the end
+                print(f"FAILED {key(book)} {lang}: {e}", flush=True)
 
 
 if __name__ == "__main__":

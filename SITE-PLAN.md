@@ -282,10 +282,16 @@ work also builds but has not been looked at. Measured 2026-12-23:
 
 **Left to do, in order.**
 - [x] **6a.** Wilson's verdict on the prototype: yes to the direction, and the plainer look works well (2026-12-23).
-- [ ] **6b. PDFs.** `tools/build-work-pdf.py <slug>` makes a work's English and Latin pair (Breviloquium done). Run it
-      for all 57 works, read a sample of the *Sentences* (the English builder has never run on them), then volumes
-      I–IX. Latin tomes 1–5 in `export/pdf/` predate the December repairs: rebuild, never publish. Host on R2 beside
-      the bulk export, not on Vercel.
+- [x] **6b. PDFs, built 2026-12-23.** `python3 tools/build-work-pdf.py all` makes all 57 works in English and Latin
+      (114 files, 192 MB, `site-astro/public/pdf/`, gitignored) in about 12 minutes; no failures. Word count of every
+      PDF is 96-107 % of the source's (the extra is covers, contents, headers). The English builder had never run on
+      the *Sentences*; it did, and the PDFs now follow printed order (the tome builders still use the scrambled order
+      of `content.json`: do not use them). The prototype has a `/downloads` page and PDF links on each work page.
+      Sentences PDFs are keyed `sentences-1`..`sentences-4`.
+      - [ ] Read a few pages of a few works in each language (only *Breviloquium*, *Sentences* I d. 3 and a sermon
+            page read so far). Footnote numbers run continuously through a whole file (to 760+ in *Sentences* I).
+      - [ ] Whole-volume PDFs for V-IX (I-IV are already single works): optional, concatenate or rebuild.
+      - [ ] Host on R2 beside the bulk export, not on Vercel. Uploading is outward-facing: needs Wilson's OK.
 - [ ] **6c. Carry over:** Scripture (split by chapter), Authorities, Search (Pagefind), About, Progress, Rights,
       Export, go-to box, cite-a-selection, cited-by and authorities panels, attribution notes on doubtful pieces, the
       *Lignum vitae* plate, JSON and plain-text siblings, `/tome/N/page/M`, sitemap, robots, llms.txt, JSON-LD, Open
