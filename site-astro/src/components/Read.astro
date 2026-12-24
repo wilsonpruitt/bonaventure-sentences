@@ -3,6 +3,7 @@ import { ROMAN, tomeOf, sequence, pagesOf, unitName, unitPlace, shortBook, split
 import { renderUnit, renderNotes } from "../lib/text.mjs";
 import { chunkStatus } from "../lib/attribution.mjs";
 import CiteBar from "../components/CiteBar.astro";
+import PlateFigure from "../components/PlateFigure.astro";
 import Links from "../components/Links.astro";
 import Base from "../layouts/Base.astro";
 const { book, dist, path, units } = Astro.props;
@@ -72,6 +73,7 @@ const url = `bonaventure.wrootpress.com${path}`;
         <section class="unit">
           {many && <h2 class="unit-h" id={x.id}>{unitPlace(x.q)}<span>{x.q.titleEn}</span></h2>}
           {chunkStatus(x.q) && <p class="attr">{chunkStatus(x.q).line}</p>}
+          {book.plate && book.plate.chunk === x.q.id && <PlateFigure plate={book.plate} />}
           <div class="rows" set:html={x.html} />
           <section class="notes" set:html={x.notes} />
           <Links id={x.q.id} />

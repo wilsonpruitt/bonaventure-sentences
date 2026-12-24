@@ -1,0 +1,20 @@
+---
+// An edition plate (Vol VIII ruling 78): the image, its origin line, and the plate's text as printed and translated.
+const { plate, searchable = true } = Astro.props;
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const inline = (t) => esc(t).replace(/\*([^*]+)\*/g, "<em>$1</em>").replace(/`([^`]+)`/g, "$1");
+const cell = (t) => { const p = t.split(" · "); return p.length === 1 ? inline(t) : p.map((x) => `<span class="plate-leaf">${inline(x)}</span>`).join(""); };
+---
+<figure class="plate" {...(searchable ? {} : { "data-pagefind-ignore": "all" })}>
+  <a href={plate.src} class="plate-link" title="Open the full-size image"><img src={plate.srcSmall} srcset={`${plate.srcSmall} ${plate.widthSmall}w, ${plate.src} ${plate.width}w`} sizes="(max-width: 620px) 100vw, 480px" width={plate.width} height={plate.height} alt={plate.alt} loading="lazy" decoding="async" /></a>
+  <figcaption><p class="plate-title">{plate.title}</p><p>{plate.origin}</p><p><a href={plate.src}>Open the full-size image</a></p></figcaption>
+  <details open>
+    <summary>The text of the plate, as printed, with translation</summary>
+    {plate.transcription.map((t, ti) => (
+      <div class="plate-wrap"><table>
+        <thead><tr>{t.header.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{t.rows.map((r) => <tr>{r.map((c, ci) => <td lang={ci === 2 ? "en" : ci === 1 || ti === 1 ? "la" : undefined} set:html={cell(c)} />)}</tr>)}</tbody>
+      </table></div>
+    ))}
+  </details>
+</figure>

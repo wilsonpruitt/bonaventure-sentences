@@ -1,6 +1,7 @@
 ---
 import fs from "node:fs";
 const base = import.meta.env.PUBLIC_PDF_BASE ?? "/pdf";
+import PlateFigure from "./PlateFigure.astro";
 import { chunkStatus } from "../lib/attribution.mjs";
 import { ROMAN, tomeOf, subjectOf, divisionName, pagesOf, splitTitle, unitName, unitPlace, span, words } from "../lib/data.mjs";
 import Base from "../layouts/Base.astro";
@@ -30,6 +31,7 @@ const heading = (d) => {
       <a class="go" href={pages[0].path}>Start reading</a>
       {pdf.map((p) => <a href={p.href}>{p.label} PDF, {p.mb} MB</a>)}
     </p>
+    {book.plate && <PlateFigure plate={book.plate} searchable={false} />}
     {sent ? (
       <ol class="dists">
         {book.distinctions.map((d) => {

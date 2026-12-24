@@ -132,3 +132,9 @@ blockquote { padding-left: 1.4rem; } .verse span { display: block; }
 @media print { .top, aside, .views, .pn, .foot { display: none; } .read { display: block; } }
 
 .divs h2 a { color: var(--rubric); }
+
+.plate { margin: 1.5rem 0 2rem; } .plate-link { display: block; max-width: 480px; margin: 0 auto; } .plate img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.plate figcaption { max-width: 40rem; margin: .75rem auto 0; color: var(--soft); font-size: 1.0625rem; } .plate figcaption p + p { margin-top: .3rem; } .plate-title { color: var(--ink); }
+.plate details { max-width: 48rem; margin: .75rem auto 0; } .plate summary { cursor: pointer; color: var(--rubric); margin-bottom: .5rem; } .plate-wrap { overflow-x: auto; margin-bottom: 1rem; }
+.plate table { width: 100%; border-collapse: collapse; } .plate th, .plate td { text-align: left; vertical-align: top; padding: .35rem .5rem; border-bottom: 1px solid var(--rule); } .plate th { font-weight: 500; } .plate td[lang="la"] { font-style: italic; } .plate-leaf { display: block; }
+@media (max-width: 620px) { .plate table, .plate thead, .plate tbody, .plate tr, .plate td { display: block; } .plate thead { display: none; } .plate tr { border-bottom: 1px solid var(--rule); padding: .35rem 0; } .plate td { border: 0; padding: .15rem 0; } }
