@@ -293,9 +293,8 @@ work also builds but has not been looked at. Measured 2026-12-23:
       - [ ] Read a few pages of a few works in each language (only *Breviloquium*, *Sentences* I d. 3 and a sermon
             page read so far).
       - [ ] Whole-volume PDFs for V-IX (I-IV are already single works): optional, concatenate or rebuild.
-      - [ ] **Host on R2** beside the bulk export, not on Vercel. Approved by Wilson, but wrangler's login has expired:
-            he runs `npx wrangler login`, then `tools/upload-pdfs-r2.sh`. Production build: `pnpm build:prod`
-            (points the PDF links at R2, drops `dist/pdf`, lifts `noindex`).
+      - [x] **Hosted on R2** 2026-12-24: 114 files under `bonaventure/pdf/`, public URLs return 200 `application/pdf`.
+            Production build: `pnpm build:prod` (links to R2, drops `dist/pdf`, lifts `noindex`).
 - [ ] **6c. Carry over** (started 2026-12-23). Done, all built and link-checked (213,291 internal links, 35,928 to
       footnotes, none broken): Scripture (by book and chapter), Authorities (index, author, work), Search (Pagefind,
       volume filter) and the go-to box on `/search`, About, Rights, Export, Progress, the cited-by and authorities
