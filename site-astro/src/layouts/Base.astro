@@ -3,7 +3,8 @@ import "@fontsource-variable/eb-garamond";
 import "@fontsource-variable/eb-garamond/wght-italic.css";
 import "../styles/site.css";
 import roman from "@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-normal.woff2?url";
-const { title, description, here = "" } = Astro.props;
+const { title, description, here = "", jsonLd } = Astro.props;
+const prod = import.meta.env.PUBLIC_NOINDEX === "0"; // analytics and the shelf strip load only in the production build
 const LIVE = "https://bonaventure.wrootpress.com";
 const url = new URL(Astro.url.pathname, LIVE).href;
 const desc = description ?? "English translation of St. Bonaventure’s Opera Omnia from the Quaracchi critical edition, with the Latin alongside, the editors’ notes, and PDFs of every work.";
@@ -20,6 +21,7 @@ const nav = [["/", "Works"], ["/downloads", "PDFs"], ["/scripture", "Scripture"]
     <meta property="og:title" content={title} /><meta property="og:description" content={desc} /><meta property="og:url" content={url} />
     <meta property="og:image" content={`${LIVE}/og.png`} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="St. Bonaventure, Opera Omnia: English translation of the Quaracchi edition" />
     <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <title>{title}</title>
     <meta name="description" content={desc} />
     <link rel="preload" href={roman} as="font" type="font/woff2" crossorigin />
@@ -42,5 +44,6 @@ const nav = [["/", "Works"], ["/downloads", "PDFs"], ["/scripture", "Scripture"]
     <footer class="foot">
       <p>English translation, notes and encoding © 2026 Wilson Pruitt, <a href="/rights">CC BY-NC 4.0</a>. The Quaracchi Latin is in the public domain. <a href="/export">Bulk export</a></p>
     </footer>
+    {prod && <><script defer src="/_vercel/insights/script.js"></script><script defer src="https://wrootpress.com/shelves.js"></script></>}
   </body>
 </html>

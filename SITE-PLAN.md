@@ -302,9 +302,13 @@ work also builds but has not been looked at. Measured 2026-12-23:
       (`og.png` copied), `vercel.json` redirects (`scripts/build-redirects.mjs`: the 210 old `/browse` rules plus 268
       for sermons that now share a page). Words on About/Rights/Export are the live site's, carried over
       mechanically. Still to do:
-      - [ ] Cite-a-selection (`cite-box`), the *Lignum vitae* plate (`PlateFigure`), JSON-LD, `/tome/N/page/M` stubs
-            (the go-to box already resolves printed pages), analytics, the support section (Stripe payment links:
-            Wilson's call), the very long units (up to 19,591 words).
+      - [x] 2026-12-24: cite bar (Chicago/APA/MLA by paragraph), *Lignum vitae* plate, JSON-LD, analytics and
+            shelf strip (production build only), `/tome/N/page/M` stubs (7,049, `scripts/build-page-stubs.mjs`),
+            404 page. Support section dropped by ruling.
+      - [x] Very long units: not split. Largest page is 110 KB gzipped (*De perfectione evangelica* q. 2 a. 2,
+            19.9k words); median 8.6 KB. Splitting would change addresses for no real gain.
+      - Known data flaw, not chased: Sentences IV d. 6 (littera) has a stray `### Printed page 134` inside an
+        apparatus entry in `content.json`; it prints as written.
       - [x] **Siblings decision (dropped, confirmed).** The live site serves a `.json` and a `.plain.txt` beside every page (149 MB).
             The prototype drops them: bulk export and PDFs cover the same use. `llms.txt` was changed to match.
             Wilson to confirm, or they can be generated.
@@ -312,9 +316,12 @@ work also builds but has not been looked at. Measured 2026-12-23:
             `/about`); donation section dropped (appeal complete); About rewritten as tentative copy (all nine volumes done;
             Vol IX English not second-read; whole-volume PDFs on request to wilson@wrootlabs.com).
       - [ ] Remove `noindex`: automatic in `pnpm build:prod` (`PUBLIC_NOINDEX=0`); `pnpm build` stays noindex.
-- [ ] **6d. Addresses.** Every address live today must answer: redirects for merged sermon pages and any split unit,
-      checked against the deployed list.
-- [ ] **6e. Look at every work** once, on desktop and phone.
+- [x] **6d. Addresses, checked 2026-12-24.** Every page address on the live site answers in the new build or by a redirect
+      in `vercel.json` (481 rules: old `/browse`, `/tome/5`-`10`, sermons that now share a page). The only ones that do
+      not are the 3,048 `.json` and `.plain.txt` copies, dropped by ruling.
+- [x] **6e. Looked at every work, 2026-12-24.** Automated sweep of 201 pages (a work page and first, middle and last
+      reading page of all 57) at 390 and 1280 px: no overflow, all titled. Whole-site scan for raw markup found and fixed
+      4 parser faults. Eyes on: John, merged sermons (phone), *Lignum vitae*, *Breviloquium*, *Sentences* I.
 - [ ] **6f. Switch.** Deploy is its own OK.
 
 ## Model plan (per `reference_model-prudence-rubric`)

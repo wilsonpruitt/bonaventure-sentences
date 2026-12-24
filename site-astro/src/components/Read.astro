@@ -28,8 +28,22 @@ const ctx = (s) => (s.book.id !== book.id ? s.book.titleEn : s.dist.id !== dist.
 const side = pagesOf(book, dist);
 let part;
 const url = `bonaventure.wrootpress.com${path}`;
+const verdict = units.length === 1 ? chunkStatus(units[0]) : null;
+const jsonLd = {
+  "@context": "https://schema.org", "@type": "CreativeWork", "@id": `https://${url}`, url: `https://${url}`, name: title,
+  ...(book.attribution === "dubium"
+    ? { disambiguatingDescription: "Printed in the Appendix of Tome VII of the Quaracchi Opera Omnia of St. Bonaventure as at the least doubtful (saltem dubium)." }
+    : verdict ? { disambiguatingDescription: verdict.line } : { author: { "@type": "Person", name: "St. Bonaventure" } }),
+  translator: { "@type": "Organization", name: "Wroot Press" },
+  publisher: { "@type": "Organization", name: "Wroot Press", url: "https://bonaventure.wrootpress.com" },
+  inLanguage: ["en", "la"],
+  isBasedOn: { "@type": "Book", name: "Opera Omnia (Quaracchi critical edition)", volumeNumber: tomeOf(book) },
+  isPartOf: { "@type": "Collection", "@id": `https://bonaventure.wrootpress.com${book.path}` },
+  license: "https://creativecommons.org/licenses/by-nc/4.0/",
+  dateModified: new Date().toISOString().slice(0, 10),
+};
 ---
-<Base title={`${title}, St. Bonaventure`}>
+<Base title={`${title}, St. Bonaventure`} jsonLd={jsonLd}>
   <div class="read">
     <aside>
       <details open>

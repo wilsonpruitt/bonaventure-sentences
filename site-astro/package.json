@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev --port 4420",
-    "build": "node scripts/build-goto.mjs && astro build && pagefind --site dist",
+    "build": "node scripts/build-goto.mjs && astro build && node scripts/build-page-stubs.mjs && pagefind --site dist",
     "preview": "astro preview --port 4420",
     "check-text": "node scripts/check-text.mjs",
-    "build:prod": "node scripts/build-goto.mjs && PUBLIC_NOINDEX=0 PUBLIC_PDF_BASE=https://pub-f3e5babb712240c981d8afc263f23ecf.r2.dev/bonaventure/pdf astro build && rm -rf dist/pdf && pagefind --site dist"
+    "build:prod": "node scripts/build-goto.mjs && PUBLIC_NOINDEX=0 PUBLIC_PDF_BASE=https://pub-f3e5babb712240c981d8afc263f23ecf.r2.dev/bonaventure/pdf astro build && node scripts/build-page-stubs.mjs && rm -rf dist/pdf && pagefind --site dist"
   },
   "dependencies": {
     "@fontsource-variable/eb-garamond": "^5.0.0",
