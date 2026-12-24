@@ -1,0 +1,35 @@
+---
+import { loadBook, verseLabel, locusHref } from "../lib/scripture.mjs";
+import Base from "../layouts/Base.astro";
+const { slug, chapter } = Astro.props;
+const b = loadBook(slug);
+const ch = b.chapters.find((c) => c.chapter === chapter);
+const i = b.chapters.indexOf(ch);
+// Verse citations in verse order; chapter-only ones, which name no verse, after them.
+const loci = ch.loci.map((l, k) => [l, k]).sort(([a, x], [b2, y]) => (a.verse ?? 9999) - (b2.verse ?? 9999) || (a.verseEnd ?? 0) - (b2.verseEnd ?? 0) || x - y).map(([l]) => l);
+const [prev, next] = [b.chapters[i - 1], b.chapters[i + 1]];
+const name = b.unnumbered ? `${b.nameEn}` : b.nameEn;
+---
+<Base title={`${name} ${chapter}, Index of Scripture, St. Bonaventure`} here="/scripture">
+  <main id="text" class="work">
+    <p class="crumb"><a href="/scripture">Index of Scripture</a> / <a href={`/scripture/${slug}`}>{b.nameEn}</a></p>
+    <h1>{name} {chapter}</h1>
+    <p class="facts">{ch.loci.length} citation{ch.loci.length === 1 ? "" : "s"}.</p>
+    <ol class="loci">
+      {loci.map((l) => (
+        <li>
+          <span class="n">{verseLabel(l)}</span>
+          <div>
+            <a href={locusHref(l)}>{l.title}</a>
+            <small>{l.work}, {l.division}; in the {l.where}{l.viaIbid && "; verse inherited from the preceding citation (ibid.)"}{l.tier === "C" && "; chapter only"}</small>
+            {l.snippet && <em>{l.snippet}</em>}
+          </div>
+        </li>
+      ))}
+    </ol>
+    <nav class="pn" aria-label="Chapters">
+      {prev ? <a rel="prev" href={`/scripture/${slug}/${prev.chapter}`}><small>Previous</small>{b.nameEn} {prev.chapter}</a> : <span />}
+      {next && <a rel="next" href={`/scripture/${slug}/${next.chapter}`}><small>Next</small>{b.nameEn} {next.chapter}</a>}
+    </nav>
+  </main>
+</Base>

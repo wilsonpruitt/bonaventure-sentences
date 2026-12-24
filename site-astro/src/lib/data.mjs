@@ -130,3 +130,27 @@ export function subjectOf(d) {
   return got.length ? { kind: "printed", text: [...new Set(got)] } : { kind: "none", text: [] };
 }
 export { conclusio };
+
+// --- Where a unit lives ----------------------------------------------------------
+// Sermons share pages, so a link to a unit may need a fragment. Anything that links
+// by the live address (Scripture and authority indexes, cross-references) goes through here.
+let unitMap;
+export function hrefOfUnit(unitPath) {
+  if (!unitMap) {
+    unitMap = new Map();
+    for (const p of allPages()) p.units.forEach((q, i) => unitMap.set(q.path, i ? `${p.path}#s${i + 1}` : p.path));
+  }
+  return unitMap.get(unitPath);
+}
+
+/** A live-site address with its fragment (`/x/y#fn-9`) -> the address in this site. A unit that shares
+ *  a page keeps its anchors, namespaced by its position on the page (`s2.`). */
+export function hrefOfLocus(url) {
+  const [base, frag] = url.split("#");
+  const h = hrefOfUnit(base);
+  if (!h) return url;
+  const [page, unit] = h.split("#");
+  if (!frag) return h;
+  const ns = unit ? `${unit}.` : "";
+  return `${page}#${frag.startsWith("fn-") ? `fn-${ns}${frag.slice(3)}` : ns + frag}`;
+}

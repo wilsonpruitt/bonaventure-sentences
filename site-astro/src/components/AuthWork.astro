@@ -1,0 +1,22 @@
+---
+import { loadAuthor, locusHref, locusLabel, UNASSIGNED } from "../lib/authorities.mjs";
+import Base from "../layouts/Base.astro";
+const { id, work } = Astro.props;
+const a = loadAuthor(id);
+const w = a.works.find((x) => x.id === work);
+const title = w.id === UNASSIGNED ? "Unidentified work" : w.la;
+const cited = w.loci.filter((l) => l.role === "cited"), same = w.loci.filter((l) => l.role === "same-passage");
+const groups = [[same.length ? "Cited" : null, cited], ["On the same passage", same]].filter((g) => g[1].length);
+---
+<Base title={`${a.en}, ${title}, Index of Authorities, St. Bonaventure`} here="/authorities">
+  <main id="text" class="work">
+    <p class="crumb"><a href="/authorities">Index of Authorities</a> / <a href={`/authorities/${id}`}>{a.en}</a></p>
+    <h1>{w.id === UNASSIGNED ? title : <em>{title}</em>}</h1>
+    <p class="facts">{a.en}. {w.count} reference{w.count === 1 ? "" : "s"}{w.pseudo && ", attributed"}. Loci stand as Quaracchi prints them, in the order of the work cited; each entry opens Bonaventure’s passage at the footnote.</p>
+    {groups.map(([h, list]) => (
+      <section>{h && <h2 class="sub">{h}</h2>}<ol class="loci wide">{list.map((l) => (
+        <li><span class="n">{locusLabel(l)}</span><div><a href={locusHref(l)}>{l.title}</a><small>{l.work}, {l.division}{l.named && "; named in the text"}{l.inherited && "; work inherited from the preceding citation (loc. cit.)"}{l.pseudo && "; attributed"}</small></div></li>
+      ))}</ol></section>
+    ))}
+  </main>
+</Base>

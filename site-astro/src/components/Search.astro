@@ -1,0 +1,102 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Search, St. Bonaventure" here="/search">
+  <main id="text" class="home search">
+    <h1>Search</h1>
+    <form id="goto" class="box" role="search" aria-label="Go to a citation">
+      <label for="goto-q">Go to a citation</label>
+      <div class="inrow"><input id="goto-q" autocomplete="off" spellcheck="false" placeholder="II Sent. d. 38 a. 1 q. 2 · Itiner. c. 4 · tom. V pag. 300" /><button>Go</button></div>
+      <p class="eg">Quaracchi forms:
+        <button type="button">I Sent. d. 3 p. 1 a. 1 q. 2</button>
+        <button type="button">Brevil. p. V c. 6</button>
+        <button type="button">Collat. in Ioan. coll. 18</button>
+        <button type="button">tom. VI pag. 567</button></p>
+      <div id="goto-out" aria-live="polite"></div>
+    </form>
+    <form id="find" class="box" role="search" aria-label="Search the text">
+      <label for="find-q">Search the text</label>
+      <p class="hint">Searches the Latin and English of every page and the editors’ notes. Put a phrase in quotation marks to match it exactly.</p>
+      <div class="inrow"><input id="find-q" autocomplete="off" placeholder="veritas, “lumen gloriae”, light of glory" /><select id="find-t" aria-label="Limit to a volume"><option value="">All volumes</option></select><button>Search</button></div>
+      <p id="find-status" class="hint" aria-live="polite"></p>
+      <ol id="find-out" class="hits"></ol>
+      <p><button type="button" id="more" hidden>Show more</button></p>
+    </form>
+  </main>
+</Base>
+<script>
+  import { goTo, type GotoData } from "../lib/goto";
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  // --- Go to a citation ---------------------------------------------------
+  let data: Promise<GotoData> | undefined;
+  const load = () => (data ??= fetch("/goto.json").then((r) => r.json()));
+  // A unit that shares its page with others keeps anchors namespaced by position (`s2.`).
+  const target = (path: string, anchor?: string) => {
+    if (!anchor) return path;
+    const [page, unit] = path.split("#");
+    return `${page}#${unit ? `${unit}.` : ""}${anchor}`;
+  };
+  async function go(text: string) {
+    if (!text.trim()) return;
+    const r = goTo(text, await load());
+    const out = $("goto-out");
+    out.replaceChildren();
+    if (r.kind === "chunk") location.href = target(r.path, r.anchor);
+    else if (r.kind === "level") location.href = r.path;
+    else if (r.kind === "none") out.textContent = `${r.label}.`;
+    else {
+      out.append(`${r.label} names more than one passage:`);
+      const ul = document.createElement("ul");
+      for (const o of r.options) { const li = document.createElement("li"), a = document.createElement("a"); a.href = o.path; a.textContent = o.path; li.append(a); ul.append(li); }
+      out.append(ul);
+    }
+  }
+  $("goto").addEventListener("submit", (e) => { e.preventDefault(); go($<HTMLInputElement>("goto-q").value); });
+  document.querySelectorAll<HTMLButtonElement>(".eg button").forEach((b) => b.addEventListener("click", () => { $<HTMLInputElement>("goto-q").value = b.textContent!; go(b.textContent!); }));
+
+  // --- Full text (Pagefind) -------------------------------------------------
+  type Data = { url: string; excerpt: string; meta: { title?: string; context?: string } };
+  type Hit = { data: () => Promise<Data> };
+  let pf: any, hits: Hit[] = [], shown = 0;
+  const status = $("find-status"), out = $<HTMLOListElement>("find-out"), more = $<HTMLButtonElement>("more");
+  const clean = (u: string) => u.replace(/\.html$/, "").replace(/\/index$/, "/");
+  const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"];
+  async function boot() {
+    if (pf) return pf;
+    try {
+      const path = "/pagefind/pagefind.js";
+      pf = await import(/* @vite-ignore */ path);
+      await pf.init();
+      const f = await pf.filters();
+      const sel = $<HTMLSelectElement>("find-t");
+      Object.keys(f.tome ?? {}).sort((a, b) => ROMAN.indexOf(a.replace("Volume ", "")) - ROMAN.indexOf(b.replace("Volume ", ""))).forEach((t) => sel.append(new Option(t, t)));
+    } catch { status.textContent = "The search index is built with the site and is not available in development."; }
+    return pf;
+  }
+  async function page() {
+    const next = await Promise.all(hits.slice(shown, shown + 20).map((h) => h.data()));
+    shown += next.length;
+    for (const r of next) {
+      const li = document.createElement("li"), a = document.createElement("a"), s = document.createElement("small"), p = document.createElement("p");
+      a.href = clean(r.url); a.textContent = r.meta.title ?? r.url; s.textContent = r.meta.context ?? "";
+      p.innerHTML = r.excerpt; // the site's own index: only <mark> tags
+      li.append(a, s, p); out.append(li);
+    }
+    more.hidden = shown >= hits.length;
+  }
+  $("find").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const q = $<HTMLInputElement>("find-q").value.trim(), t = $<HTMLSelectElement>("find-t").value;
+    out.replaceChildren(); shown = 0; more.hidden = true;
+    if (!q) { status.textContent = ""; return; }
+    status.textContent = "Searching…";
+    if (!(await boot())) return;
+    const res = await pf.search(q, t ? { filters: { tome: t } } : undefined);
+    hits = res.results;
+    status.textContent = hits.length ? `${hits.length.toLocaleString("en-US")} result${hits.length === 1 ? "" : "s"}` : `No results for “${q}”.`;
+    await page();
+  });
+  more.addEventListener("click", page);
+  boot();
+</script>

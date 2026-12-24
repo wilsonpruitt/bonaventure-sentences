@@ -1,12 +1,13 @@
 ---
 import fs from "node:fs";
+const base = import.meta.env.PUBLIC_PDF_BASE ?? "/pdf";
 import { ROMAN, tomeOf, subjectOf, divisionName, pagesOf, splitTitle, unitName, unitPlace, span, words } from "../lib/data.mjs";
 import Base from "../layouts/Base.astro";
 const { book } = Astro.props;
 const sent = book.slug === "sentences";
 const pages = book.distinctions.flatMap((d) => pagesOf(book, d));
 const pdf = ["english", "latin"].map((l) => [l, `pdf/bonaventure-${sent ? `sentences-${book.id}` : book.slug}-${l}.pdf`]).filter(([, p]) => fs.existsSync(`public/${p}`))
-  .map(([l, p]) => ({ label: l === "english" ? "English" : "Latin", href: `/${p}`, mb: (fs.statSync(`public/${p}`).size / 1e6).toFixed(1) }));
+  .map(([l, p]) => ({ label: l === "english" ? "English" : "Latin", href: `${base}/${p.replace("pdf/", "")}`, mb: (fs.statSync(`public/${p}`).size / 1e6).toFixed(1) }));
 const roman = (d) => { const m = d.title.match(/^(Pars|Capitulum|Collatio|Quaestio) ([IVXLC]+)(?::\s*(.*))?$/); return m; };
 const EN = { Pars: "Part", Capitulum: "Chapter", Collatio: "Collation", Quaestio: "Question" };
 const heading = (d) => {

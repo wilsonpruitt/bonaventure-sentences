@@ -75,6 +75,11 @@ def build(book, lang):
         title = book["titleLa"]
         doc, run = f"S. Bonaventurae {title} (Latin)", f"S. Bonaventurae {title}"
         sub = f"Tomus {roman}, pp. {book['pages'][0]}–{book['pages'][1]}"
+    # Footnotes restart at every level-1 and level-2 heading (distinction, part, chapter),
+    # as Quaracchi's do, instead of running to 700+ through a whole book.
+    for lvl, head in ((1, "#show heading.where(level: 1): it => { pagebreak(weak: true);"), (2, "#show heading.where(level: 2): it => { v(1.4em);")):
+        assert head in tpl, f"level-{lvl} heading rule changed in the tome template"
+        tpl = tpl.replace(head, head.replace("{ ", "{ counter(footnote).update(0); ", 1))
     assert "$worktitle$" in tpl, "cover text changed in the tome template"
     OUT.mkdir(parents=True, exist_ok=True)
     pdf = OUT / f"bonaventure-{key(book)}-{lang}.pdf"

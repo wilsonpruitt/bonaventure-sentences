@@ -52,10 +52,13 @@ const url = `bonaventure.wrootpress.com${path}`;
         </nav>
       </details>
     </aside>
-    <main id="text">
-      <p class="crumb"><a href={book.path}>{shortBook(book)}</a> / <a href={divHref}>{divName}</a></p>
-      <h1>{title}</h1>
-      <div class="bar">
+    <main id="text" data-pagefind-body>
+      <span data-pagefind-filter="tome" data-pagefind-ignore hidden>{`Volume ${ROMAN[tomeOf(book)]}`}</span>
+      <span data-pagefind-filter="work" data-pagefind-ignore hidden>{shortBook(book)}</span>
+      <span data-pagefind-meta="context" data-pagefind-ignore hidden>{`${shortBook(book)} · ${divName}`}</span>
+      <p class="crumb" data-pagefind-ignore><a href={book.path}>{shortBook(book)}</a> / <a href={divHref}>{divName}</a></p>
+      <h1 data-pagefind-meta="title">{title}</h1>
+      <div class="bar" data-pagefind-ignore>
         <p>{place && `${place.charAt(0).toUpperCase()}${place.slice(1)}. `}Quaracchi {ROMAN[tomeOf(book)]}, {range}</p>
         <div class="views" role="group" aria-label="Languages">
           <button data-set="both">Both</button><button data-set="en">English</button><button data-set="la">Latin</button>
@@ -68,10 +71,10 @@ const url = `bonaventure.wrootpress.com${path}`;
           <section class="notes" set:html={x.notes} />
         </section>
       ))}
-      <p class="cite">
+      <p class="cite" data-pagefind-ignore>
         <b>To cite:</b> Bonaventure, <em>{sent ? "Commentaria in quatuor libros Sententiarum" : book.titleLa}</em>, {sent ? `${ROMAN[book.id]}, ` : ""}{many ? units.map((q) => q.title)[0] + "–" + nums.at(-1) : units[0].title.replace(/\.$/, "")}, in <em>Opera Omnia</em> (Quaracchi), vol. {ROMAN[tomeOf(book)]}, {range}. English: Wroot Press, {url}.
       </p>
-      <nav class="pn" aria-label="Reading order">
+      <nav class="pn" aria-label="Reading order" data-pagefind-ignore>
         {prev ? <a rel="prev" href={prev.path}><small>Previous{ctx(prev) && `: ${ctx(prev)}`}</small>{label(prev)}</a> : <span />}
         {next && <a rel="next" href={next.path}><small>Next{ctx(next) && `: ${ctx(next)}`}</small>{label(next)}</a>}
       </nav>

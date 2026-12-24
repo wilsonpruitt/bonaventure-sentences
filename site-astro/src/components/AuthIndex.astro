@@ -1,0 +1,20 @@
+---
+import { authors } from "../lib/authorities.mjs";
+import Base from "../layouts/Base.astro";
+const total = authors.reduce((n, a) => n + a.count, 0);
+const works = authors.reduce((n, a) => n + a.works.filter((w) => w.id !== "unassigned").length, 0);
+---
+<Base title="Index of Authorities, St. Bonaventure" here="/authorities">
+  <main id="text" class="home">
+    <h1>Index of Authorities</h1>
+    <p class="lede">The authors and works cited in the translated works: {total.toLocaleString("en-US")} references to {works} works by {authors.length} authors, each with the locus as Quaracchi prints it.</p>
+    <p class="facts">Attributions follow Quaracchi: a work now known to be by another hand is marked <em>attributed</em> where the editors themselves treat it so. A <b>citation</b> is a source Bonaventure or his editors point to; <b>on the same passage</b> lists the other doctors whom the editors cite on the same text (<em>S. Thom., hic</em>). The index is derived from the text and notes, not tagged by hand.</p>
+    <section class="kind">
+      <ul>
+        {authors.map((a) => (
+          <li><a href={`/authorities/${a.id}`}>{a.en}</a>{a.la !== a.en && <em lang="la">{a.la}</em>}<span>{a.cited.toLocaleString("en-US")}{a.samePassage > 0 && `, +${a.samePassage.toLocaleString("en-US")} on the same passage`}</span></li>
+        ))}
+      </ul>
+    </section>
+  </main>
+</Base>

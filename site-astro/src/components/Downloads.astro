@@ -1,11 +1,12 @@
 ---
 import fs from "node:fs";
+const base = import.meta.env.PUBLIC_PDF_BASE ?? "/pdf";
 import { books, tomeOf, ROMAN, span } from "../lib/data.mjs";
 import Base from "../layouts/Base.astro";
 const key = (b) => (b.slug === "sentences" ? `sentences-${b.id}` : b.slug);
 const file = (b, l) => {
   const p = `pdf/bonaventure-${key(b)}-${l}.pdf`;
-  return fs.existsSync(`public/${p}`) ? { href: `/${p}`, mb: (fs.statSync(`public/${p}`).size / 1e6).toFixed(1) } : null;
+  return fs.existsSync(`public/${p}`) ? { href: `${base}/${p.replace("pdf/", "")}`, mb: (fs.statSync(`public/${p}`).size / 1e6).toFixed(1) } : null;
 };
 const tomes = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((t) => [t, books.filter((b) => tomeOf(b) === t)]);
 ---

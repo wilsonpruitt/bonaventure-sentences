@@ -1,0 +1,16 @@
+---
+import { loadBook } from "../lib/scripture.mjs";
+import Base from "../layouts/Base.astro";
+const { slug } = Astro.props;
+const b = loadBook(slug);
+---
+<Base title={`${b.nameEn}, Index of Scripture, St. Bonaventure`} here="/scripture">
+  <main id="text" class="work">
+    <p class="crumb"><a href="/scripture">Index of Scripture</a></p>
+    <h1>{b.nameEn}</h1>
+    <p class="facts"><em lang="la">{b.nameLa}</em>. {b.count} citation{b.count === 1 ? "" : "s"}.{b.key === "Ps" && " Psalms follow the Vulgate numbering, one behind the Hebrew through most of the psalter."}{b.unnumbered && " These citations name the book without its numeral, so they are listed apart rather than assigned to one letter or the other."}</p>
+    <ol class="chaps">
+      {b.chapters.map((c) => <li><a href={`/scripture/${slug}/${c.chapter}`}><b>{c.chapter}</b><span>{c.loci.length}</span></a></li>)}
+    </ol>
+  </main>
+</Base>

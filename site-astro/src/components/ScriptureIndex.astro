@@ -1,0 +1,23 @@
+---
+import { books } from "../lib/scripture.mjs";
+import Base from "../layouts/Base.astro";
+const total = books.reduce((n, b) => n + b.count, 0);
+const groups = [["Old Testament", books.filter((b) => b.testament === "OT")], ["New Testament", books.filter((b) => b.testament === "NT")]];
+---
+<Base title="Index of Scripture, St. Bonaventure" here="/scripture">
+  <main id="text" class="home">
+    <h1>Index of Scripture</h1>
+    <p class="lede">Every scriptural citation in the translated works, {total.toLocaleString("en-US")} in all across {books.length} books. Psalms follow the Vulgate numbering, as the edition does, and books stand in Vulgate order.</p>
+    <p class="facts">The index is derived from the text and the Quaracchi notes, not tagged by hand. Bonaventure usually names a chapter without a verse, and the editors supply the verse in a footnote; where no verse can be recovered, the citation stays at the chapter and is not guessed.</p>
+    {groups.map(([name, list]) => (
+      <section class="kind">
+        <h2>{name}</h2>
+        <ul>
+          {list.map((b) => (
+            <li><a href={`/scripture/${b.slug}`}>{b.nameEn}</a>{b.unnumbered && <em>letter not stated</em>}<span>{b.count} in {b.chapters} chapter{b.chapters === 1 ? "" : "s"}</span></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </main>
+</Base>

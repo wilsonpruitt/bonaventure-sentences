@@ -1,0 +1,21 @@
+---
+import { loadAuthor, UNASSIGNED } from "../lib/authorities.mjs";
+import Base from "../layouts/Base.astro";
+const { id } = Astro.props;
+const a = loadAuthor(id);
+const works = a.works.filter((w) => w.id !== UNASSIGNED);
+const cited = works.filter((w) => w.cited > 0), same = works.filter((w) => w.samePassage > 0);
+const un = a.works.find((w) => w.id === UNASSIGNED);
+const sections = [["Works cited", null, cited, "cited"], ["On the same passage", `Places where the editors cite ${a.en} on the text Bonaventure is treating.`, same, "samePassage"]].filter((x) => x[2].length);
+---
+<Base title={`${a.en}, Index of Authorities, St. Bonaventure`} here="/authorities">
+  <main id="text" class="home">
+    <p class="crumb"><a href="/authorities">Index of Authorities</a></p>
+    <h1>{a.en}</h1>
+    <p class="facts">{a.la !== a.en && <><em lang="la">{a.la}</em>. </>}{a.count.toLocaleString("en-US")} reference{a.count === 1 ? "" : "s"}.</p>
+    {sections.map(([h, note, list, k]) => (
+      <section class="kind"><h2>{h}</h2>{note && <p class="facts">{note}</p>}<ul>{list.map((w) => <li><a href={`/authorities/${id}/${w.id}`}><em>{w.la}</em>{w.pseudo && " (attributed)"}</a><span>{w[k]}</span></li>)}</ul></section>
+    ))}
+    {un && <section class="kind"><h2>Work not identified</h2><p class="facts">References that name {a.en} but no work the index can identify. They are listed, not guessed.</p><ul><li><a href={`/authorities/${id}/${UNASSIGNED}`}>Unidentified work</a><span>{un.count}</span></li></ul></section>}
+  </main>
+</Base>
