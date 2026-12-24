@@ -297,18 +297,20 @@ work also builds but has not been looked at. Measured 2026-12-23:
             Production build: `pnpm build:prod` (links to R2, drops `dist/pdf`, lifts `noindex`).
 - [ ] **6c. Carry over** (started 2026-12-23). Done, all built and link-checked (213,291 internal links, 35,928 to
       footnotes, none broken): Scripture (by book and chapter), Authorities (index, author, work), Search (Pagefind,
-      volume filter) and the go-to box on `/search`, About, Rights, Export, Progress, the cited-by and authorities
+      volume filter) and the go-to box on `/search`, About, Rights, Export, the cited-by and authorities
       panels on reading pages, attribution notes on doubtful pieces, sitemap, robots, llms.txt, Open Graph tags
       (`og.png` copied), `vercel.json` redirects (`scripts/build-redirects.mjs`: the 210 old `/browse` rules plus 268
-      for sermons that now share a page). Words on About/Rights/Export/Progress are the live site's, carried over
+      for sermons that now share a page). Words on About/Rights/Export are the live site's, carried over
       mechanically. Still to do:
       - [ ] Cite-a-selection (`cite-box`), the *Lignum vitae* plate (`PlateFigure`), JSON-LD, `/tome/N/page/M` stubs
             (the go-to box already resolves printed pages), analytics, the support section (Stripe payment links:
             Wilson's call), the very long units (up to 19,591 words).
-      - [ ] **Siblings decision.** The live site serves a `.json` and a `.plain.txt` beside every page (149 MB).
+      - [x] **Siblings decision (dropped, confirmed).** The live site serves a `.json` and a `.plain.txt` beside every page (149 MB).
             The prototype drops them: bulk export and PDFs cover the same use. `llms.txt` was changed to match.
             Wilson to confirm, or they can be generated.
-      - [ ] Stale copy to fix before the switch: About says Volume VI is "under way"; Progress is data-driven and fine.
+      - [x] Wilson's rulings 2026-12-24: JSON/plain-text copies stay dropped; Progress page dropped (`/progress` redirects to
+            `/about`); donation section dropped (appeal complete); About rewritten as tentative copy (all nine volumes done;
+            Vol IX English not second-read; whole-volume PDFs on request to wilson@wrootlabs.com).
       - [ ] Remove `noindex`: automatic in `pnpm build:prod` (`PUBLIC_NOINDEX=0`); `pnpm build` stays noindex.
 - [ ] **6d. Addresses.** Every address live today must answer: redirects for merged sermon pages and any split unit,
       checked against the deployed list.

@@ -1,8 +1,0 @@
----
-const { done, total, estimated = false, headline = false, editionTotal } = Astro.props;
-const span = editionTotal ?? total;
-const pct = (v) => `${(v / span) * 100}%`;
----
-<div class={`meter ${headline ? "meter-h" : ""}`} role="img" aria-label={`${done} of ${total} pages`}>
-  <i class="done" style={`width:${pct(done)}`}></i><i class={estimated ? "est" : "todo"} style={`width:${pct(Math.max(total - done, 0))}`}></i>{editionTotal !== undefined && <i class="est" style={`width:${pct(Math.max(editionTotal - total, 0))}`}></i>}
-</div>

@@ -12,5 +12,6 @@ for (const b of books) for (const d of b.distinctions) {
   if (!d.path.includes("#") && !have.has(d.path)) skipped.push(d.path);
   for (const q of d.questions) if (!have.has(q.path)) { const h = hrefOfUnit(q.path); h ? add(q.path, h) : skipped.push(q.path); }
 }
+extra.push({ source: "/progress", destination: "/about", permanent: true });
 fs.writeFileSync("vercel.json", JSON.stringify({ redirects: [...old, ...extra] }, null, 2) + "\n");
 console.log(`kept ${old.length}, added ${extra.length}; addresses with no destination: ${skipped.length}`, skipped.slice(0, 5));

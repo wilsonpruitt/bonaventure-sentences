@@ -2389,6 +2389,11 @@
       "source": "/sermones-de-sanctis/angeli-s4",
       "destination": "/sermones-de-sanctis/angeli-s2-4#s3",
       "permanent": true
+    },
+    {
+      "source": "/progress",
+      "destination": "/about",
+      "permanent": true
     }
   ]
 }
