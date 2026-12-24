@@ -1,0 +1,39 @@
+---
+import "@fontsource-variable/eb-garamond";
+import "@fontsource-variable/eb-garamond/wght-italic.css";
+import "../styles/site.css";
+import roman from "@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-normal.woff2?url";
+const { title, description, here = "" } = Astro.props;
+const LIVE = "https://bonaventure.wrootpress.com";
+const nav = [["/", "Works"], [`${LIVE}/scripture`, "Scripture"], [`${LIVE}/authorities`, "Authorities"], [`${LIVE}/search`, "Search"], [`${LIVE}/about`, "About"]];
+---
+<!doctype html>
+<html lang="en" data-view="both">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="preload" href={roman} as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      try {
+        var v = localStorage.getItem("bonaventure.view");
+        document.documentElement.dataset.view = v || (innerWidth < 760 ? "en" : "both");
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#text">Skip to the text</a>
+    <header class="top">
+      <a class="mark" href="/"><b>Bonaventure</b> Opera Omnia</a>
+      <nav aria-label="Site">
+        {nav.map(([h, t]) => <a href={h} aria-current={h === here ? "page" : undefined}>{t}</a>)}
+      </nav>
+    </header>
+    <slot />
+    <footer class="foot">
+      <p>English translation, notes and encoding © 2026 Wilson Pruitt, <a href="https://bonaventure.wrootpress.com/rights">CC BY-NC 4.0</a>. The Quaracchi Latin is in the public domain.</p>
+    </footer>
+  </body>
+</html>

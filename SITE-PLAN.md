@@ -250,6 +250,51 @@ ambiguity class.
   model. The Vol IX mini-pilot decides it; this plan only reserves the space.
   *Output: a short addendum to this file (the shapes checked, anything the scheme can't hold), no code.*
 
+### Phase 6 — Astro, reorganized by work (approved by Wilson 2026-12-23; prototype built the same day)
+
+**Why.** The Next.js build is 1.3 GB in 56,709 files. 634 MB is Next's navigation `.txt` files and 233 MB a second
+copy of the text inside each page. A first visit to a long question moves about 400 KB, of which the page is 25 KB.
+The pages between a volume and its text said nothing ("Distinction III, 15 questions").
+
+**The shape.**
+1. Home lists works by kind; Quaracchi volumes are a second listing.
+2. A work page gives contents with the edition's own subjects, "Start reading", and the PDFs.
+3. A distinction page is a guide: parts, articles, and each question with its printed *Conclusio*.
+4. A reading page is titled with the question. Latin and English are aligned by paragraph; notes open where clicked.
+5. One page per question stays. Exceptions: consecutive short sermons (2,500 words or fewer) share a page up to 4,200
+   words; the few very long units are to be split.
+6. Subjects and Conclusiones are extracted from the edition's text, never summaries of ours.
+
+**Prototype: `site-astro/`** (`pnpm build`, `pnpm preview` on port 4420, `node scripts/check-text.mjs`). It reads
+`site/src/data/content.json`. Tested shapes: *Sentences* I d. 3, *Breviloquium*, First Sunday of Advent; every other
+work also builds but has not been looked at. Measured 2026-12-23:
+- 3,086 pages, about 125 MB, 5 s build (no indexes, search, or JSON/plain-text siblings yet).
+- First visit to I d. 3 p. 1 a. 1 q. 1: about 120 KB with fonts.
+- `check-text.mjs`: 3,048 units, both languages, no text lost or moved; 98.9 % of rows pair one paragraph with one;
+  1,320 of 1,320 questions yield a Conclusio; no distinction out of printed order (37 are on the live site); I d. 4
+  and IV d. 28 have no printed subject we can find.
+
+**Traps.**
+- EB Garamond's `locl` feature prints *u* as *v* in text marked `lang="la"`. `site.css` turns it off; keep that rule.
+- About 50 Conclusiones are quoted heading and all (`> ### Conclusion.`). The live site prints the `###`.
+  `toBlocks` lifts them out and keeps them out of the `#sec-N` count, so old anchors hold.
+- `check-text.mjs` is the gate for any change to `src/lib/text.mjs`.
+
+**Left to do, in order.**
+- [x] **6a.** Wilson's verdict on the prototype: yes to the direction, and the plainer look works well (2026-12-23).
+- [ ] **6b. PDFs.** `tools/build-work-pdf.py <slug>` makes a work's English and Latin pair (Breviloquium done). Run it
+      for all 57 works, read a sample of the *Sentences* (the English builder has never run on them), then volumes
+      I–IX. Latin tomes 1–5 in `export/pdf/` predate the December repairs: rebuild, never publish. Host on R2 beside
+      the bulk export, not on Vercel.
+- [ ] **6c. Carry over:** Scripture (split by chapter), Authorities, Search (Pagefind), About, Progress, Rights,
+      Export, go-to box, cite-a-selection, cited-by and authorities panels, attribution notes on doubtful pieces, the
+      *Lignum vitae* plate, JSON and plain-text siblings, `/tome/N/page/M`, sitemap, robots, llms.txt, JSON-LD, Open
+      Graph image and tags, support section, analytics. Remove the prototype's `noindex`.
+- [ ] **6d. Addresses.** Every address live today must answer: redirects for merged sermon pages and any split unit,
+      checked against the deployed list.
+- [ ] **6e. Look at every work** once, on desktop and phone.
+- [ ] **6f. Switch.** Deploy is its own OK.
+
 ## Model plan (per `reference_model-prudence-rubric`)
 
 This plan is the score. **Phases 0–3 are pattern-following execution:** Opus for the reader and data-model work,

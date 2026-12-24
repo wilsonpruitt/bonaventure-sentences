@@ -53,6 +53,12 @@ def division_title_en(title):
     m = re.match(r"Collatio ([IVXLC]+)(?::\s*(.*))?$", title)
     if m:
         return f"Collation {m.group(1)}" + (f": *{m.group(2)}*" if m.group(2) else "")
+    # The part's own title is kept as printed: the data holds no English for it.
+    m = re.match(r"Pars ([IVXLC]+)(?::\s*(.*))?$", title)
+    if m:
+        return f"Part {m.group(1)}" + (f": *{m.group(2)}*" if m.group(2) else "")
+    if title == "Prologus":
+        return "Prologue"
     return title
 
 

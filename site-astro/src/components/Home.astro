@@ -1,0 +1,38 @@
+---
+import { books, tomeOf, ROMAN, span } from "../lib/data.mjs";
+import Base from "../layouts/Base.astro";
+const by = (f) => books.filter(f);
+const real = (b) => b.attribution !== "dubium";
+const kinds = [
+  ["Commentary on the Sentences", by((b) => b.slug === "sentences")],
+  ["Theological works", by((b) => real(b) && tomeOf(b) === 5)],
+  ["Commentaries on Scripture", by((b) => real(b) && [6, 7].includes(tomeOf(b)))],
+  ["Spiritual writings", by((b) => real(b) && tomeOf(b) === 8 && /Classis I\./.test(b.classis ?? ""))],
+  ["Franciscan writings", by((b) => real(b) && tomeOf(b) === 8 && !/Classis I\./.test(b.classis ?? ""))],
+  ["Sermons", by((b) => real(b) && tomeOf(b) === 9)],
+  ["Printed by the editors as doubtful", by((b) => !real(b))],
+];
+const tomes = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((t) => [t, by((b) => tomeOf(b) === t)]);
+---
+<Base title="Bonaventure: Opera Omnia in English and Latin" here="/">
+  <main id="text" class="home">
+    <h1>The works of Saint Bonaventure</h1>
+    <p class="lede">All nine volumes of the Quaracchi edition, in English beside the Latin.</p>
+    {kinds.map(([name, list]) => (
+      <section class="kind">
+        <h2>{name}</h2>
+        <ul>
+          {list.map((b) => (
+            <li><a href={b.path}>{b.titleEn}</a>{b.titleLa !== b.titleEn && <em lang="la">{b.titleLa}</em>}<span>{ROMAN[tomeOf(b)]}{b.pages ? `, ${b.pages[0]}–${b.pages[1]}` : ""}</span></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <section class="kind" id="volumes">
+      <h2>By Quaracchi volume</h2>
+      <ul class="vols">
+        {tomes.map(([t, list]) => <li><b>{ROMAN[t]}</b><div>{list.map((b, i) => <>{i > 0 && "; "}<a href={b.path}>{b.titleEn}</a></>)}</div></li>)}
+      </ul>
+    </section>
+  </main>
+</Base>

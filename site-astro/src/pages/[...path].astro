@@ -1,0 +1,28 @@
+---
+import { books, allPages } from "../lib/data.mjs";
+import Home from "../components/Home.astro";
+import Work from "../components/Work.astro";
+import Distinction from "../components/Distinction.astro";
+import Read from "../components/Read.astro";
+export function getStaticPaths() {
+  const out = [{ params: { path: undefined }, props: { kind: "home" } }];
+  const add = (path, props) => out.push({ params: { path: path.replace(/^\//, "") }, props });
+  for (const book of books) {
+    add(book.path, { kind: "work", book });
+    if (book.slug === "sentences") for (const dist of book.distinctions) if (dist.id) add(dist.path, { kind: "dist", book, dist });
+  }
+  // A one-page work can sit at the work's own address; the reading page wins it.
+  const taken = new Set(out.map((o) => o.params.path));
+  for (const p of allPages()) {
+    const key = p.path.replace(/^\//, "");
+    if (taken.has(key)) { const i = out.findIndex((o) => o.params.path === key); out.splice(i, 1); }
+    add(p.path, { kind: "read", ...p });
+  }
+  return out;
+}
+const { kind, ...rest } = Astro.props;
+---
+{kind === "home" && <Home />}
+{kind === "work" && <Work {...rest} />}
+{kind === "dist" && <Distinction {...rest} />}
+{kind === "read" && <Read {...rest} />}

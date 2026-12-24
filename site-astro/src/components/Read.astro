@@ -1,0 +1,112 @@
+---
+import { ROMAN, tomeOf, sequence, pagesOf, unitName, unitPlace, shortBook, splitTitle, span, anchorIds } from "../lib/data.mjs";
+import { renderUnit, renderNotes } from "../lib/text.mjs";
+import Base from "../layouts/Base.astro";
+const { book, dist, path, units } = Astro.props;
+const sent = book.slug === "sentences";
+const many = units.length > 1;
+const ns = (i) => (many && i ? `s${i + 1}.` : "");
+const parts = units.map((q, i) => ({ q, ns: ns(i), id: `s${i + 1}`, ...renderUnit(q, anchorIds(q), ns(i)), notes: renderNotes(q, ns(i)) }));
+const seq = sequence(tomeOf(book));
+const at = seq.findIndex((s) => s.path === path);
+const [prev, next] = [seq[at - 1], seq[at + 1]];
+const day = splitTitle(dist.title)[0];
+const enDiv = (t) => t.replace(/^Pars /, "Part ").replace(/^Capitulum /, "Chapter ").replace(/^Collatio /, "Collation ").replace(/^Prologus$/, "Prologue").replace(/:.*$/, "");
+const divName = sent ? (dist.id ? `Distinction ${dist.id}` : "Before the distinctions") : enDiv(day);
+const divHref = sent && dist.id ? dist.path : `${book.path}#d-${dist.id}`;
+const nums = units.map((q) => unitPlace(q).replace("Sermon ", ""));
+const title = many ? `Sermons ${nums[0]}–${nums[nums.length - 1]}` : unitName(units[0]);
+const place = many ? day : unitPlace(units[0]);
+const pg = units.flatMap((q) => q.pages ?? []);
+const range = pg.length ? span([Math.min(...pg), Math.max(...pg)]) : "";
+const label = (s) => (s.units.length > 1 ? `Sermons ${unitPlace(s.units[0]).replace("Sermon ", "")}–${unitPlace(s.units.at(-1)).replace("Sermon ", "")}` : unitName(s.units[0]));
+const ctx = (s) => (s.book.id !== book.id ? s.book.titleEn : s.dist.id !== dist.id ? (s.book.slug === "sentences" ? `Distinction ${s.dist.id}` : enDiv(splitTitle(s.dist.title)[0])) : null);
+const side = pagesOf(book, dist);
+let part;
+const url = `bonaventure.wrootpress.com${path}`;
+---
+<Base title={`${title}, St. Bonaventure`}>
+  <div class="read">
+    <aside>
+      <details open>
+        <summary>Contents</summary>
+        <nav aria-label="In this section">
+          <p><a href={divHref}>{divName}</a></p>
+          <ol>
+            {side.map((s) => {
+              const here = s.path === path;
+              const p = s.units[0].pars;
+              const br = sent && p && p !== part && ((part = p), true);
+              return (
+                <>
+                  {br && <li class="part">Part {p}</li>}
+                  <li>
+                    <a href={s.path} aria-current={here ? "page" : undefined}>{s.units.length > 1 ? label(s) : unitName(s.units[0])}</a>
+                    {here && many && <ol>{parts.map((x) => <li><a href={`#${x.id}`}>{unitPlace(x.q).replace("Sermon ", "")}. {x.q.titleEn}</a></li>)}</ol>}
+                    {here && !many && parts[0].heads.length > 2 && <ol>{parts[0].heads.map((h) => <li><a href={`#${h.id}`}>{h.label}</a></li>)}</ol>}
+                  </li>
+                </>
+              );
+            })}
+          </ol>
+        </nav>
+      </details>
+    </aside>
+    <main id="text">
+      <p class="crumb"><a href={book.path}>{shortBook(book)}</a> / <a href={divHref}>{divName}</a></p>
+      <h1>{title}</h1>
+      <div class="bar">
+        <p>{place && `${place.charAt(0).toUpperCase()}${place.slice(1)}. `}Quaracchi {ROMAN[tomeOf(book)]}, {range}</p>
+        <div class="views" role="group" aria-label="Languages">
+          <button data-set="both">Both</button><button data-set="en">English</button><button data-set="la">Latin</button>
+        </div>
+      </div>
+      {parts.map((x) => (
+        <section class="unit">
+          {many && <h2 class="unit-h" id={x.id}>{unitPlace(x.q)}<span>{x.q.titleEn}</span></h2>}
+          <div class="rows" set:html={x.html} />
+          <section class="notes" set:html={x.notes} />
+        </section>
+      ))}
+      <p class="cite">
+        <b>To cite:</b> Bonaventure, <em>{sent ? "Commentaria in quatuor libros Sententiarum" : book.titleLa}</em>, {sent ? `${ROMAN[book.id]}, ` : ""}{many ? units.map((q) => q.title)[0] + "–" + nums.at(-1) : units[0].title.replace(/\.$/, "")}, in <em>Opera Omnia</em> (Quaracchi), vol. {ROMAN[tomeOf(book)]}, {range}. English: Wroot Press, {url}.
+      </p>
+      <nav class="pn" aria-label="Reading order">
+        {prev ? <a rel="prev" href={prev.path}><small>Previous{ctx(prev) && `: ${ctx(prev)}`}</small>{label(prev)}</a> : <span />}
+        {next && <a rel="next" href={next.path}><small>Next{ctx(next) && `: ${ctx(next)}`}</small>{label(next)}</a>}
+      </nav>
+    </main>
+  </div>
+  <div id="note" popover="auto" role="dialog" aria-label="Note"></div>
+</Base>
+<script>
+  const root = document.documentElement;
+  const btns = [...document.querySelectorAll<HTMLButtonElement>("[data-set]")];
+  const mark = () => btns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.set === root.dataset.view)));
+  btns.forEach((b) => b.addEventListener("click", () => {
+    // Keep the reader's place: hold the first row on screen where it stands.
+    const row = [...document.querySelectorAll(".row")].find((r) => r.getBoundingClientRect().bottom > 80);
+    const y = row?.getBoundingClientRect().top ?? 0;
+    root.dataset.view = b.dataset.set;
+    try { localStorage.setItem("bonaventure.view", b.dataset.set!); } catch {}
+    mark();
+    if (row && y < innerHeight && scrollY > 200) scrollBy(0, row.getBoundingClientRect().top - y);
+  }));
+  mark();
+  if (innerWidth < 1000) document.querySelector("aside details")?.removeAttribute("open");
+
+  const box = document.getElementById("note")!;
+  document.addEventListener("click", (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>("a.fn");
+    if (!a || e.metaKey || e.ctrlKey) return;
+    const li = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!li || !box.showPopover) return;
+    e.preventDefault();
+    box.innerHTML = li.innerHTML;
+    box.showPopover();
+    const r = a.getBoundingClientRect(), w = box.offsetWidth, h = box.offsetHeight;
+    box.style.left = `${Math.max(12, Math.min(r.left - 24, innerWidth - w - 12))}px`;
+    box.style.top = `${r.bottom + h + 16 < innerHeight ? r.bottom + 8 : Math.max(12, r.top - h - 8)}px`;
+  });
+  addEventListener("scroll", () => box.matches(":popover-open") && box.hidePopover(), { passive: true });
+</script>

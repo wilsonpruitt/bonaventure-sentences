@@ -1,0 +1,59 @@
+---
+import fs from "node:fs";
+import { ROMAN, tomeOf, subjectOf, divisionName, pagesOf, splitTitle, unitName, unitPlace, span, words } from "../lib/data.mjs";
+import Base from "../layouts/Base.astro";
+const { book } = Astro.props;
+const sent = book.slug === "sentences";
+const pages = book.distinctions.flatMap((d) => pagesOf(book, d));
+const pdf = ["english", "latin"].map((l) => [l, `pdf/bonaventure-${book.slug}-${l}.pdf`]).filter(([, p]) => fs.existsSync(`public/${p}`))
+  .map(([l, p]) => ({ label: l === "english" ? "English" : "Latin", href: `/${p}`, mb: (fs.statSync(`public/${p}`).size / 1e6).toFixed(1) }));
+const roman = (d) => { const m = d.title.match(/^(Pars|Capitulum|Collatio|Quaestio) ([IVXLC]+)(?::\s*(.*))?$/); return m; };
+const EN = { Pars: "Part", Capitulum: "Chapter", Collatio: "Collation", Quaestio: "Question" };
+const heading = (d) => {
+  const m = roman(d);
+  if (m) return [`${EN[m[1]]} ${m[2]}`, m[3]];
+  if (d.title === "Prologus") return ["Prologue", null];
+  return splitTitle(d.title);
+};
+---
+<Base title={`${book.titleEn}, St. Bonaventure`}>
+  <main id="text" class="work">
+    <p class="crumb"><a href="/">Works</a></p>
+    <h1>{sent ? `Commentary on the Sentences, ${book.titleEn}` : book.titleEn}</h1>
+    <p class="facts">
+      {book.titleLa !== book.titleEn && <><em lang="la">{book.titleLa}</em>. </>}{!sent && `${book.genre}. `}Quaracchi volume {ROMAN[tomeOf(book)]}{book.pages ? `, ${span(book.pages)}` : ""}.
+      {book.attribution === "dubium" && " The Quaracchi editors print it as at the least doubtful (saltem dubium)."}
+    </p>
+    <p class="acts">
+      <a class="go" href={pages[0].path}>Start reading</a>
+      {pdf.map((p) => <a href={p.href}>{p.label} PDF, {p.mb} MB</a>)}
+    </p>
+    {sent ? (
+      <ol class="dists">
+        {book.distinctions.map((d) => {
+          const s = subjectOf(d);
+          const n = d.questions.filter((q) => q.type === "quaestio" && q.quaestio).length;
+          return d.id === 0
+            ? <li id="d-0"><span class="n"></span><div><b>Before the distinctions</b><ul>{d.questions.map((q) => <li><a href={q.path}>{unitName(q)}</a></li>)}</ul></div></li>
+            : <li id={`d-${d.id}`}><span class="n">{d.id}</span><div><a href={d.path}>{s.text.length ? s.text.map((t, i) => <span class="subj">{t}</span>) : <span class="subj">Distinction {d.id}</span>}</a><small>{n} question{n === 1 ? "" : "s"}</small></div></li>;
+        })}
+      </ol>
+    ) : (
+      <div class="divs">
+        {book.distinctions.map((d) => {
+          const [t, sub] = heading(d);
+          return (
+            <section id={`d-${d.id}`}>
+              <h2>{t}{sub && <em lang="la">{sub}</em>}</h2>
+              <ol>
+                {pagesOf(book, d).map((p) => p.units.map((q, i) => (
+                  <li><a href={i ? `${p.path}#s${i + 1}` : p.path}><span class="n">{q.type === "sermo" ? unitPlace(q).replace(/^Sermon /, "") : q.capitulum || ""}</span><span>{q.type === "sermo" ? q.titleEn : unitName(q)}</span></a></li>
+                )))}
+              </ol>
+            </section>
+          );
+        })}
+      </div>
+    )}
+  </main>
+</Base>

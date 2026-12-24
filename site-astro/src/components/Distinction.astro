@@ -1,0 +1,53 @@
+---
+import { ROMAN, partSubject, articleSubjects, conclusio, unitName, span, books } from "../lib/data.mjs";
+import { toBlocks, block } from "../lib/text.mjs";
+import Base from "../layouts/Base.astro";
+const { book, dist } = Astro.props;
+const partes = [...new Set(dist.questions.map((q) => q.pars).filter(Boolean))].sort();
+const groups = (partes.length ? partes : [null]).map((p) => ({
+  p, subject: partSubject(dist, p ?? undefined), arts: articleSubjects(dist, p ?? undefined),
+  units: dist.questions.filter((q) => (p ? q.pars === p : true)),
+}));
+const loose = partes.length ? dist.questions.filter((q) => !q.pars) : [];
+const i = book.distinctions.indexOf(dist);
+const [prev, next] = [book.distinctions[i - 1], book.distinctions[i + 1]];
+const pages = dist.questions.flatMap((q) => q.pages ?? []);
+const several = (u) => new Set(u.filter((q) => q.type === "quaestio").map((q) => q.articulus)).size > 1;
+const single = !partes.length && groups[0].subject;
+const divText = (q) => toBlocks(q.english).filter((b) => b.t !== "h").map((b) => block(b, { refs: false })).join("");
+---
+<Base title={`Sentences ${ROMAN[book.id]}, distinction ${dist.id}, St. Bonaventure`}>
+  <main id="text" class="dist">
+    <p class="crumb"><a href="/">Works</a> / <a href={book.path}>Sentences, Book {ROMAN[book.id]}</a></p>
+    <h1>Distinction {dist.id}{single && <span>{single}</span>}</h1>
+    <p class="facts">Quaracchi volume {ROMAN[book.id]}, {span([Math.min(...pages), Math.max(...pages)])}. Under each question stands its <em>Conclusio</em>, the answer in one sentence as the Quaracchi edition prints it.</p>
+    {loose.map((q) => <p class="aux"><a href={q.path}>{unitName(q)}</a></p>)}
+    {groups.map((g) => {
+      const showArts = several(g.units);
+      let art;
+      return (
+        <section>
+          {g.p && <h2>Part {g.p}{g.subject && <span>{g.subject}</span>}</h2>}
+          {g.units.map((q) => {
+            if (q.type === "divisio") return (
+              <details class="divisio"><summary>How Bonaventure divides the text</summary><div set:html={divText(q)} /><p><a href={q.path}>Read it with the Latin and notes</a></p></details>
+            );
+            if (q.type !== "quaestio" || !q.quaestio) return <p class="aux"><a href={q.path}>{unitName(q)}</a></p>;
+            const head = showArts && q.articulus !== art && ((art = q.articulus), true);
+            const c = conclusio(q);
+            return (
+              <>
+                {head && <h3>Article {q.articulus}{g.arts.get(q.articulus) && <span>{g.arts.get(q.articulus)}</span>}</h3>}
+                <article class="q"><span class="n">{q.quaestio}</span><div><h4><a href={q.path}>{unitName(q)}</a></h4>{c && <p>{c}</p>}</div></article>
+              </>
+            );
+          })}
+        </section>
+      );
+    })}
+    <nav class="pn" aria-label="Distinctions">
+      {prev ? <a rel="prev" href={prev.path}><small>Previous</small>{prev.id === 0 ? "Before the distinctions" : `Distinction ${prev.id}`}</a> : <span />}
+      {next && <a rel="next" href={next.path}><small>Next</small>Distinction {next.id}</a>}
+    </nav>
+  </main>
+</Base>

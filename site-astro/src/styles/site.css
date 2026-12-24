@@ -1,0 +1,109 @@
+/* Bonaventure, Opera Omnia. One typeface; rubric red marks what the page wants found first. */
+:root {
+  --paper: #faf6ec; --leaf: #f1e9d6; --ink: #231a14; --soft: #6a5a4a; --rule: #d9ccb0;
+  --rubric: #8b1a1a; --ox: #3d1308; --gilt: #d9bd85;
+  --face: "EB Garamond Variable", "EB Garamond", Georgia, serif;
+}
+*, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
+body { background: var(--paper); color: var(--ink); font: 400 1.1875rem/1.55 var(--face); font-variant-numeric: oldstyle-nums; }
+a { color: var(--rubric); text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+ol, ul { list-style: none; }
+.skip { position: absolute; left: -99rem; } .skip:focus { left: 1rem; top: .5rem; background: var(--paper); padding: .5rem 1rem; z-index: 9; }
+
+.top { background: var(--ox); color: var(--gilt); display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem 2rem; padding: .6rem clamp(1rem, 3vw, 2.5rem); font-size: 1.0625rem; }
+.top a { color: inherit; text-decoration: none; } .top a:hover { color: #fff; }
+.top :focus-visible { outline-color: var(--gilt); }
+.mark b { font-size: 1.375rem; font-weight: 500; margin-right: .35rem; }
+.top nav { display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; margin-left: auto; }
+.top [aria-current] { text-decoration: underline; }
+.foot { max-width: 74rem; margin: 4rem auto 0; padding: 1.25rem clamp(1rem, 3vw, 2.5rem) 2.5rem; color: var(--soft); font-size: 1rem; }
+
+h1 { font-weight: 500; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem); line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
+.crumb { font-size: 1rem; color: var(--soft); margin-bottom: .5rem; } .crumb a { color: inherit; }
+.facts, .lede { color: var(--soft); max-width: 38em; margin-top: .6rem; }
+
+/* Guide pages: home, work, distinction */
+.home, .work, .dist { max-width: 52rem; margin: 0 auto; padding: 2.25rem clamp(1rem, 3vw, 2rem) 0; }
+.kind { margin-top: 2.5rem; } .kind h2, .divs h2 { font-weight: 500; font-size: 1.5rem; line-height: 1.25; }
+.kind li { display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; padding: .4rem 0; border-top: 1px solid var(--rule); }
+.kind h2 { margin-bottom: .5rem; }
+.kind li a { font-size: 1.25rem; line-height: 1.3; } .kind li em { grid-row: 2; color: var(--soft); font-size: 1.0625rem; } .kind li span { grid-area: 1 / 2; color: var(--soft); white-space: nowrap; }
+.kind .vols li { grid-template-columns: 2.5rem 1fr; } .kind .vols b { font-weight: 500; } .kind .vols a { font-size: inherit; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.6rem; margin: 1.4rem 0 2.25rem; }
+.go { background: var(--rubric); color: #fff; padding: .45rem 1.1rem .5rem; text-decoration: none; border-radius: 2px; } .go:hover { background: var(--ox); }
+.dists > li { display: grid; grid-template-columns: 2.75rem 1fr; padding: .7rem 0; border-top: 1px solid var(--rule); }
+.n { color: var(--rubric); font-variant-numeric: lining-nums; }
+.dists .n { font-size: 1.5rem; line-height: 1.2; }
+.dists a { text-decoration: none; color: var(--ink); } .dists a:hover { color: var(--rubric); }
+.subj { display: block; font-size: 1.25rem; line-height: 1.3; } .subj + .subj { margin-top: .25rem; }
+.dists small { color: var(--soft); font-size: 1rem; } .dists b { font-weight: 500; } .dists ul { columns: 2 16rem; }
+.divs section { margin-top: 2rem; } .divs h2 em { display: block; font-size: 1.125rem; color: var(--soft); }
+.divs ol { margin-top: .4rem; } .divs li a { display: grid; grid-template-columns: 3.25rem 1fr; padding: .28rem 0; color: var(--ink); text-decoration: none; } .divs li a:hover { color: var(--rubric); }
+
+.dist h1 span, .dist h2 span, .dist h3 span { display: block; font-style: italic; font-weight: 400; }
+.dist h1 span { font-size: .62em; line-height: 1.3; margin-top: .3rem; letter-spacing: 0; }
+.dist section { margin-top: 2.25rem; }
+.dist h2 { font-weight: 500; font-size: 1.625rem; line-height: 1.25; margin-bottom: .75rem; } .dist h2 span { font-size: 1.3125rem; }
+.dist h3 { font-weight: 500; font-size: 1.1875rem; margin: 1.75rem 0 .25rem; color: var(--soft); } .dist h3 span { display: inline; margin-left: .5rem; }
+.q { display: grid; grid-template-columns: 2.75rem 1fr; padding: .85rem 0; border-top: 1px solid var(--rule); }
+.q .n { font-size: 1.5rem; line-height: 1.2; } .q h4 { font-weight: 500; font-size: 1.3125rem; line-height: 1.28; } .q h4 a { color: var(--ink); }
+.q p { margin-top: .3rem; max-width: 38em; }
+.aux { padding: .5rem 0 .5rem 2.75rem; }
+.divisio { padding: .5rem 0 .75rem 2.75rem; } .divisio summary { cursor: pointer; color: var(--rubric); } .divisio p { margin-top: .7rem; } .divisio blockquote { margin: .7rem 0 0 1.25rem; }
+
+/* Reading */
+.read { display: grid; grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr); gap: 0 clamp(1.5rem, 3vw, 3.25rem); max-width: 92rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 2.5vw, 2.5rem) 0; }
+aside { font-size: 1rem; line-height: 1.35; } aside details { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; scrollbar-width: thin; padding: .15rem .5rem 1rem .15rem; }
+aside summary { display: none; } aside a { color: var(--ink); text-decoration: none; } aside a:hover { color: var(--rubric); }
+aside p { font-size: 1.1875rem; margin-bottom: .5rem; } aside li { padding: .22rem 0; } aside .part { color: var(--soft); font-style: italic; margin-top: .6rem; }
+aside [aria-current] { color: var(--rubric); font-weight: 600; } aside li ol { padding: .2rem 0 .3rem .9rem; } aside li li a { color: var(--soft); }
+.read main { min-width: 0; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; margin: .7rem 0 1.4rem; color: var(--soft); }
+.views { display: inline-flex; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; }
+.views button { font: inherit; font-size: 1.0625rem; color: var(--ink); background: none; border: 0; padding: .2rem .85rem .28rem; cursor: pointer; } .views button + button { border-left: 1px solid var(--rule); }
+.views button:focus-visible { outline-offset: -3px; }
+.views [aria-pressed="true"] { background: var(--ox); color: var(--gilt); }
+
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 0 clamp(1.5rem, 2.6vw, 2.75rem); margin-bottom: .8rem; }
+.row p + p { margin-top: .6rem; }
+.la { hyphens: auto; }
+/* EB Garamond's `locl` feature prints every u as v in text marked lang="la". */
+[lang="la"] { font-feature-settings: "locl" 0; }
+[data-view="both"] .rows .la { color: #4a3c30; }
+[data-view="en"] .rows .la, [data-view="la"] .rows .en { display: none; }
+[data-view="en"] .row, [data-view="la"] .row { display: block; max-width: 36em; }
+.sec { font-weight: 500; font-size: 1.1875rem; line-height: 1.35; } .heads { margin-top: 1.5rem; } .rows > .heads:first-child { margin-top: 0; }
+.sec em { font-weight: 400; }
+/* The Conclusio: the one sentence a reader of a quaestio is looking for. */
+.concl-head { margin: 2rem 0 .3rem; } .concl-head .sec { color: var(--rubric); font-size: 1.3125rem; }
+.concl { margin: 0 0 1.75rem; font-size: 1.4375rem; line-height: 1.4; } .concl .sec { color: var(--rubric); font-size: 1.3125rem; } .concl blockquote { padding: 0; } .concl em { font-style: normal; }
+[data-view="both"] .rows .concl .la { color: var(--ink); }
+blockquote { padding-left: 1.4rem; } .verse span { display: block; }
+.outline ul ul { margin-left: .4rem; padding-left: .9rem; border-left: 1px solid var(--rule); }
+.scholion-head { margin-top: 2.5rem; } .scholion { font-size: 1.0625rem; }
+.fn { font-size: .72em; line-height: 0; vertical-align: .42em; padding: .35em .06em .35em .16em; text-decoration: none; font-variant-numeric: lining-nums; } .fn.tr { font-style: italic; }
+.pg { font-size: .74em; color: var(--soft); padding: 0 .3em; margin: 0 .25em 0 .1em; border: solid var(--rule); border-width: 0 1px; font-variant-numeric: lining-nums; font-style: normal; }
+.unit-h { font-weight: 500; font-size: 1.75rem; line-height: 1.2; margin: 3.25rem 0 1rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); } .unit-h span { display: block; font-size: 1.25rem; font-style: italic; font-weight: 400; }
+.bar + .unit .unit-h { margin-top: 0; border: 0; padding: 0; }
+
+.notes { margin-top: 2.5rem; font-size: 1.0313rem; line-height: 1.45; } .notes h2 { font-weight: 500; font-size: 1.25rem; margin: 1.5rem 0 .5rem; }
+.notes li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); padding: .4rem 0; content-visibility: auto; contain-intrinsic-size: auto 4rem; } .notes li:target { background: var(--leaf); }
+.notes b, #note b { color: var(--rubric); font-weight: 500; font-variant-numeric: lining-nums; }
+.notes li > div { display: grid; grid-template-columns: 1fr 1fr; gap: .2rem 1.75rem; } .notes .la { color: var(--soft); }
+#note { position: fixed; inset: auto; width: min(30rem, calc(100vw - 24px)); max-height: 55vh; overflow: auto; background: var(--paper); color: var(--ink); border: 1px solid var(--ox); border-radius: 3px; box-shadow: 0 6px 24px rgb(61 19 8 / .22); padding: .8rem 1.1rem 1rem; font-size: 1.0625rem; line-height: 1.45; } #note .la { color: var(--soft); margin-top: .5rem; }
+.cite { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 1rem; color: var(--soft); max-width: 50em; overflow-wrap: anywhere; } .cite b { font-weight: 500; }
+.pn { display: flex; justify-content: space-between; gap: 2rem; margin-top: 2rem; } .pn a { max-width: 45%; font-size: 1.1875rem; line-height: 1.3; } .pn small { display: block; font-size: 1rem; color: var(--soft); } .pn [rel="next"] { text-align: right; margin-left: auto; }
+
+@media (max-width: 999px) {
+  .read { display: block; } aside { margin-bottom: 1.25rem; } aside details { position: static; max-height: none; padding: .4rem .8rem; background: var(--leaf); border-radius: 3px; } aside summary { display: block; cursor: pointer; } aside nav { padding: .6rem 0; }
+}
+@media (max-width: 759px) {
+  body { font-size: 1.125rem; }
+  .top nav { margin-left: 0; font-size: 1rem; }
+  .row { display: block; margin-bottom: 1.1rem; } [data-view="both"] .row .la { margin-bottom: .45rem; font-size: 1rem; }
+  .notes li > div { display: block; }
+}
+@media print { .top, aside, .views, .pn, .foot { display: none; } .read { display: block; } }
