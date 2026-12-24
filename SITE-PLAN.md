@@ -322,7 +322,13 @@ work also builds but has not been looked at. Measured 2026-12-23:
 - [x] **6e. Looked at every work, 2026-12-24.** Automated sweep of 201 pages (a work page and first, middle and last
       reading page of all 57) at 390 and 1280 px: no overflow, all titled. Whole-site scan for raw markup found and fixed
       4 parser faults. Eyes on: John, merged sermons (phone), *Lignum vitae*, *Breviloquium*, *Sentences* I.
-- [ ] **6f. Switch.** Deploy is its own OK.
+- [x] **6f. Switched 2026-12-24.** Production deploy `dpl_GYT16idsuHa7ApthBHHNcGiuhDFf` (previous Next.js deployment is in
+      Vercel's history: promote it to roll back). **How to redeploy** (project `bonaventure` is not git-connected; push
+      does not deploy): `cd site-astro && pnpm build:prod`, copy `dist/` to a staging folder with a `vercel.json`
+      (`site-astro/vercel.json` plus `framework: null, outputDirectory: ".", cleanUrls: true, trailingSlash: false`)
+      and the old project's `.vercel/project.json`, then `npx vercel pull --yes --environment=production && npx vercel
+      build --prod && npx vercel deploy --prebuilt --prod --archive=tgz`. A preview needs the same without `--prod`.
+      `site/` (Next.js) is now the data source only (content.json, index files); do not deploy it.
 
 ## Model plan (per `reference_model-prudence-rubric`)
 
