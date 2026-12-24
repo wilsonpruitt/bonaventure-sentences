@@ -2,6 +2,7 @@
 import { ROMAN, tomeOf, sequence, pagesOf, unitName, unitPlace, shortBook, splitTitle, span, anchorIds } from "../lib/data.mjs";
 import { renderUnit, renderNotes } from "../lib/text.mjs";
 import { chunkStatus } from "../lib/attribution.mjs";
+import CiteBar from "../components/CiteBar.astro";
 import Links from "../components/Links.astro";
 import Base from "../layouts/Base.astro";
 const { book, dist, path, units } = Astro.props;
@@ -66,6 +67,7 @@ const url = `bonaventure.wrootpress.com${path}`;
           <button data-set="both">Both</button><button data-set="en">English</button><button data-set="la">Latin</button>
         </div>
       </div>
+      <CiteBar titleLa={sent ? "Commentaria in quatuor libros Sententiarum" : book.titleLa} titleEn={sent ? `Commentary on the Sentences, ${book.titleEn}` : book.titleEn} chunkTitle={sent || many ? (many ? units[0].title : unitName(units[0])) : units.length === 1 && book.distinctions.reduce((n, d) => n + d.questions.length, 0) > 1 ? unitName(units[0]) : null} tome={tomeOf(book)} pages={pg.length ? [Math.min(...pg), Math.max(...pg)] : null} url={`https://${url}`} paraRange={units[0].paragraphs ?? null} dubium={book.attribution === "dubium"} />
       {parts.map((x) => (
         <section class="unit">
           {many && <h2 class="unit-h" id={x.id}>{unitPlace(x.q)}<span>{x.q.titleEn}</span></h2>}

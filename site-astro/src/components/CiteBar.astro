@@ -1,0 +1,122 @@
+---
+// Paragraph-level citation aid (ported from the live site's cite-box.tsx; same Chicago/APA/MLA forms).
+// Select a passage, or tap a paragraph: it names the printed page, the Quaracchi paragraph number and the
+// heading in force, and offers each style with one-click copy. With nothing chosen it cites the page.
+import fs from "node:fs";
+const { titleLa, titleEn, chunkTitle, tome, pages, url, paraRange, dubium } = Astro.props;
+const years = Object.fromEntries(JSON.parse(fs.readFileSync("../site/src/data/progress.json", "utf8")).volumes.map((v) => [v.n, v.year]));
+const cfg = JSON.stringify({ titleLa, titleEn, chunkTitle, tome, year: years[tome] ?? null, pages, url, paraRange, dubium });
+---
+<div class="citebar" data-pagefind-ignore data-cite={cfg}>
+  <button type="button" class="ct" aria-expanded="false"><b>Cite</b> <span class="cl">select a passage to cite it by paragraph</span> <span aria-hidden="true" class="ar">▾</span></button>
+  <div class="cp" hidden>
+    <div class="tabs" role="tablist"></div>
+    <p class="ctext"></p>
+    <button type="button" class="copy">Copy</button>
+    <p class="hint" hidden>This passage has no printed paragraph number; cited by page.</p>
+  </div>
+</div>
+<script>
+  type Loc = { lang: "la" | "en"; pgStart: number | null; pgEnd: number | null; para: number | null; section: string; secId: string };
+  type Part = string | { i: string };
+  const bar = document.querySelector<HTMLElement>(".citebar")!;
+  const c = JSON.parse(bar.dataset.cite!);
+  const $ = (s: string) => bar.querySelector<HTMLElement>(s)!;
+  const STYLES = [["chicago", "Chicago"], ["apa", "APA"], ["mla", "MLA"]] as const;
+  let style: (typeof STYLES)[number][0] = "chicago", loc: Loc | null = null;
+  const PUBLISHER = "Collegium S. Bonaventurae", PLACE = "Quaracchi";
+  const shortSection = (s: string) => { const h = s.split(/\.\s/)[0].replace(/\.$/, "").trim(); return h && h.length <= 32 ? h : ""; };
+  const pagesText = (a: number | null, b: number | null) => (a == null ? "" : b != null && b !== a ? `${a}–${b}` : `${a}`);
+  const plain = (p: Part[]) => p.map((x) => (typeof x === "string" ? x : x.i)).join("");
+  const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const html = (p: Part[]) => p.map((x) => (typeof x === "string" ? esc(x) : `<i>${esc(x.i)}</i>`)).join("");
+
+  function build(st: string, l: Loc | null, link: string, today: Date): Part[] {
+    const en = l?.lang === "en", title = en ? c.titleEn : c.titleLa, sec = l ? shortSection(l.section) : "";
+    const pp = l ? pagesText(l.pgStart, l.pgEnd) : c.pages ? pagesText(c.pages[0], c.pages[1]) : "";
+    const multi = l ? l.pgEnd != null && l.pgStart != null && l.pgEnd !== l.pgStart : !!c.pages && c.pages[0] !== c.pages[1];
+    const where = [sec, l?.para != null ? `¶ ${l.para}` : ""].filter(Boolean).join(", ");
+    const yr = c.year ?? "n.d.", mon = today.toLocaleString("en-US", { month: "long" });
+    const acc = `${today.getDate()} ${mon} ${today.getFullYear()}`, accUS = `${mon} ${today.getDate()}, ${today.getFullYear()}`;
+    const unit = c.chunkTitle && !en ? c.chunkTitle : "", dub = c.dubium ? " (at the least doubtful)" : "";
+    if (st === "chicago") {
+      const p: Part[] = ["Bonaventure, ", { i: title }, dub];
+      if (unit) p.push(`, ${unit.replace(/\.$/, "")}`);
+      if (where) p.push(`, ${where}`);
+      if (en) p.push(", trans. Wroot Press");
+      p.push(", in ", { i: "Opera omnia" }, `, vol. ${c.tome} (${PLACE}: ${PUBLISHER}, ${yr})`);
+      if (pp) p.push(`, ${pp}`);
+      p.push(`, ${link}`);
+      if (en) p.push(". English text: Wroot Press, Bonaventure Opera Omnia Translation Project (CC BY-NC 4.0)");
+      p.push(`. Accessed ${accUS}.`);
+      return p;
+    }
+    if (st === "apa") {
+      const p: Part[] = [`Bonaventure. (${yr}). `, { i: title }, dub];
+      if (en) p.push(" (Wroot Press, Trans.)");
+      if (unit || where) p.push(` [${[unit.replace(/\.$/, ""), where].filter(Boolean).join(", ")}]`);
+      p.push(". In ", { i: "Opera omnia" }, ` (Vol. ${c.tome}`);
+      if (pp) p.push(`, ${multi ? "pp." : "p."} ${pp}`);
+      p.push(`). ${PUBLISHER}. ${link}`);
+      return p;
+    }
+    const p: Part[] = ["Bonaventure. ", { i: title }, `${dub}. `];
+    if (unit) p.push(`${unit.replace(/\.$/, "")}. `);
+    if (where) p.push(`${where}. `);
+    if (en) p.push("Translated by Wroot Press. ");
+    p.push({ i: "Opera omnia" }, `, vol. ${c.tome}, ${PUBLISHER}, ${yr}`);
+    if (pp) p.push(`, ${multi ? "pp." : "p."} ${pp}`);
+    p.push(`. ${link}. Accessed ${acc}.`);
+    return p;
+  }
+
+  const pgOf = (n: Element) => Number((n as HTMLElement).textContent);
+  /** The printed page in force at a point: the last page marker before it in the same language column. */
+  function pageAt(p: HTMLElement, lang: string, end: boolean): number | null {
+    const all = [...document.querySelectorAll(`.row .${lang} .pg`)];
+    const inP = [...p.querySelectorAll(".pg")];
+    const before = all.filter((m) => p.compareDocumentPosition(m) & Node.DOCUMENT_POSITION_PRECEDING);
+    const start = before.length ? pgOf(before[before.length - 1]) : inP.length ? pgOf(inP[0]) : c.pages?.[0] ?? null;
+    if (!end) return start;
+    return inP.length ? pgOf(inP[inP.length - 1]) : start;
+  }
+  function locOf(p: HTMLElement): Loc {
+    const lang = p.closest(".en") ? "en" : "la";
+    const before = (n: Element) => n.contains(p) || p.compareDocumentPosition(n) & Node.DOCUMENT_POSITION_PRECEDING;
+    const heads = [...document.querySelectorAll<HTMLElement>(".rows .row.heads")].filter(before);
+    const h = heads[heads.length - 1];
+    const ns = [...document.querySelectorAll<HTMLElement>('.rows .row[id^="n-"]')].filter(before);
+    const para = ns.length ? Number(ns[ns.length - 1].id.slice(2)) : null;
+    return { lang, pgStart: pageAt(p, lang, false), pgEnd: pageAt(p, lang, true), para, section: (() => { const e = h?.querySelector(`.${lang}`)?.cloneNode(true) as HTMLElement | undefined; e?.querySelectorAll(".pg").forEach((x) => x.remove()); return e?.textContent ?? ""; })(), secId: h?.id ?? "" };
+  }
+  const paraOf = (n: Node | null) => { let e: Node | null = n; while (e && e.nodeType !== 1) e = e.parentNode; return (e as HTMLElement | null)?.closest<HTMLElement>(".row .la p, .row .en p") ?? null; };
+  const take = (n: Node | null) => { const p = paraOf(n); if (p) { loc = locOf(p); render(); } };
+
+  function render() {
+    const link = loc?.para != null && c.paraRange && loc.para >= c.paraRange[0] && loc.para <= c.paraRange[1] ? `${c.url}#n-${loc.para}` : loc?.secId ? `${c.url}#${loc.secId}` : c.url;
+    const parts = build(style, loc, link, new Date());
+    const t = $(".ctext"); t.replaceChildren();
+    for (const p of parts) { if (typeof p === "string") t.append(p); else { const e = document.createElement("em"); e.textContent = p.i; t.append(e); } }
+    $(".cl").textContent = loc ? [shortSection(loc.section), loc.para != null ? `¶ ${loc.para}` : "", loc.pgStart != null ? `p. ${pagesText(loc.pgStart, loc.pgEnd)}` : "", loc.lang === "en" ? "English" : "Latin"].filter(Boolean).join(" · ") : "select a passage to cite it by paragraph";
+    $(".hint").hidden = !(loc && loc.para == null);
+    bar.querySelectorAll<HTMLElement>(".tabs button[data-s]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.s === style)));
+    (bar as any)._parts = parts;
+    const clr = bar.querySelector<HTMLElement>(".clear"); if (clr) clr.hidden = !loc;
+  }
+
+  const tabs = $(".tabs");
+  for (const [id, label] of STYLES) { const b = document.createElement("button"); b.type = "button"; b.role = "tab"; b.dataset.s = id; b.textContent = label; b.onclick = () => { style = id; render(); }; tabs.append(b); }
+  const clr = document.createElement("button"); clr.type = "button"; clr.className = "clear"; clr.textContent = "cite the whole page"; clr.hidden = true; clr.onclick = () => { loc = null; render(); }; tabs.append(clr);
+  $(".ct").onclick = () => { const o = $(".cp").hidden; $(".cp").hidden = !o; $(".ct").setAttribute("aria-expanded", String(o)); $(".ar").textContent = o ? "▴" : "▾"; };
+  $(".copy").onclick = async () => {
+    const parts = (bar as any)._parts as Part[];
+    try {
+      if (typeof ClipboardItem !== "undefined" && navigator.clipboard?.write) await navigator.clipboard.write([new ClipboardItem({ "text/plain": new Blob([plain(parts)], { type: "text/plain" }), "text/html": new Blob([html(parts)], { type: "text/html" }) })]);
+      else await navigator.clipboard.writeText(plain(parts));
+      $(".copy").textContent = "Copied"; setTimeout(() => ($(".copy").textContent = "Copy"), 1600);
+    } catch { /* the citation stays selectable on screen */ }
+  };
+  document.addEventListener("selectionchange", () => { const s = getSelection(); if (!s || s.isCollapsed || !s.rangeCount || bar.contains(s.anchorNode)) return; take(s.anchorNode); });
+  document.addEventListener("click", (e) => { const s = getSelection(); if (s && !s.isCollapsed) return; const t = e.target as HTMLElement; if (bar.contains(t) || t.closest("a, button, sup")) return; take(t); });
+  render();
+</script>
