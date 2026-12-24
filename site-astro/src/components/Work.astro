@@ -44,7 +44,12 @@ const heading = (d) => {
       <div class="divs">
         {book.distinctions.map((d) => {
           const [t, sub] = heading(d);
-          return (
+          const ps = pagesOf(book, d), only = ps.length === 1 && ps[0].units.length === 1 ? ps[0] : null;
+          // A division that is a single unit with the same name (Prologue, Additamentum) is one link, not a heading over itself.
+          const same = only && !sub && (only.units[0].type === "sermo" ? only.units[0].titleEn : unitName(only.units[0])) === t;
+          return same ? (
+            <section id={`d-${d.id}`}><h2><a href={only.path}>{t}</a></h2></section>
+          ) : (
             <section id={`d-${d.id}`}>
               <h2>{t}{sub && <em lang="la">{sub}</em>}</h2>
               <ol>

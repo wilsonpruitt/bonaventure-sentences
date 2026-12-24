@@ -130,3 +130,5 @@ blockquote { padding-left: 1.4rem; } .verse span { display: block; }
   .notes li > div { display: block; }
 }
 @media print { .top, aside, .views, .pn, .foot { display: none; } .read { display: block; } }
+
+.divs h2 a { color: var(--rubric); }

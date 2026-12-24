@@ -50,11 +50,18 @@ export function toBlocks(body) {
   const out = [];
   let carry = "";
   const push = (b) => {
+    // A paragraph with nothing in it but page markers hands them to the next block.
+    if (b.t === "p" && !b.text.replace(/<!--[\s\S]*?-->/g, "").trim()) { carry += b.text.trim(); return; }
     if (carry && b.t !== "outline" && b.t !== "rule") { b.text = carry + b.text; carry = ""; }
     out.push(b);
   };
-  for (const para of joinPageTurns(body)) {
+  // A heading, or a page marker and then a heading, on the line right after prose belongs to its own block.
+  const split = joinPageTurns(body).flatMap((p) => (/^>/.test(p) ? [p] : p.split(/\n(?=(?:<!--\s*page\s+\d+\s*-->[ \t]*\n)?#{2,6}\s)/)));
+  for (let para of split) {
     if (PAGE_ONLY.test(para)) { carry += para; continue; }
+    // `<!-- page 71 -->` on the line above a heading or quote: the marker is carried, the rest parsed on its own.
+    const lead = para.match(/^(<!--\s*page\s+\d+\s*-->)[ \t]*\n(?=#{2,6}\s|>)/);
+    if (lead) { carry += lead[1]; para = para.slice(lead[0].length); }
     if (HEAD.test(para)) {
       let rest = para;
       let m;
@@ -150,7 +157,7 @@ export function inline(text, { ns = "", refs = true, seen } = {}) {
     else if (m[5]) out += `<em>${inline(m[5], { ns, refs })}</em>`;
     last = re.lastIndex;
   }
-  return out + esc(text.slice(last));
+  return (out + esc(text.slice(last))).replace(/\*\*/g, ""); // an unpaired `**` in the source is dropped, not printed
 }
 export const lines = (t, o) => t.split(/\n\n+/).map((p) => p.split("\n").map((l) => inline(l, o)).join("<br>")).join("<br><br>");
 export const plain = (s) =>
