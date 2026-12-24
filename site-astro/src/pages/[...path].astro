@@ -13,9 +13,13 @@ import AuthAuthor from "../components/AuthAuthor.astro";
 import AuthWork from "../components/AuthWork.astro";
 import { authors as aauthors, loadAuthor as loadAuth } from "../lib/authorities.mjs";
 import Search from "../components/Search.astro";
+import About from "../components/About.astro";
+import Rights from "../components/Rights.astro";
+import Export from "../components/Export.astro";
+import Progress from "../components/Progress.astro";
 import Read from "../components/Read.astro";
 export function getStaticPaths() {
-  const out = [{ params: { path: undefined }, props: { kind: "home" } }, { params: { path: "downloads" }, props: { kind: "downloads" } }, { params: { path: "search" }, props: { kind: "search" } }];
+  const out = [{ params: { path: undefined }, props: { kind: "home" } }, { params: { path: "downloads" }, props: { kind: "downloads" } }, { params: { path: "search" }, props: { kind: "search" } }, ...["about", "rights", "export", "progress"].map((k) => ({ params: { path: k }, props: { kind: k } }))];
   const add = (path, props) => out.push({ params: { path: path.replace(/^\//, "") }, props });
   for (const book of books) {
     add(book.path, { kind: "work", book });
@@ -43,6 +47,10 @@ export function getStaticPaths() {
 const { kind, ...rest } = Astro.props;
 ---
 {kind === "home" && <Home />}
+{kind === "progress" && <Progress />}
+{kind === "about" && <About />}
+{kind === "rights" && <Rights />}
+{kind === "export" && <Export />}
 {kind === "search" && <Search />}
 {kind === "downloads" && <Downloads />}
 {kind === "work" && <Work {...rest} />}

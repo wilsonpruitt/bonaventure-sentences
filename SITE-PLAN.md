@@ -288,14 +288,29 @@ work also builds but has not been looked at. Measured 2026-12-23:
       the *Sentences*; it did, and the PDFs now follow printed order (the tome builders still use the scrambled order
       of `content.json`: do not use them). The prototype has a `/downloads` page and PDF links on each work page.
       Sentences PDFs are keyed `sentences-1`..`sentences-4`.
+      - [x] Footnote numbers restart at every chapter or distinction (max about 97 in *Sentences* I; was 760+).
+            Rebuilt 2026-12-23: 114 files, 197 MB, no failures.
       - [ ] Read a few pages of a few works in each language (only *Breviloquium*, *Sentences* I d. 3 and a sermon
-            page read so far). Footnote numbers run continuously through a whole file (to 760+ in *Sentences* I).
+            page read so far).
       - [ ] Whole-volume PDFs for V-IX (I-IV are already single works): optional, concatenate or rebuild.
-      - [ ] Host on R2 beside the bulk export, not on Vercel. Uploading is outward-facing: needs Wilson's OK.
-- [ ] **6c. Carry over:** Scripture (split by chapter), Authorities, Search (Pagefind), About, Progress, Rights,
-      Export, go-to box, cite-a-selection, cited-by and authorities panels, attribution notes on doubtful pieces, the
-      *Lignum vitae* plate, JSON and plain-text siblings, `/tome/N/page/M`, sitemap, robots, llms.txt, JSON-LD, Open
-      Graph image and tags, support section, analytics. Remove the prototype's `noindex`.
+      - [ ] **Host on R2** beside the bulk export, not on Vercel. Approved by Wilson, but wrangler's login has expired:
+            he runs `npx wrangler login`, then `tools/upload-pdfs-r2.sh`. Production build: `pnpm build:prod`
+            (points the PDF links at R2, drops `dist/pdf`, lifts `noindex`).
+- [ ] **6c. Carry over** (started 2026-12-23). Done, all built and link-checked (213,291 internal links, 35,928 to
+      footnotes, none broken): Scripture (by book and chapter), Authorities (index, author, work), Search (Pagefind,
+      volume filter) and the go-to box on `/search`, About, Rights, Export, Progress, the cited-by and authorities
+      panels on reading pages, attribution notes on doubtful pieces, sitemap, robots, llms.txt, Open Graph tags
+      (`og.png` copied), `vercel.json` redirects (`scripts/build-redirects.mjs`: the 210 old `/browse` rules plus 268
+      for sermons that now share a page). Words on About/Rights/Export/Progress are the live site's, carried over
+      mechanically. Still to do:
+      - [ ] Cite-a-selection (`cite-box`), the *Lignum vitae* plate (`PlateFigure`), JSON-LD, `/tome/N/page/M` stubs
+            (the go-to box already resolves printed pages), analytics, the support section (Stripe payment links:
+            Wilson's call), the very long units (up to 19,591 words).
+      - [ ] **Siblings decision.** The live site serves a `.json` and a `.plain.txt` beside every page (149 MB).
+            The prototype drops them: bulk export and PDFs cover the same use. `llms.txt` was changed to match.
+            Wilson to confirm, or they can be generated.
+      - [ ] Stale copy to fix before the switch: About says Volume VI is "under way"; Progress is data-driven and fine.
+      - [ ] Remove `noindex`: automatic in `pnpm build:prod` (`PUBLIC_NOINDEX=0`); `pnpm build` stays noindex.
 - [ ] **6d. Addresses.** Every address live today must answer: redirects for merged sermon pages and any split unit,
       checked against the deployed list.
 - [ ] **6e. Look at every work** once, on desktop and phone.

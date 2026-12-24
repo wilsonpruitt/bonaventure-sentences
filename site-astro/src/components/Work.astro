@@ -1,6 +1,7 @@
 ---
 import fs from "node:fs";
 const base = import.meta.env.PUBLIC_PDF_BASE ?? "/pdf";
+import { chunkStatus } from "../lib/attribution.mjs";
 import { ROMAN, tomeOf, subjectOf, divisionName, pagesOf, splitTitle, unitName, unitPlace, span, words } from "../lib/data.mjs";
 import Base from "../layouts/Base.astro";
 const { book } = Astro.props;
@@ -48,7 +49,7 @@ const heading = (d) => {
               <h2>{t}{sub && <em lang="la">{sub}</em>}</h2>
               <ol>
                 {pagesOf(book, d).map((p) => p.units.map((q, i) => (
-                  <li><a href={i ? `${p.path}#s${i + 1}` : p.path}><span class="n">{q.type === "sermo" ? unitPlace(q).replace(/^Sermon /, "") : q.capitulum || ""}</span><span>{q.type === "sermo" ? q.titleEn : unitName(q)}</span></a></li>
+                  <li><a href={i ? `${p.path}#s${i + 1}` : p.path}><span class="n">{q.type === "sermo" ? unitPlace(q).replace(/^Sermon /, "") : q.capitulum || ""}</span><span>{q.type === "sermo" ? q.titleEn : unitName(q)}</span></a>{chunkStatus(q) && <small class="tag">{chunkStatus(q).tag}</small>}</li>
                 )))}
               </ol>
             </section>

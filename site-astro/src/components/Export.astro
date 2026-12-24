@@ -1,0 +1,24 @@
+---
+import fs from "node:fs";
+import Base from "../layouts/Base.astro";
+// wroot-corpus-export R2 bucket (~/open-corpus/PLAN.md item 8).
+const R2 = "https://pub-f3e5babb712240c981d8afc263f23ecf.r2.dev/bonaventure";
+let m = null;
+try { m = JSON.parse(fs.readFileSync("../site/src/data/export-manifest.json", "utf8")); } catch {}
+const size = (n) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : n > 1024 ? `${Math.round(n / 1024)} KB` : `${n} B`);
+---
+<Base title="Bulk export, St. Bonaventure" here="/export">
+  <main id="text" class="home">
+    <h1>Bulk export</h1>
+    <div class="prose">
+      <p>Every chunk of this corpus, one JSON object each, the Quaracchi Latin and the English translation aligned, with source-edition citation and licence fields. It mirrors what every page serves, packaged so a crawl of the whole site is not necessary.</p>
+      {m ? (
+        <>
+          <p>Generated {m.generated}. {m.chunks.toLocaleString("en-US")} chunks, about {m.words.toLocaleString("en-US")} words of English.</p>
+          <ul class="plain">{m.files.map((f) => <li><a href={`${R2}/${f.name}`}>{f.name}</a> ({size(f.size_bytes)}): {f.description}</li>)}</ul>
+        </>
+      ) : <p><em>The export bundle has not been published yet. Write to <a href="mailto:wilson@wrootlabs.com">wilson@wrootlabs.com</a>.</em></p>}
+      <p>Licensed as the rest of the site is: the Quaracchi Latin is public domain; the English translation and apparatus are CC BY-NC 4.0 with an explicit machine-learning-use permission. See <a href="/rights">Rights and reuse</a>.</p>
+    </div>
+  </main>
+</Base>

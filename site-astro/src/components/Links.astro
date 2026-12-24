@@ -1,0 +1,26 @@
+---
+import { authoritiesIn, citedBy, UNASSIGNED } from "../lib/authorities.mjs";
+import { hrefOfLocus } from "../lib/data.mjs";
+const { id } = Astro.props;
+const groups = authoritiesIn(id);
+const all = citedBy(id);
+const exact = all.filter((b) => b.level === "chunk"), nearby = all.filter((b) => b.level !== "chunk");
+const MAX = 25, shown = exact.slice(0, MAX);
+---
+{groups.length > 0 && (
+  <section class="links" aria-label="Authorities cited here" data-pagefind-ignore>
+    <h3>Authorities cited here</h3>
+    <p>{groups.map((g, gi) => <>{gi > 0 && " · "}<a href={`/authorities/${g.id}`}>{g.en}</a>, {g.works.map((w, wi) => <>{wi > 0 && ", "}<a href={`/authorities/${g.id}/${w.id}`}>{w.id === UNASSIGNED ? w.la : <em>{w.la}</em>}</a>{w.n > 1 && ` (${w.n})`}</>)}</>)}</p>
+  </section>
+)}
+{all.length > 0 && (
+  <section class="links" aria-label="Cited by" data-pagefind-ignore>
+    <h3>Cited by</h3>
+    {exact.length > 0 && <p class="soft">{exact.length} place{exact.length === 1 ? "" : "s"} in the <em>Opera Omnia</em> cite{exact.length === 1 ? "s" : ""} this question, derived from Quaracchi’s own apparatus, never tagged by hand.</p>}
+    {shown.length > 0 && <ol class="loci wide">{shown.map((b) => (
+      <li><span class="n">{b.n > 1 ? `${b.n}×` : ""}</span><div><a href={hrefOfLocus(b.url)}>{b.title}</a><small>{b.work}, {b.division}{b.viaIbid && "; via ibid. (the reference is inherited from the preceding citation)"}</small><small><em>{b.raw}</em></small></div></li>
+    ))}</ol>}
+    {exact.length > MAX && <p class="soft">and {exact.length - MAX} more.</p>}
+    {nearby.length > 0 && <p class="soft">{nearby.length} further reference{nearby.length === 1 ? "" : "s"} address{nearby.length === 1 ? "es" : ""} the article or printed page this question belongs to, rather than the question itself.</p>}
+  </section>
+)}

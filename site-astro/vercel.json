@@ -1,0 +1,2394 @@
+{
+  "redirects": [
+    {
+      "source": "/browse/1/d/0/q/bon-sent-I-:unit",
+      "destination": "/sentences/1/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/1/d/:d/q/bon-sent-I-d:n(\\d+)-:unit",
+      "destination": "/sentences/1/d:d/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/1/d/0",
+      "destination": "/sentences/1#d-0",
+      "permanent": true
+    },
+    {
+      "source": "/browse/1/d/:d",
+      "destination": "/sentences/1/d:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/1",
+      "destination": "/sentences/1",
+      "permanent": true
+    },
+    {
+      "source": "/tome/1",
+      "destination": "/sentences/1",
+      "permanent": true
+    },
+    {
+      "source": "/browse/2/d/0/q/bon-sent-II-:unit",
+      "destination": "/sentences/2/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/2/d/:d/q/bon-sent-II-d:n(\\d+)-:unit",
+      "destination": "/sentences/2/d:d/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/2/d/0",
+      "destination": "/sentences/2#d-0",
+      "permanent": true
+    },
+    {
+      "source": "/browse/2/d/:d",
+      "destination": "/sentences/2/d:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/2",
+      "destination": "/sentences/2",
+      "permanent": true
+    },
+    {
+      "source": "/tome/2",
+      "destination": "/sentences/2",
+      "permanent": true
+    },
+    {
+      "source": "/browse/3/d/0/q/bon-sent-III-:unit",
+      "destination": "/sentences/3/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/3/d/:d/q/bon-sent-III-d:n(\\d+)-:unit",
+      "destination": "/sentences/3/d:d/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/3/d/0",
+      "destination": "/sentences/3#d-0",
+      "permanent": true
+    },
+    {
+      "source": "/browse/3/d/:d",
+      "destination": "/sentences/3/d:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/3",
+      "destination": "/sentences/3",
+      "permanent": true
+    },
+    {
+      "source": "/tome/3",
+      "destination": "/sentences/3",
+      "permanent": true
+    },
+    {
+      "source": "/browse/4/d/0/q/bon-sent-IV-:unit",
+      "destination": "/sentences/4/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/4/d/:d/q/bon-sent-IV-d:n(\\d+)-:unit",
+      "destination": "/sentences/4/d:d/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/4/d/0",
+      "destination": "/sentences/4#d-0",
+      "permanent": true
+    },
+    {
+      "source": "/browse/4/d/:d",
+      "destination": "/sentences/4/d:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/4",
+      "destination": "/sentences/4",
+      "permanent": true
+    },
+    {
+      "source": "/tome/4",
+      "destination": "/sentences/4",
+      "permanent": true
+    },
+    {
+      "source": "/browse/5/d/:d/q/bon-brev-:unit",
+      "destination": "/breviloquium/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/5/d/:d",
+      "destination": "/breviloquium#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/5",
+      "destination": "/breviloquium",
+      "permanent": true
+    },
+    {
+      "source": "/browse/6/d/:d/q/bon-itin-:unit",
+      "destination": "/itinerarium/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/6/d/:d",
+      "destination": "/itinerarium#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/6",
+      "destination": "/itinerarium",
+      "permanent": true
+    },
+    {
+      "source": "/browse/7/d/:d/q/bon-red",
+      "destination": "/de-reductione/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/7/d/:d/q/bon-red.json",
+      "destination": "/de-reductione/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/7/d/:d/q/bon-red.plain.txt",
+      "destination": "/de-reductione/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/7/d/:d",
+      "destination": "/de-reductione#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/7",
+      "destination": "/de-reductione",
+      "permanent": true
+    },
+    {
+      "source": "/browse/8/d/:d/q/bon-qsc-:unit",
+      "destination": "/scientia-christi/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/8/d/:d",
+      "destination": "/scientia-christi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/8",
+      "destination": "/scientia-christi",
+      "permanent": true
+    },
+    {
+      "source": "/browse/9/d/:d/q/bon-qmt-:unit",
+      "destination": "/mysterio-trinitatis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/9/d/:d",
+      "destination": "/mysterio-trinitatis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/9",
+      "destination": "/mysterio-trinitatis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/10/d/:d/q/bon-qpe-:unit",
+      "destination": "/perfectione-evangelica/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/10/d/:d",
+      "destination": "/perfectione-evangelica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/10",
+      "destination": "/perfectione-evangelica",
+      "permanent": true
+    },
+    {
+      "source": "/browse/11/d/:d/q/bon-hex-:unit",
+      "destination": "/hexaemeron/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/11/d/:d",
+      "destination": "/hexaemeron#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/11",
+      "destination": "/hexaemeron",
+      "permanent": true
+    },
+    {
+      "source": "/browse/12/d/:d/q/bon-don-:unit",
+      "destination": "/septem-donis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/12/d/:d",
+      "destination": "/septem-donis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/12",
+      "destination": "/septem-donis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/13/d/:d/q/bon-praec-:unit",
+      "destination": "/decem-praeceptis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/13/d/:d",
+      "destination": "/decem-praeceptis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/13",
+      "destination": "/decem-praeceptis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/14/d/:d/q/bon-serm-:unit",
+      "destination": "/sermones-selecti/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/14/d/:d",
+      "destination": "/sermones-selecti#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/14",
+      "destination": "/sermones-selecti",
+      "permanent": true
+    },
+    {
+      "source": "/browse/15/d/:d/q/bon-eccl-:unit",
+      "destination": "/ecclesiasten/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/15/d/:d",
+      "destination": "/ecclesiasten#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/15",
+      "destination": "/ecclesiasten",
+      "permanent": true
+    },
+    {
+      "source": "/browse/16/d/:d/q/bon-sap-:unit",
+      "destination": "/sapientiam/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/16/d/:d",
+      "destination": "/sapientiam#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/16",
+      "destination": "/sapientiam",
+      "permanent": true
+    },
+    {
+      "source": "/browse/17/d/:d/q/bon-ioan-:unit",
+      "destination": "/ioannem/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/17/d/:d",
+      "destination": "/ioannem#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/17",
+      "destination": "/ioannem",
+      "permanent": true
+    },
+    {
+      "source": "/browse/18/d/:d/q/bon-cioan-:unit",
+      "destination": "/collationes-ioannem/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/18/d/:d",
+      "destination": "/collationes-ioannem#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/18",
+      "destination": "/collationes-ioannem",
+      "permanent": true
+    },
+    {
+      "source": "/browse/19/d/:d/q/bon-luc-:unit",
+      "destination": "/lucam/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/19/d/:d",
+      "destination": "/lucam#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/19",
+      "destination": "/lucam",
+      "permanent": true
+    },
+    {
+      "source": "/browse/20/d/:d/q/bon-thren-:unit",
+      "destination": "/threnos/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/20/d/:d",
+      "destination": "/threnos#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/20",
+      "destination": "/threnos",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d/q/bon-orat",
+      "destination": "/oratio-dominica/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d/q/bon-orat.json",
+      "destination": "/oratio-dominica/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d/q/bon-orat.plain.txt",
+      "destination": "/oratio-dominica/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21/d/:d",
+      "destination": "/oratio-dominica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/21",
+      "destination": "/oratio-dominica",
+      "permanent": true
+    },
+    {
+      "source": "/browse/22/d/:d/q/bon-trip-:unit",
+      "destination": "/triplici-via/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/22/d/:d",
+      "destination": "/triplici-via#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/22",
+      "destination": "/triplici-via",
+      "permanent": true
+    },
+    {
+      "source": "/browse/23/d/:d/q/bon-sol-:unit",
+      "destination": "/soliloquium/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/23/d/:d",
+      "destination": "/soliloquium#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/23",
+      "destination": "/soliloquium",
+      "permanent": true
+    },
+    {
+      "source": "/browse/24/d/:d/q/bon-lv-:unit",
+      "destination": "/lignum-vitae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/24/d/:d",
+      "destination": "/lignum-vitae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/24",
+      "destination": "/lignum-vitae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/25/d/:d/q/bon-fest-:unit",
+      "destination": "/quinque-festivitatibus/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/25/d/:d",
+      "destination": "/quinque-festivitatibus#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/25",
+      "destination": "/quinque-festivitatibus",
+      "permanent": true
+    },
+    {
+      "source": "/browse/26/d/:d/q/bon-praep",
+      "destination": "/praeparatione-missam/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/26/d/:d/q/bon-praep.json",
+      "destination": "/praeparatione-missam/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/26/d/:d/q/bon-praep.plain.txt",
+      "destination": "/praeparatione-missam/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/26/d/:d",
+      "destination": "/praeparatione-missam#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/26",
+      "destination": "/praeparatione-missam",
+      "permanent": true
+    },
+    {
+      "source": "/browse/27/d/:d/q/bon-pvs-:unit",
+      "destination": "/perfectione-vitae-sorores/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/27/d/:d",
+      "destination": "/perfectione-vitae-sorores#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/27",
+      "destination": "/perfectione-vitae-sorores",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d/q/bon-regim",
+      "destination": "/regimine-animae/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d/q/bon-regim.json",
+      "destination": "/regimine-animae/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d/q/bon-regim.plain.txt",
+      "destination": "/regimine-animae/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28/d/:d",
+      "destination": "/regimine-animae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/28",
+      "destination": "/regimine-animae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/29/d/:d/q/bon-alis-:unit",
+      "destination": "/sex-alis-seraphim/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/29/d/:d",
+      "destination": "/sex-alis-seraphim#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/29",
+      "destination": "/sex-alis-seraphim",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d/q/bon-offpass",
+      "destination": "/officium-passione/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d/q/bon-offpass.json",
+      "destination": "/officium-passione/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d/q/bon-offpass.plain.txt",
+      "destination": "/officium-passione/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30/d/:d",
+      "destination": "/officium-passione#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/30",
+      "destination": "/officium-passione",
+      "permanent": true
+    },
+    {
+      "source": "/browse/31/d/:d/q/bon-vit-:unit",
+      "destination": "/vitis-mystica/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/31/d/:d",
+      "destination": "/vitis-mystica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/31",
+      "destination": "/vitis-mystica",
+      "permanent": true
+    },
+    {
+      "source": "/browse/32/d/:d/q/bon-apol-:unit",
+      "destination": "/apologia-pauperum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/32/d/:d",
+      "destination": "/apologia-pauperum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/32",
+      "destination": "/apologia-pauperum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d/q/bon-trib",
+      "destination": "/tribus-quaestionibus/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d/q/bon-trib.json",
+      "destination": "/tribus-quaestionibus/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d/q/bon-trib.plain.txt",
+      "destination": "/tribus-quaestionibus/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33/d/:d",
+      "destination": "/tribus-quaestionibus#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/33",
+      "destination": "/tribus-quaestionibus",
+      "permanent": true
+    },
+    {
+      "source": "/browse/34/d/:d/q/bon-det-:unit",
+      "destination": "/determinationes-quaestionum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/34/d/:d",
+      "destination": "/determinationes-quaestionum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/34",
+      "destination": "/determinationes-quaestionum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d/q/bon-quare",
+      "destination": "/quare-fratres-minores/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d/q/bon-quare.json",
+      "destination": "/quare-fratres-minores/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d/q/bon-quare.plain.txt",
+      "destination": "/quare-fratres-minores/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35/d/:d",
+      "destination": "/quare-fratres-minores#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/35",
+      "destination": "/quare-fratres-minores",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d/q/bon-sand",
+      "destination": "/sandaliis-apostolorum/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d/q/bon-sand.json",
+      "destination": "/sandaliis-apostolorum/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d/q/bon-sand.plain.txt",
+      "destination": "/sandaliis-apostolorum/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36/d/:d",
+      "destination": "/sandaliis-apostolorum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/36",
+      "destination": "/sandaliis-apostolorum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/37/d/:d/q/bon-exreg-:unit",
+      "destination": "/expositio-regulae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/37/d/:d",
+      "destination": "/expositio-regulae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/37",
+      "destination": "/expositio-regulae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/38/d/:d/q/bon-sermo-:unit",
+      "destination": "/sermo-super-regulam/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/38/d/:d",
+      "destination": "/sermo-super-regulam#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/38",
+      "destination": "/sermo-super-regulam",
+      "permanent": true
+    },
+    {
+      "source": "/browse/39/d/:d/q/bon-narb-:unit",
+      "destination": "/constitutiones-narbonenses/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/39/d/:d",
+      "destination": "/constitutiones-narbonenses#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/39",
+      "destination": "/constitutiones-narbonenses",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d/q/bon-epoff",
+      "destination": "/epistolae-officiales/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d/q/bon-epoff.json",
+      "destination": "/epistolae-officiales/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d/q/bon-epoff.plain.txt",
+      "destination": "/epistolae-officiales/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40/d/:d",
+      "destination": "/epistolae-officiales#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/40",
+      "destination": "/epistolae-officiales",
+      "permanent": true
+    },
+    {
+      "source": "/browse/41/d/:d/q/bon-regnov-:unit",
+      "destination": "/regula-novitiorum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/41/d/:d",
+      "destination": "/regula-novitiorum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/41",
+      "destination": "/regula-novitiorum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/42/d/:d/q/bon-memor-:unit",
+      "destination": "/viginti-quinque-memorialia/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/42/d/:d",
+      "destination": "/viginti-quinque-memorialia#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/42",
+      "destination": "/viginti-quinque-memorialia",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d/q/bon-imit",
+      "destination": "/imitatione-christi/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d/q/bon-imit.json",
+      "destination": "/imitatione-christi/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d/q/bon-imit.plain.txt",
+      "destination": "/imitatione-christi/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43/d/:d",
+      "destination": "/imitatione-christi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/43",
+      "destination": "/imitatione-christi",
+      "permanent": true
+    },
+    {
+      "source": "/browse/44/d/:d/q/bon-leg-:unit",
+      "destination": "/legenda-maior/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/44/d/:d",
+      "destination": "/legenda-maior#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/44",
+      "destination": "/legenda-maior",
+      "permanent": true
+    },
+    {
+      "source": "/browse/45/d/:d/q/bon-legm-:unit",
+      "destination": "/legenda-minor/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/45/d/:d",
+      "destination": "/legenda-minor#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/45",
+      "destination": "/legenda-minor",
+      "permanent": true
+    },
+    {
+      "source": "/browse/46/d/:d/q/bon-spd-:unit",
+      "destination": "/speculum-disciplinae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/46/d/:d",
+      "destination": "/speculum-disciplinae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/46",
+      "destination": "/speculum-disciplinae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/47/d/:d/q/bon-scon-:unit",
+      "destination": "/speculum-conscientiae/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/47/d/:d",
+      "destination": "/speculum-conscientiae#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/47",
+      "destination": "/speculum-conscientiae",
+      "permanent": true
+    },
+    {
+      "source": "/browse/48/d/:d/q/bon-sgv-:unit",
+      "destination": "/summa-gradibus-virtutum/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/48/d/:d",
+      "destination": "/summa-gradibus-virtutum#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/48",
+      "destination": "/summa-gradibus-virtutum",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d/q/bon-ccs",
+      "destination": "/collatio-contemptu-saeculi/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d/q/bon-ccs.json",
+      "destination": "/collatio-contemptu-saeculi/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d/q/bon-ccs.plain.txt",
+      "destination": "/collatio-contemptu-saeculi/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49/d/:d",
+      "destination": "/collatio-contemptu-saeculi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/49",
+      "destination": "/collatio-contemptu-saeculi",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d/q/bon-cvh",
+      "destination": "/compendium-virtute-humilitatis/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d/q/bon-cvh.json",
+      "destination": "/compendium-virtute-humilitatis/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d/q/bon-cvh.plain.txt",
+      "destination": "/compendium-virtute-humilitatis/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50/d/:d",
+      "destination": "/compendium-virtute-humilitatis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/50",
+      "destination": "/compendium-virtute-humilitatis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d/q/bon-enov",
+      "destination": "/epistola-novitium/text",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d/q/bon-enov.json",
+      "destination": "/epistola-novitium/text.json",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d/q/bon-enov.plain.txt",
+      "destination": "/epistola-novitium/text.plain.txt",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51/d/:d",
+      "destination": "/epistola-novitium#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/51",
+      "destination": "/epistola-novitium",
+      "permanent": true
+    },
+    {
+      "source": "/browse/52/d/:d/q/bon-rhy-:unit",
+      "destination": "/rhythmica/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/52/d/:d",
+      "destination": "/rhythmica#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/52",
+      "destination": "/rhythmica",
+      "permanent": true
+    },
+    {
+      "source": "/browse/53/d/:d/q/bon-stemp-:unit",
+      "destination": "/sermones-de-tempore/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/53/d/:d",
+      "destination": "/sermones-de-tempore#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/53",
+      "destination": "/sermones-de-tempore",
+      "permanent": true
+    },
+    {
+      "source": "/browse/54/d/:d/q/bon-ssanct-:unit",
+      "destination": "/sermones-de-sanctis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/54/d/:d",
+      "destination": "/sermones-de-sanctis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/54",
+      "destination": "/sermones-de-sanctis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/55/d/:d/q/bon-sbmv-:unit",
+      "destination": "/sermones-de-beata-virgine/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/55/d/:d",
+      "destination": "/sermones-de-beata-virgine#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/55",
+      "destination": "/sermones-de-beata-virgine",
+      "permanent": true
+    },
+    {
+      "source": "/browse/56/d/:d/q/bon-sdiv-:unit",
+      "destination": "/sermones-de-diversis/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/56/d/:d",
+      "destination": "/sermones-de-diversis#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/56",
+      "destination": "/sermones-de-diversis",
+      "permanent": true
+    },
+    {
+      "source": "/browse/57/d/:d/q/bon-ars-:unit",
+      "destination": "/ars-concionandi/:unit",
+      "permanent": true
+    },
+    {
+      "source": "/browse/57/d/:d",
+      "destination": "/ars-concionandi#d-:d",
+      "permanent": true
+    },
+    {
+      "source": "/browse/57",
+      "destination": "/ars-concionandi",
+      "permanent": true
+    },
+    {
+      "source": "/browse/tome/:n",
+      "destination": "/tome/:n",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s3",
+      "destination": "/sermones-de-tempore/adventus-1-s3-8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s4",
+      "destination": "/sermones-de-tempore/adventus-1-s3-8#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s5",
+      "destination": "/sermones-de-tempore/adventus-1-s3-8#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s6",
+      "destination": "/sermones-de-tempore/adventus-1-s3-8#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s7",
+      "destination": "/sermones-de-tempore/adventus-1-s3-8#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s8",
+      "destination": "/sermones-de-tempore/adventus-1-s3-8#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s9",
+      "destination": "/sermones-de-tempore/adventus-1-s9-12",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s10",
+      "destination": "/sermones-de-tempore/adventus-1-s9-12#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s11",
+      "destination": "/sermones-de-tempore/adventus-1-s9-12#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s12",
+      "destination": "/sermones-de-tempore/adventus-1-s9-12#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s13",
+      "destination": "/sermones-de-tempore/adventus-1-s13-18",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s14",
+      "destination": "/sermones-de-tempore/adventus-1-s13-18#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s15",
+      "destination": "/sermones-de-tempore/adventus-1-s13-18#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s16",
+      "destination": "/sermones-de-tempore/adventus-1-s13-18#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s17",
+      "destination": "/sermones-de-tempore/adventus-1-s13-18#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s18",
+      "destination": "/sermones-de-tempore/adventus-1-s13-18#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s19",
+      "destination": "/sermones-de-tempore/adventus-1-s19-22",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s20",
+      "destination": "/sermones-de-tempore/adventus-1-s19-22#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s21",
+      "destination": "/sermones-de-tempore/adventus-1-s19-22#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-1-s22",
+      "destination": "/sermones-de-tempore/adventus-1-s19-22#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s2",
+      "destination": "/sermones-de-tempore/adventus-2-s2-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s3",
+      "destination": "/sermones-de-tempore/adventus-2-s2-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s4",
+      "destination": "/sermones-de-tempore/adventus-2-s2-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s5",
+      "destination": "/sermones-de-tempore/adventus-2-s2-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s7",
+      "destination": "/sermones-de-tempore/adventus-2-s7-9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s8",
+      "destination": "/sermones-de-tempore/adventus-2-s7-9#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-2-s9",
+      "destination": "/sermones-de-tempore/adventus-2-s7-9#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s3",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s4",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s5",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s6",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s7",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s8",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s9",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s10",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s11",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s12",
+      "destination": "/sermones-de-tempore/adventus-3-s3-12#s10",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s13",
+      "destination": "/sermones-de-tempore/adventus-3-s13-14",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-3-s14",
+      "destination": "/sermones-de-tempore/adventus-3-s13-14#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s1",
+      "destination": "/sermones-de-tempore/adventus-4-s1-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s2",
+      "destination": "/sermones-de-tempore/adventus-4-s1-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s3",
+      "destination": "/sermones-de-tempore/adventus-4-s1-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s4",
+      "destination": "/sermones-de-tempore/adventus-4-s1-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s5",
+      "destination": "/sermones-de-tempore/adventus-4-s1-5#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s7",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s8",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s9",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s10",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s11",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s12",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s13",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s14",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s15",
+      "destination": "/sermones-de-tempore/adventus-4-s7-15#s9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s16",
+      "destination": "/sermones-de-tempore/adventus-4-s16-18",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s17",
+      "destination": "/sermones-de-tempore/adventus-4-s16-18#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/adventus-4-s18",
+      "destination": "/sermones-de-tempore/adventus-4-s16-18#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s2",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s3",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s4",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s5",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s6",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s7",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s8",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s2-8#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s9",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s9-11",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s10",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s9-11#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-nativitatis-s11",
+      "destination": "/sermones-de-tempore/vigilia-nativitatis-s9-11#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s3",
+      "destination": "/sermones-de-tempore/nativitas-domini-s3-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s4",
+      "destination": "/sermones-de-tempore/nativitas-domini-s3-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s5",
+      "destination": "/sermones-de-tempore/nativitas-domini-s3-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s6",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s7",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s8",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s9",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s10",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s11",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s12",
+      "destination": "/sermones-de-tempore/nativitas-domini-s6-12#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s13",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s14",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s15",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s16",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s17",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s18",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s19",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s20",
+      "destination": "/sermones-de-tempore/nativitas-domini-s13-20#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s21",
+      "destination": "/sermones-de-tempore/nativitas-domini-s21-26",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s22",
+      "destination": "/sermones-de-tempore/nativitas-domini-s21-26#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s23",
+      "destination": "/sermones-de-tempore/nativitas-domini-s21-26#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s24",
+      "destination": "/sermones-de-tempore/nativitas-domini-s21-26#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s25",
+      "destination": "/sermones-de-tempore/nativitas-domini-s21-26#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s26",
+      "destination": "/sermones-de-tempore/nativitas-domini-s21-26#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s27",
+      "destination": "/sermones-de-tempore/nativitas-domini-s27-28",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/nativitas-domini-s28",
+      "destination": "/sermones-de-tempore/nativitas-domini-s27-28#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s2",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s3",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s4",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s5",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s6",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s7",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s8",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s9",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/circumcisio-s10",
+      "destination": "/sermones-de-tempore/circumcisio-s2-10#s9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-epiphaniae-s1",
+      "destination": "/sermones-de-tempore/vigilia-epiphaniae-s1-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-epiphaniae-s2",
+      "destination": "/sermones-de-tempore/vigilia-epiphaniae-s1-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/vigilia-epiphaniae-s3",
+      "destination": "/sermones-de-tempore/vigilia-epiphaniae-s1-3#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s4",
+      "destination": "/sermones-de-tempore/epiphania-s4-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s5",
+      "destination": "/sermones-de-tempore/epiphania-s4-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s6",
+      "destination": "/sermones-de-tempore/epiphania-s6-15",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s7",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s8",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s9",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s10",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s11",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s12",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s13",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s14",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s15",
+      "destination": "/sermones-de-tempore/epiphania-s6-15#s10",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s16",
+      "destination": "/sermones-de-tempore/epiphania-s16-21",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s17",
+      "destination": "/sermones-de-tempore/epiphania-s16-21#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s18",
+      "destination": "/sermones-de-tempore/epiphania-s16-21#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s19",
+      "destination": "/sermones-de-tempore/epiphania-s16-21#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s20",
+      "destination": "/sermones-de-tempore/epiphania-s16-21#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/epiphania-s21",
+      "destination": "/sermones-de-tempore/epiphania-s16-21#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s2",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s3",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s4",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s5",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s6",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s7",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-epiphaniae-s8",
+      "destination": "/sermones-de-tempore/infra-octavam-epiphaniae-s2-8#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/octava-epiphaniae-s1",
+      "destination": "/sermones-de-tempore/octava-epiphaniae-s1-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/octava-epiphaniae-s2",
+      "destination": "/sermones-de-tempore/octava-epiphaniae-s1-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/octava-epiphaniae-s3",
+      "destination": "/sermones-de-tempore/octava-epiphaniae-s1-3#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-2-s2",
+      "destination": "/sermones-de-tempore/post-epiphaniam-2-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-2-s3",
+      "destination": "/sermones-de-tempore/post-epiphaniam-2-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-3-s2",
+      "destination": "/sermones-de-tempore/post-epiphaniam-3-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-3-s3",
+      "destination": "/sermones-de-tempore/post-epiphaniam-3-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-4-s1",
+      "destination": "/sermones-de-tempore/post-epiphaniam-4-s1-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-4-s2",
+      "destination": "/sermones-de-tempore/post-epiphaniam-4-s1-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-4-s3",
+      "destination": "/sermones-de-tempore/post-epiphaniam-4-s1-4#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-epiphaniam-4-s4",
+      "destination": "/sermones-de-tempore/post-epiphaniam-4-s1-4#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-2-s2",
+      "destination": "/sermones-de-tempore/quadragesima-2-s2-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-2-s3",
+      "destination": "/sermones-de-tempore/quadragesima-2-s2-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-2-s4",
+      "destination": "/sermones-de-tempore/quadragesima-2-s2-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-2-s5",
+      "destination": "/sermones-de-tempore/quadragesima-2-s2-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-3-s3",
+      "destination": "/sermones-de-tempore/quadragesima-3-s3-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-3-s4",
+      "destination": "/sermones-de-tempore/quadragesima-3-s3-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-3-s5",
+      "destination": "/sermones-de-tempore/quadragesima-3-s3-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-4-s2",
+      "destination": "/sermones-de-tempore/quadragesima-4-s2-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-4-s3",
+      "destination": "/sermones-de-tempore/quadragesima-4-s2-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-4-s4",
+      "destination": "/sermones-de-tempore/quadragesima-4-s2-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/quadragesima-4-s5",
+      "destination": "/sermones-de-tempore/quadragesima-4-s2-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-de-passione-s2",
+      "destination": "/sermones-de-tempore/dominica-de-passione-s2-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-de-passione-s3",
+      "destination": "/sermones-de-tempore/dominica-de-passione-s2-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-de-passione-s4",
+      "destination": "/sermones-de-tempore/dominica-de-passione-s2-4#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-in-palmis-s2",
+      "destination": "/sermones-de-tempore/dominica-in-palmis-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-in-palmis-s3",
+      "destination": "/sermones-de-tempore/dominica-in-palmis-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/coena-domini-s3",
+      "destination": "/sermones-de-tempore/coena-domini-s3-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/coena-domini-s4",
+      "destination": "/sermones-de-tempore/coena-domini-s3-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-in-albis-s2",
+      "destination": "/sermones-de-tempore/dominica-in-albis-s2-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-in-albis-s3",
+      "destination": "/sermones-de-tempore/dominica-in-albis-s2-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-in-albis-s4",
+      "destination": "/sermones-de-tempore/dominica-in-albis-s2-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/dominica-in-albis-s5",
+      "destination": "/sermones-de-tempore/dominica-in-albis-s2-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-2-s3",
+      "destination": "/sermones-de-tempore/post-pascha-2-s3-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-2-s4",
+      "destination": "/sermones-de-tempore/post-pascha-2-s3-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-3-s1",
+      "destination": "/sermones-de-tempore/post-pascha-3-s1-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-3-s2",
+      "destination": "/sermones-de-tempore/post-pascha-3-s1-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-3-s3",
+      "destination": "/sermones-de-tempore/post-pascha-3-s1-3#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-4-s1",
+      "destination": "/sermones-de-tempore/post-pascha-4-s1-2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-4-s2",
+      "destination": "/sermones-de-tempore/post-pascha-4-s1-2#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-5-s1",
+      "destination": "/sermones-de-tempore/post-pascha-5-s1-2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pascha-5-s2",
+      "destination": "/sermones-de-tempore/post-pascha-5-s1-2#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s2",
+      "destination": "/sermones-de-tempore/ascensio-s2-6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s3",
+      "destination": "/sermones-de-tempore/ascensio-s2-6#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s4",
+      "destination": "/sermones-de-tempore/ascensio-s2-6#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s5",
+      "destination": "/sermones-de-tempore/ascensio-s2-6#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s6",
+      "destination": "/sermones-de-tempore/ascensio-s2-6#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s8",
+      "destination": "/sermones-de-tempore/ascensio-s8-9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/ascensio-s9",
+      "destination": "/sermones-de-tempore/ascensio-s8-9#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-ascensionis-s1",
+      "destination": "/sermones-de-tempore/infra-octavam-ascensionis-s1-2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/infra-octavam-ascensionis-s2",
+      "destination": "/sermones-de-tempore/infra-octavam-ascensionis-s1-2#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/pentecoste-s2",
+      "destination": "/sermones-de-tempore/pentecoste-s2-6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/pentecoste-s3",
+      "destination": "/sermones-de-tempore/pentecoste-s2-6#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/pentecoste-s4",
+      "destination": "/sermones-de-tempore/pentecoste-s2-6#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/pentecoste-s5",
+      "destination": "/sermones-de-tempore/pentecoste-s2-6#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/pentecoste-s6",
+      "destination": "/sermones-de-tempore/pentecoste-s2-6#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-3-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-3-s2-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-3-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-3-s2-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-3-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-3-s2-4#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-4-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-4-s1-2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-4-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-4-s1-2#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-6-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-6-s1-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-6-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-6-s1-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-6-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-6-s1-3#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-7-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-7-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-7-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-7-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-8-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-8-s1-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-8-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-8-s1-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-8-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-8-s1-3#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-10-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-10-s1-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-10-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-10-s1-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-10-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-10-s1-3#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-12-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-12-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-12-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-12-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-13-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-13-s2-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-13-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-13-s2-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-13-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-13-s2-4#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-15-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-15-s2-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-15-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-15-s2-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-15-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-15-s2-4#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-16-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-16-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-16-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-16-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-17-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-17-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-17-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-17-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-18-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-18-s1-2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-18-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-18-s1-2#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-19-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-19-s1-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-19-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-19-s1-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-19-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-19-s1-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-19-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-19-s1-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-19-s5",
+      "destination": "/sermones-de-tempore/post-pentecosten-19-s1-5#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-20-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-20-s2-6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-20-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-20-s2-6#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-20-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-20-s2-6#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-20-s5",
+      "destination": "/sermones-de-tempore/post-pentecosten-20-s2-6#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-20-s6",
+      "destination": "/sermones-de-tempore/post-pentecosten-20-s2-6#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-21-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-21-s2-3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-21-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-21-s2-3#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-22-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-22-s2-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-22-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-22-s2-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-22-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-22-s2-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-22-s5",
+      "destination": "/sermones-de-tempore/post-pentecosten-22-s2-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-23-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-23-s2-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-23-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-23-s2-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-23-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-23-s2-4#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-24-s1",
+      "destination": "/sermones-de-tempore/post-pentecosten-24-s1-5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-24-s2",
+      "destination": "/sermones-de-tempore/post-pentecosten-24-s1-5#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-24-s3",
+      "destination": "/sermones-de-tempore/post-pentecosten-24-s1-5#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-24-s4",
+      "destination": "/sermones-de-tempore/post-pentecosten-24-s1-5#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-tempore/post-pentecosten-24-s5",
+      "destination": "/sermones-de-tempore/post-pentecosten-24-s1-5#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s3",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s4",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s5",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s6",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s7",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s8",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s9",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s10",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s11",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s12",
+      "destination": "/sermones-de-sanctis/stephanus-s3-12#s10",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s13",
+      "destination": "/sermones-de-sanctis/stephanus-s13-14",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/stephanus-s14",
+      "destination": "/sermones-de-sanctis/stephanus-s13-14#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s1",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s2",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s3",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s3",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s4",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s5",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s5",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s6",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s6",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s7",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s7",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s8",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s8",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s9",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s9",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s10",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s10",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s11",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s11",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s12",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s1-12#s12",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s13",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s13-14",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/ioannes-evangelista-s14",
+      "destination": "/sermones-de-sanctis/ioannes-evangelista-s13-14#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/angeli-s2",
+      "destination": "/sermones-de-sanctis/angeli-s2-4",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/angeli-s3",
+      "destination": "/sermones-de-sanctis/angeli-s2-4#s2",
+      "permanent": true
+    },
+    {
+      "source": "/sermones-de-sanctis/angeli-s4",
+      "destination": "/sermones-de-sanctis/angeli-s2-4#s3",
+      "permanent": true
+    }
+  ]
+}

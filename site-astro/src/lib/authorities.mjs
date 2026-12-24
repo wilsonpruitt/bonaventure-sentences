@@ -13,3 +13,20 @@ export function locusLabel(l) {
   if (l.role === "same-passage" && !l.locus) return "on this passage";
   return [l.book ? roman(Number(l.book)) : "", l.locus].filter(Boolean).join(", ") || "—";
 }
+
+const byChunk = JSON.parse(fs.readFileSync(path.join(DIR, "authorities-by-chunk.json"), "utf8")).chunks;
+const toc = new Map(authors.map((a) => [a.id, a]));
+/** Authors and works a chunk cites, grouped by author, for the "Authorities cited here" line. */
+export function authoritiesIn(chunkId) {
+  const groups = [];
+  for (const [aid, wid, n] of byChunk[chunkId] ?? []) {
+    const a = toc.get(aid);
+    if (!a) continue;
+    let g = groups.find((x) => x.id === aid);
+    if (!g) groups.push((g = { id: aid, en: a.en, works: [] }));
+    g.works.push({ id: wid, la: wid === UNASSIGNED ? "work not identified" : a.works.find((w) => w.id === wid)?.la ?? wid, n });
+  }
+  return groups;
+}
+const inbound = JSON.parse(fs.readFileSync(path.join(DIR, "index-crossref.json"), "utf8")).inbound;
+export const citedBy = (chunkId) => inbound[chunkId] ?? [];

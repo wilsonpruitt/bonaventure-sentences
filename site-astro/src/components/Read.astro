@@ -1,6 +1,8 @@
 ---
 import { ROMAN, tomeOf, sequence, pagesOf, unitName, unitPlace, shortBook, splitTitle, span, anchorIds } from "../lib/data.mjs";
 import { renderUnit, renderNotes } from "../lib/text.mjs";
+import { chunkStatus } from "../lib/attribution.mjs";
+import Links from "../components/Links.astro";
 import Base from "../layouts/Base.astro";
 const { book, dist, path, units } = Astro.props;
 const sent = book.slug === "sentences";
@@ -67,8 +69,10 @@ const url = `bonaventure.wrootpress.com${path}`;
       {parts.map((x) => (
         <section class="unit">
           {many && <h2 class="unit-h" id={x.id}>{unitPlace(x.q)}<span>{x.q.titleEn}</span></h2>}
+          {chunkStatus(x.q) && <p class="attr">{chunkStatus(x.q).line}</p>}
           <div class="rows" set:html={x.html} />
           <section class="notes" set:html={x.notes} />
+          <Links id={x.q.id} />
         </section>
       ))}
       <p class="cite" data-pagefind-ignore>
