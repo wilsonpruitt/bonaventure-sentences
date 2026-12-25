@@ -54,3 +54,14 @@ Write the edits in several goes for a long sermon. Read the finished English thr
 | Batch | Sermons | English words | Edits | Mistranslations | Reviser tokens |
 |---|---|---|---|---|---|
 | 1, 2026-12-25 | Christmas I-III, XXVI-XXVIII; Epiphany I-V | about 36,900 | see `edits/` | 2, both small, plus *virtus* at the star | 580K for ten sermons (Christmas I done by the coordinator) |
+| 2, 2026-12-25 | Advent I (1, 2, 22), II (1), III (1, 2, 13, 14), IV (1); Vigil (1, 11, 12); Christmas octave (1, 2); Circumcision (1); Epiphany octave (1, 7) | about 54,000 | see `edits/` | see the `error` entries in `edits/` | 782K |
+
+**Stopped here (Wilson, 2026-12-25).** Every full-length sermon from Advent to the Epiphany octave is revised; outlines and the rest of Vol IX are not.
+
+## Doubtful places, for a look at the plate (nothing changed)
+
+- Advent III, Sermon 2, p. 63: *Perdidit Adam esus ligni vitae*. As printed *esus* is the subject ("the eating ... ruined Adam"); the English reads it as the object.
+- Advent III, Sermon 1, p. 58: *contemptionis*, perhaps *contentionis*.
+- Christmas octave, Sermon 1, p. 131: *aereas* printed with a diaeresis ("of the air"); the English has "brazen", as Ps 106:16.
+- Christmas Vigil, Sermon 1: *infantem vili loco contentum*, "held in" or "content with" a lowly place.
+- Christmas II, outline: *praemium*, perhaps *pretium*.
