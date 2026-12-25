@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "error",
+  "why": "virtus = the star-maker's power; Ruling 27",
+  "old": "not by natural virtue, but by supernatural virtue.",
+  "new": "not by natural power, but by supernatural power."
+ },
+ {
+  "kind": "error",
+  "why": "virtus = God's power; Ruling 27",
+  "old": "then he adds of his own virtue a supernatural",
+  "new": "then he adds of his own power a supernatural"
+ }
+]
