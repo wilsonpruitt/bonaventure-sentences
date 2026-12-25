@@ -58,10 +58,14 @@ Write the edits in several goes for a long sermon. Read the finished English thr
 
 **Stopped here (Wilson, 2026-12-25).** Every full-length sermon from Advent to the Epiphany octave is revised; outlines and the rest of Vol IX are not.
 
-## Doubtful places, for a look at the plate (nothing changed)
+## Doubtful places: compared with the archive page images, 2026-12-25
 
-- Advent III, Sermon 2, p. 63: *Perdidit Adam esus ligni vitae*. As printed *esus* is the subject ("the eating ... ruined Adam"); the English reads it as the object.
-- Advent III, Sermon 1, p. 58: *contemptionis*, perhaps *contentionis*.
-- Christmas octave, Sermon 1, p. 131: *aereas* printed with a diaeresis ("of the air"); the English has "brazen", as Ps 106:16.
-- Christmas Vigil, Sermon 1: *infantem vili loco contentum*, "held in" or "content with" a lowly place.
-- Christmas II, outline: *praemium*, perhaps *pretium*.
+All five words are printed as transcribed; none is our misreading.
+
+| Place | Printed | Decision |
+|---|---|---|
+| Advent III, 2, p. 63 | *Perdidit Adam esus ligni vitae* | English kept (reads *esum*); `tr-esus` added |
+| Advent III, 1, p. 58 | *sine pertinacia contemptionis* | English kept, "stubbornness of contempt"; it makes sense as printed |
+| Christmas octave, 1, p. 131 | *aereas* with the diaeresis | English kept, "brazen"; already recorded in the file's Notes |
+| Christmas Vigil, 1, p. 91 | *vili loco contentum* | "held in" -> "content with a lowly place": the ordinary sense, and "in a lowly place" is said separately two phrases later |
+| Christmas II, outline, p. 110 | *praemium, ut ... redimeret* | "reward" -> "price": the sermon has *pretium, ut naturam redimeret*; `tr-pretium` added |
