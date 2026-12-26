@@ -1,0 +1,32 @@
+---
+// Shown once per reader on the front page; the footer's "What's new" reopens it. ?nopopup suppresses it.
+---
+<dialog id="whatsnew" aria-labelledby="wn-h">
+  <form method="dialog">
+    <h2 id="wn-h">The site has been redesigned</h2>
+    <p>All nine volumes, and a new way into them. What changed:</p>
+    <ul>
+      <li><strong>Works by their own names.</strong> The front page lists every work, by kind and by Quaracchi volume. Old links still arrive.</li>
+      <li><strong>Latin, English, or both</strong> side by side, with the editors’ notes a click away, and a ready citation for any paragraph.</li>
+      <li><strong>Search</strong> the text, or come in by <a href="/scripture">Scripture</a> or by the <a href="/authorities">authorities</a> he quotes.</li>
+      <li><strong>A <a href="/lectionary">lectionary</a></strong> that matches his sermons and outlines to the Sunday readings of the Roman Catholic Church.</li>
+      <li><strong>Dark mode</strong>, following your device, or set at the top of any page.</li>
+      <li><strong><a href="/downloads">PDFs</a></strong> of the works.</li>
+    </ul>
+    <p class="wn-small">Still free to read; the English is CC BY-NC 4.0 (<a href="/rights">rights</a>).</p>
+    <p class="wn-actions"><button value="close" class="go" autofocus>Start reading</button></p>
+  </form>
+</dialog>
+<script is:inline>
+  (function () {
+    var d = document.getElementById("whatsnew"); if (!d || !d.showModal) return;
+    var K = "bonaventure.redesign-2026-12";
+    function seen() { try { localStorage.setItem(K, "1"); } catch (e) {} }
+    d.addEventListener("close", seen);
+    d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    var open = document.getElementById("wn-open");
+    if (open) open.addEventListener("click", function (e) { e.preventDefault(); d.showModal(); });
+    var done = false; try { done = !!localStorage.getItem(K); } catch (e) {}
+    if (!done && !/(^|[?&])nopopup/.test(location.search)) setTimeout(function () { if (!d.open) d.showModal(); }, 600);
+  })();
+</script>

@@ -3,7 +3,7 @@ import { books as sBooks } from "../lib/scripture.mjs";
 import { authors, loadAuthor } from "../lib/authorities.mjs";
 const BASE = "https://bonaventure.wrootpress.com";
 export function GET() {
-  const u = ["/", "/downloads", "/about", "/rights", "/export", "/search", "/scripture", "/authorities"];
+  const u = ["/", "/downloads", "/about", "/rights", "/export", "/search", "/scripture", "/authorities", "/lectionary", "/lectionary/a", "/lectionary/b", "/lectionary/c", "/lectionary/feasts"];
   const seen = new Set();
   for (const b of books) if (!seen.has(b.path)) { seen.add(b.path); u.push(b.path); }
   for (const p of allPages()) { u.push(p.path); if (p.dist?.path && !p.dist.path.includes("#")) u.push(p.dist.path); }

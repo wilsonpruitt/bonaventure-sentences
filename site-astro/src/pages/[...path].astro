@@ -17,6 +17,9 @@ import About from "../components/About.astro";
 import Rights from "../components/Rights.astro";
 import Export from "../components/Export.astro";
 import Read from "../components/Read.astro";
+import Lectionary from "../components/Lectionary.astro";
+import LectionaryYear from "../components/LectionaryYear.astro";
+import LectionaryFeasts from "../components/LectionaryFeasts.astro";
 export function getStaticPaths() {
   const out = [{ params: { path: undefined }, props: { kind: "home" } }, { params: { path: "downloads" }, props: { kind: "downloads" } }, { params: { path: "search" }, props: { kind: "search" } }, ...["about", "rights", "export"].map((k) => ({ params: { path: k }, props: { kind: k } }))];
   const add = (path, props) => out.push({ params: { path: path.replace(/^\//, "") }, props });
@@ -30,6 +33,9 @@ export function getStaticPaths() {
     add(`/scripture/${sb.slug}`, { kind: "sbook", slug: sb.slug });
     for (const c of loadBook(sb.slug).chapters) add(`/scripture/${sb.slug}/${c.chapter}`, { kind: "schapter", slug: sb.slug, chapter: c.chapter });
   }
+  add("/lectionary", { kind: "lect" });
+  add("/lectionary/feasts", { kind: "lfeasts" });
+  for (const year of ["A", "B", "C"]) add(`/lectionary/${year.toLowerCase()}`, { kind: "lyear", year });
   add("/authorities", { kind: "auth" });
   for (const au of aauthors) {
     add(`/authorities/${au.id}`, { kind: "author", id: au.id });
@@ -56,6 +62,9 @@ const { kind, ...rest } = Astro.props;
 {kind === "scripture" && <ScriptureIndex />}
 {kind === "sbook" && <ScriptureBook {...rest} />}
 {kind === "schapter" && <ScriptureChapter {...rest} />}
+{kind === "lect" && <Lectionary />}
+{kind === "lyear" && <LectionaryYear {...rest} />}
+{kind === "lfeasts" && <LectionaryFeasts />}
 {kind === "auth" && <AuthIndex />}
 {kind === "author" && <AuthAuthor {...rest} />}
 {kind === "awork" && <AuthWork {...rest} />}

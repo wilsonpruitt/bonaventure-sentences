@@ -2,7 +2,15 @@
 :root {
   --paper: #faf6ec; --leaf: #f1e9d6; --ink: #231a14; --soft: #6a5a4a; --rule: #d9ccb0;
   --rubric: #8b1a1a; --ox: #3d1308; --gilt: #d9bd85;
+  --field: #fff; --button: #8b1a1a; --on: #3d1308; --la: #4a3c30;
   --face: "EB Garamond Variable", "EB Garamond", Georgia, serif;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --paper: #171310; --leaf: #241d17; --ink: #e6dcc8; --soft: #a99a82; --rule: #3d3227;
+  --rubric: #e0907c; --ox: #2b1009; --gilt: #d9bd85;
+  --field: #221c16; --button: #8b2b1f; --on: #6e2c18; --la: #c9bca4;
+  color-scheme: dark;
 }
 *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
@@ -34,7 +42,7 @@ h1 { font-weight: 500; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem); line
 .dl li { grid-template-columns: 1fr; } .dl li > span { grid-area: auto; display: flex; flex-wrap: wrap; gap: 0 1.5rem; white-space: normal; }
 .kind .vols li { grid-template-columns: 2.5rem 1fr; } .kind .vols b { font-weight: 500; } .kind .vols a { font-size: inherit; }
 .acts { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.6rem; margin: 1.4rem 0 2.25rem; }
-.go { background: var(--rubric); color: #fff; padding: .45rem 1.1rem .5rem; text-decoration: none; border-radius: 2px; } .go:hover { background: var(--ox); }
+.go { background: var(--button); color: #fff; padding: .45rem 1.1rem .5rem; text-decoration: none; border-radius: 2px; } .go:hover { background: var(--on); }
 .dists > li { display: grid; grid-template-columns: 2.75rem 1fr; padding: .7rem 0; border-top: 1px solid var(--rule); }
 .n { color: var(--rubric); font-variant-numeric: lining-nums; }
 .dists .n { font-size: 1.5rem; line-height: 1.2; }
@@ -62,8 +70,8 @@ h1 { font-weight: 500; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem); line
 .loci .n { font-variant-numeric: lining-nums; } .loci.wide li { grid-template-columns: 9.5rem 1fr; } .sub { font-weight: 500; font-size: 1.375rem; margin: 2rem 0 .25rem; } .loci a { font-size: 1.1875rem; line-height: 1.3; } .loci small { display: block; color: var(--soft); font-size: 1rem; } .loci em { display: block; font-size: 1.0625rem; }
 
 .search .box { margin-top: 1.75rem; } .search label { font-size: 1.375rem; font-weight: 500; display: block; margin-bottom: .35rem; } .hint, .eg { color: var(--soft); font-size: 1.0625rem; margin: .3rem 0 .6rem; }
-.inrow { display: flex; flex-wrap: wrap; gap: .5rem; } .inrow input { flex: 1 1 16rem; } .inrow input, .inrow select, .search button { font: inherit; padding: .35rem .7rem; border: 1px solid var(--rule); border-radius: 3px; background: #fff; color: var(--ink); }
-.inrow > button, #more { background: var(--ox); color: var(--gilt); border-color: var(--ox); cursor: pointer; } .eg button { border: 0; background: none; color: var(--rubric); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); padding: 0 .35rem; cursor: pointer; font-size: inherit; }
+.inrow { display: flex; flex-wrap: wrap; gap: .5rem; } .inrow input { flex: 1 1 16rem; } .inrow input, .inrow select, .search button { font: inherit; padding: .35rem .7rem; border: 1px solid var(--rule); border-radius: 3px; background: var(--field); color: var(--ink); }
+.inrow > button, #more { background: var(--on); color: var(--gilt); border-color: var(--on); cursor: pointer; } .eg button { border: 0; background: none; color: var(--rubric); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); padding: 0 .35rem; cursor: pointer; font-size: inherit; }
 .hits li { padding: .8rem 0; border-top: 1px solid var(--rule); } .hits a { font-size: 1.25rem; } .hits small { display: block; color: var(--soft); } .hits p { margin-top: .25rem; font-size: 1.0625rem; } mark { background: color-mix(in srgb, var(--gilt) 55%, transparent); color: inherit; }
 #goto-out { margin-top: .5rem; } #goto-out ul { margin-top: .4rem; }
 
@@ -75,7 +83,7 @@ h1 { font-weight: 500; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem); line
 
 .attr { color: var(--soft); font-style: italic; margin: .75rem 0; max-width: 40rem; } .tag { color: var(--soft); margin-left: .6rem; font-style: italic; }
 
-.citebar { margin: 0 0 1.25rem; border: 1px solid var(--rule); border-radius: 3px; background: color-mix(in srgb, var(--rule) 25%, transparent); } .citebar .ct { width: 100%; display: flex; gap: .6rem; align-items: baseline; text-align: left; padding: .35rem .75rem; font: inherit; color: var(--ink); background: none; border: 0; cursor: pointer; } .citebar .cl { color: var(--soft); flex: 1; } .citebar .cp { padding: .25rem .75rem .75rem; } .citebar .tabs { display: flex; flex-wrap: wrap; gap: .25rem; } .citebar .tabs button, .citebar .copy { font: inherit; padding: .1rem .6rem; border: 1px solid var(--rule); border-radius: 3px; background: #fff; color: var(--ink); cursor: pointer; } .citebar .tabs [aria-selected="true"] { background: var(--ox); color: var(--gilt); border-color: var(--ox); } .citebar .clear { margin-left: auto; border: 0 !important; background: none !important; color: var(--rubric) !important; text-decoration: underline; } .citebar .ctext { margin: .6rem 0; font-size: 1.0625rem; user-select: all; } .citebar .hint { color: var(--soft); font-size: 1rem; }
+.citebar { margin: 0 0 1.25rem; border: 1px solid var(--rule); border-radius: 3px; background: color-mix(in srgb, var(--rule) 25%, transparent); } .citebar .ct { width: 100%; display: flex; gap: .6rem; align-items: baseline; text-align: left; padding: .35rem .75rem; font: inherit; color: var(--ink); background: none; border: 0; cursor: pointer; } .citebar .cl { color: var(--soft); flex: 1; } .citebar .cp { padding: .25rem .75rem .75rem; } .citebar .tabs { display: flex; flex-wrap: wrap; gap: .25rem; } .citebar .tabs button, .citebar .copy { font: inherit; padding: .1rem .6rem; border: 1px solid var(--rule); border-radius: 3px; background: var(--field); color: var(--ink); cursor: pointer; } .citebar .tabs [aria-selected="true"] { background: var(--on); color: var(--gilt); border-color: var(--on); } .citebar .clear { margin-left: auto; border: 0 !important; background: none !important; color: var(--rubric) !important; text-decoration: underline; } .citebar .ctext { margin: .6rem 0; font-size: 1.0625rem; user-select: all; } .citebar .hint { color: var(--soft); font-size: 1rem; }
 
 /* Reading */
 .read { display: grid; grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr); gap: 0 clamp(1.5rem, 3vw, 3.25rem); max-width: 92rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 2.5vw, 2.5rem) 0; }
@@ -88,14 +96,14 @@ aside [aria-current] { color: var(--rubric); font-weight: 600; } aside li ol { p
 .views { display: inline-flex; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; }
 .views button { font: inherit; font-size: 1.0625rem; color: var(--ink); background: none; border: 0; padding: .2rem .85rem .28rem; cursor: pointer; } .views button + button { border-left: 1px solid var(--rule); }
 .views button:focus-visible { outline-offset: -3px; }
-.views [aria-pressed="true"] { background: var(--ox); color: var(--gilt); }
+.views [aria-pressed="true"] { background: var(--on); color: var(--gilt); }
 
 .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 0 clamp(1.5rem, 2.6vw, 2.75rem); margin-bottom: .8rem; }
 .row p + p { margin-top: .6rem; }
 .la { hyphens: auto; }
 /* EB Garamond's `locl` feature prints every u as v in text marked lang="la". */
 [lang="la"] { font-feature-settings: "locl" 0; }
-[data-view="both"] .rows .la { color: #4a3c30; }
+[data-view="both"] .rows .la { color: var(--la); }
 [data-view="en"] .rows .la, [data-view="la"] .rows .en { display: none; }
 [data-view="en"] .row, [data-view="la"] .row { display: block; max-width: 36em; }
 .sec { font-weight: 500; font-size: 1.1875rem; line-height: 1.35; } .heads { margin-top: 1.5rem; } .rows > .heads:first-child { margin-top: 0; }
@@ -116,7 +124,7 @@ blockquote { padding-left: 1.4rem; } .verse span { display: block; }
 .notes li { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); padding: .4rem 0; content-visibility: auto; contain-intrinsic-size: auto 4rem; } .notes li:target { background: var(--leaf); }
 .notes b, #note b { color: var(--rubric); font-weight: 500; font-variant-numeric: lining-nums; }
 .notes li > div { display: grid; grid-template-columns: 1fr 1fr; gap: .2rem 1.75rem; } .notes .la { color: var(--soft); }
-#note { position: fixed; inset: auto; width: min(30rem, calc(100vw - 24px)); max-height: 55vh; overflow: auto; background: var(--paper); color: var(--ink); border: 1px solid var(--ox); border-radius: 3px; box-shadow: 0 6px 24px rgb(61 19 8 / .22); padding: .8rem 1.1rem 1rem; font-size: 1.0625rem; line-height: 1.45; } #note .la { color: var(--soft); margin-top: .5rem; }
+#note { position: fixed; inset: auto; width: min(30rem, calc(100vw - 24px)); max-height: 55vh; overflow: auto; background: var(--paper); color: var(--ink); border: 1px solid var(--rubric); border-radius: 3px; box-shadow: 0 6px 24px rgb(61 19 8 / .22); padding: .8rem 1.1rem 1rem; font-size: 1.0625rem; line-height: 1.45; } #note .la { color: var(--soft); margin-top: .5rem; }
 .cite { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 1rem; color: var(--soft); max-width: 50em; overflow-wrap: anywhere; } .cite b { font-weight: 500; }
 .pn { display: flex; justify-content: space-between; gap: 2rem; margin-top: 2rem; } .pn a { max-width: 45%; font-size: 1.1875rem; line-height: 1.3; } .pn small { display: block; font-size: 1rem; color: var(--soft); } .pn [rel="next"] { text-align: right; margin-left: auto; }
 
@@ -138,3 +146,25 @@ blockquote { padding-left: 1.4rem; } .verse span { display: block; }
 .plate details { max-width: 48rem; margin: .75rem auto 0; } .plate summary { cursor: pointer; color: var(--rubric); margin-bottom: .5rem; } .plate-wrap { overflow-x: auto; margin-bottom: 1rem; }
 .plate table { width: 100%; border-collapse: collapse; } .plate th, .plate td { text-align: left; vertical-align: top; padding: .35rem .5rem; border-bottom: 1px solid var(--rule); } .plate th { font-weight: 500; } .plate td[lang="la"] { font-style: italic; } .plate-leaf { display: block; }
 @media (max-width: 620px) { .plate table, .plate thead, .plate tbody, .plate tr, .plate td { display: block; } .plate thead { display: none; } .plate tr { border-bottom: 1px solid var(--rule); padding: .35rem 0; } .plate td { border: 0; padding: .15rem 0; } }
+
+#theme { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; opacity: .85; } #theme:hover { color: #fff; opacity: 1; }
+.to-light, [data-theme="dark"] .to-dark { display: none; } [data-theme="dark"] .to-light { display: inline; }
+[data-theme="dark"] .plate img { filter: brightness(.85); }
+
+#whatsnew { margin: auto; width: min(34rem, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); overflow: auto; padding: 1.5rem clamp(1.25rem, 4vw, 2rem) 1.6rem; background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-top: 4px solid var(--button); border-radius: 3px; }
+#whatsnew::backdrop { background: rgb(20 10 5 / .55); }
+#whatsnew h2 { font-weight: 500; font-size: 1.625rem; line-height: 1.2; margin-bottom: .5rem; }
+#whatsnew ul { list-style: disc; margin: .75rem 0 0 1.2rem; } #whatsnew li { margin-top: .4rem; }
+.wn-small { margin-top: 1rem; color: var(--soft); font-size: 1.0625rem; } .wn-actions { margin-top: 1.1rem; } .wn-actions button { font: inherit; border: 0; cursor: pointer; }
+
+/* Lectionary */
+.lect .acts { margin: 1.25rem 0 1rem; } .lect .acts [aria-current] { font-weight: 600; text-decoration: none; }
+.lect .jump { display: flex; flex-wrap: wrap; gap: .2rem 1.25rem; font-size: 1.0625rem; }
+.lect h2 { font-weight: 500; font-size: 1.75rem; line-height: 1.2; margin-top: 2.75rem; }
+.lday { padding: 1.25rem 0 .5rem; border-top: 1px solid var(--rule); margin-top: 1rem; }
+.lday h3 { font-weight: 500; font-size: 1.4375rem; line-height: 1.25; }
+.lday dl { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: .35rem; font-size: 1.0313rem; color: var(--soft); } .lday dt { display: inline; font-style: italic; margin-right: .35rem; } .lday dd { display: inline; font-variant-numeric: lining-nums; }
+.lday h4 { font-weight: 500; font-size: 1.125rem; color: var(--rubric); margin-top: .9rem; }
+.lday li { padding: .3rem 0; } .lday small { display: block; color: var(--soft); font-size: 1rem; }
+.lday details { margin-top: .8rem; } .lday summary { cursor: pointer; color: var(--rubric); }
+.next { margin-top: 1.5rem; padding: .7rem 1.1rem; background: var(--leaf); border-radius: 3px; } .next p + p { margin-top: .5rem; } .next span { display: block; color: var(--soft); font-size: 1rem; } .next a { font-size: 1.375rem; }

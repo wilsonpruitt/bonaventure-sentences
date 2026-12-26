@@ -1,0 +1,5470 @@
+[
+ {
+  "num": 1,
+  "page": "Advent",
+  "name": "1st Sunday of Advent - A",
+  "dates": "11/30/25",
+  "readings": [
+   [
+    "First reading",
+    "Isa 2:1-5"
+   ],
+   [
+    "Psalm",
+    "Ps 122:1-2, 3-4a, 4b-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "Rom 13:11-14"
+   ],
+   [
+    "Acclamation",
+    "Ps 85:8"
+   ],
+   [
+    "Gospel",
+    "Matt 24:37-44"
+   ]
+  ]
+ },
+ {
+  "num": 4,
+  "page": "Advent",
+  "name": "2nd Sunday of Advent - A",
+  "dates": "12/7/25",
+  "readings": [
+   [
+    "First reading",
+    "Isa 11:1-10"
+   ],
+   [
+    "Psalm",
+    "Ps 72:1-2, 7-8, 12-13, 17"
+   ],
+   [
+    "Second reading",
+    "Rom 15:4-9"
+   ],
+   [
+    "Acclamation",
+    "Luke 3:4+6"
+   ],
+   [
+    "Gospel",
+    "Matt 3:1-12"
+   ]
+  ]
+ },
+ {
+  "num": 7,
+  "page": "Advent",
+  "name": "3rd Sunday of Advent - A",
+  "dates": "12/14/25",
+  "readings": [
+   [
+    "First reading",
+    "Isa 35:1-6a, 10"
+   ],
+   [
+    "Psalm",
+    "Ps 146:6c-7, 8-9a, 9b-10"
+   ],
+   [
+    "Second reading",
+    "Jas 5:7-10"
+   ],
+   [
+    "Acclamation",
+    "Isa 61:1 (cited in Luke 4:18)"
+   ],
+   [
+    "Gospel",
+    "Matt 11:2-11"
+   ]
+  ]
+ },
+ {
+  "num": 10,
+  "page": "Advent",
+  "name": "4th Sunday of Advent - A",
+  "dates": "12/21/25",
+  "readings": [
+   [
+    "First reading",
+    "Isa 7:10-14"
+   ],
+   [
+    "Psalm",
+    "Ps 24:1-2, 3-4, 5-6"
+   ],
+   [
+    "Second reading",
+    "Rom 1:1-7"
+   ],
+   [
+    "Acclamation",
+    "Matt 1:23"
+   ],
+   [
+    "Gospel",
+    "Matt 1:18-24"
+   ]
+  ]
+ },
+ {
+  "num": 2,
+  "page": "Advent",
+  "name": "1st Sunday of Advent - B",
+  "dates": "11/29/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 63:16b-17, 19b; 64:2-7"
+   ],
+   [
+    "Psalm",
+    "Ps 80:2-3, 15-16, 18-19"
+   ],
+   [
+    "Second reading",
+    "1 Cor 1:3-9"
+   ],
+   [
+    "Acclamation",
+    "Ps 85:8"
+   ],
+   [
+    "Gospel",
+    "Mark 13:33-37"
+   ]
+  ]
+ },
+ {
+  "num": 5,
+  "page": "Advent",
+  "name": "2nd Sunday of Advent - B",
+  "dates": "12/6/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 40:1-5, 9-11"
+   ],
+   [
+    "Psalm",
+    "Ps 85:9ab+10, 11-12, 13-14"
+   ],
+   [
+    "Second reading",
+    "2 Pet 3:8-14"
+   ],
+   [
+    "Acclamation",
+    "Luke 3:4+6"
+   ],
+   [
+    "Gospel",
+    "Mark 1:1-8"
+   ]
+  ]
+ },
+ {
+  "num": 8,
+  "page": "Advent",
+  "name": "3rd Sunday of Advent - B",
+  "dates": "12/13/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 61:1-2a, 10-11"
+   ],
+   [
+    "Psalm",
+    "Luke 1:46-48, 49-50, 53-54"
+   ],
+   [
+    "Second reading",
+    "1 Thess 5:16-24"
+   ],
+   [
+    "Acclamation",
+    "Isa 61:1 (cited in Luke 4:18)"
+   ],
+   [
+    "Gospel",
+    "John 1:6-8, 19-28"
+   ]
+  ]
+ },
+ {
+  "num": 11,
+  "page": "Advent",
+  "name": "4th Sunday of Advent - B",
+  "dates": "12/20/26",
+  "readings": [
+   [
+    "First reading",
+    "2 Sam 7:1-5, 8b-12, 14a, 16 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 89:2-3, 4-5, 27+29"
+   ],
+   [
+    "Second reading",
+    "Rom 16:25-27"
+   ],
+   [
+    "Acclamation",
+    "Luke 1:38"
+   ],
+   [
+    "Gospel",
+    "Luke 1:26-38"
+   ]
+  ]
+ },
+ {
+  "num": 3,
+  "page": "Advent",
+  "name": "1st Sunday of Advent - C",
+  "dates": "11/28/27",
+  "readings": [
+   [
+    "First reading",
+    "Jer 33:14-16"
+   ],
+   [
+    "Psalm",
+    "Ps 25:4-5, 8-9, 10+14"
+   ],
+   [
+    "Second reading",
+    "1 Thess 3:12—4:2"
+   ],
+   [
+    "Acclamation",
+    "Ps 85:8"
+   ],
+   [
+    "Gospel",
+    "Luke 21:25-28, 34-36"
+   ]
+  ]
+ },
+ {
+  "num": 6,
+  "page": "Advent",
+  "name": "2nd Sunday of Advent - C",
+  "dates": "12/5/27",
+  "readings": [
+   [
+    "First reading",
+    "Bar 5:1-9"
+   ],
+   [
+    "Psalm",
+    "Ps 126:1-2a, 2b-3, 4-5, 6"
+   ],
+   [
+    "Second reading",
+    "Phil 1:4-6, 8-11"
+   ],
+   [
+    "Acclamation",
+    "Luke 3:4+6"
+   ],
+   [
+    "Gospel",
+    "Luke 3:1-6"
+   ]
+  ]
+ },
+ {
+  "num": 9,
+  "page": "Advent",
+  "name": "3rd Sunday of Advent - C",
+  "dates": "12/12/27",
+  "readings": [
+   [
+    "First reading",
+    "Zeph 3:14-18a"
+   ],
+   [
+    "Psalm",
+    "Isa 12:2-3, 4bcd, 5-6"
+   ],
+   [
+    "Second reading",
+    "Phil 4:4-7"
+   ],
+   [
+    "Acclamation",
+    "Isa 61:1 (cited in Luke 4:18)"
+   ],
+   [
+    "Gospel",
+    "Luke 3:10-18"
+   ]
+  ]
+ },
+ {
+  "num": 12,
+  "page": "Advent",
+  "name": "4th Sunday of Advent - C",
+  "dates": "12/19/27",
+  "readings": [
+   [
+    "First reading",
+    "Mic 5:1-4a"
+   ],
+   [
+    "Psalm",
+    "Ps 80:2-3, 15-16, 18-19"
+   ],
+   [
+    "Second reading",
+    "Heb 10:5-10"
+   ],
+   [
+    "Acclamation",
+    "Luke 1:38"
+   ],
+   [
+    "Gospel",
+    "Luke 1:39-45"
+   ]
+  ]
+ },
+ {
+  "num": 13,
+  "page": "Christmas",
+  "name": "The Nativity of the Lord (Solemnity, Christmas): | At the Vigil Mass - ABC",
+  "dates": "12/24/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 62:1-5"
+   ],
+   [
+    "Psalm",
+    "Ps 89:4-5, 16-17, 27+29"
+   ],
+   [
+    "Second reading",
+    "Acts 13:16-17, 22-25"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "Matt 1:1-25 | or 1:18-25"
+   ]
+  ]
+ },
+ {
+  "num": 14,
+  "page": "Christmas",
+  "name": "Christmas: Mass during the Night - ABC",
+  "dates": "12/25/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 9:1-6"
+   ],
+   [
+    "Psalm",
+    "Ps 96:1-2a, 2b-3, 11-12, 13"
+   ],
+   [
+    "Second reading",
+    "Titus 2:11-14"
+   ],
+   [
+    "Acclamation",
+    "Luke 2:10-11"
+   ],
+   [
+    "Gospel",
+    "Luke 2:1-14"
+   ]
+  ]
+ },
+ {
+  "num": 15,
+  "page": "Christmas",
+  "name": "Christmas: Mass at Dawn - ABC",
+  "dates": "12/25/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 62:11-12"
+   ],
+   [
+    "Psalm",
+    "Ps 97:1+6, 11-12"
+   ],
+   [
+    "Second reading",
+    "Titus 3:4-7"
+   ],
+   [
+    "Acclamation",
+    "Luke 2:14"
+   ],
+   [
+    "Gospel",
+    "Luke 2:15-20"
+   ]
+  ]
+ },
+ {
+  "num": 16,
+  "page": "Christmas",
+  "name": "Christmas: Mass during the Day - ABC",
+  "dates": "12/25/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 52:7-10"
+   ],
+   [
+    "Psalm",
+    "Ps 98:1, 2-3a, 3b-4, 5-6"
+   ],
+   [
+    "Second reading",
+    "Heb 1:1-6"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "John 1:1-18 | or 1:1-5, 9-14"
+   ]
+  ]
+ },
+ {
+  "num": 17,
+  "page": "Christmas",
+  "name": "[Sunday* within the Octave of Christmas]: | The Holy Family of Jesus, Mary, and Joseph | (Feast) - ABC",
+  "dates": "12/28/25",
+  "readings": [
+   [
+    "First reading",
+    "Sir 3:3-7, 14-17a - Vg (diff) | = Sir 3:2-6, 12-14 - Gk"
+   ],
+   [
+    "Psalm",
+    "Ps 128:1-2, 3, 4-5"
+   ],
+   [
+    "Second reading",
+    "Col 3:12-21 or 3:12-17 (new)"
+   ],
+   [
+    "Acclamation",
+    "Col 3:15a+16a"
+   ],
+   [
+    "Gospel",
+    "Matt 2:13-15, 19-23"
+   ]
+  ]
+ },
+ {
+  "num": 17,
+  "page": "Christmas",
+  "name": "The Holy Family - B (optional; new)",
+  "dates": "12/27/26",
+  "readings": [
+   [
+    "First reading",
+    "opt: Gen 15:1-6; 21:1-3 (new)"
+   ],
+   [
+    "Psalm",
+    "opt: Ps 105:1-2, 3-4, 5-6, 8-9 (new) | [text prints vv. 6-7; see note]"
+   ],
+   [
+    "Second reading",
+    "opt: Heb 11:8, 11-12, 17-19 (new)"
+   ],
+   [
+    "Acclamation",
+    "Heb 1:1-2"
+   ],
+   [
+    "Gospel",
+    "Luke 2:22-40 | or 2:22, 39-40"
+   ]
+  ]
+ },
+ {
+  "num": 17,
+  "page": "Christmas",
+  "name": "The Holy Family - C (optional; new)",
+  "dates": "12/26/27",
+  "readings": [
+   [
+    "First reading",
+    "opt: 1 Sam 1:20-22, 24-28 (new)"
+   ],
+   [
+    "Psalm",
+    "opt: Ps 84:2-3, 5-6, 9-10 (new)"
+   ],
+   [
+    "Second reading",
+    "opt: 1 John 3:1-2, 21-24 (new)"
+   ],
+   [
+    "Acclamation",
+    "cf. Acts 16:14b"
+   ],
+   [
+    "Gospel",
+    "Luke 2:41-52"
+   ]
+  ]
+ },
+ {
+  "num": 18,
+  "page": "Christmas",
+  "name": "Jan. 1: The Octave Day of Christmas: | Solemnity of the Blessed Virgin Mary, | the Mother of God - ABC",
+  "dates": "1/1/27",
+  "readings": [
+   [
+    "First reading",
+    "Num 6:22-27"
+   ],
+   [
+    "Psalm",
+    "Ps 67:2-3, 5, 6+8"
+   ],
+   [
+    "Second reading",
+    "Gal 4:4-7"
+   ],
+   [
+    "Acclamation",
+    "Heb 1:1-2"
+   ],
+   [
+    "Gospel",
+    "Luke 2:16-21"
+   ]
+  ]
+ },
+ {
+  "num": 19,
+  "page": "Christmas",
+  "name": "[Second Sunday after Christmas - ABC] | [Note: In the USA, this Sunday is always Epiphany]",
+  "dates": "x",
+  "readings": [
+   [
+    "First reading",
+    "Sir 24:1-4, 12-16 - Vg (diff) | = Sir 24:1-2, 8-12 - Gk"
+   ],
+   [
+    "Psalm",
+    "Ps 147:12-13, 14-15, 19-20"
+   ],
+   [
+    "Second reading",
+    "Eph 1:3-6, 15-18"
+   ],
+   [
+    "Acclamation",
+    "cf. 1 Tim 3:16"
+   ],
+   [
+    "Gospel",
+    "John 1:1-18 | or 1:1-5, 9-14"
+   ]
+  ]
+ },
+ {
+  "num": 20,
+  "page": "Christmas",
+  "name": "The Epiphany of the Lord (Solemnity) - ABC | [Traditionally celebrated on Jan. 6; | in the USA now on the Sunday after Jan. 1]",
+  "dates": "1/3/27",
+  "readings": [
+   [
+    "First reading",
+    "Isa 60:1-6"
+   ],
+   [
+    "Psalm",
+    "Ps 72:1-2, 7-8, 10-11, 12-13"
+   ],
+   [
+    "Second reading",
+    "Eph 3:2-3a, 5-6"
+   ],
+   [
+    "Acclamation",
+    "Matt 2:2"
+   ],
+   [
+    "Gospel",
+    "Matt 2:1-12"
+   ]
+  ]
+ },
+ {
+  "num": 21,
+  "page": "Christmas",
+  "name": "[Sunday after Epiphany*]: | The Baptism of the Lord (Feast) - ABC",
+  "dates": "1/11/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 42:1-4, 6-7"
+   ],
+   [
+    "Psalm",
+    "Ps 29:1-2, 3ac+4, 3b+9b-10"
+   ],
+   [
+    "Second reading",
+    "Acts 10:34-38"
+   ],
+   [
+    "Acclamation",
+    "cf. Mark 9:7"
+   ],
+   [
+    "Gospel",
+    "Matt 3:13-17"
+   ]
+  ]
+ },
+ {
+  "num": 21,
+  "page": "Christmas",
+  "name": "The Baptism of the Lord - B (optional; new)",
+  "dates": "1/10/27",
+  "readings": [
+   [
+    "First reading",
+    "opt: Isa 55:1-11 (new)"
+   ],
+   [
+    "Psalm",
+    "opt: Isa 12:2-3, 4bcd, 5-6 (new)"
+   ],
+   [
+    "Second reading",
+    "opt: 1 John 5:1-9 (new)"
+   ],
+   [
+    "Acclamation",
+    "cf. John 1:29"
+   ],
+   [
+    "Gospel",
+    "Mark 1:7-11"
+   ]
+  ]
+ },
+ {
+  "num": 21,
+  "page": "Christmas",
+  "name": "The Baptism of the Lord - C (optional; new)",
+  "dates": "1/9/28",
+  "readings": [
+   [
+    "First reading",
+    "opt: Isa 40:1-5, 9-11 (new)"
+   ],
+   [
+    "Psalm",
+    "opt: Ps 104:1b-2, 3-4, 24-25, | 27-28, 29b-30 (new)"
+   ],
+   [
+    "Second reading",
+    "opt: Titus 2:11-14; 3:4-7 (new)"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 3:16"
+   ],
+   [
+    "Gospel",
+    "Luke 3:15-16, 21-22"
+   ]
+  ]
+ },
+ {
+  "num": 22,
+  "page": "Lent",
+  "name": "1st Sunday of Lent – A",
+  "dates": "2/22/26",
+  "readings": [
+   [
+    "First reading",
+    "Gen 2:7-9; 3:1-7"
+   ],
+   [
+    "Psalm",
+    "Ps 51:3-4, 5-6, 12-13, 14+17"
+   ],
+   [
+    "Second reading",
+    "Rom 5:12-19 | or 5:12, 17-19"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:4b"
+   ],
+   [
+    "Gospel",
+    "Matt 4:1-11 – Temptation"
+   ]
+  ]
+ },
+ {
+  "num": 25,
+  "page": "Lent",
+  "name": "2nd Sunday of Lent – A",
+  "dates": "3/1/26",
+  "readings": [
+   [
+    "First reading",
+    "Gen 12:1-4a (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 33:4-5, 18-19, 20+22"
+   ],
+   [
+    "Second reading",
+    "2 Tim 1:8b-10"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 17:5"
+   ],
+   [
+    "Gospel",
+    "Matt 17:1-9 – Transfiguration"
+   ]
+  ]
+ },
+ {
+  "num": 28,
+  "page": "Lent",
+  "name": "3rd Sunday of Lent – A",
+  "dates": "3/8/26",
+  "readings": [
+   [
+    "First reading",
+    "Exod 17:3-7"
+   ],
+   [
+    "Psalm",
+    "Ps 95:1-2, 6-7b, 7c-9"
+   ],
+   [
+    "Second reading",
+    "Rom 5:1-2, 5-8"
+   ],
+   [
+    "Acclamation",
+    "cf. John 4:42+15"
+   ],
+   [
+    "Gospel",
+    "John 4:5-42 – Samaritan Woman | or 4:5-15, 19b-26, 39a, 40-42"
+   ]
+  ]
+ },
+ {
+  "num": 31,
+  "page": "Lent",
+  "name": "4th Sunday of Lent – A",
+  "dates": "3/15/26",
+  "readings": [
+   [
+    "First reading",
+    "1 Sam 16:1b, 6-7, 10-13a"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-3a, 3b-4, 5, 6"
+   ],
+   [
+    "Second reading",
+    "Eph 5:8-14"
+   ],
+   [
+    "Acclamation",
+    "John 8:12"
+   ],
+   [
+    "Gospel",
+    "John 9:1-41 – Man Born Blind | or 9:1, 6-9, 13-17, 34-38"
+   ]
+  ]
+ },
+ {
+  "num": 34,
+  "page": "Lent",
+  "name": "5th Sunday of Lent – A",
+  "dates": "3/22/26",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 37:12-14"
+   ],
+   [
+    "Psalm",
+    "Ps 130:1-2, 3-4, 5-6, 7-8"
+   ],
+   [
+    "Second reading",
+    "Rom 8:8-11"
+   ],
+   [
+    "Acclamation",
+    "John 11:25a+26"
+   ],
+   [
+    "Gospel",
+    "John 11:1-45 – Raising of Lazarus | or 11:3-7, 17, 20-27, 33b-45"
+   ]
+  ]
+ },
+ {
+  "num": 23,
+  "page": "Lent",
+  "name": "1st Sunday of Lent – B",
+  "dates": "2/14/27",
+  "readings": [
+   [
+    "First reading",
+    "Gen 9:8-15"
+   ],
+   [
+    "Psalm",
+    "Ps 25:4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "1 Pet 3:18-22"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:4b"
+   ],
+   [
+    "Gospel",
+    "Mark 1:12-15 – Temptation"
+   ]
+  ]
+ },
+ {
+  "num": 26,
+  "page": "Lent",
+  "name": "2nd Sunday of Lent – B",
+  "dates": "2/21/27",
+  "readings": [
+   [
+    "First reading",
+    "Gen 22:1-2, 9a, 10-13, 15-18"
+   ],
+   [
+    "Psalm",
+    "Ps 116:10+15, 16-17, 18-19"
+   ],
+   [
+    "Second reading",
+    "Rom 8:31b-34"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 17:5"
+   ],
+   [
+    "Gospel",
+    "Mark 9:2-10 – Transfiguration"
+   ]
+  ]
+ },
+ {
+  "num": 29,
+  "page": "Lent",
+  "name": "3rd Sunday of Lent – B",
+  "dates": "2/28/27",
+  "readings": [
+   [
+    "First reading",
+    "Exod 20:1-17 | or 20:1-3, 7-8, 12-17"
+   ],
+   [
+    "Psalm",
+    "Ps 19:8, 9, 10, 11"
+   ],
+   [
+    "Second reading",
+    "1 Cor 1:22-25"
+   ],
+   [
+    "Acclamation",
+    "John 3:16"
+   ],
+   [
+    "Gospel",
+    "John 2:13-25 – Incident in Temple"
+   ]
+  ]
+ },
+ {
+  "num": 32,
+  "page": "Lent",
+  "name": "4th Sunday of Lent – B",
+  "dates": "3/7/27",
+  "readings": [
+   [
+    "First reading",
+    "2 Chr 36:14-16, 19-23 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 137:1-2, 3, 4-5, 6"
+   ],
+   [
+    "Second reading",
+    "Eph 2:4-10"
+   ],
+   [
+    "Acclamation",
+    "John 3:16"
+   ],
+   [
+    "Gospel",
+    "John 3:14-21 – Jesus & Nicodemus"
+   ]
+  ]
+ },
+ {
+  "num": 35,
+  "page": "Lent",
+  "name": "5th Sunday of Lent – B",
+  "dates": "3/14/27",
+  "readings": [
+   [
+    "First reading",
+    "Jer 31:31-34"
+   ],
+   [
+    "Psalm",
+    "Ps 51:3-4, 12-13, 14-15"
+   ],
+   [
+    "Second reading",
+    "Heb 5:7-9"
+   ],
+   [
+    "Acclamation",
+    "John 12:26"
+   ],
+   [
+    "Gospel",
+    "John 12:20-33 – The Hour Has Come"
+   ]
+  ]
+ },
+ {
+  "num": 24,
+  "page": "Lent",
+  "name": "1st Sunday of Lent – C",
+  "dates": "3/5/28",
+  "readings": [
+   [
+    "First reading",
+    "Deut 26:4-10 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 91:1-2, 10-11, 12-13, 14-15"
+   ],
+   [
+    "Second reading",
+    "Rom 10:8-13"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:4b"
+   ],
+   [
+    "Gospel",
+    "Luke 4:1-13 – Temptation"
+   ]
+  ]
+ },
+ {
+  "num": 27,
+  "page": "Lent",
+  "name": "2nd Sunday of Lent – C",
+  "dates": "3/12/28",
+  "readings": [
+   [
+    "First reading",
+    "Gen 15:5-12, 17-18"
+   ],
+   [
+    "Psalm",
+    "Ps 27:1, 7-8a, 8b-9, 13-14"
+   ],
+   [
+    "Second reading",
+    "Phil 3:17—4:1 | or 3:20—4:1"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 17:5"
+   ],
+   [
+    "Gospel",
+    "Luke 9:28b-36 – Transfiguration"
+   ]
+  ]
+ },
+ {
+  "num": 30,
+  "page": "Lent",
+  "name": "3rd Sunday of Lent – C",
+  "dates": "3/19/28",
+  "readings": [
+   [
+    "First reading",
+    "Exod 3:1-8a, 13-15"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 3-4, 6-7, 8+11"
+   ],
+   [
+    "Second reading",
+    "1 Cor 10:1-6, 10-12"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:17"
+   ],
+   [
+    "Gospel",
+    "Luke 13:1-9 – On Repentance"
+   ]
+  ]
+ },
+ {
+  "num": 33,
+  "page": "Lent",
+  "name": "4th Sunday of Lent – C",
+  "dates": "3/26/28",
+  "readings": [
+   [
+    "First reading",
+    "Josh 5:9a, 10-12"
+   ],
+   [
+    "Psalm",
+    "Ps 34:2-3, 4-5, 6-7"
+   ],
+   [
+    "Second reading",
+    "2 Cor 5:17-21"
+   ],
+   [
+    "Acclamation",
+    "Luke 15:18"
+   ],
+   [
+    "Gospel",
+    "Luke 15:1-3, 11-32 – Prodigal Father"
+   ]
+  ]
+ },
+ {
+  "num": 36,
+  "page": "Lent",
+  "name": "5th Sunday of Lent – C",
+  "dates": "4/2/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 43:16-21"
+   ],
+   [
+    "Psalm",
+    "Ps 126:1-2a, 2b-3, 4-5, 6"
+   ],
+   [
+    "Second reading",
+    "Phil 3:8-14"
+   ],
+   [
+    "Acclamation",
+    "Joel 2:12-13"
+   ],
+   [
+    "Gospel",
+    "John 8:1-11 – Adulterous Woman"
+   ]
+  ]
+ },
+ {
+  "num": 37,
+  "page": "Lent",
+  "name": "Palm Sunday of the | Lord’s Passion: | At the Procession | with Palms – ABC",
+  "dates": "3/29/26 | 3/21/27 | 4/9/28",
+  "readings": [
+   [
+    "Gospel",
+    "A: Matt 21:1-11 | B: Mark 11:1-10 or John 12:12-16 | C: Luke 19:28-40"
+   ]
+  ]
+ },
+ {
+  "num": 38,
+  "page": "Lent",
+  "name": "Palm/Passion Sunday: | At the Mass – ABC",
+  "dates": "3/29/26 | 3/21/27 | 4/9/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 50:4-7"
+   ],
+   [
+    "Psalm",
+    "Ps 22:8-9, 17-18, 19-20, 23-24"
+   ],
+   [
+    "Second reading",
+    "Phil 2:6-11"
+   ],
+   [
+    "Acclamation",
+    "Phil 2:8-9"
+   ],
+   [
+    "Gospel",
+    "A: Matt 26:14—27:66 or 27:11-54 | B: Mark 14:1—15:47 or 15:1-39 | C: Luke 22:14—23:56 or 23:1-49"
+   ]
+  ]
+ },
+ {
+  "num": 39,
+  "page": "Easter",
+  "name": "Holy Thursday: Evening Mass | of the Lord’s Supper – Years ABC",
+  "dates": "4/2/26 | 3/25/27 | 4/13/28",
+  "readings": [
+   [
+    "First reading",
+    "Exod 12:1-8, 11-14"
+   ],
+   [
+    "Psalm",
+    "Ps 116:12-13, 15-16, 17-18"
+   ],
+   [
+    "Second reading",
+    "1 Cor 11:23-26"
+   ],
+   [
+    "Acclamation",
+    "John 13:34"
+   ],
+   [
+    "Gospel",
+    "John 13:1-15"
+   ]
+  ]
+ },
+ {
+  "num": 40,
+  "page": "Easter",
+  "name": "Good Friday | of the Lord’s Passion – ABC",
+  "dates": "4/3/26 | 3/26/27 | 4/14/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 52:13—53:12"
+   ],
+   [
+    "Psalm",
+    "Ps 31:2+6, 12-13, 15-16, 17+25"
+   ],
+   [
+    "Second reading",
+    "Heb 4:14-16; 5:7-9"
+   ],
+   [
+    "Acclamation",
+    "Phil 2:8-9"
+   ],
+   [
+    "Gospel",
+    "John 18:1—19:42"
+   ]
+  ]
+ },
+ {
+  "num": 41,
+  "page": "Easter",
+  "name": "Easter Sunday: | Resurrection of the Lord; | Easter Vigil in the Holy Night – ABC",
+  "dates": "4/4/26 | 3/27/27 | 4/15/28",
+  "readings": [
+   [
+    "First reading",
+    "Use at least three, or up to | seven readings from the OT, | but always include #3: | | 1) Gen 1:1—2:2 or 1, 26-31a | 2) Gen 22:1-18 or 1-2, 9a, 10-13, 15-18 | 3) Exod 14:15—15:1 | 4) Isa 54:5-14 | 5) Isa 55:1-11 | 6) Bar 3:9-15, 32—4:4 | 7) Ezek 36:16-17a, 18-28 (diff)"
+   ],
+   [
+    "Psalm",
+    "Responses after each OT Reading: | | 1) Ps 104:1-2, 5-6, 10+12, 13-14, 24+35 | or Ps 33:4-5, 6-7, 12-13, 20-22 | 2) Ps 16:5+8, 9-10, 11 | 3) Exod 15:1-2, 3-4, 5-6, 17-18 | 4) Ps 30:2+4, 5-6, 11-12a+13b | 5) Isa 12:2-3, 4bcd, 5-6 | 6) Ps 19:8, 9, 10, 11 | 7) Ps 42:3, 5; 43:3, 4 (if Baptism is celebrated) | or Isa 12:2-3, 4bcd, 5-6 | or Ps 51:12-13, 14-15, 18-19"
+   ],
+   [
+    "Second reading",
+    "NT Reading: | Rom 6:3-11 Response after the Epistle: | Ps 118:1-2, 16-17, 22-23 | [refrain: triple “Alleluia”]"
+   ],
+   [
+    "Acclamation",
+    "[no extra | verse before | the Gospel, | since the | Responsorial | has a triple | “Alleluia”]"
+   ],
+   [
+    "Gospel",
+    "Gospels for Years A, B, C: | | A) Matt 28:1-10 | | B) Mark 16:1-7 (diff) | | C) Luke 24:1-12"
+   ]
+  ]
+ },
+ {
+  "num": 42,
+  "page": "Easter",
+  "name": "Easter Sunday: | Resurrection of the Lord; | Mass of Easter Day – ABC",
+  "dates": "4/5/26 | 3/28/27 | 4/16/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 10:34a, 37-43"
+   ],
+   [
+    "Psalm",
+    "Ps 118:1-2, 16-17, 22-23"
+   ],
+   [
+    "Second reading",
+    "Col 3:1-4 | or 1 Cor 5:6b-8"
+   ],
+   [
+    "Acclamation",
+    "SEQUENCE: | Victimae | paschali | laudes | Alleluia: | cf. 1 Cor 5:7b-8a"
+   ],
+   [
+    "Gospel",
+    "John 20:1-9 | or Luke 24:13-35 | (for afternoon Masses)"
+   ]
+  ]
+ },
+ {
+  "num": 43,
+  "page": "Easter",
+  "name": "2nd Sunday of Easter – A | (Sunday of Divine Mercy)",
+  "dates": "4/12/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 2:42-47"
+   ],
+   [
+    "Psalm",
+    "Ps 118:2-4, 13-15, 22-24"
+   ],
+   [
+    "Second reading",
+    "1 Pet 1:3-9"
+   ],
+   [
+    "Acclamation",
+    "John 20:29"
+   ],
+   [
+    "Gospel",
+    "John 20:19-31"
+   ]
+  ]
+ },
+ {
+  "num": 46,
+  "page": "Easter",
+  "name": "3rd Sunday of Easter – A",
+  "dates": "4/19/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 2:14, 22-33 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 16:1-2a+5, 7-8, 9-10, 11"
+   ],
+   [
+    "Second reading",
+    "1 Pet 1:17-21"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 24:32"
+   ],
+   [
+    "Gospel",
+    "Luke 24:13-35"
+   ]
+  ]
+ },
+ {
+  "num": 49,
+  "page": "Easter",
+  "name": "4th Sunday of Easter – A",
+  "dates": "4/26/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 2:14a, 36-41"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-3a, 3b-4, 5, 6"
+   ],
+   [
+    "Second reading",
+    "1 Pet 2:20b-25"
+   ],
+   [
+    "Acclamation",
+    "John 10:14"
+   ],
+   [
+    "Gospel",
+    "John 10:1-10"
+   ]
+  ]
+ },
+ {
+  "num": 52,
+  "page": "Easter",
+  "name": "5th Sunday of Easter – A",
+  "dates": "5/3/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 6:1-7"
+   ],
+   [
+    "Psalm",
+    "Ps 33:1-2, 4-5, 18-19"
+   ],
+   [
+    "Second reading",
+    "1 Pet 2:4-9"
+   ],
+   [
+    "Acclamation",
+    "John 14:6"
+   ],
+   [
+    "Gospel",
+    "John 14:1-12"
+   ]
+  ]
+ },
+ {
+  "num": 55,
+  "page": "Easter",
+  "name": "6th Sunday of Easter – A",
+  "dates": "5/10/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 8:5-8, 14-17"
+   ],
+   [
+    "Psalm",
+    "Ps 66:1-3, 4-5, 6-7, 16+20"
+   ],
+   [
+    "Second reading",
+    "1 Pet 3:15-18"
+   ],
+   [
+    "Acclamation",
+    "John 14:23"
+   ],
+   [
+    "Gospel",
+    "John 14:15-21"
+   ]
+  ]
+ },
+ {
+  "num": 58,
+  "page": "Easter",
+  "name": "Ascension of the Lord – A (note)",
+  "dates": "5/14/26 | or 5/17/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 1:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 47:2-3, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "Eph 1:17-23"
+   ],
+   [
+    "Acclamation",
+    "Matt 28:19a+20b"
+   ],
+   [
+    "Gospel",
+    "Matt 28:16-20"
+   ]
+  ]
+ },
+ {
+  "num": 59,
+  "page": "Easter",
+  "name": "7th Sunday of Easter – A (note)",
+  "dates": "5/17/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 1:12-14"
+   ],
+   [
+    "Psalm",
+    "Ps 27:1, 4, 7-8"
+   ],
+   [
+    "Second reading",
+    "1 Pet 4:13-16"
+   ],
+   [
+    "Acclamation",
+    "cf. John 14:18"
+   ],
+   [
+    "Gospel",
+    "John 17:1-11a"
+   ]
+  ]
+ },
+ {
+  "num": 44,
+  "page": "Easter",
+  "name": "2nd Sunday of Easter – B",
+  "dates": "4/4/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 4:32-35"
+   ],
+   [
+    "Psalm",
+    "Ps 118:2-4, 13-15, 22-24"
+   ],
+   [
+    "Second reading",
+    "1 John 5:1-6"
+   ],
+   [
+    "Acclamation",
+    "John 20:29"
+   ],
+   [
+    "Gospel",
+    "John 20:19-31"
+   ]
+  ]
+ },
+ {
+  "num": 47,
+  "page": "Easter",
+  "name": "3rd Sunday of Easter – B",
+  "dates": "4/11/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 3:13-15, 17-19"
+   ],
+   [
+    "Psalm",
+    "Ps 4:2, 4, 7-8, 9"
+   ],
+   [
+    "Second reading",
+    "1 John 2:1-5a"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 24:32"
+   ],
+   [
+    "Gospel",
+    "Luke 24:35-48"
+   ]
+  ]
+ },
+ {
+  "num": 50,
+  "page": "Easter",
+  "name": "4th Sunday of Easter – B",
+  "dates": "4/18/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 4:8-12"
+   ],
+   [
+    "Psalm",
+    "Ps 118:1+8-9, 21-23, 26+21+29"
+   ],
+   [
+    "Second reading",
+    "1 John 3:1-2"
+   ],
+   [
+    "Acclamation",
+    "John 10:14"
+   ],
+   [
+    "Gospel",
+    "John 10:11-18"
+   ]
+  ]
+ },
+ {
+  "num": 53,
+  "page": "Easter",
+  "name": "5th Sunday of Easter – B",
+  "dates": "4/25/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 9:26-31"
+   ],
+   [
+    "Psalm",
+    "Ps 22:26-27, 28+30, 31-32"
+   ],
+   [
+    "Second reading",
+    "1 John 3:18-24"
+   ],
+   [
+    "Acclamation",
+    "John 15:4a+5b"
+   ],
+   [
+    "Gospel",
+    "John 15:1-8"
+   ]
+  ]
+ },
+ {
+  "num": 56,
+  "page": "Easter",
+  "name": "6th Sunday of Easter – B",
+  "dates": "5/2/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 10:25-26, 34-35, 44-48 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 98:1, 2-3a, 3b-4"
+   ],
+   [
+    "Second reading",
+    "1 John 4:7-10"
+   ],
+   [
+    "Acclamation",
+    "John 14:23"
+   ],
+   [
+    "Gospel",
+    "John 15:9-17"
+   ]
+  ]
+ },
+ {
+  "num": 58,
+  "page": "Easter",
+  "name": "Ascension of the Lord – B (new)",
+  "dates": "5/6/27 | or 5/9/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 1:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 47:2-3, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "opt: Eph 4:1-13 | or 4:1-7, 11-13 (new)"
+   ],
+   [
+    "Acclamation",
+    "Matt 28:19a+20b"
+   ],
+   [
+    "Gospel",
+    "Mark 16:15-20"
+   ]
+  ]
+ },
+ {
+  "num": 60,
+  "page": "Easter",
+  "name": "7th Sunday of Easter – B (note)",
+  "dates": "5/9/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 1:15-17, 20a, 20c-26"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 11-12, 19-20"
+   ],
+   [
+    "Second reading",
+    "1 John 4:11-16"
+   ],
+   [
+    "Acclamation",
+    "cf. John 14:18"
+   ],
+   [
+    "Gospel",
+    "John 17:11b-19"
+   ]
+  ]
+ },
+ {
+  "num": 45,
+  "page": "Easter",
+  "name": "2nd Sunday of Easter – C",
+  "dates": "4/23/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 5:12-16"
+   ],
+   [
+    "Psalm",
+    "Ps 118:2-4, 13-15, 22-24"
+   ],
+   [
+    "Second reading",
+    "Rev 1:9-11a, 12-13, 17-19"
+   ],
+   [
+    "Acclamation",
+    "John 20:29"
+   ],
+   [
+    "Gospel",
+    "John 20:19-31"
+   ]
+  ]
+ },
+ {
+  "num": 48,
+  "page": "Easter",
+  "name": "3rd Sunday of Easter – C",
+  "dates": "4/30/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 5:27-32, 40b-41"
+   ],
+   [
+    "Psalm",
+    "Ps 30:2+4, 5-6, 11-12a+13b"
+   ],
+   [
+    "Second reading",
+    "Rev 5:11-14"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "John 21:1-19 or 21:1-14"
+   ]
+  ]
+ },
+ {
+  "num": 51,
+  "page": "Easter",
+  "name": "4th Sunday of Easter – C",
+  "dates": "5/7/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 13:14, 43-52"
+   ],
+   [
+    "Psalm",
+    "Ps 100:1-2, 3, 5"
+   ],
+   [
+    "Second reading",
+    "Rev 7:9, 14b-17"
+   ],
+   [
+    "Acclamation",
+    "John 10:14"
+   ],
+   [
+    "Gospel",
+    "John 10:27-30"
+   ]
+  ]
+ },
+ {
+  "num": 54,
+  "page": "Easter",
+  "name": "5th Sunday of Easter – C",
+  "dates": "5/14/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 14:21-27"
+   ],
+   [
+    "Psalm",
+    "Ps 145:8-9, 10-11, 12-13"
+   ],
+   [
+    "Second reading",
+    "Rev 21:1-5a"
+   ],
+   [
+    "Acclamation",
+    "John 13:34"
+   ],
+   [
+    "Gospel",
+    "John 13:31-33a, 34-35"
+   ]
+  ]
+ },
+ {
+  "num": 57,
+  "page": "Easter",
+  "name": "6th Sunday of Easter – C",
+  "dates": "5/21/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 15:1-2, 22-29"
+   ],
+   [
+    "Psalm",
+    "Ps 67:2-3, 5, 6+8"
+   ],
+   [
+    "Second reading",
+    "Rev 21:10-14, 22-23"
+   ],
+   [
+    "Acclamation",
+    "John 14:23"
+   ],
+   [
+    "Gospel",
+    "John 14:23-29"
+   ]
+  ]
+ },
+ {
+  "num": 58,
+  "page": "Easter",
+  "name": "Ascension of the Lord – C (new)",
+  "dates": "5/25/28 | or 5/28/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 1:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 47:2-3, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "opt: Heb 9:24-28; 10:19-23 (new)"
+   ],
+   [
+    "Acclamation",
+    "Matt 28:19a+20b"
+   ],
+   [
+    "Gospel",
+    "Luke 24:46-53"
+   ]
+  ]
+ },
+ {
+  "num": 61,
+  "page": "Easter",
+  "name": "7th Sunday of Easter – C (note)",
+  "dates": "5/28/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 7:55-60"
+   ],
+   [
+    "Psalm",
+    "Ps 97:1-2, 6-7, 9"
+   ],
+   [
+    "Second reading",
+    "Rev 22:12-14, 16-17, 20"
+   ],
+   [
+    "Acclamation",
+    "cf. John 14:18"
+   ],
+   [
+    "Gospel",
+    "John 17:20-26"
+   ]
+  ]
+ },
+ {
+  "num": 62,
+  "page": "Easter",
+  "name": "Pentecost Sunday: | At the Vigil Mass – ABC",
+  "dates": "5/23/26 | 5/15/27 | 6/3/28",
+  "readings": [
+   [
+    "First reading",
+    "Gen 11:1-9 | or Exod 19:3-8a, 16-20b | or Ezek 37:1-14 | or Joel 3:1-5"
+   ],
+   [
+    "Psalm",
+    "Ps 104:1-2, 24+35, 27-28, 29b-30"
+   ],
+   [
+    "Second reading",
+    "Rom 8:22-27"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "John 7:37-39"
+   ]
+  ]
+ },
+ {
+  "num": 62,
+  "page": "Easter",
+  "name": "Pentecost Sunday: ABC | At the Vigil Mass – Extended Form*",
+  "dates": "5/23/26 | 5/15/27 | 6/3/28",
+  "readings": [
+   [
+    "First reading",
+    "1) Gen 11:1-9 | 2) Exod 19:3-8a, 16-20b | | 3) Ezek 37:1-14 | 4) Joel 3:1-5"
+   ],
+   [
+    "Psalm",
+    "1) Ps 33:10-11, 12-13, 14-15 | 2) Dan 3:52, 53, 54, 55, 56 | or Ps 19:8, 9, 10, 11 | 3) Ps 107:2-3, 4-5, 6-7, 8-9 | 4) Ps 104:1-2, 24+35, 27-28, 29b-30"
+   ],
+   [
+    "Second reading",
+    "Rom 8:22-27"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "John 7:37-39"
+   ]
+  ]
+ },
+ {
+  "num": 63,
+  "page": "Easter",
+  "name": "Pentecost Sunday: | Mass during the Day – A",
+  "dates": "5/24/26",
+  "readings": [
+   [
+    "First reading",
+    "Acts 2:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 104:1+24, 29-30, 31+34"
+   ],
+   [
+    "Second reading",
+    "1 Cor 12:3b-7, 12-13"
+   ],
+   [
+    "Acclamation",
+    "SEQUENCE: | Veni, | Sancte Spiritus | Alleluia: | (no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "John 20:19-23"
+   ]
+  ]
+ },
+ {
+  "num": 63,
+  "page": "Easter",
+  "name": "Pentecost Sunday – B (new)",
+  "dates": "5/16/27",
+  "readings": [
+   [
+    "First reading",
+    "Acts 2:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 104:1+24, 29-30, 31+34"
+   ],
+   [
+    "Second reading",
+    "opt: Gal 5:16-25 (new)"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "opt: John 15:26-27; 16:12-15 (new)"
+   ]
+  ]
+ },
+ {
+  "num": 63,
+  "page": "Easter",
+  "name": "Pentecost Sunday – C (new)",
+  "dates": "6/4/28",
+  "readings": [
+   [
+    "First reading",
+    "Acts 2:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 104:1+24, 29-30, 31+34"
+   ],
+   [
+    "Second reading",
+    "opt: Rom 8:8-17 (new)"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "opt: John 14:15-16, 23b-26 (new)"
+   ]
+  ]
+ },
+ {
+  "num": 21,
+  "page": "OrdinaryA",
+  "name": "Feast of the Baptism of the Lord - A | [begins 1st Week in Ordinary Time]",
+  "dates": "[1/11/26]",
+  "readings": [
+   [
+    "First reading",
+    "Isa 42:1-4, 6-7"
+   ],
+   [
+    "Psalm",
+    "Ps 29:1-2, 3-4, 3b+9b-10"
+   ],
+   [
+    "Second reading",
+    "Acts 10:34-38"
+   ],
+   [
+    "Acclamation",
+    "cf. Mark 9:7"
+   ],
+   [
+    "Gospel",
+    "Matt 3:13-17"
+   ]
+  ]
+ },
+ {
+  "num": 64,
+  "page": "OrdinaryA",
+  "name": "2nd Sunday in Ordinary Time - A",
+  "dates": "1/18/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 49:3, 5-6"
+   ],
+   [
+    "Psalm",
+    "Ps 40:2+4, 7-8a, 8b-9, 10"
+   ],
+   [
+    "Second reading",
+    "1 Cor 1:1-3"
+   ],
+   [
+    "Acclamation",
+    "John 1:14a+12a"
+   ],
+   [
+    "Gospel",
+    "John 1:29-34"
+   ]
+  ]
+ },
+ {
+  "num": 67,
+  "page": "OrdinaryA",
+  "name": "3rd Sunday in Ordinary Time - A: | Sunday of the Word of God*",
+  "dates": "1/25/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 8:23b—9:3"
+   ],
+   [
+    "Psalm",
+    "Ps 27:1, 4, 13-14"
+   ],
+   [
+    "Second reading",
+    "1 Cor 1:10-13, 17"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 4:23"
+   ],
+   [
+    "Gospel",
+    "Matt 4:12-23 or 4:12-17"
+   ]
+  ]
+ },
+ {
+  "num": 70,
+  "page": "OrdinaryA",
+  "name": "4th Sunday in Ordinary Time - A",
+  "dates": "2/1/26",
+  "readings": [
+   [
+    "First reading",
+    "Zeph 2:3; 3:12-13"
+   ],
+   [
+    "Psalm",
+    "Ps 146:6c-7, 8-9a, 9b-10"
+   ],
+   [
+    "Second reading",
+    "1 Cor 1:26-31"
+   ],
+   [
+    "Acclamation",
+    "Matt 5:12a"
+   ],
+   [
+    "Gospel",
+    "Matt 5:1-12a"
+   ]
+  ]
+ },
+ {
+  "num": 73,
+  "page": "OrdinaryA",
+  "name": "5th Sunday in Ordinary Time - A",
+  "dates": "2/8/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 58:7-10"
+   ],
+   [
+    "Psalm",
+    "Ps 112:4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "1 Cor 2:1-5"
+   ],
+   [
+    "Acclamation",
+    "John 8:12"
+   ],
+   [
+    "Gospel",
+    "Matt 5:13-16"
+   ]
+  ]
+ },
+ {
+  "num": 76,
+  "page": "OrdinaryA",
+  "name": "6th Sunday in Ordinary Time - A",
+  "dates": "2/15/26",
+  "readings": [
+   [
+    "First reading",
+    "Sir 15:15-20 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 119:1-2, 4-5, 17-18, 33-34"
+   ],
+   [
+    "Second reading",
+    "1 Cor 2:6-10"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 11:25"
+   ],
+   [
+    "Gospel",
+    "Matt 5:17-37 | or 5:20-22a, 27-28, 33-34a, 37"
+   ]
+  ]
+ },
+ {
+  "num": 79,
+  "page": "OrdinaryA",
+  "name": "7th Sunday in Ordinary Time - A | [omitted in 2026]",
+  "dates": "x",
+  "readings": [
+   [
+    "First reading",
+    "Lev 19:1-2, 17-18"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 3-4, 8+10, 12-13"
+   ],
+   [
+    "Second reading",
+    "1 Cor 3:16-23"
+   ],
+   [
+    "Acclamation",
+    "1 John 2:5"
+   ],
+   [
+    "Gospel",
+    "Matt 5:38-48"
+   ]
+  ]
+ },
+ {
+  "num": 82,
+  "page": "OrdinaryA",
+  "name": "8th Sunday in Ordinary Time - A | [2026: Pentecost]",
+  "dates": "[5/24/26]",
+  "readings": [
+   [
+    "First reading",
+    "Isa 49:14-15"
+   ],
+   [
+    "Psalm",
+    "Ps 62:2-3, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "1 Cor 4:1-5"
+   ],
+   [
+    "Acclamation",
+    "Heb 4:12"
+   ],
+   [
+    "Gospel",
+    "Matt 6:24-34"
+   ]
+  ]
+ },
+ {
+  "num": 85,
+  "page": "OrdinaryA",
+  "name": "9th Sunday in Ordinary Time - A | [2026: Most Holy Trinity]",
+  "dates": "[5/31/26]",
+  "readings": [
+   [
+    "First reading",
+    "Deut 11:18, 26-28, 32 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 31:2-3a, 3b-4, 17+25"
+   ],
+   [
+    "Second reading",
+    "Rom 3:21-25, 28"
+   ],
+   [
+    "Acclamation",
+    "John 15:5"
+   ],
+   [
+    "Gospel",
+    "Matt 7:21-27"
+   ]
+  ]
+ },
+ {
+  "num": 88,
+  "page": "OrdinaryA",
+  "name": "10th Sunday in Ordinary Time - A | [2026: Body & Blood of Christ]",
+  "dates": "[6/7/26]",
+  "readings": [
+   [
+    "First reading",
+    "Hos 6:3-6"
+   ],
+   [
+    "Psalm",
+    "Ps 50:1+8, 12-13, 14-15"
+   ],
+   [
+    "Second reading",
+    "Rom 4:18-25"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 4:18"
+   ],
+   [
+    "Gospel",
+    "Matt 9:9-13"
+   ]
+  ]
+ },
+ {
+  "num": 91,
+  "page": "OrdinaryA",
+  "name": "11th Sunday in Ordinary Time - A",
+  "dates": "6/14/26",
+  "readings": [
+   [
+    "First reading",
+    "Exod 19:2-6a"
+   ],
+   [
+    "Psalm",
+    "Ps 100:1-2, 3, 5"
+   ],
+   [
+    "Second reading",
+    "Rom 5:6-11"
+   ],
+   [
+    "Acclamation",
+    "Mark 1:15"
+   ],
+   [
+    "Gospel",
+    "Matt 9:36—10:8"
+   ]
+  ]
+ },
+ {
+  "num": 94,
+  "page": "OrdinaryA",
+  "name": "12th Sunday in Ordinary Time - A",
+  "dates": "6/21/26",
+  "readings": [
+   [
+    "First reading",
+    "Jer 20:10-13"
+   ],
+   [
+    "Psalm",
+    "Ps 69:8-10, 14+17, 33-35"
+   ],
+   [
+    "Second reading",
+    "Rom 5:12-15"
+   ],
+   [
+    "Acclamation",
+    "John 15:26b-27a"
+   ],
+   [
+    "Gospel",
+    "Matt 10:26-33"
+   ]
+  ]
+ },
+ {
+  "num": 97,
+  "page": "OrdinaryA",
+  "name": "13th Sunday in Ordinary Time - A",
+  "dates": "6/28/26",
+  "readings": [
+   [
+    "First reading",
+    "2 Kgs 4:8-11, 14-16a"
+   ],
+   [
+    "Psalm",
+    "Ps 89:2-3, 16-17, 18-19"
+   ],
+   [
+    "Second reading",
+    "Rom 6:3-4, 8-11"
+   ],
+   [
+    "Acclamation",
+    "1 Pet 2:9"
+   ],
+   [
+    "Gospel",
+    "Matt 10:37-42"
+   ]
+  ]
+ },
+ {
+  "num": 100,
+  "page": "OrdinaryA",
+  "name": "14th Sunday in Ordinary Time - A",
+  "dates": "7/5/26",
+  "readings": [
+   [
+    "First reading",
+    "Zech 9:9-10"
+   ],
+   [
+    "Psalm",
+    "Ps 145:1-2, 8-9, 10-11, 13-14"
+   ],
+   [
+    "Second reading",
+    "Rom 8:9, 11-13"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 11:25"
+   ],
+   [
+    "Gospel",
+    "Matt 11:25-30"
+   ]
+  ]
+ },
+ {
+  "num": 103,
+  "page": "OrdinaryA",
+  "name": "15th Sunday in Ordinary Time - A",
+  "dates": "7/12/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 55:10-11"
+   ],
+   [
+    "Psalm",
+    "Ps 65:10, 11, 12-13, 14"
+   ],
+   [
+    "Second reading",
+    "Rom 8:18-23"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "Matt 13:1-23 or 13:1-9"
+   ]
+  ]
+ },
+ {
+  "num": 106,
+  "page": "OrdinaryA",
+  "name": "16th Sunday in Ordinary Time - A",
+  "dates": "7/19/26",
+  "readings": [
+   [
+    "First reading",
+    "Wis 12:13, 16-19"
+   ],
+   [
+    "Psalm",
+    "Ps 86:5-6, 9-10, 15-16"
+   ],
+   [
+    "Second reading",
+    "Rom 8:26-27"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 11:25"
+   ],
+   [
+    "Gospel",
+    "Matt 13:24-43 or 13:24-30"
+   ]
+  ]
+ },
+ {
+  "num": 109,
+  "page": "OrdinaryA",
+  "name": "17th Sunday in Ordinary Time - A",
+  "dates": "7/26/26",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 3:5, 7-12"
+   ],
+   [
+    "Psalm",
+    "Ps 119:57+72, 76-77, 127-128, 129-130"
+   ],
+   [
+    "Second reading",
+    "Rom 8:28-30"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 11:25"
+   ],
+   [
+    "Gospel",
+    "Matt 13:44-52 or 13:44-46"
+   ]
+  ]
+ },
+ {
+  "num": 112,
+  "page": "OrdinaryA",
+  "name": "18th Sunday in Ordinary Time - A",
+  "dates": "8/2/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 55:1-3"
+   ],
+   [
+    "Psalm",
+    "Ps 145:8-9, 15-16, 17-18"
+   ],
+   [
+    "Second reading",
+    "Rom 8:35, 37-39"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:4b"
+   ],
+   [
+    "Gospel",
+    "Matt 14:13-21"
+   ]
+  ]
+ },
+ {
+  "num": 115,
+  "page": "OrdinaryA",
+  "name": "19th Sunday in Ordinary Time - A",
+  "dates": "8/9/26",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 19:9a, 11-13a"
+   ],
+   [
+    "Psalm",
+    "Ps 85:9ab+10, 11-12, 13-14"
+   ],
+   [
+    "Second reading",
+    "Rom 9:1-5"
+   ],
+   [
+    "Acclamation",
+    "cf. Ps 130:5"
+   ],
+   [
+    "Gospel",
+    "Matt 14:22-33"
+   ]
+  ]
+ },
+ {
+  "num": 118,
+  "page": "OrdinaryA",
+  "name": "20th Sunday in Ordinary Time - A",
+  "dates": "8/16/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 56:1, 6-7"
+   ],
+   [
+    "Psalm",
+    "Ps 67:2-3, 5, 6+8"
+   ],
+   [
+    "Second reading",
+    "Rom 11:13-15, 29-32"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 4:23"
+   ],
+   [
+    "Gospel",
+    "Matt 15:21-28"
+   ]
+  ]
+ },
+ {
+  "num": 121,
+  "page": "OrdinaryA",
+  "name": "21st Sunday in Ordinary Time - A",
+  "dates": "8/23/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 22:19-23 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 138:1-2a, 2b-3, 6+8"
+   ],
+   [
+    "Second reading",
+    "Rom 11:33-36"
+   ],
+   [
+    "Acclamation",
+    "Matt 16:18"
+   ],
+   [
+    "Gospel",
+    "Matt 16:13-20"
+   ]
+  ]
+ },
+ {
+  "num": 124,
+  "page": "OrdinaryA",
+  "name": "22nd Sunday in Ordinary Time - A",
+  "dates": "8/30/26",
+  "readings": [
+   [
+    "First reading",
+    "Jer 20:7-9"
+   ],
+   [
+    "Psalm",
+    "Ps 63:2, 3-4, 5-6, 8-9"
+   ],
+   [
+    "Second reading",
+    "Rom 12:1-2"
+   ],
+   [
+    "Acclamation",
+    "cf. Eph 1:17-18"
+   ],
+   [
+    "Gospel",
+    "Matt 16:21-27"
+   ]
+  ]
+ },
+ {
+  "num": 127,
+  "page": "OrdinaryA",
+  "name": "23rd Sunday in Ordinary Time - A",
+  "dates": "9/6/26",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 33:7-9"
+   ],
+   [
+    "Psalm",
+    "Ps 95:1-2, 6-7b, 7c-9"
+   ],
+   [
+    "Second reading",
+    "Rom 13:8-10"
+   ],
+   [
+    "Acclamation",
+    "2 Cor 5:19"
+   ],
+   [
+    "Gospel",
+    "Matt 18:15-20"
+   ]
+  ]
+ },
+ {
+  "num": 130,
+  "page": "OrdinaryA",
+  "name": "24th Sunday in Ordinary Time - A",
+  "dates": "9/13/26",
+  "readings": [
+   [
+    "First reading",
+    "Sir 27:30—28:7"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 3-4, 9-10, 11-12"
+   ],
+   [
+    "Second reading",
+    "Rom 14:7-9"
+   ],
+   [
+    "Acclamation",
+    "John 13:34"
+   ],
+   [
+    "Gospel",
+    "Matt 18:21-35"
+   ]
+  ]
+ },
+ {
+  "num": 133,
+  "page": "OrdinaryA",
+  "name": "25th Sunday in Ordinary Time - A",
+  "dates": "9/20/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 55:6-9"
+   ],
+   [
+    "Psalm",
+    "Ps 145:2-3, 8-9, 17-18"
+   ],
+   [
+    "Second reading",
+    "Phil 1:20c-24, 27a"
+   ],
+   [
+    "Acclamation",
+    "cf. Acts 16:14b"
+   ],
+   [
+    "Gospel",
+    "Matt 20:1-16a"
+   ]
+  ]
+ },
+ {
+  "num": 136,
+  "page": "OrdinaryA",
+  "name": "26th Sunday in Ordinary Time - A",
+  "dates": "9/27/26",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 18:25-28"
+   ],
+   [
+    "Psalm",
+    "Ps 25:4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "Phil 2:1-11 or 2:1-5"
+   ],
+   [
+    "Acclamation",
+    "John 10:27"
+   ],
+   [
+    "Gospel",
+    "Matt 21:28-32"
+   ]
+  ]
+ },
+ {
+  "num": 139,
+  "page": "OrdinaryA",
+  "name": "27th Sunday in Ordinary Time - A",
+  "dates": "10/4/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 5:1-7"
+   ],
+   [
+    "Psalm",
+    "Ps 80:9+12, 13-14, 15-16, 19-20"
+   ],
+   [
+    "Second reading",
+    "Phil 4:6-9"
+   ],
+   [
+    "Acclamation",
+    "cf. John 15:16"
+   ],
+   [
+    "Gospel",
+    "Matt 21:33-43"
+   ]
+  ]
+ },
+ {
+  "num": 142,
+  "page": "OrdinaryA",
+  "name": "28th Sunday in Ordinary Time - A",
+  "dates": "10/11/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 25:6-10a"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-3a, 3b-4, 5, 6"
+   ],
+   [
+    "Second reading",
+    "Phil 4:12-14, 19-20"
+   ],
+   [
+    "Acclamation",
+    "cf. Eph 1:17-18"
+   ],
+   [
+    "Gospel",
+    "Matt 22:1-14 or 22:1-10"
+   ]
+  ]
+ },
+ {
+  "num": 145,
+  "page": "OrdinaryA",
+  "name": "29th Sunday in Ordinary Time - A",
+  "dates": "10/18/26",
+  "readings": [
+   [
+    "First reading",
+    "Isa 45:1, 4-6"
+   ],
+   [
+    "Psalm",
+    "Ps 96:1+3, 4-5, 7-8, 9-10"
+   ],
+   [
+    "Second reading",
+    "1 Thess 1:1-5b"
+   ],
+   [
+    "Acclamation",
+    "Phil 2:15d-16a"
+   ],
+   [
+    "Gospel",
+    "Matt 22:15-21"
+   ]
+  ]
+ },
+ {
+  "num": 148,
+  "page": "OrdinaryA",
+  "name": "30th Sunday in Ordinary Time - A",
+  "dates": "10/25/26",
+  "readings": [
+   [
+    "First reading",
+    "Exod 22:20-26"
+   ],
+   [
+    "Psalm",
+    "Ps 18:2-3a, 3b-4, 47+51"
+   ],
+   [
+    "Second reading",
+    "1 Thess 1:5c-10"
+   ],
+   [
+    "Acclamation",
+    "John 14:23"
+   ],
+   [
+    "Gospel",
+    "Matt 22:34-40"
+   ]
+  ]
+ },
+ {
+  "num": 151,
+  "page": "OrdinaryA",
+  "name": "31st Sunday in Ordinary Time - A | [2026: All Saints]",
+  "dates": "[11/1/26]",
+  "readings": [
+   [
+    "First reading",
+    "Mal 1:14b—2:2b, 8-10"
+   ],
+   [
+    "Psalm",
+    "Ps 131:1, 2, 3"
+   ],
+   [
+    "Second reading",
+    "1 Thess 2:7b-9, 13"
+   ],
+   [
+    "Acclamation",
+    "Matt 23:9b+10b"
+   ],
+   [
+    "Gospel",
+    "Matt 23:1-12"
+   ]
+  ]
+ },
+ {
+  "num": 154,
+  "page": "OrdinaryA",
+  "name": "32nd Sunday in Ordinary Time - A",
+  "dates": "11/8/26",
+  "readings": [
+   [
+    "First reading",
+    "Wis 6:12-16"
+   ],
+   [
+    "Psalm",
+    "Ps 63:2, 3-4, 5-6, 7-8"
+   ],
+   [
+    "Second reading",
+    "1 Thess 4:13-18 or 4:13-14"
+   ],
+   [
+    "Acclamation",
+    "Matt 24:42a+44"
+   ],
+   [
+    "Gospel",
+    "Matt 25:1-13"
+   ]
+  ]
+ },
+ {
+  "num": 157,
+  "page": "OrdinaryA",
+  "name": "33rd Sunday in Ordinary Time - A",
+  "dates": "11/15/26",
+  "readings": [
+   [
+    "First reading",
+    "Prov 31:10-13, 19-20, 30-31"
+   ],
+   [
+    "Psalm",
+    "Ps 128:1-2, 3, 4-5"
+   ],
+   [
+    "Second reading",
+    "1 Thess 5:1-6"
+   ],
+   [
+    "Acclamation",
+    "John 15:4a+5b"
+   ],
+   [
+    "Gospel",
+    "Matt 25:14-30 | or 25:14-15, 19-21 (diff)"
+   ]
+  ]
+ },
+ {
+  "num": 160,
+  "page": "OrdinaryA",
+  "name": "34th or Last Sunday in Ordinary Time - A: | Solemnity of Our Lord Jesus Christ the King",
+  "dates": "11/22/26",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 34:11-12, 15-17"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-2a, 2b-3, 5, 6"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:20-26, 28"
+   ],
+   [
+    "Acclamation",
+    "Mark 11:9b+10a"
+   ],
+   [
+    "Gospel",
+    "Matt 25:31-46"
+   ]
+  ]
+ },
+ {
+  "num": 21,
+  "page": "OrdinaryB",
+  "name": "Feast of the Baptism of the Lord - B | [begins 1st Week in Ordinary Time]",
+  "dates": "1/10/27",
+  "readings": [
+   [
+    "First reading",
+    "optional: Isa 55:1-11 | or the reading from Year A"
+   ],
+   [
+    "Psalm",
+    "opt.: Isa 12:2-3, 4bcd, 5-6 | or the Psalm from Year A"
+   ],
+   [
+    "Second reading",
+    "opt.: 1 John 5:1-9 | or the reading from Year A"
+   ],
+   [
+    "Acclamation",
+    "cf. John 1:29"
+   ],
+   [
+    "Gospel",
+    "Mark 1:7-11"
+   ]
+  ]
+ },
+ {
+  "num": 65,
+  "page": "OrdinaryB",
+  "name": "2nd Sunday in Ordinary Time - B",
+  "dates": "1/17/27",
+  "readings": [
+   [
+    "First reading",
+    "1 Sam 3:3b-10, 19"
+   ],
+   [
+    "Psalm",
+    "Ps 40:2+4, 7-8a, 8b-9, 10"
+   ],
+   [
+    "Second reading",
+    "1 Cor 6:13c-15a, 17-20"
+   ],
+   [
+    "Acclamation",
+    "John 1:41+17b"
+   ],
+   [
+    "Gospel",
+    "John 1:35-42"
+   ]
+  ]
+ },
+ {
+  "num": 68,
+  "page": "OrdinaryB",
+  "name": "3rd Sunday in Ordinary Time - B: | Sunday of the Word of God*",
+  "dates": "1/24/27",
+  "readings": [
+   [
+    "First reading",
+    "Jon 3:1-5, 10"
+   ],
+   [
+    "Psalm",
+    "Ps 25:4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "1 Cor 7:29-31"
+   ],
+   [
+    "Acclamation",
+    "Mark 1:15"
+   ],
+   [
+    "Gospel",
+    "Mark 1:14-20"
+   ]
+  ]
+ },
+ {
+  "num": 71,
+  "page": "OrdinaryB",
+  "name": "4th Sunday in Ordinary Time - B",
+  "dates": "1/31/27",
+  "readings": [
+   [
+    "First reading",
+    "Deut 18:15-20"
+   ],
+   [
+    "Psalm",
+    "Ps 95:1-2, 6-7b, 7c-9"
+   ],
+   [
+    "Second reading",
+    "1 Cor 7:32-35"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:16"
+   ],
+   [
+    "Gospel",
+    "Mark 1:21-28"
+   ]
+  ]
+ },
+ {
+  "num": 74,
+  "page": "OrdinaryB",
+  "name": "5th Sunday in Ordinary Time - B",
+  "dates": "2/7/27",
+  "readings": [
+   [
+    "First reading",
+    "Job 7:1-4, 6-7"
+   ],
+   [
+    "Psalm",
+    "Ps 147:1-2, 3-4, 5-6"
+   ],
+   [
+    "Second reading",
+    "1 Cor 9:16-19, 22-23"
+   ],
+   [
+    "Acclamation",
+    "Matt 8:17"
+   ],
+   [
+    "Gospel",
+    "Mark 1:29-39"
+   ]
+  ]
+ },
+ {
+  "num": 77,
+  "page": "OrdinaryB",
+  "name": "6th Sunday in Ordinary Time - B | [omitted in 2027]",
+  "dates": "x",
+  "readings": [
+   [
+    "First reading",
+    "Lev 13:1-2, 44-46"
+   ],
+   [
+    "Psalm",
+    "Ps 32:1-2, 5, 11"
+   ],
+   [
+    "Second reading",
+    "1 Cor 10:31—11:1"
+   ],
+   [
+    "Acclamation",
+    "Luke 7:16"
+   ],
+   [
+    "Gospel",
+    "Mark 1:40-45"
+   ]
+  ]
+ },
+ {
+  "num": 80,
+  "page": "OrdinaryB",
+  "name": "7th Sunday in Ordinary Time - B | [2027: Pentecost Sunday]",
+  "dates": "[5/16/27]",
+  "readings": [
+   [
+    "First reading",
+    "Isa 43:18-19, 21-22, 24b-25"
+   ],
+   [
+    "Psalm",
+    "Ps 41:2-3, 4-5, 13-14"
+   ],
+   [
+    "Second reading",
+    "2 Cor 1:18-22"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 4:18"
+   ],
+   [
+    "Gospel",
+    "Mark 2:1-12"
+   ]
+  ]
+ },
+ {
+  "num": 83,
+  "page": "OrdinaryB",
+  "name": "8th Sunday in Ordinary Time - B | [2027: Most Holy Trinity]",
+  "dates": "[5/23/27]",
+  "readings": [
+   [
+    "First reading",
+    "Hos 2:16b, 17b, 21-22"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 3-4, 8+10, 12-13"
+   ],
+   [
+    "Second reading",
+    "2 Cor 3:1b-6"
+   ],
+   [
+    "Acclamation",
+    "Jas 1:18"
+   ],
+   [
+    "Gospel",
+    "Mark 2:18-22"
+   ]
+  ]
+ },
+ {
+  "num": 86,
+  "page": "OrdinaryB",
+  "name": "9th Sunday in Ordinary Time - B | [2027: Body & Blood of Christ]",
+  "dates": "[5/30/27]",
+  "readings": [
+   [
+    "First reading",
+    "Deut 5:12-15"
+   ],
+   [
+    "Psalm",
+    "Ps 81:3-4, 5-6, 7-8, 10-11"
+   ],
+   [
+    "Second reading",
+    "2 Cor 4:6-11"
+   ],
+   [
+    "Acclamation",
+    "cf. John 17:17b+a"
+   ],
+   [
+    "Gospel",
+    "Mark 2:23—3:6 | or 2:23-28"
+   ]
+  ]
+ },
+ {
+  "num": 89,
+  "page": "OrdinaryB",
+  "name": "10th Sunday in Ordinary Time - B",
+  "dates": "6/6/27",
+  "readings": [
+   [
+    "First reading",
+    "Gen 3:9-15"
+   ],
+   [
+    "Psalm",
+    "Ps 130:1-2, 3-4, 5-6, 7-8"
+   ],
+   [
+    "Second reading",
+    "2 Cor 4:13—5:1"
+   ],
+   [
+    "Acclamation",
+    "John 12:31b-32"
+   ],
+   [
+    "Gospel",
+    "Mark 3:20-35"
+   ]
+  ]
+ },
+ {
+  "num": 92,
+  "page": "OrdinaryB",
+  "name": "11th Sunday in Ordinary Time - B",
+  "dates": "6/13/27",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 17:22-24"
+   ],
+   [
+    "Psalm",
+    "Ps 92:2-3, 13-14, 15-16"
+   ],
+   [
+    "Second reading",
+    "2 Cor 5:6-10"
+   ],
+   [
+    "Acclamation",
+    "(no bibl. ref.)"
+   ],
+   [
+    "Gospel",
+    "Mark 4:26-34"
+   ]
+  ]
+ },
+ {
+  "num": 95,
+  "page": "OrdinaryB",
+  "name": "12th Sunday in Ordinary Time - B",
+  "dates": "6/20/27",
+  "readings": [
+   [
+    "First reading",
+    "Job 38:1, 8-11"
+   ],
+   [
+    "Psalm",
+    "Ps 107:23-24, 25-26, 28-29, 30-31"
+   ],
+   [
+    "Second reading",
+    "2 Cor 5:14-17"
+   ],
+   [
+    "Acclamation",
+    "Luke 7:16"
+   ],
+   [
+    "Gospel",
+    "Mark 4:35-41"
+   ]
+  ]
+ },
+ {
+  "num": 98,
+  "page": "OrdinaryB",
+  "name": "13th Sunday in Ordinary Time - B",
+  "dates": "6/27/27",
+  "readings": [
+   [
+    "First reading",
+    "Wis 1:13-15; 2:23-24"
+   ],
+   [
+    "Psalm",
+    "Ps 30:2+4, 5-6, 11-12a+13b"
+   ],
+   [
+    "Second reading",
+    "2 Cor 8:7, 9, 13-15"
+   ],
+   [
+    "Acclamation",
+    "cf. 2 Tim 1:10"
+   ],
+   [
+    "Gospel",
+    "Mark 5:21-43 | or 5:21-24, 35-43 (diff)"
+   ]
+  ]
+ },
+ {
+  "num": 101,
+  "page": "OrdinaryB",
+  "name": "14th Sunday in Ordinary Time - B",
+  "dates": "7/4/27",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 2:2-5"
+   ],
+   [
+    "Psalm",
+    "Ps 123:1-2a, 2bc, 3-4"
+   ],
+   [
+    "Second reading",
+    "2 Cor 12:7-10"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 4:18"
+   ],
+   [
+    "Gospel",
+    "Mark 6:1-6 (diff)"
+   ]
+  ]
+ },
+ {
+  "num": 104,
+  "page": "OrdinaryB",
+  "name": "15th Sunday in Ordinary Time - B",
+  "dates": "7/11/27",
+  "readings": [
+   [
+    "First reading",
+    "Amos 7:12-15"
+   ],
+   [
+    "Psalm",
+    "Ps 85:9ab+10, 11-12, 13-14"
+   ],
+   [
+    "Second reading",
+    "Eph 1:3-14 or 1:3-10"
+   ],
+   [
+    "Acclamation",
+    "cf. Eph 1:17-18"
+   ],
+   [
+    "Gospel",
+    "Mark 6:7-13"
+   ]
+  ]
+ },
+ {
+  "num": 107,
+  "page": "OrdinaryB",
+  "name": "16th Sunday in Ordinary Time - B",
+  "dates": "7/18/27",
+  "readings": [
+   [
+    "First reading",
+    "Jer 23:1-6"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-3a, 3b-4, 5, 6"
+   ],
+   [
+    "Second reading",
+    "Eph 2:13-18"
+   ],
+   [
+    "Acclamation",
+    "John 10:27"
+   ],
+   [
+    "Gospel",
+    "Mark 6:30-34"
+   ]
+  ]
+ },
+ {
+  "num": 110,
+  "page": "OrdinaryB",
+  "name": "17th Sunday in Ordinary Time - B",
+  "dates": "7/25/27",
+  "readings": [
+   [
+    "First reading",
+    "2 Kgs 4:42-44"
+   ],
+   [
+    "Psalm",
+    "Ps 145:10-11, 15-16, 17-18"
+   ],
+   [
+    "Second reading",
+    "Eph 4:1-6"
+   ],
+   [
+    "Acclamation",
+    "Luke 7:16"
+   ],
+   [
+    "Gospel",
+    "John 6:1-15"
+   ]
+  ]
+ },
+ {
+  "num": 113,
+  "page": "OrdinaryB",
+  "name": "18th Sunday in Ordinary Time - B",
+  "dates": "8/1/27",
+  "readings": [
+   [
+    "First reading",
+    "Exod 16:2-4, 12-15"
+   ],
+   [
+    "Psalm",
+    "Ps 78:3-4, 23-24, 25+54"
+   ],
+   [
+    "Second reading",
+    "Eph 4:17, 20-24"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:4b"
+   ],
+   [
+    "Gospel",
+    "John 6:24-35"
+   ]
+  ]
+ },
+ {
+  "num": 116,
+  "page": "OrdinaryB",
+  "name": "19th Sunday in Ordinary Time - B",
+  "dates": "8/8/27",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 19:4-8"
+   ],
+   [
+    "Psalm",
+    "Ps 34:2-3, 4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "Eph 4:30—5:2"
+   ],
+   [
+    "Acclamation",
+    "John 6:51"
+   ],
+   [
+    "Gospel",
+    "John 6:41-51"
+   ]
+  ]
+ },
+ {
+  "num": 119,
+  "page": "OrdinaryB",
+  "name": "20th Sunday in Ordinary Time - B | [2027: Assumption of the BVM]",
+  "dates": "[8/15/27]",
+  "readings": [
+   [
+    "First reading",
+    "Prov 9:1-6"
+   ],
+   [
+    "Psalm",
+    "Ps 34:2-3, 4-5, 6-7 (diff)"
+   ],
+   [
+    "Second reading",
+    "Eph 5:15-20"
+   ],
+   [
+    "Acclamation",
+    "John 6:56"
+   ],
+   [
+    "Gospel",
+    "John 6:51-58"
+   ]
+  ]
+ },
+ {
+  "num": 122,
+  "page": "OrdinaryB",
+  "name": "21st Sunday in Ordinary Time - B",
+  "dates": "8/22/27",
+  "readings": [
+   [
+    "First reading",
+    "Josh 24:1-2a, 15-17, 18b"
+   ],
+   [
+    "Psalm",
+    "Ps 34:2-3, 16-17, 18-19, 20-21 (diff)"
+   ],
+   [
+    "Second reading",
+    "Eph 5:21-32 | or 5:2a, 25-32 (new)"
+   ],
+   [
+    "Acclamation",
+    "cf. John 6:63c+68c"
+   ],
+   [
+    "Gospel",
+    "John 6:60-69"
+   ]
+  ]
+ },
+ {
+  "num": 125,
+  "page": "OrdinaryB",
+  "name": "22nd Sunday in Ordinary Time - B",
+  "dates": "8/29/27",
+  "readings": [
+   [
+    "First reading",
+    "Deut 4:1-2, 6-8"
+   ],
+   [
+    "Psalm",
+    "Ps 15:2-3a, 3b-4a, 4b-5"
+   ],
+   [
+    "Second reading",
+    "Jas 1:17-18, 21b-22, 27"
+   ],
+   [
+    "Acclamation",
+    "Jas 1:18"
+   ],
+   [
+    "Gospel",
+    "Mark 7:1-8, 14-15, 21-23"
+   ]
+  ]
+ },
+ {
+  "num": 128,
+  "page": "OrdinaryB",
+  "name": "23rd Sunday in Ordinary Time - B",
+  "dates": "9/5/27",
+  "readings": [
+   [
+    "First reading",
+    "Isa 35:4-7a"
+   ],
+   [
+    "Psalm",
+    "Ps 146:6c-7, 8-9a, 9b-10"
+   ],
+   [
+    "Second reading",
+    "Jas 2:1-5"
+   ],
+   [
+    "Acclamation",
+    "cf. Matt 4:23"
+   ],
+   [
+    "Gospel",
+    "Mark 7:31-37"
+   ]
+  ]
+ },
+ {
+  "num": 131,
+  "page": "OrdinaryB",
+  "name": "24th Sunday in Ordinary Time - B",
+  "dates": "9/12/27",
+  "readings": [
+   [
+    "First reading",
+    "Isa 50:5-9a"
+   ],
+   [
+    "Psalm",
+    "Ps 116:1-2, 3-4, 5-6, 8-9"
+   ],
+   [
+    "Second reading",
+    "Jas 2:14-18"
+   ],
+   [
+    "Acclamation",
+    "Gal 6:14"
+   ],
+   [
+    "Gospel",
+    "Mark 8:27-35"
+   ]
+  ]
+ },
+ {
+  "num": 134,
+  "page": "OrdinaryB",
+  "name": "25th Sunday in Ordinary Time - B",
+  "dates": "9/19/27",
+  "readings": [
+   [
+    "First reading",
+    "Wis 2:12, 17-20"
+   ],
+   [
+    "Psalm",
+    "Ps 54:3-4, 5, 6-8"
+   ],
+   [
+    "Second reading",
+    "Jas 3:16—4:3"
+   ],
+   [
+    "Acclamation",
+    "cf. 2 Thess 2:14"
+   ],
+   [
+    "Gospel",
+    "Mark 9:30-37"
+   ]
+  ]
+ },
+ {
+  "num": 137,
+  "page": "OrdinaryB",
+  "name": "26th Sunday in Ordinary Time - B",
+  "dates": "9/26/27",
+  "readings": [
+   [
+    "First reading",
+    "Num 11:25-29"
+   ],
+   [
+    "Psalm",
+    "Ps 19:8, 10, 12-13, 14"
+   ],
+   [
+    "Second reading",
+    "Jas 5:1-6"
+   ],
+   [
+    "Acclamation",
+    "cf. John 17:17b+a"
+   ],
+   [
+    "Gospel",
+    "Mark 9:38-43, 45, 47-48"
+   ]
+  ]
+ },
+ {
+  "num": 140,
+  "page": "OrdinaryB",
+  "name": "27th Sunday in Ordinary Time - B",
+  "dates": "10/3/27",
+  "readings": [
+   [
+    "First reading",
+    "Gen 2:18-24"
+   ],
+   [
+    "Psalm",
+    "Ps 128:1-2, 3, 4-5, 6"
+   ],
+   [
+    "Second reading",
+    "Heb 2:9-11"
+   ],
+   [
+    "Acclamation",
+    "1 John 4:12"
+   ],
+   [
+    "Gospel",
+    "Mark 10:2-16 or 10:2-12"
+   ]
+  ]
+ },
+ {
+  "num": 143,
+  "page": "OrdinaryB",
+  "name": "28th Sunday in Ordinary Time - B",
+  "dates": "10/10/27",
+  "readings": [
+   [
+    "First reading",
+    "Wis 7:7-11"
+   ],
+   [
+    "Psalm",
+    "Ps 90:12-13, 14-15, 16-17"
+   ],
+   [
+    "Second reading",
+    "Heb 4:12-13"
+   ],
+   [
+    "Acclamation",
+    "Matt 5:3"
+   ],
+   [
+    "Gospel",
+    "Mark 10:17-30 or 10:17-27"
+   ]
+  ]
+ },
+ {
+  "num": 146,
+  "page": "OrdinaryB",
+  "name": "29th Sunday in Ordinary Time - B",
+  "dates": "10/17/27",
+  "readings": [
+   [
+    "First reading",
+    "Isa 53:10-11"
+   ],
+   [
+    "Psalm",
+    "Ps 33:4-5, 18-19, 20+22"
+   ],
+   [
+    "Second reading",
+    "Heb 4:14-16"
+   ],
+   [
+    "Acclamation",
+    "Mark 10:45"
+   ],
+   [
+    "Gospel",
+    "Mark 10:35-45 or 10:42-45"
+   ]
+  ]
+ },
+ {
+  "num": 149,
+  "page": "OrdinaryB",
+  "name": "30th Sunday in Ordinary Time - B",
+  "dates": "10/24/27",
+  "readings": [
+   [
+    "First reading",
+    "Jer 31:7-9"
+   ],
+   [
+    "Psalm",
+    "Ps 126:1-2a, 2b-3, 4-5, 6"
+   ],
+   [
+    "Second reading",
+    "Heb 5:1-6"
+   ],
+   [
+    "Acclamation",
+    "cf. 2 Tim 1:10"
+   ],
+   [
+    "Gospel",
+    "Mark 10:46-52"
+   ]
+  ]
+ },
+ {
+  "num": 152,
+  "page": "OrdinaryB",
+  "name": "31st Sunday in Ordinary Time - B",
+  "dates": "10/31/27",
+  "readings": [
+   [
+    "First reading",
+    "Deut 6:2-6"
+   ],
+   [
+    "Psalm",
+    "Ps 18:2-3a, 3b-4, 47+51"
+   ],
+   [
+    "Second reading",
+    "Heb 7:23-28"
+   ],
+   [
+    "Acclamation",
+    "John 14:23"
+   ],
+   [
+    "Gospel",
+    "Mark 12:28b-34"
+   ]
+  ]
+ },
+ {
+  "num": 155,
+  "page": "OrdinaryB",
+  "name": "32nd Sunday in Ordinary Time - B",
+  "dates": "11/7/27",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 17:10-16"
+   ],
+   [
+    "Psalm",
+    "Ps 146:6c-7, 8-9a, 9b-10"
+   ],
+   [
+    "Second reading",
+    "Heb 9:24-28"
+   ],
+   [
+    "Acclamation",
+    "Matt 5:3"
+   ],
+   [
+    "Gospel",
+    "Mark 12:38-44 or 12:41-44"
+   ]
+  ]
+ },
+ {
+  "num": 158,
+  "page": "OrdinaryB",
+  "name": "33rd Sunday in Ordinary Time - B",
+  "dates": "11/14/27",
+  "readings": [
+   [
+    "First reading",
+    "Dan 12:1-3"
+   ],
+   [
+    "Psalm",
+    "Ps 16:5+8, 9-10, 11"
+   ],
+   [
+    "Second reading",
+    "Heb 10:11-14, 18"
+   ],
+   [
+    "Acclamation",
+    "Luke 21:36"
+   ],
+   [
+    "Gospel",
+    "Mark 13:24-32"
+   ]
+  ]
+ },
+ {
+  "num": 161,
+  "page": "OrdinaryB",
+  "name": "34th or Last Sunday in Ordinary Time - B: | Solemnity of Christ the King",
+  "dates": "11/21/27",
+  "readings": [
+   [
+    "First reading",
+    "Dan 7:13-14"
+   ],
+   [
+    "Psalm",
+    "Ps 93:1a, 1b-2, 5"
+   ],
+   [
+    "Second reading",
+    "Rev 1:5-8"
+   ],
+   [
+    "Acclamation",
+    "Mark 11:9b+10a"
+   ],
+   [
+    "Gospel",
+    "John 18:33b-37"
+   ]
+  ]
+ },
+ {
+  "num": 21,
+  "page": "OrdinaryC",
+  "name": "Feast of the Baptism of the Lord - C | [begins 1st Week in Ordinary Time]",
+  "dates": "[1/9/28]",
+  "readings": [
+   [
+    "First reading",
+    "optional: Isa 40:1-5, 9-11 | or reading from Year A"
+   ],
+   [
+    "Psalm",
+    "opt.: Ps 104:1b-2, 3-4, 24-25, 27-28, | 29b-30; or Psalm from Year A"
+   ],
+   [
+    "Second reading",
+    "opt.: Titus 2:11-14; 3:4-7 | or reading from Year A"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 3:16"
+   ],
+   [
+    "Gospel",
+    "Luke 3:15-16, 21-22"
+   ]
+  ]
+ },
+ {
+  "num": 66,
+  "page": "OrdinaryC",
+  "name": "2nd Sunday in Ordinary Time - C",
+  "dates": "1/16/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 62:1-5"
+   ],
+   [
+    "Psalm",
+    "Ps 96:1-2a, 2b-3, 7-8, 9-10"
+   ],
+   [
+    "Second reading",
+    "1 Cor 12:4-11"
+   ],
+   [
+    "Acclamation",
+    "cf. 2 Thess 2:14"
+   ],
+   [
+    "Gospel",
+    "John 2:1-11 (diff)"
+   ]
+  ]
+ },
+ {
+  "num": 69,
+  "page": "OrdinaryC",
+  "name": "3rd Sunday in Ordinary Time - C: | Sunday of the Word of God*",
+  "dates": "1/23/28",
+  "readings": [
+   [
+    "First reading",
+    "Neh 8:2-4a, 5-6, 8-10"
+   ],
+   [
+    "Psalm",
+    "Ps 19:8, 9, 10, 15"
+   ],
+   [
+    "Second reading",
+    "1 Cor 12:12-30 | or 12:12-14, 27"
+   ],
+   [
+    "Acclamation",
+    "Luke 4:18cd"
+   ],
+   [
+    "Gospel",
+    "Luke 1:1-4; 4:14-21"
+   ]
+  ]
+ },
+ {
+  "num": 72,
+  "page": "OrdinaryC",
+  "name": "4th Sunday in Ordinary Time - C",
+  "dates": "1/30/28",
+  "readings": [
+   [
+    "First reading",
+    "Jer 1:4-5, 17-19"
+   ],
+   [
+    "Psalm",
+    "Ps 71:1-2, 3-4, 5-6, 15+17"
+   ],
+   [
+    "Second reading",
+    "1 Cor 12:31—13:13 | or 13:4-13"
+   ],
+   [
+    "Acclamation",
+    "Luke 4:18cd"
+   ],
+   [
+    "Gospel",
+    "Luke 4:21-30"
+   ]
+  ]
+ },
+ {
+  "num": 75,
+  "page": "OrdinaryC",
+  "name": "5th Sunday in Ordinary Time - C",
+  "dates": "2/6/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 6:1-2a, 3-8"
+   ],
+   [
+    "Psalm",
+    "Ps 138:1-2a, 2b-3, 4-5, 7-8"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:1-11 | or 15:3-8, 11"
+   ],
+   [
+    "Acclamation",
+    "Matt 4:19"
+   ],
+   [
+    "Gospel",
+    "Luke 5:1-11"
+   ]
+  ]
+ },
+ {
+  "num": 78,
+  "page": "OrdinaryC",
+  "name": "6th Sunday in Ordinary Time - C",
+  "dates": "2/13/28",
+  "readings": [
+   [
+    "First reading",
+    "Jer 17:5-8"
+   ],
+   [
+    "Psalm",
+    "Ps 1:1-2, 3, 4+6"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:12, 16-20"
+   ],
+   [
+    "Acclamation",
+    "Luke 6:23ab"
+   ],
+   [
+    "Gospel",
+    "Luke 6:17, 20-26"
+   ]
+  ]
+ },
+ {
+  "num": 81,
+  "page": "OrdinaryC",
+  "name": "7th Sunday in Ordinary Time - C",
+  "dates": "2/20/28",
+  "readings": [
+   [
+    "First reading",
+    "1 Sam 26:2, 7-9, 12-13, 22-23"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 3-4, 8+10, 12-13"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:45-49"
+   ],
+   [
+    "Acclamation",
+    "John 13:34"
+   ],
+   [
+    "Gospel",
+    "Luke 6:27-38"
+   ]
+  ]
+ },
+ {
+  "num": 84,
+  "page": "OrdinaryC",
+  "name": "8th Sunday in Ordinary Time - C",
+  "dates": "2/27/28",
+  "readings": [
+   [
+    "First reading",
+    "Sir 27:4-7 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 92:2-3, 13-14, 15-16"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:54-58"
+   ],
+   [
+    "Acclamation",
+    "Phil 2:15d+16a"
+   ],
+   [
+    "Gospel",
+    "Luke 6:39-45"
+   ]
+  ]
+ },
+ {
+  "num": 87,
+  "page": "OrdinaryC",
+  "name": "9th Sunday in Ordinary Time - C | [2028: Pentecost Sunday]",
+  "dates": "[6/4/28]",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 8:41-43"
+   ],
+   [
+    "Psalm",
+    "Ps 117:1, 2"
+   ],
+   [
+    "Second reading",
+    "Gal 1:1-2, 6-10"
+   ],
+   [
+    "Acclamation",
+    "John 3:16"
+   ],
+   [
+    "Gospel",
+    "Luke 7:1-10"
+   ]
+  ]
+ },
+ {
+  "num": 90,
+  "page": "OrdinaryC",
+  "name": "10th Sunday in Ordinary Time - C | [2028: Most Holy Trinity]",
+  "dates": "[6/11/28]",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 17:17-24"
+   ],
+   [
+    "Psalm",
+    "Ps 30:2+4, 5-6, 11-12a+13b"
+   ],
+   [
+    "Second reading",
+    "Gal 1:11-19"
+   ],
+   [
+    "Acclamation",
+    "Luke 7:16"
+   ],
+   [
+    "Gospel",
+    "Luke 7:11-17"
+   ]
+  ]
+ },
+ {
+  "num": 93,
+  "page": "OrdinaryC",
+  "name": "11th Sunday in Ordinary Time - C | [2028: Corpus Christi / Body & Blood of Christ]",
+  "dates": "[6/18/28]",
+  "readings": [
+   [
+    "First reading",
+    "2 Sam 12:7-10, 13"
+   ],
+   [
+    "Psalm",
+    "Ps 32:1-2, 5, 7, 11"
+   ],
+   [
+    "Second reading",
+    "Gal 2:16, 19-21"
+   ],
+   [
+    "Acclamation",
+    "1 John 4:10b"
+   ],
+   [
+    "Gospel",
+    "Luke 7:36—8:3 or 7:36-50"
+   ]
+  ]
+ },
+ {
+  "num": 96,
+  "page": "OrdinaryC",
+  "name": "12th Sunday in Ordinary Time - C",
+  "dates": "6/25/28",
+  "readings": [
+   [
+    "First reading",
+    "Zech 12:10-11; 13:1 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 63:2, 3-4, 5-6, 8-9"
+   ],
+   [
+    "Second reading",
+    "Gal 3:26-29"
+   ],
+   [
+    "Acclamation",
+    "John 10:27"
+   ],
+   [
+    "Gospel",
+    "Luke 9:18-24"
+   ]
+  ]
+ },
+ {
+  "num": 99,
+  "page": "OrdinaryC",
+  "name": "13th Sunday in Ordinary Time - C",
+  "dates": "7/2/28",
+  "readings": [
+   [
+    "First reading",
+    "1 Kgs 19:16b, 19-21"
+   ],
+   [
+    "Psalm",
+    "Ps 16:1-2a+5, 7-8, 9-10, 11"
+   ],
+   [
+    "Second reading",
+    "Gal 5:1, 13-18"
+   ],
+   [
+    "Acclamation",
+    "1 Sam 3:9; John 6:68c"
+   ],
+   [
+    "Gospel",
+    "Luke 9:51-62"
+   ]
+  ]
+ },
+ {
+  "num": 102,
+  "page": "OrdinaryC",
+  "name": "14th Sunday in Ordinary Time - C",
+  "dates": "7/9/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 66:10-14c"
+   ],
+   [
+    "Psalm",
+    "Ps 66:1-3, 4-5, 6-7, 16+20"
+   ],
+   [
+    "Second reading",
+    "Gal 6:14-18"
+   ],
+   [
+    "Acclamation",
+    "Col 3:15a+16a"
+   ],
+   [
+    "Gospel",
+    "Luke 10:1-12, 17-20 or 10:1-9"
+   ]
+  ]
+ },
+ {
+  "num": 105,
+  "page": "OrdinaryC",
+  "name": "15th Sunday in Ordinary Time - C",
+  "dates": "7/16/28",
+  "readings": [
+   [
+    "First reading",
+    "Deut 30:10-14"
+   ],
+   [
+    "Psalm",
+    "Ps 69:14+17, 30-31, 33-34, 36a+37 | or Ps 19:8, 9, 10, 11 (diff)"
+   ],
+   [
+    "Second reading",
+    "Col 1:15-20"
+   ],
+   [
+    "Acclamation",
+    "cf. John 6:63c+68c"
+   ],
+   [
+    "Gospel",
+    "Luke 10:25-37"
+   ]
+  ]
+ },
+ {
+  "num": 108,
+  "page": "OrdinaryC",
+  "name": "16th Sunday in Ordinary Time - C",
+  "dates": "7/23/28",
+  "readings": [
+   [
+    "First reading",
+    "Gen 18:1-10a"
+   ],
+   [
+    "Psalm",
+    "Ps 15:2-3a, 3b-4, 5"
+   ],
+   [
+    "Second reading",
+    "Col 1:24-28"
+   ],
+   [
+    "Acclamation",
+    "cf. Luke 8:15"
+   ],
+   [
+    "Gospel",
+    "Luke 10:38-42"
+   ]
+  ]
+ },
+ {
+  "num": 111,
+  "page": "OrdinaryC",
+  "name": "17th Sunday in Ordinary Time - C",
+  "dates": "7/30/28",
+  "readings": [
+   [
+    "First reading",
+    "Gen 18:20-32"
+   ],
+   [
+    "Psalm",
+    "Ps 138:1-2a, 2b-3, 6-7a, 7b-8"
+   ],
+   [
+    "Second reading",
+    "Col 2:12-14"
+   ],
+   [
+    "Acclamation",
+    "Rom 8:15bc"
+   ],
+   [
+    "Gospel",
+    "Luke 11:1-13"
+   ]
+  ]
+ },
+ {
+  "num": 114,
+  "page": "OrdinaryC",
+  "name": "18th Sunday in Ordinary Time - C | [2028: Transfiguration of the Lord]",
+  "dates": "[8/6/28]",
+  "readings": [
+   [
+    "First reading",
+    "Eccl 1:2; 2:21-23"
+   ],
+   [
+    "Psalm",
+    "Ps 90:3-4, 5-6, 12-13, 14+17 (diff)"
+   ],
+   [
+    "Second reading",
+    "Col 3:1-5, 9-11"
+   ],
+   [
+    "Acclamation",
+    "Matt 5:3"
+   ],
+   [
+    "Gospel",
+    "Luke 12:13-21"
+   ]
+  ]
+ },
+ {
+  "num": 117,
+  "page": "OrdinaryC",
+  "name": "19th Sunday in Ordinary Time - C",
+  "dates": "8/13/28",
+  "readings": [
+   [
+    "First reading",
+    "Wis 18:6-9"
+   ],
+   [
+    "Psalm",
+    "Ps 33:1+12, 18-19, 20-22"
+   ],
+   [
+    "Second reading",
+    "Heb 11:1-2, 8-19 | or 11:1-2, 8-12"
+   ],
+   [
+    "Acclamation",
+    "Matt 24:42a+44"
+   ],
+   [
+    "Gospel",
+    "Luke 12:32-48 or 12:35-40"
+   ]
+  ]
+ },
+ {
+  "num": 120,
+  "page": "OrdinaryC",
+  "name": "20th Sunday in Ordinary Time - C",
+  "dates": "8/20/28",
+  "readings": [
+   [
+    "First reading",
+    "Jer 38:4-6, 8-10"
+   ],
+   [
+    "Psalm",
+    "Ps 40:2, 3, 4, 18"
+   ],
+   [
+    "Second reading",
+    "Heb 12:1-4"
+   ],
+   [
+    "Acclamation",
+    "John 10:27"
+   ],
+   [
+    "Gospel",
+    "Luke 12:49-53"
+   ]
+  ]
+ },
+ {
+  "num": 123,
+  "page": "OrdinaryC",
+  "name": "21st Sunday in Ordinary Time - C",
+  "dates": "8/27/28",
+  "readings": [
+   [
+    "First reading",
+    "Isa 66:18-21"
+   ],
+   [
+    "Psalm",
+    "Ps 117:1, 2"
+   ],
+   [
+    "Second reading",
+    "Heb 12:5-7, 11-13"
+   ],
+   [
+    "Acclamation",
+    "John 14:6"
+   ],
+   [
+    "Gospel",
+    "Luke 13:22-30"
+   ]
+  ]
+ },
+ {
+  "num": 126,
+  "page": "OrdinaryC",
+  "name": "22nd Sunday in Ordinary Time - C",
+  "dates": "9/3/28",
+  "readings": [
+   [
+    "First reading",
+    "Sir 3:17-18, 20, 28-29"
+   ],
+   [
+    "Psalm",
+    "Ps 68:4-5, 6-7, 10-11"
+   ],
+   [
+    "Second reading",
+    "Heb 12:18-19, 22-24a"
+   ],
+   [
+    "Acclamation",
+    "Matt 11:29ab"
+   ],
+   [
+    "Gospel",
+    "Luke 14:1, 7-14"
+   ]
+  ]
+ },
+ {
+  "num": 129,
+  "page": "OrdinaryC",
+  "name": "23rd Sunday in Ordinary Time - C",
+  "dates": "9/10/28",
+  "readings": [
+   [
+    "First reading",
+    "Wis 9:13-18b"
+   ],
+   [
+    "Psalm",
+    "Ps 90:3-4, 5-6, 12-13, 14+17"
+   ],
+   [
+    "Second reading",
+    "Phlm 9-10, 12-17"
+   ],
+   [
+    "Acclamation",
+    "Ps 119:135"
+   ],
+   [
+    "Gospel",
+    "Luke 14:25-33"
+   ]
+  ]
+ },
+ {
+  "num": 132,
+  "page": "OrdinaryC",
+  "name": "24th Sunday in Ordinary Time - C",
+  "dates": "9/17/28",
+  "readings": [
+   [
+    "First reading",
+    "Exod 32:7-11, 13-14"
+   ],
+   [
+    "Psalm",
+    "Ps 51:3-4, 12-13, 17+19"
+   ],
+   [
+    "Second reading",
+    "1 Tim 1:12-17"
+   ],
+   [
+    "Acclamation",
+    "2 Cor 5:19"
+   ],
+   [
+    "Gospel",
+    "Luke 15:1-32 or 15:1-10"
+   ]
+  ]
+ },
+ {
+  "num": 135,
+  "page": "OrdinaryC",
+  "name": "25th Sunday in Ordinary Time - C",
+  "dates": "9/24/28",
+  "readings": [
+   [
+    "First reading",
+    "Amos 8:4-7"
+   ],
+   [
+    "Psalm",
+    "Ps 113:1-2, 4-6, 7-8"
+   ],
+   [
+    "Second reading",
+    "1 Tim 2:1-8"
+   ],
+   [
+    "Acclamation",
+    "cf. 2 Cor 8:9"
+   ],
+   [
+    "Gospel",
+    "Luke 16:1-13 or 16:10-13"
+   ]
+  ]
+ },
+ {
+  "num": 138,
+  "page": "OrdinaryC",
+  "name": "26th Sunday in Ordinary Time - C",
+  "dates": "10/1/28",
+  "readings": [
+   [
+    "First reading",
+    "Amos 6:1a, 4-7"
+   ],
+   [
+    "Psalm",
+    "Ps 146:6c-7, 8-9a, 9b-10"
+   ],
+   [
+    "Second reading",
+    "1 Tim 6:11-16"
+   ],
+   [
+    "Acclamation",
+    "cf. 2 Cor 8:9"
+   ],
+   [
+    "Gospel",
+    "Luke 16:19-31"
+   ]
+  ]
+ },
+ {
+  "num": 141,
+  "page": "OrdinaryC",
+  "name": "27th Sunday in Ordinary Time - C",
+  "dates": "10/8/28",
+  "readings": [
+   [
+    "First reading",
+    "Hab 1:2-3; 2:2-4"
+   ],
+   [
+    "Psalm",
+    "Ps 95:1-2, 6-7b, 7c-9"
+   ],
+   [
+    "Second reading",
+    "2 Tim 1:6-8, 13-14"
+   ],
+   [
+    "Acclamation",
+    "1 Pet 1:25"
+   ],
+   [
+    "Gospel",
+    "Luke 17:5-10"
+   ]
+  ]
+ },
+ {
+  "num": 144,
+  "page": "OrdinaryC",
+  "name": "28th Sunday in Ordinary Time - C",
+  "dates": "10/15/28",
+  "readings": [
+   [
+    "First reading",
+    "2 Kgs 5:14-17"
+   ],
+   [
+    "Psalm",
+    "Ps 98:1, 2-3a, 3b-4"
+   ],
+   [
+    "Second reading",
+    "2 Tim 2:8-13"
+   ],
+   [
+    "Acclamation",
+    "1 Thess 5:18"
+   ],
+   [
+    "Gospel",
+    "Luke 17:11-19"
+   ]
+  ]
+ },
+ {
+  "num": 147,
+  "page": "OrdinaryC",
+  "name": "29th Sunday in Ordinary Time - C",
+  "dates": "10/22/28",
+  "readings": [
+   [
+    "First reading",
+    "Exod 17:8-13"
+   ],
+   [
+    "Psalm",
+    "Ps 121:1-2, 3-4, 5-6, 7-8"
+   ],
+   [
+    "Second reading",
+    "2 Tim 3:14—4:2"
+   ],
+   [
+    "Acclamation",
+    "Heb 4:12"
+   ],
+   [
+    "Gospel",
+    "Luke 18:1-8"
+   ]
+  ]
+ },
+ {
+  "num": 150,
+  "page": "OrdinaryC",
+  "name": "30th Sunday in Ordinary Time - C",
+  "dates": "10/29/28",
+  "readings": [
+   [
+    "First reading",
+    "Sir 35:12-14, 16-18 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 34:2-3, 17-18, 19+23"
+   ],
+   [
+    "Second reading",
+    "2 Tim 4:6-8, 16-18"
+   ],
+   [
+    "Acclamation",
+    "2 Cor 5:19"
+   ],
+   [
+    "Gospel",
+    "Luke 18:9-14"
+   ]
+  ]
+ },
+ {
+  "num": 153,
+  "page": "OrdinaryC",
+  "name": "31st Sunday in Ordinary Time - C",
+  "dates": "11/5/28",
+  "readings": [
+   [
+    "First reading",
+    "Wis 11:22—12:2 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 145:1-2, 8-9, 10-11, 13b-14"
+   ],
+   [
+    "Second reading",
+    "2 Thess 1:11—2:2"
+   ],
+   [
+    "Acclamation",
+    "John 3:16"
+   ],
+   [
+    "Gospel",
+    "Luke 19:1-10"
+   ]
+  ]
+ },
+ {
+  "num": 156,
+  "page": "OrdinaryC",
+  "name": "32nd Sunday in Ordinary Time - C",
+  "dates": "11/12/28",
+  "readings": [
+   [
+    "First reading",
+    "2 Macc 7:1-2, 9-14"
+   ],
+   [
+    "Psalm",
+    "Ps 17:1, 5-6, 8+15"
+   ],
+   [
+    "Second reading",
+    "2 Thess 2:16—3:5"
+   ],
+   [
+    "Acclamation",
+    "Rev 1:5a+6b"
+   ],
+   [
+    "Gospel",
+    "Luke 20:27-38 or 20:27, 34-38"
+   ]
+  ]
+ },
+ {
+  "num": 159,
+  "page": "OrdinaryC",
+  "name": "33rd Sunday in Ordinary Time - C",
+  "dates": "11/19/28",
+  "readings": [
+   [
+    "First reading",
+    "Mal 3:19-20a"
+   ],
+   [
+    "Psalm",
+    "Ps 98:5-6, 7-8, 9"
+   ],
+   [
+    "Second reading",
+    "2 Thess 3:7-12"
+   ],
+   [
+    "Acclamation",
+    "Luke 21:28"
+   ],
+   [
+    "Gospel",
+    "Luke 21:5-19"
+   ]
+  ]
+ },
+ {
+  "num": 162,
+  "page": "OrdinaryC",
+  "name": "34th or Last Sunday in Ordinary Time - C: | Solemnity of Our Lord Jesus Christ the King",
+  "dates": "11/26/28",
+  "readings": [
+   [
+    "First reading",
+    "2 Sam 5:1-3"
+   ],
+   [
+    "Psalm",
+    "Ps 122:1-2, 3-4a, 4b-5"
+   ],
+   [
+    "Second reading",
+    "Col 1:12-20"
+   ],
+   [
+    "Acclamation",
+    "Mark 11:9b+10a"
+   ],
+   [
+    "Gospel",
+    "Luke 23:35-43"
+   ]
+  ]
+ },
+ {
+  "num": 164,
+  "page": "Solemnities",
+  "name": "Sunday after Pentecost: | Solemnity of the Most Holy Trinity - A",
+  "dates": "5/31/26",
+  "readings": [
+   [
+    "First reading",
+    "Exod 34:4b-6, 8-9"
+   ],
+   [
+    "Psalm",
+    "Dan 3:52, 53, 54, 55 (diff)"
+   ],
+   [
+    "Second reading",
+    "2 Cor 13:11-13"
+   ],
+   [
+    "Acclamation",
+    "cf. Rev 1:8"
+   ],
+   [
+    "Gospel",
+    "John 3:16-18"
+   ]
+  ]
+ },
+ {
+  "num": 165,
+  "page": "Solemnities",
+  "name": "Trinity Sunday - B",
+  "dates": "5/23/27",
+  "readings": [
+   [
+    "First reading",
+    "Deut 4:32-34, 39-40"
+   ],
+   [
+    "Psalm",
+    "Ps 33:4-5, 6+9, 18-19, 20+22"
+   ],
+   [
+    "Second reading",
+    "Rom 8:14-17"
+   ],
+   [
+    "Acclamation",
+    "cf. Rev 1:8"
+   ],
+   [
+    "Gospel",
+    "Matt 28:16-20"
+   ]
+  ]
+ },
+ {
+  "num": 166,
+  "page": "Solemnities",
+  "name": "Trinity Sunday - C",
+  "dates": "6/11/28",
+  "readings": [
+   [
+    "First reading",
+    "Prov 8:22-31"
+   ],
+   [
+    "Psalm",
+    "Ps 8:4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "Rom 5:1-5"
+   ],
+   [
+    "Acclamation",
+    "cf. Rev 1:8"
+   ],
+   [
+    "Gospel",
+    "John 16:12-15"
+   ]
+  ]
+ },
+ {
+  "num": 167,
+  "page": "Solemnities",
+  "name": "Sunday after Trinity Sunday: | Solemnity of the Most Holy Body and Blood of Christ | (formerly called “Corpus Christi”) - A",
+  "dates": "6/7/26",
+  "readings": [
+   [
+    "First reading",
+    "Deut 8:2-3, 14b-16a"
+   ],
+   [
+    "Psalm",
+    "Ps 147:12-13, 14-15, 19-20"
+   ],
+   [
+    "Second reading",
+    "1 Cor 10:16-17"
+   ],
+   [
+    "Acclamation",
+    "Sequence: Lauda Sion | | Alleluia: John 6:51"
+   ],
+   [
+    "Gospel",
+    "John 6:51-58"
+   ]
+  ]
+ },
+ {
+  "num": 168,
+  "page": "Solemnities",
+  "name": "Body & Blood / Corpus Christi - B",
+  "dates": "5/30/27",
+  "readings": [
+   [
+    "First reading",
+    "Exod 24:3-8"
+   ],
+   [
+    "Psalm",
+    "Ps 116:12-13, 15-16, 17-18"
+   ],
+   [
+    "Second reading",
+    "Heb 9:11-15"
+   ],
+   [
+    "Acclamation",
+    "John 6:51"
+   ],
+   [
+    "Gospel",
+    "Mark 14:12-16, 22-26"
+   ]
+  ]
+ },
+ {
+  "num": 169,
+  "page": "Solemnities",
+  "name": "Body & Blood / Corpus Christi - C",
+  "dates": "6/18/28",
+  "readings": [
+   [
+    "First reading",
+    "Gen 14:18-20"
+   ],
+   [
+    "Psalm",
+    "Ps 110:1, 2, 3, 4"
+   ],
+   [
+    "Second reading",
+    "1 Cor 11:23-26"
+   ],
+   [
+    "Acclamation",
+    "John 6:51"
+   ],
+   [
+    "Gospel",
+    "Luke 9:11b-17"
+   ]
+  ]
+ },
+ {
+  "num": 170,
+  "page": "Solemnities",
+  "name": "Friday after the Second Sunday after Pentecost: | Solemnity of the Most Sacred Heart of Jesus - A",
+  "dates": "6/12/26",
+  "readings": [
+   [
+    "First reading",
+    "Deut 7:6-11"
+   ],
+   [
+    "Psalm",
+    "Ps 103:1-2, 3-4, [6-7,] 8+10"
+   ],
+   [
+    "Second reading",
+    "1 John 4:7-16"
+   ],
+   [
+    "Acclamation",
+    "Matt 11:29ab"
+   ],
+   [
+    "Gospel",
+    "Matt 11:25-30"
+   ]
+  ]
+ },
+ {
+  "num": 171,
+  "page": "Solemnities",
+  "name": "Sacred Heart - B",
+  "dates": "6/4/27",
+  "readings": [
+   [
+    "First reading",
+    "Hos 11:1, 3-4, 8c-9"
+   ],
+   [
+    "Psalm",
+    "Isa 12:2-3, 4bcd, 5-6"
+   ],
+   [
+    "Second reading",
+    "Eph 3:8-12, 14-19"
+   ],
+   [
+    "Acclamation",
+    "Matt 11:29ab or 1 John 4:10b"
+   ],
+   [
+    "Gospel",
+    "John 19:31-37"
+   ]
+  ]
+ },
+ {
+  "num": 172,
+  "page": "Solemnities",
+  "name": "Sacred Heart - C",
+  "dates": "6/23/28",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 34:11-16"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-3a, 3b-4, 5, 6"
+   ],
+   [
+    "Second reading",
+    "Rom 5:5b-11"
+   ],
+   [
+    "Acclamation",
+    "Matt 11:29ab or John 10:14"
+   ],
+   [
+    "Gospel",
+    "Luke 15:3-7"
+   ]
+  ]
+ },
+ {
+  "num": 524,
+  "page": "Solemnities",
+  "name": "Feb. 2: The Presentation of the Lord",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Mal 3:1-4"
+   ],
+   [
+    "Psalm",
+    "Ps 24:7, 8, 9, 10"
+   ],
+   [
+    "Second reading",
+    "Heb 2:14-18"
+   ],
+   [
+    "Gospel",
+    "Luke 2:22-40 or 2:22-32"
+   ]
+  ]
+ },
+ {
+  "num": 543,
+  "page": "Solemnities",
+  "name": "March 19: St. Joseph, Spouse of the Blessed Virgin Mary | (transferred to Monday 3/20 if 3/19 is a Sunday) | (further exceptions when 3/19 falls in Holy Week, as in 2008, 2035, and 2046)",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "2 Sam 7:4-5a, 12-14a, 16"
+   ],
+   [
+    "Psalm",
+    "Ps 89:2-3, 4-5, 27, 29"
+   ],
+   [
+    "Second reading",
+    "Rom 4:13, 16-18, 22"
+   ],
+   [
+    "Gospel",
+    "Matt 1:16, 18-21, 24a | or Luke 2:41-51a"
+   ]
+  ]
+ },
+ {
+  "num": 545,
+  "page": "Solemnities",
+  "name": "March 25: The Annunciation of the Lord | (transferred if 3/25 is a Sunday, or if it falls during | Holy Week or Easter Week - see the table below)",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Isa 7:10-14; 8:10 (diff)"
+   ],
+   [
+    "Psalm",
+    "Ps 40:7-8, 8-9, 10, 11"
+   ],
+   [
+    "Second reading",
+    "Heb 10:4-10"
+   ],
+   [
+    "Gospel",
+    "Luke 1:26-38"
+   ]
+  ]
+ },
+ {
+  "num": 586,
+  "page": "Solemnities",
+  "name": "June [23]/24: The Nativity of St. John the Baptist: Vigil",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Jer 1:4-10"
+   ],
+   [
+    "Psalm",
+    "Ps 71:1-2, 3-4, 5-6, 15, 17"
+   ],
+   [
+    "Second reading",
+    "1 Pet 1:8-12"
+   ],
+   [
+    "Gospel",
+    "Luke 1:5-17"
+   ]
+  ]
+ },
+ {
+  "num": 587,
+  "page": "Solemnities",
+  "name": "June 24: The Nativity of St. John the Baptist: Day | (exceptions for 2022, 2033, and 2044: transferred to Thursday 6/23, | since Friday 6/24 is the Solemnity of the Sacred Heart of Jesus)",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Isa 49:1-6"
+   ],
+   [
+    "Psalm",
+    "Ps 139:1-3, 13-14, 14-15"
+   ],
+   [
+    "Second reading",
+    "Acts 13:22-26"
+   ],
+   [
+    "Gospel",
+    "Luke 1:57-66, 80"
+   ]
+  ]
+ },
+ {
+  "num": 590,
+  "page": "Solemnities",
+  "name": "June [28]/29: SS. Peter and Paul, Apostles: Vigil",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Acts 3:1-10"
+   ],
+   [
+    "Psalm",
+    "Ps 19:2-3, 4-5"
+   ],
+   [
+    "Second reading",
+    "Gal 1:11-20"
+   ],
+   [
+    "Gospel",
+    "John 21:15-19"
+   ]
+  ]
+ },
+ {
+  "num": 591,
+  "page": "Solemnities",
+  "name": "June 29: SS. Peter and Paul, Apostles: Day",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Acts 12:1-11"
+   ],
+   [
+    "Psalm",
+    "Ps 34:2-3, 4-5, 6-7, 8-9"
+   ],
+   [
+    "Second reading",
+    "2 Tim 4:6-8, 17-18"
+   ],
+   [
+    "Gospel",
+    "Matt 16:13-19"
+   ]
+  ]
+ },
+ {
+  "num": 614,
+  "page": "Solemnities",
+  "name": "Aug 6: The Transfiguration of the Lord",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Dan 7:9-10, 13-14"
+   ],
+   [
+    "Psalm",
+    "Ps 97:1-2, 5-6, 9"
+   ],
+   [
+    "Second reading",
+    "2 Pet 1:16-19"
+   ],
+   [
+    "Gospel",
+    "A: Matt 17:1-9 | B: Mark 9:2-10 | C: Luke 9:28b-36"
+   ]
+  ]
+ },
+ {
+  "num": 621,
+  "page": "Solemnities",
+  "name": "Aug. [14]/15: The Assumption of the Blessed Virgin Mary: Vigil",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "1 Chr 15:3-4, 15-16; 16:1-2"
+   ],
+   [
+    "Psalm",
+    "Ps 132:6-7, 9-10, 13-14"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:54b-57 (diff)"
+   ],
+   [
+    "Gospel",
+    "Luke 11:27-28"
+   ]
+  ]
+ },
+ {
+  "num": 622,
+  "page": "Solemnities",
+  "name": "Aug. 15: The Assumption of the Blessed Virgin Mary: Day",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Rev 11:19a; 12:1-6a, 10ab"
+   ],
+   [
+    "Psalm",
+    "Ps 45:10, 11, 12, 16"
+   ],
+   [
+    "Second reading",
+    "1 Cor 15:20-27"
+   ],
+   [
+    "Gospel",
+    "Luke 1:39-56"
+   ]
+  ]
+ },
+ {
+  "num": 638,
+  "page": "Solemnities",
+  "name": "Sept. 14: The Exaltation of the Cross",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Num 21:4b-9"
+   ],
+   [
+    "Psalm",
+    "Ps 78:1-2, 34-35, 36-37, 38"
+   ],
+   [
+    "Second reading",
+    "Phil 2:6-11"
+   ],
+   [
+    "Gospel",
+    "John 3:13-17"
+   ]
+  ]
+ },
+ {
+  "num": 667,
+  "page": "Solemnities",
+  "name": "Nov 1: All Saints",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Rev 7:2-4, 9-14"
+   ],
+   [
+    "Psalm",
+    "Ps 24:1-2, 3-4, 5-6"
+   ],
+   [
+    "Second reading",
+    "1 John 3:1-3"
+   ],
+   [
+    "Gospel",
+    "Matt 5:1-12a"
+   ]
+  ]
+ },
+ {
+  "num": 668,
+  "page": "Solemnities",
+  "name": "Nov 2: The Commemoration of All the Faithful Departed (All Souls) - | [new on the list of feasts with special readings; previously | any readings for Masses for the Dead were recommended]",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Wis 3:1-9 or Wis 4:7-15*or Isa 25:6-9"
+   ],
+   [
+    "Psalm",
+    "Ps 23:1-3a, 3b-4, 5, 6 or Ps 25:6+7b, 17-18, 20-21or Ps 27:1, 4, 7+8b+9a, 13-14"
+   ],
+   [
+    "Second reading",
+    "Rom 5:5-11 | or Rom 5:17-21 | or Rom 6:3-9 | or Rom 8:14-23 | or Rom 8:31b-35, 37-39 | or Rom 14:7-9, 10c-12 | or 1 Cor 15:20-28 | or 1 Cor 15:51-57 | or 2 Cor 4:14—5:1 | or 2 Cor 5:1, 6-10 | or Phil 3:20-21 | or 1 Thess 4:13-18 | or 2 Tim 2:8-13"
+   ],
+   [
+    "Gospel",
+    "Matt 5:1-12a | or Matt 11:25-30 | or Matt 25:31-46 | or Luke 7:11-17 | or Luke 23:44-46, 50, 52-53; 24:1-6a | or Luke 24:13-16, 28-35 | or John 5:24-29 | or John 6:37-40 | or John 6:51-59 | or John 11:17-27 | or John 11:32-45 | or John 14:1-6"
+   ]
+  ]
+ },
+ {
+  "num": 671,
+  "page": "Solemnities",
+  "name": "Nov 9: The Dedication of the Lateran Basilica | [new on the list of feasts with special readings]",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Ezek 47:1-2, 8-9, 12"
+   ],
+   [
+    "Psalm",
+    "Ps 46:2-3, 5-6, 8-9"
+   ],
+   [
+    "Second reading",
+    "1 Cor 3:9c-11, 16-17"
+   ],
+   [
+    "Gospel",
+    "John 2:13-22"
+   ]
+  ]
+ },
+ {
+  "num": 689,
+  "page": "Solemnities",
+  "name": "Dec. 8: The Immaculate Conception of the Blessed Virgin Mary | (transferred to Monday 12/9 if 12/8 is a Sunday of Advent)",
+  "dates": "",
+  "readings": [
+   [
+    "First reading",
+    "Gen 3:9-15, 20"
+   ],
+   [
+    "Psalm",
+    "Ps 98:1, 2-3, 3-4"
+   ],
+   [
+    "Second reading",
+    "Eph 1:3-6, 11-12"
+   ],
+   [
+    "Gospel",
+    "Luke 1:26-38"
+   ]
+  ]
+ }
+]

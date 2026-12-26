@@ -1,0 +1,25 @@
+---
+import Base from "../layouts/Base.astro";
+import LectionaryDay from "./LectionaryDay.astro";
+import { yearSections, YEARS } from "../lib/lectionary.mjs";
+const { year } = Astro.props;
+const sections = yearSections(year);
+const id = (t) => t.toLowerCase().replace(/[^a-z]+/g, "-");
+---
+<Base title={`Lectionary, Year ${year}: Bonaventure’s sermons for each Sunday`} here="/lectionary" description={`St. Bonaventure’s sermons and sermon outlines set against the Sunday readings of the Roman Lectionary, Year ${year}.`}>
+  <main id="text" class="home lect">
+    <p class="crumb"><a href="/lectionary">Lectionary</a></p>
+    <h1>Sundays and solemnities, Year {year}</h1>
+    <p class="acts">
+      {YEARS.map((y) => <a href={`/lectionary/${y.toLowerCase()}`} aria-current={y === year ? "page" : undefined}>Year {y}</a>)}
+      <a href="/lectionary/feasts">Feasts and saints</a>
+    </p>
+    <nav aria-label="Seasons" class="jump">{sections.map((s) => <a href={`#${id(s.title)}`}>{s.title}</a>)}</nav>
+    {sections.map((s) => (
+      <>
+        <h2 id={id(s.title)}>{s.title}</h2>
+        {s.list.map((c) => <LectionaryDay c={c} />)}
+      </>
+    ))}
+  </main>
+</Base>

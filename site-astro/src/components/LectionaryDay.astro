@@ -1,0 +1,36 @@
+---
+const { c } = Astro.props;
+const full = c.occasion.filter((s) => !s.outline).length;
+const tally = [full && `${full} full`, c.occasion.length - full && `${c.occasion.length - full} in outline`].filter(Boolean).join(", ");
+---
+<section class="lday" id={c.slug}>
+  <h3>{c.name}</h3>
+  {c.readings.length > 0 && <dl>{c.readings.map(([label, ref]) => <div><dt>{label}</dt><dd>{ref}</dd></div>)}</dl>}
+  {c.text.map((g) => (
+    <>
+      <h4>On the {g.label === "Psalm" ? "psalm" : g.label === "Gospel" ? "Gospel" : g.label.toLowerCase()}</h4>
+      <ul>
+        {g.list.map((s) => (
+          <li>
+            <a href={s.href}>{s.quoted ? `“${s.text}”` : s.text}</a>
+            <small>{s.verse.join(" ").replace(/ (\d+)$/, ":$1")} · {s.day}{s.number && `, sermon ${s.number}`}{s.outline && " · outline"}</small>
+          </li>
+        ))}
+      </ul>
+    </>
+  ))}
+  {c.occasion.length > 0 && (
+    <details open={c.text.length === 0 && c.occasion.length <= 3}>
+      <summary>Preached by Bonaventure for this day: {tally}</summary>
+      <ul>
+        {c.occasion.map((s) => (
+          <li>
+            <a href={s.href}>{s.quoted ? `“${s.text}”` : s.text}</a>
+            <small>{s.day}{s.number && `, sermon ${s.number}`}{s.outline && " · outline"}</small>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )}
+  {c.text.length === 0 && c.occasion.length === 0 && <p class="soft">None of his sermons matches this day.</p>}
+</section>

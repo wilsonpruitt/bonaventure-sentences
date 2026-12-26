@@ -1,0 +1,15 @@
+---
+import Base from "../layouts/Base.astro";
+import LectionaryDay from "./LectionaryDay.astro";
+import { feasts } from "../lib/lectionary.mjs";
+const list = feasts();
+---
+<Base title="Lectionary: Bonaventure’s sermons for feasts and saints’ days" here="/lectionary" description="St. Bonaventure’s sermons for feasts and saints’ days, by calendar date, with the readings of the Roman Lectionary.">
+  <main id="text" class="home lect">
+    <p class="crumb"><a href="/lectionary">Lectionary</a></p>
+    <h1>Feasts and saints’ days</h1>
+    <p class="acts"><a href="/lectionary/a">Year A</a><a href="/lectionary/b">Year B</a><a href="/lectionary/c">Year C</a><a href="/lectionary/feasts" aria-current="page">Feasts and saints</a></p>
+    <p class="lede">By calendar date. Readings are given where the day has its own set for Sundays; on the other days only Bonaventure’s sermons for the saint are listed.</p>
+    {list.map((c) => <LectionaryDay c={c} />)}
+  </main>
+</Base>

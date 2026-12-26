@@ -2,13 +2,15 @@
 import "@fontsource-variable/eb-garamond";
 import "@fontsource-variable/eb-garamond/wght-italic.css";
 import "../styles/site.css";
+import WhatsNew from "../components/WhatsNew.astro";
 import roman from "@fontsource-variable/eb-garamond/files/eb-garamond-latin-wght-normal.woff2?url";
 const { title, description, here = "", jsonLd } = Astro.props;
 const prod = import.meta.env.PUBLIC_NOINDEX === "0"; // analytics and the shelf strip load only in the production build
 const LIVE = "https://bonaventure.wrootpress.com";
 const url = new URL(Astro.url.pathname, LIVE).href;
 const desc = description ?? "English translation of St. Bonaventure’s Opera Omnia from the Quaracchi critical edition, with the Latin alongside, the editors’ notes, and PDFs of every work.";
-const nav = [["/", "Works"], ["/downloads", "PDFs"], ["/scripture", "Scripture"], ["/authorities", "Authorities"], ["/search", "Search"], ["/about", "About"]];
+const home = Astro.url.pathname === "/" || Astro.url.pathname === "/index.html";
+const nav = [["/", "Works"], ["/downloads", "PDFs"], ["/scripture", "Scripture"], ["/lectionary", "Lectionary"], ["/authorities", "Authorities"], ["/search", "Search"], ["/about", "About"]];
 ---
 <!doctype html>
 <html lang="en" data-view="both">
@@ -26,6 +28,20 @@ const nav = [["/", "Works"], ["/downloads", "PDFs"], ["/scripture", "Scripture"]
     <meta name="description" content={desc} />
     <link rel="preload" href={roman} as="font" type="font/woff2" crossorigin />
     <script is:inline>
+      // Theme: the reader's saved choice, else the system's. Set before first paint.
+      (function () {
+        var mq = matchMedia("(prefers-color-scheme: dark)"), saved = null;
+        try { saved = localStorage.getItem("bonaventure.theme"); } catch (e) {}
+        function apply() { document.documentElement.dataset.theme = saved || (mq.matches ? "dark" : "light"); }
+        apply();
+        mq.addEventListener("change", apply);
+        document.addEventListener("click", function (e) {
+          if (!e.target.closest || !e.target.closest("#theme")) return;
+          saved = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          try { localStorage.setItem("bonaventure.theme", saved); } catch (err) {}
+          apply();
+        });
+      })();
       try {
         var v = localStorage.getItem("bonaventure.view");
         document.documentElement.dataset.view = v || (innerWidth < 760 ? "en" : "both");
@@ -38,12 +54,14 @@ const nav = [["/", "Works"], ["/downloads", "PDFs"], ["/scripture", "Scripture"]
       <a class="mark" href="/"><b>Bonaventure</b> Opera Omnia</a>
       <nav aria-label="Site">
         {nav.map(([h, t]) => <a href={h} aria-current={h === here ? "page" : undefined}>{t}</a>)}
+        <button id="theme" type="button"><span class="to-dark">Dark</span><span class="to-light">Light</span> mode</button>
       </nav>
     </header>
     <slot />
     <footer class="foot">
-      <p>English translation, notes and encoding © 2026 Wilson Pruitt, <a href="/rights">CC BY-NC 4.0</a>. The Quaracchi Latin is in the public domain. <a href="/export">Bulk export</a></p>
+      <p>English translation, notes and encoding © 2026 Wilson Pruitt, <a href="/rights">CC BY-NC 4.0</a>. The Quaracchi Latin is in the public domain. <a href="/export">Bulk export</a>{home && <> · <a id="wn-open" href="#whatsnew">What’s new</a></>}</p>
     </footer>
+    {home && <WhatsNew />}
     {prod && <><script defer src="/_vercel/insights/script.js"></script><script defer src="https://wrootpress.com/shelves.js"></script></>}
   </body>
 </html>

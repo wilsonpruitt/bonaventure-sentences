@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import { calendar, feasts, sermons } from "../lib/lectionary.mjs";
+const now = new Date();
+const sundays = calendar(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 7), 260);
+const days = feasts().map((f) => [f.md, f.slug, f.name]);
+const outlines = sermons.filter((s) => s.outline).length;
+---
+<Base title="Bonaventure and the Sunday lectionary" here="/lectionary" description="St. Bonaventure’s sermons and sermon outlines matched to the Roman Catholic lectionary: by the reading he preached on, and by the Sunday or feast.">
+  <main id="text" class="home lect">
+    <h1>Bonaventure and the lectionary</h1>
+    <p class="lede">His sermons and outlines, set against the readings of the Roman Catholic lectionary for Sundays, solemnities and feasts.</p>
+    <div id="next" class="next" hidden></div>
+    <p class="acts"><a class="go" href="/lectionary/a">Year A</a><a class="go" href="/lectionary/b">Year B</a><a class="go" href="/lectionary/c">Year C</a><a href="/lectionary/feasts">Feasts and saints’ days</a></p>
+    <div class="prose">
+      <p>The Quaracchi edition prints {sermons.length - outlines} full sermons and {outlines} outlines that open on a verse of Scripture. They follow the calendar of Bonaventure’s own day, so they are matched here in two ways, kept apart:</p>
+      <ul>
+        <li><strong>On the reading.</strong> The verse he preached on falls inside one of the day’s readings. A sermon he wrote for one season often turns up on a Sunday in another.</li>
+        <li><strong>For this day.</strong> He preached it for the same Sunday or feast. His Sundays after Epiphany and after Pentecost do not line up by number with today’s Ordinary Time, so those appear only by their verse.</li>
+      </ul>
+      <p>Weekday readings are not covered. Verse numbers follow the lectionary; Bonaventure cites the Vulgate, which counts the psalms differently. Reading citations follow the United States edition, from the tables of <a href="https://catholic-resources.org/Lectionary/1998USL.htm">Felix Just, S.J.</a></p>
+    </div>
+  </main>
+  <script type="application/json" id="cal" set:html={JSON.stringify({ sundays, days })} />
+  <script is:inline>
+    (function () {
+      var cal = JSON.parse(document.getElementById("cal").textContent), box = document.getElementById("next");
+      var d = new Date(), pad = function (n) { return (n < 10 ? "0" : "") + n; };
+      var md = pad(d.getMonth() + 1) + "-" + pad(d.getDate()), today = d.getFullYear() + "-" + md;
+      function line(label, href, name) {
+        var p = document.createElement("p"), s = document.createElement("span"), a = document.createElement("a");
+        s.textContent = label; a.href = href; a.textContent = name; p.append(s, a); box.append(p); box.hidden = false;
+      }
+      cal.days.forEach(function (f) { if (f[0] === md) line("Today", "/lectionary/feasts#" + f[1], f[2]); });
+      var s = cal.sundays.find(function (x) { return x[0] >= today; });
+      if (s) {
+        var when = new Date(s[0] + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" });
+        line((s[0] === today ? "This Sunday, " : "Next Sunday, ") + when + " (Year " + s[2] + ")", "/lectionary/" + s[2].toLowerCase() + "#" + s[1], s[3]);
+      }
+    })();
+  </script>
+</Base>
